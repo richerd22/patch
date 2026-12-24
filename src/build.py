@@ -466,17 +466,19 @@ def hub():
     chap = {s["slug"]: {"t": s["title"], "b": s["buttons"]} for s in sections}
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "description": d, "inLanguage": "en", "potentialAction": {"@type": "SearchAction", "target": SITE + "/?q={q}", "query-input": "required name=q"}}, article_ld(t, d, "/")]
     first = sections[0]
+    idx = js_json({"r": allrows, "z": {n: x["title"] for n, x in nsrc.items()}})  # the search index is its own file, so the front page opens fast on a weak signal
+    write("find.json", idx)
     body = f"""<main id="main" class="hub">
 <section class="hero"><h1 class="title">The <span>Patch</span></h1>
 <p class="dek">Something in the club just stopped working. Say what it is doing.</p>
-<div class="finder"><label class="sr" for="q">What is it doing?</label><input id="q" type="search" placeholder="no sound in headphones" autocomplete="off" enterkeyhint="search">
+<div class="finder"><label class="sr" for="q">What is it doing?</label><input id="q" type="search" placeholder="no sound in headphones" autocomplete="off" enterkeyhint="search" data-mail="{MAIL}">
 <div class="btns" role="group" aria-label="Common symptoms">{btn}</div>
 <p class="cnt" id="cnt" aria-live="polite"></p><div id="res"></div><div id="recent"></div>
 <noscript><p>Search needs JavaScript. The chapters below do not.</p></noscript></div>
 <p class="start"><a href="/{first['slug']}/">No idea where to look? {E(first['title'])}.</a></p><p class="off" id="off" hidden>Saved on this device. It opens with no signal.</p></section>
 <section class="back">{tracklist()}
 <p class="stats"><b>{NROWS}</b> rows · <b>{len(tables)}</b> tables · <b>{len(sections)}</b> pages · <b>{len(nsrc)}</b> sources, each opened before it was cited · as of {ASOF}</p></section>
-<script type="application/json" id="rows-data">{js_json({"r": allrows, "c": chap, "z": {n: x["title"] for n, x in nsrc.items()}})}</script>
+<script type="application/json" id="rows-data" data-src="/find.json?v={hashlib.sha256(idx.encode()).hexdigest()[:10]}">{js_json(chap)}</script>
 </main>"""
     write("index.html", head(t, d, "/", ld) + body + foot())
 
@@ -524,9 +526,9 @@ def main():
     # offline: every page and font, under a name that changes when any page does
     fonts = [f"/fonts/{n}.woff2" for *_, n in FONTS]
     pages = ["/" + re.sub(r"index\.html$", "", k) for k in WRITTEN if k.endswith(".html")]
-    ver = "patch-" + hashlib.sha256("".join(WRITTEN[k] for k in sorted(WRITTEN) if k.endswith(".html")).encode()).hexdigest()[:12]
+    ver = "patch-" + hashlib.sha256("".join(WRITTEN[k] for k in sorted(WRITTEN) if k.endswith(".html") or k == "find.json").encode()).hexdigest()[:12]
     sw = open(os.path.join(HERE, "sw.js"), encoding="utf-8").read()
-    write("sw.js", sw.replace("__V__", ver).replace("__CORE__", js_json(["/", "/404.html"] + fonts[:2])).replace("__ALL__", js_json(sorted(pages) + fonts + ["/favicon.svg"])))
+    write("sw.js", sw.replace("__V__", ver).replace("__CORE__", js_json(["/", "/find.json", "/404.html"] + fonts[:2])).replace("__ALL__", js_json(sorted(pages) + ["/find.json"] + fonts + ["/favicon.svg"])))
     write("manifest.webmanifest", dump({"name": NAME, "short_name": NAME, "description": seo["description"], "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#101010", "theme_color": "#101010",
                                         "icons": [{"src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}))
     # source keys into STATE.md, between markers

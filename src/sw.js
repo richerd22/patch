@@ -23,6 +23,7 @@ self.addEventListener("message", function (e) {
 });
 self.addEventListener("fetch", function (e) {
   var u = new URL(e.request.url);
+  if (u.pathname === "/find.json") { e.respondWith(saved(u.pathname).then(function (r) { return r || fetch(e.request); })); return; }
   if (e.request.method !== "GET" || u.origin !== location.origin || /\.(json|txt|xml)$/.test(u.pathname)) return;
   if (/^\/fonts\/|\.(png|svg)$/.test(u.pathname)) { e.respondWith(saved(u.pathname).then(function (r) { return r || fetch(e.request); })); return; }
   e.respondWith(new Promise(function (ok) {

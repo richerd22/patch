@@ -186,3 +186,7 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
 .off{font:400 .8rem/1.5 var(--f-mono);color:var(--muted)}
 @media print{:root,:root[data-theme="light"],:root .mod{color-scheme:light;--ink:#000;--muted:#444;--bg:#fff;--paper:#fff;--line:#bbb;--link:#000;--beam:#000}
   body,.mod{background:#fff!important;color:#000!important}.jump,.pn,.fix,.rl,.tx,.ticks button,tr.deep,.skip,.refs,td.sc,.mod-head .meta{display:none!important}.mod{break-inside:auto;border:0}tr{break-inside:avoid}}
+.flt{margin:0 0 1.2rem}.flt input{width:100%;font:400 1rem/1.4 var(--f-body,inherit);padding:.7rem .9rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.flt .cnt{margin:.4rem 0 0}.filtering .mod~p,.filtering>p,.filtering .step{display:none}[hidden]{display:none!important}
+.miss{margin:1rem 0 0;font-size:.95rem}
+@media print{.flt{display:none}}

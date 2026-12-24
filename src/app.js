@@ -113,16 +113,43 @@
     show(t.tBodies[0].rows[0]);
   });
 
+  /* long pages get a box that hides every row without the words typed */
+  (function () {
+    var art = document.querySelector("article"), secs = all("article .mod"), trs = all("article table.rows tbody tr:not(.deep)"), lis = all("article h3 + ul li");
+    var list = trs.length > 24 ? trs : lis.length > 24 ? lis : null;
+    if (!art || !list || $("q")) return;
+    var d = document.createElement("div"); d.className = "flt";
+    d.innerHTML = '<label class="sr" for="flt">Filter this page</label><input id="flt" type="search" placeholder="filter this page" autocomplete="off" enterkeyhint="search"><p class="cnt" aria-live="polite"></p>';
+    var jp = document.querySelector(".jump") || art; jp.parentNode.insertBefore(d, jp);
+    var box = d.querySelector("input"), out = d.querySelector("p"), text = list.map(function (x) {
+      var n = x.nextElementSibling, h = x.closest("ul"); h = h && h.previousElementSibling;
+      return norm(x.textContent + (n && n.className === "deep" ? " " + n.textContent : "") + (h ? " " + h.textContent : ""));
+    });
+    function run() {
+      var w = norm(box.value).split(/\s+/).filter(Boolean), n = 0;
+      art.classList.toggle("filtering", !!w.length);
+      list.forEach(function (x, i) {
+        var ok = w.every(function (y) { return text[i].indexOf(y) > -1; }), dp = x.nextElementSibling;
+        x.hidden = !ok; if (dp && dp.className === "deep") dp.hidden = !ok; if (ok) n++;
+      });
+      secs.forEach(function (m) { m.hidden = !!w.length && !m.querySelector("table.rows tbody tr:not(.deep):not([hidden])"); });
+      if (list === lis) all("article h3 + ul").forEach(function (u) { u.hidden = u.previousElementSibling.hidden = !u.querySelector("li:not([hidden])"); });
+      out.textContent = !w.length ? "" : n ? n + (n === 1 ? " row" : " rows") : "Nothing on this page. ";
+      if (w.length && !n) out.insertAdjacentHTML("beforeend", '<a href="/?q=' + encodeURIComponent(box.value.trim()) + '">Search the whole guide</a>');
+    }
+    box.addEventListener("input", run);
+    window.addEventListener("hashchange", function () { var r = $(location.hash.slice(1)); if (r && (r.hidden || (r.closest("[hidden]")))) { box.value = ""; run(); r.scrollIntoView(); } });
+  })();
+
   /* the finder */
   var q = $("q"), rd = $("rows-data");
   if (!q || !rd) return;
-  var data = JSON.parse(rd.textContent), rows = data.r, ch = data.c, btn = "", shown = 25;
+  var data = null, rows = [], ch = JSON.parse(rd.textContent), btn = "", shown = 25, failed = false;
   var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has didnt didn't isnt isn't cant can't dont don't up too get gets went working work works worked broken broke problem issue issues help please fix ";
   var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
     lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl",
     beamer: "projector", static: "crackl", popping: "crackl", frozen: "froze", freezing: "froze", freeze: "froze", squeal: "howl", feedback: "howl", screech: "howl", movers: "moving", cord: "cable", lead: "cable", wire: "cable", pc: "laptop", iphone: "phone", android: "phone", thumbdrive: "usb", flashdrive: "usb", karaoke: "backing", breakers: "breaker", fuse: "breaker", wall: "led",
     beatgrid: "grid", grid: "beatgrid", grids: "grid", sub: "bass", subs: "sub", subwoofer: "sub", woofer: "sub", eject: "remove", bluescreen: "restart", dongle: "adapter", karaoke: "words", police: "officer", neighbors: "neighbor", neighbours: "neighbor", vocalist: "sing", mc: "mic", overheating: "hot", overheat: "hot", smell: "smoke", upside: "flip", wallpaper: "desktop picture", background: "desktop", crashed: "crash", stagebox: "stage box", flooding: "water", flood: "water", leak: "water", froze: "frozen", hang: "frozen", beachball: "frozen", beach: "frozen", spinning: "frozen", hung: "frozen", iem: "in-ear", ears: "in-ear", inears: "in-ear", spilled: "drink", spill: "drink", beer: "drink", fainted: "faint", collapsed: "faint", passed: "faint", noshow: "arrived", powerpoint: "powerpoint", ppt: "powerpoint", keynote: "keynote", singer: "sing", movinghead: "moving", spark: "spark", sparkular: "spark", generator: "generator", genny: "generator", stolen: "lost", evacuate: "evacuat", police: "officer", neighbor: "neighbour", neighbour: "neighbor", quieter: "noise" };
-  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
   /* a word counts for more when few rows have it, and when it starts a word */
   /* whole word or plain ending 1, start of a longer word 0.6, inside a word 0.15 */
   function at(hay, w) {
@@ -135,11 +162,17 @@
     }
     return b;
   }
-  function rare(w) { var n = 0; rows.forEach(function (r) { if (at(r.S, w) >= 0.6) n++; }); return 1 + Math.log(rows.length / (n + 1)) / 4; }
+  var rcache = {}, ncache = {};
+  function rare(w) { if (rcache[w]) return rcache[w]; var n = 0; rows.forEach(function (r) { if (at(r.S, w) >= 0.6) n++; }); return (rcache[w] = 1 + Math.log(rows.length / (n + 1)) / 4); }
   /* a word no row has is read as the closest one that some row does */
   var vocab = {}, fixed = "", typed = "";
-  rows.forEach(function (r) { (r.S + " " + r.A + " " + r.T + " " + r.Z).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) vocab[w] = (vocab[w] || 0) + 1; }); });
-  var words1 = Object.keys(vocab);
+  var words1 = [];
+  function ready(d) {
+    data = d; rows = d.r;
+    rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
+    rows.forEach(function (r) { (r.S + " " + r.A + " " + r.T + " " + r.Z).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) vocab[w] = (vocab[w] || 0) + 1; }); });
+    words1 = Object.keys(vocab); draw();
+  }
   function dist(a, b, m) {
     if (Math.abs(a.length - b.length) > m) return 9;
     var p = [], c, i, j, pp = [];
@@ -154,7 +187,8 @@
     }
     return p[b.length];
   }
-  function near(w) {
+  function near(w) { return ncache[w] || (ncache[w] = near1(w)); }
+  function near1(w) {
     if (w.length < 4 || SAME[w] !== undefined || /\d/.test(w) || words1.some(function (v) { return v.indexOf(w) > -1; })) return w;
     var m = w.length > 7 ? 2 : 1, best = w, bd = m + 1;
     words1.forEach(function (v) { var d = dist(w, v, m); if (d < bd || (d === bd && d <= m && vocab[v] > (vocab[best] || 0))) { bd = d; best = v; } });
@@ -219,7 +253,11 @@
       pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; else if (r.A.indexOf(x) > -1) sc += 8 * (words.length === 2) + 1; });
       out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.S ? 20 : 0) - r.k * 2, r]);
     });
-    return out.sort(function (a, b) { return b[0] - a[0]; }).map(function (x) { return x[1]; });
+    out.sort(function (a, b) { return b[0] - a[0]; });
+    /* weak matches go once there is a strong one. Pinned rows do not count as the measure */
+    var top = 0; out.forEach(function (x) { var v = x[0] > 400 ? x[0] - 500 : x[0]; if (v > top) top = v; });
+    if (out.length > 12) out = out.filter(function (x, i) { return i < 12 || x[0] >= top * 0.45; });
+    return out.map(function (x) { return x[1]; });
   }
   function recent(show) {
     var l = []; try { l = JSON.parse(store("patch-seen")) || []; } catch (e) {}
@@ -229,14 +267,15 @@
     recent(!q.value.trim() && !btn);
     var t = q.value.trim(), list = t ? hits(t) : null;
     if (!list) list = btn ? rows.filter(function (r) { return ch[r.c].b.indexOf(btn) > -1; }).sort(function (a, b) { return a.k - b.k; }) : null;
+    if (!data && (t || btn)) { $("cnt").textContent = failed ? "Search could not load. Every chapter is listed below." : "Loading the search"; $("res").innerHTML = ""; return; }
     if (!list) { $("res").innerHTML = ""; $("cnt").textContent = ""; return; }
     $("cnt").textContent = list.length ? list.length + (list.length === 1 ? " match" : " matches") : "Nothing matches. Try fewer words, or start at the master knob.";
     if (t && fixed !== typed && list.length) $("cnt").textContent += " for " + fixed;
     $("res").innerHTML = list.slice(0, shown).map(function (r) {
       var b = r.k ? "<span>" + [r.w, r.f, r.n].map(function (v, i) { return v && r.h[i + 1] ? "<i>" + esc(r.h[i + 1]) + "</i>" + esc(v) + " " : ""; }).join("") + "</span>"
-        : "<span><i>First</i>" + esc(r.f) + "</span><span><i>Then</i>" + esc(r.n) + "</span>";
+        : "<span><i>First</i>" + esc(r.f) + "</span>" + (r.n && r.n !== "-" ? "<span><i>Then</i>" + esc(r.n) + "</span>" : "");
       return '<a class="hit" href="/' + r.c + "/#" + r.i + '"><b>' + esc(r.s) + "</b>" + b + '<span class="in">' + esc(ch[r.c].t) + "</span></a>";
-    }).join("") + (list.length > shown ? '<button type="button" class="more" id="more">Show more</button>' : "");
+    }).join("") + (list.length > shown ? '<button type="button" class="more" id="more">Show more</button>' : "") + (t ? '<p class="miss"><a href="mailto:' + q.dataset.mail + "?subject=" + encodeURIComponent("The Patch: missing - " + t) + "&body=" + encodeURIComponent("I looked for: " + t + "\nWhat was happening:\nThe gear, make and model:\nWhat fixed it, if anything:\n") + '">Not here? Tell us what broke.</a></p>' : "");
     var m = $("more"); if (m) m.addEventListener("click", function () { shown += 50; draw(); });
   }
   var wait;
@@ -257,4 +296,7 @@
   });
   if (location.hash === "#q") q.focus();
   draw();
+  (function get(left) {
+    fetch(rd.dataset.src).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(ready, function () { if (left) setTimeout(function () { get(left - 1); }, 3000); else { failed = true; draw(); } });
+  })(3);
 })();

@@ -1,50 +1,524 @@
 {
- "buttons": ["No sound", "Sound is wrong", "Mic", "Decks", "Lights", "Screen", "Everything died", "Before doors"],
+ "buttons": [
+  "No sound",
+  "Sound is wrong",
+  "Mic",
+  "Decks",
+  "Lights",
+  "Screen",
+  "Everything died",
+  "Before doors"
+ ],
  "chapters": [
-  {"n": 1, "slug": "master-knob", "part": "Start", "buttons": ["No sound"], "desc": "No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power."},
-  {"n": 2, "slug": "no-sound", "part": "Sound", "buttons": ["No sound"], "desc": "No sound from the PA, one side dead, or the laptop playing to itself. Causes in order, first fix, and the source for each."},
-  {"n": 3, "slug": "headphones", "part": "Sound", "buttons": ["No sound"], "desc": "No sound in the headphones on a DJ mixer: cue button, cue/master knob, level, split cue, wrong jack, dead headphones."},
-  {"n": 4, "slug": "sounds-wrong", "part": "Sound", "buttons": ["Sound is wrong"], "desc": "Distorted, thin, quiet or lopsided sound from a DJ setup, by symptom, with the first thing to try."},
-  {"n": 5, "slug": "cutting-out", "part": "Sound", "buttons": ["Sound is wrong"], "desc": "Audio that drops out, crackles or stutters: cable, USB, buffer size, Wi-Fi, Bluetooth and power settings."},
-  {"n": 6, "slug": "hum-and-buzz", "part": "Sound", "buttons": ["Sound is wrong"], "desc": "Hum, buzz and hiss in a PA: open mics, ground loops, laptop chargers, turntable earths, dimmers."},
-  {"n": 7, "slug": "mics", "part": "Sound", "buttons": ["Mic"], "desc": "Mic not working, feedback, wireless mic cutting out, flat batteries, frequencies by country."},
-  {"n": 8, "slug": "pa-and-amps", "part": "Sound", "buttons": ["No sound", "Sound is wrong"], "desc": "Amp in protect, clip lights, limiters, a dead sub or a dead booth monitor, and what the front-panel lights mean."},
-  {"n": 9, "slug": "mixing-desks", "part": "Sound", "buttons": ["No sound", "Mic", "Sound is wrong"], "desc": "Digital mixing desks and the tablet that runs them. No sound, wrong scene, lost Wi-Fi, by maker."},
-  {"n": 10, "slug": "live-acts", "part": "Sound", "buttons": ["Mic", "No sound"], "desc": "Bands, singers with tracks, keyboards, in-ears, Ableton Live, QLab. What fails when somebody plays live in a DJ room."},
-  {"n": 11, "slug": "everything-stopped", "part": "Sound", "buttons": ["Everything died"], "desc": "The whole PA went silent at once. How to tell a noise limiter from a fire alarm from a breaker, and who resets it."},
-  {"n": 12, "slug": "usb-not-reading", "part": "Decks and laptops", "buttons": ["Decks"], "desc": "CDJ or XDJ not reading a USB stick: format, library type, corrupt export, the stick, and the error on screen."},
-  {"n": 13, "slug": "decks-not-linked", "part": "Decks and laptops", "buttons": ["Decks"], "desc": "CDJs not linking: Ethernet cable, player numbers, the switch, the security prompt, network settings."},
-  {"n": 14, "slug": "deck-acting-up", "part": "Decks and laptops", "buttons": ["Decks"], "desc": "CDJ error codes, emergency loop, jog and tempo faults, frozen or blank screens."},
-  {"n": 15, "slug": "mixer-button", "part": "Decks and laptops", "buttons": ["Decks", "Sound is wrong"], "desc": "DJ mixer effects, send/return, crossfader or EQ doing nothing, and the switch that is usually the reason."},
-  {"n": 16, "slug": "controllers", "part": "Decks and laptops", "buttons": ["Decks", "No sound"], "desc": "DJ controllers, standalone units and effects boxes. Pioneer DJ, Rane, Numark, Hercules, Denon DJ."},
-  {"n": 17, "slug": "laptop-wont-connect", "part": "Decks and laptops", "buttons": ["Decks"], "desc": "DJ software not seeing the mixer, controller or decks: cable, port, driver, permission, mode."},
-  {"n": 18, "slug": "new-or-updated-laptop", "part": "Decks and laptops", "buttons": ["Decks", "Before doors"], "desc": "The laptop is new or was just updated and the DJ gear stopped working: permissions, drivers, Windows on Arm, macOS."},
-  {"n": 19, "slug": "dj-software", "part": "Decks and laptops", "buttons": ["Decks", "Sound is wrong"], "desc": "Missing tracks, wrong grids, buttons pressed by accident. rekordbox, Serato, Traktor, VirtualDJ, Engine DJ, djay, Mixxx."},
-  {"n": 20, "slug": "turntables-dvs", "part": "Decks and laptops", "buttons": ["Decks"], "desc": "Turntable hum, one dead channel, skipping, and timecode that will not track."},
-  {"n": 21, "slug": "lights-not-responding", "part": "Lights", "buttons": ["Lights"], "desc": "Stage lights not responding to the desk: grand master, blackout, patch, output, universe, IP, node."},
-  {"n": 22, "slug": "lights-flickering", "part": "Lights", "buttons": ["Lights"], "desc": "DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers."},
-  {"n": 23, "slug": "moving-lights", "part": "Lights", "buttons": ["Lights"], "desc": "Moving heads, strobes, dimmers and wireless DMX. Error messages on the fixture and what they mean."},
-  {"n": 24, "slug": "lighting-software", "part": "Lights", "buttons": ["Lights"], "desc": "QLC+, Lightkey, Onyx, Eos, Daslight and other lighting apps when they send nothing or the wrong thing."},
-  {"n": 25, "slug": "haze-and-fog", "part": "Lights", "buttons": ["Lights"], "desc": "Hazer or fogger not working, and what haze does to smoke detectors. Who to talk to before switching it on."},
-  {"n": 26, "slug": "lasers", "part": "Lights", "buttons": ["Lights"], "desc": "Show laser will not fire, or needs stopping. What the interlock, key and e-stop do, and who may touch them."},
-  {"n": 27, "slug": "special-effects", "part": "Lights", "buttons": ["Lights", "Before doors"], "desc": "CO2, confetti, cold sparks, bubbles and low fog. What a fault means and who is allowed near it."},
-  {"n": 28, "slug": "black-screen", "part": "Video", "buttons": ["Screen"], "desc": "Screen or projector black: source, cable, adapter, EDID, HDCP, docks, output not enabled."},
-  {"n": 29, "slug": "picture-wrong", "part": "Video", "buttons": ["Screen"], "desc": "LED wall tiles out, scrambled picture, wrong resolution, tearing, projector lamp, focus and keystone."},
-  {"n": 30, "slug": "video-in", "part": "Video", "buttons": ["Screen"], "desc": "Capture card, camera, NDI, Syphon or Spout source not arriving."},
-  {"n": 31, "slug": "video-software", "part": "Video", "buttons": ["Screen"], "desc": "MadMapper, VDMX, TouchDesigner, vMix, PowerPoint, switchers and LED processors."},
-  {"n": 32, "slug": "network-and-wifi", "part": "Under everything", "buttons": ["Lights", "Screen", "Everything died"], "desc": "Show network faults and why Wi-Fi dies when the room fills: IP ranges, IGMP, green Ethernet, channels."},
-  {"n": 33, "slug": "power", "part": "Under everything", "buttons": ["Everything died"], "desc": "Breaker tripped, UPS beeping, generator trouble. What a tech can check and what an electrician does."},
-  {"n": 34, "slug": "sync-and-timecode", "part": "Under everything", "buttons": ["Lights", "Screen", "Decks"], "desc": "MIDI clock, Ableton Link, SMPTE timecode, audio-reactive input and lost MIDI mappings."},
-  {"n": 35, "slug": "crashed", "part": "Under everything", "buttons": ["Everything died", "Decks"], "desc": "DJ, lighting or video software crashed, froze or will not open. What to do mid-show and what to save for later."},
-  {"n": 36, "slug": "stream", "part": "Under everything", "buttons": ["Screen"], "desc": "Live stream dropping frames, out of sync, silent or muted."},
-  {"n": 37, "slug": "handover", "part": "People", "buttons": ["Before doors", "No sound"], "desc": "DJ to DJ changeover without silence, and what to check when you step up."},
-  {"n": 38, "slug": "before-doors", "part": "People", "buttons": ["Before doors"], "desc": "The walk-round before doors, the update freeze and the spare kit."},
-  {"n": 39, "slug": "odd-nights", "part": "People", "buttons": ["Everything died", "Before doors"], "desc": "Drink in the mixer, no DJ, one song on a phone, rain, heat, a left stick. Nights when the gear is not the problem."}
+  {
+   "n": 1,
+   "slug": "master-knob",
+   "part": "Start",
+   "buttons": [
+    "No sound"
+   ],
+   "desc": "No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power."
+  },
+  {
+   "n": 2,
+   "slug": "no-sound",
+   "part": "Sound",
+   "buttons": [
+    "No sound"
+   ],
+   "desc": "No sound from the PA, one side dead, or the laptop playing to itself. Causes in order, first fix, and the source for each."
+  },
+  {
+   "n": 3,
+   "slug": "headphones",
+   "part": "Sound",
+   "buttons": [
+    "No sound"
+   ],
+   "desc": "No sound in the headphones on a DJ mixer: cue button, cue/master knob, level, split cue, wrong jack, dead headphones."
+  },
+  {
+   "n": 4,
+   "slug": "sounds-wrong",
+   "part": "Sound",
+   "buttons": [
+    "Sound is wrong"
+   ],
+   "desc": "Distorted, thin, quiet or lopsided sound from a DJ setup, by symptom, with the first thing to try."
+  },
+  {
+   "n": 5,
+   "slug": "cutting-out",
+   "part": "Sound",
+   "buttons": [
+    "Sound is wrong"
+   ],
+   "desc": "Audio that drops out, crackles or stutters: cable, USB, buffer size, Wi-Fi, Bluetooth and power settings."
+  },
+  {
+   "n": 6,
+   "slug": "hum-and-buzz",
+   "part": "Sound",
+   "buttons": [
+    "Sound is wrong"
+   ],
+   "desc": "Hum, buzz and hiss in a PA: open mics, ground loops, laptop chargers, turntable earths, dimmers."
+  },
+  {
+   "n": 7,
+   "slug": "mics",
+   "part": "Sound",
+   "buttons": [
+    "Mic"
+   ],
+   "desc": "Mic not working, feedback, wireless mic cutting out, flat batteries, frequencies by country."
+  },
+  {
+   "n": 8,
+   "slug": "wireless-by-model",
+   "part": "Sound",
+   "buttons": [
+    "Mic"
+   ],
+   "desc": "Wireless mics and in-ears by model: what the lights say, how to pair, how to find a clear channel."
+  },
+  {
+   "n": 9,
+   "slug": "pa-and-amps",
+   "part": "Sound",
+   "buttons": [
+    "No sound",
+    "Sound is wrong"
+   ],
+   "desc": "Amp in protect, clip lights, limiters, a dead sub or a dead booth monitor, and what the front-panel lights mean."
+  },
+  {
+   "n": 10,
+   "slug": "speaker-amp-lights",
+   "part": "Sound",
+   "buttons": [
+    "No sound",
+    "Sound is wrong"
+   ],
+   "desc": "What the light or message on a speaker or amp means, by maker and model, and what to do about it."
+  },
+  {
+   "n": 11,
+   "slug": "house-system",
+   "part": "Sound",
+   "buttons": [
+    "No sound",
+    "Sound is wrong"
+   ],
+   "desc": "Ceiling speakers, zones, wall panels, bar TVs and background music. When the building has its own sound system."
+  },
+  {
+   "n": 12,
+   "slug": "mixing-desks",
+   "part": "Sound",
+   "buttons": [
+    "No sound",
+    "Mic",
+    "Sound is wrong"
+   ],
+   "desc": "Digital mixing desks and the tablet that runs them. No sound, wrong scene, lost Wi-Fi, by maker."
+  },
+  {
+   "n": 13,
+   "slug": "live-acts",
+   "part": "Sound",
+   "buttons": [
+    "Mic",
+    "No sound"
+   ],
+   "desc": "Bands, singers with tracks, keyboards, in-ears, Ableton Live, QLab. What fails when somebody plays live in a DJ room."
+  },
+  {
+   "n": 14,
+   "slug": "everything-stopped",
+   "part": "Sound",
+   "buttons": [
+    "Everything died"
+   ],
+   "desc": "The whole PA went silent at once. How to tell a noise limiter from a fire alarm from a breaker, and who resets it."
+  },
+  {
+   "n": 15,
+   "slug": "usb-not-reading",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks"
+   ],
+   "desc": "CDJ or XDJ not reading a USB stick: format, library type, corrupt export, the stick, and the error on screen."
+  },
+  {
+   "n": 16,
+   "slug": "decks-not-linked",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks"
+   ],
+   "desc": "CDJs not linking: Ethernet cable, player numbers, the switch, the security prompt, network settings."
+  },
+  {
+   "n": 17,
+   "slug": "deck-acting-up",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks"
+   ],
+   "desc": "CDJ error codes, emergency loop, jog and tempo faults, frozen or blank screens."
+  },
+  {
+   "n": 18,
+   "slug": "mixer-button",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks",
+    "Sound is wrong"
+   ],
+   "desc": "DJ mixer effects, send/return, crossfader or EQ doing nothing, and the switch that is usually the reason."
+  },
+  {
+   "n": 19,
+   "slug": "gear-by-model",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks",
+    "Sound is wrong"
+   ],
+   "desc": "DJ mixers, older decks and turntables by model. The switch or setting that catches people on each one."
+  },
+  {
+   "n": 20,
+   "slug": "controllers",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks",
+    "No sound"
+   ],
+   "desc": "DJ controllers, standalone units and effects boxes. Pioneer DJ, Rane, Numark, Hercules, Denon DJ."
+  },
+  {
+   "n": 21,
+   "slug": "samplers-synths",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks",
+    "No sound"
+   ],
+   "desc": "Samplers, drum machines, grooveboxes and synths: no sound, out of time, lost projects, and how to plug them in."
+  },
+  {
+   "n": 22,
+   "slug": "phones-tablets",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks",
+    "No sound"
+   ],
+   "desc": "DJing or playing music from a phone or tablet: adapters, calls, notifications, sharing a file fast."
+  },
+  {
+   "n": 23,
+   "slug": "laptop-wont-connect",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks"
+   ],
+   "desc": "DJ software not seeing the mixer, controller or decks: cable, port, driver, permission, mode."
+  },
+  {
+   "n": 24,
+   "slug": "new-or-updated-laptop",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks",
+    "Before doors"
+   ],
+   "desc": "The laptop is new or was just updated and the DJ gear stopped working: permissions, drivers, Windows on Arm, macOS."
+  },
+  {
+   "n": 25,
+   "slug": "dj-software",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks",
+    "Sound is wrong"
+   ],
+   "desc": "Missing tracks, wrong grids, buttons pressed by accident. rekordbox, Serato, Traktor, VirtualDJ, Engine DJ, djay, Mixxx."
+  },
+  {
+   "n": 26,
+   "slug": "turntables-dvs",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks"
+   ],
+   "desc": "Turntable hum, one dead channel, skipping, and timecode that will not track."
+  },
+  {
+   "n": 27,
+   "slug": "lights-not-responding",
+   "part": "Lights",
+   "buttons": [
+    "Lights"
+   ],
+   "desc": "Stage lights not responding to the desk: grand master, blackout, patch, output, universe, IP, node."
+  },
+  {
+   "n": 28,
+   "slug": "lights-flickering",
+   "part": "Lights",
+   "buttons": [
+    "Lights"
+   ],
+   "desc": "DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers."
+  },
+  {
+   "n": 29,
+   "slug": "moving-lights",
+   "part": "Lights",
+   "buttons": [
+    "Lights"
+   ],
+   "desc": "Moving heads, strobes, dimmers and wireless DMX. Error messages on the fixture and what they mean."
+  },
+  {
+   "n": 30,
+   "slug": "lighting-software",
+   "part": "Lights",
+   "buttons": [
+    "Lights"
+   ],
+   "desc": "QLC+, Lightkey, Onyx, Eos, Daslight and other lighting apps when they send nothing or the wrong thing."
+  },
+  {
+   "n": 31,
+   "slug": "lighting-desks",
+   "part": "Lights",
+   "buttons": [
+    "Lights"
+   ],
+   "desc": "Lighting desks by maker: locked, frozen, no output, lost show, wrong page, and the message on the screen."
+  },
+  {
+   "n": 32,
+   "slug": "haze-and-fog",
+   "part": "Lights",
+   "buttons": [
+    "Lights"
+   ],
+   "desc": "Hazer or fogger not working, and what haze does to smoke detectors. Who to talk to before switching it on."
+  },
+  {
+   "n": 33,
+   "slug": "lasers",
+   "part": "Lights",
+   "buttons": [
+    "Lights"
+   ],
+   "desc": "Show laser will not fire, or needs stopping. What the interlock, key and e-stop do, and who may touch them."
+  },
+  {
+   "n": 34,
+   "slug": "special-effects",
+   "part": "Lights",
+   "buttons": [
+    "Lights",
+    "Before doors"
+   ],
+   "desc": "CO2, confetti, cold sparks, bubbles and low fog. What a fault means and who is allowed near it."
+  },
+  {
+   "n": 35,
+   "slug": "black-screen",
+   "part": "Video",
+   "buttons": [
+    "Screen"
+   ],
+   "desc": "Screen or projector black: source, cable, adapter, EDID, HDCP, docks, output not enabled."
+  },
+  {
+   "n": 36,
+   "slug": "picture-wrong",
+   "part": "Video",
+   "buttons": [
+    "Screen"
+   ],
+   "desc": "LED wall tiles out, scrambled picture, wrong resolution, tearing, projector lamp, focus and keystone."
+  },
+  {
+   "n": 37,
+   "slug": "projectors-led-by-maker",
+   "part": "Video",
+   "buttons": [
+    "Screen"
+   ],
+   "desc": "What the lights and codes on a projector, LED processor or TV mean, by maker."
+  },
+  {
+   "n": 38,
+   "slug": "video-in",
+   "part": "Video",
+   "buttons": [
+    "Screen"
+   ],
+   "desc": "Capture card, camera, NDI, Syphon or Spout source not arriving."
+  },
+  {
+   "n": 39,
+   "slug": "video-software",
+   "part": "Video",
+   "buttons": [
+    "Screen"
+   ],
+   "desc": "MadMapper, VDMX, TouchDesigner, vMix, PowerPoint, switchers and LED processors."
+  },
+  {
+   "n": 40,
+   "slug": "network-and-wifi",
+   "part": "Under everything",
+   "buttons": [
+    "Lights",
+    "Screen",
+    "Everything died"
+   ],
+   "desc": "Show network faults and why Wi-Fi dies when the room fills: IP ranges, IGMP, green Ethernet, channels."
+  },
+  {
+   "n": 41,
+   "slug": "power",
+   "part": "Under everything",
+   "buttons": [
+    "Everything died"
+   ],
+   "desc": "Breaker tripped, UPS beeping, generator trouble. What a tech can check and what an electrician does."
+  },
+  {
+   "n": 42,
+   "slug": "sync-and-timecode",
+   "part": "Under everything",
+   "buttons": [
+    "Lights",
+    "Screen",
+    "Decks"
+   ],
+   "desc": "MIDI clock, Ableton Link, SMPTE timecode, audio-reactive input and lost MIDI mappings."
+  },
+  {
+   "n": 43,
+   "slug": "set-up-and-test",
+   "part": "Under everything",
+   "buttons": [
+    "Before doors"
+   ],
+   "desc": "How a booth, a mobile rig and a screen are meant to be connected, and how to test a cable, a socket or a speaker."
+  },
+  {
+   "n": 44,
+   "slug": "crashed",
+   "part": "Under everything",
+   "buttons": [
+    "Everything died",
+    "Decks"
+   ],
+   "desc": "DJ, lighting or video software crashed, froze or will not open. What to do mid-show and what to save for later."
+  },
+  {
+   "n": 45,
+   "slug": "stream",
+   "part": "Under everything",
+   "buttons": [
+    "Screen"
+   ],
+   "desc": "Live stream dropping frames, out of sync, silent or muted."
+  },
+  {
+   "n": 46,
+   "slug": "handover",
+   "part": "People",
+   "buttons": [
+    "Before doors",
+    "No sound"
+   ],
+   "desc": "DJ to DJ changeover without silence, and what to check when you step up."
+  },
+  {
+   "n": 47,
+   "slug": "before-doors",
+   "part": "People",
+   "buttons": [
+    "Before doors"
+   ],
+   "desc": "The walk-round before doors, the update freeze and the spare kit."
+  },
+  {
+   "n": 48,
+   "slug": "odd-nights",
+   "part": "People",
+   "buttons": [
+    "Everything died",
+    "Before doors"
+   ],
+   "desc": "Drink in the mixer, no DJ, one song on a phone, rain, heat, a left stick. Nights when the gear is not the problem."
+  },
+  {
+   "n": 49,
+   "slug": "talks-and-calls",
+   "part": "People",
+   "buttons": [
+    "Mic",
+    "Screen",
+    "Before doors"
+   ],
+   "desc": "Talks, slides, clickers, panels, questions from the floor, Zoom and Teams on the big screen."
+  },
+  {
+   "n": 50,
+   "slug": "hosted-nights",
+   "part": "People",
+   "buttons": [
+    "Mic",
+    "Before doors"
+   ],
+   "desc": "Karaoke, quiz, comedy, drag, open mic, kids and fashion shows. What each one breaks."
+  },
+  {
+   "n": 51,
+   "slug": "odd-venues",
+   "part": "People",
+   "buttons": [
+    "Everything died",
+    "Before doors"
+   ],
+   "desc": "Festivals, beaches, boats, churches, theaters, house parties, marquees. What each place does to the gear."
+  },
+  {
+   "n": 52,
+   "slug": "after-the-night",
+   "part": "People",
+   "buttons": [
+    "Before doors"
+   ],
+   "desc": "Packing down, lost files, damaged gear, unpaid fees, sore ears, tired drivers."
+  },
+  {
+   "n": 53,
+   "slug": "by-country",
+   "part": "People",
+   "buttons": [
+    "Before doors",
+    "Everything died"
+   ],
+   "desc": "Emergency numbers, mains plugs, noise limits and mic frequencies, country by country."
+  }
  ],
  "back": {
   "usual-suspects": "25 common faults in a club, with the first thing to try for each.",
   "by-product": "Every fault in the guide, by the name on the box. Decks, mixers, software, desks and speakers.",
+  "by-message": "Every error code, screen message and front-panel light in the guide, in one list you can filter.",
   "other-sources": "The best maker page and the best forum for each area, for when this guide is not enough.",
   "glossary": "The words used in the guide, in one line each."
-}
+ }
 }

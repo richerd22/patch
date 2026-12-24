@@ -48,7 +48,7 @@ for r in rows:
     path, _, frag = r["url"].replace("https://patch.cold.fyi", "").partition("#")
     if f'id="{frag}"' not in get(path): bad.append(f"row link {r['url']}")
     if not r["sources"]: bad.append(f"unsourced {r['id']}")
-find = json.loads(re.search(r'id="rows-data">(.*?)</script>', get("/"), re.S).group(1))
+find = json.loads(get("/find.json"))
 btns = set(re.findall(r'data-b="([^"]+)"', get("/")))
 for r in rows:
     if "ask" in r: continue

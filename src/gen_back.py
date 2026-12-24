@@ -78,4 +78,23 @@ for name, rx in sorted(PR, key=lambda x: x[0].lower()):
 anchor = lambda x: re.sub(r"[^a-z0-9]+", "-", x.replace("&", "amp").lower()).strip("-")[:70]
 out[4:4] = [" · ".join(f"[{x}](#{anchor(x)})" for x in names), ""]
 open(f"{B}/content/parts/91-by-product.md", "w").write("\n".join(out))
+# ---- every message or code a box can show, by the text on it
+MSG = r"message|light|code|says|error"; TT = {t["id"]: t["title"] for t in json.load(open(f"{R}/tables.json")) if t["columns"][0] != "Symptom" and re.search(MSG, t["title"], re.I) and not re.search(r"battery|batteries|house light|how long", t["title"], re.I) and t["kind"] != "tree"}
+CODE = re.compile(r'"[^"]{2,}"|\b[A-Z]{1,2}-?\d{1,4}\b|\b(?:ERR|ERROR|PROT|CLIP|FAULT)\b')
+groups = {}
+for r in rows.values():
+    if r["chapter"] in ("usual-suspects", "by-product", "glossary", "by-country", "gear-by-model") or "ask" in r: continue
+    v = [str(x) for k, x in r.items() if k not in ("table", "chapter", "id", "url", "sources", "why", "other_causes", "more_to_try", "when_to_stop", "see")]
+    more = ""
+    if r["table"] in TT: name = " - ".join(v[:2]); more = v[2] if len(v) > 2 else ""
+    elif "symptom" in r and re.search(r'"[^"]{2,}"', r["symptom"]): name = r["symptom"]
+    else: continue
+    groups.setdefault(r["chapter"], []).append((name.replace("[", "(").replace("]", ")"), r["id"], (more or r.get("first_try", "")).replace("[", "(").replace("]", ")")))
+out = ["## Codes and messages", "", "What the screen says or the light does. Type the words into the box to cut the list down.", ""]
+CT = {c["slug"]: c for c in json.load(open(f"{B}/content/chapters.json"))["chapters"]}
+for c in sorted(groups, key=lambda c: CT.get(c, {}).get("n", 99)):
+    t = open(next(f"{B}/content/parts/{f}" for f in os.listdir(f"{B}/content/parts") if f[3:-3] == c)).readline()[3:].strip()
+    out += [f"### {t}", ""] + [f"- [{n}]({link(i)})" + (f" {m}" if len(m) > 1 else "") for n, i, m in sorted(groups[c], key=lambda x: x[0].strip('"').lower())] + [""]
+open(f"{B}/content/parts/94-by-message.md", "w").write("\n".join(out))
+print(sum(map(len, groups.values())), "codes and messages")
 print(len(top + rest), "suspects,", n, "products")

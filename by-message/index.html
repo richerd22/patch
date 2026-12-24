@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Codes and messages | The Patch</title><meta name="description" content="Every error code, screen message and front-panel light in the guide, in one list you can filter."><link rel="canonical" href="https://patch.cold.fyi/by-message/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101010"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Codes and messages | The Patch"><meta property="og:description" content="Every error code, screen message and front-panel light in the guide, in one list you can filter."><meta property="og:url" content="https://patch.cold.fyi/by-message/">
+<meta property="og:image" content="https://patch.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('patch-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Codes and messages","description":"Every error code, screen message and front-panel light in the guide, in one list you can filter.","url":"https://patch.cold.fyi/by-message/","inLanguage":"en","datePublished":"2026-12-24","dateModified":"2026-12-24","image":"https://patch.cold.fyi/og.png","author":{"@type":"Organization","name":"Third Polar Arch","url":"https://thirdpolararch.com"},"publisher":{"@type":"Organization","name":"Third Polar Arch","url":"https://thirdpolararch.com"},"isPartOf":{"@type":"CreativeWork","name":"The Patch","url":"https://patch.cold.fyi/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Patch","item":"https://patch.cold.fyi/"},{"@type":"ListItem","position":2,"name":"Codes and messages","item":"https://patch.cold.fyi/by-message/"}]}</script><style>@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Patch: read in the dark, one thumb. Amber on black. */
+:root{
+  color-scheme:dark;
+  --bg:#101010; --paper:#181818; --paper2:#232323; --ink:#f2f2ee; --muted:#a3a39b; --line:rgba(242,242,238,.13); --beam:#ffb000; --beam-ink:#101010; --red:#ffb000; --blue:#58a6ff; --link:#ffc64d; --hl:#3a2a00; --case:#0a0a0a; --case2:#141414; --etch:#b0b0a8; --glow:rgba(255,176,0,.2);
+  --f-display:"Anton","Oswald",Impact,"Arial Narrow",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#efede6; --paper:#f8f7f2; --paper2:#e0ddd2; --ink:#121212; --muted:#5e5c55; --line:rgba(18,18,18,.16); --beam:#8a5200; --beam-ink:#ffffff; --red:#c0391b; --blue:#1d4fd8; --link:#7a4700; --hl:#ffe3a3; --glow:rgba(214,51,26,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* front page: the finder comes first */
+.hero{max-width:54rem;margin:0 auto;padding:1.2rem max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px))}
+.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(2.4rem,9vw,4.4rem)/1 var(--f-display);text-transform:uppercase;margin:0 0 .5rem}
+.title span{color:var(--beam)}
+.dek{font:400 1.12rem/1.4 var(--f-body);margin:0 0 .9rem;color:var(--muted)}
+.finder input{width:100%;font:400 1.15rem/1.2 var(--f-body);padding:.95rem 1rem;border:2px solid var(--beam);border-radius:8px;background:var(--paper);color:var(--ink)}
+.btns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem;margin:.6rem 0}
+.btns button{font:600 1rem/1.15 var(--f-body);min-height:3.4rem;padding:.5rem;border-radius:8px;border:1px solid var(--line);background:var(--paper2);color:var(--ink);cursor:pointer}
+.btns button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+@media (max-width:620px){.btns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hit{display:block;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--beam);border-radius:6px;padding:.75rem .95rem;margin:.5rem 0;color:var(--ink);text-decoration:none}
+.hit b{display:block;font:600 1.1rem/1.3 var(--f-body)}
+.hit span{display:block;font-size:1rem;line-height:1.45;margin-top:.2rem}
+.hit i{font:600 .7rem/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:.35rem}
+.hit .in{font:400 .76rem/1.4 var(--f-mono);color:var(--muted)}
+.more{font:600 .9rem/1 var(--f-body);padding:.8rem 1rem;border:1px solid var(--line);border-radius:6px;background:var(--paper2);color:var(--ink);cursor:pointer}
+.start a{font-weight:600}
+.stats{font:400 .8rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.1em/.82 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.35rem/1.1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1rem/1.25 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th,article td{overflow-wrap:normal}.dc th,.dc td{overflow-wrap:break-word}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ffb000;--paper:#161412;--beam:#ffb000;--beam-ink:#101010}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.15rem/1.25 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.mast .mr{display:flex;gap:.6rem;align-items:center}.mast .find{border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;font-size:.68rem}
+.mod{background:var(--paper);color:var(--ink);border-color:var(--line);--ink:inherit;padding:1rem clamp(.8rem,2vw,1.2rem)}
+:root .mod{--ink:#f2f2ee;--muted:#a3a39b;--line:rgba(242,242,238,.15);--link:#ffc64d;--paper:#181818;--beam:#ffb000;background:#181818;color:#f2f2ee}
+:root[data-theme="light"] .mod{--ink:#121212;--muted:#5e5c55;--line:rgba(18,18,18,.18);--link:#7a4700;--beam:#8a5200;background:#f8f7f2;color:#121212}
+.mod-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.mod-head h2{font:400 1.25rem/1.2 var(--f-display);text-transform:uppercase;margin:.2rem 0 .5rem}.mod-head p.meta{font:400 .74rem/1.4 var(--f-mono);color:var(--muted);margin:0}
+.mod-head p.meta a{color:inherit}
+article table.dc{display:table;margin:0;font-size:1rem;line-height:1.45;min-width:0;table-layout:auto}
+.dc th{color:var(--muted)}.dc td.nm{color:var(--ink);min-width:9rem}
+.dc tr{scroll-margin-top:1rem}.dc tr:target{background:var(--hl);outline:2px solid var(--beam)}
+.dc td.sc{white-space:normal;min-width:3.2rem}
+.rl{display:block;width:max-content;font:400 .72rem/1 var(--f-mono);color:var(--muted);padding:.45rem .5rem .3rem 0}
+.soft{display:block;font:400 .7rem/1.3 var(--f-mono);color:var(--muted);margin-top:.3rem}
+.sk{font:400 .74rem/1.4 var(--f-mono);color:var(--muted)}
+.jump{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .6rem}.jump a{font:600 .85rem/1.2 var(--f-body);text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:.55rem .7rem;background:var(--paper)}
+article p,article ul,article ol{max-width:var(--measure)}
+article h3{margin-top:2rem}
+.go{font-weight:600}
+.step{border:2px solid var(--beam);border-radius:8px;padding:1rem;margin:.4rem 0 1.2rem}
+.step p{font:600 1.25rem/1.35 var(--f-body);margin:0 0 .8rem}.step .yn{display:flex;gap:.6rem;flex-wrap:wrap}
+.step button{font:600 1.1rem/1.2 var(--f-body);min-height:3.2rem;flex:1 1 7rem;border-radius:8px;border:1px solid var(--line);background:var(--beam);color:#101010;cursor:pointer;padding:.5rem 1rem}
+.step button.back{background:transparent;color:var(--ink);flex:0 0 auto}
+:root[data-theme="light"] .step button:not(.back){color:#fff}
+@media (max-width:820px){
+  .dc,.dc tbody,.dc tr,.dc td{display:block;width:100%}.dc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  article table.dc{display:block}
+  .dc tr{padding:.8rem 0;border-bottom:2px solid var(--line)}.dc td{border:0;padding:.25rem .2rem}
+  .dc td.nil{display:none}
+  .dc td::before{content:attr(data-h);display:block;font:600 .68rem/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .dc td.nm::before{display:none}.dc td.nm .sym{font-size:1.18rem}.dc td:empty{display:none}
+  .rl{margin:0}
+}
+.mast,.mast *{white-space:nowrap}.mast .sep{margin:0 .3rem}@media (max-width:420px){.mast{letter-spacing:.03em;gap:.4rem}.theme-btn,.mast .find{letter-spacing:.02em;padding:.5rem}}
+
+.dc tr.hasdeep td{border-bottom:0}.dc tr.deep td{padding:0 .6rem .7rem}
+.deep summary{font:600 .92rem/1.3 var(--f-body);color:var(--link);cursor:pointer;padding:.7rem 0;min-height:2.6rem}
+.deep .dd{border-left:3px solid var(--beam);padding:.1rem 0 .4rem .9rem;max-width:var(--measure)}
+.deep h4{font:600 .74rem/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:.9rem 0 .3rem}
+.deep p{margin:.2rem 0 .5rem}.deep ul{margin:.2rem 0 .5rem;padding-left:1.1rem}.deep li{margin:.35rem 0}.deep i{color:var(--muted)}
+@media (max-width:820px){.dc tr.hasdeep{border-bottom:0;padding-bottom:0}.dc tr.deep{padding:0 0 .6rem}.dc tr.deep td{padding:.1rem .2rem}.dc tr.deep td::before{display:none}}
+.deep .ht{display:block}
+
+/* send, ticks, recent, offline */
+.nm .rl{display:inline-block;margin-right:.7rem}
+.tx{font:400 .72rem/1 var(--f-mono);color:var(--muted);background:none;border:0;padding:.45rem .5rem .3rem 0;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+.tick{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer}.tick input{flex:none;width:1.5rem;height:1.5rem;margin:.1rem 0 0;accent-color:var(--beam)}
+tr.done .sym{text-decoration:line-through;color:var(--muted)}
+.ticks{font:400 .8rem/1.4 var(--f-mono);color:var(--muted);margin:.2rem 0 .8rem}
+.ticks button{font:600 .8rem/1 var(--f-mono);margin-left:.6rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--paper2);color:var(--ink);cursor:pointer}
+.hit.sm{padding:.55rem .8rem;border-left-color:var(--line)}.hit.sm b{font-size:1rem;font-weight:400}
+#recent .k{margin:1.1rem 0 .4rem}
+.off{font:400 .8rem/1.5 var(--f-mono);color:var(--muted)}
+@media print{:root,:root[data-theme="light"],:root .mod{color-scheme:light;--ink:#000;--muted:#444;--bg:#fff;--paper:#fff;--line:#bbb;--link:#000;--beam:#000}
+  body,.mod{background:#fff!important;color:#000!important}.jump,.pn,.fix,.rl,.tx,.ticks button,tr.deep,.skip,.refs,td.sc,.mod-head .meta{display:none!important}.mod{break-inside:auto;border:0}tr{break-inside:avoid}}
+.flt{margin:0 0 1.2rem}.flt input{width:100%;font:400 1rem/1.4 var(--f-body,inherit);padding:.7rem .9rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.flt .cnt{margin:.4rem 0 0}.filtering .mod~p,.filtering>p,.filtering .step{display:none}[hidden]{display:none!important}
+.miss{margin:1rem 0 0;font-size:.95rem}
+@media print{.flt{display:none}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Patch</a></span><span class="mr"><a href="/#q" class="find">Find</a><button class="theme-btn" id="theme-btn" type="button">House lights</button></span></header>
+<div class="layout"><nav class="tracks" aria-label="Chapters"><p class="sl">Chapters</p><ol><li class="part"><span>Start</span></li><li><a href="/master-knob/"><span class="tn">01</span><span class="tt">Start at the master knob</span></a></li><li class="part"><span>Sound</span></li><li><a href="/no-sound/"><span class="tn">02</span><span class="tt">No sound</span></a></li><li><a href="/headphones/"><span class="tn">03</span><span class="tt">Nothing in the headphones</span></a></li><li><a href="/sounds-wrong/"><span class="tn">04</span><span class="tt">It sounds wrong</span></a></li><li><a href="/cutting-out/"><span class="tn">05</span><span class="tt">It keeps cutting in and out</span></a></li><li><a href="/hum-and-buzz/"><span class="tn">06</span><span class="tt">Hum, buzz and hiss</span></a></li><li><a href="/mics/"><span class="tn">07</span><span class="tt">Microphones, wired and wireless</span></a></li><li><a href="/pa-and-amps/"><span class="tn">09</span><span class="tt">The PA, the amps and the booth</span></a></li><li><a href="/mixing-desks/"><span class="tn">12</span><span class="tt">Mixing desks</span></a></li><li><a href="/live-acts/"><span class="tn">13</span><span class="tt">Live acts</span></a></li><li><a href="/everything-stopped/"><span class="tn">14</span><span class="tt">Everything stopped at once</span></a></li><li class="part"><span>Decks and laptops</span></li><li><a href="/usb-not-reading/"><span class="tn">15</span><span class="tt">The deck will not read the USB</span></a></li><li><a href="/decks-not-linked/"><span class="tn">16</span><span class="tt">The decks are not linked</span></a></li><li><a href="/deck-acting-up/"><span class="tn">17</span><span class="tt">The deck is acting up</span></a></li><li><a href="/mixer-button/"><span class="tn">18</span><span class="tt">A mixer button does nothing</span></a></li><li><a href="/controllers/"><span class="tn">20</span><span class="tt">The controller is acting up</span></a></li><li><a href="/laptop-wont-connect/"><span class="tn">23</span><span class="tt">The laptop will not connect</span></a></li><li><a href="/new-or-updated-laptop/"><span class="tn">24</span><span class="tt">New laptop, or it updated last night</span></a></li><li><a href="/dj-software/"><span class="tn">25</span><span class="tt">The DJ app is doing something odd</span></a></li><li><a href="/turntables-dvs/"><span class="tn">26</span><span class="tt">Turntables and timecode</span></a></li><li class="part"><span>Lights</span></li><li><a href="/lights-not-responding/"><span class="tn">27</span><span class="tt">The lights are not responding</span></a></li><li><a href="/lights-flickering/"><span class="tn">28</span><span class="tt">Lights flickering or doing their own thing</span></a></li><li><a href="/moving-lights/"><span class="tn">29</span><span class="tt">Moving lights, pars and dimmers</span></a></li><li><a href="/lighting-software/"><span class="tn">30</span><span class="tt">Lighting software</span></a></li><li><a href="/haze-and-fog/"><span class="tn">32</span><span class="tt">Haze, fog and the smoke detector</span></a></li><li><a href="/lasers/"><span class="tn">33</span><span class="tt">Lasers</span></a></li><li><a href="/special-effects/"><span class="tn">34</span><span class="tt">Special effects</span></a></li><li class="part"><span>Video</span></li><li><a href="/black-screen/"><span class="tn">35</span><span class="tt">Screen is black</span></a></li><li><a href="/picture-wrong/"><span class="tn">36</span><span class="tt">The picture is wrong</span></a></li><li><a href="/video-in/"><span class="tn">38</span><span class="tt">The camera or other video is not arriving</span></a></li><li><a href="/video-software/"><span class="tn">39</span><span class="tt">Video software and boxes</span></a></li><li class="part"><span>Under everything</span></li><li><a href="/network-and-wifi/"><span class="tn">40</span><span class="tt">The network, and Wi-Fi in a full room</span></a></li><li><a href="/power/"><span class="tn">41</span><span class="tt">Power</span></a></li><li><a href="/sync-and-timecode/"><span class="tn">42</span><span class="tt">Sync and timecode</span></a></li><li><a href="/crashed/"><span class="tn">44</span><span class="tt">Crashed, froze, or will not open</span></a></li><li><a href="/stream/"><span class="tn">45</span><span class="tt">The stream</span></a></li><li class="part"><span>People</span></li><li><a href="/handover/"><span class="tn">46</span><span class="tt">The handover</span></a></li><li><a href="/before-doors/"><span class="tn">47</span><span class="tt">Before doors</span></a></li><li><a href="/odd-nights/"><span class="tn">48</span><span class="tt">Odd nights</span></a></li><li class="part"><span>Back matter</span></li><li><a href="/usual-suspects/"><span class="tn">-</span><span class="tt">The usual suspects</span></a></li><li><a href="/by-product/"><span class="tn">-</span><span class="tt">By product</span></a></li><li><a href="/other-sources/"><span class="tn">-</span><span class="tt">Not us, but a great source</span></a></li><li><a href="/glossary/"><span class="tn">-</span><span class="tt">Glossary</span></a></li><li><a href="/by-message/" aria-current=page class=on><span class="tn">-</span><span class="tt">Codes and messages</span></a></li><li><a href="/tables/"><span class="tn">-</span><span class="tt">Every table</span></a></li><li><a href="/gaps/"><span class="tn">-</span><span class="tt">Open questions and known gaps</span></a></li><li><a href="/sources/"><span class="tn">-</span><span class="tt">Every source</span></a></li><li><a href="/corrections/"><span class="tn">-</span><span class="tt">Corrections</span></a></li></ol></nav><main class="col wide" id="main">
+<p class="readmeta">Back matter · as of December 2026</p>
+<h1>Codes and messages</h1>
+<article><p>What the screen says or the light does. Type the words into the box to cut the list down.</p>
+<h3 id="no-sound">No sound<a class="anchor" href="#no-sound" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/no-sound/#ns-vdj-asio">VirtualDJ says "Error in ASIO Sound Driver"</a> Connect the sound card before starting VirtualDJ, then check CONFIG &gt; Sound Setup</li>
+</ul>
+<h3 id="the-pa-the-amps-and-the-booth">The PA, the amps and the booth<a class="anchor" href="#the-pa-the-amps-and-the-booth" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/pa-and-amps/#gf-pl-ber">Behringer B115D or B112D - CLIP</a> On</li>
+<li><a href="/pa-and-amps/#gf-pl-bose-sig">Bose L1 Pro - Signal/clip</a> Green, red</li>
+<li><a href="/pa-and-amps/#gf-pl-bose">Bose L1 Pro - Standby</a> White, flashing red, steady red</li>
+<li><a href="/pa-and-amps/#gf-pl-xls-blue">Crown XLS DriveCore 2 amp - Blue LEDs</a> On, or blinking</li>
+<li><a href="/pa-and-amps/#gf-pl-xls-clip">Crown XLS DriveCore 2 amp - Clip</a> Red</li>
+<li><a href="/pa-and-amps/#gf-pl-xls-therm">Crown XLS DriveCore 2 amp - Thermal</a> Red</li>
+<li><a href="/pa-and-amps/#pl-dateq">Dateq SPL-D3 display - Level</a> Green, orange, red</li>
+<li><a href="/pa-and-amps/#gf-pl-db-heat">dBTechnologies DVA MS12 - MUTE/PROT</a> Yellow, flashing</li>
+<li><a href="/pa-and-amps/#gf-pl-db-dead">dBTechnologies DVA MS12 - MUTE/PROT and LIMITER</a> Yellow steady, with LIMITER flashing</li>
+<li><a href="/pa-and-amps/#gf-pl-db-ok">dBTechnologies DVA MS12 - READY</a> Steady</li>
+<li><a href="/pa-and-amps/#gf-pl-ev-clip">Electro-Voice EKX - Screen</a> CLIP</li>
+<li><a href="/pa-and-amps/#gf-pl-ev-lim">Electro-Voice EKX - Screen</a> LIMIT, small or large</li>
+<li><a href="/pa-and-amps/#gf-pl-ev-front">Electro-Voice ZLX - Front LED</a> Off, on or limit</li>
+<li><a href="/pa-and-amps/#pl-sentry-over">Formula Sound Sentry noise limiter - OVER LIMIT</a> Third red section lit</li>
+<li><a href="/pa-and-amps/#pl-sentry-reset">Formula Sound Sentry noise limiter - RESET</a> On</li>
+<li><a href="/pa-and-amps/#pl-sentry-warn">Formula Sound Sentry noise limiter - WARNING</a> Two red sections lit</li>
+<li><a href="/pa-and-amps/#pl-eon-limit">JBL EON700 - Limit</a> On</li>
+<li><a href="/pa-and-amps/#pl-eon-green">JBL EON700 - Under channel knob</a> Green</li>
+<li><a href="/pa-and-amps/#pl-eon-yellow">JBL EON700 - Under channel knob</a> Yellow</li>
+<li><a href="/pa-and-amps/#pl-eon-red">JBL EON700 - Under channel knob</a> Bright red, steady</li>
+<li><a href="/pa-and-amps/#pl-eon-mute">JBL EON700 - Under channel knob</a> Slow red flash</li>
+<li><a href="/pa-and-amps/#gf-pl-lgfp-ac">Lab.gruppen fP 6400 amp - AC</a> Green</li>
+<li><a href="/pa-and-amps/#gf-pl-lab-clip">Lab.gruppen LAB 2002 amp - Clip/limit</a> Flickers, or stays on longer</li>
+<li><a href="/pa-and-amps/#gf-pl-lab-temp">Lab.gruppen LAB 2002 amp - Temperature</a> On</li>
+<li><a href="/pa-and-amps/#gf-pl-k-red">Powersoft K amp - Top LED</a> Red, steady</li>
+<li><a href="/pa-and-amps/#gf-pl-k-yel">Powersoft K amp - Yellow LED</a> Blinking, or steady</li>
+<li><a href="/pa-and-amps/#gf-pl-m-clip">Powersoft M amp - CLIP</a> Red</li>
+<li><a href="/pa-and-amps/#gf-pl-m-temp">Powersoft M amp - TEMP</a> On</li>
+<li><a href="/pa-and-amps/#pl-k2-hiz">QSC K.2 speaker - HI-Z, input B</a> Yellow</li>
+<li><a href="/pa-and-amps/#pl-k2-sig">QSC K.2 speaker - Input A, B or C SIG</a> Green</li>
+<li><a href="/pa-and-amps/#pl-k2-lim">QSC K.2 speaker - Limiter</a> Red</li>
+<li><a href="/pa-and-amps/#pl-k2-mic">QSC K.2 speaker - MIC, input A</a> Yellow</li>
+<li><a href="/pa-and-amps/#pl-k2-power">QSC K.2 speaker - Power</a> Blue</li>
+<li><a href="/pa-and-amps/#pl-kw-front">QSC KW speaker - Front</a> Off, bright or follows the limiter</li>
+<li><a href="/pa-and-amps/#pl-kw-limit">QSC KW speaker - LIMIT</a> Red</li>
+<li><a href="/pa-and-amps/#pl-kw-mic">QSC KW speaker - MIC</a> Yellow</li>
+<li><a href="/pa-and-amps/#pl-kw-power">QSC KW speaker - POWER, rear</a> Blue</li>
+<li><a href="/pa-and-amps/#pl-kw-sig">QSC KW speaker - SIGNAL</a> Green</li>
+<li><a href="/pa-and-amps/#pl-kw-stby">QSC KW speaker - STBY</a> Green</li>
+<li><a href="/pa-and-amps/#pl-pl-clip-on">QSC PL amp - CLIP</a> Red, steady</li>
+<li><a href="/pa-and-amps/#pl-pl-clip-fl">QSC PL amp - CLIP</a> Red, flashing with signal</li>
+<li><a href="/pa-and-amps/#pl-pl-half">QSC PL amp - POWER</a> Half bright</li>
+<li><a href="/pa-and-amps/#gf-pl-rcf-lim">RCF ART 7 speaker - LIMITER</a> Orange, blinking</li>
+<li><a href="/pa-and-amps/#gf-pl-rcf-stat">RCF ART 7 speaker - STATUS</a> Flashing</li>
+<li><a href="/pa-and-amps/#pl-blx-audio">Shure BLX receiver - Audio</a> Red, often</li>
+<li><a href="/pa-and-amps/#pl-blx-ready">Shure BLX receiver - Ready</a> On</li>
+<li><a href="/pa-and-amps/#pl-blx-ready-fl">Shure BLX receiver - Ready</a> Flickering</li>
+<li><a href="/pa-and-amps/#pl-blx-batt">Shure BLX transmitter - Status</a> Red</li>
+<li><a href="/pa-and-amps/#pl-qlx-rf">Shure QLX-D receiver - RF</a> Blue</li>
+<li><a href="/pa-and-amps/#pl-qlx-rfred">Shure QLX-D receiver - RF</a> Red</li>
+<li><a href="/pa-and-amps/#pl-slx-green">Shure SLX-D portable receiver - Power</a> Green</li>
+<li><a href="/pa-and-amps/#pl-slx-red">Shure SLX-D portable receiver - Power</a> Red</li>
+<li><a href="/pa-and-amps/#pl-slx-yel">Shure SLX-D portable receiver - Power</a> Yellow, flashing</li>
+<li><a href="/pa-and-amps/#pl-slxt-red">Shure SLX-D transmitter - Power</a> Red</li>
+<li><a href="/pa-and-amps/#pl-dxr-limit">Yamaha DXR mk3 - LIMIT</a> On often or always</li>
+<li><a href="/pa-and-amps/#pl-dxr-therm">Yamaha DXR mk3 - THERMAL on the screen</a> Shown</li>
+</ul>
+<h3 id="the-deck-will-not-read-the-usb">The deck will not read the USB<a class="anchor" href="#the-deck-will-not-read-the-usb" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a> On a laptop with rekordbox, right-click OneLibrary under the stick's name and choose Convert from Device Library</li>
+</ul>
+<h3 id="the-decks-are-not-linked">The decks are not linked<a class="anchor" href="#the-decks-are-not-linked" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/decks-not-linked/#ln-nonsecure">rekordbox shows a "Non-secure connection" screen</a> Check the model and player number shown are really in your booth. If they are, OK carries on</li>
+</ul>
+<h3 id="the-deck-is-acting-up">The deck is acting up<a class="anchor" href="#the-deck-is-acting-up" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/deck-acting-up/#ec-memory">Analysis Failed. There is not enough memory available. - rekordbox 6 and 7</a> The laptop is out of memory</li>
+<li><a href="/deck-acting-up/#ec-agent">Communication with rekordboxAgent failed. - rekordbox 6</a> An anti-virus or VPN program is blocking part of rekordbox</li>
+<li><a href="/deck-acting-up/#ec-copying">Copying music files - rekordbox 7</a> 50 or more files are missing from where they were</li>
+<li><a href="/deck-acting-up/#nd-fr-upwait">Denon DJ player sits on "Updating..."</a> Do not power it off</li>
+<li><a href="/deck-acting-up/#ec-7201-nxs">E-7201 CANNOT READ DISC - CDJ-2000NXS</a> The disc's contents list cannot be read</li>
+<li><a href="/deck-acting-up/#ec-7201-2000">E-7201 TOC READ ERROR - CDJ-2000</a> Same</li>
+<li><a href="/deck-acting-up/#ec-8301-nxs">E-8301 CANNOT READ DISC - CDJ-2000NXS</a> A disc that cannot be played</li>
+<li><a href="/deck-acting-up/#ec-83-2000">E-8301, E-8302 or E-8303 PLAYER ERROR - CDJ-2000</a> A disc that cannot be played</li>
+<li><a href="/deck-acting-up/#ec-8302-3000x">E-8302 CANNOT PLAY TRACK - CDJ-3000X</a> The audio file cannot be read. It may be damaged</li>
+<li><a href="/deck-acting-up/#ec-8302-az">E-8302 CANNOT PLAY TRACK - XDJ-AZ, XDJ-AN, XDJ-RX3, OPUS-QUAD, OMNIS-DUO</a> Same</li>
+<li><a href="/deck-acting-up/#ec-8302-nxs">E-8302 CANNOT PLAY TRACK(****) - CDJ-2000NXS</a> A file on disc, SD or USB cannot be read</li>
+<li><a href="/deck-acting-up/#ec-8302-1000">E-8302 CANNOT PLAY TRACK(****) - XDJ-1000MK2</a> Same. The brackets hold an extra code the manual does not explain</li>
+<li><a href="/deck-acting-up/#ec-8303-nxs">E-8303 CANNOT PLAY TRACK - CDJ-2000NXS</a> Same</li>
+<li><a href="/deck-acting-up/#ec-8304-2000">E-8304 DECODE ERROR - CDJ-2000</a> A file that cannot be played</li>
+<li><a href="/deck-acting-up/#ec-8304-nxs">E-8304 or E-8305 UNSUPPORTED FILE FORMAT - CDJ-2000NXS</a> Wrong format</li>
+<li><a href="/deck-acting-up/#ec-8304-new">E-8304 or E-8305 UNSUPPORTED FILE FORMAT - CDJ-3000X, XDJ-AZ, XDJ-AN, XDJ-RX3, OPUS-QUAD, OMNIS-DUO, XDJ-1000MK2</a> The deck does not play that kind of file</li>
+<li><a href="/deck-acting-up/#ec-8305-2000">E-8305 DATA FORMAT ERROR - CDJ-2000</a> Wrong format</li>
+<li><a href="/deck-acting-up/#ec-8306-2000">E-8306 NO FILE - CDJ-2000</a> The track is in the playlist and has been deleted from the stick or card</li>
+<li><a href="/deck-acting-up/#ec-9101">E-9101 MECHANICAL TIMEOUT - CDJ-2000NXS</a> The disc drive did not finish loading or ejecting in time</li>
+<li><a href="/deck-acting-up/#ec-nonsecure">Non-secure connection - rekordbox 7.2.20 and 6.8.8 on</a> A deck without the security fix is on the link network</li>
+<li><a href="/deck-acting-up/#ec-dlp">rekordbox Device Library Plus not found! - OMNIS-DUO</a> Same</li>
+<li><a href="/deck-acting-up/#ec-onelib">rekordbox OneLibrary (Device Library Plus) not found! - XDJ-AN</a> The stick has only the old library</li>
+<li><a href="/deck-acting-up/#ec-smartscreen">Windows protected your PC - rekordbox installer</a> Windows does not know the file yet</li>
+</ul>
+<h3 id="the-controller-is-acting-up">The controller is acting up<a class="anchor" href="#the-controller-is-acting-up" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/controllers/#ct2-linein">One PRIME 4 or 4+ deck is dark, dead, and says "Line In"</a> Move the switch left, to Engine</li>
+</ul>
+<h3 id="the-laptop-will-not-connect">The laptop will not connect<a class="anchor" href="#the-laptop-will-not-connect" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/laptop-wont-connect/#lc-vdj-asio">VirtualDJ says "Error in ASIO Sound Driver"</a> Open Config, Sound Setup and pick the right card</li>
+</ul>
+<h3 id="new-laptop-or-it-updated-last-night">New laptop, or it updated last night<a class="anchor" href="#new-laptop-or-it-updated-last-night" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/new-or-updated-laptop/#nu-avx">DJUCED on a cheap laptop: "The application was unable to start correctly (0xc0000142)"</a> Use another laptop</li>
+<li><a href="/new-or-updated-laptop/#nu-lib">rekordbox shows "File is Missing" on tracks from a drive</a> Change the drive letter back</li>
+<li><a href="/new-or-updated-laptop/#nu-unenc">"Unencrypted connection" on a CDJ after its update</a> Check the model and player number on the screen match the gear in the booth</li>
+</ul>
+<h3 id="the-dj-app-is-doing-something-odd">The DJ app is doing something odd<a class="anchor" href="#the-dj-app-is-doing-something-odd" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/dj-software/#sw2-dj-db">djay "Error reading djay Media Library database" or "Version mismatch"</a> Continue. It starts empty and keeps the old one</li>
+<li><a href="/dj-software/#sw2-dj-miss">djay Pro for Mac tracks are gray. "Could not load track" or "Track not available"</a> Plug the drive in</li>
+<li><a href="/dj-software/#sw2-en-music">Engine DJ "Your Music folder can't be accessed" on Windows</a> Use another laptop or a stick</li>
+<li><a href="/dj-software/#sw2-tidal-dl">Engine DJ player says "Track Download Failed. Please sign in to TIDAL"</a> OK, gear icon, LOG OUT, YES</li>
+<li><a href="/dj-software/#sw2-tr-root">Traktor "Could not initialize Traktor with root directory"</a> Plug in the drive before you press OK</li>
+</ul>
+<h3 id="the-lights-are-not-responding">The lights are not responding<a class="anchor" href="#the-lights-are-not-responding" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lights-not-responding/#ov-eos-save">Eos says "unable to save to persistent storage"</a> Save to a USB stick before anything else</li>
+<li><a href="/lights-not-responding/#ds-cs-net">MagicQ on a PC flashes "invalid net"</a> Setup, View Settings, Network. Double-click the IP address and pick the right card</li>
+</ul>
+<h3 id="moving-lights-pars-and-dimmers">Moving lights, pars and dimmers<a class="anchor" href="#moving-lights-pars-and-dimmers" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/moving-lights/#mv-e38">ADJ Hydro Beam X2 - Replace The Lamp Immediately</a> 5% or less left. It stops taking DMX</li>
+<li><a href="/moving-lights/#mv-e37">ADJ Hydro Beam X2 - Replace The Lamp Soon</a> 15% or 10% of lamp life is left</li>
+<li><a href="/moving-lights/#mv-e34">ADJ Vizi Beam CMY - CPU-B, CPU-C, CPU-D, CPU-E Error</a> Lost contact with pan/tilt, effects, color or fans</li>
+<li><a href="/moving-lights/#mv-e35">ADJ Vizi Beam CMY - Lamp Ignite Error</a> The lamp did not light</li>
+<li><a href="/moving-lights/#mv-e36">ADJ Vizi Beam CMY - Lamp Life Error</a> End of lamp life</li>
+<li><a href="/moving-lights/#mv-e33">ADJ Vizi Beam Hybrid 2R - 01Er, 03Er, 05Er, 06Er</a> Pan, tilt, color wheel, fixed gobos</li>
+<li><a href="/moving-lights/#mv-lk13">ADJ WiFly transceiver - Green, yellow, red</a> Green is receiving. Yellow is sending. Red is power</li>
+<li><a href="/moving-lights/#mv-e47">Ayrton Cobra - Err channel is, then a part name</a> That part has an error</li>
+<li><a href="/moving-lights/#mv-lk12">Chauvet D-Fi Hub 2 - Status red or green</a> Red is receive. Green is transmit. It blinks while signal passes</li>
+<li><a href="/moving-lights/#mv-e39">Chauvet Legend 300E Spot - Lamp Startup Fail</a> Lamp did not start</li>
+<li><a href="/moving-lights/#mv-e40">Chauvet Legend 300E Spot - Lamp too Hot Low Power</a> Over 105 C around the lamp. Running at low power for safety</li>
+<li><a href="/moving-lights/#mv-e41">Chauvet Legend 300E Spot - Lamp Too Hot Power Off</a> Over 110 C around the lamp. Lamp off for safety</li>
+<li><a href="/moving-lights/#mv-e42">Chauvet Legend 300E Spot - Pan Reset Error or Tilt Reset Error</a> Head did not get home</li>
+<li><a href="/moving-lights/#mv-e45">Chauvet Maverick Storm 2 BeamWash - CPU-A, CPU-B, CPU-C</a> Display board, pan/tilt driver or zoom driver damaged, or its software did not load</li>
+<li><a href="/moving-lights/#mv-e43">Chauvet Maverick Storm 2 BeamWash - LED_HOT</a> The LEDs are too hot</li>
+<li><a href="/moving-lights/#mv-e44">Chauvet Maverick Storm 2 BeamWash - X_cm, X_op, Y_cm, Y_op</a> A pan (X) or tilt (Y) position sensor board, or its driver</li>
+<li><a href="/moving-lights/#mv-e46">Chauvet Rogue Outcast 1 BeamWash - Thermistor Open or Short</a> A temperature sensor is bad or not connected</li>
+<li><a href="/moving-lights/#mv-lk9">Chauvet W-DMX Micro T-1 - DATA off</a> No data. Check the DMX cable at the transmitter</li>
+<li><a href="/moving-lights/#mv-lk8">Chauvet W-DMX Micro T-1 receiver - LINK blinking</a> Lost its link. Transmitter is off or out of range</li>
+<li><a href="/moving-lights/#mv-lk7">Chauvet W-DMX Micro T-1 receiver - LINK off</a> No active link</li>
+<li><a href="/moving-lights/#mv-e31">Elation Proteus Hybrid - Ballast Fault_ and a number</a> Lamp or input voltage, heat, or a sensor</li>
+<li><a href="/moving-lights/#mv-e32">Elation Proteus Hybrid - Humidity Warning or Excess Humidity</a> Humidity at 70%, or over 85%</li>
+<li><a href="/moving-lights/#mv-e30">Elation Proteus Hybrid - PAN Er or TILT Er</a> Not at home after a reset. Also shown if the head was blocked</li>
+<li><a href="/moving-lights/#mv-e49">ETC CEM3 dimmer rack - DMX Error Port A or B</a> The DMX is damaged or invalid</li>
+<li><a href="/moving-lights/#mv-e50">ETC CEM3 dimmer rack - Fan Fail</a> The rack fan is not drawing the current it should</li>
+<li><a href="/moving-lights/#mv-e48">Futurelight PLB-420 - Err channel, then a part name such as PAN</a> That part's sensor, magnet or motor has a fault</li>
+<li><a href="/moving-lights/#mv-lk3">LumenRadio CRMX Outdoor receiver - RF Link flashing fast</a> Linking, or linked and the signal is lost</li>
+<li><a href="/moving-lights/#mv-lk2">LumenRadio CRMX Outdoor receiver - RF Link off</a> Not linked</li>
+<li><a href="/moving-lights/#mv-lk1">LumenRadio CRMX Outdoor receiver - RF Link on</a> Linked, with signal</li>
+<li><a href="/moving-lights/#mv-lk4">LumenRadio CRMX Outdoor receiver - Signal bar amber</a> 20% signal quality</li>
+<li><a href="/moving-lights/#mv-lk5">LumenRadio CRMX Outdoor receiver - Signal bar red</a> Link problem</li>
+<li><a href="/moving-lights/#mv-lk6">LumenRadio CRMX Outdoor transmitter - RF Link flashing slowly</a> It is unlinking its receivers</li>
+<li><a href="/moving-lights/#mv-e17">Martin Atomic 3000 LED - BETC, PUTC, UITC</a> Too hot. Light shut down and fans at full</li>
+<li><a href="/moving-lights/#mv-e16">Martin Atomic 3000 LED - BETW, PUTW, UITW</a> Above its normal operating temperature</li>
+<li><a href="/moving-lights/#mv-e20">Martin ERA 800 - CPU1 to CPU8</a> One control board has an error. CPU1 is the display, CPU2 is pan and tilt</li>
+<li><a href="/moving-lights/#mv-e18">Martin ERA 800 - Red triangle</a> It has a message waiting</li>
+<li><a href="/moving-lights/#mv-e19">Martin ERA 800 - Temp</a> LED temperature error</li>
+<li><a href="/moving-lights/#mv-e14">Martin MAC 500 - AUTO</a> It cannot tell which protocol is in use, as no data arrives</li>
+<li><a href="/moving-lights/#mv-e12">Martin MAC 500 - Hot</a> Lamp on was sent within 8 minutes of lamp off</li>
+<li><a href="/moving-lights/#mv-e13">Martin MAC 500 - LERR</a> Lamp did not light within 10 minutes</li>
+<li><a href="/moving-lights/#mv-e15">Martin MAC One - LDTW</a> The LED driver is warm. A warning, and it still works</li>
+<li><a href="/moving-lights/#mv-e5">Martin MAC series - C1ER, G1ER, FG1E, R1ER</a> A color or gobo wheel's magnetic sensing failed and it timed out</li>
+<li><a href="/moving-lights/#mv-e10">Martin MAC series - CSER or CHECKSUM ERROR</a> The software is not working right and must be loaded again</li>
+<li><a href="/moving-lights/#mv-e6">Martin MAC series - DRER or DRIVER CURR ERR</a> A driver shut down because the current was too high</li>
+<li><a href="/moving-lights/#mv-e11">Martin MAC series - EFHA</a> Effect hatch open</li>
+<li><a href="/moving-lights/#mv-e3">Martin MAC series - FBEP or FBET</a> Pan or tilt has not matched its sensor for over 10 seconds</li>
+<li><a href="/moving-lights/#mv-e1">Martin MAC series - LER, LAER or LAMP ERROR</a> No light seen after lamp on, or it went out suddenly</li>
+<li><a href="/moving-lights/#mv-e7">Martin MAC series - MALE or MAINS LOW</a> The mains voltage is too low</li>
+<li><a href="/moving-lights/#mv-e9">Martin MAC series - NCPT, NCUI, NCPU and others starting NC</a> One board cannot reach another</li>
+<li><a href="/moving-lights/#mv-e4">Martin MAC series - PAER or TIER</a> The pan or tilt alignment circuit is not working and timed out</li>
+<li><a href="/moving-lights/#mv-e2">Martin MAC series - SLER or SAFETY LOOP</a> A lamp hatch is open, or the heat cutout has opened</li>
+<li><a href="/moving-lights/#mv-e8">Martin MAC series - VOLT or MAIN VOLT ERROR</a> Mains voltage is out of range</li>
+<li><a href="/moving-lights/#mv-e28">Robe Esprite - Internal Error 1 or 2</a> Boards are not talking to each other</li>
+<li><a href="/moving-lights/#mv-e26">Robe Esprite - Overheated</a> The LED engine is too hot and the light is closed</li>
+<li><a href="/moving-lights/#mv-e27">Robe Esprite - Pan/Tilt EMS Cal. Error</a> The motion stabilizer is not calibrated</li>
+<li><a href="/moving-lights/#mv-e29">Robe Esprite - White 1 Short Error, up to White 8</a> Some white LEDs are shorted or disconnected</li>
+<li><a href="/moving-lights/#mv-e21">Robe Pointe - Lamp Error</a> Three tries to light the lamp failed</li>
+<li><a href="/moving-lights/#mv-e25">Robe Pointe - Lamp Fan 1 or 2 Error, Front Fan 1 or 2 Error</a> A fan is faulty and the lamp is off</li>
+<li><a href="/moving-lights/#mv-e22">Robe Pointe - Overheated</a> The head got too hot and the lamp was switched off</li>
+<li><a href="/moving-lights/#mv-e24">Robe Pointe - Pan Error 1 or 2, Tilt Error 1 or 2</a> Head is not at home after a reset</li>
+<li><a href="/moving-lights/#mv-e23">Robe Pointe - Temper.Sensor Error</a> It lost its head temperature sensor, so the lamp is off</li>
+<li><a href="/moving-lights/#mv-lk11">Thomann WDMX TRX - DATA green or red</a> Green is DMX. Red is RDM</li>
+<li><a href="/moving-lights/#mv-lk10">W-DMX UglyBox MKII as receiver - Almost always on, a short blink off</a> Linked, but no DMX present</li>
+</ul>
+<h3 id="screen-is-black">Screen is black<a class="anchor" href="#screen-is-black" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/black-screen/#bs-input">Screen says "No Signal"</a> Press Source and wait a few seconds</li>
+<li><a href="/black-screen/#bs-notsup">Screen says "Not Supported"</a> Set the laptop to 1080p, 60 Hz</li>
+</ul>
+<h3 id="crashed-froze-or-will-not-open">Crashed, froze, or will not open<a class="anchor" href="#crashed-froze-or-will-not-open" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/crashed/#cr-dj-db">DJUCED is stuck on "Initialising Audio Database"</a> Let it into the Documents folder</li>
+<li><a href="/crashed/#cr-dj-audioeng">DJUCED is stuck on "Initialising Audio Engine"</a> If it has opened before, delete config.xml in Documents, DJUCED. That resets its settings</li>
+<li><a href="/crashed/#nd-lt-hold">Mac says "Charging On Hold"</a> Battery menu, Charge to Full Now</li>
+<li><a href="/crashed/#nd-lt-slowmac">Mac says "Slow Charger"</a> Use a bigger one with a cable to match</li>
+<li><a href="/crashed/#nd-lt-bsod">Windows blue or black screen: "Your device ran into a problem and needs to restart"</a> Let it restart. That is usually the end of it</li>
+<li><a href="/crashed/#nd-lt-slowwin">Windows says "Slow charger" or "PC isn't charging"</a> Use the charger that came with it, straight into the charging port</li>
+<li><a href="/crashed/#nd-lt-usbbad">Windows says "USB device not recognized"</a> Open Device Manager and find it. It has a yellow mark</li>
+</ul></article>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20correction%20-%20by-message">Something here wrong? Report it.</a> · <a href="/corrections/">Corrections</a></p>
+<nav class="pn"><a href="/glossary/"><span>Previous</span>Glossary</a><a class="nx" href="/"><span>Back to</span>The front page</a></nav>
+
+</main></div><footer class="foot"><div class="foot-in"><p class="k">Why it works, not how to fix it</p><ul class="sis"><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://club.cold.fyi/">Club</a> <span>- the club guide</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li></ul>
+<p><a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker named here. Product names belong to their owners. General information, not electrical, fire or legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/gaps/">Open questions and known gaps</a> · <a href="/tables/">All 210 tables</a> · <a href="/sources/">All 996 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20by-message">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\u2019/g, "'").replace(/wi[- ]fi/g, "wifi"); };
+  var esc = function (s) { return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); };
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: dark unless the reader asks for light */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function label() { if (tb) tb.textContent = root.dataset.theme === "light" ? "Lights down" : "House lights"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = root.dataset.theme === "light" ? "dark" : "light"; root.dataset.theme = n; store("patch-theme", n); label(); }); }
+
+  all("sup.fn a").forEach(function (a) { var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim(); });
+
+  /* row links copy their address, so one tech can text a fix to another */
+  all(".rl").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(a.href).then(function () { a.textContent = "link copied"; setTimeout(function () { a.textContent = "link"; }, 1600); }, function () {});
+    });
+  });
+
+  /* a link to a row opens the part under it */
+  function openRow() { var r = location.hash.length > 1 && $(location.hash.slice(1)), n = r && r.nextElementSibling; if (n && n.className === "deep") n.querySelector("details").open = true; }
+  openRow(); window.addEventListener("hashchange", openRow);
+
+  /* the last few rows this device opened, shown on the front page. Kept on the device only */
+  function seen(tr) {
+    var s = tr && tr.querySelector(".sym"), l = [];
+    if (!s) return;
+    try { l = JSON.parse(store("patch-seen")) || []; } catch (e) {}
+    var u = location.pathname + "#" + tr.id;
+    l = l.filter(function (x) { return x.u !== u; }); l.unshift({ u: u, t: s.textContent });
+    store("patch-seen", JSON.stringify(l.slice(0, 5)));
+  }
+  function seenHash() { var r = location.hash.length > 1 && $(location.hash.slice(1)); if (r && r.tagName === "TR") seen(r); }
+  seenHash(); window.addEventListener("hashchange", seenHash);
+  all("tr.deep details").forEach(function (d) { d.addEventListener("toggle", function () { if (d.open) seen(d.closest("tr").previousElementSibling); }); });
+
+  /* send a fix to somebody as plain text */
+  all("table.rows").forEach(function (t) {
+    var h = [].map.call(t.tHead.rows[0].cells, function (c) { return c.textContent; });
+    if (h[0] !== "Symptom") return;
+    [].forEach.call(t.tBodies[0].rows, function (tr) {
+      var rl = tr.querySelector(".rl"); if (!rl) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "tx"; b.textContent = "send this fix";
+      b.addEventListener("click", function () {
+        var c = function (i) { return tr.children[i].textContent.trim(); };
+        var m = tr.querySelector(".sym").textContent + "\nFirst: " + c(2) + (c(3) && c(3) !== "-" ? "\nThen: " + c(3) : "") + "\n" + rl.href;
+        if (navigator.share) navigator.share({ text: m }).catch(function () {});
+        else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { b.textContent = "copied"; setTimeout(function () { b.textContent = "send this fix"; }, 1600); }, function () {});
+      });
+      rl.parentNode.insertBefore(b, rl.nextSibling);
+    });
+  });
+
+  /* checklists: ticks stay on this device until cleared */
+  ["doors", "freeze", "kit", "step-up"].forEach(function (id) {
+    var sec = $(id); if (!sec) return;
+    var key = "patch-tick-" + id, on = {}, trs = all("tbody tr:not(.deep)", sec), cl = document.createElement("p");
+    try { on = JSON.parse(store(key)) || {}; } catch (e) {}
+    cl.className = "ticks";
+    cl.innerHTML = '<span></span> <button type="button">Clear ticks</button> <button type="button">Print</button>';
+    function count() { cl.firstChild.textContent = trs.filter(function (r) { return on[r.id]; }).length + " of " + trs.length + " done"; }
+    trs.forEach(function (r) {
+      var s = r.querySelector(".sym"), l = document.createElement("label"), c = document.createElement("input");
+      c.type = "checkbox"; c.checked = !!on[r.id]; r.classList.toggle("done", c.checked);
+      c.addEventListener("change", function () { if (c.checked) on[r.id] = 1; else delete on[r.id]; r.classList.toggle("done", c.checked); store(key, JSON.stringify(on)); count(); });
+      s.parentNode.insertBefore(l, s); l.appendChild(c); l.appendChild(s); l.className = "tick";
+    });
+    var bs = cl.querySelectorAll("button");
+    bs[0].addEventListener("click", function () { on = {}; store(key, "{}"); trs.forEach(function (r) { r.classList.remove("done"); r.querySelector("input").checked = false; }); count(); });
+    bs[1].addEventListener("click", function () { window.print(); });
+    count(); sec.insertBefore(cl, sec.children[1]);
+  });
+
+  /* keep a copy of the whole guide, for rooms with no signal */
+  function off() { var o = $("off"); if (o) o.hidden = false; }
+  if ("serviceWorker" in navigator) window.addEventListener("load", function () {
+    navigator.serviceWorker.addEventListener("message", function (e) { if (e.data === "saved") { store("patch-off", "1"); off(); } });
+    navigator.serviceWorker.register("/sw.js").then(function () { return navigator.serviceWorker.ready; }).then(function (r) {
+      if (navigator.connection && navigator.connection.saveData) return;
+      setTimeout(function () { r.active.postMessage("fill"); }, 1500);
+    }).catch(function () {});
+  });
+
+  /* decision trees: one step at a time, with the flat table underneath */
+  all("table.tree").forEach(function (t) {
+    var box = document.createElement("div"), trail = [];
+    box.className = "step"; box.setAttribute("aria-live", "polite");
+    t.parentNode.parentNode.insertBefore(box, t.parentNode);
+    function show(tr) {
+      var td = tr.children, q = td[0].querySelector(".sym").textContent;
+      box.innerHTML = "<p>" + esc(q) + '</p><div class="yn"></div>';
+      var yn = box.lastChild;
+      ["Yes", "No"].forEach(function (w, i) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = w;
+        b.addEventListener("click", function () {
+          trail.push(tr);
+          var go = td[i + 1].querySelector("a.go");
+          if (go) return show($(go.getAttribute("href").slice(1)));
+          box.innerHTML = "<p>" + td[i + 1].innerHTML + '</p><div class="yn"></div>'; back(box.lastChild);
+        });
+        yn.appendChild(b);
+      });
+      back(yn);
+    }
+    function back(yn) {
+      if (!trail.length) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "back"; b.textContent = "Back";
+      b.addEventListener("click", function () { show(trail.pop()); }); yn.appendChild(b);
+    }
+    show(t.tBodies[0].rows[0]);
+  });
+
+  /* long pages get a box that hides every row without the words typed */
+  (function () {
+    var art = document.querySelector("article"), secs = all("article .mod"), trs = all("article table.rows tbody tr:not(.deep)"), lis = all("article h3 + ul li");
+    var list = trs.length > 24 ? trs : lis.length > 24 ? lis : null;
+    if (!art || !list || $("q")) return;
+    var d = document.createElement("div"); d.className = "flt";
+    d.innerHTML = '<label class="sr" for="flt">Filter this page</label><input id="flt" type="search" placeholder="filter this page" autocomplete="off" enterkeyhint="search"><p class="cnt" aria-live="polite"></p>';
+    var jp = document.querySelector(".jump") || art; jp.parentNode.insertBefore(d, jp);
+    var box = d.querySelector("input"), out = d.querySelector("p"), text = list.map(function (x) {
+      var n = x.nextElementSibling, h = x.closest("ul"); h = h && h.previousElementSibling;
+      return norm(x.textContent + (n && n.className === "deep" ? " " + n.textContent : "") + (h ? " " + h.textContent : ""));
+    });
+    function run() {
+      var w = norm(box.value).split(/\s+/).filter(Boolean), n = 0;
+      art.classList.toggle("filtering", !!w.length);
+      list.forEach(function (x, i) {
+        var ok = w.every(function (y) { return text[i].indexOf(y) > -1; }), dp = x.nextElementSibling;
+        x.hidden = !ok; if (dp && dp.className === "deep") dp.hidden = !ok; if (ok) n++;
+      });
+      secs.forEach(function (m) { m.hidden = !!w.length && !m.querySelector("table.rows tbody tr:not(.deep):not([hidden])"); });
+      if (list === lis) all("article h3 + ul").forEach(function (u) { u.hidden = u.previousElementSibling.hidden = !u.querySelector("li:not([hidden])"); });
+      out.textContent = !w.length ? "" : n ? n + (n === 1 ? " row" : " rows") : "Nothing on this page. ";
+      if (w.length && !n) out.insertAdjacentHTML("beforeend", '<a href="/?q=' + encodeURIComponent(box.value.trim()) + '">Search the whole guide</a>');
+    }
+    box.addEventListener("input", run);
+    window.addEventListener("hashchange", function () { var r = $(location.hash.slice(1)); if (r && (r.hidden || (r.closest("[hidden]")))) { box.value = ""; run(); r.scrollIntoView(); } });
+  })();
+
+  /* the finder */
+  var q = $("q"), rd = $("rows-data");
+  if (!q || !rd) return;
+  var data = null, rows = [], ch = JSON.parse(rd.textContent), btn = "", shown = 25, failed = false;
+  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has didnt didn't isnt isn't cant can't dont don't up too get gets went working work works worked broken broke problem issue issues help please fix ";
+  var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
+    lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl",
+    beamer: "projector", static: "crackl", popping: "crackl", frozen: "froze", freezing: "froze", freeze: "froze", squeal: "howl", feedback: "howl", screech: "howl", movers: "moving", cord: "cable", lead: "cable", wire: "cable", pc: "laptop", iphone: "phone", android: "phone", thumbdrive: "usb", flashdrive: "usb", karaoke: "backing", breakers: "breaker", fuse: "breaker", wall: "led",
+    beatgrid: "grid", grid: "beatgrid", grids: "grid", sub: "bass", subs: "sub", subwoofer: "sub", woofer: "sub", eject: "remove", bluescreen: "restart", dongle: "adapter", karaoke: "words", police: "officer", neighbors: "neighbor", neighbours: "neighbor", vocalist: "sing", mc: "mic", overheating: "hot", overheat: "hot", smell: "smoke", upside: "flip", wallpaper: "desktop picture", background: "desktop", crashed: "crash", stagebox: "stage box", flooding: "water", flood: "water", leak: "water", froze: "frozen", hang: "frozen", beachball: "frozen", beach: "frozen", spinning: "frozen", hung: "frozen", iem: "in-ear", ears: "in-ear", inears: "in-ear", spilled: "drink", spill: "drink", beer: "drink", fainted: "faint", collapsed: "faint", passed: "faint", noshow: "arrived", powerpoint: "powerpoint", ppt: "powerpoint", keynote: "keynote", singer: "sing", movinghead: "moving", spark: "spark", sparkular: "spark", generator: "generator", genny: "generator", stolen: "lost", evacuate: "evacuat", police: "officer", neighbor: "neighbour", neighbour: "neighbor", quieter: "noise" };
+  /* a word counts for more when few rows have it, and when it starts a word */
+  /* whole word or plain ending 1, start of a longer word 0.6, inside a word 0.15 */
+  function at(hay, w) {
+    var i = hay.indexOf(w), b = 0;
+    while (i > -1) {
+      if (i && /[a-z0-9]/.test(hay[i - 1])) b = Math.max(b, 0.15);
+      else if (/^(s|es|ed|d|ing|er|ers|ning|ping|ting)?($|[^a-z0-9])/.test(hay.slice(i + w.length, i + w.length + 5))) return 1;
+      else b = 0.6;
+      i = hay.indexOf(w, i + 1);
+    }
+    return b;
+  }
+  var rcache = {}, ncache = {};
+  function rare(w) { if (rcache[w]) return rcache[w]; var n = 0; rows.forEach(function (r) { if (at(r.S, w) >= 0.6) n++; }); return (rcache[w] = 1 + Math.log(rows.length / (n + 1)) / 4); }
+  /* a word no row has is read as the closest one that some row does */
+  var vocab = {}, fixed = "", typed = "";
+  var words1 = [];
+  function ready(d) {
+    data = d; rows = d.r;
+    rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
+    rows.forEach(function (r) { (r.S + " " + r.A + " " + r.T + " " + r.Z).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) vocab[w] = (vocab[w] || 0) + 1; }); });
+    words1 = Object.keys(vocab); draw();
+  }
+  function dist(a, b, m) {
+    if (Math.abs(a.length - b.length) > m) return 9;
+    var p = [], c, i, j, pp = [];
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      c = [i];
+      for (j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], pp[j - 2] + 1);
+      }
+      pp = p; p = c;
+    }
+    return p[b.length];
+  }
+  function near(w) { return ncache[w] || (ncache[w] = near1(w)); }
+  function near1(w) {
+    if (w.length < 4 || SAME[w] !== undefined || /\d/.test(w) || words1.some(function (v) { return v.indexOf(w) > -1; })) return w;
+    var m = w.length > 7 ? 2 : 1, best = w, bd = m + 1;
+    words1.forEach(function (v) { var d = dist(w, v, m); if (d < bd || (d === bd && d <= m && vocab[v] > (vocab[best] || 0))) { bd = d; best = v; } });
+    return bd <= m ? best : w;
+  }
+  /* set phrases go straight to their row, whatever the word count says */
+  var PIN = [
+    [/^(no (sound|music|audio)|(sound|music)( is)?( not| isn.?t| stopped)? ?work\w*|its? silent)$/, "master-down ns-everything channel-input wrong-output power-loose"],
+    [/^(the )?(mic|microphone)( is)?( not|n.?t| wont| won.?t| doesn.?t| isn.?t| stopped)? ?(work\w*|dead|silent|broken|on)?$|^no mic( sound)?$/, "mi-mic-button mi-dead-wired mi-cable"],
+    [/^(usb|stick|usb stick)( is)? ?(not|wont|won.?t|doesn.?t|isn.?t)? ?(read\w*|work\w*|show\w*|load\w*|recogni\w*)$/, "us-nothing us-hub us-exfat us-ntfs"],
+    [/^(black screen|(screen|projector|tv|led wall)( is| went)? (black|blank|dead|not working)|no (picture|signal|video|image))$/, "bs-input bs-mute bs-pconly bs-mac"],
+    [/^(no lights|lights?( are)?( not| won.?t| don.?t)? ?(work\w*|dead|respond\w*|come on|turn on))$/, "ln-gm ln-cable1 ln-blind"],
+    [/^headphones?( is)?( not|n.?t| wont| won.?t| doesn.?t| isn.?t| stopped)? ?(work\w*|dead|silent|broken|on)?$/, "hp-cue-off hp-mix-cue hp-level hp-ab"],
+    [/^(hum|humming|buzz|buzzing)$/, "hb-mic-on hb-find hb-charger hb-loop"],
+    [/^(decks?|cdjs?) (not|wont|won.?t|arent|aren.?t) link\w*$|^link not working$/, "ln-cable ln-hub-off ln-number"],
+    [/medical|ambulance|unconscious|passed out|collapsed|^emergency$/, "on-faint pp-nowake on-seizure pp-od"],
+    [/overdos|on drugs|took drugs|bad trip|\bod\b/, "pp-od pp-panic"],
+    [/spiked|drink spik/, "pp-spiked"],
+    [/chok(e|ing)/, "pp-choke"],
+    [/bleeding/, "pp-bleed pp-inwound"],
+    [/crush|crowd surge/, "pp-crushme pp-crushsign on-lean"],
+    [/electrocut|got a shock|got shocked/, "on-shock on-shock-ok"],
+    [/^fire$|on fire|flames?$|burning|smoke from|smells? (hot|of plastic)/, "pp-smoke pp-hotplug"],
+    [/\bfight/, "pp-fight"],
+    [/weapon|\bgun\b|\bknife\b/, "pp-weapon"],
+    [/lost (child|kid)|missing (child|kid)/, "pp-child pp-childgone"],
+    [/harass|grop/, "pp-grope pp-angela"],
+    [/\bdrunk/, "pp-drunk pp-drunk-ill"],
+    [/(power|electric\w*) (is |went |has gone )?(out|off|cut|gone)|power ?cut|power outage|lost power$|no power anywhere/, "pp-out"],
+    [/dj.*(won.?t|not|never|doesn.?t|refuses).*(get off|stop|leave|finish|end)|kick.*dj off/, "pp-wontstop"],
+    [/dj.*(late|delayed)\b/, "pp-late on-noshow"],
+    [/neighbou?r|noise complaint/, "on-quieter ms-nextdoor"],
+    [/noise limiter|limiter.*(power|cut|trip)/, "es-limiter es-limiter-again es-limiter-wait"],
+    [/stolen|robbed|nicked/, "pp-stolen on-mac-gone on-win-gone"],
+    [/beach ?ball|spinning (wheel|ball|cursor)|laptop.*(froze|frozen|hung)/, "cr-mac-hang cr-mac-dead"],
+    [/external (drive|disk|ssd).*(show|see|appear|missing|found)/, "nd-lt-drvgone"],
+    [/(turn|switch|power) ?(it )?(on|off|up|down)? ?order|order.*(turn|switch|power)/, "ms-thump"],
+    [/^wind$|windy|\bwind (is|blow|outside)/, "pp-wind"],
+    [/(light\w*|lx) desk.*(crash|dead|boot|froze|lost)|show ?file/, "ov-ma3-back ov-avo-dead"]
+  ];
+  function hits(t) {
+    var pin = []; PIN.forEach(function (p) { if (p[0].test(norm(t))) pin = pin.concat(p[1].split(" ")); });
+    t = norm(t).replace(/\b(didn'?t|not|never|hasn'?t) (show|turn|shown|turned|come|arrive)d?\b(?! (on|off))( up)?|\bno[- ]?show\b/g, "not turned up");
+    var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
+    typed = words.join(" ");
+    if (!words.length) return null;
+    words = words.map(near); fixed = words.join(" ");
+    var need = Math.max(1, Math.floor(words.length * 0.6)), out = [], wt = words.map(rare);
+    var pairs = [], raw = norm(t).split(/[^a-z0-9.\-]+/).filter(Boolean);
+    for (var i = 1; i < raw.length; i++) pairs.push(raw[i - 1] + " " + raw[i]);
+    rows.forEach(function (r) {
+      if (btn && ch[r.c].b.indexOf(btn) < 0) return;
+      var sc = 0, n = 0;
+      words.forEach(function (w, j) {
+        var alt = SAME[w], s = Math.max(at(r.S, w), alt ? 0.9 * at(r.S, alt) : 0), a = Math.max(at(r.A, w), alt ? 0.9 * at(r.A, alt) : 0), c = Math.max(at(r.T, w), alt ? 0.9 * at(r.T, alt) : 0);
+        var z = Math.max(at(r.Z, w), 0) >= 0.6 ? 1 : 0, model = /\d/.test(w) && /[a-z]/.test(w);
+        if (s || a || c || z) { sc += (s ? 5 * s : a ? a * (model ? 4 : 1) : 0) * wt[j] + 2 * c + z * (model ? 4 / Math.max(1, r.z.length / 2) : 1); n++; }
+      });
+      var pn = pin.indexOf(r.i);
+      if (n < need && pn < 0) return;
+      if (pn > -1) sc += 500 - pn;
+      pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; else if (r.A.indexOf(x) > -1) sc += 8 * (words.length === 2) + 1; });
+      out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.S ? 20 : 0) - r.k * 2, r]);
+    });
+    out.sort(function (a, b) { return b[0] - a[0]; });
+    /* weak matches go once there is a strong one. Pinned rows do not count as the measure */
+    var top = 0; out.forEach(function (x) { var v = x[0] > 400 ? x[0] - 500 : x[0]; if (v > top) top = v; });
+    if (out.length > 12) out = out.filter(function (x, i) { return i < 12 || x[0] >= top * 0.45; });
+    return out.map(function (x) { return x[1]; });
+  }
+  function recent(show) {
+    var l = []; try { l = JSON.parse(store("patch-seen")) || []; } catch (e) {}
+    $("recent").innerHTML = show && l.length ? '<p class="k">You looked at</p>' + l.map(function (x) { return '<a class="hit sm" href="' + esc(x.u) + '"><b>' + esc(x.t) + "</b></a>"; }).join("") : "";
+  }
+  function draw() {
+    recent(!q.value.trim() && !btn);
+    var t = q.value.trim(), list = t ? hits(t) : null;
+    if (!list) list = btn ? rows.filter(function (r) { return ch[r.c].b.indexOf(btn) > -1; }).sort(function (a, b) { return a.k - b.k; }) : null;
+    if (!data && (t || btn)) { $("cnt").textContent = failed ? "Search could not load. Every chapter is listed below." : "Loading the search"; $("res").innerHTML = ""; return; }
+    if (!list) { $("res").innerHTML = ""; $("cnt").textContent = ""; return; }
+    $("cnt").textContent = list.length ? list.length + (list.length === 1 ? " match" : " matches") : "Nothing matches. Try fewer words, or start at the master knob.";
+    if (t && fixed !== typed && list.length) $("cnt").textContent += " for " + fixed;
+    $("res").innerHTML = list.slice(0, shown).map(function (r) {
+      var b = r.k ? "<span>" + [r.w, r.f, r.n].map(function (v, i) { return v && r.h[i + 1] ? "<i>" + esc(r.h[i + 1]) + "</i>" + esc(v) + " " : ""; }).join("") + "</span>"
+        : "<span><i>First</i>" + esc(r.f) + "</span>" + (r.n && r.n !== "-" ? "<span><i>Then</i>" + esc(r.n) + "</span>" : "");
+      return '<a class="hit" href="/' + r.c + "/#" + r.i + '"><b>' + esc(r.s) + "</b>" + b + '<span class="in">' + esc(ch[r.c].t) + "</span></a>";
+    }).join("") + (list.length > shown ? '<button type="button" class="more" id="more">Show more</button>' : "") + (t ? '<p class="miss"><a href="mailto:' + q.dataset.mail + "?subject=" + encodeURIComponent("The Patch: missing - " + t) + "&body=" + encodeURIComponent("I looked for: " + t + "\nWhat was happening:\nThe gear, make and model:\nWhat fixed it, if anything:\n") + '">Not here? Tell us what broke.</a></p>' : "");
+    var m = $("more"); if (m) m.addEventListener("click", function () { shown += 50; draw(); });
+  }
+  var wait;
+  q.addEventListener("input", function () {
+    shown = 25; draw(); clearTimeout(wait);
+    wait = setTimeout(function () { var t = q.value.trim(); try { history.replaceState(null, "", t ? "/?q=" + encodeURIComponent(t) : "/"); } catch (e) {} }, 400);
+  });
+  q.addEventListener("keydown", function (e) { if (e.key === "Enter") q.blur(); });
+  var asked = /[?&]q=([^&]*)/.exec(location.search);
+  if (asked) try { q.value = decodeURIComponent(asked[1].replace(/\+/g, " ")); } catch (e) {}
+  if (store("patch-off")) off();
+  all(".btns button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      btn = btn === b.dataset.b ? "" : b.dataset.b; shown = 25;
+      all(".btns button").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.b === btn ? "true" : "false"); });
+      draw();
+    });
+  });
+  if (location.hash === "#q") q.focus();
+  draw();
+  (function get(left) {
+    fetch(rd.dataset.src).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(ready, function () { if (left) setTimeout(function () { get(left - 1); }, 3000); else { failed = true; draw(); } });
+  })(3);
+})();
+</script></body></html>

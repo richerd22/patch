@@ -1,0 +1,208 @@
+## Codes and messages
+
+What the screen says or the light does. Type the words into the box to cut the list down.
+
+### No sound
+
+- [VirtualDJ says "Error in ASIO Sound Driver"](/no-sound/#ns-vdj-asio) Connect the sound card before starting VirtualDJ, then check CONFIG > Sound Setup
+
+### The PA, the amps and the booth
+
+- [Behringer B115D or B112D - CLIP](/pa-and-amps/#gf-pl-ber) On
+- [Bose L1 Pro - Signal/clip](/pa-and-amps/#gf-pl-bose-sig) Green, red
+- [Bose L1 Pro - Standby](/pa-and-amps/#gf-pl-bose) White, flashing red, steady red
+- [Crown XLS DriveCore 2 amp - Blue LEDs](/pa-and-amps/#gf-pl-xls-blue) On, or blinking
+- [Crown XLS DriveCore 2 amp - Clip](/pa-and-amps/#gf-pl-xls-clip) Red
+- [Crown XLS DriveCore 2 amp - Thermal](/pa-and-amps/#gf-pl-xls-therm) Red
+- [Dateq SPL-D3 display - Level](/pa-and-amps/#pl-dateq) Green, orange, red
+- [dBTechnologies DVA MS12 - MUTE/PROT](/pa-and-amps/#gf-pl-db-heat) Yellow, flashing
+- [dBTechnologies DVA MS12 - MUTE/PROT and LIMITER](/pa-and-amps/#gf-pl-db-dead) Yellow steady, with LIMITER flashing
+- [dBTechnologies DVA MS12 - READY](/pa-and-amps/#gf-pl-db-ok) Steady
+- [Electro-Voice EKX - Screen](/pa-and-amps/#gf-pl-ev-clip) CLIP
+- [Electro-Voice EKX - Screen](/pa-and-amps/#gf-pl-ev-lim) LIMIT, small or large
+- [Electro-Voice ZLX - Front LED](/pa-and-amps/#gf-pl-ev-front) Off, on or limit
+- [Formula Sound Sentry noise limiter - OVER LIMIT](/pa-and-amps/#pl-sentry-over) Third red section lit
+- [Formula Sound Sentry noise limiter - RESET](/pa-and-amps/#pl-sentry-reset) On
+- [Formula Sound Sentry noise limiter - WARNING](/pa-and-amps/#pl-sentry-warn) Two red sections lit
+- [JBL EON700 - Limit](/pa-and-amps/#pl-eon-limit) On
+- [JBL EON700 - Under channel knob](/pa-and-amps/#pl-eon-green) Green
+- [JBL EON700 - Under channel knob](/pa-and-amps/#pl-eon-yellow) Yellow
+- [JBL EON700 - Under channel knob](/pa-and-amps/#pl-eon-red) Bright red, steady
+- [JBL EON700 - Under channel knob](/pa-and-amps/#pl-eon-mute) Slow red flash
+- [Lab.gruppen fP 6400 amp - AC](/pa-and-amps/#gf-pl-lgfp-ac) Green
+- [Lab.gruppen LAB 2002 amp - Clip/limit](/pa-and-amps/#gf-pl-lab-clip) Flickers, or stays on longer
+- [Lab.gruppen LAB 2002 amp - Temperature](/pa-and-amps/#gf-pl-lab-temp) On
+- [Powersoft K amp - Top LED](/pa-and-amps/#gf-pl-k-red) Red, steady
+- [Powersoft K amp - Yellow LED](/pa-and-amps/#gf-pl-k-yel) Blinking, or steady
+- [Powersoft M amp - CLIP](/pa-and-amps/#gf-pl-m-clip) Red
+- [Powersoft M amp - TEMP](/pa-and-amps/#gf-pl-m-temp) On
+- [QSC K.2 speaker - HI-Z, input B](/pa-and-amps/#pl-k2-hiz) Yellow
+- [QSC K.2 speaker - Input A, B or C SIG](/pa-and-amps/#pl-k2-sig) Green
+- [QSC K.2 speaker - Limiter](/pa-and-amps/#pl-k2-lim) Red
+- [QSC K.2 speaker - MIC, input A](/pa-and-amps/#pl-k2-mic) Yellow
+- [QSC K.2 speaker - Power](/pa-and-amps/#pl-k2-power) Blue
+- [QSC KW speaker - Front](/pa-and-amps/#pl-kw-front) Off, bright or follows the limiter
+- [QSC KW speaker - LIMIT](/pa-and-amps/#pl-kw-limit) Red
+- [QSC KW speaker - MIC](/pa-and-amps/#pl-kw-mic) Yellow
+- [QSC KW speaker - POWER, rear](/pa-and-amps/#pl-kw-power) Blue
+- [QSC KW speaker - SIGNAL](/pa-and-amps/#pl-kw-sig) Green
+- [QSC KW speaker - STBY](/pa-and-amps/#pl-kw-stby) Green
+- [QSC PL amp - CLIP](/pa-and-amps/#pl-pl-clip-on) Red, steady
+- [QSC PL amp - CLIP](/pa-and-amps/#pl-pl-clip-fl) Red, flashing with signal
+- [QSC PL amp - POWER](/pa-and-amps/#pl-pl-half) Half bright
+- [RCF ART 7 speaker - LIMITER](/pa-and-amps/#gf-pl-rcf-lim) Orange, blinking
+- [RCF ART 7 speaker - STATUS](/pa-and-amps/#gf-pl-rcf-stat) Flashing
+- [Shure BLX receiver - Audio](/pa-and-amps/#pl-blx-audio) Red, often
+- [Shure BLX receiver - Ready](/pa-and-amps/#pl-blx-ready) On
+- [Shure BLX receiver - Ready](/pa-and-amps/#pl-blx-ready-fl) Flickering
+- [Shure BLX transmitter - Status](/pa-and-amps/#pl-blx-batt) Red
+- [Shure QLX-D receiver - RF](/pa-and-amps/#pl-qlx-rf) Blue
+- [Shure QLX-D receiver - RF](/pa-and-amps/#pl-qlx-rfred) Red
+- [Shure SLX-D portable receiver - Power](/pa-and-amps/#pl-slx-green) Green
+- [Shure SLX-D portable receiver - Power](/pa-and-amps/#pl-slx-red) Red
+- [Shure SLX-D portable receiver - Power](/pa-and-amps/#pl-slx-yel) Yellow, flashing
+- [Shure SLX-D transmitter - Power](/pa-and-amps/#pl-slxt-red) Red
+- [Yamaha DXR mk3 - LIMIT](/pa-and-amps/#pl-dxr-limit) On often or always
+- [Yamaha DXR mk3 - THERMAL on the screen](/pa-and-amps/#pl-dxr-therm) Shown
+
+### The deck will not read the USB
+
+- ["rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN](/usb-not-reading/#us-onelib) On a laptop with rekordbox, right-click OneLibrary under the stick's name and choose Convert from Device Library
+
+### The decks are not linked
+
+- [rekordbox shows a "Non-secure connection" screen](/decks-not-linked/#ln-nonsecure) Check the model and player number shown are really in your booth. If they are, OK carries on
+
+### The deck is acting up
+
+- [Analysis Failed. There is not enough memory available. - rekordbox 6 and 7](/deck-acting-up/#ec-memory) The laptop is out of memory
+- [Communication with rekordboxAgent failed. - rekordbox 6](/deck-acting-up/#ec-agent) An anti-virus or VPN program is blocking part of rekordbox
+- [Copying music files - rekordbox 7](/deck-acting-up/#ec-copying) 50 or more files are missing from where they were
+- [Denon DJ player sits on "Updating..."](/deck-acting-up/#nd-fr-upwait) Do not power it off
+- [E-7201 CANNOT READ DISC - CDJ-2000NXS](/deck-acting-up/#ec-7201-nxs) The disc's contents list cannot be read
+- [E-7201 TOC READ ERROR - CDJ-2000](/deck-acting-up/#ec-7201-2000) Same
+- [E-8301 CANNOT READ DISC - CDJ-2000NXS](/deck-acting-up/#ec-8301-nxs) A disc that cannot be played
+- [E-8301, E-8302 or E-8303 PLAYER ERROR - CDJ-2000](/deck-acting-up/#ec-83-2000) A disc that cannot be played
+- [E-8302 CANNOT PLAY TRACK - CDJ-3000X](/deck-acting-up/#ec-8302-3000x) The audio file cannot be read. It may be damaged
+- [E-8302 CANNOT PLAY TRACK - XDJ-AZ, XDJ-AN, XDJ-RX3, OPUS-QUAD, OMNIS-DUO](/deck-acting-up/#ec-8302-az) Same
+- [E-8302 CANNOT PLAY TRACK(\*\*\*\*) - CDJ-2000NXS](/deck-acting-up/#ec-8302-nxs) A file on disc, SD or USB cannot be read
+- [E-8302 CANNOT PLAY TRACK(\*\*\*\*) - XDJ-1000MK2](/deck-acting-up/#ec-8302-1000) Same. The brackets hold an extra code the manual does not explain
+- [E-8303 CANNOT PLAY TRACK - CDJ-2000NXS](/deck-acting-up/#ec-8303-nxs) Same
+- [E-8304 DECODE ERROR - CDJ-2000](/deck-acting-up/#ec-8304-2000) A file that cannot be played
+- [E-8304 or E-8305 UNSUPPORTED FILE FORMAT - CDJ-2000NXS](/deck-acting-up/#ec-8304-nxs) Wrong format
+- [E-8304 or E-8305 UNSUPPORTED FILE FORMAT - CDJ-3000X, XDJ-AZ, XDJ-AN, XDJ-RX3, OPUS-QUAD, OMNIS-DUO, XDJ-1000MK2](/deck-acting-up/#ec-8304-new) The deck does not play that kind of file
+- [E-8305 DATA FORMAT ERROR - CDJ-2000](/deck-acting-up/#ec-8305-2000) Wrong format
+- [E-8306 NO FILE - CDJ-2000](/deck-acting-up/#ec-8306-2000) The track is in the playlist and has been deleted from the stick or card
+- [E-9101 MECHANICAL TIMEOUT - CDJ-2000NXS](/deck-acting-up/#ec-9101) The disc drive did not finish loading or ejecting in time
+- [Non-secure connection - rekordbox 7.2.20 and 6.8.8 on](/deck-acting-up/#ec-nonsecure) A deck without the security fix is on the link network
+- [rekordbox Device Library Plus not found! - OMNIS-DUO](/deck-acting-up/#ec-dlp) Same
+- [rekordbox OneLibrary (Device Library Plus) not found! - XDJ-AN](/deck-acting-up/#ec-onelib) The stick has only the old library
+- [Windows protected your PC - rekordbox installer](/deck-acting-up/#ec-smartscreen) Windows does not know the file yet
+
+### The controller is acting up
+
+- [One PRIME 4 or 4+ deck is dark, dead, and says "Line In"](/controllers/#ct2-linein) Move the switch left, to Engine
+
+### The laptop will not connect
+
+- [VirtualDJ says "Error in ASIO Sound Driver"](/laptop-wont-connect/#lc-vdj-asio) Open Config, Sound Setup and pick the right card
+
+### New laptop, or it updated last night
+
+- [DJUCED on a cheap laptop: "The application was unable to start correctly (0xc0000142)"](/new-or-updated-laptop/#nu-avx) Use another laptop
+- [rekordbox shows "File is Missing" on tracks from a drive](/new-or-updated-laptop/#nu-lib) Change the drive letter back
+- ["Unencrypted connection" on a CDJ after its update](/new-or-updated-laptop/#nu-unenc) Check the model and player number on the screen match the gear in the booth
+
+### The DJ app is doing something odd
+
+- [djay "Error reading djay Media Library database" or "Version mismatch"](/dj-software/#sw2-dj-db) Continue. It starts empty and keeps the old one
+- [djay Pro for Mac tracks are gray. "Could not load track" or "Track not available"](/dj-software/#sw2-dj-miss) Plug the drive in
+- [Engine DJ "Your Music folder can't be accessed" on Windows](/dj-software/#sw2-en-music) Use another laptop or a stick
+- [Engine DJ player says "Track Download Failed. Please sign in to TIDAL"](/dj-software/#sw2-tidal-dl) OK, gear icon, LOG OUT, YES
+- [Traktor "Could not initialize Traktor with root directory"](/dj-software/#sw2-tr-root) Plug in the drive before you press OK
+
+### The lights are not responding
+
+- [Eos says "unable to save to persistent storage"](/lights-not-responding/#ov-eos-save) Save to a USB stick before anything else
+- [MagicQ on a PC flashes "invalid net"](/lights-not-responding/#ds-cs-net) Setup, View Settings, Network. Double-click the IP address and pick the right card
+
+### Moving lights, pars and dimmers
+
+- [ADJ Hydro Beam X2 - Replace The Lamp Immediately](/moving-lights/#mv-e38) 5% or less left. It stops taking DMX
+- [ADJ Hydro Beam X2 - Replace The Lamp Soon](/moving-lights/#mv-e37) 15% or 10% of lamp life is left
+- [ADJ Vizi Beam CMY - CPU-B, CPU-C, CPU-D, CPU-E Error](/moving-lights/#mv-e34) Lost contact with pan/tilt, effects, color or fans
+- [ADJ Vizi Beam CMY - Lamp Ignite Error](/moving-lights/#mv-e35) The lamp did not light
+- [ADJ Vizi Beam CMY - Lamp Life Error](/moving-lights/#mv-e36) End of lamp life
+- [ADJ Vizi Beam Hybrid 2R - 01Er, 03Er, 05Er, 06Er](/moving-lights/#mv-e33) Pan, tilt, color wheel, fixed gobos
+- [ADJ WiFly transceiver - Green, yellow, red](/moving-lights/#mv-lk13) Green is receiving. Yellow is sending. Red is power
+- [Ayrton Cobra - Err channel is, then a part name](/moving-lights/#mv-e47) That part has an error
+- [Chauvet D-Fi Hub 2 - Status red or green](/moving-lights/#mv-lk12) Red is receive. Green is transmit. It blinks while signal passes
+- [Chauvet Legend 300E Spot - Lamp Startup Fail](/moving-lights/#mv-e39) Lamp did not start
+- [Chauvet Legend 300E Spot - Lamp too Hot Low Power](/moving-lights/#mv-e40) Over 105 C around the lamp. Running at low power for safety
+- [Chauvet Legend 300E Spot - Lamp Too Hot Power Off](/moving-lights/#mv-e41) Over 110 C around the lamp. Lamp off for safety
+- [Chauvet Legend 300E Spot - Pan Reset Error or Tilt Reset Error](/moving-lights/#mv-e42) Head did not get home
+- [Chauvet Maverick Storm 2 BeamWash - CPU-A, CPU-B, CPU-C](/moving-lights/#mv-e45) Display board, pan/tilt driver or zoom driver damaged, or its software did not load
+- [Chauvet Maverick Storm 2 BeamWash - LED_HOT](/moving-lights/#mv-e43) The LEDs are too hot
+- [Chauvet Maverick Storm 2 BeamWash - X_cm, X_op, Y_cm, Y_op](/moving-lights/#mv-e44) A pan (X) or tilt (Y) position sensor board, or its driver
+- [Chauvet Rogue Outcast 1 BeamWash - Thermistor Open or Short](/moving-lights/#mv-e46) A temperature sensor is bad or not connected
+- [Chauvet W-DMX Micro T-1 - DATA off](/moving-lights/#mv-lk9) No data. Check the DMX cable at the transmitter
+- [Chauvet W-DMX Micro T-1 receiver - LINK blinking](/moving-lights/#mv-lk8) Lost its link. Transmitter is off or out of range
+- [Chauvet W-DMX Micro T-1 receiver - LINK off](/moving-lights/#mv-lk7) No active link
+- [Elation Proteus Hybrid - Ballast Fault_ and a number](/moving-lights/#mv-e31) Lamp or input voltage, heat, or a sensor
+- [Elation Proteus Hybrid - Humidity Warning or Excess Humidity](/moving-lights/#mv-e32) Humidity at 70%, or over 85%
+- [Elation Proteus Hybrid - PAN Er or TILT Er](/moving-lights/#mv-e30) Not at home after a reset. Also shown if the head was blocked
+- [ETC CEM3 dimmer rack - DMX Error Port A or B](/moving-lights/#mv-e49) The DMX is damaged or invalid
+- [ETC CEM3 dimmer rack - Fan Fail](/moving-lights/#mv-e50) The rack fan is not drawing the current it should
+- [Futurelight PLB-420 - Err channel, then a part name such as PAN](/moving-lights/#mv-e48) That part's sensor, magnet or motor has a fault
+- [LumenRadio CRMX Outdoor receiver - RF Link flashing fast](/moving-lights/#mv-lk3) Linking, or linked and the signal is lost
+- [LumenRadio CRMX Outdoor receiver - RF Link off](/moving-lights/#mv-lk2) Not linked
+- [LumenRadio CRMX Outdoor receiver - RF Link on](/moving-lights/#mv-lk1) Linked, with signal
+- [LumenRadio CRMX Outdoor receiver - Signal bar amber](/moving-lights/#mv-lk4) 20% signal quality
+- [LumenRadio CRMX Outdoor receiver - Signal bar red](/moving-lights/#mv-lk5) Link problem
+- [LumenRadio CRMX Outdoor transmitter - RF Link flashing slowly](/moving-lights/#mv-lk6) It is unlinking its receivers
+- [Martin Atomic 3000 LED - BETC, PUTC, UITC](/moving-lights/#mv-e17) Too hot. Light shut down and fans at full
+- [Martin Atomic 3000 LED - BETW, PUTW, UITW](/moving-lights/#mv-e16) Above its normal operating temperature
+- [Martin ERA 800 - CPU1 to CPU8](/moving-lights/#mv-e20) One control board has an error. CPU1 is the display, CPU2 is pan and tilt
+- [Martin ERA 800 - Red triangle](/moving-lights/#mv-e18) It has a message waiting
+- [Martin ERA 800 - Temp](/moving-lights/#mv-e19) LED temperature error
+- [Martin MAC 500 - AUTO](/moving-lights/#mv-e14) It cannot tell which protocol is in use, as no data arrives
+- [Martin MAC 500 - Hot](/moving-lights/#mv-e12) Lamp on was sent within 8 minutes of lamp off
+- [Martin MAC 500 - LERR](/moving-lights/#mv-e13) Lamp did not light within 10 minutes
+- [Martin MAC One - LDTW](/moving-lights/#mv-e15) The LED driver is warm. A warning, and it still works
+- [Martin MAC series - C1ER, G1ER, FG1E, R1ER](/moving-lights/#mv-e5) A color or gobo wheel's magnetic sensing failed and it timed out
+- [Martin MAC series - CSER or CHECKSUM ERROR](/moving-lights/#mv-e10) The software is not working right and must be loaded again
+- [Martin MAC series - DRER or DRIVER CURR ERR](/moving-lights/#mv-e6) A driver shut down because the current was too high
+- [Martin MAC series - EFHA](/moving-lights/#mv-e11) Effect hatch open
+- [Martin MAC series - FBEP or FBET](/moving-lights/#mv-e3) Pan or tilt has not matched its sensor for over 10 seconds
+- [Martin MAC series - LER, LAER or LAMP ERROR](/moving-lights/#mv-e1) No light seen after lamp on, or it went out suddenly
+- [Martin MAC series - MALE or MAINS LOW](/moving-lights/#mv-e7) The mains voltage is too low
+- [Martin MAC series - NCPT, NCUI, NCPU and others starting NC](/moving-lights/#mv-e9) One board cannot reach another
+- [Martin MAC series - PAER or TIER](/moving-lights/#mv-e4) The pan or tilt alignment circuit is not working and timed out
+- [Martin MAC series - SLER or SAFETY LOOP](/moving-lights/#mv-e2) A lamp hatch is open, or the heat cutout has opened
+- [Martin MAC series - VOLT or MAIN VOLT ERROR](/moving-lights/#mv-e8) Mains voltage is out of range
+- [Robe Esprite - Internal Error 1 or 2](/moving-lights/#mv-e28) Boards are not talking to each other
+- [Robe Esprite - Overheated](/moving-lights/#mv-e26) The LED engine is too hot and the light is closed
+- [Robe Esprite - Pan/Tilt EMS Cal. Error](/moving-lights/#mv-e27) The motion stabilizer is not calibrated
+- [Robe Esprite - White 1 Short Error, up to White 8](/moving-lights/#mv-e29) Some white LEDs are shorted or disconnected
+- [Robe Pointe - Lamp Error](/moving-lights/#mv-e21) Three tries to light the lamp failed
+- [Robe Pointe - Lamp Fan 1 or 2 Error, Front Fan 1 or 2 Error](/moving-lights/#mv-e25) A fan is faulty and the lamp is off
+- [Robe Pointe - Overheated](/moving-lights/#mv-e22) The head got too hot and the lamp was switched off
+- [Robe Pointe - Pan Error 1 or 2, Tilt Error 1 or 2](/moving-lights/#mv-e24) Head is not at home after a reset
+- [Robe Pointe - Temper.Sensor Error](/moving-lights/#mv-e23) It lost its head temperature sensor, so the lamp is off
+- [Thomann WDMX TRX - DATA green or red](/moving-lights/#mv-lk11) Green is DMX. Red is RDM
+- [W-DMX UglyBox MKII as receiver - Almost always on, a short blink off](/moving-lights/#mv-lk10) Linked, but no DMX present
+
+### Screen is black
+
+- [Screen says "No Signal"](/black-screen/#bs-input) Press Source and wait a few seconds
+- [Screen says "Not Supported"](/black-screen/#bs-notsup) Set the laptop to 1080p, 60 Hz
+
+### Crashed, froze, or will not open
+
+- [DJUCED is stuck on "Initialising Audio Database"](/crashed/#cr-dj-db) Let it into the Documents folder
+- [DJUCED is stuck on "Initialising Audio Engine"](/crashed/#cr-dj-audioeng) If it has opened before, delete config.xml in Documents, DJUCED. That resets its settings
+- [Mac says "Charging On Hold"](/crashed/#nd-lt-hold) Battery menu, Charge to Full Now
+- [Mac says "Slow Charger"](/crashed/#nd-lt-slowmac) Use a bigger one with a cable to match
+- [Windows blue or black screen: "Your device ran into a problem and needs to restart"](/crashed/#nd-lt-bsod) Let it restart. That is usually the end of it
+- [Windows says "Slow charger" or "PC isn't charging"](/crashed/#nd-lt-slowwin) Use the charger that came with it, straight into the charging port
+- [Windows says "USB device not recognized"](/crashed/#nd-lt-usbbad) Open Device Manager and find it. It has a yellow mark
