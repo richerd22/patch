@@ -1,0 +1,460 @@
+[
+ {
+  "id": "st-drop",
+  "url": "https://patch.cold.fyi/stream/#st-drop",
+  "symptom": "OBS shows dropped frames, or the stream disconnects",
+  "likely_cause": "The upload cannot keep up, or is not steady",
+  "first_try": "Plug in a network cable",
+  "next_try": "Lower the video bitrate. Start at 75 per cent of your upload speed",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "OBS makes a steady stream of data. If the line cannot take it, OBS throws frames away to catch up. Enough of that and the platform hangs up. OBS itself is almost never the cause."
+  ],
+  "other_causes": [
+   {
+    "cause": "Wi-Fi",
+    "how_to_tell": "It gets worse as the room fills",
+    "what_to_do": "Cable"
+   },
+   {
+    "cause": "Someone else is using the line",
+    "how_to_tell": "Fine in the afternoon, bad at night",
+    "what_to_do": "A line of its own, or a lower bitrate"
+   },
+   {
+    "cause": "Modem or router is in a bad state",
+    "how_to_tell": "Everything on that network is slow",
+    "what_to_do": "Restart both, if they are yours to restart"
+   },
+   {
+    "cause": "One bad cable or switch",
+    "how_to_tell": "It is fine from another socket",
+    "what_to_do": "Replace one thing at a time"
+   }
+  ],
+  "see_rows": [
+   "st-server",
+   "st-vpn",
+   "st-antivirus",
+   "st-dynamic",
+   "st-encode"
+  ],
+  "more_to_try": [
+   "Test the upload in the room, on the socket you will use.",
+   "Settings, Advanced, Network: set Bind to IP to Default, and try IPv4 only.",
+   "Still dropping: call the internet provider with times and numbers."
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/stream-connection-troubleshooting",
+   "https://support.google.com/youtube/answer/2853835"
+  ]
+ },
+ {
+  "id": "st-encode",
+  "url": "https://patch.cold.fyi/stream/#st-encode",
+  "symptom": "OBS says encoding overloaded, picture is choppy",
+  "likely_cause": "The graphics card has too much to do",
+  "first_try": "Close whatever else uses it",
+  "next_try": "Drop to 30 frames, or a smaller output size",
+  "sources": [
+   {
+    "title": "OBS: Encoding performance troubleshooting",
+    "url": "https://obsproject.com/kb/encoding-performance-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "OBS needs the graphics card to build the picture before it can send it. If a game, a video app or a second program has the card busy, OBS waits and misses frames."
+  ],
+  "other_causes": [
+   {
+    "cause": "Software encoder on a busy processor",
+    "how_to_tell": "Output says x264",
+    "what_to_do": "Use the hardware encoder"
+   },
+   {
+    "cause": "OBS is on the weak graphics card",
+    "how_to_tell": "A laptop with two",
+    "what_to_do": "Set it to High Performance in Windows"
+   },
+   {
+    "cause": "Browser sources, filters and hidden scenes",
+    "how_to_tell": "A plain empty scene runs clean",
+    "what_to_do": "Build simpler scenes"
+   }
+  ],
+  "see_rows": [
+   "st-drop",
+   "pw-fps",
+   "st-blackdc"
+  ],
+  "more_to_try": [
+   "Windows: close OBS, right-click it, Run as administrator. OBS lists this as the quick fix.",
+   "Go from 60 to 30 frames. OBS lists it as a way to cut the load."
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/encoding-performance-troubleshooting",
+   "https://obsproject.com/kb/hardware-encoding",
+   "https://obsproject.com/kb/gpu-selection-guide"
+  ]
+ },
+ {
+  "id": "st-key",
+  "url": "https://patch.cold.fyi/stream/#st-key",
+  "symptom": "Encoder will not start the stream on YouTube",
+  "likely_cause": "Old or wrong stream key",
+  "first_try": "Copy a new key from the Live Control Room",
+  "next_try": "Paste it into the encoder and start again",
+  "sources": [
+   {
+    "title": "YouTube: Troubleshoot your live stream",
+    "url": "https://support.google.com/youtube/answer/2853835",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-one",
+  "url": "https://patch.cold.fyi/stream/#st-one",
+  "symptom": "One viewer says it is broken",
+  "likely_cause": "Their side",
+  "first_try": "Ask them to try another device or connection",
+  "next_try": "Follow the same steps yourself and see if you get it too",
+  "sources": [
+   {
+    "title": "YouTube: Troubleshoot your live stream",
+    "url": "https://support.google.com/youtube/answer/2853835",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-many",
+  "url": "https://patch.cold.fyi/stream/#st-many",
+  "symptom": "Many viewers in different places say it is broken",
+  "likely_cause": "Your encoder or your upload",
+  "first_try": "Look at the picture in the encoder",
+  "next_try": "Good there means the upload. Run a speed test",
+  "sources": [
+   {
+    "title": "YouTube: Troubleshoot your live stream",
+    "url": "https://support.google.com/youtube/answer/2853835",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One complaint is one viewer. Several from one place is that place's network. Several from different places is you."
+  ],
+  "other_causes": [
+   {
+    "cause": "The source is bad",
+    "how_to_tell": "It looks wrong inside the encoder",
+    "what_to_do": "Camera, capture card or mixer feed"
+   },
+   {
+    "cause": "The encoder is out of date",
+    "how_to_tell": "The platform shows an error by the health light",
+    "what_to_do": "Update it before the next show"
+   }
+  ],
+  "see_rows": [
+   "st-drop",
+   "st-one",
+   "st-encode",
+   "st-bitrate"
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/2853835"
+  ]
+ },
+ {
+  "id": "st-server",
+  "url": "https://patch.cold.fyi/stream/#st-server",
+  "symptom": "Drops only on one platform",
+  "likely_cause": "The path to that server",
+  "first_try": "Pick another server in Settings, Stream",
+  "next_try": "Test on a different service to compare",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-noaudio",
+  "url": "https://patch.cold.fyi/stream/#st-noaudio",
+  "symptom": "YouTube says there is no audio stream",
+  "likely_cause": "Encoder is sending no audio",
+  "first_try": "Turn audio on in the encoder",
+  "next_try": "Check the mixer feed is the picked device",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-quiet",
+  "url": "https://patch.cold.fyi/stream/#st-quiet",
+  "symptom": "Picture is live, stream is silent",
+  "likely_cause": "The audio source is muted or is the wrong device",
+  "first_try": "Look for a moving meter in OBS",
+  "next_try": "Settings, Audio, pick the interface the mixer feeds",
+  "sources": [
+   {
+    "title": "OBS: audio sources",
+    "url": "https://obsproject.com/kb/audio-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Picture and sound go into OBS as separate sources. One can be perfect with the other missing. Nobody in the room can tell."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mixer's record output is not connected",
+    "how_to_tell": "No meter movement in OBS",
+    "what_to_do": "Follow the cable"
+   },
+   {
+    "cause": "Mac has not allowed the microphone",
+    "how_to_tell": "Every audio device is flat",
+    "what_to_do": "OBS Studio menu, Review App Permissions"
+   },
+   {
+    "cause": "Sound reaches OBS and not the platform",
+    "how_to_tell": "OBS meter moves, the live page is silent",
+    "what_to_do": "Check the encoder has audio on"
+   }
+  ],
+  "see_rows": [
+   "st-noaudio",
+   "vi-sound"
+  ],
+  "more_to_try": [
+   "Have a phone with headphones on the live page all night, off the venue's network."
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/audio-sources",
+   "https://obsproject.com/kb/macos-permissions-guide",
+   "https://support.google.com/youtube/answer/3006768",
+   "https://support.google.com/youtube/answer/2853835"
+  ]
+ },
+ {
+  "id": "st-codec",
+  "url": "https://patch.cold.fyi/stream/#st-codec",
+  "symptom": "YouTube says the format is wrong",
+  "likely_cause": "Encoder is not on H.264 and AAC",
+  "first_try": "Set H.264 video and AAC audio",
+  "next_try": "Audio at 44.1 kHz, 128 Kbps",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-bitrate",
+  "url": "https://patch.cold.fyi/stream/#st-bitrate",
+  "symptom": "YouTube says the bitrate is wrong",
+  "likely_cause": "It does not match the resolution you picked",
+  "first_try": "Use the bitrate on YouTube's list for that size",
+  "next_try": "Or lower the resolution",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-interlace",
+  "url": "https://patch.cold.fyi/stream/#st-interlace",
+  "symptom": "Comb lines on the stream",
+  "likely_cause": "Interlaced video. YouTube does not take it",
+  "first_try": "Set the camera or encoder to progressive",
+  "next_try": "De-interlace in the app",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-channels",
+  "url": "https://patch.cold.fyi/stream/#st-channels",
+  "symptom": "YouTube complains about audio channels",
+  "likely_cause": "More than two channels",
+  "first_try": "Send mono or stereo only",
+  "next_try": "Pick one audio stream",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-daily",
+  "url": "https://patch.cold.fyi/stream/#st-daily",
+  "symptom": "YouTube will not start another stream today",
+  "likely_cause": "There is a daily limit for each channel",
+  "first_try": "Go back to a stream that is already set up",
+  "next_try": "Wait, or ask YouTube for a higher limit",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-blackdc",
+  "url": "https://patch.cold.fyi/stream/#st-blackdc",
+  "symptom": "OBS on a Windows laptop: display capture is black",
+  "likely_cause": "Laptop has two graphics cards and OBS is on the wrong one",
+  "first_try": "Windows Settings, System, Display, Graphics. Add OBS, choose Power Saving",
+  "next_try": "For window or game capture choose High Performance",
+  "sources": [
+   {
+    "title": "OBS: GPU selection guide",
+    "url": "https://obsproject.com/kb/gpu-selection-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-macblack",
+  "url": "https://patch.cold.fyi/stream/#st-macblack",
+  "symptom": "OBS on a Mac: screen capture is black",
+  "likely_cause": "No permission for screen recording",
+  "first_try": "OBS Studio menu, Review App Permissions",
+  "next_try": "macOS 13 or later: use macOS Screen Capture as the source",
+  "sources": [
+   {
+    "title": "OBS: macOS permissions guide",
+    "url": "https://obsproject.com/kb/macos-permissions-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "OBS: display capture sources",
+    "url": "https://obsproject.com/kb/display-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-vpn",
+  "url": "https://patch.cold.fyi/stream/#st-vpn",
+  "symptom": "Stream is not steady and a VPN is running",
+  "likely_cause": "The VPN",
+  "first_try": "Turn it off",
+  "next_try": "Turn off \"network boost\" programs too",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-antivirus",
+  "url": "https://patch.cold.fyi/stream/#st-antivirus",
+  "symptom": "Stream drops at random on Windows",
+  "likely_cause": "Antivirus or firewall",
+  "first_try": "Turn it off for a minute to test, then add an exception for OBS",
+  "next_try": "Update the network driver",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-window",
+  "url": "https://patch.cold.fyi/stream/#st-window",
+  "symptom": "OBS window capture went blank",
+  "likely_cause": "The window's title changed or it closed",
+  "first_try": "Pick the window again",
+  "next_try": "Set the match priority to \"same type\"",
+  "sources": [
+   {
+    "title": "OBS: Window capture sources",
+    "url": "https://obsproject.com/kb/window-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-srt",
+  "url": "https://patch.cold.fyi/stream/#st-srt",
+  "symptom": "SRT link breaks up",
+  "likely_cause": "Latency is too low for the distance",
+  "first_try": "Raise latency. OBS says at least 2.5 times the round trip",
+  "next_try": "Check one end is caller and the other listener",
+  "sources": [
+   {
+    "title": "OBS: SRT protocol streaming guide",
+    "url": "https://obsproject.com/kb/srt-protocol-streaming-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-dynamic",
+  "url": "https://patch.cold.fyi/stream/#st-dynamic",
+  "symptom": "You cannot fix the network tonight",
+  "likely_cause": "-",
+  "first_try": "Settings, Advanced, Network. Turn on \"Dynamically change bitrate\"",
+  "next_try": "Quality goes down when the line is bad. It should not drop",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -19,6 +19,47 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The headphones only get what you send them. The cue button is the send. It is on each channel, and it stays as the last DJ left it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Cue is on for a channel with nothing playing",
+    "how_to_tell": "The light is on, on the wrong strip",
+    "what_to_do": "Press the one you want"
+   },
+   {
+    "cause": "Cue/master is turned right over to master",
+    "how_to_tell": "You hear the room",
+    "what_to_do": "Turn it toward cue"
+   },
+   {
+    "cause": "The headphone level is at zero",
+    "how_to_tell": "Light on, silence",
+    "what_to_do": "Turn it up from zero"
+   },
+   {
+    "cause": "You are in socket B with CUE A pressed",
+    "how_to_tell": "Two rows of cue buttons",
+    "what_to_do": "Press the other row"
+   }
+  ],
+  "see_rows": [
+   "hp-mix-master",
+   "hp-level",
+   "hp-ab",
+   "hp-split",
+   "hp-one-ear",
+   "hp-dead",
+   "hp-trim"
+  ],
+  "more_to_try": [
+   "Quick test: press cue on the channel that is playing in the room. If you hear that, the headphones are fine and your next track is not reaching its channel."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -91,6 +132,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Two knobs decide what you hear: one picks cue or master, the other sets how loud. Either at the end of its travel gives silence."
+  ],
+  "other_causes": [
+   {
+    "cause": "Plug not all the way in",
+    "how_to_tell": "One ear, or crackle",
+    "what_to_do": "Push it until it clicks"
+   },
+   {
+    "cause": "The adapter is bad",
+    "how_to_tell": "It works on a phone without it",
+    "what_to_do": "Swap the adapter"
+   }
+  ],
+  "see_rows": [
+   "hp-cue-off",
+   "hp-dead",
+   "hp-trim"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor"
   ]
  },
  {
@@ -139,6 +205,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A stereo plug has a tip, a ring and a sleeve. Half way in, one ear touches the wrong part."
+  ],
+  "other_causes": [
+   {
+    "cause": "Split cue is on",
+    "how_to_tell": "The other ear has something in it, just not what you expected",
+    "what_to_do": "Turn split off"
+   },
+   {
+    "cause": "The track itself is one-sided",
+    "how_to_tell": "Another track is fine in both ears",
+    "what_to_do": "Nothing to fix"
+   },
+   {
+    "cause": "The headphone cable is broken",
+    "how_to_tell": "It comes back when you bend it",
+    "what_to_do": "Another pair"
+   }
+  ],
+  "see_rows": [
+   "hp-split",
+   "hp-dead"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {

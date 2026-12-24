@@ -1,0 +1,148 @@
+[
+ {
+  "id": "pj-keystone",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-keystone",
+  "symptom": "Picture is a trapezoid",
+  "likely_cause": "Projector is not square to the screen",
+  "first_try": "Move it in front of the middle of the screen",
+  "next_try": "Use keystone or Quick Corner",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image is Not Rectangular",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_shape_wall_mount.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pj-blur",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-blur",
+  "symptom": "Projector is blurry",
+  "likely_cause": "Focus, or a dirty lens",
+  "first_try": "Focus it",
+  "next_try": "Clean the lens. Check it is not too near or too far",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image is Fuzzy or Blurry",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_blurry_no_auto_keystone.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pj-blur-key",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-blur-key",
+  "symptom": "Blurry on one side only",
+  "likely_cause": "Too much keystone",
+  "first_try": "Turn keystone down and move the projector",
+  "next_try": "Focus on the middle of the picture",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image is Fuzzy or Blurry",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_blurry_no_auto_keystone.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When the Image is Not Rectangular",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_shape_wall_mount.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pj-dim",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-dim",
+  "symptom": "Projector is dim",
+  "likely_cause": "Wrong color mode, or the light source is old",
+  "first_try": "Change the color mode",
+  "next_try": "Look at the lamp hours in the Info menu",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image Brightness or Colors are Incorrect",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_colors.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: colors in the projected image are wrong",
+    "url": "https://epson.com/faq/SPT_V11H224020~faq-67726",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pj-tint",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-tint",
+  "symptom": "Colors are wrong or yellow",
+  "likely_cause": "Loose cable, wrong signal format, or an old lamp",
+  "first_try": "Push the cable in at both ends",
+  "next_try": "Color mode, then lamp hours",
+  "sources": [
+   {
+    "title": "Epson: colors in the projected image are wrong",
+    "url": "https://epson.com/faq/SPT_V11H224020~faq-67726",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When the Image Brightness or Colors are Incorrect",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_colors.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pj-match",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-match",
+  "symptom": "Two projectors side by side do not match",
+  "likely_cause": "Different settings and different lamp age",
+  "first_try": "Set both to the same color mode",
+  "next_try": "Run the maker's calibration on both",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image Brightness or Colors are Incorrect",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_colors.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pj-ghost",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-ghost",
+  "symptom": "An old picture is still faintly there",
+  "likely_cause": "Afterimage",
+  "first_try": "Change to moving content",
+  "next_try": "Run Refresh Mode if it has one",
+  "sources": [
+   {
+    "title": "Epson: Solutions When an Afterimage Remains On the Projected Image",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_afterimage.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pj-locked",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-locked",
+  "symptom": "Projector ignores its own buttons",
+  "likely_cause": "Buttons are locked",
+  "first_try": "Use the remote",
+  "next_try": "Unlock them. The way is in its manual",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

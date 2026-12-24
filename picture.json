@@ -1,0 +1,320 @@
+[
+ {
+  "id": "pw-soft",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-soft",
+  "symptom": "Laptop picture is soft or the text is fuzzy",
+  "likely_cause": "Laptop is not at the screen's own resolution",
+  "first_try": "Set the laptop to the screen's native resolution",
+  "next_try": "Turn off scaling",
+  "sources": [
+   {
+    "title": "Extron: Understanding EDID",
+    "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When the Image is Fuzzy or Blurry",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_blurry_no_auto_keystone.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A screen has a fixed number of pixels. Send any other number and it has to guess the ones between. Text shows it first."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a projector and out of focus",
+    "how_to_tell": "Its own menu is soft too",
+    "what_to_do": "Focus it"
+   },
+   {
+    "cause": "The clip itself is small",
+    "how_to_tell": "The desktop is sharp and the clip is not",
+    "what_to_do": "A bigger file"
+   }
+  ],
+  "see_rows": [
+   "pw-640",
+   "pj-blur"
+  ],
+  "more_sources": [
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_blurry_no_auto_keystone.html",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_partial_image.html"
+  ]
+ },
+ {
+  "id": "pw-640",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-640",
+  "symptom": "Picture is huge and low quality, stuck at a small size",
+  "likely_cause": "The laptop could not read the screen's details and fell back",
+  "first_try": "Unplug and replug the video cable",
+  "next_try": "Take out splitters and switchers and try direct",
+  "sources": [
+   {
+    "title": "Extron: Understanding EDID",
+    "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-split",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-split",
+  "symptom": "Two screens on one splitter, one looks wrong",
+  "likely_cause": "The laptop reads details from only one of them",
+  "first_try": "Set a resolution both can show",
+  "next_try": "Use one output for each screen",
+  "sources": [
+   {
+    "title": "Extron: Understanding EDID",
+    "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A laptop reads one set of details per output. A splitter passes on one screen's and the other has to live with it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The splitter is weak",
+    "how_to_tell": "Straight into the laptop is fine",
+    "what_to_do": "Leave it out, or use a second output"
+   }
+  ],
+  "see_rows": [
+   "pw-soft",
+   "pw-640",
+   "bs-switch"
+  ],
+  "more_sources": [
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html"
+  ]
+ },
+ {
+  "id": "pw-stretch",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-stretch",
+  "symptom": "Circles are ovals",
+  "likely_cause": "Wrong aspect setting",
+  "first_try": "Press Aspect on the remote",
+  "next_try": "Check the composition is the same shape as the screen",
+  "sources": [
+   {
+    "title": "Epson: Solutions When Only a Partial Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_partial_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-cut",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-cut",
+  "symptom": "Edges are cut off, or only part of the picture shows",
+  "likely_cause": "Zoom, blanking, or a resolution that does not match",
+  "first_try": "Turn off zoom on the projector. Press Esc on its remote",
+  "next_try": "Check the laptop's resolution, then Blanking",
+  "sources": [
+   {
+    "title": "Epson: Solutions When Only a Partial Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_partial_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-mirror",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-mirror",
+  "symptom": "It shows the desktop, or the presenter's screen",
+  "likely_cause": "Mirror and extend are the wrong way round",
+  "first_try": "Windows key and P. Mac: Displays",
+  "next_try": "Send output again from the video app",
+  "sources": [
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-swap",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-swap",
+  "symptom": "Output is on the wrong screen",
+  "likely_cause": "The system numbers screens in any order",
+  "first_try": "Identify Displays in Resolume, or Identify in Windows",
+  "next_try": "Pick the right one in the output menu",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-flick-win",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-flick-win",
+  "symptom": "Windows laptop screen flickers",
+  "likely_cause": "Display driver or one app",
+  "first_try": "Open Task Manager. If it flickers too, it is the driver",
+  "next_try": "Windows key, Ctrl, Shift and B resets the graphics driver",
+  "sources": [
+   {
+    "title": "Microsoft: Troubleshoot screen flickering in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/troubleshoot-screen-flickering-in-windows-47d5b0a7-89ea-1321-ec47-dc262675fc7b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-spark",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-spark",
+  "symptom": "Sparkles, snow or lines on HDMI",
+  "likely_cause": "Cable is at its limit, or next to mains",
+  "first_try": "Move it away from power cable. Push both ends in",
+  "next_try": "Shorter cable. Take off any extension",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image Contains Noise or Static",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_noise.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HDMI at high rates has little room to spare. A long cable, an extension or a mains cable next to it eats that room."
+  ],
+  "other_causes": [
+   {
+    "cause": "The cable is not rated for the mode",
+    "how_to_tell": "Clean at 1080p, sparkles at 4K",
+    "what_to_do": "Run 1080p, or get a Premium one"
+   },
+   {
+    "cause": "Projector's power extension",
+    "how_to_tell": "It stops with the projector on a wall outlet",
+    "what_to_do": "Leave the extension off"
+   },
+   {
+    "cause": "Loose plug",
+    "how_to_tell": "It changes when you hold it",
+    "what_to_do": "Support the cable's weight"
+   }
+  ],
+  "see_rows": [
+   "bs-long",
+   "cb-hdmi-hs",
+   "cb-hdmi-prem"
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_noise.html",
+   "https://www.hdmi.org/resource/cables"
+  ]
+ },
+ {
+  "id": "pw-fps",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-fps",
+  "symptom": "Video stutters",
+  "likely_cause": "The computer cannot keep up",
+  "first_try": "Turn on Show FPS in Resolume. Under 30 is too much work",
+  "next_try": "Fewer layers and effects. Check it is using the strong graphics card",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Every frame has to be drawn in time. When it is not, the last one stays up. Layers, effects, big clips and extra screens all cost time."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is on the weak graphics card",
+    "how_to_tell": "Output menu, Show Display Info. Look at Renderer",
+    "what_to_do": "Set the app to the strong card"
+   },
+   {
+    "cause": "The codec is hard to play back",
+    "how_to_tell": "One clip stutters and others do not",
+    "what_to_do": "Convert it before the show"
+   },
+   {
+    "cause": "Network video",
+    "how_to_tell": "Only the NDI layer stutters",
+    "what_to_do": "See the NDI rows"
+   }
+  ],
+  "see_rows": [
+   "pw-tear",
+   "nd-wifi",
+   "st-encode"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/output-setup",
+   "https://docs.vidvox.net/vdmx_troubleshooting.html",
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "id": "pw-tear",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-tear",
+  "symptom": "Frame rate reads higher than the screen's refresh rate",
+  "likely_cause": "Output is not locked to the screen",
+  "first_try": "Check the count against the screen's refresh rate",
+  "next_try": "Set the same refresh rate for all screens",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-washed",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-washed",
+  "symptom": "Blacks are gray, or dark parts are crushed",
+  "likely_cause": "Sender and receiver disagree on the color range",
+  "first_try": "Change the color range on the capture card or player",
+  "next_try": "Match the signal format on the projector",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When the Image Brightness or Colors are Incorrect",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_colors.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

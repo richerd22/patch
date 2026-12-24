@@ -28,12 +28,14 @@
    1,
    2,
    3,
+   4,
    5,
    9,
    10,
    11,
    12,
-   13
+   13,
+   14
   ]
  },
  {
@@ -46,12 +48,12 @@
   "sources": [
    1,
    4,
-   11,
-   13,
+   12,
    14,
    15,
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -70,11 +72,12 @@
    6,
    7,
    10,
-   13,
-   18,
+   11,
+   14,
    19,
    20,
-   21
+   21,
+   22
   ]
  },
  {
@@ -87,8 +90,8 @@
   "sources": [
    1,
    3,
-   12,
-   21,
+   11,
+   13,
    22,
    23,
    24,
@@ -106,10 +109,11 @@
    3,
    4,
    8,
-   22,
+   23,
    26,
    27,
-   28
+   28,
+   29
   ]
  },
  {
@@ -122,7 +126,6 @@
   "sources": [
    1,
    4,
-   29,
    30,
    31,
    32,
@@ -137,7 +140,8 @@
    41,
    42,
    43,
-   44
+   44,
+   45
   ]
  },
  {
@@ -149,20 +153,20 @@
   "url": "https://patch.cold.fyi/pa-and-amps/",
   "sources": [
    1,
-   30,
    31,
    32,
-   34,
+   33,
    35,
    36,
-   45,
+   37,
    46,
    47,
    48,
    49,
    50,
    51,
-   52
+   52,
+   53
   ]
  },
  {
@@ -174,9 +178,9 @@
   "url": "https://patch.cold.fyi/everything-stopped/",
   "sources": [
    1,
-   45,
-   49,
-   51,
+   28,
+   46,
+   50,
    52,
    53,
    54,
@@ -277,9 +281,9 @@
   "sources": [
    1,
    5,
-   11,
    12,
-   22,
+   13,
+   23,
    25,
    67,
    71,
@@ -306,7 +310,7 @@
   "url": "https://patch.cold.fyi/new-or-updated-laptop/",
   "sources": [
    5,
-   21,
+   11,
    22,
    23,
    65,
@@ -356,7 +360,7 @@
   "url": "https://patch.cold.fyi/turntables-dvs/",
   "sources": [
    5,
-   22,
+   23,
    115,
    116,
    117,
@@ -449,20 +453,19 @@
   ]
  },
  {
-  "n": 27,
-  "slug": "crashed",
-  "title": "Crashed, froze, or will not open",
-  "part": "Under everything",
-  "description": "DJ, lighting or video software crashed, froze or will not open. What to do mid-show and what to save for later.",
-  "url": "https://patch.cold.fyi/crashed/",
+  "n": 21,
+  "slug": "black-screen",
+  "title": "Screen is black",
+  "part": "Video",
+  "description": "Screen or projector black: source, cable, adapter, EDID, HDCP, docks, output not enabled.",
+  "url": "https://patch.cold.fyi/black-screen/",
   "sources": [
-   5,
-   22,
-   67,
-   84,
-   92,
-   94,
-   107,
+   3,
+   11,
+   20,
+   23,
+   26,
+   77,
    156,
    157,
    158,
@@ -471,7 +474,119 @@
    161,
    162,
    163,
-   164
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172
+  ]
+ },
+ {
+  "n": 22,
+  "slug": "picture-wrong",
+  "title": "The picture is wrong",
+  "part": "Video",
+  "description": "LED wall tiles out, scrambled picture, wrong resolution, tearing, projector lamp, focus and keystone.",
+  "url": "https://patch.cold.fyi/picture-wrong/",
+  "sources": [
+   156,
+   158,
+   159,
+   161,
+   164,
+   167,
+   168,
+   169,
+   171,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   184,
+   185,
+   186,
+   187,
+   188,
+   189
+  ]
+ },
+ {
+  "n": 23,
+  "slug": "video-in",
+  "title": "The camera or other video is not arriving",
+  "part": "Video",
+  "description": "Capture card, camera, NDI, Syphon or Spout source not arriving.",
+  "url": "https://patch.cold.fyi/video-in/",
+  "sources": [
+   169,
+   177,
+   178,
+   189,
+   190,
+   191,
+   192,
+   193,
+   194,
+   195,
+   196
+  ]
+ },
+ {
+  "n": 27,
+  "slug": "crashed",
+  "title": "Crashed, froze, or will not open",
+  "part": "Under everything",
+  "description": "DJ, lighting or video software crashed, froze or will not open. What to do mid-show and what to save for later.",
+  "url": "https://patch.cold.fyi/crashed/",
+  "sources": [
+   5,
+   23,
+   67,
+   84,
+   92,
+   94,
+   107,
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205
+  ]
+ },
+ {
+  "n": 28,
+  "slug": "stream",
+  "title": "The stream",
+  "part": "Under everything",
+  "description": "Live stream dropping frames, out of sync, silent or muted.",
+  "url": "https://patch.cold.fyi/stream/",
+  "sources": [
+   190,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215
   ]
  }
 ]

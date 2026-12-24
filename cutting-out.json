@@ -35,6 +35,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "USB audio cannot wait and try again as a file copy can. A short loss in the cable is a hole in the sound."
+  ],
+  "other_causes": [
+   {
+    "cause": "Port is loose",
+    "how_to_tell": "It drops when you touch the laptop end and not the other",
+    "what_to_do": "Use another port"
+   },
+   {
+    "cause": "Windows switched the port off",
+    "how_to_tell": "It comes back after a second or two, with the connect sound",
+    "what_to_do": "Turn off USB power saving"
+   }
+  ],
+  "see_rows": [
+   "co-tap",
+   "co-hub",
+   "co-usb3",
+   "co-win-power"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+   "https://motu.com/techsupport/technotes/troubleshooting-windows-audio"
   ]
  },
  {
@@ -91,6 +116,45 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The buffer is the time the computer gets to prepare each bit of sound. Small means fast response and hard work. If it cannot finish in time you hear a click. Bigger gives it longer, and the controls feel a little later."
+  ],
+  "other_causes": [
+   {
+    "cause": "A driver is holding the processor",
+    "how_to_tell": "It crackles with nothing else open, at any buffer",
+    "what_to_do": "LatencyMon will name it"
+   },
+   {
+    "cause": "A generic driver",
+    "how_to_tell": "The maker has its own ASIO driver and you are not using it",
+    "what_to_do": "Install it. NI says it usually performs better"
+   },
+   {
+    "cause": "Laptop is on battery saver",
+    "how_to_tell": "It is fine on the charger",
+    "what_to_do": "Change the power plan"
+   },
+   {
+    "cause": "Analog crackle, not digital",
+    "how_to_tell": "It is there with the laptop out, or when you touch a cable",
+    "what_to_do": "Look for a bad plug"
+   }
+  ],
+  "see_rows": [
+   "co-win-power",
+   "co-rate",
+   "co-latencymon",
+   "co-background",
+   "co-usb3"
+  ],
+  "more_to_try": [
+   "Change one thing, then listen for a few minutes. NI's advice is to work through the list one at a time."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -107,6 +171,36 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The laptop is the same. What changed is the room: other power, other cables, more level, more heat."
+  ],
+  "other_causes": [
+   {
+    "cause": "Bass is shaking the plug",
+    "how_to_tell": "It drops on the kick",
+    "what_to_do": "Move it off the table with the speakers. New cable"
+   },
+   {
+    "cause": "The venue's cable",
+    "how_to_tell": "Your own cable is still in your bag",
+    "what_to_do": "Use yours"
+   },
+   {
+    "cause": "Streaming on the venue's network",
+    "how_to_tell": "Local files play clean",
+    "what_to_do": "Play local files"
+   }
+  ],
+  "see_rows": [
+   "co-tap",
+   "co-vibration",
+   "co-stream",
+   "co-power-plan",
+   "hb-charger"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
   ]
  },
  {
@@ -183,6 +277,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A sync program wakes up when it finds a network. At home it finished hours ago. At the club it starts when you do."
+  ],
+  "other_causes": [
+   {
+    "cause": "A new drive is being indexed",
+    "how_to_tell": "Mac, and you just copied music to it",
+    "what_to_do": "Leave it plugged in and awake until it finishes"
+   },
+   {
+    "cause": "The laptop is hot",
+    "how_to_tell": "Fans at full, and it gets worse through the set",
+    "what_to_do": "Give it air"
+   }
+  ],
+  "see_rows": [
+   "co-latencymon",
+   "co-crackle"
+  ],
+  "more_to_try": [
+   "Turn Wi-Fi off if you do not need it. That stops most of it in one go."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
   ]
  },
  {
@@ -355,6 +474,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "One wire inside has broken, or the contact is worn. It touches when it lies one way and not the other."
+  ],
+  "other_causes": [
+   {
+    "cause": "The socket on the mixer",
+    "how_to_tell": "A new cable does the same in that socket",
+    "what_to_do": "Use another channel"
+   }
+  ],
+  "see_rows": [
+   "ns-dirty-plug"
+  ],
+  "more_to_try": [
+   "Bin it or label it before you leave. Yamaha's point is that a bad cable put back in the bag comes to the next gig.",
+   "With time before doors, a cable tester for XLR, jack, RCA and Speakon finds it in seconds."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  }
 ]

@@ -1,0 +1,609 @@
+[
+ {
+  "id": "bs-input",
+  "url": "https://patch.cold.fyi/black-screen/#bs-input",
+  "symptom": "Screen says \"No Signal\"",
+  "likely_cause": "Wrong input, or the laptop is not sending",
+  "first_try": "Press Source and wait a few seconds",
+  "next_try": "Check the laptop is set to use a second screen",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "\"No Signal\" comes from the screen itself, so the screen works. It is listening on an input where nothing is arriving. Either it is listening in the wrong place or nothing is being sent."
+  ],
+  "other_causes": [
+   {
+    "cause": "The source is off or paused",
+    "how_to_tell": "Its own lights or screen are dark",
+    "what_to_do": "Turn it on and press play"
+   },
+   {
+    "cause": "The two never agreed on a format",
+    "how_to_tell": "It worked with another laptop",
+    "what_to_do": "Turn both off and on again, the screen first"
+   },
+   {
+    "cause": "The cable is too long or bad",
+    "how_to_tell": "A short one works",
+    "what_to_do": "Use the short one"
+   }
+  ],
+  "see_rows": [
+   "bs-pconly",
+   "bs-mac",
+   "bs-dock",
+   "bs-usbc",
+   "bs-count",
+   "bs-long"
+  ],
+  "more_to_try": [
+   "On an Epson with HDMI, change the HDMI EQ setting in the Signal I/O menu. For a thumb-sized streaming stick, set it to 1.",
+   "Last of all, reset the projector's settings. You will lose the shape and color settings somebody made."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf"
+  ]
+ },
+ {
+  "id": "bs-pconly",
+  "url": "https://patch.cold.fyi/black-screen/#bs-pconly",
+  "symptom": "Windows laptop, nothing on the big screen",
+  "likely_cause": "It is set to \"PC screen only\"",
+  "first_try": "Windows key and P, then Extend",
+  "next_try": "Settings, System, Display, Multiple displays, Detect",
+  "sources": [
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Windows has four modes: PC only, Duplicate, Extend, Second screen only. It remembers the last one. In PC only it sees the projector and sends it nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "Windows has not noticed the screen",
+    "how_to_tell": "Only one box in the Display settings",
+    "what_to_do": "Press Detect"
+   },
+   {
+    "cause": "Second screen only was picked by mistake",
+    "how_to_tell": "The laptop is dark and the wall has your desktop",
+    "what_to_do": "Windows key and P again"
+   }
+  ],
+  "see_rows": [
+   "bs-input",
+   "bs-dock",
+   "pw-swap"
+  ],
+  "more_to_try": [
+   "For Resolume and other video apps use Extend, not Duplicate. Set it before you open the app."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+   "https://resolume.com/support/en/output-setup"
+  ]
+ },
+ {
+  "id": "bs-mac",
+  "url": "https://patch.cold.fyi/black-screen/#bs-mac",
+  "symptom": "Mac, second screen stays dark",
+  "likely_cause": "The Mac has not detected it",
+  "first_try": "Unplug the screen from the Mac and from power, then plug both in",
+  "next_try": "System Settings, Displays, hold Option, click Detect Displays",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A Mac reads the screen's details when it is plugged in. If that did not work, it acts as if nothing is there. Unplugging makes it ask again."
+  ],
+  "other_causes": [
+   {
+    "cause": "The adapter does not carry video",
+    "how_to_tell": "It charges and does nothing else",
+    "what_to_do": "It has to support DisplayPort Alt Mode or Thunderbolt"
+   },
+   {
+    "cause": "It is set to a mode the screen cannot show",
+    "how_to_tell": "It went dark right after you changed a setting",
+    "what_to_do": "Go back to a lower one"
+   },
+   {
+    "cause": "The screen's own brightness is at zero",
+    "how_to_tell": "Very faint picture",
+    "what_to_do": "Its own buttons"
+   }
+  ],
+  "see_rows": [
+   "bs-allow",
+   "bs-lid",
+   "bs-count",
+   "bs-usbc",
+   "bs-dock"
+  ],
+  "more_to_try": [
+   "Put the Mac to sleep and wake it. Closing the lid for a few seconds does it.",
+   "Restart the Mac with the screen plugged in and on."
+  ],
+  "more_sources": [
+   "https://support.apple.com/102501",
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf"
+  ]
+ },
+ {
+  "id": "bs-allow",
+  "url": "https://patch.cold.fyi/black-screen/#bs-allow",
+  "symptom": "Mac laptop, new adapter, dark screen",
+  "likely_cause": "macOS asked to allow the accessory and nobody clicked",
+  "first_try": "Unlock the Mac, unplug, plug in, click Allow",
+  "next_try": "Plug straight in, no hub",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Allow accessories to connect to Mac",
+    "url": "https://support.apple.com/en-us/102282",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-lid",
+  "url": "https://patch.cold.fyi/black-screen/#bs-lid",
+  "symptom": "Screen goes off when the Mac's lid is closed",
+  "likely_cause": "Lid closed needs power, a keyboard and a mouse",
+  "first_try": "Open the lid",
+  "next_try": "Plug the charger in",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-mute",
+  "url": "https://patch.cold.fyi/black-screen/#bs-mute",
+  "symptom": "Projector is on, no picture, no menu",
+  "likely_cause": "A/V Mute is on, or the lens cap",
+  "first_try": "Press A/V Mute",
+  "next_try": "Take the cap off",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-notsup",
+  "url": "https://patch.cold.fyi/black-screen/#bs-notsup",
+  "symptom": "Screen says \"Not Supported\"",
+  "likely_cause": "Resolution or frame rate is higher than it can take",
+  "first_try": "Set the laptop to 1080p, 60 Hz",
+  "next_try": "Check the input signal setting on the projector",
+  "sources": [
+   {
+    "title": "Epson: Solutions When \"Not Supported\" Message Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_not_supported_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-dock",
+  "url": "https://patch.cold.fyi/black-screen/#bs-dock",
+  "symptom": "System sees the screen, Resolume's output on it is black",
+  "likely_cause": "The dock uses DisplayLink",
+  "first_try": "Plug the screen straight into the laptop",
+  "next_try": "Use a dock or adapter that is not DisplayLink",
+  "sources": [
+   {
+    "title": "Resolume: No output with a docking station",
+    "url": "https://resolume.com/support/en/no-output-with-docking-station",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DisplayLink sends compressed video over USB. Office work looks normal through it. Resolume says it does not suit live video."
+  ],
+  "other_causes": [
+   {
+    "cause": "The dock is fine and the output is off",
+    "how_to_tell": "Another app shows on that screen and Resolume says Disabled",
+    "what_to_do": "Turn the output on"
+   }
+  ],
+  "see_rows": [
+   "bs-res-full",
+   "bs-usbc",
+   "bs-count"
+  ],
+  "more_to_try": [
+   "Look on the dock or in its driver list for the word DisplayLink before the night, not during it."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/no-output-with-docking-station",
+   "https://resolume.com/support/en/output-setup"
+  ]
+ },
+ {
+  "id": "bs-usbc",
+  "url": "https://patch.cold.fyi/black-screen/#bs-usbc",
+  "symptom": "USB-C adapter, no picture",
+  "likely_cause": "The adapter or cable does not carry video",
+  "first_try": "Try an adapter made for video, from a known maker",
+  "next_try": "Use the laptop's HDMI port",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-count",
+  "url": "https://patch.cold.fyi/black-screen/#bs-count",
+  "symptom": "Mac: the second outside screen stays dark, the first is fine",
+  "likely_cause": "That Mac model has a limit on outside screens",
+  "first_try": "Unplug one and see if the other comes up",
+  "next_try": "Look up the limit for that exact model",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-switch",
+  "url": "https://patch.cold.fyi/black-screen/#bs-switch",
+  "symptom": "Picture drops when somebody switches source",
+  "likely_cause": "Screen and laptop lose each other's details during the switch",
+  "first_try": "Switch back, wait, switch again",
+  "next_try": "Unplug and replug the laptop end",
+  "sources": [
+   {
+    "title": "Extron: Understanding EDID",
+    "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The laptop asks the screen what it can show, through the same cable. Pull that away with a switcher and some laptops stop sending. Makers do not all handle this the same way."
+  ],
+  "other_causes": [
+   {
+    "cause": "The new source has a size the screen cannot take",
+    "how_to_tell": "The screen says Not Supported",
+    "what_to_do": "Lower it"
+   },
+   {
+    "cause": "VGA has no way to notice a screen coming back",
+    "how_to_tell": "It is a VGA cable",
+    "what_to_do": "Unplug and replug it"
+   }
+  ],
+  "see_rows": [
+   "pw-640",
+   "pw-split",
+   "bs-input"
+  ],
+  "more_to_try": [
+   "Switch only between sources set to the same resolution and rate."
+  ],
+  "more_sources": [
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_not_supported_message.html"
+  ]
+ },
+ {
+  "id": "bs-long",
+  "url": "https://patch.cold.fyi/black-screen/#bs-long",
+  "symptom": "It works on a short cable and not on the long one",
+  "likely_cause": "The signal does not make it",
+  "first_try": "Use the short cable and move the laptop",
+  "next_try": "Ask for SDI, fiber or HDBaseT for the long run",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HDBaseT Alliance: technology",
+    "url": "https://hdbaset.org/hdbaset-technology/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-ledall",
+  "url": "https://patch.cold.fyi/black-screen/#bs-ledall",
+  "symptom": "Whole LED wall is black",
+  "likely_cause": "Sender box has no power, no source, or it has hung",
+  "first_try": "Look at the sender box. Power cycle it and wait two to three minutes",
+  "next_try": "Put up the sender's own test pattern",
+  "sources": [
+   {
+    "title": "Daktronics: knowledge base DD3794817",
+    "url": "https://daktronics.com/en-us/support/kb/DD3794817",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The wall only shows what the sender box gives it. When all of it goes at once, look at what all of it shares: the sender, its power and its source."
+  ],
+  "other_causes": [
+   {
+    "cause": "The source stopped",
+    "how_to_tell": "Plug a small monitor into the same cable. Black there too",
+    "what_to_do": "Fix the laptop"
+   },
+   {
+    "cause": "Sender lost its settings",
+    "how_to_tell": "Its test pattern does not show on the wall",
+    "what_to_do": "Load the wall's settings again"
+   },
+   {
+    "cause": "The control computer lost the sender",
+    "how_to_tell": "No green icon in the software",
+    "what_to_do": "Another USB port, then another cable. The picture may still run without it"
+   }
+  ],
+  "see_rows": [
+   "bs-content",
+   "bs-ledpart",
+   "lw-test"
+  ],
+  "more_to_try": [
+   "Order that saves time: power lights, power cycle the sender and wait the full two or three minutes, test pattern, then the source."
+  ],
+  "more_sources": [
+   "https://daktronics.com/en-us/support/kb/DD3794817"
+  ]
+ },
+ {
+  "id": "bs-ledpart",
+  "url": "https://patch.cold.fyi/black-screen/#bs-ledpart",
+  "symptom": "Part of the LED wall is black",
+  "likely_cause": "Power or data stops at the first dark panel",
+  "first_try": "Find the first dark panel in the chain. Reseat its data and power plugs",
+  "next_try": "Swap the data cable going in",
+  "sources": [
+   {
+    "title": "Daktronics: knowledge base DD3794817",
+    "url": "https://daktronics.com/en-us/support/kb/DD3794817",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ViewSonic: LED modules not working right",
+    "url": "https://support.viewsonic.com/en/support/solutions/articles/33000270511-led-module-s-are-improperly-functioning-on-my-dvled-display-what-is-the-troubleshooting-process-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Panels are fed in a chain. Power and data go in one and out to the next. The first dark one is where it broke. The ones after it are only waiting."
+  ],
+  "other_causes": [
+   {
+    "cause": "Power, not data",
+    "how_to_tell": "In NovaLCT's Monitor tab, hover over the red block. It says which",
+    "what_to_do": "Check the plug on that panel's supply"
+   },
+   {
+    "cause": "Receiver card is dead",
+    "how_to_tell": "Power is good and a new cable changes nothing",
+    "what_to_do": "A technician swaps it and loads the settings"
+   },
+   {
+    "cause": "Cable worn out from being rigged many times",
+    "how_to_tell": "A new one fixes it",
+    "what_to_do": "Bin it"
+   }
+  ],
+  "see_rows": [
+   "lw-tile",
+   "lw-section"
+  ],
+  "when_to_stop": [
+   "Panels carry mains. Opening one, or swapping a supply, is for the wall's technician with the power off at the breaker."
+  ],
+  "more_sources": [
+   "https://daktronics.com/en-us/support/kb/DD3794817",
+   "https://support.viewsonic.com/en/support/solutions/articles/33000270511-led-module-s-are-improperly-functioning-on-my-dvled-display-what-is-the-troubleshooting-process-",
+   "https://www.daktronics.com/en-us/support/kb/DD3768578"
+  ]
+ },
+ {
+  "id": "bs-res-full",
+  "url": "https://patch.cold.fyi/black-screen/#bs-res-full",
+  "symptom": "Resolume is running, output screen shows the desktop",
+  "likely_cause": "Output is Disabled, or on the wrong screen",
+  "first_try": "Output menu, Identify Displays, then Fullscreen on the right one",
+  "next_try": "Quit Resolume, set up the screens in the system, start it again",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Resolume only offers the screens the system had when it started. Plug a projector in later and it may not be on the list."
+  ],
+  "other_causes": [
+   {
+    "cause": "Numbers do not match the order on the desk",
+    "how_to_tell": "Identify Displays puts a number on each",
+    "what_to_do": "Pick by that number"
+   },
+   {
+    "cause": "Displays are mirrored",
+    "how_to_tell": "Both show the same desktop",
+    "what_to_do": "Set them to Extend"
+   }
+  ],
+  "see_rows": [
+   "bs-res-ui",
+   "bs-dock",
+   "pw-swap"
+  ],
+  "more_to_try": [
+   "Leave Show Test Card on until you can see it on the wall. Then you know the whole path is good and only the content is left."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/output-setup"
+  ]
+ },
+ {
+  "id": "bs-res-ui",
+  "url": "https://patch.cold.fyi/black-screen/#bs-res-ui",
+  "symptom": "Resolume's output has covered the controls",
+  "likely_cause": "Fullscreen went to the main screen",
+  "first_try": "Ctrl Shift D. On a Mac, Cmd Shift D",
+  "next_try": "Pick the other screen in the Output menu",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-vdmx",
+  "url": "https://patch.cold.fyi/black-screen/#bs-vdmx",
+  "symptom": "VDMX: output does not show on the second screen",
+  "likely_cause": "It is held to one desktop space",
+  "first_try": "Right-click its Dock icon and choose All Desktops",
+  "next_try": "Windows menu, Full-Screen Options, switch the display on",
+  "sources": [
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-content",
+  "url": "https://patch.cold.fyi/black-screen/#bs-content",
+  "symptom": "Everything says it has a signal, still black",
+  "likely_cause": "The content is black",
+  "first_try": "Put up a test card",
+  "next_try": "Trigger another clip",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-sleep",
+  "url": "https://patch.cold.fyi/black-screen/#bs-sleep",
+  "symptom": "It was fine and went dark by itself",
+  "likely_cause": "Laptop or projector went to sleep",
+  "first_try": "Press the projector's power button once to wake it",
+  "next_try": "Wake the laptop. Check for a blank screen saver",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bs-prot",
+  "url": "https://patch.cold.fyi/black-screen/#bs-prot",
+  "symptom": "Everything works except one film or streaming site",
+  "likely_cause": "Copy protection. HDCP needs a compatible screen all the way along",
+  "first_try": "Play a file that is not protected",
+  "next_try": "There is no setting that fixes this",
+  "sources": [
+   {
+    "title": "Apple: Use HDMI with a Mac",
+    "url": "https://support.apple.com/en-us/108928",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Films and streaming sites can demand a check at every device on the way to the screen. One box that does not pass the check and the picture is withheld."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is not protection",
+    "how_to_tell": "Your own files are black too",
+    "what_to_do": "Go back to the top of this table"
+   }
+  ],
+  "see_rows": [
+   "vi-hdcp",
+   "bs-content"
+  ],
+  "when_to_stop": [
+   "Boxes sold to strip the protection are not covered here. Ask for a file you are allowed to show."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/108928",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html"
+  ]
+ }
+]

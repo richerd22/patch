@@ -1,0 +1,224 @@
+[
+ {
+  "id": "cb-hdmi-hs",
+  "url": "https://patch.cold.fyi/black-screen/#cb-hdmi-hs",
+  "cable_or_adapter": "HDMI, High Speed",
+  "carries": "1080p, and 4K at 30 Hz. Up to 10.2 Gbps",
+  "longest_run": "HDMI's page gives no length. Shorter is safer",
+  "how_it_usually_fails": "Black or sparkles at 4K 60",
+  "sources": [
+   {
+    "title": "HDMI.org: HDMI cables",
+    "url": "https://www.hdmi.org/resource/cables",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-hdmi-prem",
+  "url": "https://patch.cold.fyi/black-screen/#cb-hdmi-prem",
+  "cable_or_adapter": "HDMI, Premium High Speed",
+  "carries": "4K at 60 Hz with HDR. Up to 18 Gbps",
+  "longest_run": "HDMI's page gives no length",
+  "how_it_usually_fails": "No certification label. HDMI says to look for one on the pack",
+  "sources": [
+   {
+    "title": "HDMI.org: HDMI cables",
+    "url": "https://www.hdmi.org/resource/cables",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-hdmi-ultra",
+  "url": "https://patch.cold.fyi/black-screen/#cb-hdmi-ultra",
+  "cable_or_adapter": "HDMI, Ultra High Speed",
+  "carries": "8K at 60, 4K at 120. Up to 48 Gbps",
+  "longest_run": "HDMI's page gives no length",
+  "how_it_usually_fails": "Same. Scan the label to check it is real",
+  "sources": [
+   {
+    "title": "HDMI.org: HDMI cables",
+    "url": "https://www.hdmi.org/resource/cables",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-hdbt",
+  "url": "https://patch.cold.fyi/black-screen/#cb-hdbt",
+  "cable_or_adapter": "HDBaseT over network cable",
+  "carries": "Uncompressed video, control and power",
+  "longest_run": "100 m (328 ft)",
+  "how_it_usually_fails": "A box needed at both ends. It is not a network",
+  "sources": [
+   {
+    "title": "HDBaseT Alliance: technology",
+    "url": "https://hdbaset.org/hdbaset-technology/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-usbc-hdmi",
+  "url": "https://patch.cold.fyi/black-screen/#cb-usbc-hdmi",
+  "cable_or_adapter": "USB-C to HDMI adapter",
+  "carries": "Video, if the adapter and port support it",
+  "longest_run": "-",
+  "how_it_usually_fails": "Looks the same as one that only charges",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Use HDMI with a Mac",
+    "url": "https://support.apple.com/en-us/108928",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-displaylink",
+  "url": "https://patch.cold.fyi/black-screen/#cb-displaylink",
+  "cable_or_adapter": "USB dock with DisplayLink",
+  "carries": "Compressed video over USB",
+  "longest_run": "-",
+  "how_it_usually_fails": "Black output from live video apps",
+  "sources": [
+   {
+    "title": "Resolume: No output with a docking station",
+    "url": "https://resolume.com/support/en/no-output-with-docking-station",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-usb-ab",
+  "url": "https://patch.cold.fyi/black-screen/#cb-usb-ab",
+  "cable_or_adapter": "USB-A to USB-B",
+  "carries": "Audio, control and data for controllers and mixers",
+  "longest_run": "6 ft (about 1.8 m), says MOTU",
+  "how_it_usually_fails": "Worn plug that drops when bass hits",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-rca",
+  "url": "https://patch.cold.fyi/black-screen/#cb-rca",
+  "cable_or_adapter": "RCA, unbalanced",
+  "carries": "Line or phono sound",
+  "longest_run": "10 ft (3 m), says Rane",
+  "how_it_usually_fails": "Outer ring wears loose. Buzz on long runs",
+  "sources": [
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-xlr",
+  "url": "https://patch.cold.fyi/black-screen/#cb-xlr",
+  "cable_or_adapter": "XLR, balanced",
+  "carries": "Mic and line sound",
+  "longest_run": "Much longer than RCA",
+  "how_it_usually_fails": "Not latched. One wire broken inside",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-speakon",
+  "url": "https://patch.cold.fyi/black-screen/#cb-speakon",
+  "cable_or_adapter": "Speakon",
+  "carries": "Amp to speaker",
+  "longest_run": "-",
+  "how_it_usually_fails": "Pushed in and not turned until it locks",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-powercon",
+  "url": "https://patch.cold.fyi/black-screen/#cb-powercon",
+  "cable_or_adapter": "powerCON",
+  "carries": "Mains into and between boxes",
+  "longest_run": "-",
+  "how_it_usually_fails": "Pulled out live. The maker says never connect or disconnect it under load",
+  "sources": [
+   {
+    "title": "Neutrik: powerCON warning",
+    "url": "https://www.neutrik.com/en/product/nac3fca",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cb-minijack",
+  "url": "https://patch.cold.fyi/black-screen/#cb-minijack",
+  "cable_or_adapter": "Mini-jack to two jacks",
+  "carries": "Phone or laptop to a mixer",
+  "longest_run": "-",
+  "how_it_usually_fails": "A stereo plug into one balanced input cancels the vocal",
+  "sources": [
+   {
+    "title": "JBL Professional: Phase cancellation, balanced vs stereo",
+    "url": "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

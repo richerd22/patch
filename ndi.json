@@ -1,0 +1,254 @@
+[
+ {
+  "id": "nd-missing",
+  "url": "https://patch.cold.fyi/video-in/#nd-missing",
+  "symptom": "NDI source is not in the list",
+  "likely_cause": "Computers are not in the same address range, or Windows calls the network Public",
+  "first_try": "Check the first three numbers of both addresses match",
+  "next_try": "Windows: set the network to Private",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NDI docs: mDNS discovery",
+    "url": "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/mdns",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "NDI calls out on the local network and every sender answers. That call does not leave its own network, and Windows blocks it on a network marked Public. New networks start as Public."
+  ],
+  "other_causes": [
+   {
+    "cause": "The two cannot reach each other at all",
+    "how_to_tell": "Ping the other one's address. No reply",
+    "what_to_do": "Fix the network first, NDI later"
+   },
+   {
+    "cause": "Groups do not match",
+    "how_to_tell": "You see some sources and not others",
+    "what_to_do": "Public on both"
+   },
+   {
+    "cause": "Security software",
+    "how_to_tell": "It appears when that is off",
+    "what_to_do": "Add an exception"
+   },
+   {
+    "cause": "Work laptop on a company network",
+    "how_to_tell": "The network type cannot be changed",
+    "what_to_do": "Its IT people have to allow it"
+   }
+  ],
+  "see_rows": [
+   "nd-offline",
+   "nd-group",
+   "nd-server",
+   "nd-fw",
+   "vi-mac-net"
+  ],
+  "more_to_try": [
+   "Two laptops, one switch, no internet, Wi-Fi off. If NDI works there, the fault is in the house network."
+  ],
+  "more_sources": [
+   "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/mdns",
+   "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "id": "nd-offline",
+  "url": "https://patch.cold.fyi/video-in/#nd-offline",
+  "symptom": "NDI source shows in the list and says Offline, or 0x0",
+  "likely_cause": "Different address ranges. They see each other and cannot send",
+  "first_try": "Turn off every network adapter you are not using",
+  "next_try": "Give both an address by hand in the same range",
+  "sources": [
+   {
+    "title": "Resolume: NDI inputs and outputs",
+    "url": "https://resolume.com/support/en/NDI_inputs_and_outputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Finding a source and sending pixels are two different jobs. The first works across a mismatch. The second needs both in the same range. Resolume puts this at 99 per cent of cases."
+  ],
+  "other_causes": [
+   {
+    "cause": "It went out on the wrong adapter",
+    "how_to_tell": "Wi-Fi and cable are both on. A Mac picks Wi-Fi",
+    "what_to_do": "Turn Wi-Fi off"
+   },
+   {
+    "cause": "Firewall on the receiving side",
+    "how_to_tell": "Addresses match",
+    "what_to_do": "Let the app through"
+   },
+   {
+    "cause": "The network chip does not get on with the mode",
+    "how_to_tell": "Same range, no firewall, still offline",
+    "what_to_do": "Access Manager, Advanced, another Receive mode"
+   }
+  ],
+  "see_rows": [
+   "nd-missing",
+   "nd-fw",
+   "nd-wifi"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "id": "nd-wifi",
+  "url": "https://patch.cold.fyi/video-in/#nd-wifi",
+  "symptom": "NDI is choppy",
+  "likely_cause": "It is going over Wi-Fi",
+  "first_try": "Turn Wi-Fi off on both",
+  "next_try": "Gigabit cable all the way",
+  "sources": [
+   {
+    "title": "Resolume: NDI inputs and outputs",
+    "url": "https://resolume.com/support/en/NDI_inputs_and_outputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-full",
+  "url": "https://patch.cold.fyi/video-in/#nd-full",
+  "symptom": "NDI is fine with one source and breaks with several",
+  "likely_cause": "The network is full. One 1080p 60 stream is about 150 Mbps",
+  "first_try": "Send fewer, or smaller",
+  "next_try": "Gigabit switch, on its own network",
+  "sources": [
+   {
+    "title": "NDI: bandwidth",
+    "url": "https://docs.ndi.video/all/getting-started/white-paper/bandwidth",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A gigabit link carries several streams, not many. At about 150 Mbps each, six is near the end, and other traffic is on there too."
+  ],
+  "other_causes": [
+   {
+    "cause": "One old 100 Mbps switch in the path",
+    "how_to_tell": "Even one stream breaks",
+    "what_to_do": "Go round it"
+   },
+   {
+    "cause": "16-bit or alpha turned on",
+    "how_to_tell": "The format says YUVA or 16-bit",
+    "what_to_do": "8-bit YUV is lightest"
+   }
+  ],
+  "see_rows": [
+   "nd-wifi"
+  ],
+  "more_sources": [
+   "https://docs.ndi.video/all/getting-started/white-paper/bandwidth",
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "id": "nd-fw",
+  "url": "https://patch.cold.fyi/video-in/#nd-fw",
+  "symptom": "NDI connects and no picture comes",
+  "likely_cause": "Firewall or antivirus",
+  "first_try": "Turn it off for a minute to test, then add an exception",
+  "next_try": "Check both computers, not one",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-group",
+  "url": "https://patch.cold.fyi/video-in/#nd-group",
+  "symptom": "NDI: two computers see some sources and not others",
+  "likely_cause": "Different groups in Access Manager",
+  "first_try": "Set send and receive groups to Public on both",
+  "next_try": "Compare the multicast setting on both",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-server",
+  "url": "https://patch.cold.fyi/video-in/#nd-server",
+  "symptom": "NDI: a source vanished after somebody set up a Discovery Server",
+  "likely_cause": "One computer uses the server and the other does not",
+  "first_try": "Set both the same way",
+  "next_try": "Take the server address out of both",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NDI: discovery service",
+    "url": "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/discovery-server",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-screen",
+  "url": "https://patch.cold.fyi/video-in/#nd-screen",
+  "symptom": "NDI Screen Capture runs and nobody sees it",
+  "likely_cause": "Look on the same computer first",
+  "first_try": "Open Studio Monitor there. If you see it, the network is the fault",
+  "next_try": "Check the firewall and groups",
+  "sources": [
+   {
+    "title": "NDI: Screen Capture troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/screen-capture-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-sound",
+  "url": "https://patch.cold.fyi/video-in/#nd-sound",
+  "symptom": "NDI picture without sound",
+  "likely_cause": "Audio source is not picked",
+  "first_try": "Screen Capture settings, Audio Source",
+  "next_try": "Check the receiving app is not muted",
+  "sources": [
+   {
+    "title": "NDI: Screen Capture troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/screen-capture-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

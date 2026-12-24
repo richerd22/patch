@@ -1,0 +1,259 @@
+@master-down
+why: The meters on a mixer read the signal inside it. They can bounce all night with nothing leaving the box. Moving meters mean the decks, cables and channels are fine, and the fault is from the master knob onward. {xone23-man yam-live1}
+also: The amps or powered speakers have no power :: No lights on them :: Check their switches, plugs and the strip they share {yam-live1}
+also: The amps are turned down :: Lights on, volume knobs at zero :: Ask before raising them. Somebody may have set them {yam-live1}
+also: The amp is in protect :: A protect light is on :: Turn it off and look for a shorted speaker cable {yam-live1}
+see: wrong-output master-att ns-everything
+fix: Before you raise anything, bring the master down first. If the missing link comes back with the master up, the room gets all of it at once. {yam-live1}
+fix: Go down the chain in order and stop at the first box with no signal light: mixer, processor, amps, speakers. {yam-live1}
+
+@master-att
+why: The attenuator is a fixed cut after the meter, set in a menu. The mixer looks loud and sends less. Installers use it so a DJ at full does not overload what comes next. {djma9-man djmv5-man}
+also: The amps were turned down :: The mixer's value reads 0 dB :: Look at the amps, or ask who runs the PA {yam-live1}
+also: One of the two sides is missing :: Stand in front of each side. One is silent :: Go to the one-side row {yam-live1}
+see: sw-too-quiet ns-one-side
+stop: If nobody can say why it is set, ask the person who looks after the PA before you raise it mid-show. The extra level goes straight to the speakers. {djma9-man}
+
+@wrong-output
+why: Master, booth and monitor outputs often sit side by side with the same sockets. After a changeover it takes one hand in the dark to mix them up. {yam-live1}
+also: The cable is right and dead :: Swap left and right at the mixer. If silence moves, it is the cable :: Change the cable {yam-live1}
+also: An XLR is in but not latched, or a jack is half way :: It wiggles :: Push until it clicks {yam-live1}
+see: master-down ns-booth-only
+stop: Amps off before you pull or push any of these. Yamaha warns the pop can damage speakers. {yam-live1}
+
+@channel-input
+why: Each channel can listen to several sockets but only one at a time. If the selector is on USB and the deck is on the line input, the channel is waiting for something else. {djma9-man djm250-man}
+also: Trim is at zero :: The selector is right and the meter is flat :: Turn the trim up slowly {xone23-man}
+also: The deck is not playing out loud :: Its own output has nothing :: Put its cable on a channel you know works {yam-live1}
+also: The channel's cable is bad :: The same deck works on another cable :: Swap it {yam-live1}
+see: channel-trim source-stopped ns-new-dj ns-usb-mixer
+fix: Yamaha calls this a local fault: one channel, not the whole system. So leave the master and the amps alone and work only on that strip. {yam-live1}
+
+@crossfader-side
+why: The crossfader sits between the channel and the master. A channel assigned to side A is silent when the fader is hard over to B, with its own meter still moving. {xone23-man djma9-man}
+also: Channel fader is down :: The channel meter reads before the fader, so it moves anyway :: Raise it {xone23-man}
+also: The channel is assigned to a side and nobody uses the crossfader :: Assign switch is on A or B :: Set it to THRU {djma9-man}
+see: master-down eq-killed
+
+@eq-killed
+why: On many DJ mixers the EQ knobs can take a band almost all the way out. Three knobs down is close to silence, and the last DJ may have mixed out exactly like that. {djma9-man xone23-man}
+also: A filter or color effect is left on :: The knob is not at its middle click :: Center it {djma9-man}
+also: A phono source on a line input :: Very faint and thin on a turntable :: Switch the input to phono {xone23-man}
+see: channel-trim sw-no-highs
+fix: Reset the whole strip in one go: trim down, EQ to the middle, color to the middle, effects off, then bring the trim up. {djma9-man xone23-man}
+
+@ns-new-dj
+why: A changeover moves three things at once: the cable, the selector and the level. The last DJ's settings are still on the mixer when the new gear goes in. {djma9-man djmv5-man}
+also: The laptop picked its own speakers :: Music comes out of the laptop :: Pick the mixer in the software {rb-faq5}
+also: Their crossfader or fader habit is different :: The channel meter moves, the master does not :: Center the crossfader {xone23-man}
+also: The master was pulled down for the changeover :: Both meters move, the room is silent :: Bring it back slowly {yam-live1}
+see: ns-usb-mixer ns-laptop-itself channel-input
+fix: Listen on the headphones first. If you hear it there, the source and the selector are right and only the level is left. {djma9-man}
+
+@ns-everything
+why: When every channel goes at once, look for the one thing they share. That is the master section, the cable out of the mixer, the amps or the power. Four channels do not fail together. {yam-live1}
+also: Power strip tripped :: The strip's light is off :: Press its reset once after you take something off it. If it goes again, it is overloaded {yam-live1}
+also: A loose power cable at the back of one box :: That box is dark and its neighbors are lit :: Push it home {yam-live1}
+also: Monitor and main outputs were swapped :: The booth has sound and the room does not :: Swap back, amps off {yam-live1}
+see: master-down wrong-output power-loose
+stop: A fuse gets replaced once, with the type the maker lists, by someone who knows how. If the new one goes too, the box is broken. {yam-live1}
+
+@ns-one-side
+why: Left and right travel on separate cables from the mixer on. One side dead means one of those cables, one amp channel or one speaker. Swapping sides tells you which half of the chain to look at. {yam-live1}
+also: Balance or pan is hard over :: Nothing is broken. A knob is off center :: Center it {yam-live1}
+also: The source is one-sided :: It is only one channel, and the others play on both sides :: Look at that deck's own two cables {yam-live1}
+also: Protect mode on one amp :: A light on that amp :: Turn it off, look for a shorted speaker cable {yam-live1}
+see: ns-side-stays ns-speakon
+fix: Swap at one place at a time. First at the mixer output. If the fault stays on the same side, move on to the speaker end. {yam-live1}
+stop: Bring the master down and turn amps off before each swap. {yam-live1}
+
+@ns-side-stays
+why: The dead side did not follow the cable, so everything up to that cable works. What is left is the amp channel, the speaker cable or the speaker. {yam-live1}
+also: A shorted speaker cable has put the amp in protect :: Protect light on :: Amp off, take that cable out {yam-live1}
+also: Volume on that box is down :: The knob is not where its twin is :: Match them {yam-live1}
+fix: Passive speakers: with the amp off, swap the speaker cables at the amp. If the dead side moves now, the cable or the speaker is bad. {yam-live1}
+
+@ns-laptop-itself
+why: A computer sends sound to one place, and that choice does not always follow the cable you plug in. DJ software has its own setting on top of the system's. {apple-audio rb-faq5}
+also: The mixer is not in the list at all :: Look in the system's sound settings, not only the software's :: Now it is a driver, cable or port fault {rb-faq5 ms-nosnd}
+also: The device changed when a screen or headset was connected :: It worked ten minutes ago :: Choose it again {ms-nosnd}
+see: lc-cable ns-hdmi ns-rekordbox
+
+@ns-hdmi
+why: An HDMI cable carries sound as well as picture, so the computer sees the screen as one more speaker and may switch to it. {ms-nosnd}
+also: The software lost its device and did not pick it up again :: System setting is right, software setting is empty :: Reselect it {rb-faq5}
+see: ns-laptop-itself ns-loud-tab
+fix: After you connect any screen, check the sound device again. {ms-nosnd}
+
+@ns-usb-mixer
+why: Sound over USB needs three things to agree: the software sends to the mixer, the channel is set to USB, and it is the right USB port. Many mixers have two. {djma9-man djmv5-man}
+also: The laptop is in port B and the channel is set to port A :: The other USB position lights the meter :: Change the selector {djma9-man}
+also: A hub in between :: It works plugged in direct :: Leave the hub out {motu-win}
+also: The mixer is missing from the software's list :: No device by that name :: Go to the laptop chapter {rb-faq5}
+see: ns-rekordbox lc-cable channel-input
+
+@ns-booth-only
+why: The booth output has its own level, separate from the master. Nothing you do to the master will bring it back. {djma9-man}
+also: Booth speaker has no power :: Dark :: Its switch and plug {yam-live1}
+also: Booth and main were swapped at the mixer :: The booth plays when the master is raised :: Swap back, amps off {yam-live1}
+also: Aux master is down, if the booth is fed from a desk :: Other monitors on that desk work :: Raise that aux slowly {yam-live1}
+see: ns-aux-monitor wrong-output
+
+@ns-dirty-plug
+why: An RCA socket grips the plug by its outer ring. With use the ring spreads and the ground comes and goes. Yamaha says they fail often under heavy use. {yam-live1}
+also: The cable breaks inside, near the plug :: It cuts out when you bend the cable and not when you turn the plug :: Change the cable {yam-live1}
+also: The socket itself is loose :: A new cable does the same :: Use another input and label this one {yam-live1}
+see: co-plug-wiggle
+fix: Lay the cable so nothing pulls on the plug. {yam-live1}
+
+@hp-cue-off
+why: The headphones only get what you send them. The cue button is the send. It is on each channel, and it stays as the last DJ left it. {djma9-man xone23-man}
+also: Cue is on for a channel with nothing playing :: The light is on, on the wrong strip :: Press the one you want {djma9-man}
+also: Cue/master is turned right over to master :: You hear the room :: Turn it toward cue {djma9-man xone23-man}
+also: The headphone level is at zero :: Light on, silence :: Turn it up from zero {xone23-man}
+also: You are in socket B with CUE A pressed :: Two rows of cue buttons :: Press the other row {djma9-man}
+see: hp-mix-master hp-level hp-ab hp-split hp-one-ear hp-dead hp-trim
+fix: Quick test: press cue on the channel that is playing in the room. If you hear that, the headphones are fine and your next track is not reaching its channel. {djma9-man}
+
+@hp-level
+why: Two knobs decide what you hear: one picks cue or master, the other sets how loud. Either at the end of its travel gives silence. {xone23-man djma9-man}
+also: Plug not all the way in :: One ear, or crackle :: Push it until it clicks {ni-hp}
+also: The adapter is bad :: It works on a phone without it :: Swap the adapter {ni-hp}
+see: hp-cue-off hp-dead hp-trim
+
+@hp-one-ear
+why: A stereo plug has a tip, a ring and a sleeve. Half way in, one ear touches the wrong part. {ni-hp}
+also: Split cue is on :: The other ear has something in it, just not what you expected :: Turn split off {djma9-man}
+also: The track itself is one-sided :: Another track is fine in both ears :: Nothing to fix {ni-hp}
+also: The headphone cable is broken :: It comes back when you bend it :: Another pair {ni-hp}
+see: hp-split hp-dead
+
+@sw-master-red
+why: The mixer's output has a ceiling. Past it the tops of the waves are cut flat, and that sound goes to every speaker. No knob after the mixer can put it back. {djma9-man xone23-man}
+also: One channel is far hotter than the rest :: The channel meter is red too :: Turn its trim down first {djma9-man}
+also: The booth is too quiet and somebody is pushing the master to hear :: Ask :: Raise the booth level {djma9-man}
+also: The room is quiet because of the PA, so the master went up :: Meters full, room thin :: Whoever runs the PA raises it there {yam-live1}
+see: sw-channel-red sw-crush ns-booth-only
+stop: Keep it red for long and speakers fail. Too much signal for too long is the usual way they blow. {mnm-blow}
+fix: Listen in the headphones with cue off and master in. Clean there and bad in the room means the fault is after the mixer. {djma9-man}
+
+@sw-channel-red
+why: The trim sets level before anything else in the strip. If it clips there, pulling the fader down only makes the dirty sound quieter. {xone23-man djma9-man}
+also: EQ is boosted :: It goes red when the bass knob goes up :: Bring the EQ back to the middle, then trim {xone23-man}
+also: The source is sending too much :: Trim is nearly off and it is still red :: Lower the output of the source or its software {xone23-man}
+also: The track was made that loud :: Another track at the same trim is fine :: Trim down for that track {djma9-man}
+see: sw-line-phono sw-green-dirty
+
+@sw-green-dirty
+why: Each meter only reads its own point in the chain. Something before or after can clip with that meter in the green. So find the first place it sounds bad. {yam-live1}
+also: The file is bad :: Same place in the track, every time, on every deck :: Play something else {cdj3k-man}
+also: A speaker is damaged :: It is one box, not all :: Turn it down or off {mnm-blow}
+also: The amp input is overloaded :: All boxes on that amp are dirty, the headphones are clean :: Whoever runs the PA {yam-live1}
+also: Dirty stylus or bad ground on a turntable :: Only vinyl :: See the turntable chapter {xone23-man}
+see: sw-fx-return sw-low-rattle sw-line-phono
+
+@sw-line-phono
+why: A turntable's signal is tiny and thin in the bass. A phono input makes it much louder and puts the bass back. Do that to a CD player, which is already loud, and it breaks up at once. {xone23-man}
+also: The turntable has a built-in preamp and is in the phono input :: It is a turntable, and the trim does nothing :: See the row under this one {djma9-man}
+see: sw-phono-line sw-channel-red
+
+@sw-vocals-gone
+why: A balanced input takes two wires and keeps the difference between them. That is how it throws away hum. Feed it left and right instead and it throws away what they share: vocal, kick and bass, which sit in the middle. {jbl-phase}
+also: One speaker cable is wired backwards :: Bass is thin between two boxes and better in front of one :: Swap to a known good cable {jbl-phase}
+see: sw-aux-cable
+
+@sw-crush
+why: A limiter sits at the end and stops the level going over a line. Push harder and you get no more volume, only a flatter sound that breathes with the kick. {djma9-man xone23-man}
+also: The limiter is in the mixer :: The mixer's meter is against the top :: Turn the master down {djma9-man}
+also: It is in the amp or processor :: A limit light on the amp :: Turn down upstream {yam-live1}
+stop: Leave the limiter alone. Speakers mostly fail from too much signal for too long, and it is there to stop that. {mnm-blow}
+
+@sw-slow
+why: The computer hands sound over in small parcels. If the next parcel is not ready, there is a gap. With enough gaps the music sounds torn and slow. {ni-win}
+also: Sample rates do not match :: Pitch is wrong the whole time, not only when busy :: Set both to the same {ni-win}
+also: A hub or bad cable :: It gets better plugged in direct :: Change it {motu-win}
+see: co-crackle co-rate co-background
+
+@co-crackle
+why: The buffer is the time the computer gets to prepare each bit of sound. Small means fast response and hard work. If it cannot finish in time you hear a click. Bigger gives it longer, and the controls feel a little later. {ni-win}
+also: A driver is holding the processor :: It crackles with nothing else open, at any buffer :: LatencyMon will name it {ni-win}
+also: A generic driver :: The maker has its own ASIO driver and you are not using it :: Install it. NI says it usually performs better {ni-win}
+also: Laptop is on battery saver :: It is fine on the charger :: Change the power plan {ni-win}
+also: Analog crackle, not digital :: It is there with the laptop out, or when you touch a cable :: Look for a bad plug {yam-live1}
+see: co-win-power co-rate co-latencymon co-background co-usb3
+fix: Change one thing, then listen for a few minutes. NI's advice is to work through the list one at a time. {ni-win}
+
+@co-cable
+why: USB audio cannot wait and try again as a file copy can. A short loss in the cable is a hole in the sound. {djay-drop motu-win}
+also: Port is loose :: It drops when you touch the laptop end and not the other :: Use another port {djay-drop}
+also: Windows switched the port off :: It comes back after a second or two, with the connect sound :: Turn off USB power saving {motu-win}
+see: co-tap co-hub co-usb3 co-win-power
+
+@co-home-fine
+why: The laptop is the same. What changed is the room: other power, other cables, more level, more heat. {djay-drop}
+also: Bass is shaking the plug :: It drops on the kick :: Move it off the table with the speakers. New cable {djay-drop}
+also: The venue's cable :: Your own cable is still in your bag :: Use yours {djay-drop}
+also: Streaming on the venue's network :: Local files play clean :: Play local files {djay-drop}
+see: co-tap co-vibration co-stream co-power-plan hb-charger
+
+@co-background
+why: A sync program wakes up when it finds a network. At home it finished hours ago. At the club it starts when you do. {djay-drop}
+also: A new drive is being indexed :: Mac, and you just copied music to it :: Leave it plugged in and awake until it finishes {djay-drop}
+also: The laptop is hot :: Fans at full, and it gets worse through the set :: Give it air {djay-drop}
+see: co-latencymon co-crackle
+fix: Turn Wi-Fi off if you do not need it. That stops most of it in one go. {djay-drop}
+
+@co-plug-wiggle
+why: One wire inside has broken, or the contact is worn. It touches when it lies one way and not the other. {yam-live1}
+also: The socket on the mixer :: A new cable does the same in that socket :: Use another channel {yam-live1}
+see: ns-dirty-plug
+fix: Bin it or label it before you leave. Yamaha's point is that a bad cable put back in the bag comes to the next gig. {yam-live1}
+fix: With time before doors, a cable tester for XLR, jack, RCA and Speakon finds it in seconds. {yam-live1}
+
+@hb-mic-on
+why: An open mic hears the room, the monitors and the fans, all the time, and the mixer makes it louder. With music on you miss it. In a break you hear it. {xone23-man}
+also: It is starting to feed back :: One note that grows :: Pull the mic down now {xone23-man}
+also: Mic cable with a broken screen :: It buzzes with the mic itself switched off :: Swap the cable {rane110}
+also: Not the mic at all :: It stays with every channel down :: Go to the hum test {yam-live1}
+see: hb-find hb-loop hb-hiss
+fix: Pull down everything you are not using. Each open channel adds its own noise. {xone23-man yam-live1}
+
+@hb-find
+why: Every box joins the hum it makes to the hum it receives. Listening at the speaker tells you nothing about where it came in. Cutting the chain in half does. {yam-live1 whit-ground}
+also: It was there with only the amp on :: Mixer unplugged and it still hums :: Look at the amp, its lead and the socket {yam-live1}
+also: It comes when the mixer is connected, faders down :: The amp alone was clean :: Ground loop between the two {yam-live1}
+also: It comes with one fader :: Others are clean :: That source, its cable or its power supply {yam-live1}
+see: hb-loop hb-charger hb-turntable hb-mic-on hb-tv
+fix: Pull cables from the source end one at a time with the amps down. When it stops, you have the pair of boxes. {whit-ground}
+
+@hb-charger
+why: The charger chops mains into fast pulses. Some of that gets onto the ground wire in the USB cable and rides into the audio. It whines and pulses. It does not hum. {sos-laptop}
+also: Not the charger but the interface :: It still whines on battery :: Transformer DI on its outputs. Some interfaces are just worse {sos-laptop}
+also: A true ground loop :: A low steady hum, not a whine :: Same strip for the laptop and the mixer {yam-live1}
+also: A screen is plugged into the same laptop :: It stops when the video cable comes out :: Isolate the video or the audio, not the earth {whit-ground}
+see: hb-usb hb-loop hb-tv
+stop: Do not use a plug with the earth pin removed. It can go quiet and leave the metal live. {whit-ground yam-live1}
+
+@hb-loop
+why: Two boxes are joined by the audio cable and joined again through the earth in their power plugs. That makes a circle, and a small current runs round it all the time. When it gets into the audio you hear hum. {rane110 yam-live1}
+also: Unbalanced gear into balanced gear :: RCA at one end, XLR at the other :: Transformer box between them {rane110}
+also: The rack itself joins them :: It hums only when both are screwed in :: Isolate the audio line {rane110}
+also: Video or TV cable is the second path :: Unplug it and listen :: Isolator on that cable {whit-ground}
+see: hb-adaptor hb-tv hb-charger hb-long-rca
+fix: One strip for everything in the booth fixes many of these, if the outlet can carry the load. {yam-live1}
+fix: Use balanced cable all the way where both ends have it. It was made to ignore this. {rane110}
+stop: The earth pin stays. There is always another fix. {whit-ground yam-live1}
+
+@hb-dimmer
+why: A dimmer cuts slices out of the mains many times a second. Each cut is a sharp edge, and edges make noise in cables and in shared power. {whit-ground}
+also: Audio cable is lying next to lighting cable :: It changes when you move the audio cable :: Move it away. Cross, do not run beside {whit-ground}
+also: Sound and light share a circuit :: Full on or full off is quieter than half :: Another circuit {yam-live1}
+see: hb-moving-cable hb-neon
+stop: New circuits and anything inside a panel are an electrician's. {hse-elec}
+
+@hb-hiss
+why: Everything with an amplifier in it hisses a little. If the mixer sends too little and the amps are wide open, the amps turn the hiss up with the music. {yam-live1}
+also: A channel with nothing on it is up :: It drops when you pull that fader :: Leave it down {xone23-man}
+also: An effects unit is on with no signal :: It goes when you turn effects off :: Turn its output down {xone23-man}
+see: hb-mic-on hb-find
+stop: The amp settings belong to whoever set up the PA. Ask first. {yam-live1}

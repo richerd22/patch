@@ -1,0 +1,253 @@
+[
+ {
+  "id": "lw-test",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-test",
+  "symptom": "Wall shows solid colors, one after another",
+  "likely_cause": "It is in self-test",
+  "first_try": "In NovaLCT, Screen Control, set self-test to Normal and send",
+  "next_try": "Look for a test pattern in a box before the sender",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display, wanted content not showing",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3796906",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-section",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-section",
+  "symptom": "A whole block of the wall is the wrong color",
+  "likely_cause": "A receiver card lost its settings, or a bad network cable",
+  "first_try": "Send the receiver card settings to that block again",
+  "next_try": "Swap the cable into that card",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar, sections of modules discolored",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3367619",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each receiver card runs its own block, so a fault with straight edges points to one card or the cable into it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Bad tile upsetting its neighbors",
+    "how_to_tell": "The block is smaller than a card's area, and new settings change nothing",
+    "what_to_do": "Swap tiles one by one"
+   },
+   {
+    "cause": "New card has not read its dimming yet",
+    "how_to_tell": "Very bright white block just after a swap",
+    "what_to_do": "Go to test pattern and back"
+   },
+   {
+    "cause": "The content is that color",
+    "how_to_tell": "The block moves with the content",
+    "what_to_do": "Look at the laptop"
+   }
+  ],
+  "see_rows": [
+   "lw-line",
+   "lw-red",
+   "lw-one",
+   "lw-garble"
+  ],
+  "more_to_try": [
+   "After you send settings, switch to a test pattern and back. The cards pick them up faster.",
+   "Send to the one card, not to all. A wrong file sent to all takes the whole wall down with it."
+  ],
+  "more_sources": [
+   "https://www.daktronics.com/en-us/support/kb/DD3367619",
+   "https://www.daktronics.com/en-us/support/kb/000024748",
+   "https://www.daktronics.com/en-us/support/kb/DD3796906"
+  ]
+ },
+ {
+  "id": "lw-line",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-line",
+  "symptom": "Lines or marks on part of the wall",
+  "likely_cause": "Receiver card is not sitting right, or has the wrong file",
+  "first_try": "Send the settings again",
+  "next_try": "The wall's technician reseats the card",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar, lines or artifacts",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD4286408",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-red",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-red",
+  "symptom": "One module is solid red, solid black, or has white lines",
+  "likely_cause": "Receiver card is loose",
+  "first_try": "Wall technician, with the power off at the breaker",
+  "next_try": "Replace the card",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar, module stuck on red or white lines",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3768578",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-garble",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-garble",
+  "symptom": "Wall is checkered or scrambled after a part was swapped",
+  "likely_cause": "The new card has the wrong settings",
+  "first_try": "Load the settings from a card that works",
+  "next_try": "Load the wall's own file",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar, checkered or garbled display",
+    "url": "https://www.daktronics.com/en-us/support/kb/000024565",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-shift",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-shift",
+  "symptom": "Picture is in the wrong place or cut up",
+  "likely_cause": "Network cables are in the wrong ports on the sender",
+  "first_try": "Check them against the wiring drawing",
+  "next_try": "Send the wall's layout again",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display, wanted content not showing",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3796906",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-off",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-off",
+  "symptom": "Part of the content is off the edge",
+  "likely_cause": "Sender is set to the graphics card's size, not the wall's",
+  "first_try": "Set the source size to the wall",
+  "next_try": "Put the output at 0,0",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display, wanted content not showing",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3796906",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-wash",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-wash",
+  "symptom": "Wall looks washed out",
+  "likely_cause": "Gamma, brightness or color temperature",
+  "first_try": "Check those three on the sender",
+  "next_try": "Send plain white, then plain gray, and look again",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display, wanted content not showing",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3796906",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-dim",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-dim",
+  "symptom": "Wall dims by itself, now and then",
+  "likely_cause": "The light sensor is not getting enough power",
+  "first_try": "Ask who runs the wall if it has a light sensor",
+  "next_try": "They replace the supply for the sensor card",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display dims on and off",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3386196",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-one",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-one",
+  "symptom": "One bad tile makes its neighbors look wrong",
+  "likely_cause": "One module is upsetting the board they share",
+  "first_try": "Swap one tile with a tile from a good block",
+  "next_try": "Whichever tile takes the fault with it is the bad one",
+  "sources": [
+   {
+    "title": "Daktronics: one bad module affects the others",
+    "url": "https://www.daktronics.com/en-us/support/kb/000024748",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-cam",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-cam",
+  "symptom": "Wall looks fine by eye, bands or flicker on camera",
+  "likely_cause": "The camera's shutter and the light pulses do not line up",
+  "first_try": "Change the shutter speed",
+  "next_try": "Change the frame rate",
+  "sources": [
+   {
+    "title": "RED: Flicker-free video",
+    "url": "https://www.red.com/red-101/flicker-free-video-tutorial",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Most artificial light goes on and off very fast. Your eye joins it up. A camera takes slices, and if each slice catches a different amount you see bands."
+  ],
+  "other_causes": [
+   {
+    "cause": "Mains lamps near the wall",
+    "how_to_tell": "Only the parts they light flicker",
+    "what_to_do": "Shutter to match 50 or 60 Hz"
+   },
+   {
+    "cause": "LEDs with their own rate",
+    "how_to_tell": "No mains shutter speed fixes it",
+    "what_to_do": "Try speeds one by one on the camera's screen"
+   }
+  ],
+  "see_rows": [
+   "vi-flick"
+  ],
+  "more_to_try": [
+   "Always shoot a test and play it back before the show."
+  ],
+  "more_sources": [
+   "https://www.red.com/red-101/flicker-free-video-tutorial"
+  ]
+ },
+ {
+  "id": "lw-tile",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-tile",
+  "symptom": "One tile dead, rest fine",
+  "likely_cause": "Data cable into it, or the tile",
+  "first_try": "Swap the cable into that tile",
+  "next_try": "Swap the tile",
+  "sources": [
+   {
+    "title": "ViewSonic: LED modules not working right",
+    "url": "https://support.viewsonic.com/en/support/solutions/articles/33000270511-led-module-s-are-improperly-functioning-on-my-dvled-display-what-is-the-troubleshooting-process-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

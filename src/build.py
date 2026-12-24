@@ -162,7 +162,7 @@ def deep_html(rid, rowkeys, refs):
         h += f"<h4>{DEEPH['why']}</h4>" + "".join(f"<p>{inline(p[0], refs)}{cite(ky)}</p>" for p, ky in d["why"])
         o["why"] = [plain(p[0]) for p, _ in d["why"]]
     if d["also"] or d["see"]:
-        h += "<h4>What else it could be</h4><ul>" + "".join(f"<li><b>{inline(p[0], refs)}</b> <i>How to tell:</i> {inline(p[1], refs)} <i>Then:</i> {inline(p[2], refs)}{cite(ky)}</li>" for p, ky in d["also"])
+        h += "<h4>What else it could be</h4><ul>" + "".join(f"<li><b>{inline(p[0], refs)}</b><span class=ht><i>How to tell:</i> {inline(p[1], refs)}</span><span class=ht><i>Then:</i> {inline(p[2], refs)}{cite(ky)}</span></li>" for p, ky in d["also"])
         h += "".join(f"%%SEE:{x}%%" for x in d["see"]) + "</ul>"
         if d["also"]:
             o["other_causes"] = [{"cause": plain(p[0]), "how_to_tell": plain(p[1]), "what_to_do": plain(p[2])} for p, _ in d["also"]]

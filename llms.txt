@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-614 rows, 38 tables, 164 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
+729 rows, 47 tables, 215 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -25,7 +25,11 @@
 - [Lights flickering or doing their own thing](https://patch.cold.fyi/lights-flickering/): DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers.
 - [Haze, fog and the smoke detector](https://patch.cold.fyi/haze-and-fog/): Hazer or fogger not working, and what haze does to smoke detectors. Who to talk to before switching it on.
 - [Lasers](https://patch.cold.fyi/lasers/): Show laser will not fire, or needs stopping. What the interlock, key and e-stop do, and who may touch them.
+- [Screen is black](https://patch.cold.fyi/black-screen/): Screen or projector black: source, cable, adapter, EDID, HDCP, docks, output not enabled.
+- [The picture is wrong](https://patch.cold.fyi/picture-wrong/): LED wall tiles out, scrambled picture, wrong resolution, tearing, projector lamp, focus and keystone.
+- [The camera or other video is not arriving](https://patch.cold.fyi/video-in/): Capture card, camera, NDI, Syphon or Spout source not arriving.
 - [Crashed, froze, or will not open](https://patch.cold.fyi/crashed/): DJ, lighting or video software crashed, froze or will not open. What to do mid-show and what to save for later.
+- [The stream](https://patch.cold.fyi/stream/): Live stream dropping frames, out of sync, silent or muted.
 
 ## Data
 - Walk it back, one stage at a time: https://patch.cold.fyi/walk-back.json
@@ -65,7 +69,16 @@
 - Laser faults: https://patch.cold.fyi/lasers.json
 - Laser classes: https://patch.cold.fyi/laser-class.json
 - Laser rules by place: https://patch.cold.fyi/laser-who.json
+- Black screen, one question at a time: https://patch.cold.fyi/black-tree.json
+- Black screen: https://patch.cold.fyi/black.json
+- Cables and adapters: https://patch.cold.fyi/cables.json
+- Any screen: https://patch.cold.fyi/picture.json
+- Projectors: https://patch.cold.fyi/projector.json
+- LED walls: https://patch.cold.fyi/ledwall.json
+- Capture cards and cameras: https://patch.cold.fyi/capture.json
+- NDI and video over the network: https://patch.cold.fyi/ndi.json
 - Software crashes: https://patch.cold.fyi/crashed.json
+- Stream faults: https://patch.cold.fyi/stream.json
 - Every row: https://patch.cold.fyi/rows.json
 - Table index: https://patch.cold.fyi/tables.json
 - Sources: https://patch.cold.fyi/sources.json

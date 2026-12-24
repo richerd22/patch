@@ -1,0 +1,164 @@
+[
+ {
+  "id": "bt-power",
+  "url": "https://patch.cold.fyi/black-screen/#bt-power",
+  "ask": "Does the screen, wall or projector have a light on?",
+  "yes": "go to bt-menu: Go on",
+  "no": "Power, switch, plug, then the strip it is on",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Daktronics: knowledge base DD3794817",
+    "url": "https://daktronics.com/en-us/support/kb/DD3794817",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bt-menu",
+  "url": "https://patch.cold.fyi/black-screen/#bt-menu",
+  "ask": "Press Menu on the projector or screen. Does its own menu show up?",
+  "yes": "go to bt-input: The screen works. Go on",
+  "no": "go to bt-mute: Go on",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bt-mute",
+  "url": "https://patch.cold.fyi/black-screen/#bt-mute",
+  "ask": "Projector: is the lens cap off, and did you press A/V Mute once to check?",
+  "yes": "Turn the projector off and on again. If the menu still does not show, it is the projector",
+  "no": "Take the cap off. Press A/V Mute",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bt-input",
+  "url": "https://patch.cold.fyi/black-screen/#bt-input",
+  "ask": "Is it set to the input the cable is in?",
+  "yes": "go to bt-laptop: Go on",
+  "no": "Press Source or Input until you land on it",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bt-laptop",
+  "url": "https://patch.cold.fyi/black-screen/#bt-laptop",
+  "ask": "Is the laptop set to use a second screen?",
+  "yes": "go to bt-direct: Go on",
+  "no": "Windows: Windows key and P, then Extend or Duplicate. Mac: System Settings, Displays",
+  "sources": [
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Displaying from a PC laptop",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/tasks/problem_displaying_pc_laptop.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bt-direct",
+  "url": "https://patch.cold.fyi/black-screen/#bt-direct",
+  "ask": "Does it work with the laptop plugged straight in, with no dock, splitter or switcher?",
+  "yes": "Put the boxes back one at a time. The last one you added is the fault",
+  "no": "go to bt-cable: Go on",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bt-cable",
+  "url": "https://patch.cold.fyi/black-screen/#bt-cable",
+  "ask": "Does a different, shorter cable work?",
+  "yes": "Bin the old one",
+  "no": "go to bt-res: Go on",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bt-res",
+  "url": "https://patch.cold.fyi/black-screen/#bt-res",
+  "ask": "Does it work at 1080p, 60 Hz?",
+  "yes": "The screen or the cable cannot take what you had set. Leave it at 1080p",
+  "no": "Try another laptop. If that works, the fault is in the first one",
+  "sources": [
+   {
+    "title": "Epson: Solutions When \"Not Supported\" Message Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_not_supported_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

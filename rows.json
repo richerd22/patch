@@ -216,6 +216,39 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The meters on a mixer read the signal inside it. They can bounce all night with nothing leaving the box. Moving meters mean the decks, cables and channels are fine, and the fault is from the master knob onward."
+  ],
+  "other_causes": [
+   {
+    "cause": "The amps or powered speakers have no power",
+    "how_to_tell": "No lights on them",
+    "what_to_do": "Check their switches, plugs and the strip they share"
+   },
+   {
+    "cause": "The amps are turned down",
+    "how_to_tell": "Lights on, volume knobs at zero",
+    "what_to_do": "Ask before raising them. Somebody may have set them"
+   },
+   {
+    "cause": "The amp is in protect",
+    "how_to_tell": "A protect light is on",
+    "what_to_do": "Turn it off and look for a shorted speaker cable"
+   }
+  ],
+  "see_rows": [
+   "wrong-output",
+   "master-att",
+   "ns-everything"
+  ],
+  "more_to_try": [
+   "Before you raise anything, bring the master down first. If the missing link comes back with the master up, the room gets all of it at once.",
+   "Go down the chain in order and stop at the first box with no signal light: mixer, processor, amps, speakers."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -246,6 +279,33 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The attenuator is a fixed cut after the meter, set in a menu. The mixer looks loud and sends less. Installers use it so a DJ at full does not overload what comes next."
+  ],
+  "other_causes": [
+   {
+    "cause": "The amps were turned down",
+    "how_to_tell": "The mixer's value reads 0 dB",
+    "what_to_do": "Look at the amps, or ask who runs the PA"
+   },
+   {
+    "cause": "One of the two sides is missing",
+    "how_to_tell": "Stand in front of each side. One is silent",
+    "what_to_do": "Go to the one-side row"
+   }
+  ],
+  "see_rows": [
+   "sw-too-quiet",
+   "ns-one-side"
+  ],
+  "when_to_stop": [
+   "If nobody can say why it is set, ask the person who looks after the PA before you raise it mid-show. The extra level goes straight to the speakers."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -264,6 +324,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Master, booth and monitor outputs often sit side by side with the same sockets. After a changeover it takes one hand in the dark to mix them up."
+  ],
+  "other_causes": [
+   {
+    "cause": "The cable is right and dead",
+    "how_to_tell": "Swap left and right at the mixer. If silence moves, it is the cable",
+    "what_to_do": "Change the cable"
+   },
+   {
+    "cause": "An XLR is in but not latched, or a jack is half way",
+    "how_to_tell": "It wiggles",
+    "what_to_do": "Push until it clicks"
+   }
+  ],
+  "see_rows": [
+   "master-down",
+   "ns-booth-only"
+  ],
+  "when_to_stop": [
+   "Amps off before you pull or push any of these. Yamaha warns the pop can damage speakers."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -288,6 +373,41 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Each channel can listen to several sockets but only one at a time. If the selector is on USB and the deck is on the line input, the channel is waiting for something else."
+  ],
+  "other_causes": [
+   {
+    "cause": "Trim is at zero",
+    "how_to_tell": "The selector is right and the meter is flat",
+    "what_to_do": "Turn the trim up slowly"
+   },
+   {
+    "cause": "The deck is not playing out loud",
+    "how_to_tell": "Its own output has nothing",
+    "what_to_do": "Put its cable on a channel you know works"
+   },
+   {
+    "cause": "The channel's cable is bad",
+    "how_to_tell": "The same deck works on another cable",
+    "what_to_do": "Swap it"
+   }
+  ],
+  "see_rows": [
+   "channel-trim",
+   "source-stopped",
+   "ns-new-dj",
+   "ns-usb-mixer"
+  ],
+  "more_to_try": [
+   "Yamaha calls this a local fault: one channel, not the whole system. So leave the master and the amps alone and work only on that strip."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://imagescdn.juno.co.uk/manual/642661-01U.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -336,6 +456,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The crossfader sits between the channel and the master. A channel assigned to side A is silent when the fader is hard over to B, with its own meter still moving."
+  ],
+  "other_causes": [
+   {
+    "cause": "Channel fader is down",
+    "how_to_tell": "The channel meter reads before the fader, so it moves anyway",
+    "what_to_do": "Raise it"
+   },
+   {
+    "cause": "The channel is assigned to a side and nobody uses the crossfader",
+    "how_to_tell": "Assign switch is on A or B",
+    "what_to_do": "Set it to THRU"
+   }
+  ],
+  "see_rows": [
+   "master-down",
+   "eq-killed"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -360,6 +503,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "On many DJ mixers the EQ knobs can take a band almost all the way out. Three knobs down is close to silence, and the last DJ may have mixed out exactly like that."
+  ],
+  "other_causes": [
+   {
+    "cause": "A filter or color effect is left on",
+    "how_to_tell": "The knob is not at its middle click",
+    "what_to_do": "Center it"
+   },
+   {
+    "cause": "A phono source on a line input",
+    "how_to_tell": "Very faint and thin on a turntable",
+    "what_to_do": "Switch the input to phono"
+   }
+  ],
+  "see_rows": [
+   "channel-trim",
+   "sw-no-highs"
+  ],
+  "more_to_try": [
+   "Reset the whole strip in one go: trim down, EQ to the middle, color to the middle, effects off, then bring the trim up."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -450,6 +619,41 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A changeover moves three things at once: the cable, the selector and the level. The last DJ's settings are still on the mixer when the new gear goes in."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop picked its own speakers",
+    "how_to_tell": "Music comes out of the laptop",
+    "what_to_do": "Pick the mixer in the software"
+   },
+   {
+    "cause": "Their crossfader or fader habit is different",
+    "how_to_tell": "The channel meter moves, the master does not",
+    "what_to_do": "Center the crossfader"
+   },
+   {
+    "cause": "The master was pulled down for the changeover",
+    "how_to_tell": "Both meters move, the room is silent",
+    "what_to_do": "Bring it back slowly"
+   }
+  ],
+  "see_rows": [
+   "ns-usb-mixer",
+   "ns-laptop-itself",
+   "channel-input"
+  ],
+  "more_to_try": [
+   "Listen on the headphones first. If you hear it there, the source and the selector are right and only the level is left."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -468,6 +672,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "When every channel goes at once, look for the one thing they share. That is the master section, the cable out of the mixer, the amps or the power. Four channels do not fail together."
+  ],
+  "other_causes": [
+   {
+    "cause": "Power strip tripped",
+    "how_to_tell": "The strip's light is off",
+    "what_to_do": "Press its reset once after you take something off it. If it goes again, it is overloaded"
+   },
+   {
+    "cause": "A loose power cable at the back of one box",
+    "how_to_tell": "That box is dark and its neighbors are lit",
+    "what_to_do": "Push it home"
+   },
+   {
+    "cause": "Monitor and main outputs were swapped",
+    "how_to_tell": "The booth has sound and the room does not",
+    "what_to_do": "Swap back, amps off"
+   }
+  ],
+  "see_rows": [
+   "master-down",
+   "wrong-output",
+   "power-loose"
+  ],
+  "when_to_stop": [
+   "A fuse gets replaced once, with the type the maker lists, by someone who knows how. If the new one goes too, the box is broken."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -486,6 +721,39 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Left and right travel on separate cables from the mixer on. One side dead means one of those cables, one amp channel or one speaker. Swapping sides tells you which half of the chain to look at."
+  ],
+  "other_causes": [
+   {
+    "cause": "Balance or pan is hard over",
+    "how_to_tell": "Nothing is broken. A knob is off center",
+    "what_to_do": "Center it"
+   },
+   {
+    "cause": "The source is one-sided",
+    "how_to_tell": "It is only one channel, and the others play on both sides",
+    "what_to_do": "Look at that deck's own two cables"
+   },
+   {
+    "cause": "Protect mode on one amp",
+    "how_to_tell": "A light on that amp",
+    "what_to_do": "Turn it off, look for a shorted speaker cable"
+   }
+  ],
+  "see_rows": [
+   "ns-side-stays",
+   "ns-speakon"
+  ],
+  "more_to_try": [
+   "Swap at one place at a time. First at the mixer output. If the fault stays on the same side, move on to the speaker end."
+  ],
+  "when_to_stop": [
+   "Bring the master down and turn amps off before each swap."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -504,6 +772,27 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The dead side did not follow the cable, so everything up to that cable works. What is left is the amp channel, the speaker cable or the speaker."
+  ],
+  "other_causes": [
+   {
+    "cause": "A shorted speaker cable has put the amp in protect",
+    "how_to_tell": "Protect light on",
+    "what_to_do": "Amp off, take that cable out"
+   },
+   {
+    "cause": "Volume on that box is down",
+    "how_to_tell": "The knob is not where its twin is",
+    "what_to_do": "Match them"
+   }
+  ],
+  "more_to_try": [
+   "Passive speakers: with the amp off, swap the speaker cables at the amp. If the dead side moves now, the cable or the speaker is bad."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -552,6 +841,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A computer sends sound to one place, and that choice does not always follow the cable you plug in. DJ software has its own setting on top of the system's."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mixer is not in the list at all",
+    "how_to_tell": "Look in the system's sound settings, not only the software's",
+    "what_to_do": "Now it is a driver, cable or port fault"
+   },
+   {
+    "cause": "The device changed when a screen or headset was connected",
+    "how_to_tell": "It worked ten minutes ago",
+    "what_to_do": "Choose it again"
+   }
+  ],
+  "see_rows": [
+   "lc-cable",
+   "ns-hdmi",
+   "ns-rekordbox"
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+   "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows"
   ]
  },
  {
@@ -570,6 +884,27 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "An HDMI cable carries sound as well as picture, so the computer sees the screen as one more speaker and may switch to it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The software lost its device and did not pick it up again",
+    "how_to_tell": "System setting is right, software setting is empty",
+    "what_to_do": "Reselect it"
+   }
+  ],
+  "see_rows": [
+   "ns-laptop-itself",
+   "ns-loud-tab"
+  ],
+  "more_to_try": [
+   "After you connect any screen, check the sound device again."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
   ]
  },
  {
@@ -612,6 +947,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Sound over USB needs three things to agree: the software sends to the mixer, the channel is set to USB, and it is the right USB port. Many mixers have two."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop is in port B and the channel is set to port A",
+    "how_to_tell": "The other USB position lights the meter",
+    "what_to_do": "Change the selector"
+   },
+   {
+    "cause": "A hub in between",
+    "how_to_tell": "It works plugged in direct",
+    "what_to_do": "Leave the hub out"
+   },
+   {
+    "cause": "The mixer is missing from the software's list",
+    "how_to_tell": "No device by that name",
+    "what_to_do": "Go to the laptop chapter"
+   }
+  ],
+  "see_rows": [
+   "ns-rekordbox",
+   "lc-cable",
+   "channel-input"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+   "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
   ]
  },
  {
@@ -684,6 +1050,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The booth output has its own level, separate from the master. Nothing you do to the master will bring it back."
+  ],
+  "other_causes": [
+   {
+    "cause": "Booth speaker has no power",
+    "how_to_tell": "Dark",
+    "what_to_do": "Its switch and plug"
+   },
+   {
+    "cause": "Booth and main were swapped at the mixer",
+    "how_to_tell": "The booth plays when the master is raised",
+    "what_to_do": "Swap back, amps off"
+   },
+   {
+    "cause": "Aux master is down, if the booth is fed from a desk",
+    "how_to_tell": "Other monitors on that desk work",
+    "what_to_do": "Raise that aux slowly"
+   }
+  ],
+  "see_rows": [
+   "ns-aux-monitor",
+   "wrong-output"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -708,6 +1102,30 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "An RCA socket grips the plug by its outer ring. With use the ring spreads and the ground comes and goes. Yamaha says they fail often under heavy use."
+  ],
+  "other_causes": [
+   {
+    "cause": "The cable breaks inside, near the plug",
+    "how_to_tell": "It cuts out when you bend the cable and not when you turn the plug",
+    "what_to_do": "Change the cable"
+   },
+   {
+    "cause": "The socket itself is loose",
+    "how_to_tell": "A new cable does the same",
+    "what_to_do": "Use another input and label this one"
+   }
+  ],
+  "see_rows": [
+   "co-plug-wiggle"
+  ],
+  "more_to_try": [
+   "Lay the cable so nothing pulls on the plug."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -768,6 +1186,47 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The headphones only get what you send them. The cue button is the send. It is on each channel, and it stays as the last DJ left it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Cue is on for a channel with nothing playing",
+    "how_to_tell": "The light is on, on the wrong strip",
+    "what_to_do": "Press the one you want"
+   },
+   {
+    "cause": "Cue/master is turned right over to master",
+    "how_to_tell": "You hear the room",
+    "what_to_do": "Turn it toward cue"
+   },
+   {
+    "cause": "The headphone level is at zero",
+    "how_to_tell": "Light on, silence",
+    "what_to_do": "Turn it up from zero"
+   },
+   {
+    "cause": "You are in socket B with CUE A pressed",
+    "how_to_tell": "Two rows of cue buttons",
+    "what_to_do": "Press the other row"
+   }
+  ],
+  "see_rows": [
+   "hp-mix-master",
+   "hp-level",
+   "hp-ab",
+   "hp-split",
+   "hp-one-ear",
+   "hp-dead",
+   "hp-trim"
+  ],
+  "more_to_try": [
+   "Quick test: press cue on the channel that is playing in the room. If you hear that, the headphones are fine and your next track is not reaching its channel."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -846,6 +1305,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Two knobs decide what you hear: one picks cue or master, the other sets how loud. Either at the end of its travel gives silence."
+  ],
+  "other_causes": [
+   {
+    "cause": "Plug not all the way in",
+    "how_to_tell": "One ear, or crackle",
+    "what_to_do": "Push it until it clicks"
+   },
+   {
+    "cause": "The adapter is bad",
+    "how_to_tell": "It works on a phone without it",
+    "what_to_do": "Swap the adapter"
+   }
+  ],
+  "see_rows": [
+   "hp-cue-off",
+   "hp-dead",
+   "hp-trim"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor"
   ]
  },
  {
@@ -900,6 +1384,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A stereo plug has a tip, a ring and a sleeve. Half way in, one ear touches the wrong part."
+  ],
+  "other_causes": [
+   {
+    "cause": "Split cue is on",
+    "how_to_tell": "The other ear has something in it, just not what you expected",
+    "what_to_do": "Turn split off"
+   },
+   {
+    "cause": "The track itself is one-sided",
+    "how_to_tell": "Another track is fine in both ears",
+    "what_to_do": "Nothing to fix"
+   },
+   {
+    "cause": "The headphone cable is broken",
+    "how_to_tell": "It comes back when you bend it",
+    "what_to_do": "Another pair"
+   }
+  ],
+  "see_rows": [
+   "hp-split",
+   "hp-dead"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -1080,6 +1592,43 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The mixer's output has a ceiling. Past it the tops of the waves are cut flat, and that sound goes to every speaker. No knob after the mixer can put it back."
+  ],
+  "other_causes": [
+   {
+    "cause": "One channel is far hotter than the rest",
+    "how_to_tell": "The channel meter is red too",
+    "what_to_do": "Turn its trim down first"
+   },
+   {
+    "cause": "The booth is too quiet and somebody is pushing the master to hear",
+    "how_to_tell": "Ask",
+    "what_to_do": "Raise the booth level"
+   },
+   {
+    "cause": "The room is quiet because of the PA, so the master went up",
+    "how_to_tell": "Meters full, room thin",
+    "what_to_do": "Whoever runs the PA raises it there"
+   }
+  ],
+  "see_rows": [
+   "sw-channel-red",
+   "sw-crush",
+   "ns-booth-only"
+  ],
+  "more_to_try": [
+   "Listen in the headphones with cue off and master in. Clean there and bad in the room means the fault is after the mixer."
+  ],
+  "when_to_stop": [
+   "Keep it red for long and speakers fail. Too much signal for too long is the usual way they blow."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/"
   ]
  },
  {
@@ -1104,6 +1653,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The trim sets level before anything else in the strip. If it clips there, pulling the fader down only makes the dirty sound quieter."
+  ],
+  "other_causes": [
+   {
+    "cause": "EQ is boosted",
+    "how_to_tell": "It goes red when the bass knob goes up",
+    "what_to_do": "Bring the EQ back to the middle, then trim"
+   },
+   {
+    "cause": "The source is sending too much",
+    "how_to_tell": "Trim is nearly off and it is still red",
+    "what_to_do": "Lower the output of the source or its software"
+   },
+   {
+    "cause": "The track was made that loud",
+    "how_to_tell": "Another track at the same trim is fine",
+    "what_to_do": "Trim down for that track"
+   }
+  ],
+  "see_rows": [
+   "sw-line-phono",
+   "sw-green-dirty"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -1128,6 +1705,42 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Each meter only reads its own point in the chain. Something before or after can clip with that meter in the green. So find the first place it sounds bad."
+  ],
+  "other_causes": [
+   {
+    "cause": "The file is bad",
+    "how_to_tell": "Same place in the track, every time, on every deck",
+    "what_to_do": "Play something else"
+   },
+   {
+    "cause": "A speaker is damaged",
+    "how_to_tell": "It is one box, not all",
+    "what_to_do": "Turn it down or off"
+   },
+   {
+    "cause": "The amp input is overloaded",
+    "how_to_tell": "All boxes on that amp are dirty, the headphones are clean",
+    "what_to_do": "Whoever runs the PA"
+   },
+   {
+    "cause": "Dirty stylus or bad ground on a turntable",
+    "how_to_tell": "Only vinyl",
+    "what_to_do": "See the turntable chapter"
+   }
+  ],
+  "see_rows": [
+   "sw-fx-return",
+   "sw-low-rattle",
+   "sw-line-phono"
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -1146,6 +1759,24 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A turntable's signal is tiny and thin in the bass. A phono input makes it much louder and puts the bass back. Do that to a CD player, which is already loud, and it breaks up at once."
+  ],
+  "other_causes": [
+   {
+    "cause": "The turntable has a built-in preamp and is in the phono input",
+    "how_to_tell": "It is a turntable, and the trim does nothing",
+    "what_to_do": "See the row under this one"
+   }
+  ],
+  "see_rows": [
+   "sw-phono-line",
+   "sw-channel-red"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -1188,6 +1819,22 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A balanced input takes two wires and keeps the difference between them. That is how it throws away hum. Feed it left and right instead and it throws away what they share: vocal, kick and bass, which sit in the middle."
+  ],
+  "other_causes": [
+   {
+    "cause": "One speaker cable is wired backwards",
+    "how_to_tell": "Bass is thin between two boxes and better in front of one",
+    "what_to_do": "Swap to a known good cable"
+   }
+  ],
+  "see_rows": [
+   "sw-aux-cable"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo"
   ]
  },
  {
@@ -1296,6 +1943,30 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A limiter sits at the end and stops the level going over a line. Push harder and you get no more volume, only a flatter sound that breathes with the kick."
+  ],
+  "other_causes": [
+   {
+    "cause": "The limiter is in the mixer",
+    "how_to_tell": "The mixer's meter is against the top",
+    "what_to_do": "Turn the master down"
+   },
+   {
+    "cause": "It is in the amp or processor",
+    "how_to_tell": "A limit light on the amp",
+    "what_to_do": "Turn down upstream"
+   }
+  ],
+  "when_to_stop": [
+   "Leave the limiter alone. Speakers mostly fail from too much signal for too long, and it is there to stop that."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/"
   ]
  },
  {
@@ -1392,6 +2063,30 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The computer hands sound over in small parcels. If the next parcel is not ready, there is a gap. With enough gaps the music sounds torn and slow."
+  ],
+  "other_causes": [
+   {
+    "cause": "Sample rates do not match",
+    "how_to_tell": "Pitch is wrong the whole time, not only when busy",
+    "what_to_do": "Set both to the same"
+   },
+   {
+    "cause": "A hub or bad cable",
+    "how_to_tell": "It gets better plugged in direct",
+    "what_to_do": "Change it"
+   }
+  ],
+  "see_rows": [
+   "co-crackle",
+   "co-rate",
+   "co-background"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+   "https://motu.com/techsupport/technotes/troubleshooting-windows-audio"
   ]
  },
  {
@@ -1470,6 +2165,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "USB audio cannot wait and try again as a file copy can. A short loss in the cable is a hole in the sound."
+  ],
+  "other_causes": [
+   {
+    "cause": "Port is loose",
+    "how_to_tell": "It drops when you touch the laptop end and not the other",
+    "what_to_do": "Use another port"
+   },
+   {
+    "cause": "Windows switched the port off",
+    "how_to_tell": "It comes back after a second or two, with the connect sound",
+    "what_to_do": "Turn off USB power saving"
+   }
+  ],
+  "see_rows": [
+   "co-tap",
+   "co-hub",
+   "co-usb3",
+   "co-win-power"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+   "https://motu.com/techsupport/technotes/troubleshooting-windows-audio"
   ]
  },
  {
@@ -1530,6 +2250,45 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The buffer is the time the computer gets to prepare each bit of sound. Small means fast response and hard work. If it cannot finish in time you hear a click. Bigger gives it longer, and the controls feel a little later."
+  ],
+  "other_causes": [
+   {
+    "cause": "A driver is holding the processor",
+    "how_to_tell": "It crackles with nothing else open, at any buffer",
+    "what_to_do": "LatencyMon will name it"
+   },
+   {
+    "cause": "A generic driver",
+    "how_to_tell": "The maker has its own ASIO driver and you are not using it",
+    "what_to_do": "Install it. NI says it usually performs better"
+   },
+   {
+    "cause": "Laptop is on battery saver",
+    "how_to_tell": "It is fine on the charger",
+    "what_to_do": "Change the power plan"
+   },
+   {
+    "cause": "Analog crackle, not digital",
+    "how_to_tell": "It is there with the laptop out, or when you touch a cable",
+    "what_to_do": "Look for a bad plug"
+   }
+  ],
+  "see_rows": [
+   "co-win-power",
+   "co-rate",
+   "co-latencymon",
+   "co-background",
+   "co-usb3"
+  ],
+  "more_to_try": [
+   "Change one thing, then listen for a few minutes. NI's advice is to work through the list one at a time."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -1548,6 +2307,36 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The laptop is the same. What changed is the room: other power, other cables, more level, more heat."
+  ],
+  "other_causes": [
+   {
+    "cause": "Bass is shaking the plug",
+    "how_to_tell": "It drops on the kick",
+    "what_to_do": "Move it off the table with the speakers. New cable"
+   },
+   {
+    "cause": "The venue's cable",
+    "how_to_tell": "Your own cable is still in your bag",
+    "what_to_do": "Use yours"
+   },
+   {
+    "cause": "Streaming on the venue's network",
+    "how_to_tell": "Local files play clean",
+    "what_to_do": "Play local files"
+   }
+  ],
+  "see_rows": [
+   "co-tap",
+   "co-vibration",
+   "co-stream",
+   "co-power-plan",
+   "hb-charger"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
   ]
  },
  {
@@ -1632,6 +2421,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A sync program wakes up when it finds a network. At home it finished hours ago. At the club it starts when you do."
+  ],
+  "other_causes": [
+   {
+    "cause": "A new drive is being indexed",
+    "how_to_tell": "Mac, and you just copied music to it",
+    "what_to_do": "Leave it plugged in and awake until it finishes"
+   },
+   {
+    "cause": "The laptop is hot",
+    "how_to_tell": "Fans at full, and it gets worse through the set",
+    "what_to_do": "Give it air"
+   }
+  ],
+  "see_rows": [
+   "co-latencymon",
+   "co-crackle"
+  ],
+  "more_to_try": [
+   "Turn Wi-Fi off if you do not need it. That stops most of it in one go."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
   ]
  },
  {
@@ -1824,6 +2638,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "One wire inside has broken, or the contact is worn. It touches when it lies one way and not the other."
+  ],
+  "other_causes": [
+   {
+    "cause": "The socket on the mixer",
+    "how_to_tell": "A new cable does the same in that socket",
+    "what_to_do": "Use another channel"
+   }
+  ],
+  "see_rows": [
+   "ns-dirty-plug"
+  ],
+  "more_to_try": [
+   "Bin it or label it before you leave. Yamaha's point is that a bad cable put back in the bag comes to the next gig.",
+   "With time before doors, a cable tester for XLR, jack, RCA and Speakon finds it in seconds."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -1842,6 +2676,39 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "An open mic hears the room, the monitors and the fans, all the time, and the mixer makes it louder. With music on you miss it. In a break you hear it."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is starting to feed back",
+    "how_to_tell": "One note that grows",
+    "what_to_do": "Pull the mic down now"
+   },
+   {
+    "cause": "Mic cable with a broken screen",
+    "how_to_tell": "It buzzes with the mic itself switched off",
+    "what_to_do": "Swap the cable"
+   },
+   {
+    "cause": "Not the mic at all",
+    "how_to_tell": "It stays with every channel down",
+    "what_to_do": "Go to the hum test"
+   }
+  ],
+  "see_rows": [
+   "hb-find",
+   "hb-loop",
+   "hb-hiss"
+  ],
+  "more_to_try": [
+   "Pull down everything you are not using. Each open channel adds its own noise."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://www.ranecommercial.com/legacy/note110.html",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -1860,6 +2727,40 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Every box joins the hum it makes to the hum it receives. Listening at the speaker tells you nothing about where it came in. Cutting the chain in half does."
+  ],
+  "other_causes": [
+   {
+    "cause": "It was there with only the amp on",
+    "how_to_tell": "Mixer unplugged and it still hums",
+    "what_to_do": "Look at the amp, its lead and the socket"
+   },
+   {
+    "cause": "It comes when the mixer is connected, faders down",
+    "how_to_tell": "The amp alone was clean",
+    "what_to_do": "Ground loop between the two"
+   },
+   {
+    "cause": "It comes with one fader",
+    "how_to_tell": "Others are clean",
+    "what_to_do": "That source, its cable or its power supply"
+   }
+  ],
+  "see_rows": [
+   "hb-loop",
+   "hb-charger",
+   "hb-turntable",
+   "hb-mic-on",
+   "hb-tv"
+  ],
+  "more_to_try": [
+   "Pull cables from the source end one at a time with the amps down. When it stops, you have the pair of boxes."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf"
   ]
  },
  {
@@ -1878,6 +2779,39 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The charger chops mains into fast pulses. Some of that gets onto the ground wire in the USB cable and rides into the audio. It whines and pulses. It does not hum."
+  ],
+  "other_causes": [
+   {
+    "cause": "Not the charger but the interface",
+    "how_to_tell": "It still whines on battery",
+    "what_to_do": "Transformer DI on its outputs. Some interfaces are just worse"
+   },
+   {
+    "cause": "A true ground loop",
+    "how_to_tell": "A low steady hum, not a whine",
+    "what_to_do": "Same strip for the laptop and the mixer"
+   },
+   {
+    "cause": "A screen is plugged into the same laptop",
+    "how_to_tell": "It stops when the video cable comes out",
+    "what_to_do": "Isolate the video or the audio, not the earth"
+   }
+  ],
+  "see_rows": [
+   "hb-usb",
+   "hb-loop",
+   "hb-tv"
+  ],
+  "when_to_stop": [
+   "Do not use a plug with the earth pin removed. It can go quiet and leave the metal live."
+  ],
+  "more_sources": [
+   "https://www.soundonsound.com/sound-advice/q-my-stage-laptop-causing-pa-system-noise",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf"
   ]
  },
  {
@@ -1902,6 +2836,44 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Two boxes are joined by the audio cable and joined again through the earth in their power plugs. That makes a circle, and a small current runs round it all the time. When it gets into the audio you hear hum."
+  ],
+  "other_causes": [
+   {
+    "cause": "Unbalanced gear into balanced gear",
+    "how_to_tell": "RCA at one end, XLR at the other",
+    "what_to_do": "Transformer box between them"
+   },
+   {
+    "cause": "The rack itself joins them",
+    "how_to_tell": "It hums only when both are screwed in",
+    "what_to_do": "Isolate the audio line"
+   },
+   {
+    "cause": "Video or TV cable is the second path",
+    "how_to_tell": "Unplug it and listen",
+    "what_to_do": "Isolator on that cable"
+   }
+  ],
+  "see_rows": [
+   "hb-adaptor",
+   "hb-tv",
+   "hb-charger",
+   "hb-long-rca"
+  ],
+  "more_to_try": [
+   "One strip for everything in the booth fixes many of these, if the outlet can carry the load.",
+   "Use balanced cable all the way where both ends have it. It was made to ignore this."
+  ],
+  "when_to_stop": [
+   "The earth pin stays. There is always another fix."
+  ],
+  "more_sources": [
+   "https://www.ranecommercial.com/legacy/note110.html",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf"
   ]
  },
  {
@@ -1944,6 +2916,33 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A dimmer cuts slices out of the mains many times a second. Each cut is a sharp edge, and edges make noise in cables and in shared power."
+  ],
+  "other_causes": [
+   {
+    "cause": "Audio cable is lying next to lighting cable",
+    "how_to_tell": "It changes when you move the audio cable",
+    "what_to_do": "Move it away. Cross, do not run beside"
+   },
+   {
+    "cause": "Sound and light share a circuit",
+    "how_to_tell": "Full on or full off is quieter than half",
+    "what_to_do": "Another circuit"
+   }
+  ],
+  "see_rows": [
+   "hb-moving-cable",
+   "hb-neon"
+  ],
+  "when_to_stop": [
+   "New circuits and anything inside a panel are an electrician's."
+  ],
+  "more_sources": [
+   "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.hse.gov.uk/event-safety/electrical-safety.htm"
   ]
  },
  {
@@ -2004,6 +3003,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Everything with an amplifier in it hisses a little. If the mixer sends too little and the amps are wide open, the amps turn the hiss up with the music."
+  ],
+  "other_causes": [
+   {
+    "cause": "A channel with nothing on it is up",
+    "how_to_tell": "It drops when you pull that fader",
+    "what_to_do": "Leave it down"
+   },
+   {
+    "cause": "An effects unit is on with no signal",
+    "how_to_tell": "It goes when you turn effects off",
+    "what_to_do": "Turn its output down"
+   }
+  ],
+  "see_rows": [
+   "hb-mic-on",
+   "hb-find"
+  ],
+  "when_to_stop": [
+   "The amp settings belong to whoever set up the PA. Ask first."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -12667,6 +13692,2450 @@
   ]
  },
  {
+  "table": "black-tree",
+  "chapter": "black-screen",
+  "id": "bt-power",
+  "url": "https://patch.cold.fyi/black-screen/#bt-power",
+  "ask": "Does the screen, wall or projector have a light on?",
+  "yes": "go to bt-menu: Go on",
+  "no": "Power, switch, plug, then the strip it is on",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Daktronics: knowledge base DD3794817",
+    "url": "https://daktronics.com/en-us/support/kb/DD3794817",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black-tree",
+  "chapter": "black-screen",
+  "id": "bt-menu",
+  "url": "https://patch.cold.fyi/black-screen/#bt-menu",
+  "ask": "Press Menu on the projector or screen. Does its own menu show up?",
+  "yes": "go to bt-input: The screen works. Go on",
+  "no": "go to bt-mute: Go on",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black-tree",
+  "chapter": "black-screen",
+  "id": "bt-mute",
+  "url": "https://patch.cold.fyi/black-screen/#bt-mute",
+  "ask": "Projector: is the lens cap off, and did you press A/V Mute once to check?",
+  "yes": "Turn the projector off and on again. If the menu still does not show, it is the projector",
+  "no": "Take the cap off. Press A/V Mute",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black-tree",
+  "chapter": "black-screen",
+  "id": "bt-input",
+  "url": "https://patch.cold.fyi/black-screen/#bt-input",
+  "ask": "Is it set to the input the cable is in?",
+  "yes": "go to bt-laptop: Go on",
+  "no": "Press Source or Input until you land on it",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black-tree",
+  "chapter": "black-screen",
+  "id": "bt-laptop",
+  "url": "https://patch.cold.fyi/black-screen/#bt-laptop",
+  "ask": "Is the laptop set to use a second screen?",
+  "yes": "go to bt-direct: Go on",
+  "no": "Windows: Windows key and P, then Extend or Duplicate. Mac: System Settings, Displays",
+  "sources": [
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Displaying from a PC laptop",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/tasks/problem_displaying_pc_laptop.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black-tree",
+  "chapter": "black-screen",
+  "id": "bt-direct",
+  "url": "https://patch.cold.fyi/black-screen/#bt-direct",
+  "ask": "Does it work with the laptop plugged straight in, with no dock, splitter or switcher?",
+  "yes": "Put the boxes back one at a time. The last one you added is the fault",
+  "no": "go to bt-cable: Go on",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black-tree",
+  "chapter": "black-screen",
+  "id": "bt-cable",
+  "url": "https://patch.cold.fyi/black-screen/#bt-cable",
+  "ask": "Does a different, shorter cable work?",
+  "yes": "Bin the old one",
+  "no": "go to bt-res: Go on",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black-tree",
+  "chapter": "black-screen",
+  "id": "bt-res",
+  "url": "https://patch.cold.fyi/black-screen/#bt-res",
+  "ask": "Does it work at 1080p, 60 Hz?",
+  "yes": "The screen or the cable cannot take what you had set. Leave it at 1080p",
+  "no": "Try another laptop. If that works, the fault is in the first one",
+  "sources": [
+   {
+    "title": "Epson: Solutions When \"Not Supported\" Message Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_not_supported_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-input",
+  "url": "https://patch.cold.fyi/black-screen/#bs-input",
+  "symptom": "Screen says \"No Signal\"",
+  "likely_cause": "Wrong input, or the laptop is not sending",
+  "first_try": "Press Source and wait a few seconds",
+  "next_try": "Check the laptop is set to use a second screen",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "\"No Signal\" comes from the screen itself, so the screen works. It is listening on an input where nothing is arriving. Either it is listening in the wrong place or nothing is being sent."
+  ],
+  "other_causes": [
+   {
+    "cause": "The source is off or paused",
+    "how_to_tell": "Its own lights or screen are dark",
+    "what_to_do": "Turn it on and press play"
+   },
+   {
+    "cause": "The two never agreed on a format",
+    "how_to_tell": "It worked with another laptop",
+    "what_to_do": "Turn both off and on again, the screen first"
+   },
+   {
+    "cause": "The cable is too long or bad",
+    "how_to_tell": "A short one works",
+    "what_to_do": "Use the short one"
+   }
+  ],
+  "see_rows": [
+   "bs-pconly",
+   "bs-mac",
+   "bs-dock",
+   "bs-usbc",
+   "bs-count",
+   "bs-long"
+  ],
+  "more_to_try": [
+   "On an Epson with HDMI, change the HDMI EQ setting in the Signal I/O menu. For a thumb-sized streaming stick, set it to 1.",
+   "Last of all, reset the projector's settings. You will lose the shape and color settings somebody made."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf"
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-pconly",
+  "url": "https://patch.cold.fyi/black-screen/#bs-pconly",
+  "symptom": "Windows laptop, nothing on the big screen",
+  "likely_cause": "It is set to \"PC screen only\"",
+  "first_try": "Windows key and P, then Extend",
+  "next_try": "Settings, System, Display, Multiple displays, Detect",
+  "sources": [
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Windows has four modes: PC only, Duplicate, Extend, Second screen only. It remembers the last one. In PC only it sees the projector and sends it nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "Windows has not noticed the screen",
+    "how_to_tell": "Only one box in the Display settings",
+    "what_to_do": "Press Detect"
+   },
+   {
+    "cause": "Second screen only was picked by mistake",
+    "how_to_tell": "The laptop is dark and the wall has your desktop",
+    "what_to_do": "Windows key and P again"
+   }
+  ],
+  "see_rows": [
+   "bs-input",
+   "bs-dock",
+   "pw-swap"
+  ],
+  "more_to_try": [
+   "For Resolume and other video apps use Extend, not Duplicate. Set it before you open the app."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+   "https://resolume.com/support/en/output-setup"
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-mac",
+  "url": "https://patch.cold.fyi/black-screen/#bs-mac",
+  "symptom": "Mac, second screen stays dark",
+  "likely_cause": "The Mac has not detected it",
+  "first_try": "Unplug the screen from the Mac and from power, then plug both in",
+  "next_try": "System Settings, Displays, hold Option, click Detect Displays",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A Mac reads the screen's details when it is plugged in. If that did not work, it acts as if nothing is there. Unplugging makes it ask again."
+  ],
+  "other_causes": [
+   {
+    "cause": "The adapter does not carry video",
+    "how_to_tell": "It charges and does nothing else",
+    "what_to_do": "It has to support DisplayPort Alt Mode or Thunderbolt"
+   },
+   {
+    "cause": "It is set to a mode the screen cannot show",
+    "how_to_tell": "It went dark right after you changed a setting",
+    "what_to_do": "Go back to a lower one"
+   },
+   {
+    "cause": "The screen's own brightness is at zero",
+    "how_to_tell": "Very faint picture",
+    "what_to_do": "Its own buttons"
+   }
+  ],
+  "see_rows": [
+   "bs-allow",
+   "bs-lid",
+   "bs-count",
+   "bs-usbc",
+   "bs-dock"
+  ],
+  "more_to_try": [
+   "Put the Mac to sleep and wake it. Closing the lid for a few seconds does it.",
+   "Restart the Mac with the screen plugged in and on."
+  ],
+  "more_sources": [
+   "https://support.apple.com/102501",
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf"
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-allow",
+  "url": "https://patch.cold.fyi/black-screen/#bs-allow",
+  "symptom": "Mac laptop, new adapter, dark screen",
+  "likely_cause": "macOS asked to allow the accessory and nobody clicked",
+  "first_try": "Unlock the Mac, unplug, plug in, click Allow",
+  "next_try": "Plug straight in, no hub",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Allow accessories to connect to Mac",
+    "url": "https://support.apple.com/en-us/102282",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-lid",
+  "url": "https://patch.cold.fyi/black-screen/#bs-lid",
+  "symptom": "Screen goes off when the Mac's lid is closed",
+  "likely_cause": "Lid closed needs power, a keyboard and a mouse",
+  "first_try": "Open the lid",
+  "next_try": "Plug the charger in",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-mute",
+  "url": "https://patch.cold.fyi/black-screen/#bs-mute",
+  "symptom": "Projector is on, no picture, no menu",
+  "likely_cause": "A/V Mute is on, or the lens cap",
+  "first_try": "Press A/V Mute",
+  "next_try": "Take the cap off",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-notsup",
+  "url": "https://patch.cold.fyi/black-screen/#bs-notsup",
+  "symptom": "Screen says \"Not Supported\"",
+  "likely_cause": "Resolution or frame rate is higher than it can take",
+  "first_try": "Set the laptop to 1080p, 60 Hz",
+  "next_try": "Check the input signal setting on the projector",
+  "sources": [
+   {
+    "title": "Epson: Solutions When \"Not Supported\" Message Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_not_supported_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-dock",
+  "url": "https://patch.cold.fyi/black-screen/#bs-dock",
+  "symptom": "System sees the screen, Resolume's output on it is black",
+  "likely_cause": "The dock uses DisplayLink",
+  "first_try": "Plug the screen straight into the laptop",
+  "next_try": "Use a dock or adapter that is not DisplayLink",
+  "sources": [
+   {
+    "title": "Resolume: No output with a docking station",
+    "url": "https://resolume.com/support/en/no-output-with-docking-station",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DisplayLink sends compressed video over USB. Office work looks normal through it. Resolume says it does not suit live video."
+  ],
+  "other_causes": [
+   {
+    "cause": "The dock is fine and the output is off",
+    "how_to_tell": "Another app shows on that screen and Resolume says Disabled",
+    "what_to_do": "Turn the output on"
+   }
+  ],
+  "see_rows": [
+   "bs-res-full",
+   "bs-usbc",
+   "bs-count"
+  ],
+  "more_to_try": [
+   "Look on the dock or in its driver list for the word DisplayLink before the night, not during it."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/no-output-with-docking-station",
+   "https://resolume.com/support/en/output-setup"
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-usbc",
+  "url": "https://patch.cold.fyi/black-screen/#bs-usbc",
+  "symptom": "USB-C adapter, no picture",
+  "likely_cause": "The adapter or cable does not carry video",
+  "first_try": "Try an adapter made for video, from a known maker",
+  "next_try": "Use the laptop's HDMI port",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-count",
+  "url": "https://patch.cold.fyi/black-screen/#bs-count",
+  "symptom": "Mac: the second outside screen stays dark, the first is fine",
+  "likely_cause": "That Mac model has a limit on outside screens",
+  "first_try": "Unplug one and see if the other comes up",
+  "next_try": "Look up the limit for that exact model",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-switch",
+  "url": "https://patch.cold.fyi/black-screen/#bs-switch",
+  "symptom": "Picture drops when somebody switches source",
+  "likely_cause": "Screen and laptop lose each other's details during the switch",
+  "first_try": "Switch back, wait, switch again",
+  "next_try": "Unplug and replug the laptop end",
+  "sources": [
+   {
+    "title": "Extron: Understanding EDID",
+    "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The laptop asks the screen what it can show, through the same cable. Pull that away with a switcher and some laptops stop sending. Makers do not all handle this the same way."
+  ],
+  "other_causes": [
+   {
+    "cause": "The new source has a size the screen cannot take",
+    "how_to_tell": "The screen says Not Supported",
+    "what_to_do": "Lower it"
+   },
+   {
+    "cause": "VGA has no way to notice a screen coming back",
+    "how_to_tell": "It is a VGA cable",
+    "what_to_do": "Unplug and replug it"
+   }
+  ],
+  "see_rows": [
+   "pw-640",
+   "pw-split",
+   "bs-input"
+  ],
+  "more_to_try": [
+   "Switch only between sources set to the same resolution and rate."
+  ],
+  "more_sources": [
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_not_supported_message.html"
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-long",
+  "url": "https://patch.cold.fyi/black-screen/#bs-long",
+  "symptom": "It works on a short cable and not on the long one",
+  "likely_cause": "The signal does not make it",
+  "first_try": "Use the short cable and move the laptop",
+  "next_try": "Ask for SDI, fiber or HDBaseT for the long run",
+  "sources": [
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HDBaseT Alliance: technology",
+    "url": "https://hdbaset.org/hdbaset-technology/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-ledall",
+  "url": "https://patch.cold.fyi/black-screen/#bs-ledall",
+  "symptom": "Whole LED wall is black",
+  "likely_cause": "Sender box has no power, no source, or it has hung",
+  "first_try": "Look at the sender box. Power cycle it and wait two to three minutes",
+  "next_try": "Put up the sender's own test pattern",
+  "sources": [
+   {
+    "title": "Daktronics: knowledge base DD3794817",
+    "url": "https://daktronics.com/en-us/support/kb/DD3794817",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The wall only shows what the sender box gives it. When all of it goes at once, look at what all of it shares: the sender, its power and its source."
+  ],
+  "other_causes": [
+   {
+    "cause": "The source stopped",
+    "how_to_tell": "Plug a small monitor into the same cable. Black there too",
+    "what_to_do": "Fix the laptop"
+   },
+   {
+    "cause": "Sender lost its settings",
+    "how_to_tell": "Its test pattern does not show on the wall",
+    "what_to_do": "Load the wall's settings again"
+   },
+   {
+    "cause": "The control computer lost the sender",
+    "how_to_tell": "No green icon in the software",
+    "what_to_do": "Another USB port, then another cable. The picture may still run without it"
+   }
+  ],
+  "see_rows": [
+   "bs-content",
+   "bs-ledpart",
+   "lw-test"
+  ],
+  "more_to_try": [
+   "Order that saves time: power lights, power cycle the sender and wait the full two or three minutes, test pattern, then the source."
+  ],
+  "more_sources": [
+   "https://daktronics.com/en-us/support/kb/DD3794817"
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-ledpart",
+  "url": "https://patch.cold.fyi/black-screen/#bs-ledpart",
+  "symptom": "Part of the LED wall is black",
+  "likely_cause": "Power or data stops at the first dark panel",
+  "first_try": "Find the first dark panel in the chain. Reseat its data and power plugs",
+  "next_try": "Swap the data cable going in",
+  "sources": [
+   {
+    "title": "Daktronics: knowledge base DD3794817",
+    "url": "https://daktronics.com/en-us/support/kb/DD3794817",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ViewSonic: LED modules not working right",
+    "url": "https://support.viewsonic.com/en/support/solutions/articles/33000270511-led-module-s-are-improperly-functioning-on-my-dvled-display-what-is-the-troubleshooting-process-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Panels are fed in a chain. Power and data go in one and out to the next. The first dark one is where it broke. The ones after it are only waiting."
+  ],
+  "other_causes": [
+   {
+    "cause": "Power, not data",
+    "how_to_tell": "In NovaLCT's Monitor tab, hover over the red block. It says which",
+    "what_to_do": "Check the plug on that panel's supply"
+   },
+   {
+    "cause": "Receiver card is dead",
+    "how_to_tell": "Power is good and a new cable changes nothing",
+    "what_to_do": "A technician swaps it and loads the settings"
+   },
+   {
+    "cause": "Cable worn out from being rigged many times",
+    "how_to_tell": "A new one fixes it",
+    "what_to_do": "Bin it"
+   }
+  ],
+  "see_rows": [
+   "lw-tile",
+   "lw-section"
+  ],
+  "when_to_stop": [
+   "Panels carry mains. Opening one, or swapping a supply, is for the wall's technician with the power off at the breaker."
+  ],
+  "more_sources": [
+   "https://daktronics.com/en-us/support/kb/DD3794817",
+   "https://support.viewsonic.com/en/support/solutions/articles/33000270511-led-module-s-are-improperly-functioning-on-my-dvled-display-what-is-the-troubleshooting-process-",
+   "https://www.daktronics.com/en-us/support/kb/DD3768578"
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-res-full",
+  "url": "https://patch.cold.fyi/black-screen/#bs-res-full",
+  "symptom": "Resolume is running, output screen shows the desktop",
+  "likely_cause": "Output is Disabled, or on the wrong screen",
+  "first_try": "Output menu, Identify Displays, then Fullscreen on the right one",
+  "next_try": "Quit Resolume, set up the screens in the system, start it again",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Resolume only offers the screens the system had when it started. Plug a projector in later and it may not be on the list."
+  ],
+  "other_causes": [
+   {
+    "cause": "Numbers do not match the order on the desk",
+    "how_to_tell": "Identify Displays puts a number on each",
+    "what_to_do": "Pick by that number"
+   },
+   {
+    "cause": "Displays are mirrored",
+    "how_to_tell": "Both show the same desktop",
+    "what_to_do": "Set them to Extend"
+   }
+  ],
+  "see_rows": [
+   "bs-res-ui",
+   "bs-dock",
+   "pw-swap"
+  ],
+  "more_to_try": [
+   "Leave Show Test Card on until you can see it on the wall. Then you know the whole path is good and only the content is left."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/output-setup"
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-res-ui",
+  "url": "https://patch.cold.fyi/black-screen/#bs-res-ui",
+  "symptom": "Resolume's output has covered the controls",
+  "likely_cause": "Fullscreen went to the main screen",
+  "first_try": "Ctrl Shift D. On a Mac, Cmd Shift D",
+  "next_try": "Pick the other screen in the Output menu",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-vdmx",
+  "url": "https://patch.cold.fyi/black-screen/#bs-vdmx",
+  "symptom": "VDMX: output does not show on the second screen",
+  "likely_cause": "It is held to one desktop space",
+  "first_try": "Right-click its Dock icon and choose All Desktops",
+  "next_try": "Windows menu, Full-Screen Options, switch the display on",
+  "sources": [
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-content",
+  "url": "https://patch.cold.fyi/black-screen/#bs-content",
+  "symptom": "Everything says it has a signal, still black",
+  "likely_cause": "The content is black",
+  "first_try": "Put up a test card",
+  "next_try": "Trigger another clip",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-sleep",
+  "url": "https://patch.cold.fyi/black-screen/#bs-sleep",
+  "symptom": "It was fine and went dark by itself",
+  "likely_cause": "Laptop or projector went to sleep",
+  "first_try": "Press the projector's power button once to wake it",
+  "next_try": "Wake the laptop. Check for a blank screen saver",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "black",
+  "chapter": "black-screen",
+  "id": "bs-prot",
+  "url": "https://patch.cold.fyi/black-screen/#bs-prot",
+  "symptom": "Everything works except one film or streaming site",
+  "likely_cause": "Copy protection. HDCP needs a compatible screen all the way along",
+  "first_try": "Play a file that is not protected",
+  "next_try": "There is no setting that fixes this",
+  "sources": [
+   {
+    "title": "Apple: Use HDMI with a Mac",
+    "url": "https://support.apple.com/en-us/108928",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Films and streaming sites can demand a check at every device on the way to the screen. One box that does not pass the check and the picture is withheld."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is not protection",
+    "how_to_tell": "Your own files are black too",
+    "what_to_do": "Go back to the top of this table"
+   }
+  ],
+  "see_rows": [
+   "vi-hdcp",
+   "bs-content"
+  ],
+  "when_to_stop": [
+   "Boxes sold to strip the protection are not covered here. Ask for a file you are allowed to show."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/108928",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html"
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-hdmi-hs",
+  "url": "https://patch.cold.fyi/black-screen/#cb-hdmi-hs",
+  "cable_or_adapter": "HDMI, High Speed",
+  "carries": "1080p, and 4K at 30 Hz. Up to 10.2 Gbps",
+  "longest_run": "HDMI's page gives no length. Shorter is safer",
+  "how_it_usually_fails": "Black or sparkles at 4K 60",
+  "sources": [
+   {
+    "title": "HDMI.org: HDMI cables",
+    "url": "https://www.hdmi.org/resource/cables",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-hdmi-prem",
+  "url": "https://patch.cold.fyi/black-screen/#cb-hdmi-prem",
+  "cable_or_adapter": "HDMI, Premium High Speed",
+  "carries": "4K at 60 Hz with HDR. Up to 18 Gbps",
+  "longest_run": "HDMI's page gives no length",
+  "how_it_usually_fails": "No certification label. HDMI says to look for one on the pack",
+  "sources": [
+   {
+    "title": "HDMI.org: HDMI cables",
+    "url": "https://www.hdmi.org/resource/cables",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-hdmi-ultra",
+  "url": "https://patch.cold.fyi/black-screen/#cb-hdmi-ultra",
+  "cable_or_adapter": "HDMI, Ultra High Speed",
+  "carries": "8K at 60, 4K at 120. Up to 48 Gbps",
+  "longest_run": "HDMI's page gives no length",
+  "how_it_usually_fails": "Same. Scan the label to check it is real",
+  "sources": [
+   {
+    "title": "HDMI.org: HDMI cables",
+    "url": "https://www.hdmi.org/resource/cables",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-hdbt",
+  "url": "https://patch.cold.fyi/black-screen/#cb-hdbt",
+  "cable_or_adapter": "HDBaseT over network cable",
+  "carries": "Uncompressed video, control and power",
+  "longest_run": "100 m (328 ft)",
+  "how_it_usually_fails": "A box needed at both ends. It is not a network",
+  "sources": [
+   {
+    "title": "HDBaseT Alliance: technology",
+    "url": "https://hdbaset.org/hdbaset-technology/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-usbc-hdmi",
+  "url": "https://patch.cold.fyi/black-screen/#cb-usbc-hdmi",
+  "cable_or_adapter": "USB-C to HDMI adapter",
+  "carries": "Video, if the adapter and port support it",
+  "longest_run": "-",
+  "how_it_usually_fails": "Looks the same as one that only charges",
+  "sources": [
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Use HDMI with a Mac",
+    "url": "https://support.apple.com/en-us/108928",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-displaylink",
+  "url": "https://patch.cold.fyi/black-screen/#cb-displaylink",
+  "cable_or_adapter": "USB dock with DisplayLink",
+  "carries": "Compressed video over USB",
+  "longest_run": "-",
+  "how_it_usually_fails": "Black output from live video apps",
+  "sources": [
+   {
+    "title": "Resolume: No output with a docking station",
+    "url": "https://resolume.com/support/en/no-output-with-docking-station",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-usb-ab",
+  "url": "https://patch.cold.fyi/black-screen/#cb-usb-ab",
+  "cable_or_adapter": "USB-A to USB-B",
+  "carries": "Audio, control and data for controllers and mixers",
+  "longest_run": "6 ft (about 1.8 m), says MOTU",
+  "how_it_usually_fails": "Worn plug that drops when bass hits",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-rca",
+  "url": "https://patch.cold.fyi/black-screen/#cb-rca",
+  "cable_or_adapter": "RCA, unbalanced",
+  "carries": "Line or phono sound",
+  "longest_run": "10 ft (3 m), says Rane",
+  "how_it_usually_fails": "Outer ring wears loose. Buzz on long runs",
+  "sources": [
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-xlr",
+  "url": "https://patch.cold.fyi/black-screen/#cb-xlr",
+  "cable_or_adapter": "XLR, balanced",
+  "carries": "Mic and line sound",
+  "longest_run": "Much longer than RCA",
+  "how_it_usually_fails": "Not latched. One wire broken inside",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-speakon",
+  "url": "https://patch.cold.fyi/black-screen/#cb-speakon",
+  "cable_or_adapter": "Speakon",
+  "carries": "Amp to speaker",
+  "longest_run": "-",
+  "how_it_usually_fails": "Pushed in and not turned until it locks",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-powercon",
+  "url": "https://patch.cold.fyi/black-screen/#cb-powercon",
+  "cable_or_adapter": "powerCON",
+  "carries": "Mains into and between boxes",
+  "longest_run": "-",
+  "how_it_usually_fails": "Pulled out live. The maker says never connect or disconnect it under load",
+  "sources": [
+   {
+    "title": "Neutrik: powerCON warning",
+    "url": "https://www.neutrik.com/en/product/nac3fca",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cables",
+  "chapter": "black-screen",
+  "id": "cb-minijack",
+  "url": "https://patch.cold.fyi/black-screen/#cb-minijack",
+  "cable_or_adapter": "Mini-jack to two jacks",
+  "carries": "Phone or laptop to a mixer",
+  "longest_run": "-",
+  "how_it_usually_fails": "A stereo plug into one balanced input cancels the vocal",
+  "sources": [
+   {
+    "title": "JBL Professional: Phase cancellation, balanced vs stereo",
+    "url": "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-soft",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-soft",
+  "symptom": "Laptop picture is soft or the text is fuzzy",
+  "likely_cause": "Laptop is not at the screen's own resolution",
+  "first_try": "Set the laptop to the screen's native resolution",
+  "next_try": "Turn off scaling",
+  "sources": [
+   {
+    "title": "Extron: Understanding EDID",
+    "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When the Image is Fuzzy or Blurry",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_blurry_no_auto_keystone.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A screen has a fixed number of pixels. Send any other number and it has to guess the ones between. Text shows it first."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a projector and out of focus",
+    "how_to_tell": "Its own menu is soft too",
+    "what_to_do": "Focus it"
+   },
+   {
+    "cause": "The clip itself is small",
+    "how_to_tell": "The desktop is sharp and the clip is not",
+    "what_to_do": "A bigger file"
+   }
+  ],
+  "see_rows": [
+   "pw-640",
+   "pj-blur"
+  ],
+  "more_sources": [
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_blurry_no_auto_keystone.html",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_partial_image.html"
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-640",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-640",
+  "symptom": "Picture is huge and low quality, stuck at a small size",
+  "likely_cause": "The laptop could not read the screen's details and fell back",
+  "first_try": "Unplug and replug the video cable",
+  "next_try": "Take out splitters and switchers and try direct",
+  "sources": [
+   {
+    "title": "Extron: Understanding EDID",
+    "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-split",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-split",
+  "symptom": "Two screens on one splitter, one looks wrong",
+  "likely_cause": "The laptop reads details from only one of them",
+  "first_try": "Set a resolution both can show",
+  "next_try": "Use one output for each screen",
+  "sources": [
+   {
+    "title": "Extron: Understanding EDID",
+    "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A laptop reads one set of details per output. A splitter passes on one screen's and the other has to live with it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The splitter is weak",
+    "how_to_tell": "Straight into the laptop is fine",
+    "what_to_do": "Leave it out, or use a second output"
+   }
+  ],
+  "see_rows": [
+   "pw-soft",
+   "pw-640",
+   "bs-switch"
+  ],
+  "more_sources": [
+   "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html"
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-stretch",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-stretch",
+  "symptom": "Circles are ovals",
+  "likely_cause": "Wrong aspect setting",
+  "first_try": "Press Aspect on the remote",
+  "next_try": "Check the composition is the same shape as the screen",
+  "sources": [
+   {
+    "title": "Epson: Solutions When Only a Partial Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_partial_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-cut",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-cut",
+  "symptom": "Edges are cut off, or only part of the picture shows",
+  "likely_cause": "Zoom, blanking, or a resolution that does not match",
+  "first_try": "Turn off zoom on the projector. Press Esc on its remote",
+  "next_try": "Check the laptop's resolution, then Blanking",
+  "sources": [
+   {
+    "title": "Epson: Solutions When Only a Partial Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_partial_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-mirror",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-mirror",
+  "symptom": "It shows the desktop, or the presenter's screen",
+  "likely_cause": "Mirror and extend are the wrong way round",
+  "first_try": "Windows key and P. Mac: Displays",
+  "next_try": "Send output again from the video app",
+  "sources": [
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-swap",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-swap",
+  "symptom": "Output is on the wrong screen",
+  "likely_cause": "The system numbers screens in any order",
+  "first_try": "Identify Displays in Resolume, or Identify in Windows",
+  "next_try": "Pick the right one in the output menu",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-flick-win",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-flick-win",
+  "symptom": "Windows laptop screen flickers",
+  "likely_cause": "Display driver or one app",
+  "first_try": "Open Task Manager. If it flickers too, it is the driver",
+  "next_try": "Windows key, Ctrl, Shift and B resets the graphics driver",
+  "sources": [
+   {
+    "title": "Microsoft: Troubleshoot screen flickering in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/troubleshoot-screen-flickering-in-windows-47d5b0a7-89ea-1321-ec47-dc262675fc7b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-spark",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-spark",
+  "symptom": "Sparkles, snow or lines on HDMI",
+  "likely_cause": "Cable is at its limit, or next to mains",
+  "first_try": "Move it away from power cable. Push both ends in",
+  "next_try": "Shorter cable. Take off any extension",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image Contains Noise or Static",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_noise.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HDMI at high rates has little room to spare. A long cable, an extension or a mains cable next to it eats that room."
+  ],
+  "other_causes": [
+   {
+    "cause": "The cable is not rated for the mode",
+    "how_to_tell": "Clean at 1080p, sparkles at 4K",
+    "what_to_do": "Run 1080p, or get a Premium one"
+   },
+   {
+    "cause": "Projector's power extension",
+    "how_to_tell": "It stops with the projector on a wall outlet",
+    "what_to_do": "Leave the extension off"
+   },
+   {
+    "cause": "Loose plug",
+    "how_to_tell": "It changes when you hold it",
+    "what_to_do": "Support the cable's weight"
+   }
+  ],
+  "see_rows": [
+   "bs-long",
+   "cb-hdmi-hs",
+   "cb-hdmi-prem"
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_noise.html",
+   "https://www.hdmi.org/resource/cables"
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-fps",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-fps",
+  "symptom": "Video stutters",
+  "likely_cause": "The computer cannot keep up",
+  "first_try": "Turn on Show FPS in Resolume. Under 30 is too much work",
+  "next_try": "Fewer layers and effects. Check it is using the strong graphics card",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Every frame has to be drawn in time. When it is not, the last one stays up. Layers, effects, big clips and extra screens all cost time."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is on the weak graphics card",
+    "how_to_tell": "Output menu, Show Display Info. Look at Renderer",
+    "what_to_do": "Set the app to the strong card"
+   },
+   {
+    "cause": "The codec is hard to play back",
+    "how_to_tell": "One clip stutters and others do not",
+    "what_to_do": "Convert it before the show"
+   },
+   {
+    "cause": "Network video",
+    "how_to_tell": "Only the NDI layer stutters",
+    "what_to_do": "See the NDI rows"
+   }
+  ],
+  "see_rows": [
+   "pw-tear",
+   "nd-wifi",
+   "st-encode"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/output-setup",
+   "https://docs.vidvox.net/vdmx_troubleshooting.html",
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-tear",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-tear",
+  "symptom": "Frame rate reads higher than the screen's refresh rate",
+  "likely_cause": "Output is not locked to the screen",
+  "first_try": "Check the count against the screen's refresh rate",
+  "next_try": "Set the same refresh rate for all screens",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "picture",
+  "chapter": "picture-wrong",
+  "id": "pw-washed",
+  "url": "https://patch.cold.fyi/picture-wrong/#pw-washed",
+  "symptom": "Blacks are gray, or dark parts are crushed",
+  "likely_cause": "Sender and receiver disagree on the color range",
+  "first_try": "Change the color range on the capture card or player",
+  "next_try": "Match the signal format on the projector",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When the Image Brightness or Colors are Incorrect",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_colors.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "projector",
+  "chapter": "picture-wrong",
+  "id": "pj-keystone",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-keystone",
+  "symptom": "Picture is a trapezoid",
+  "likely_cause": "Projector is not square to the screen",
+  "first_try": "Move it in front of the middle of the screen",
+  "next_try": "Use keystone or Quick Corner",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image is Not Rectangular",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_shape_wall_mount.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "projector",
+  "chapter": "picture-wrong",
+  "id": "pj-blur",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-blur",
+  "symptom": "Projector is blurry",
+  "likely_cause": "Focus, or a dirty lens",
+  "first_try": "Focus it",
+  "next_try": "Clean the lens. Check it is not too near or too far",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image is Fuzzy or Blurry",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_blurry_no_auto_keystone.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "projector",
+  "chapter": "picture-wrong",
+  "id": "pj-blur-key",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-blur-key",
+  "symptom": "Blurry on one side only",
+  "likely_cause": "Too much keystone",
+  "first_try": "Turn keystone down and move the projector",
+  "next_try": "Focus on the middle of the picture",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image is Fuzzy or Blurry",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_blurry_no_auto_keystone.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When the Image is Not Rectangular",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_shape_wall_mount.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "projector",
+  "chapter": "picture-wrong",
+  "id": "pj-dim",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-dim",
+  "symptom": "Projector is dim",
+  "likely_cause": "Wrong color mode, or the light source is old",
+  "first_try": "Change the color mode",
+  "next_try": "Look at the lamp hours in the Info menu",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image Brightness or Colors are Incorrect",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_colors.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: colors in the projected image are wrong",
+    "url": "https://epson.com/faq/SPT_V11H224020~faq-67726",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "projector",
+  "chapter": "picture-wrong",
+  "id": "pj-tint",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-tint",
+  "symptom": "Colors are wrong or yellow",
+  "likely_cause": "Loose cable, wrong signal format, or an old lamp",
+  "first_try": "Push the cable in at both ends",
+  "next_try": "Color mode, then lamp hours",
+  "sources": [
+   {
+    "title": "Epson: colors in the projected image are wrong",
+    "url": "https://epson.com/faq/SPT_V11H224020~faq-67726",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: Solutions When the Image Brightness or Colors are Incorrect",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_colors.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "projector",
+  "chapter": "picture-wrong",
+  "id": "pj-match",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-match",
+  "symptom": "Two projectors side by side do not match",
+  "likely_cause": "Different settings and different lamp age",
+  "first_try": "Set both to the same color mode",
+  "next_try": "Run the maker's calibration on both",
+  "sources": [
+   {
+    "title": "Epson: Solutions When the Image Brightness or Colors are Incorrect",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_colors.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "projector",
+  "chapter": "picture-wrong",
+  "id": "pj-ghost",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-ghost",
+  "symptom": "An old picture is still faintly there",
+  "likely_cause": "Afterimage",
+  "first_try": "Change to moving content",
+  "next_try": "Run Refresh Mode if it has one",
+  "sources": [
+   {
+    "title": "Epson: Solutions When an Afterimage Remains On the Projected Image",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_afterimage.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "projector",
+  "chapter": "picture-wrong",
+  "id": "pj-locked",
+  "url": "https://patch.cold.fyi/picture-wrong/#pj-locked",
+  "symptom": "Projector ignores its own buttons",
+  "likely_cause": "Buttons are locked",
+  "first_try": "Use the remote",
+  "next_try": "Unlock them. The way is in its manual",
+  "sources": [
+   {
+    "title": "Epson: Solutions When No Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-test",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-test",
+  "symptom": "Wall shows solid colors, one after another",
+  "likely_cause": "It is in self-test",
+  "first_try": "In NovaLCT, Screen Control, set self-test to Normal and send",
+  "next_try": "Look for a test pattern in a box before the sender",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display, wanted content not showing",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3796906",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-section",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-section",
+  "symptom": "A whole block of the wall is the wrong color",
+  "likely_cause": "A receiver card lost its settings, or a bad network cable",
+  "first_try": "Send the receiver card settings to that block again",
+  "next_try": "Swap the cable into that card",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar, sections of modules discolored",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3367619",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each receiver card runs its own block, so a fault with straight edges points to one card or the cable into it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Bad tile upsetting its neighbors",
+    "how_to_tell": "The block is smaller than a card's area, and new settings change nothing",
+    "what_to_do": "Swap tiles one by one"
+   },
+   {
+    "cause": "New card has not read its dimming yet",
+    "how_to_tell": "Very bright white block just after a swap",
+    "what_to_do": "Go to test pattern and back"
+   },
+   {
+    "cause": "The content is that color",
+    "how_to_tell": "The block moves with the content",
+    "what_to_do": "Look at the laptop"
+   }
+  ],
+  "see_rows": [
+   "lw-line",
+   "lw-red",
+   "lw-one",
+   "lw-garble"
+  ],
+  "more_to_try": [
+   "After you send settings, switch to a test pattern and back. The cards pick them up faster.",
+   "Send to the one card, not to all. A wrong file sent to all takes the whole wall down with it."
+  ],
+  "more_sources": [
+   "https://www.daktronics.com/en-us/support/kb/DD3367619",
+   "https://www.daktronics.com/en-us/support/kb/000024748",
+   "https://www.daktronics.com/en-us/support/kb/DD3796906"
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-line",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-line",
+  "symptom": "Lines or marks on part of the wall",
+  "likely_cause": "Receiver card is not sitting right, or has the wrong file",
+  "first_try": "Send the settings again",
+  "next_try": "The wall's technician reseats the card",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar, lines or artifacts",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD4286408",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-red",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-red",
+  "symptom": "One module is solid red, solid black, or has white lines",
+  "likely_cause": "Receiver card is loose",
+  "first_try": "Wall technician, with the power off at the breaker",
+  "next_try": "Replace the card",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar, module stuck on red or white lines",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3768578",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-garble",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-garble",
+  "symptom": "Wall is checkered or scrambled after a part was swapped",
+  "likely_cause": "The new card has the wrong settings",
+  "first_try": "Load the settings from a card that works",
+  "next_try": "Load the wall's own file",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar, checkered or garbled display",
+    "url": "https://www.daktronics.com/en-us/support/kb/000024565",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-shift",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-shift",
+  "symptom": "Picture is in the wrong place or cut up",
+  "likely_cause": "Network cables are in the wrong ports on the sender",
+  "first_try": "Check them against the wiring drawing",
+  "next_try": "Send the wall's layout again",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display, wanted content not showing",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3796906",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-off",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-off",
+  "symptom": "Part of the content is off the edge",
+  "likely_cause": "Sender is set to the graphics card's size, not the wall's",
+  "first_try": "Set the source size to the wall",
+  "next_try": "Put the output at 0,0",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display, wanted content not showing",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3796906",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-wash",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-wash",
+  "symptom": "Wall looks washed out",
+  "likely_cause": "Gamma, brightness or color temperature",
+  "first_try": "Check those three on the sender",
+  "next_try": "Send plain white, then plain gray, and look again",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display, wanted content not showing",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3796906",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-dim",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-dim",
+  "symptom": "Wall dims by itself, now and then",
+  "likely_cause": "The light sensor is not getting enough power",
+  "first_try": "Ask who runs the wall if it has a light sensor",
+  "next_try": "They replace the supply for the sensor card",
+  "sources": [
+   {
+    "title": "Daktronics: NovaStar display dims on and off",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3386196",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-one",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-one",
+  "symptom": "One bad tile makes its neighbors look wrong",
+  "likely_cause": "One module is upsetting the board they share",
+  "first_try": "Swap one tile with a tile from a good block",
+  "next_try": "Whichever tile takes the fault with it is the bad one",
+  "sources": [
+   {
+    "title": "Daktronics: one bad module affects the others",
+    "url": "https://www.daktronics.com/en-us/support/kb/000024748",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-cam",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-cam",
+  "symptom": "Wall looks fine by eye, bands or flicker on camera",
+  "likely_cause": "The camera's shutter and the light pulses do not line up",
+  "first_try": "Change the shutter speed",
+  "next_try": "Change the frame rate",
+  "sources": [
+   {
+    "title": "RED: Flicker-free video",
+    "url": "https://www.red.com/red-101/flicker-free-video-tutorial",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Most artificial light goes on and off very fast. Your eye joins it up. A camera takes slices, and if each slice catches a different amount you see bands."
+  ],
+  "other_causes": [
+   {
+    "cause": "Mains lamps near the wall",
+    "how_to_tell": "Only the parts they light flicker",
+    "what_to_do": "Shutter to match 50 or 60 Hz"
+   },
+   {
+    "cause": "LEDs with their own rate",
+    "how_to_tell": "No mains shutter speed fixes it",
+    "what_to_do": "Try speeds one by one on the camera's screen"
+   }
+  ],
+  "see_rows": [
+   "vi-flick"
+  ],
+  "more_to_try": [
+   "Always shoot a test and play it back before the show."
+  ],
+  "more_sources": [
+   "https://www.red.com/red-101/flicker-free-video-tutorial"
+  ]
+ },
+ {
+  "table": "ledwall",
+  "chapter": "picture-wrong",
+  "id": "lw-tile",
+  "url": "https://patch.cold.fyi/picture-wrong/#lw-tile",
+  "symptom": "One tile dead, rest fine",
+  "likely_cause": "Data cable into it, or the tile",
+  "first_try": "Swap the cable into that tile",
+  "next_try": "Swap the tile",
+  "sources": [
+   {
+    "title": "ViewSonic: LED modules not working right",
+    "url": "https://support.viewsonic.com/en/support/solutions/articles/33000270511-led-module-s-are-improperly-functioning-on-my-dvled-display-what-is-the-troubleshooting-process-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-maker",
+  "url": "https://patch.cold.fyi/video-in/#vi-maker",
+  "symptom": "Capture card shows nothing in your app",
+  "likely_cause": "The card itself sees no signal it can use",
+  "first_try": "Look in the card maker's own app",
+  "next_try": "If it is not there, change the source's resolution and frame rate",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The app can only show what the card hands over. The maker's tool sits closest to the card. If it sees nothing, no setting in Resolume or OBS will help."
+  ],
+  "other_causes": [
+   {
+    "cause": "Camera has its menu or nothing on its HDMI output",
+    "how_to_tell": "Plug it into a monitor",
+    "what_to_do": "Fix the camera first"
+   },
+   {
+    "cause": "Card needs settings by hand",
+    "how_to_tell": "The app does not list the input's size",
+    "what_to_do": "Enter size, rate and color exactly"
+   },
+   {
+    "cause": "Missing driver",
+    "how_to_tell": "The computer's own camera app does not see it",
+    "what_to_do": "Install the maker's software"
+   }
+  ],
+  "see_rows": [
+   "vi-busy",
+   "vi-format",
+   "vi-hdcp",
+   "vi-dir",
+   "vi-mac-perm"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/live-inputs",
+   "https://docs.vidvox.net/vdmx_troubleshooting.html"
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-busy",
+  "url": "https://patch.cold.fyi/video-in/#vi-busy",
+  "symptom": "Card works in one app and is black in the other",
+  "likely_cause": "Only one program can hold it at a time",
+  "first_try": "Quit the first app",
+  "next_try": "Restart the one you need",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-format",
+  "url": "https://patch.cold.fyi/video-in/#vi-format",
+  "symptom": "Blackmagic card ignores a laptop or camera",
+  "likely_cause": "It wants an exact broadcast size and rate",
+  "first_try": "Set the source to 1080p at a standard rate",
+  "next_try": "Set the same size and rate by hand in the app",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-dir",
+  "url": "https://patch.cold.fyi/video-in/#vi-dir",
+  "symptom": "Blackmagic box does input or output, no input",
+  "likely_cause": "The port is being used as an output",
+  "first_try": "Turn off output to that device",
+  "next_try": "Update its Desktop Video software",
+  "sources": [
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-hdcp",
+  "url": "https://patch.cold.fyi/video-in/#vi-hdcp",
+  "symptom": "Black from a streaming stick, disc player or cable box",
+  "likely_cause": "Copy protection",
+  "first_try": "Use a source that is not protected",
+  "next_try": "Ask for the content as a file",
+  "sources": [
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-mac-perm",
+  "url": "https://patch.cold.fyi/video-in/#vi-mac-perm",
+  "symptom": "Mac: camera or capture is black",
+  "likely_cause": "macOS has not given the app permission",
+  "first_try": "Privacy & Security, Camera, turn the app on",
+  "next_try": "In OBS: OBS Studio menu, Review App Permissions",
+  "sources": [
+   {
+    "title": "OBS: macOS permissions guide",
+    "url": "https://obsproject.com/kb/macos-permissions-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-mac-net",
+  "url": "https://patch.cold.fyi/video-in/#vi-mac-net",
+  "symptom": "Mac: network video does not show up",
+  "likely_cause": "Local Network is off for that app",
+  "first_try": "Privacy & Security, Local Network, turn it on",
+  "next_try": "Restart the app",
+  "sources": [
+   {
+    "title": "Resolume: NDI inputs and outputs",
+    "url": "https://resolume.com/support/en/NDI_inputs_and_outputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-obs-res",
+  "url": "https://patch.cold.fyi/video-in/#vi-obs-res",
+  "symptom": "OBS: capture device added, nothing shown",
+  "likely_cause": "A resolution or rate it does not support",
+  "first_try": "Properties, Resolution/FPS Type, Device Default",
+  "next_try": "Pick another video format",
+  "sources": [
+   {
+    "title": "OBS: video capture device sources",
+    "url": "https://obsproject.com/kb/video-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-obs-delay",
+  "url": "https://patch.cold.fyi/video-in/#vi-obs-delay",
+  "symptom": "OBS: camera lags or stutters",
+  "likely_cause": "Buffering",
+  "first_try": "Stutter: turn Buffering on",
+  "next_try": "Lag: turn Buffering off",
+  "sources": [
+   {
+    "title": "OBS: video capture device sources",
+    "url": "https://obsproject.com/kb/video-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-obs-gone",
+  "url": "https://patch.cold.fyi/video-in/#vi-obs-gone",
+  "symptom": "OBS: camera takes a moment each time you switch scene",
+  "likely_cause": "\"Deactivate when not showing\" is on",
+  "first_try": "Turn it off in the source's properties",
+  "next_try": "Keep the camera in a scene that stays live",
+  "sources": [
+   {
+    "title": "OBS: video capture device sources",
+    "url": "https://obsproject.com/kb/video-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-lag",
+  "url": "https://patch.cold.fyi/video-in/#vi-lag",
+  "symptom": "Camera on the wall is behind the real thing",
+  "likely_cause": "Every box adds a little time. Zero is not possible",
+  "first_try": "Send the camera straight to the wall or switcher",
+  "next_try": "A PCIe or Thunderbolt card is quicker than USB",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The camera, the card, the app and the wall each hold a frame or more. Resolume quotes 60 to 100 ms for a fast card and 80 to 120 ms for USB 3."
+  ],
+  "other_causes": [
+   {
+    "cause": "Buffering in OBS",
+    "how_to_tell": "It is only OBS",
+    "what_to_do": "Turn it off"
+   },
+   {
+    "cause": "NDI delay is set",
+    "how_to_tell": "Only in the NDI output settings",
+    "what_to_do": "Set it to 0"
+   }
+  ],
+  "see_rows": [
+   "vi-obs-delay"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/live-inputs",
+   "https://obsproject.com/kb/video-capture-sources",
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-flick",
+  "url": "https://patch.cold.fyi/video-in/#vi-flick",
+  "symptom": "Camera picture flickers under the room's lights",
+  "likely_cause": "Shutter and lights do not line up. Mains is 50 Hz in Europe and most of Asia, 60 Hz in North America",
+  "first_try": "Shutter at 1/50 or 1/100 on 50 Hz mains. 1/60 or 1/120 on 60 Hz",
+  "next_try": "Change frame rate. Some LED lights pulse at their own speed",
+  "sources": [
+   {
+    "title": "RED: Flicker-free video",
+    "url": "https://www.red.com/red-101/flicker-free-video-tutorial",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-jag",
+  "url": "https://patch.cold.fyi/video-in/#vi-jag",
+  "symptom": "Camera has jagged edges on anything that moves",
+  "likely_cause": "Interlaced signal",
+  "first_try": "Turn on de-interlace in the app",
+  "next_try": "Set the camera to a progressive mode",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "capture",
+  "chapter": "video-in",
+  "id": "vi-sound",
+  "url": "https://patch.cold.fyi/video-in/#vi-sound",
+  "symptom": "Camera picture is there, no sound in Resolume",
+  "likely_cause": "Resolume does not take sound from live inputs",
+  "first_try": "Take the sound from the mixer",
+  "next_try": "Use another app for sound",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ndi",
+  "chapter": "video-in",
+  "id": "nd-missing",
+  "url": "https://patch.cold.fyi/video-in/#nd-missing",
+  "symptom": "NDI source is not in the list",
+  "likely_cause": "Computers are not in the same address range, or Windows calls the network Public",
+  "first_try": "Check the first three numbers of both addresses match",
+  "next_try": "Windows: set the network to Private",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NDI docs: mDNS discovery",
+    "url": "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/mdns",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "NDI calls out on the local network and every sender answers. That call does not leave its own network, and Windows blocks it on a network marked Public. New networks start as Public."
+  ],
+  "other_causes": [
+   {
+    "cause": "The two cannot reach each other at all",
+    "how_to_tell": "Ping the other one's address. No reply",
+    "what_to_do": "Fix the network first, NDI later"
+   },
+   {
+    "cause": "Groups do not match",
+    "how_to_tell": "You see some sources and not others",
+    "what_to_do": "Public on both"
+   },
+   {
+    "cause": "Security software",
+    "how_to_tell": "It appears when that is off",
+    "what_to_do": "Add an exception"
+   },
+   {
+    "cause": "Work laptop on a company network",
+    "how_to_tell": "The network type cannot be changed",
+    "what_to_do": "Its IT people have to allow it"
+   }
+  ],
+  "see_rows": [
+   "nd-offline",
+   "nd-group",
+   "nd-server",
+   "nd-fw",
+   "vi-mac-net"
+  ],
+  "more_to_try": [
+   "Two laptops, one switch, no internet, Wi-Fi off. If NDI works there, the fault is in the house network."
+  ],
+  "more_sources": [
+   "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/mdns",
+   "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "table": "ndi",
+  "chapter": "video-in",
+  "id": "nd-offline",
+  "url": "https://patch.cold.fyi/video-in/#nd-offline",
+  "symptom": "NDI source shows in the list and says Offline, or 0x0",
+  "likely_cause": "Different address ranges. They see each other and cannot send",
+  "first_try": "Turn off every network adapter you are not using",
+  "next_try": "Give both an address by hand in the same range",
+  "sources": [
+   {
+    "title": "Resolume: NDI inputs and outputs",
+    "url": "https://resolume.com/support/en/NDI_inputs_and_outputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Finding a source and sending pixels are two different jobs. The first works across a mismatch. The second needs both in the same range. Resolume puts this at 99 per cent of cases."
+  ],
+  "other_causes": [
+   {
+    "cause": "It went out on the wrong adapter",
+    "how_to_tell": "Wi-Fi and cable are both on. A Mac picks Wi-Fi",
+    "what_to_do": "Turn Wi-Fi off"
+   },
+   {
+    "cause": "Firewall on the receiving side",
+    "how_to_tell": "Addresses match",
+    "what_to_do": "Let the app through"
+   },
+   {
+    "cause": "The network chip does not get on with the mode",
+    "how_to_tell": "Same range, no firewall, still offline",
+    "what_to_do": "Access Manager, Advanced, another Receive mode"
+   }
+  ],
+  "see_rows": [
+   "nd-missing",
+   "nd-fw",
+   "nd-wifi"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "table": "ndi",
+  "chapter": "video-in",
+  "id": "nd-wifi",
+  "url": "https://patch.cold.fyi/video-in/#nd-wifi",
+  "symptom": "NDI is choppy",
+  "likely_cause": "It is going over Wi-Fi",
+  "first_try": "Turn Wi-Fi off on both",
+  "next_try": "Gigabit cable all the way",
+  "sources": [
+   {
+    "title": "Resolume: NDI inputs and outputs",
+    "url": "https://resolume.com/support/en/NDI_inputs_and_outputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ndi",
+  "chapter": "video-in",
+  "id": "nd-full",
+  "url": "https://patch.cold.fyi/video-in/#nd-full",
+  "symptom": "NDI is fine with one source and breaks with several",
+  "likely_cause": "The network is full. One 1080p 60 stream is about 150 Mbps",
+  "first_try": "Send fewer, or smaller",
+  "next_try": "Gigabit switch, on its own network",
+  "sources": [
+   {
+    "title": "NDI: bandwidth",
+    "url": "https://docs.ndi.video/all/getting-started/white-paper/bandwidth",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A gigabit link carries several streams, not many. At about 150 Mbps each, six is near the end, and other traffic is on there too."
+  ],
+  "other_causes": [
+   {
+    "cause": "One old 100 Mbps switch in the path",
+    "how_to_tell": "Even one stream breaks",
+    "what_to_do": "Go round it"
+   },
+   {
+    "cause": "16-bit or alpha turned on",
+    "how_to_tell": "The format says YUVA or 16-bit",
+    "what_to_do": "8-bit YUV is lightest"
+   }
+  ],
+  "see_rows": [
+   "nd-wifi"
+  ],
+  "more_sources": [
+   "https://docs.ndi.video/all/getting-started/white-paper/bandwidth",
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "table": "ndi",
+  "chapter": "video-in",
+  "id": "nd-fw",
+  "url": "https://patch.cold.fyi/video-in/#nd-fw",
+  "symptom": "NDI connects and no picture comes",
+  "likely_cause": "Firewall or antivirus",
+  "first_try": "Turn it off for a minute to test, then add an exception",
+  "next_try": "Check both computers, not one",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ndi",
+  "chapter": "video-in",
+  "id": "nd-group",
+  "url": "https://patch.cold.fyi/video-in/#nd-group",
+  "symptom": "NDI: two computers see some sources and not others",
+  "likely_cause": "Different groups in Access Manager",
+  "first_try": "Set send and receive groups to Public on both",
+  "next_try": "Compare the multicast setting on both",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ndi",
+  "chapter": "video-in",
+  "id": "nd-server",
+  "url": "https://patch.cold.fyi/video-in/#nd-server",
+  "symptom": "NDI: a source vanished after somebody set up a Discovery Server",
+  "likely_cause": "One computer uses the server and the other does not",
+  "first_try": "Set both the same way",
+  "next_try": "Take the server address out of both",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NDI: discovery service",
+    "url": "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/discovery-server",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ndi",
+  "chapter": "video-in",
+  "id": "nd-screen",
+  "url": "https://patch.cold.fyi/video-in/#nd-screen",
+  "symptom": "NDI Screen Capture runs and nobody sees it",
+  "likely_cause": "Look on the same computer first",
+  "first_try": "Open Studio Monitor there. If you see it, the network is the fault",
+  "next_try": "Check the firewall and groups",
+  "sources": [
+   {
+    "title": "NDI: Screen Capture troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/screen-capture-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ndi",
+  "chapter": "video-in",
+  "id": "nd-sound",
+  "url": "https://patch.cold.fyi/video-in/#nd-sound",
+  "symptom": "NDI picture without sound",
+  "likely_cause": "Audio source is not picked",
+  "first_try": "Screen Capture settings, Audio Source",
+  "next_try": "Check the receiving app is not muted",
+  "sources": [
+   {
+    "title": "NDI: Screen Capture troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/screen-capture-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
   "table": "crashed",
   "chapter": "crashed",
   "id": "cr-mac-hang",
@@ -13015,6 +16484,504 @@
    {
     "title": "rekordbox: system requirements",
     "url": "https://rekordbox.com/en/download/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-drop",
+  "url": "https://patch.cold.fyi/stream/#st-drop",
+  "symptom": "OBS shows dropped frames, or the stream disconnects",
+  "likely_cause": "The upload cannot keep up, or is not steady",
+  "first_try": "Plug in a network cable",
+  "next_try": "Lower the video bitrate. Start at 75 per cent of your upload speed",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "OBS makes a steady stream of data. If the line cannot take it, OBS throws frames away to catch up. Enough of that and the platform hangs up. OBS itself is almost never the cause."
+  ],
+  "other_causes": [
+   {
+    "cause": "Wi-Fi",
+    "how_to_tell": "It gets worse as the room fills",
+    "what_to_do": "Cable"
+   },
+   {
+    "cause": "Someone else is using the line",
+    "how_to_tell": "Fine in the afternoon, bad at night",
+    "what_to_do": "A line of its own, or a lower bitrate"
+   },
+   {
+    "cause": "Modem or router is in a bad state",
+    "how_to_tell": "Everything on that network is slow",
+    "what_to_do": "Restart both, if they are yours to restart"
+   },
+   {
+    "cause": "One bad cable or switch",
+    "how_to_tell": "It is fine from another socket",
+    "what_to_do": "Replace one thing at a time"
+   }
+  ],
+  "see_rows": [
+   "st-server",
+   "st-vpn",
+   "st-antivirus",
+   "st-dynamic",
+   "st-encode"
+  ],
+  "more_to_try": [
+   "Test the upload in the room, on the socket you will use.",
+   "Settings, Advanced, Network: set Bind to IP to Default, and try IPv4 only.",
+   "Still dropping: call the internet provider with times and numbers."
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/stream-connection-troubleshooting",
+   "https://support.google.com/youtube/answer/2853835"
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-encode",
+  "url": "https://patch.cold.fyi/stream/#st-encode",
+  "symptom": "OBS says encoding overloaded, picture is choppy",
+  "likely_cause": "The graphics card has too much to do",
+  "first_try": "Close whatever else uses it",
+  "next_try": "Drop to 30 frames, or a smaller output size",
+  "sources": [
+   {
+    "title": "OBS: Encoding performance troubleshooting",
+    "url": "https://obsproject.com/kb/encoding-performance-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "OBS needs the graphics card to build the picture before it can send it. If a game, a video app or a second program has the card busy, OBS waits and misses frames."
+  ],
+  "other_causes": [
+   {
+    "cause": "Software encoder on a busy processor",
+    "how_to_tell": "Output says x264",
+    "what_to_do": "Use the hardware encoder"
+   },
+   {
+    "cause": "OBS is on the weak graphics card",
+    "how_to_tell": "A laptop with two",
+    "what_to_do": "Set it to High Performance in Windows"
+   },
+   {
+    "cause": "Browser sources, filters and hidden scenes",
+    "how_to_tell": "A plain empty scene runs clean",
+    "what_to_do": "Build simpler scenes"
+   }
+  ],
+  "see_rows": [
+   "st-drop",
+   "pw-fps",
+   "st-blackdc"
+  ],
+  "more_to_try": [
+   "Windows: close OBS, right-click it, Run as administrator. OBS lists this as the quick fix.",
+   "Go from 60 to 30 frames. OBS lists it as a way to cut the load."
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/encoding-performance-troubleshooting",
+   "https://obsproject.com/kb/hardware-encoding",
+   "https://obsproject.com/kb/gpu-selection-guide"
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-key",
+  "url": "https://patch.cold.fyi/stream/#st-key",
+  "symptom": "Encoder will not start the stream on YouTube",
+  "likely_cause": "Old or wrong stream key",
+  "first_try": "Copy a new key from the Live Control Room",
+  "next_try": "Paste it into the encoder and start again",
+  "sources": [
+   {
+    "title": "YouTube: Troubleshoot your live stream",
+    "url": "https://support.google.com/youtube/answer/2853835",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-one",
+  "url": "https://patch.cold.fyi/stream/#st-one",
+  "symptom": "One viewer says it is broken",
+  "likely_cause": "Their side",
+  "first_try": "Ask them to try another device or connection",
+  "next_try": "Follow the same steps yourself and see if you get it too",
+  "sources": [
+   {
+    "title": "YouTube: Troubleshoot your live stream",
+    "url": "https://support.google.com/youtube/answer/2853835",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-many",
+  "url": "https://patch.cold.fyi/stream/#st-many",
+  "symptom": "Many viewers in different places say it is broken",
+  "likely_cause": "Your encoder or your upload",
+  "first_try": "Look at the picture in the encoder",
+  "next_try": "Good there means the upload. Run a speed test",
+  "sources": [
+   {
+    "title": "YouTube: Troubleshoot your live stream",
+    "url": "https://support.google.com/youtube/answer/2853835",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One complaint is one viewer. Several from one place is that place's network. Several from different places is you."
+  ],
+  "other_causes": [
+   {
+    "cause": "The source is bad",
+    "how_to_tell": "It looks wrong inside the encoder",
+    "what_to_do": "Camera, capture card or mixer feed"
+   },
+   {
+    "cause": "The encoder is out of date",
+    "how_to_tell": "The platform shows an error by the health light",
+    "what_to_do": "Update it before the next show"
+   }
+  ],
+  "see_rows": [
+   "st-drop",
+   "st-one",
+   "st-encode",
+   "st-bitrate"
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/2853835"
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-server",
+  "url": "https://patch.cold.fyi/stream/#st-server",
+  "symptom": "Drops only on one platform",
+  "likely_cause": "The path to that server",
+  "first_try": "Pick another server in Settings, Stream",
+  "next_try": "Test on a different service to compare",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-noaudio",
+  "url": "https://patch.cold.fyi/stream/#st-noaudio",
+  "symptom": "YouTube says there is no audio stream",
+  "likely_cause": "Encoder is sending no audio",
+  "first_try": "Turn audio on in the encoder",
+  "next_try": "Check the mixer feed is the picked device",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-quiet",
+  "url": "https://patch.cold.fyi/stream/#st-quiet",
+  "symptom": "Picture is live, stream is silent",
+  "likely_cause": "The audio source is muted or is the wrong device",
+  "first_try": "Look for a moving meter in OBS",
+  "next_try": "Settings, Audio, pick the interface the mixer feeds",
+  "sources": [
+   {
+    "title": "OBS: audio sources",
+    "url": "https://obsproject.com/kb/audio-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Picture and sound go into OBS as separate sources. One can be perfect with the other missing. Nobody in the room can tell."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mixer's record output is not connected",
+    "how_to_tell": "No meter movement in OBS",
+    "what_to_do": "Follow the cable"
+   },
+   {
+    "cause": "Mac has not allowed the microphone",
+    "how_to_tell": "Every audio device is flat",
+    "what_to_do": "OBS Studio menu, Review App Permissions"
+   },
+   {
+    "cause": "Sound reaches OBS and not the platform",
+    "how_to_tell": "OBS meter moves, the live page is silent",
+    "what_to_do": "Check the encoder has audio on"
+   }
+  ],
+  "see_rows": [
+   "st-noaudio",
+   "vi-sound"
+  ],
+  "more_to_try": [
+   "Have a phone with headphones on the live page all night, off the venue's network."
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/audio-sources",
+   "https://obsproject.com/kb/macos-permissions-guide",
+   "https://support.google.com/youtube/answer/3006768",
+   "https://support.google.com/youtube/answer/2853835"
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-codec",
+  "url": "https://patch.cold.fyi/stream/#st-codec",
+  "symptom": "YouTube says the format is wrong",
+  "likely_cause": "Encoder is not on H.264 and AAC",
+  "first_try": "Set H.264 video and AAC audio",
+  "next_try": "Audio at 44.1 kHz, 128 Kbps",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-bitrate",
+  "url": "https://patch.cold.fyi/stream/#st-bitrate",
+  "symptom": "YouTube says the bitrate is wrong",
+  "likely_cause": "It does not match the resolution you picked",
+  "first_try": "Use the bitrate on YouTube's list for that size",
+  "next_try": "Or lower the resolution",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-interlace",
+  "url": "https://patch.cold.fyi/stream/#st-interlace",
+  "symptom": "Comb lines on the stream",
+  "likely_cause": "Interlaced video. YouTube does not take it",
+  "first_try": "Set the camera or encoder to progressive",
+  "next_try": "De-interlace in the app",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-channels",
+  "url": "https://patch.cold.fyi/stream/#st-channels",
+  "symptom": "YouTube complains about audio channels",
+  "likely_cause": "More than two channels",
+  "first_try": "Send mono or stereo only",
+  "next_try": "Pick one audio stream",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-daily",
+  "url": "https://patch.cold.fyi/stream/#st-daily",
+  "symptom": "YouTube will not start another stream today",
+  "likely_cause": "There is a daily limit for each channel",
+  "first_try": "Go back to a stream that is already set up",
+  "next_try": "Wait, or ask YouTube for a higher limit",
+  "sources": [
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-blackdc",
+  "url": "https://patch.cold.fyi/stream/#st-blackdc",
+  "symptom": "OBS on a Windows laptop: display capture is black",
+  "likely_cause": "Laptop has two graphics cards and OBS is on the wrong one",
+  "first_try": "Windows Settings, System, Display, Graphics. Add OBS, choose Power Saving",
+  "next_try": "For window or game capture choose High Performance",
+  "sources": [
+   {
+    "title": "OBS: GPU selection guide",
+    "url": "https://obsproject.com/kb/gpu-selection-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-macblack",
+  "url": "https://patch.cold.fyi/stream/#st-macblack",
+  "symptom": "OBS on a Mac: screen capture is black",
+  "likely_cause": "No permission for screen recording",
+  "first_try": "OBS Studio menu, Review App Permissions",
+  "next_try": "macOS 13 or later: use macOS Screen Capture as the source",
+  "sources": [
+   {
+    "title": "OBS: macOS permissions guide",
+    "url": "https://obsproject.com/kb/macos-permissions-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "OBS: display capture sources",
+    "url": "https://obsproject.com/kb/display-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-vpn",
+  "url": "https://patch.cold.fyi/stream/#st-vpn",
+  "symptom": "Stream is not steady and a VPN is running",
+  "likely_cause": "The VPN",
+  "first_try": "Turn it off",
+  "next_try": "Turn off \"network boost\" programs too",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-antivirus",
+  "url": "https://patch.cold.fyi/stream/#st-antivirus",
+  "symptom": "Stream drops at random on Windows",
+  "likely_cause": "Antivirus or firewall",
+  "first_try": "Turn it off for a minute to test, then add an exception for OBS",
+  "next_try": "Update the network driver",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-window",
+  "url": "https://patch.cold.fyi/stream/#st-window",
+  "symptom": "OBS window capture went blank",
+  "likely_cause": "The window's title changed or it closed",
+  "first_try": "Pick the window again",
+  "next_try": "Set the match priority to \"same type\"",
+  "sources": [
+   {
+    "title": "OBS: Window capture sources",
+    "url": "https://obsproject.com/kb/window-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-srt",
+  "url": "https://patch.cold.fyi/stream/#st-srt",
+  "symptom": "SRT link breaks up",
+  "likely_cause": "Latency is too low for the distance",
+  "first_try": "Raise latency. OBS says at least 2.5 times the round trip",
+  "next_try": "Check one end is caller and the other listener",
+  "sources": [
+   {
+    "title": "OBS: SRT protocol streaming guide",
+    "url": "https://obsproject.com/kb/srt-protocol-streaming-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stream",
+  "chapter": "stream",
+  "id": "st-dynamic",
+  "url": "https://patch.cold.fyi/stream/#st-dynamic",
+  "symptom": "You cannot fix the network tonight",
+  "likely_cause": "-",
+  "first_try": "Settings, Advanced, Network. Turn on \"Dynamically change bitrate\"",
+  "next_try": "Quality goes down when the line is bad. It should not drop",
+  "sources": [
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
     "kind": "maker",
     "opened": "2026-12-24"
    }

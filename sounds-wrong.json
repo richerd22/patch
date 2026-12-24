@@ -19,6 +19,43 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The mixer's output has a ceiling. Past it the tops of the waves are cut flat, and that sound goes to every speaker. No knob after the mixer can put it back."
+  ],
+  "other_causes": [
+   {
+    "cause": "One channel is far hotter than the rest",
+    "how_to_tell": "The channel meter is red too",
+    "what_to_do": "Turn its trim down first"
+   },
+   {
+    "cause": "The booth is too quiet and somebody is pushing the master to hear",
+    "how_to_tell": "Ask",
+    "what_to_do": "Raise the booth level"
+   },
+   {
+    "cause": "The room is quiet because of the PA, so the master went up",
+    "how_to_tell": "Meters full, room thin",
+    "what_to_do": "Whoever runs the PA raises it there"
+   }
+  ],
+  "see_rows": [
+   "sw-channel-red",
+   "sw-crush",
+   "ns-booth-only"
+  ],
+  "more_to_try": [
+   "Listen in the headphones with cue off and master in. Clean there and bad in the room means the fault is after the mixer."
+  ],
+  "when_to_stop": [
+   "Keep it red for long and speakers fail. Too much signal for too long is the usual way they blow."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/"
   ]
  },
  {
@@ -41,6 +78,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The trim sets level before anything else in the strip. If it clips there, pulling the fader down only makes the dirty sound quieter."
+  ],
+  "other_causes": [
+   {
+    "cause": "EQ is boosted",
+    "how_to_tell": "It goes red when the bass knob goes up",
+    "what_to_do": "Bring the EQ back to the middle, then trim"
+   },
+   {
+    "cause": "The source is sending too much",
+    "how_to_tell": "Trim is nearly off and it is still red",
+    "what_to_do": "Lower the output of the source or its software"
+   },
+   {
+    "cause": "The track was made that loud",
+    "how_to_tell": "Another track at the same trim is fine",
+    "what_to_do": "Trim down for that track"
+   }
+  ],
+  "see_rows": [
+   "sw-line-phono",
+   "sw-green-dirty"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -63,6 +128,42 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Each meter only reads its own point in the chain. Something before or after can clip with that meter in the green. So find the first place it sounds bad."
+  ],
+  "other_causes": [
+   {
+    "cause": "The file is bad",
+    "how_to_tell": "Same place in the track, every time, on every deck",
+    "what_to_do": "Play something else"
+   },
+   {
+    "cause": "A speaker is damaged",
+    "how_to_tell": "It is one box, not all",
+    "what_to_do": "Turn it down or off"
+   },
+   {
+    "cause": "The amp input is overloaded",
+    "how_to_tell": "All boxes on that amp are dirty, the headphones are clean",
+    "what_to_do": "Whoever runs the PA"
+   },
+   {
+    "cause": "Dirty stylus or bad ground on a turntable",
+    "how_to_tell": "Only vinyl",
+    "what_to_do": "See the turntable chapter"
+   }
+  ],
+  "see_rows": [
+   "sw-fx-return",
+   "sw-low-rattle",
+   "sw-line-phono"
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -79,6 +180,24 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A turntable's signal is tiny and thin in the bass. A phono input makes it much louder and puts the bass back. Do that to a CD player, which is already loud, and it breaks up at once."
+  ],
+  "other_causes": [
+   {
+    "cause": "The turntable has a built-in preamp and is in the phono input",
+    "how_to_tell": "It is a turntable, and the trim does nothing",
+    "what_to_do": "See the row under this one"
+   }
+  ],
+  "see_rows": [
+   "sw-phono-line",
+   "sw-channel-red"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -117,6 +236,22 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A balanced input takes two wires and keeps the difference between them. That is how it throws away hum. Feed it left and right instead and it throws away what they share: vocal, kick and bass, which sit in the middle."
+  ],
+  "other_causes": [
+   {
+    "cause": "One speaker cable is wired backwards",
+    "how_to_tell": "Bass is thin between two boxes and better in front of one",
+    "what_to_do": "Swap to a known good cable"
+   }
+  ],
+  "see_rows": [
+   "sw-aux-cable"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo"
   ]
  },
  {
@@ -215,6 +350,30 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A limiter sits at the end and stops the level going over a line. Push harder and you get no more volume, only a flatter sound that breathes with the kick."
+  ],
+  "other_causes": [
+   {
+    "cause": "The limiter is in the mixer",
+    "how_to_tell": "The mixer's meter is against the top",
+    "what_to_do": "Turn the master down"
+   },
+   {
+    "cause": "It is in the amp or processor",
+    "how_to_tell": "A limit light on the amp",
+    "what_to_do": "Turn down upstream"
+   }
+  ],
+  "when_to_stop": [
+   "Leave the limiter alone. Speakers mostly fail from too much signal for too long, and it is there to stop that."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/"
   ]
  },
  {
@@ -301,6 +460,30 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The computer hands sound over in small parcels. If the next parcel is not ready, there is a gap. With enough gaps the music sounds torn and slow."
+  ],
+  "other_causes": [
+   {
+    "cause": "Sample rates do not match",
+    "how_to_tell": "Pitch is wrong the whole time, not only when busy",
+    "what_to_do": "Set both to the same"
+   },
+   {
+    "cause": "A hub or bad cable",
+    "how_to_tell": "It gets better plugged in direct",
+    "what_to_do": "Change it"
+   }
+  ],
+  "see_rows": [
+   "co-crackle",
+   "co-rate",
+   "co-background"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+   "https://motu.com/techsupport/technotes/troubleshooting-windows-audio"
   ]
  },
  {

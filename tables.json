@@ -548,6 +548,125 @@
   "url": "https://patch.cold.fyi/lasers/#laser-who"
  },
  {
+  "id": "black-tree",
+  "title": "Black screen, one question at a time",
+  "kind": "tree",
+  "chapter": "black-screen",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/black-tree.json",
+  "url": "https://patch.cold.fyi/black-screen/#black-tree"
+ },
+ {
+  "id": "black",
+  "title": "Black screen",
+  "kind": "table",
+  "chapter": "black-screen",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 20,
+  "json": "https://patch.cold.fyi/black.json",
+  "url": "https://patch.cold.fyi/black-screen/#black"
+ },
+ {
+  "id": "cables",
+  "title": "Cables and adapters",
+  "kind": "table",
+  "chapter": "black-screen",
+  "columns": [
+   "Cable or adapter",
+   "Carries",
+   "Longest run",
+   "How it usually fails"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/cables.json",
+  "url": "https://patch.cold.fyi/black-screen/#cables"
+ },
+ {
+  "id": "picture",
+  "title": "Any screen",
+  "kind": "table",
+  "chapter": "picture-wrong",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/picture.json",
+  "url": "https://patch.cold.fyi/picture-wrong/#picture"
+ },
+ {
+  "id": "projector",
+  "title": "Projectors",
+  "kind": "table",
+  "chapter": "picture-wrong",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/projector.json",
+  "url": "https://patch.cold.fyi/picture-wrong/#projector"
+ },
+ {
+  "id": "ledwall",
+  "title": "LED walls",
+  "kind": "table",
+  "chapter": "picture-wrong",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/ledwall.json",
+  "url": "https://patch.cold.fyi/picture-wrong/#ledwall"
+ },
+ {
+  "id": "capture",
+  "title": "Capture cards and cameras",
+  "kind": "table",
+  "chapter": "video-in",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/capture.json",
+  "url": "https://patch.cold.fyi/video-in/#capture"
+ },
+ {
+  "id": "ndi",
+  "title": "NDI and video over the network",
+  "kind": "table",
+  "chapter": "video-in",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/ndi.json",
+  "url": "https://patch.cold.fyi/video-in/#ndi"
+ },
+ {
   "id": "crashed",
   "title": "Software crashes",
   "kind": "table",
@@ -561,5 +680,20 @@
   "rows": 19,
   "json": "https://patch.cold.fyi/crashed.json",
   "url": "https://patch.cold.fyi/crashed/#crashed"
+ },
+ {
+  "id": "stream",
+  "title": "Stream faults",
+  "kind": "table",
+  "chapter": "stream",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 20,
+  "json": "https://patch.cold.fyi/stream.json",
+  "url": "https://patch.cold.fyi/stream/#stream"
  }
 ]

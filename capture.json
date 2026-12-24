@@ -1,0 +1,298 @@
+[
+ {
+  "id": "vi-maker",
+  "url": "https://patch.cold.fyi/video-in/#vi-maker",
+  "symptom": "Capture card shows nothing in your app",
+  "likely_cause": "The card itself sees no signal it can use",
+  "first_try": "Look in the card maker's own app",
+  "next_try": "If it is not there, change the source's resolution and frame rate",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The app can only show what the card hands over. The maker's tool sits closest to the card. If it sees nothing, no setting in Resolume or OBS will help."
+  ],
+  "other_causes": [
+   {
+    "cause": "Camera has its menu or nothing on its HDMI output",
+    "how_to_tell": "Plug it into a monitor",
+    "what_to_do": "Fix the camera first"
+   },
+   {
+    "cause": "Card needs settings by hand",
+    "how_to_tell": "The app does not list the input's size",
+    "what_to_do": "Enter size, rate and color exactly"
+   },
+   {
+    "cause": "Missing driver",
+    "how_to_tell": "The computer's own camera app does not see it",
+    "what_to_do": "Install the maker's software"
+   }
+  ],
+  "see_rows": [
+   "vi-busy",
+   "vi-format",
+   "vi-hdcp",
+   "vi-dir",
+   "vi-mac-perm"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/live-inputs",
+   "https://docs.vidvox.net/vdmx_troubleshooting.html"
+  ]
+ },
+ {
+  "id": "vi-busy",
+  "url": "https://patch.cold.fyi/video-in/#vi-busy",
+  "symptom": "Card works in one app and is black in the other",
+  "likely_cause": "Only one program can hold it at a time",
+  "first_try": "Quit the first app",
+  "next_try": "Restart the one you need",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-format",
+  "url": "https://patch.cold.fyi/video-in/#vi-format",
+  "symptom": "Blackmagic card ignores a laptop or camera",
+  "likely_cause": "It wants an exact broadcast size and rate",
+  "first_try": "Set the source to 1080p at a standard rate",
+  "next_try": "Set the same size and rate by hand in the app",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-dir",
+  "url": "https://patch.cold.fyi/video-in/#vi-dir",
+  "symptom": "Blackmagic box does input or output, no input",
+  "likely_cause": "The port is being used as an output",
+  "first_try": "Turn off output to that device",
+  "next_try": "Update its Desktop Video software",
+  "sources": [
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-hdcp",
+  "url": "https://patch.cold.fyi/video-in/#vi-hdcp",
+  "symptom": "Black from a streaming stick, disc player or cable box",
+  "likely_cause": "Copy protection",
+  "first_try": "Use a source that is not protected",
+  "next_try": "Ask for the content as a file",
+  "sources": [
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-mac-perm",
+  "url": "https://patch.cold.fyi/video-in/#vi-mac-perm",
+  "symptom": "Mac: camera or capture is black",
+  "likely_cause": "macOS has not given the app permission",
+  "first_try": "Privacy & Security, Camera, turn the app on",
+  "next_try": "In OBS: OBS Studio menu, Review App Permissions",
+  "sources": [
+   {
+    "title": "OBS: macOS permissions guide",
+    "url": "https://obsproject.com/kb/macos-permissions-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-mac-net",
+  "url": "https://patch.cold.fyi/video-in/#vi-mac-net",
+  "symptom": "Mac: network video does not show up",
+  "likely_cause": "Local Network is off for that app",
+  "first_try": "Privacy & Security, Local Network, turn it on",
+  "next_try": "Restart the app",
+  "sources": [
+   {
+    "title": "Resolume: NDI inputs and outputs",
+    "url": "https://resolume.com/support/en/NDI_inputs_and_outputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-obs-res",
+  "url": "https://patch.cold.fyi/video-in/#vi-obs-res",
+  "symptom": "OBS: capture device added, nothing shown",
+  "likely_cause": "A resolution or rate it does not support",
+  "first_try": "Properties, Resolution/FPS Type, Device Default",
+  "next_try": "Pick another video format",
+  "sources": [
+   {
+    "title": "OBS: video capture device sources",
+    "url": "https://obsproject.com/kb/video-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-obs-delay",
+  "url": "https://patch.cold.fyi/video-in/#vi-obs-delay",
+  "symptom": "OBS: camera lags or stutters",
+  "likely_cause": "Buffering",
+  "first_try": "Stutter: turn Buffering on",
+  "next_try": "Lag: turn Buffering off",
+  "sources": [
+   {
+    "title": "OBS: video capture device sources",
+    "url": "https://obsproject.com/kb/video-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-obs-gone",
+  "url": "https://patch.cold.fyi/video-in/#vi-obs-gone",
+  "symptom": "OBS: camera takes a moment each time you switch scene",
+  "likely_cause": "\"Deactivate when not showing\" is on",
+  "first_try": "Turn it off in the source's properties",
+  "next_try": "Keep the camera in a scene that stays live",
+  "sources": [
+   {
+    "title": "OBS: video capture device sources",
+    "url": "https://obsproject.com/kb/video-capture-sources",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-lag",
+  "url": "https://patch.cold.fyi/video-in/#vi-lag",
+  "symptom": "Camera on the wall is behind the real thing",
+  "likely_cause": "Every box adds a little time. Zero is not possible",
+  "first_try": "Send the camera straight to the wall or switcher",
+  "next_try": "A PCIe or Thunderbolt card is quicker than USB",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The camera, the card, the app and the wall each hold a frame or more. Resolume quotes 60 to 100 ms for a fast card and 80 to 120 ms for USB 3."
+  ],
+  "other_causes": [
+   {
+    "cause": "Buffering in OBS",
+    "how_to_tell": "It is only OBS",
+    "what_to_do": "Turn it off"
+   },
+   {
+    "cause": "NDI delay is set",
+    "how_to_tell": "Only in the NDI output settings",
+    "what_to_do": "Set it to 0"
+   }
+  ],
+  "see_rows": [
+   "vi-obs-delay"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/live-inputs",
+   "https://obsproject.com/kb/video-capture-sources",
+   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+  ]
+ },
+ {
+  "id": "vi-flick",
+  "url": "https://patch.cold.fyi/video-in/#vi-flick",
+  "symptom": "Camera picture flickers under the room's lights",
+  "likely_cause": "Shutter and lights do not line up. Mains is 50 Hz in Europe and most of Asia, 60 Hz in North America",
+  "first_try": "Shutter at 1/50 or 1/100 on 50 Hz mains. 1/60 or 1/120 on 60 Hz",
+  "next_try": "Change frame rate. Some LED lights pulse at their own speed",
+  "sources": [
+   {
+    "title": "RED: Flicker-free video",
+    "url": "https://www.red.com/red-101/flicker-free-video-tutorial",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-jag",
+  "url": "https://patch.cold.fyi/video-in/#vi-jag",
+  "symptom": "Camera has jagged edges on anything that moves",
+  "likely_cause": "Interlaced signal",
+  "first_try": "Turn on de-interlace in the app",
+  "next_try": "Set the camera to a progressive mode",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vi-sound",
+  "url": "https://patch.cold.fyi/video-in/#vi-sound",
+  "symptom": "Camera picture is there, no sound in Resolume",
+  "likely_cause": "Resolume does not take sound from live inputs",
+  "first_try": "Take the sound from the mixer",
+  "next_try": "Use another app for sound",
+  "sources": [
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]
