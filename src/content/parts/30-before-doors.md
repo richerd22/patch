@@ -61,6 +61,15 @@ Three of whatever you need. One in use, one to swap in, one to lend and not get 
 
 A cable that failed gets tape on it that night. It will not be remembered in the morning.
 
+[[TABLE:ffb-home|Left at home]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ffb-charger | Forgot the laptop charger, and the Mac charges by USB-C | - | Borrow any USB-C power adapter or USB-C screen that supports USB Power Delivery | Too weak, and the menu says Slow Charger. It is still better than nothing. See [Slow Charger](/crashed/#nd-lt-slowmac) | ffb-apwatt nd-ap-chg |
+| ffb-psu | Forgot the power supply for a controller, an effect or a keyboard | Round plugs look alike and are not | Do not try one because it fits. Compare the labels: same volts, same plus and minus drawing, both AC or both DC, and at least as many amps | One thing differs: leave it out. The wrong polarity is the quickest way to break the box | ffb-dfarq ffb-leo |
+| ffb-stick | Forgot the USB stick, rekordbox is on the laptop | - | Connect the laptop to the CDJ-3000 by network or USB cable and use LINK Export | Or borrow an empty stick and export the playlists you need | cdj3k-man sw2-rb-man |
+| ffb-hp | Forgot the headphones | - | Earphones with a small plug will do on a mixer that has a 3.5 mm socket. DJM-A9, DJM-V10, XDJ-RX3, XDJ-AZ and OPUS-QUAD do | Ask the DJ before or after you | djma9-man djmv10b xdjrx3 xdjaz opus2 |
+
 [[TABLE:pp-ask|Ask the venue before the day]]
 
 | id | Ask | Why | Source |

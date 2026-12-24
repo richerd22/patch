@@ -23,6 +23,17 @@ Nights when the gear is not the only problem and someone in the booth has to act
 | on-dust-plugs | DJM-A9: low sound or none, and the plugs are dusty | Dust or dirt on the plugs and sockets | Wipe them, then connect them | - | djma9-man |
 | on-dust-amp | Amp runs hot in a dusty or sandy place | Dust blocks the air filters | Check there is space for air behind it | Whoever owns the rack cleans the filters as its manual says | gf-psm |
 
+[[TABLE:ffb-broke|Snapped, stuck, chewed or burned]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ffb-chew | Mouse, dog or door has chewed or crushed a cable, or you can see wire | It can shock someone or start a fire | Mains lead: switch it off at the wall, unplug it, take it out of use | Do not tape it. Fire services say replace it. The same goes for any lead with a cracked jacket | ffb-lfb ffb-unmc |
+| ffb-reel | Extension lead or cable reel is hot | It is still coiled on the drum, or too much is on it | Turn off what it feeds, then switch it off at the wall | Unwind all of it before you use it again. See [hot plug](/power/#pp-hotplug) | ffb-lfb ffb-unmc pp-bucks |
+| ffb-melt | Plug has melted, or there are brown marks on it | It got too hot | Do not use the plug or the socket again tonight | The venue has an electrician look at the socket | pp-bucks pp-esf-ext |
+| ffb-snap | USB stick is bent, or its plug snapped off | The joints between plug and board are the weak spot | Do not force it into a port | The files are often still there. A recovery company can fix the joint. Doing it yourself can make it worse | ffb-gill ffb-ross |
+| ffb-tip | Headphone plug broke off in the socket | - | Use the other headphone socket, if there is one | Sticks out: pull it with small pliers. Flush: leave it for a repairer, who has a tool for it | ffb-9to5 ffb-grip |
+| ffb-smell | Mic stinks, or there is lipstick on it | The grille and the foam hold on to it | Swap the mic, or put a spare grille on | Later: unscrew the grille, foam out, soft toothbrush and water. All of it dry before it goes back. Nothing wet on the mic itself | ffb-shcl |
+
 [[TABLE:on-people|Somebody is hurt or unwell]]
 
 | id | Symptom | Likely cause | First try | Next try | Source |

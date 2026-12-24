@@ -408,6 +408,7 @@ Find the name on the box. Each link goes to the row.
 - [A deck repeats a few beats after someone reached behind it](/handover/#ho-loop)
 - [The last DJ's track stopped when you pulled a stick](/handover/#ho-stick)
 - [The deck behaves differently from yours](/handover/#ho-settings)
+- [Forgot the USB stick, rekordbox is on the laptop](/before-doors/#ffb-stick)
 - [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 - [Deck screen cannot be read in the sun](/odd-nights/#on-sun-screen)
 - [Deck screen is dark for a while in a cold room](/odd-nights/#on-cold-dark)
@@ -891,6 +892,7 @@ Find the name on the box. Each link goes to the row.
 - [Your track is far louder or quieter than the last one](/handover/#ho-gain)
 - [You hear a track in the headphones that is not yours](/handover/#ho-cueghost)
 - [Booth monitor is painfully loud](/handover/#ho-booth)
+- [Forgot the headphones](/before-doors/#ffb-hp)
 - [DJM-A9: low sound or none, and the plugs are dusty](/odd-nights/#on-dust-plugs)
 - [Guest has the song, no cable in the booth](/odd-nights/#on-ph-bt)
 - [Phone does not find the mixer](/odd-nights/#on-ph-bt2)
@@ -914,6 +916,7 @@ Find the name on the box. Each link goes to the row.
 - [No adapter for the big headphone socket](/headphones/#nd-hp-size)
 - [Mixer went dead during a quiet spell. DJM-A9, DJM-V10 or DJM-V5](/mixer-button/#nd-mx-off20)
 - [Mixer settings will not change. DJM-A9 or DJM-V10](/mixer-button/#nd-mx-lock)
+- [Forgot the headphones](/before-doors/#ffb-hp)
 
 ### DJM-V5
 
@@ -1499,6 +1502,7 @@ Find the name on the box. Each link goes to the row.
 - [Laptop charges only when you wiggle the cable. Mac](/crashed/#nd-lt-wiggle)
 - [Mac says "Charging On Hold"](/crashed/#nd-lt-hold)
 - [OBS on a Mac: screen capture is black](/stream/#st-macblack)
+- [Forgot the laptop charger, and the Mac charges by USB-C](/before-doors/#ffb-charger)
 - [Windows laptop does not see the desk as a sound card](/mixing-desks/#md-driver)
 - [A cue that worked elsewhere is broken here with License required](/live-acts/#la-qlic)
 - [Mic cue is silent](/live-acts/#la-qmic)
@@ -1876,6 +1880,7 @@ Find the name on the box. Each link goes to the row.
 - [No button to eject a stick from an OPUS-QUAD](/usb-not-reading/#nd-st-opus)
 - [XDJ-RX3, XDJ-AZ or OPUS-QUAD is frozen](/deck-acting-up/#nd-fr-aio)
 - [All-in-one went dark while nobody used it](/deck-acting-up/#nd-fr-off)
+- [Forgot the headphones](/before-doors/#ffb-hp)
 - [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 - [OPUS-QUAD: speakers on the ZONE sockets are silent](/gear-by-model/#mdl-op-zone)
 - [OPUS-QUAD: a turntable or player on channel 3 or 4 is silent after a restart](/gear-by-model/#mdl-op-mem)
@@ -2106,6 +2111,7 @@ Find the name on the box. Each link goes to the row.
 - [rekordbox: MFReadWrite.dll is missing](/crashed/#cr-rb-dll)
 - [rekordbox is slow for no reason](/crashed/#cr-rb-cloud)
 - [rekordbox shows the busy cursor and will not stop](/crashed/#cr-rb-spin)
+- [Forgot the USB stick, rekordbox is on the laptop](/before-doors/#ffb-stick)
 - [DDJ-FLX4, DDJ-FLX10 or Rane FOUR crossfader opens too early or too late](/controllers/#ct2-cutlag)
 - [rekordbox or Serato DJ Pro runs, the controller works like a plain MIDI box](/controllers/#ct2-midimode)
 - [DDJ-FLX10 cannot control rekordbox](/controllers/#ct2-export)
@@ -2827,6 +2833,7 @@ Find the name on the box. Each link goes to the row.
 - [Bluetooth audio to an all-in-one drops out](/deck-acting-up/#dk-bt)
 - [XDJ-RX3, XDJ-AZ or OPUS-QUAD is frozen](/deck-acting-up/#nd-fr-aio)
 - [All-in-one went dark while nobody used it](/deck-acting-up/#nd-fr-off)
+- [Forgot the headphones](/before-doors/#ffb-hp)
 - [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 - [Deck screen cannot be read in the sun](/odd-nights/#on-sun-screen)
 
@@ -2846,6 +2853,7 @@ Find the name on the box. Each link goes to the row.
 - [All-in-one went dark while nobody used it](/deck-acting-up/#nd-fr-off)
 - [Mic is in the room and not in the booth. XDJ-RX3 or DJM-V5](/mixer-button/#nd-mx-booth)
 - [XDJ-RX: deck 2 comes out of channel 1](/laptop-wont-connect/#lc-rx-midi)
+- [Forgot the headphones](/before-doors/#ffb-hp)
 - [XDJ-RX2: a deck plays and the channel is silent](/gear-by-model/#mdl-rx2-src)
 - [XDJ-RX2 or XDJ-XZ: touching the waveform does nothing during play](/gear-by-model/#mdl-rx2-needle)
 

@@ -626,6 +626,20 @@
   "url": "https://patch.cold.fyi/turntables-dvs/#turntables"
  },
  {
+  "id": "ffb-arm",
+  "title": "Set up a tonearm from zero",
+  "kind": "table",
+  "chapter": "turntables-dvs",
+  "columns": [
+   "Step",
+   "Do this",
+   "Check"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/ffb-arm.json",
+  "url": "https://patch.cold.fyi/turntables-dvs/#ffb-arm"
+ },
+ {
   "id": "dvs",
   "title": "Timecode faults",
   "kind": "table",
@@ -1388,6 +1402,21 @@
   "rows": 18,
   "json": "https://patch.cold.fyi/kit.json",
   "url": "https://patch.cold.fyi/before-doors/#kit"
+ },
+ {
+  "id": "ffb-home",
+  "title": "Left at home",
+  "kind": "table",
+  "chapter": "before-doors",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/ffb-home.json",
+  "url": "https://patch.cold.fyi/before-doors/#ffb-home"
  },
  {
   "id": "pp-ask",
@@ -2894,6 +2923,21 @@
   "rows": 16,
   "json": "https://patch.cold.fyi/on-wet.json",
   "url": "https://patch.cold.fyi/odd-nights/#on-wet"
+ },
+ {
+  "id": "ffb-broke",
+  "title": "Snapped, stuck, chewed or burned",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/ffb-broke.json",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-broke"
  },
  {
   "id": "on-people",

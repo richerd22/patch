@@ -21312,6 +21312,149 @@
   ]
  },
  {
+  "table": "ffb-arm",
+  "chapter": "turntables-dvs",
+  "id": "ffb-a1",
+  "url": "https://patch.cold.fyi/turntables-dvs/#ffb-a1",
+  "step": "1. Get ready",
+  "do_this": "Turntable off, anti-skating at 0, stylus cover off, cue lever down. Hold the headshell while you unlock the arm",
+  "check": "The weight sits on the back of the arm with the numbers toward the front",
+  "sources": [
+   {
+    "title": "Audio-Technica: setting up the tonearm on a turntable",
+    "url": "https://www.audio-technica.com/en-gb/support/setting-up-the-tonearm-on-a-turntable",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-arm",
+  "chapter": "turntables-dvs",
+  "id": "ffb-a2",
+  "url": "https://patch.cold.fyi/turntables-dvs/#ffb-a2",
+  "step": "2. Balance",
+  "do_this": "Turn the weight until the arm floats level by itself",
+  "check": "It drifts neither up nor down",
+  "sources": [
+   {
+    "title": "Audio-Technica: setting up the tonearm on a turntable",
+    "url": "https://www.audio-technica.com/en-gb/support/setting-up-the-tonearm-on-a-turntable",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-arm",
+  "chapter": "turntables-dvs",
+  "id": "ffb-a3",
+  "url": "https://patch.cold.fyi/turntables-dvs/#ffb-a3",
+  "step": "3. Zero",
+  "do_this": "Lock the arm. Turn only the number ring to 0 and keep the weight still",
+  "check": "0 lines up with the center line on the arm",
+  "sources": [
+   {
+    "title": "Audio-Technica: setting up the tonearm on a turntable",
+    "url": "https://www.audio-technica.com/en-gb/support/setting-up-the-tonearm-on-a-turntable",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-arm",
+  "chapter": "turntables-dvs",
+  "id": "ffb-a4",
+  "url": "https://patch.cold.fyi/turntables-dvs/#ffb-a4",
+  "step": "4. Tracking force",
+  "do_this": "Turn the whole weight counterclockwise to the grams your cartridge maker gives. The ring turns with it",
+  "check": "An AT-VM95E wants 2.0. See cartridges for others",
+  "sources": [
+   {
+    "title": "Audio-Technica: setting up the tonearm on a turntable",
+    "url": "https://www.audio-technica.com/en-gb/support/setting-up-the-tonearm-on-a-turntable",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-arm",
+  "chapter": "turntables-dvs",
+  "id": "ffb-a5",
+  "url": "https://patch.cold.fyi/turntables-dvs/#ffb-a5",
+  "step": "5. Anti-skating",
+  "do_this": "Set it to the same number as the force",
+  "check": "Technics says to change it to suit how you scratch",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-arm",
+  "chapter": "turntables-dvs",
+  "id": "ffb-a6",
+  "url": "https://patch.cold.fyi/turntables-dvs/#ffb-a6",
+  "step": "Slipmat",
+  "do_this": "On an SL-1200/1210 MK7, printed side up. The clear slip sheet goes under it and changes the feel",
+  "check": "New platter: take the magnet cover off its underside before you fit it",
+  "sources": [
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-arm",
+  "chapter": "turntables-dvs",
+  "id": "ffb-a7",
+  "url": "https://patch.cold.fyi/turntables-dvs/#ffb-a7",
+  "step": "7-inch with a big hole",
+  "do_this": "Put the 45 adapter on the spindle",
+  "check": "Speed on 45",
+  "sources": [
+   {
+    "title": "Audio-Technica: AT-LP120XUSB user manual",
+    "url": "https://imagescdn.juno.co.uk/manual/849741-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
   "table": "dvs",
   "chapter": "turntables-dvs",
   "id": "dv-circle",
@@ -37217,6 +37360,120 @@
     "title": "ProSoundWeb: No cable left behind",
     "url": "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
     "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-home",
+  "chapter": "before-doors",
+  "id": "ffb-charger",
+  "url": "https://patch.cold.fyi/before-doors/#ffb-charger",
+  "symptom": "Forgot the laptop charger, and the Mac charges by USB-C",
+  "likely_cause": "-",
+  "first_try": "Borrow any USB-C power adapter or USB-C screen that supports USB Power Delivery",
+  "next_try": "Too weak, and the menu says Slow Charger. It is still better than nothing. See Slow Charger",
+  "sources": [
+   {
+    "title": "Apple: Use a power adapter with your Mac",
+    "url": "https://support.apple.com/en-gb/109509",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Charge your Mac laptop computer",
+    "url": "https://support.apple.com/en-us/102397",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-home",
+  "chapter": "before-doors",
+  "id": "ffb-psu",
+  "url": "https://patch.cold.fyi/before-doors/#ffb-psu",
+  "symptom": "Forgot the power supply for a controller, an effect or a keyboard",
+  "likely_cause": "Round plugs look alike and are not",
+  "first_try": "Do not try one because it fits. Compare the labels: same volts, same plus and minus drawing, both AC or both DC, and at least as many amps",
+  "next_try": "One thing differs: leave it out. The wrong polarity is the quickest way to break the box",
+  "sources": [
+   {
+    "title": "Dave Farquhar: how to safely replace AC adapters",
+    "url": "https://dfarq.homeip.net/what-you-need-to-know-to-safely-replace-or-substitute-ac-adapters/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ask Leo: can the wrong charger damage my device?",
+    "url": "https://askleo.com/can-using-the-wrong-charger-damage-my-device/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-home",
+  "chapter": "before-doors",
+  "id": "ffb-stick",
+  "url": "https://patch.cold.fyi/before-doors/#ffb-stick",
+  "symptom": "Forgot the USB stick, rekordbox is on the laptop",
+  "likely_cause": "-",
+  "first_try": "Connect the laptop to the CDJ-3000 by network or USB cable and use LINK Export",
+  "next_try": "Or borrow an empty stick and export the playlists you need",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-home",
+  "chapter": "before-doors",
+  "id": "ffb-hp",
+  "url": "https://patch.cold.fyi/before-doors/#ffb-hp",
+  "symptom": "Forgot the headphones",
+  "likely_cause": "-",
+  "first_try": "Earphones with a small plug will do on a mixer that has a 3.5 mm socket. DJM-A9, DJM-V10, XDJ-RX3, XDJ-AZ and OPUS-QUAD do",
+  "next_try": "Ask the DJ before or after you",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-V10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
     "opened": "2026-12-24"
    }
   ]
@@ -60982,6 +61239,150 @@
   "more_sources": [
    "https://www.fullcompass.com/common/files/18965-M20DUserManual.pdf",
    "https://www.manualsdir.com/manuals/738593/labgruppen-fp-6400.html?page=18"
+  ]
+ },
+ {
+  "table": "ffb-broke",
+  "chapter": "odd-nights",
+  "id": "ffb-chew",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-chew",
+  "symptom": "Mouse, dog or door has chewed or crushed a cable, or you can see wire",
+  "likely_cause": "It can shock someone or start a fire",
+  "first_try": "Mains lead: switch it off at the wall, unplug it, take it out of use",
+  "next_try": "Do not tape it. Fire services say replace it. The same goes for any lead with a cracked jacket",
+  "sources": [
+   {
+    "title": "London Fire Brigade: cables, fuses and leads",
+    "url": "https://www.london-fire.gov.uk/safety/the-home/electrical-items/cables-fuses-and-leads",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Nebraska Medical Center: extension cord safety",
+    "url": "https://www.unmc.edu/ehs/_documents/occ_health/extension_cord_safety_guideline.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-broke",
+  "chapter": "odd-nights",
+  "id": "ffb-reel",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-reel",
+  "symptom": "Extension lead or cable reel is hot",
+  "likely_cause": "It is still coiled on the drum, or too much is on it",
+  "first_try": "Turn off what it feeds, then switch it off at the wall",
+  "next_try": "Unwind all of it before you use it again. See hot plug",
+  "sources": [
+   {
+    "title": "London Fire Brigade: cables, fuses and leads",
+    "url": "https://www.london-fire.gov.uk/safety/the-home/electrical-items/cables-fuses-and-leads",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Nebraska Medical Center: extension cord safety",
+    "url": "https://www.unmc.edu/ehs/_documents/occ_health/extension_cord_safety_guideline.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Buckinghamshire Fire and Rescue: electrical safety",
+    "url": "https://bucksfire.gov.uk/safety-hub/electrical-safety/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-broke",
+  "chapter": "odd-nights",
+  "id": "ffb-melt",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-melt",
+  "symptom": "Plug has melted, or there are brown marks on it",
+  "likely_cause": "It got too hot",
+  "first_try": "Do not use the plug or the socket again tonight",
+  "next_try": "The venue has an electrician look at the socket",
+  "sources": [
+   {
+    "title": "Buckinghamshire Fire and Rescue: electrical safety",
+    "url": "https://bucksfire.gov.uk/safety-hub/electrical-safety/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Electrical Safety First: overloading sockets",
+    "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/overloading-sockets/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-broke",
+  "chapter": "odd-nights",
+  "id": "ffb-snap",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-snap",
+  "symptom": "USB stick is bent, or its plug snapped off",
+  "likely_cause": "The joints between plug and board are the weak spot",
+  "first_try": "Do not force it into a port",
+  "next_try": "The files are often still there. A recovery company can fix the joint. Doing it yourself can make it worse",
+  "sources": [
+   {
+    "title": "Gillware: broken or bent USB drive connector",
+    "url": "https://www.gillware.com/flash-drive-data-recovery/fix-broken-usb-flash-drive/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rossmann: USB flash drive data recovery",
+    "url": "https://rossmanngroup.com/services/usb-flash-drive-data-recovery",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-broke",
+  "chapter": "odd-nights",
+  "id": "ffb-tip",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-tip",
+  "symptom": "Headphone plug broke off in the socket",
+  "likely_cause": "-",
+  "first_try": "Use the other headphone socket, if there is one",
+  "next_try": "Sticks out: pull it with small pliers. Flush: leave it for a repairer, who has a tool for it",
+  "sources": [
+   {
+    "title": "9to5Mac: how to remove a broken headphone plug",
+    "url": "https://9to5mac.com/2019/08/29/remove-broken-headphone-jack-iphone/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "iFixit: headphone plug extraction tool",
+    "url": "https://www.ifixit.com/products/gripstick-headphone-plug-extraction-tool",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "ffb-broke",
+  "chapter": "odd-nights",
+  "id": "ffb-smell",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-smell",
+  "symptom": "Mic stinks, or there is lipstick on it",
+  "likely_cause": "The grille and the foam hold on to it",
+  "first_try": "Swap the mic, or put a spare grille on",
+  "next_try": "Later: unscrew the grille, foam out, soft toothbrush and water. All of it dry before it goes back. Nothing wet on the mic itself",
+  "sources": [
+   {
+    "title": "Shure: how should I clean my wired microphone?",
+    "url": "https://www.shure.com/en-US/support/mic-cleaning/wired-microphone",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
   ]
  },
  {

@@ -18,6 +18,18 @@
 | tt-static | Turntable acts oddly for no reason | Static, or some other outside influence | Turn it off, wait a minute, turn it on | | plx-man |
 | tt-cold | Turntable misbehaves after coming in from the cold | Water has condensed inside | Leave it off for an hour or two in the warm room | | plxcrss |
 
+[[TABLE:ffb-arm|Set up a tonearm from zero]]
+
+| id | Step | Do this | Check | Source |
+|---|---|---|---|---|
+| ffb-a1 | 1. Get ready | Turntable off, anti-skating at 0, stylus cover off, cue lever down. Hold the headshell while you unlock the arm | The weight sits on the back of the arm with the numbers toward the front | ffb-attf mdl-mk7 |
+| ffb-a2 | 2. Balance | Turn the weight until the arm floats level by itself | It drifts neither up nor down | ffb-attf |
+| ffb-a3 | 3. Zero | Lock the arm. Turn only the number ring to 0 and keep the weight still | 0 lines up with the center line on the arm | ffb-attf mdl-mk7 |
+| ffb-a4 | 4. Tracking force | Turn the whole weight counterclockwise to the grams your cartridge maker gives. The ring turns with it | An AT-VM95E wants 2.0. See [cartridges](/gear-by-model/) for others | ffb-attf |
+| ffb-a5 | 5. Anti-skating | Set it to the same number as the force | Technics says to change it to suit how you scratch | plx-man mdl-mk7 |
+| ffb-a6 | Slipmat | On an SL-1200/1210 MK7, printed side up. The clear slip sheet goes under it and changes the feel | New platter: take the magnet cover off its underside before you fit it | mdl-mk7 |
+| ffb-a7 | 7-inch with a big hole | Put the 45 adapter on the spindle | Speed on 45 | mdl-lp120x mdl-mk7 |
+
 [[TABLE:dvs|Timecode faults]]
 
 | id | Symptom | Likely cause | First try | Next try | Source |

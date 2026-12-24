@@ -1,0 +1,134 @@
+[
+ {
+  "id": "ffb-chew",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-chew",
+  "symptom": "Mouse, dog or door has chewed or crushed a cable, or you can see wire",
+  "likely_cause": "It can shock someone or start a fire",
+  "first_try": "Mains lead: switch it off at the wall, unplug it, take it out of use",
+  "next_try": "Do not tape it. Fire services say replace it. The same goes for any lead with a cracked jacket",
+  "sources": [
+   {
+    "title": "London Fire Brigade: cables, fuses and leads",
+    "url": "https://www.london-fire.gov.uk/safety/the-home/electrical-items/cables-fuses-and-leads",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Nebraska Medical Center: extension cord safety",
+    "url": "https://www.unmc.edu/ehs/_documents/occ_health/extension_cord_safety_guideline.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ffb-reel",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-reel",
+  "symptom": "Extension lead or cable reel is hot",
+  "likely_cause": "It is still coiled on the drum, or too much is on it",
+  "first_try": "Turn off what it feeds, then switch it off at the wall",
+  "next_try": "Unwind all of it before you use it again. See hot plug",
+  "sources": [
+   {
+    "title": "London Fire Brigade: cables, fuses and leads",
+    "url": "https://www.london-fire.gov.uk/safety/the-home/electrical-items/cables-fuses-and-leads",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Nebraska Medical Center: extension cord safety",
+    "url": "https://www.unmc.edu/ehs/_documents/occ_health/extension_cord_safety_guideline.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Buckinghamshire Fire and Rescue: electrical safety",
+    "url": "https://bucksfire.gov.uk/safety-hub/electrical-safety/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ffb-melt",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-melt",
+  "symptom": "Plug has melted, or there are brown marks on it",
+  "likely_cause": "It got too hot",
+  "first_try": "Do not use the plug or the socket again tonight",
+  "next_try": "The venue has an electrician look at the socket",
+  "sources": [
+   {
+    "title": "Buckinghamshire Fire and Rescue: electrical safety",
+    "url": "https://bucksfire.gov.uk/safety-hub/electrical-safety/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Electrical Safety First: overloading sockets",
+    "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/overloading-sockets/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ffb-snap",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-snap",
+  "symptom": "USB stick is bent, or its plug snapped off",
+  "likely_cause": "The joints between plug and board are the weak spot",
+  "first_try": "Do not force it into a port",
+  "next_try": "The files are often still there. A recovery company can fix the joint. Doing it yourself can make it worse",
+  "sources": [
+   {
+    "title": "Gillware: broken or bent USB drive connector",
+    "url": "https://www.gillware.com/flash-drive-data-recovery/fix-broken-usb-flash-drive/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rossmann: USB flash drive data recovery",
+    "url": "https://rossmanngroup.com/services/usb-flash-drive-data-recovery",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ffb-tip",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-tip",
+  "symptom": "Headphone plug broke off in the socket",
+  "likely_cause": "-",
+  "first_try": "Use the other headphone socket, if there is one",
+  "next_try": "Sticks out: pull it with small pliers. Flush: leave it for a repairer, who has a tool for it",
+  "sources": [
+   {
+    "title": "9to5Mac: how to remove a broken headphone plug",
+    "url": "https://9to5mac.com/2019/08/29/remove-broken-headphone-jack-iphone/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "iFixit: headphone plug extraction tool",
+    "url": "https://www.ifixit.com/products/gripstick-headphone-plug-extraction-tool",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ffb-smell",
+  "url": "https://patch.cold.fyi/odd-nights/#ffb-smell",
+  "symptom": "Mic stinks, or there is lipstick on it",
+  "likely_cause": "The grille and the foam hold on to it",
+  "first_try": "Swap the mic, or put a spare grille on",
+  "next_try": "Later: unscrew the grille, foam out, soft toothbrush and water. All of it dry before it goes back. Nothing wet on the mic itself",
+  "sources": [
+   {
+    "title": "Shure: how should I clean my wired microphone?",
+    "url": "https://www.shure.com/en-US/support/mic-cleaning/wired-microphone",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

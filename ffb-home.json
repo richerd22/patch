@@ -1,0 +1,108 @@
+[
+ {
+  "id": "ffb-charger",
+  "url": "https://patch.cold.fyi/before-doors/#ffb-charger",
+  "symptom": "Forgot the laptop charger, and the Mac charges by USB-C",
+  "likely_cause": "-",
+  "first_try": "Borrow any USB-C power adapter or USB-C screen that supports USB Power Delivery",
+  "next_try": "Too weak, and the menu says Slow Charger. It is still better than nothing. See Slow Charger",
+  "sources": [
+   {
+    "title": "Apple: Use a power adapter with your Mac",
+    "url": "https://support.apple.com/en-gb/109509",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Charge your Mac laptop computer",
+    "url": "https://support.apple.com/en-us/102397",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ffb-psu",
+  "url": "https://patch.cold.fyi/before-doors/#ffb-psu",
+  "symptom": "Forgot the power supply for a controller, an effect or a keyboard",
+  "likely_cause": "Round plugs look alike and are not",
+  "first_try": "Do not try one because it fits. Compare the labels: same volts, same plus and minus drawing, both AC or both DC, and at least as many amps",
+  "next_try": "One thing differs: leave it out. The wrong polarity is the quickest way to break the box",
+  "sources": [
+   {
+    "title": "Dave Farquhar: how to safely replace AC adapters",
+    "url": "https://dfarq.homeip.net/what-you-need-to-know-to-safely-replace-or-substitute-ac-adapters/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ask Leo: can the wrong charger damage my device?",
+    "url": "https://askleo.com/can-using-the-wrong-charger-damage-my-device/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ffb-stick",
+  "url": "https://patch.cold.fyi/before-doors/#ffb-stick",
+  "symptom": "Forgot the USB stick, rekordbox is on the laptop",
+  "likely_cause": "-",
+  "first_try": "Connect the laptop to the CDJ-3000 by network or USB cable and use LINK Export",
+  "next_try": "Or borrow an empty stick and export the playlists you need",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ffb-hp",
+  "url": "https://patch.cold.fyi/before-doors/#ffb-hp",
+  "symptom": "Forgot the headphones",
+  "likely_cause": "-",
+  "first_try": "Earphones with a small plug will do on a mixer that has a 3.5 mm socket. DJM-A9, DJM-V10, XDJ-RX3, XDJ-AZ and OPUS-QUAD do",
+  "next_try": "Ask the DJ before or after you",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-V10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]
