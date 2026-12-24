@@ -2,7 +2,7 @@
 
 Find the name on the box. Each link goes to the row.
 
-[Ableton Live](#ableton-live) · [ADJ](#adj) · [Allen & Heath digital desks](#allen-amp-heath-digital-desks) · [Allen & Heath Xone:23](#allen-amp-heath-xone-23) · [Android phones](#android-phones) · [Avolites Titan](#avolites-titan) · [Behringer X32 and Midas M32](#behringer-x32-and-midas-m32) · [Blackmagic](#blackmagic) · [CDJ-2000 and CDJ-2000NXS2](#cdj-2000-and-cdj-2000nxs2) · [CDJ-3000](#cdj-3000) · [CDJ-3000X](#cdj-3000x) · [ChamSys MagicQ](#chamsys-magicq) · [Chauvet](#chauvet) · [Clay Paky](#clay-paky) · [CO2 effects](#co2-effects) · [Cold sparks](#cold-sparks) · [Colorlight and Linsn](#colorlight-and-linsn) · [Confetti](#confetti) · [Crown amps](#crown-amps) · [Dante](#dante) · [Daslight](#daslight) · [DDJ controllers](#ddj-controllers) · [Denon DJ and Engine DJ](#denon-dj-and-engine-dj) · [djay](#djay) · [DJM-250MK2](#djm-250mk2) · [DJM-750MK2](#djm-750mk2) · [DJM-900NXS2](#djm-900nxs2) · [DJM-A9](#djm-a9) · [DJM-V5](#djm-v5) · [DJUCED and Hercules](#djuced-and-hercules) · [Elation](#elation) · [Electro-Voice](#electro-voice) · [ENTTEC nodes](#enttec-nodes) · [Epson projectors](#epson-projectors) · [ETC Eos and ColorSource](#etc-eos-and-colorsource) · [ETC Hog](#etc-hog) · [Generators and power stations](#generators-and-power-stations) · [grandMA3](#grandma3) · [iPhone](#iphone) · [JBL speakers](#jbl-speakers) · [Lasers, any make](#lasers-any-make) · [Lightkey](#lightkey) · [Mac](#mac) · [MadMapper](#madmapper) · [MADRIX](#madrix) · [MainStage](#mainstage) · [Martin and High End Systems haze](#martin-and-high-end-systems-haze) · [Martin moving lights](#martin-moving-lights) · [Millumin](#millumin) · [Mixing Station](#mixing-station) · [Mixxx](#mixxx) · [NDI](#ndi) · [Numark](#numark) · [OBS](#obs) · [Obsidian Onyx](#obsidian-onyx) · [OMNIS-DUO](#omnis-duo) · [OPUS-QUAD](#opus-quad) · [PowerPoint and Keynote](#powerpoint-and-keynote) · [PreSonus](#presonus) · [ProPresenter](#propresenter) · [QLab](#qlab) · [QLC+](#qlc) · [QSC speakers and amps](#qsc-speakers-and-amps) · [Rane](#rane) · [RCF](#rcf) · [rekordbox](#rekordbox) · [Reloop](#reloop) · [Resolume](#resolume) · [RMX-1000 and RMX-IGNITE](#rmx-1000-and-rmx-ignite) · [Robe](#robe) · [Safety Curtain](#safety-curtain) · [Sennheiser](#sennheiser) · [Serato](#serato) · [Shure wireless](#shure-wireless) · [Soundcraft](#soundcraft) · [SoundSwitch](#soundswitch) · [Technics and other turntables](#technics-and-other-turntables) · [TouchDesigner](#touchdesigner) · [Traktor](#traktor) · [UPS, any make](#ups-any-make) · [VDMX](#vdmx) · [VirtualDJ](#virtualdj) · [vMix](#vmix) · [Windows laptops](#windows-laptops) · [Wireless DMX](#wireless-dmx) · [XDJ-1000MK2](#xdj-1000mk2) · [XDJ-AN](#xdj-an) · [XDJ-AZ](#xdj-az) · [XDJ-RX3 and XDJ-RX](#xdj-rx3-and-xdj-rx) · [Yamaha digital desks](#yamaha-digital-desks) · [Yamaha speakers](#yamaha-speakers)
+[Ableton Live](#ableton-live) · [Ableton Push and Move](#ableton-push-and-move) · [ADJ](#adj) · [AirDrop and Quick Share](#airdrop-and-quick-share) · [Akai MPC and Force](#akai-mpc-and-force) · [Allen & Heath digital desks](#allen-amp-heath-digital-desks) · [Allen & Heath Xone mixers](#allen-amp-heath-xone-mixers) · [Alto](#alto) · [Android phones](#android-phones) · [Antari](#antari) · [Arturia](#arturia) · [Audio-Technica](#audio-technica) · [Avolites Titan](#avolites-titan) · [Barco](#barco) · [Behringer X32 and Midas M32](#behringer-x32-and-midas-m32) · [BenQ](#benq) · [Biamp](#biamp) · [Blackmagic](#blackmagic) · [Bose](#bose) · [Brompton](#brompton) · [Canon projectors](#canon-projectors) · [CDJ-2000 and CDJ-2000NXS2](#cdj-2000-and-cdj-2000nxs2) · [CDJ-3000](#cdj-3000) · [CDJ-3000X](#cdj-3000x) · [CDJ-850 and CDJ-900](#cdj-850-and-cdj-900) · [ChamSys MagicQ](#chamsys-magicq) · [ChamSys QuickQ](#chamsys-quickq) · [Chauvet](#chauvet) · [Christie](#christie) · [Clay Paky](#clay-paky) · [Cloud zone mixers](#cloud-zone-mixers) · [CO2 effects](#co2-effects) · [Cold sparks](#cold-sparks) · [Colorlight and Linsn](#colorlight-and-linsn) · [Confetti](#confetti) · [Crestron](#crestron) · [Crown amps](#crown-amps) · [d&b](#d-amp-b) · [Dante](#dante) · [Daslight](#daslight) · [dBTechnologies](#dbtechnologies) · [dbx ZonePRO](#dbx-zonepro) · [DDJ controllers](#ddj-controllers) · [Denon DJ and Engine DJ](#denon-dj-and-engine-dj) · [djay](#djay) · [DJI Mic](#dji-mic) · [DJM-250MK2](#djm-250mk2) · [DJM-450](#djm-450) · [DJM-750MK2](#djm-750mk2) · [DJM-900NXS2](#djm-900nxs2) · [DJM-A9](#djm-a9) · [DJM-S7, S9, S11 and S5](#djm-s7-s9-s11-and-s5) · [DJM-V10](#djm-v10) · [DJM-V5](#djm-v5) · [DJUCED and Hercules](#djuced-and-hercules) · [Ecler](#ecler) · [Elation](#elation) · [Electro-Voice](#electro-voice) · [Elektron](#elektron) · [ENTTEC nodes](#enttec-nodes) · [Epson projectors](#epson-projectors) · [ETC Eos and ColorSource](#etc-eos-and-colorsource) · [ETC Hog](#etc-hog) · [euphonia](#euphonia) · [Eurorack](#eurorack) · [FBT](#fbt) · [Generators and power stations](#generators-and-power-stations) · [Google Meet](#google-meet) · [grandMA2](#grandma2) · [grandMA3](#grandma3) · [Hazebase](#hazebase) · [HK Audio](#hk-audio) · [Huidu](#huidu) · [iPad](#ipad) · [iPhone](#iphone) · [JBL speakers](#jbl-speakers) · [KaraFun](#karafun) · [Korg](#korg) · [L-Acoustics](#l-acoustics) · [Lab.gruppen](#lab-gruppen) · [Lasers, any make](#lasers-any-make) · [LD Systems](#ld-systems) · [LG TVs and signs](#lg-tvs-and-signs) · [Lightkey](#lightkey) · [LightShark](#lightshark) · [Line 6 wireless](#line-6-wireless) · [Linea Research](#linea-research) · [Logitech and Kensington clickers](#logitech-and-kensington-clickers) · [Look Solutions](#look-solutions) · [Mac](#mac) · [Mackie](#mackie) · [MadMapper](#madmapper) · [MADRIX](#madrix) · [Magnimage](#magnimage) · [MainStage](#mainstage) · [Martin and High End Systems haze](#martin-and-high-end-systems-haze) · [Martin moving lights](#martin-moving-lights) · [Maschine](#maschine) · [MDG](#mdg) · [Meyer Sound](#meyer-sound) · [Microsoft Teams](#microsoft-teams) · [Millumin](#millumin) · [Mipro](#mipro) · [Mixing Station](#mixing-station) · [Mixxx](#mixxx) · [MODEL 1](#model-1) · [Moog](#moog) · [NDI](#ndi) · [NEC](#nec) · [Nexo](#nexo) · [Nicolaudie](#nicolaudie) · [Nord](#nord) · [NovaStar](#novastar) · [Novation](#novation) · [Numark](#numark) · [OBS](#obs) · [Obsidian Onyx](#obsidian-onyx) · [OMNIS-DUO](#omnis-duo) · [Optoma](#optoma) · [OPUS-QUAD](#opus-quad) · [Panasonic projectors](#panasonic-projectors) · [Pangolin](#pangolin) · [Phase](#phase) · [PowerPoint and Keynote](#powerpoint-and-keynote) · [Powersoft](#powersoft) · [PreSonus](#presonus) · [ProPresenter](#propresenter) · [Q-SYS](#q-sys) · [QLab](#qlab) · [QLC+](#qlc) · [QSC speakers and amps](#qsc-speakers-and-amps) · [Rane](#rane) · [RCF](#rcf) · [rekordbox](#rekordbox) · [Reloop](#reloop) · [Resolume](#resolume) · [RGBlink](#rgblink) · [RMX-1000 and RMX-IGNITE](#rmx-1000-and-rmx-ignite) · [Robe](#robe) · [Rode](#rode) · [Roland and Boss boxes](#roland-and-boss-boxes) · [Safety Curtain](#safety-curtain) · [Samsung TVs and signs](#samsung-tvs-and-signs) · [Sennheiser](#sennheiser) · [Serato](#serato) · [Shure wireless](#shure-wireless) · [Smoke Factory](#smoke-factory) · [Sonos](#sonos) · [Sony projectors and TVs](#sony-projectors-and-tvs) · [Soundcraft](#soundcraft) · [SoundSwitch](#soundswitch) · [Stanton](#stanton) · [Technics and other turntables](#technics-and-other-turntables) · [Teenage Engineering](#teenage-engineering) · [TORAIZ](#toraiz) · [TouchDesigner](#touchdesigner) · [Traktor](#traktor) · [Turbosound](#turbosound) · [UPS, any make](#ups-any-make) · [VDMX](#vdmx) · [ViewSonic](#viewsonic) · [VirtualDJ](#virtualdj) · [vMix](#vmix) · [Windows laptops](#windows-laptops) · [Wireless DMX](#wireless-dmx) · [XDJ-1000MK2](#xdj-1000mk2) · [XDJ-700](#xdj-700) · [XDJ-AN](#xdj-an) · [XDJ-AZ](#xdj-az) · [XDJ-RR](#xdj-rr) · [XDJ-RX3 and XDJ-RX](#xdj-rx3-and-xdj-rx) · [XDJ-XZ](#xdj-xz) · [Yamaha digital desks](#yamaha-digital-desks) · [Yamaha speakers and amps](#yamaha-speakers-and-amps) · [Zero 88](#zero-88) · [Zoom](#zoom)
 
 ### Ableton Live
 
@@ -14,6 +14,16 @@ Find the name on the box. Each link goes to the row.
 - [Maschine+ will not let you pick Receive Clock](/samplers-synths/#smp-maslink)
 - [Ableton Move or Push standalone is frozen](/samplers-synths/#smp-moveoff)
 - [Ableton Move plays nothing without the computer](/samplers-synths/#smp-movectl)
+
+### Ableton Push and Move
+
+- [Ableton Move speakers went silent](/samplers-synths/#smp-movespk)
+- [Live hears nothing from Move over USB](/samplers-synths/#smp-movusb)
+- [Push standalone does not follow a drum machine](/samplers-synths/#smp-pushclk)
+- [Ableton Move or Push standalone is frozen](/samplers-synths/#smp-moveoff)
+- [Ableton Move plays nothing without the computer](/samplers-synths/#smp-movectl)
+- [Push in Control mode is dim, or its battery drains](/samplers-synths/#smp-pushdim)
+- [Push does not send CV](/samplers-synths/#smp-eurocv)
 
 ### ADJ
 
@@ -36,6 +46,31 @@ Find the name on the box. Each link goes to the row.
 - [myDMX GO is connected to one thing and refuses another](/lighting-software/#lw2-mygo1)
 - [The tablet has no internet while on myDMX GO](/lighting-software/#lw2-mygonet)
 - [192 channel desk, such as ADJ DMX Operator or Eurolite DMX Operator: on, and no light](/lighting-desks/#ldk-small-dark)
+
+### AirDrop and Quick Share
+
+- [AirDrop does not see the other iPhone](/phones-tablets/#tab-airdrop)
+- [AirDrop worked before and now it does not](/phones-tablets/#tab-airdrop10)
+- [AirDrop asks for a code](/phones-tablets/#tab-aircode)
+- [Quick Share does not find the other phone](/phones-tablets/#tab-qshare)
+- [Android phone to an iPhone](/phones-tablets/#tab-cross)
+- [Video is too big for an email](/phones-tablets/#tab-big)
+
+### Akai MPC and Force
+
+- [MPC track plays on the meters but not from the main outputs](/samplers-synths/#smp-mpcroute)
+- [MPC Live II speakers are silent](/samplers-synths/#smp-mpcspk)
+- [MPC X: one pair of outputs is very loud and the master does nothing](/samplers-synths/#smp-mpcx)
+- [Turntable hums into an MPC](/samplers-synths/#smp-mpcgnd)
+- [MPC or Force will not follow another box](/samplers-synths/#smp-mpcin)
+- [Gear connected to an MPC or Force does not follow it](/samplers-synths/#smp-mpcout)
+- [MPC or Force will not record audio while it follows another box](/samplers-synths/#smp-mpcrec)
+- [MPC note will not stop](/samplers-synths/#smp-stuckmpc)
+- [MPC Live switches itself off after you turn it on](/samplers-synths/#smp-mpclive)
+- [MPC X is frozen](/samplers-synths/#smp-mpcxoff)
+- [MPC One+ stutters or freezes](/samplers-synths/#smp-mpclag)
+- [MPC update will not start](/samplers-synths/#smp-mpcupd)
+- [MPC is stuck in the middle of an update](/samplers-synths/#smp-mpcstuck)
 
 ### Allen & Heath digital desks
 
@@ -63,7 +98,7 @@ Find the name on the box. Each link goes to the row.
 - [DJ music dies each time the band's scene is recalled](/live-acts/#la-chmusic)
 - [Reverb hangs on the singer's voice between songs](/live-acts/#la-chfx)
 
-### Allen & Heath Xone:23
+### Allen & Heath Xone mixers
 
 - [Meters are moving on the mixer, nothing from the PA](/master-knob/#master-down)
 - [Channel meter barely moves](/master-knob/#channel-trim)
@@ -104,6 +139,10 @@ Find the name on the box. Each link goes to the row.
 - [Xone:43C: the laptop plays and the channel is silent](/gear-by-model/#mdl-43c-usb)
 - [Xone:4D: a deck in line A or line B is silent](/gear-by-model/#mdl-4d-sc)
 
+### Alto
+
+- [Alto TS4 or TX3: Signal/Limit light turns red](/speaker-amp-lights/#spk-al-red)
+
 ### Android phones
 
 - [djay on Android glitches](/cutting-out/#co-android)
@@ -131,6 +170,40 @@ Find the name on the box. Each link goes to the row.
 - [Android phone on a USB cable will not give a Mac internet](/phones-tablets/#tab-hotmac)
 - [iPhone hotspot will not pass on the venue Wi-Fi](/phones-tablets/#tab-hotwifi)
 
+### Antari
+
+- [Few bubbles](/special-effects/#fx-bu-few)
+- [Bubble machine is pointed at people or a flame](/special-effects/#fx-bu-aim)
+- [Snow machine gets weak or stops](/special-effects/#fx-sn-weak)
+- [Snow machine sounds wrong](/special-effects/#fx-sn-pump)
+- [Low fog blows off the stage](/special-effects/#fx-lo-blow)
+- [Floor is wet or greasy by the low fog](/special-effects/#fx-lo-drip)
+- [Antari HZ-1000: Sensor Error](/lighting-desks/#ldk-hz-ant1)
+- [Antari HZ-1000: Temp 1, Temp 2 or Temp 3 Error](/lighting-desks/#ldk-hz-ant2)
+- [Antari HZ-500: "DOOR CLOSED!!" and a beep](/lighting-desks/#ldk-hz-ant5)
+- [Antari HZ-500: "Out Of Order"](/lighting-desks/#ldk-hz-ant6)
+
+### Arturia
+
+- [MiniFreak, Nord Electro 6 or TORAIZ AS-1 keys do nothing but send MIDI](/samplers-synths/#smp-local2)
+- [MiniFreak will not follow the drum machine](/samplers-synths/#smp-minclk)
+- [Sound leaps when you touch a knob](/samplers-synths/#smp-jump)
+- [Nord Electro 6 or MiniFreak sustain works backwards](/samplers-synths/#smp-pedal)
+- [Analog synth is out of tune](/samplers-synths/#smp-tune)
+
+### Audio-Technica
+
+- [Wireless receiver buzzes](/hum-and-buzz/#gf-at-noise)
+- [Audio-Technica 3000 Series: mic is on, no sound](/mics/#gf-at-none)
+- [Audio-Technica 2000 Series: battery light does not come on](/mics/#gf-at-dark)
+- [System 10 mic will not mute](/wireless-by-model/#wms-at10-lock)
+- [System 10 mic is not found by its receiver](/wireless-by-model/#wms-at10-pair)
+- [System 10 receiver still knows a mic you no longer use](/wireless-by-model/#wms-at10-old)
+- [AT-LP120XUSB or LP140XP: the pitch fader does nothing](/gear-by-model/#mdl-lp-quartz)
+- [AT-LP120XUSB or LP140XP: the record plays at the wrong speed](/gear-by-model/#mdl-lp-fast)
+- [AT-LP120XUSB: too quiet, or loud and distorted](/gear-by-model/#mdl-lp-pre)
+- [AT-LP140XP: very quiet into a line input](/gear-by-model/#mdl-lp-lp140)
+
 ### Avolites Titan
 
 - [Avolites Titan on a PC stays on the pulsing gray screen](/lights-not-responding/#ds-avo-grey)
@@ -154,6 +227,17 @@ Find the name on the box. Each link goes to the row.
 - [Avolites: you opened New Show and the patch is gone](/lighting-desks/#ldk-av-wipe)
 - [Avolites: main desk died, a backup is linked](/lighting-desks/#ldk-ho-avo)
 
+### Barco
+
+- [Everything is stuck on one frame](/video-software/#vs-sw-frz)
+- [Barco PDS shows black](/video-software/#vs-sw-blk)
+- [Protected source is black through a switcher](/video-software/#vs-sw-hdcp)
+- [Barco PDS-4K outputs are misbehaving](/video-software/#vs-sw-reset)
+- [Barco UDX: standby button blinks red](/projectors-led-by-maker/#prj-bar-red)
+- [Barco UDX: on, no picture, the shutter button is red](/projectors-led-by-maker/#prj-bar-shut)
+- [Barco UDX: LIGHT is red](/projectors-led-by-maker/#prj-bar-src)
+- [Barco UDX: button blinks white](/projectors-led-by-maker/#prj-bar-wht)
+
 ### Behringer X32 and Midas M32
 
 - [All channels meter, the room is silent](/mixing-desks/#md-silent)
@@ -173,6 +257,30 @@ Find the name on the box. Each link goes to the row.
 - [Hired desk is full of somebody's settings](/mixing-desks/#md-unknown)
 - [A bang in the PA each time a DI or mic is swapped](/live-acts/#la-chbang)
 
+### BenQ
+
+- [Projector picture is upside down or backwards](/picture-wrong/#ov-pj-flip)
+- [Projector says it is too hot, or shut itself off from heat](/picture-wrong/#ov-pj-hot)
+- [Projector fan is loud](/picture-wrong/#ov-pj-fan)
+- [Projector picture is washed out by sun or house lights](/picture-wrong/#ov-pj-sun)
+- [Projector remote does nothing](/picture-wrong/#ov-pj-remote)
+- [Projector turns itself off between acts](/picture-wrong/#ov-pj-off)
+- [Projector says replace the lamp](/picture-wrong/#ov-pj-lamp)
+- [BenQ LU935: LIGHT is orange while the picture is on](/projectors-led-by-maker/#prj-bq-light)
+- [BenQ LU935: POWER green and LIGHT red](/projectors-led-by-maker/#prj-bq-wheel)
+- [BenQ LU935: POWER green and TEMP red](/projectors-led-by-maker/#prj-bq-temp)
+- [BenQ touch screen: touch works on one input and not on another](/projectors-led-by-maker/#prj-tc-bq)
+- [Touch lands beside your finger](/projectors-led-by-maker/#prj-tc-off)
+
+### Biamp
+
+- [Biamp Tesira: Alarm light is yellow or red](/house-system/#zon-bialarm)
+- [Biamp Tesira: Activity light is red, no sound](/house-system/#zon-bistop)
+- [Biamp Audia or Nexia: all front lights blink](/house-system/#zon-bipower)
+- [Sound comes before the picture on the bar TVs](/house-system/#zon-early)
+- [Nobody has the password for the sound processor](/house-system/#zon-nopass)
+- [Somebody wants to factory reset the processor](/house-system/#zon-reset)
+
 ### Blackmagic
 
 - [Blackmagic card ignores a laptop or camera](/video-in/#vi-format)
@@ -181,6 +289,36 @@ Find the name on the box. Each link goes to the row.
 - [SDI to HDMI converter shows nothing](/video-in/#ov-lg-sdi)
 - [SDI works on one box and is black on another](/video-in/#ov-lg-level)
 - [Blackmagic output missing on a Mac after an update](/video-software/#vs-pro-card)
+
+### Bose
+
+- [Bose L1 Pro hums with nothing plugged into it](/hum-and-buzz/#gf-bose-hum)
+- [Two Bose L1 Pro units linked, and they hum](/hum-and-buzz/#gf-bose-chain)
+- [Bose L1 Pro is dead after a quiet spell](/pa-and-amps/#gf-bose-asleep)
+- [Bose L1 Pro: Standby light flashes red](/pa-and-amps/#gf-bose-fault)
+- [Same, into a Bose L1 Pro](/odd-nights/#on-ph-l1)
+- [Bose F1: POWER/FAULT light on the back is red](/speaker-amp-lights/#spk-bf1-red)
+- [Bose F1 Model 812 sounds thin without its sub](/speaker-amp-lights/#spk-bf1-bass)
+- [Bose PM8500 amp: FAULT shows](/speaker-amp-lights/#spk-pm-alarm)
+- [Bose S1 Pro does nothing on a new battery](/speaker-amp-lights/#spk-bs-wake)
+- [Bose S1 Pro battery is dead after a month in storage](/speaker-amp-lights/#spk-bs-stored)
+- [Bose S1 Pro power light flashes red](/speaker-amp-lights/#spk-bs-red)
+- [Bose CSP-428 or CSP-1248: every light blinks red](/house-system/#zon-csp-red)
+- [Bose CSP-428 or CSP-1248: Power light is solid red](/house-system/#zon-csp-pwr)
+
+### Brompton
+
+- [Processor: somebody wants to press factory reset](/projectors-led-by-maker/#prj-nv-rst)
+- [Brompton Tessera: wall black, Blackout button lit](/projectors-led-by-maker/#prj-br-blk)
+- [Brompton Tessera: Overtemp light blinks](/projectors-led-by-maker/#prj-br-hot)
+- [Brompton Tessera: thinking about the Reset button](/projectors-led-by-maker/#prj-br-rst)
+- [Brompton panels: one panel's rear light blinks yellow](/projectors-led-by-maker/#prj-br-yel)
+
+### Canon projectors
+
+- [Canon LX-MU800Z or LX-MU600Z: POWER red, STATUS flashes red](/projectors-led-by-maker/#prj-cn-lens)
+- [Canon LX-MU800Z or LX-MU600Z: STATUS flashes four times, or LIGHT six times](/projectors-led-by-maker/#prj-cn-four)
+- [A laser projector fails once and is fine after a restart](/projectors-led-by-maker/#prj-pj-unp)
 
 ### CDJ-2000 and CDJ-2000NXS2
 
@@ -298,6 +436,12 @@ Find the name on the box. Each link goes to the row.
 - [CDJ-3000X: you cannot take a track out, or load one, while it plays](/gear-by-model/#mdl-3x-lock)
 - [CDJ-3000 or 3000X: the music stops at the end of a track](/gear-by-model/#mdl-3k-single)
 
+### CDJ-850 and CDJ-900
+
+- [CDJ-2000NXS2 or CDJ-900NXS: frozen](/gear-by-model/#mdl-2k-frz)
+- [CDJ-850: the track plays backwards](/gear-by-model/#mdl-850-rev)
+- [CDJ-850: a USB drive is not read](/gear-by-model/#mdl-850-usb)
+
 ### ChamSys MagicQ
 
 - [MagicQ on a PC flashes "invalid net"](/lights-not-responding/#ds-cs-net)
@@ -329,6 +473,16 @@ Find the name on the box. Each link goes to the row.
 - [MagicQ: Net Dis, Inv Net or Inv Net Clash](/lighting-desks/#ldk-mq-net)
 - [MagicQ: Art Cflct or sACN Cflct](/lighting-desks/#ldk-mq-art)
 - [MagicQ or QuickQ: EMERGENCY, or the desk has gone quiet when another was plugged in](/lighting-desks/#ldk-mq-emerg)
+
+### ChamSys QuickQ
+
+- [QuickQ: a light will not go out with the cue faders down](/lighting-desks/#ldk-qq-hold)
+- [QuickQ: you can run the show, you cannot change anything](/lighting-desks/#ldk-lock-qq)
+- [QuickQ: the usual home screen is gone](/lighting-desks/#ldk-qq-lvl)
+- [The desk does not see your USB stick](/lighting-desks/#ldk-sv-stick)
+- [QuickQ: somebody suggests a factory reset](/lighting-desks/#ldk-qq-reset)
+- [MagicQ or QuickQ: EMERGENCY, or the desk has gone quiet when another was plugged in](/lighting-desks/#ldk-mq-emerg)
+- [QuickQ Rack: the phone app finds nothing](/lighting-desks/#ldk-app-qq)
 
 ### Chauvet
 
@@ -374,12 +528,27 @@ Find the name on the box. Each link goes to the row.
 - [Chauvet Hurricane Haze 2D or Hurricane 1800 Flex: red light, no fog](/lighting-desks/#ldk-hz-chv)
 - [Chauvet Hurricane Haze 2D or 1800 Flex: blue light, no fog or it spits](/lighting-desks/#ldk-hz-chb)
 
+### Christie
+
+- [Christie HS or GS: status light flashes yellow](/projectors-led-by-maker/#prj-chr-yel)
+- [Christie HS or GS: status light flashes red and it has turned off](/projectors-led-by-maker/#prj-chr-red)
+- [Christie HS, GS or APS: the shutter light is magenta](/projectors-led-by-maker/#prj-chr-mag)
+- [Christie HS or GS: status light flashes blue](/projectors-led-by-maker/#prj-chr-blu)
+
 ### Clay Paky
 
 - [Head on the ground will not turn, straight after load-in](/moving-lights/#mv-lock)
 - [Lamp was turned off by mistake and will not come back](/moving-lights/#mv-hot)
 - [Clay Paky Sharpy closes its beam by itself](/moving-lights/#mv-poscut)
 - [Sharpy goes dark a few seconds after the desk stops](/moving-lights/#mv-nodmxdark)
+
+### Cloud zone mixers
+
+- [Cloud CX261: music level and source knobs on the front do nothing](/house-system/#zon-frontdead)
+- [Cloud zone mixer: red MUTE light and no music](/house-system/#zon-mutered)
+- [Cloud CX261: the source on Line 1 is dead](/house-system/#zon-mp3)
+- [Cloud CX261: another source takes over by itself, then goes away](/house-system/#zon-line6)
+- [DJ set in a Cloud zone drops to almost nothing, then comes back](/house-system/#zon-djcut)
 
 ### CO2 effects
 
@@ -416,6 +585,12 @@ Find the name on the box. Each link goes to the row.
 - [Confetti or streamers could reach power lines](/special-effects/#fx-cf-power)
 - [Confetti has left color behind](/special-effects/#fx-cf-stain)
 
+### Crestron
+
+- [Crestron TSW-70 touch screen is black](/house-system/#zon-crdark)
+- [Crestron TSW-70 touch screen is lit and no button does anything](/house-system/#zon-croff)
+- [Crestron TSW-70 admin password is lost](/house-system/#zon-crpass)
+
 ### Crown amps
 
 - [Crown I-Tech HD: red Fault light flashes](/speaker-amp-lights/#spk-cith-fault)
@@ -427,6 +602,14 @@ Find the name on the box. Each link goes to the row.
 - [Crown ComTech D: one channel light flashes red](/speaker-amp-lights/#spk-cctd-ch)
 - [Crown ComTech D: middle light flashes yellow or red](/speaker-amp-lights/#spk-cctd-dante)
 - [Crown ComTech D: every light flashes](/speaker-amp-lights/#spk-cctd-all)
+
+### d&b
+
+- [d&b D6 or D12: OVL light flashes and a message swaps with the amp's name](/speaker-amp-lights/#spk-db-ovl)
+- [d&b D12: Amp. Protect](/speaker-amp-lights/#spk-db-prot12)
+- [d&b D6 or D12: Unlock: Press knob 2s](/speaker-amp-lights/#spk-db-lock)
+- [d&b D6 or D12: digital sync? or 44kHz?](/speaker-amp-lights/#spk-db-sync)
+- [d&b D20: exclamation mark on a channel's mute button](/speaker-amp-lights/#spk-db-excl)
 
 ### Dante
 
@@ -451,6 +634,22 @@ Find the name on the box. Each link goes to the row.
 - [Live changes are gone when you run the scene again](/lighting-software/#lw2-dsnap)
 - [MIDI controller does nothing](/lighting-software/#lw2-dmidi)
 - [Daslight Remote shows an empty page](/lighting-software/#lw2-dremote)
+
+### dBTechnologies
+
+- [dBTechnologies DVA: yellow MUTE/PROT light stays on](/pa-and-amps/#gf-db-prot)
+- [dBTechnologies VIO L210: MUTE/PROT stays on and READY is dark](/speaker-amp-lights/#spk-db-prot)
+- [dBTechnologies VIO L210 is on, lights look normal, no sound](/speaker-amp-lights/#spk-db-net)
+
+### dbx ZonePRO
+
+- [dbx ZonePRO: volume goes up and down by itself](/house-system/#zon-wander)
+- [dbx ZonePRO: you turn the wall knob and the level creeps back](/house-system/#zon-agc)
+- [dbx ZonePRO: screen is blank or too dark to read](/house-system/#zon-zpdark)
+- [dbx ZonePRO: stops passing sound and is fine again after a restart](/house-system/#zon-zpstop)
+- [Music jumps back in between the words of an announcement](/house-system/#zon-pagegap)
+- [dbx ZonePRO: paging mic or jukebox cuts in and out, or is never heard](/house-system/#zon-pagelost)
+- [Background music goes off early or comes on at the wrong time](/house-system/#zon-mhours)
 
 ### DDJ controllers
 
@@ -564,6 +763,12 @@ Find the name on the box. Each link goes to the row.
 - [djay on an iPhone or iPad does not see the controller](/phones-tablets/#tab-nodev)
 - [djay on Android does not see the controller](/phones-tablets/#tab-anodev)
 
+### DJI Mic
+
+- [DJI Mic 2 light is blue, receiver finds nothing](/wireless-by-model/#wms-dji-blue)
+- [DJI Mic 2 light blinks green slowly](/wireless-by-model/#wms-dji-link)
+- [DJI Mic 2 into the desk by XLR](/wireless-by-model/#wms-dji-xlr)
+
 ### DJM-250MK2
 
 - [One channel dead, the rest fine](/master-knob/#channel-input)
@@ -571,6 +776,10 @@ Find the name on the box. Each link goes to the row.
 - [DJM-750MK2 or DJM-250MK2 is on standby](/mixer-button/#nd-mx-off10)
 - [DJM-250MK2 has a blinking MASTER meter after a stopped update](/mixer-button/#nd-mx-250fw)
 - [DJM-250MK2: you cannot find the menu](/gear-by-model/#mdl-250-util)
+
+### DJM-450
+
+- [DJM-450: you cannot find the menu](/gear-by-model/#mdl-450-util)
 
 ### DJM-750MK2
 
@@ -677,6 +886,22 @@ Find the name on the box. Each link goes to the row.
 - [DJM-A9, V10 or euphonia: a small metal plug is in the phono socket](/gear-by-model/#mdl-a9-pin)
 - [DJM-A9 or euphonia: the booth goes silent when the mic is on](/gear-by-model/#mdl-a9-mute)
 
+### DJM-S7, S9, S11 and S5
+
+- [DJM-S9: a fader works backwards](/gear-by-model/#mdl-s9-rev)
+- [DJM-S9: the room is far too quiet for what the meters show](/gear-by-model/#mdl-s9-att)
+- [DJM-S7: a phone plays over the whole mix and no fader stops it](/gear-by-model/#mdl-s7-bt)
+- [DJM-S5: the laptop does not see the mixer](/gear-by-model/#mdl-s5-usb)
+- [DJM-S5: it switches off or will not start](/gear-by-model/#mdl-s5-off)
+- [DJM-S11: the MIC and MIXER menus do not change](/gear-by-model/#mdl-s11-lock)
+
+### DJM-V10
+
+- [Two DJs, one mixer, and only one can hear](/headphones/#nd-hp-share)
+- [No adapter for the big headphone socket](/headphones/#nd-hp-size)
+- [Mixer went dead during a quiet spell. DJM-A9, DJM-V10 or DJM-V5](/mixer-button/#nd-mx-off20)
+- [Mixer settings will not change. DJM-A9 or DJM-V10](/mixer-button/#nd-mx-lock)
+
 ### DJM-V5
 
 - [Next DJ plugs in, nothing comes out](/no-sound/#ns-new-dj)
@@ -714,6 +939,13 @@ Find the name on the box. Each link goes to the row.
 - [Record is gray or refused. djay, rekordbox or DJUCED](/dj-software/#sw2-norec)
 - [DJUCED on Windows recorded and there is no file](/dj-software/#sw2-dc-recgone)
 
+### Ecler
+
+- [Ecler WARM4: deep bass that is not on the record](/gear-by-model/#mdl-ec-sub)
+- [Ecler WARM4: the booth is one-sided, or has no stereo](/gear-by-model/#mdl-ec-mono)
+- [Ecler NUO4: channel 2 or 3 has no sound](/gear-by-model/#mdl-nuo-midi)
+- [Ecler NUO4: the CUT-IN knob makes the crossfader behave oddly](/gear-by-model/#mdl-nuo-cut)
+
 ### Elation
 
 - [One head is frozen and ignores the desk](/moving-lights/#mv-frozen)
@@ -737,6 +969,29 @@ Find the name on the box. Each link goes to the row.
 - [Electro-Voice ELX200: front light on all the time and it is set to LIMIT](/speaker-amp-lights/#spk-ev-lim)
 - [RE3 receiver says NoSYNC](/wireless-by-model/#wms-re3-nosync)
 - [RE3 buttons do nothing, a lock shows](/wireless-by-model/#wms-re3-lock)
+
+### Elektron
+
+- [Digitakt II runs, tracks are silent](/live-acts/#la-bmute)
+- [Digitakt II ignores clock](/live-acts/#la-bsync)
+- [Digitakt II has no audio over USB](/live-acts/#la-busb)
+- [Elektron box behaves strangely](/live-acts/#la-belek)
+- [Digitakt, Digitone or Syntakt goes silent at the main outputs when a computer is connected](/samplers-synths/#smp-usbmain)
+- [Digitakt pattern runs but a track is silent](/samplers-synths/#smp-mute)
+- [Digitone or Syntakt track still silent after you unmuted it](/samplers-synths/#smp-mute2)
+- [Elektron box sounds thin, hollow or nearly silent in one mixer channel](/samplers-synths/#smp-trsmono)
+- [Whine or buzz from an Octatrack starts when USB goes in](/samplers-synths/#smp-usbhum)
+- [Digitakt ignores the clock from another box](/samplers-synths/#smp-dtclk)
+- [Digitakt follows the tempo but does not start](/samplers-synths/#smp-dttrans)
+- [Nothing arrives from the Digitakt's MIDI OUT](/samplers-synths/#smp-dtdin)
+- [Octatrack MKII waits after you press start on the other box](/samplers-synths/#smp-otwait)
+- [Digitakt keeps ringing after stop](/samplers-synths/#smp-stuckdt)
+- [Digitakt does not react to a MIDI keyboard](/samplers-synths/#smp-dtnotes)
+- [Digitakt pads play the other synth but not the Digitakt](/samplers-synths/#smp-dtext)
+- [Digitakt work gone after opening another project](/samplers-synths/#smp-dtlost)
+- [Octatrack work gone after the card was changed](/samplers-synths/#smp-otcard)
+- [Octatrack starts in DEMO mode with a card in it](/samplers-synths/#smp-otdemo)
+- [Octatrack says BATTERY LOW](/samplers-synths/#smp-otbatt)
 
 ### ENTTEC nodes
 
@@ -806,6 +1061,26 @@ Find the name on the box. Each link goes to the row.
 - [Hog 4: screens freeze, lights still run](/lighting-desks/#ldk-hog-frz)
 - [Hog 4: no DMX from the back of the desk](/lighting-desks/#ldk-hog-out)
 
+### euphonia
+
+- [DJM-A9, V10 or euphonia: a small metal plug is in the phono socket](/gear-by-model/#mdl-a9-pin)
+- [DJM-A9 or euphonia: the booth goes silent when the mic is on](/gear-by-model/#mdl-a9-mute)
+- [euphonia: turning the MASTER LEVEL does not change the recording](/gear-by-model/#mdl-eu-knob)
+- [euphonia: the isolator lifts the bass far more than expected](/gear-by-model/#mdl-eu-iso)
+- [euphonia: the SEND buttons do nothing](/gear-by-model/#mdl-eu-send)
+
+### Eurorack
+
+- [Modular is far too loud and distorts in the DJ mixer](/samplers-synths/#smp-eurohot)
+- [New module does not work after you connected its ribbon cable](/samplers-synths/#smp-eurorev)
+- [You want to add a module and do not know if the case can feed it](/samplers-synths/#smp-eurocur)
+- [Modular does not react to a clock from another box](/samplers-synths/#smp-eurotrig)
+
+### FBT
+
+- [FBT X-LITE 108A: PRT/LMT light stays on with no signal](/speaker-amp-lights/#spk-fbt-fix)
+- [FBT Verve: red Thermal light and it got quieter](/speaker-amp-lights/#spk-fbt-therm)
+
 ### Generators and power stations
 
 - [Generator runs, no power](/power/#gn-noout)
@@ -819,6 +1094,33 @@ Find the name on the box. Each link goes to the row.
 - [EcoFlow DELTA 2 Max at an outdoor party and it starts to rain](/power/#gf-eco-rain)
 - [Crown I-Tech HD: blue Power light flashes](/speaker-amp-lights/#spk-cith-pwr)
 - [L-Acoustics LA12X: STATUS red and a blinking message](/speaker-amp-lights/#spk-la12-status)
+
+### Google Meet
+
+- [Meet callers see the video, no sound](/talks-and-calls/#tlk-mt-share)
+- [No mic and no speaker in Meet](/talks-and-calls/#tlk-mt-comp)
+- [Meet cannot hear you](/talks-and-calls/#tlk-mt-mic)
+- [Music vanishes on Meet](/talks-and-calls/#tlk-mt-music)
+- [Meet cannot show a Mac's screen](/talks-and-calls/#tlk-mt-mac)
+- [You cannot record the Meet call](/talks-and-calls/#tlk-mt-rec)
+- [The room cannot hear the callers](/talks-and-calls/#tlk-rm-room)
+
+### grandMA2
+
+- [grandMA2: the B.O. key is lit all the time](/lighting-desks/#ldk-bo-ma2)
+- [grandMA2 or grandMA3: Clear pressed once and the lights stay](/lighting-desks/#ldk-clr-ma)
+- [grandMA2: faders work, buttons are the wrong ones, or the other way round](/lighting-desks/#ldk-m2-page)
+- [grandMA: one light on, all others off, for no reason](/lighting-desks/#ldk-solo-ma)
+- [grandMA2: a screen goes black and the desk runs on](/lighting-desks/#ldk-bk-ma2)
+- [grandMA2: white text on a black screen, ending in root@](/lighting-desks/#ldk-m2-linux)
+- [grandMA: looks fire at set times, or the desk turns itself off](/lighting-desks/#ldk-auto-ag)
+- [The desk does not see your USB stick](/lighting-desks/#ldk-sv-stick)
+- [grandMA2 show into a grandMA3](/lighting-desks/#ldk-m2-to3)
+- [grandMA: some lights in the patch get no output](/lighting-desks/#ldk-ma-param)
+- [grandMA2: a red error with a number after a command](/lighting-desks/#ldk-m2-errn)
+- [grandMA2: you may look but not touch](/lighting-desks/#ldk-m2-user)
+- [grandMA2: Session Collision on all screens](/lighting-desks/#ldk-m2-coll)
+- [grandMA2 web remote refuses you](/lighting-desks/#ldk-app-ma2)
 
 ### grandMA3
 
@@ -844,6 +1146,59 @@ Find the name on the box. Each link goes to the row.
 - [grandMA3: a colored envelope with a number](/lighting-desks/#ldk-ma3-msg)
 - [grandMA3: two desks will not join a session](/lighting-desks/#ldk-ma3-sess)
 - [grandMA3 web remote does not open](/lighting-desks/#ldk-app-ma3)
+
+### Hazebase
+
+- [Hazebase Bazer: "faulty vaporizer", "vaporizer not present or broken" or "flap open"](/lighting-desks/#ldk-hz-bvap)
+
+### HK Audio
+
+- [HK Audio Linear 5 or Premium PR:O: Status light stays red](/speaker-amp-lights/#spk-hk-red)
+- [HK Audio PR:O 118 Sub D2 went silent after a quiet stretch](/speaker-amp-lights/#spk-hk-sleep)
+
+### Huidu
+
+- [Huidu HDP601: buttons do nothing](/projectors-led-by-maker/#prj-hu-lock)
+- [Huidu HDP601: wall is black, box is on](/projectors-led-by-maker/#prj-hu-blk)
+- [Huidu control card: both lights off](/projectors-led-by-maker/#prj-hu-both)
+- [Huidu control card: red on, green off](/projectors-led-by-maker/#prj-hu-red)
+- [Huidu control card: red flashes, green off](/projectors-led-by-maker/#prj-hu-fw)
+- [Huidu wall black, card lights healthy](/projectors-led-by-maker/#prj-hu-zero)
+
+### iPad
+
+- [Recording the mixer on an iPhone or iPad](/sounds-wrong/#ms-rec-phone)
+- [djay on an iPhone or iPad glitches](/cutting-out/#co-phone)
+- [iPad running djay stutters and is hot to touch](/crashed/#cr-ipad-hot)
+- [App does not find the desk](/mixing-desks/#md-notlisted)
+- [iPhone or iPad shows a temperature warning](/odd-nights/#on-phone-hot)
+- [iPhone dies in the cold with charge left](/odd-nights/#on-cold-phone)
+- [iPhone or iPad is missing](/odd-nights/#on-iphone-gone)
+- [iPhone or iPad: text and app alerts come through the PA](/phones-tablets/#tab-focus)
+- [Is the silent switch the reason there is no music?](/phones-tablets/#tab-silent)
+- [iPhone will not go loud enough through headphones](/phones-tablets/#tab-limit)
+- [One side is louder, or missing, on an iPhone](/phones-tablets/#tab-balance)
+- [Headphones cut in and out in an iPhone or iPad](/phones-tablets/#tab-loose)
+- [Need power and a DJ controller on one iPhone or iPad port](/phones-tablets/#tab-both)
+- [Port is taken and the iPhone is running down](/phones-tablets/#tab-magsafe)
+- [iPad is plugged in and the battery still goes down](/phones-tablets/#tab-drain)
+- [iPad says Not Charging](/phones-tablets/#tab-notchg)
+- [iPhone or iPad screen locks in the middle of a set](/phones-tablets/#tab-lock)
+- [Phone is hot, the screen dimmed and it stopped charging](/phones-tablets/#tab-hot)
+- [Storage Almost Full on an iPhone or iPad](/phones-tablets/#tab-full)
+- [iPad is frozen](/phones-tablets/#tab-ipfrozen)
+- [djay on an iPhone or iPad does not see the controller](/phones-tablets/#tab-nodev)
+- [iPhone or iPad does not see the controller and no question popped up](/phones-tablets/#tab-allow)
+- [rekordbox on a phone ignores the controller](/phones-tablets/#tab-rbwhich)
+- [iPad: DJM-REC stops, or XDJ-AN control dies](/phones-tablets/#tab-rbsplit)
+- [Serato DJ will not install on an iPhone or iPad](/phones-tablets/#tab-serneed)
+- [Serato DJ on an iPad with no internet](/phones-tablets/#tab-seroff)
+- [Traktor controller and an iPhone](/phones-tablets/#tab-nics)
+- [People keep leaving the app on the iPad by the door](/phones-tablets/#tab-kiosk)
+- [iPad in Guided Access goes dark](/phones-tablets/#tab-kiosk2)
+- [Volume buttons are dead on an iPhone or iPad](/phones-tablets/#tab-kioskvol)
+- [iPad rings when somebody calls the iPhone](/phones-tablets/#tab-ipadring)
+- [iPad shows nothing when you plug it in](/phones-tablets/#tab-ipblack)
 
 ### iPhone
 
@@ -924,6 +1279,38 @@ Find the name on the box. Each link goes to the row.
 - [JBL CSMA mixer amp: only the mic on channel 1 comes through](/house-system/#zon-pagestuck)
 - [DJ feed into the house mixer sounds distorted](/house-system/#zon-djrough)
 
+### KaraFun
+
+- [Karaoke words are only on the laptop](/video-software/#ov-sh-words)
+
+### Korg
+
+- [Electribe trigger pads make no sound](/samplers-synths/#smp-e2pad)
+- [Volca runs at the wrong speed or stands still with a cable in SYNC IN](/samplers-synths/#smp-volcaclk)
+- [Volca sample 2 runs at half or double speed on sync](/samplers-synths/#smp-volcahalf)
+- [Volca feels late or wrong on analog sync](/samplers-synths/#smp-volcapol)
+- [Electribe ignores its own tempo knob](/samplers-synths/#smp-e2clk)
+- [Electribe ignores MIDI notes](/samplers-synths/#smp-e2chan)
+- [Electribe pattern lost your edits](/samplers-synths/#smp-e2lost)
+- [Electribe will not read the card](/samplers-synths/#smp-e2card)
+- [Volca switched itself off](/samplers-synths/#smp-volcaoff)
+- [Electribe switched itself off](/samplers-synths/#smp-e2off)
+
+### L-Acoustics
+
+- [L-Acoustics LA4X: POWER light is red](/speaker-amp-lights/#spk-la-red)
+- [L-Acoustics LA4X: Error on channel, Channel muted](/speaker-amp-lights/#spk-la-mute)
+- [L-Acoustics LA4X: High temp or Over temp](/speaker-amp-lights/#spk-la-heat)
+- [L-Acoustics LA12X: Fuseprotect](/speaker-amp-lights/#spk-la12-fuse)
+- [L-Acoustics LA12X: STATUS red and a blinking message](/speaker-amp-lights/#spk-la12-status)
+
+### Lab.gruppen
+
+- [Lab.gruppen fP 6400: output bar moves, no sound](/pa-and-amps/#gf-lg-speakon)
+- [Lab.gruppen fP 6400 goes into thermal protection at a low level](/pa-and-amps/#gf-lg-lowtherm)
+- [Lab.gruppen fP 6400 is in protection with its power lights off](/pa-and-amps/#gf-lg-off)
+- [Lab.gruppen LM 26 or LM 44: faults and warnings light is red or yellow](/speaker-amp-lights/#spk-lab-lm)
+
 ### Lasers, any make
 
 - [Laser has power and gives no light](/lasers/#ls-dark)
@@ -956,6 +1343,26 @@ Find the name on the box. Each link goes to the row.
 - [No USB port for the R500 receiver](/talks-and-calls/#tlk-cl-noport)
 - [R500 changes slides, laser is dead](/talks-and-calls/#tlk-cl-laser)
 
+### LD Systems
+
+- [LD Systems DAVE G3, Stinger G3 or MAUI 44: PROTECT light and no sound](/speaker-amp-lights/#spk-ld-prot)
+- [LD Systems U500 says DISPLAY IS LOCKED](/wireless-by-model/#wms-ld-lock)
+- [LD Systems U300 pack is on with no sound](/wireless-by-model/#wms-ld-stby)
+
+### LG TVs and signs
+
+- [LG TV turns itself off](/picture-wrong/#ov-tv-lg)
+- [LG TV: where to set PCM](/house-system/#zon-optlg)
+- [TV sound works from its own speakers only](/house-system/#zon-tvspk)
+- [Echo between the TV and the ceiling speakers](/house-system/#zon-echo)
+- [Sound comes after the picture on the bar TVs](/house-system/#zon-late)
+- [Screen goes off in the middle of the night with a good picture](/projectors-led-by-maker/#prj-tv-4h)
+- [LG sign: the remote or the keys are dead](/projectors-led-by-maker/#prj-lg-lock)
+- [LG sign: the USB stick is ignored](/projectors-led-by-maker/#prj-lg-usb)
+- [LG commercial TV, LV640S type: volume has a ceiling, some keys do nothing](/projectors-led-by-maker/#prj-ht-lg)
+- [A clip on a USB stick plays on the laptop, not on the screen](/projectors-led-by-maker/#prj-tv-usb)
+- [LG OLED sign: marks or ghost lines](/projectors-led-by-maker/#prj-tv-oled)
+
 ### Lightkey
 
 - [Lights flicker on a cheap USB box when the laptop is busy](/lighting-software/#lw2-cheapflick)
@@ -969,6 +1376,38 @@ Find the name on the box. Each link goes to the row.
 - [Show will not open on another Mac](/lighting-software/#lw2-lother)
 - [You must move the license to a spare Mac](/lighting-software/#lw2-lmove)
 - [Lightkey on the same Mac does not reach the visualizer](/lighting-software/#lw2-clk)
+
+### LightShark
+
+- [LightShark: the tablet lost the desk](/lighting-desks/#ldk-ls-wifi)
+
+### Line 6 wireless
+
+- [Cloud CX261: another source takes over by itself, then goes away](/house-system/#zon-line6)
+- [DJ set in a Cloud zone drops to almost nothing, then comes back](/house-system/#zon-djcut)
+- [XD-V75 mic says LOCKED](/wireless-by-model/#wms-xdv-lock)
+- [XD-V75 is on and silent](/wireless-by-model/#wms-xdv-none)
+- [Relay G70 says NO TX!](/wireless-by-model/#wms-g70-notx)
+
+### Linea Research
+
+- [Linea Research M amp says Mains out of range](/speaker-amp-lights/#spk-lin-mains)
+- [Linea Research C amp: SIG and CLIP lights on inputs C and F flash in turn](/speaker-amp-lights/#spk-lin-c)
+
+### Logitech and Kensington clickers
+
+- [Logitech R400 clicker does nothing](/talks-and-calls/#tlk-cl-dead)
+- [Clicker only works near the laptop](/talks-and-calls/#tlk-cl-range)
+- [Logitech R700 keeps losing its connection](/talks-and-calls/#tlk-cl-drops)
+- [Logitech Spotlight will not connect](/talks-and-calls/#tlk-cl-spot)
+- [No USB port for the R500 receiver](/talks-and-calls/#tlk-cl-noport)
+- [R500 changes slides, laser is dead](/talks-and-calls/#tlk-cl-laser)
+- [Kensington 33374 receiver flashes red at each press](/talks-and-calls/#tlk-cl-kred)
+
+### Look Solutions
+
+- [Look Solutions Unique 2 or Smoke Factory Tour Hazer II: E-4](/lighting-desks/#ldk-hz-lk4)
+- [Look Solutions Unique 2 or Smoke Factory Tour Hazer II: E-8 or E-1](/lighting-desks/#ldk-hz-lk8)
 
 ### Mac
 
@@ -1077,6 +1516,22 @@ Find the name on the box. Each link goes to the row.
 - [Meet cannot show a Mac's screen](/talks-and-calls/#tlk-mt-mac)
 - [PowerPoint live subtitles do not show](/talks-and-calls/#tlk-cp-ppt)
 
+### Mackie
+
+- [Sub plays, tops are silent](/pa-and-amps/#ms-notops)
+- [Bass gets thinner when the subs come on, or when you push them](/pa-and-amps/#ms-upside)
+- [Bass is boomy with the sub in a corner](/pa-and-amps/#ms-corner)
+- [Nobody knows where the sub should go](/pa-and-amps/#ms-where)
+- [Sub and tops do not blend](/pa-and-amps/#ms-xover)
+- [Mackie ProFXv3+: mics and lines dead, power on](/mixing-desks/#md-break)
+- [App does not find the desk](/mixing-desks/#md-notlisted)
+- [Track is on Bluetooth and drops](/live-acts/#la-btdrop)
+- [Mackie ProFXv3+: DJ comes back and there is no sound](/live-acts/#la-chbreak)
+- [Mackie Thump V4: SIG/OL light stays red](/speaker-amp-lights/#spk-mk-red)
+- [Mackie Thump BST cuts out and comes back by itself](/speaker-amp-lights/#spk-mk-cut)
+- [Mackie Thump V4: two speakers will not link](/speaker-amp-lights/#spk-mk-link)
+- [Two subs on, and less bass than one](/set-up-and-test/#set-s-subpol)
+
 ### MadMapper
 
 - [MadMapper watermark, will not save, lights go dark every 30 seconds](/video-software/#vs-lic-mad)
@@ -1090,6 +1545,10 @@ Find the name on the box. Each link goes to the row.
 
 - [MADRIX 5 sends no Art-Net](/lights-not-responding/#ds-mad-net)
 - [MADRIX 5 does not list a node](/lights-not-responding/#ds-mad-add)
+
+### Magnimage
+
+- [Magnimage LED-540: stuck picture, or none](/projectors-led-by-maker/#prj-mg-frz)
 
 ### MainStage
 
@@ -1122,6 +1581,47 @@ Find the name on the box. Each link goes to the row.
 - [Martin JEM ZR25, ZR35 or ZR45: FLUID OUT](/lighting-desks/#ldk-hz-jout)
 - [Martin JEM: CALIBRATION ERROR or SYSTEM ERROR](/lighting-desks/#ldk-hz-jerr)
 
+### Maschine
+
+- [Maschine+ will not let you pick Receive Clock](/samplers-synths/#smp-maslink)
+- [Boxes synced to Maschine+ run late](/samplers-synths/#smp-maslate)
+- [Maschine+ stopped playing and will not go to any other page](/samplers-synths/#smp-masstore)
+
+### MDG
+
+- [MDG theONE: ERROR = REFILL, code C](/lighting-desks/#ldk-hz-refill)
+- [MDG: ERROR = P. LOW](/lighting-desks/#ldk-hz-plow)
+- [MDG: ERROR = P. HIGH](/lighting-desks/#ldk-hz-phigh)
+- [MDG: ERROR = HEATER, T. HIGH or T. SAF](/lighting-desks/#ldk-hz-mheat)
+- [MDG: PCB HIGH](/lighting-desks/#ldk-hz-pcb)
+
+### Meyer Sound
+
+- [Meyer UPA-1P: On/Temp light is red](/speaker-amp-lights/#spk-my-upa)
+- [Meyer UPM: limit lights stay on](/speaker-amp-lights/#spk-my-upm)
+- [Meyer UPQ-D: On/Status light flashes red](/speaker-amp-lights/#spk-my-upq)
+- [Meyer ULTRA-X80: light has not gone solid green 15 seconds after switch-on](/speaker-amp-lights/#spk-my-boot)
+- [Meyer ULTRA-X80: light turns from green to pulsing yellow](/speaker-amp-lights/#spk-my-x80)
+- [Meyer ULTRA-X80: light blinks red](/speaker-amp-lights/#spk-my-x80r)
+
+### Microsoft Teams
+
+- [Teams callers see the video, no sound](/talks-and-calls/#tlk-tm-share)
+- [Teams on a Mac will not share sound](/talks-and-calls/#tlk-tm-mac)
+- [Sound shared in Teams is far too quiet, on Windows](/talks-and-calls/#tlk-tm-low)
+- [Laptop on the Teams room cable: picture, no sound](/talks-and-calls/#tlk-tm-hdmi)
+- [Callers hear your pings and pop-ups in Teams](/talks-and-calls/#tlk-tm-ping)
+- [Teams callers cannot hear you](/talks-and-calls/#tlk-tm-mic)
+- [Music sounds bad on Teams](/talks-and-calls/#tlk-tm-music)
+- [Teams sends one voice and drops the rest of the panel](/talks-and-calls/#tlk-tm-one)
+- [Guest speaker is stuck in the Teams lobby](/talks-and-calls/#tlk-tm-lobby)
+- [You cannot start a Teams recording](/talks-and-calls/#tlk-tm-rec)
+- [Teams captions are nonsense](/talks-and-calls/#tlk-tm-cap)
+- [Callers hear their own voice come back](/talks-and-calls/#tlk-rm-echo)
+- [Echo starts when a second laptop joins](/talks-and-calls/#tlk-rm-howl)
+- [No interpreter option in the Teams meeting](/talks-and-calls/#tlk-in-tm)
+- [Interpreter and speaker are equally loud in Teams](/talks-and-calls/#tlk-in-loud)
+
 ### Millumin
 
 - [White lines over Millumin](/video-software/#vs-lic-mil)
@@ -1129,6 +1629,11 @@ Find the name on the box. Each link goes to the row.
 - [Logo has a black box behind it](/video-software/#vs-alpha)
 - [Millumin clip ends and the screen goes black](/video-software/#vs-mil-once)
 - [Millumin output vanished after a key press](/video-software/#vs-mil-exit)
+
+### Mipro
+
+- [Mipro channel and frequency blink and nothing happens](/wireless-by-model/#wms-mip-act)
+- [Mipro ACT-3 receiver ignores its buttons](/wireless-by-model/#wms-mip-lock)
 
 ### Mixing Station
 
@@ -1150,6 +1655,17 @@ Find the name on the box. Each link goes to the row.
 - [Decks, mixer or waveforms vanished](/dj-software/#sw2-layout)
 - [Whole screen turned into the track list. rekordbox or Mixxx](/dj-software/#sw2-space)
 
+### MODEL 1
+
+- [MODEL 1: a turntable is thin, or a player is badly distorted](/gear-by-model/#mdl-m1-ph)
+- [MODEL 1: a channel ignores what is plugged into it](/gear-by-model/#mdl-m1-dsub)
+- [MODEL 1: one channel sounds distorted at any level](/gear-by-model/#mdl-m1-drive)
+
+### Moog
+
+- [Analog synth is out of tune](/samplers-synths/#smp-tune)
+- [Moog Subsequent 37 or Sub 37 is stuck with a blank screen or all lights on](/samplers-synths/#smp-mgblank)
+
 ### NDI
 
 - [NDI source is not in the list](/video-in/#nd-missing)
@@ -1162,6 +1678,65 @@ Find the name on the box. Each link goes to the row.
 - [NDI Screen Capture runs and nobody sees it](/video-in/#nd-screen)
 - [NDI picture without sound](/video-in/#nd-sound)
 - [A work laptop does not find NDI sources](/network-and-wifi/#nw-company)
+
+### NEC
+
+- [NEC PA1004UL or PA804UL: buttons do nothing, STATUS turns orange](/projectors-led-by-maker/#prj-nec-lock)
+- [NEC PA1004UL or PA804UL: picture dim, LIGHT and TEMP both orange](/projectors-led-by-maker/#prj-nec-eco)
+- [NEC PA1004UL or PA804UL: POWER blinks red fast](/projectors-led-by-maker/#prj-nec-red)
+- [NEC PA1004UL or PA804UL: STATUS blinks orange](/projectors-led-by-maker/#prj-nec-lens)
+
+### Nexo
+
+- [Nexo NXAMPmk2: Amplifier muting output](/speaker-amp-lights/#spk-nx-out)
+- [Nexo NXAMPmk2 gets quieter in steps and shows a temperature alert](/speaker-amp-lights/#spk-nx-hot)
+- [Nexo NXAMPmk2: fan error](/speaker-amp-lights/#spk-nx-fan)
+- [Nexo NXAMPmk2 shuts down and restarts with a mains voltage error](/speaker-amp-lights/#spk-nx-mains)
+
+### Nicolaudie
+
+- [Nicolaudie STICK-DE3: all its lights flicker except standby](/lighting-desks/#ldk-wp-stk)
+- [Nicolaudie STICK-DE3: an error word on the display](/lighting-desks/#ldk-wp-msg)
+- [Nicolaudie STICK-DE3: touch buttons are dead](/lighting-desks/#ldk-wp-touch)
+
+### Nord
+
+- [MiniFreak, Nord Electro 6 or TORAIZ AS-1 keys do nothing but send MIDI](/samplers-synths/#smp-local2)
+- [Nord Electro 6: piano on one side and organ on the other](/samplers-synths/#smp-nordone)
+- [Nord Electro 6 notes hang](/samplers-synths/#smp-stucknord)
+- [Nord Electro 6 plays in the wrong key](/samplers-synths/#smp-pitch)
+- [Nord Electro 6 or MiniFreak sustain works backwards](/samplers-synths/#smp-pedal)
+- [Nord Electro 6 will not store a program](/samplers-synths/#smp-nordprot)
+
+### NovaStar
+
+- [Wall shows solid colors, one after another](/picture-wrong/#lw-test)
+- [A whole block of the wall is the wrong color](/picture-wrong/#lw-section)
+- [Lines or marks on part of the wall](/picture-wrong/#lw-line)
+- [One module is solid red, solid black, or has white lines](/picture-wrong/#lw-red)
+- [Wall is checkered or scrambled after a part was swapped](/picture-wrong/#lw-garble)
+- [Picture is in the wrong place or cut up](/picture-wrong/#lw-shift)
+- [Part of the content is off the edge](/picture-wrong/#lw-off)
+- [Wall looks washed out](/picture-wrong/#lw-wash)
+- [Wall dims by itself, now and then](/picture-wrong/#lw-dim)
+- [NovaStar VX1000: an input button flashes blue](/projectors-led-by-maker/#prj-nv-inb)
+- [NovaStar VX6s: an input button flashes](/projectors-led-by-maker/#prj-nv-vx6)
+- [NovaStar VX6s: the wall is stuck on one frame](/projectors-led-by-maker/#prj-nv-frz)
+- [NovaStar VX1000: the TEST button does nothing](/projectors-led-by-maker/#prj-nv-test)
+- [NovaStar VX1000 or VX6s: buttons do nothing](/projectors-led-by-maker/#prj-nv-lock)
+- [Processor: somebody wants to press factory reset](/projectors-led-by-maker/#prj-nv-rst)
+
+### Novation
+
+- [Circuit Tracks: only one speaker plays](/samplers-synths/#smp-circr)
+- [No sound from Circuit Tracks over USB](/samplers-synths/#smp-ctusb)
+- [Circuit Tracks shows SYN and stops](/samplers-synths/#smp-ctsyn)
+- [Keyboard plays the wrong part of a Circuit Tracks](/samplers-synths/#smp-ctch)
+- [Circuit Tracks SAVE button is dark and does nothing](/samplers-synths/#smp-ctsave)
+- [Circuit Tracks starts up strangely](/samplers-synths/#smp-ctbad)
+- [Launchpad X stops responding](/samplers-synths/#smp-lpfreeze)
+- [Launchkey MK4 is dark but still plays](/samplers-synths/#smp-lkdark)
+- [Modular does not react to a clock from another box](/samplers-synths/#smp-eurotrig)
 
 ### Numark
 
@@ -1237,6 +1812,12 @@ Find the name on the box. Each link goes to the row.
 - [OMNIS-DUO: the BOOTH level knob does nothing useful, or the booth plays the master](/gear-by-model/#mdl-om-booth)
 - [OMNIS-DUO or XDJ-AN: Bluetooth input will not turn on](/gear-by-model/#mdl-om-bt)
 
+### Optoma
+
+- [Optoma lamp projector: lamp light steady red, power flashes red](/projectors-led-by-maker/#prj-op-lamp)
+- [Optoma: temperature light flashes, or "FAN LOCKED"](/projectors-led-by-maker/#prj-op-fan)
+- [Optoma: temperature light steady, or "TEMPERATURE TOO HIGH"](/projectors-led-by-maker/#prj-op-hot)
+
 ### OPUS-QUAD
 
 - [Headphones got quieter when a second pair went in. XDJ-RX3, XDJ-AZ or OPUS-QUAD](/headphones/#nd-hp-both)
@@ -1250,6 +1831,34 @@ Find the name on the box. Each link goes to the row.
 - [OPUS-QUAD: a turntable or player on channel 3 or 4 is silent after a restart](/gear-by-model/#mdl-op-mem)
 - [OPUS-QUAD: loud noise on channel 3 or 4 as it switches on](/gear-by-model/#mdl-op-loud)
 - [OPUS-QUAD: a recording on the laptop is very quiet](/gear-by-model/#mdl-op-usb)
+
+### Panasonic projectors
+
+- [LED wall shows wavy lines on phones and cameras](/picture-wrong/#ov-lw-moire)
+- [Panasonic PT-RQ7: a letter and number on the side or on screen](/projectors-led-by-maker/#prj-pan-code)
+- [Panasonic PT-RQ7: U200, U201, U300 or U301](/projectors-led-by-maker/#prj-pan-heat)
+- [Panasonic PT-RQ7: U081](/projectors-led-by-maker/#prj-pan-volt)
+- [Panasonic PT-RQ7: F200 to F307, F400 to F518](/projectors-led-by-maker/#prj-pan-f)
+- [Panasonic PT-RQ7: H001](/projectors-led-by-maker/#prj-pan-h)
+- [Panasonic PT-D12000 type: U04 or U70](/projectors-led-by-maker/#prj-pan-u04)
+- [Panasonic PT-D12000 type: U51 to U54](/projectors-led-by-maker/#prj-pan-lmp)
+- [Panasonic PT-D12000 type: U15 and a dimmer picture](/projectors-led-by-maker/#prj-pan-15)
+- [Panasonic TH-CQ1U type screen: the remote or the buttons do nothing](/projectors-led-by-maker/#prj-pa-lock)
+
+### Pangolin
+
+- [Pangolin QuickShow or BEYOND: cues play on the screen, no laser](/lighting-desks/#ldk-las-en)
+- [QuickShow or BEYOND does not see the FB4](/lighting-desks/#ldk-las-fb4)
+- [FB4: what the four small lights mean](/lighting-desks/#ldk-las-led)
+- [BEYOND: the first lasers run well, the last ones stutter or drop out](/lighting-desks/#ldk-las-lag)
+- [How to stop all cues in QuickShow at once](/lighting-desks/#ldk-las-esc)
+
+### Phase
+
+- [Remote's light keeps running up and down](/gear-by-model/#mdl-ph-anim)
+- [Remote is solid white](/gear-by-model/#mdl-ph-white)
+- [The light blinks red in the dock and never charges](/gear-by-model/#mdl-ph-blink)
+- [Receiver has no lights](/gear-by-model/#mdl-ph-dark)
 
 ### PowerPoint and Keynote
 
@@ -1274,6 +1883,16 @@ Find the name on the box. Each link goes to the row.
 - [Slide turned blank white in the talk](/talks-and-calls/#tlk-dk-white)
 - [PowerPoint live subtitles do not show](/talks-and-calls/#tlk-cp-ppt)
 
+### Powersoft
+
+- [Powersoft K amp shows PROT](/pa-and-amps/#gf-k-prot)
+- [Powersoft K amp is silent for a few seconds after switch-on](/pa-and-amps/#gf-k-mute4)
+- [Amp runs hot in a dusty or sandy place](/odd-nights/#on-dust-amp)
+- [Powersoft X or Void Bias Q5: center of a channel button and its ring blink red](/speaker-amp-lights/#spk-px-ch)
+- [Powersoft X or Void Bias Q5: channel button is orange](/speaker-amp-lights/#spk-px-or)
+- [Powersoft X or Void Bias Q5: center ring pulses white, no sound](/speaker-amp-lights/#spk-px-white)
+- [Powersoft X or Void Bias Q5: center light blinks yellow](/speaker-amp-lights/#spk-px-yel)
+
 ### PreSonus
 
 - [You pressed solo and the room lost everything else](/mixing-desks/#md-sip)
@@ -1290,6 +1909,16 @@ Find the name on the box. Each link goes to the row.
 - [Words show on one ProPresenter screen and not the other](/video-software/#vs-pro-layer)
 - [Lyrics arrive at the switcher on a solid black box](/video-software/#vs-pro-key)
 - [Blackmagic output missing on a Mac after an update](/video-software/#vs-pro-card)
+
+### Q-SYS
+
+- [Dante audio clicks and pops](/cutting-out/#ms-co-dclick)
+- [Dante devices show up and then vanish, and the sound goes with them](/cutting-out/#ms-co-dgone)
+- [Q-SYS: meters move and no zone makes a sound](/house-system/#zon-qsysmute)
+- [Q-SYS Core 110f is stuck on the logo or restarts over and over](/house-system/#zon-qsysboot)
+- [Q-SYS Core: front screen is dark](/house-system/#zon-qsysdark)
+- [Q-SYS touch screen asks for a log-in again](/house-system/#zon-tscpin)
+- [Somebody wants to factory reset a Q-SYS touch screen](/house-system/#zon-tscreset)
 
 ### QLab
 
@@ -1522,6 +2151,12 @@ Find the name on the box. Each link goes to the row.
 - [Your display is not in the list](/video-software/#vs-adv-list)
 - [Output pauses when a Notch block loads in Resolume](/video-software/#vs-notch-load)
 
+### RGBlink
+
+- [RGBlink Venus X1Pro: "Buttons are locked!"](/projectors-led-by-maker/#prj-rg-lock)
+- [RGBlink Venus X1Pro: an input button flashes red](/projectors-led-by-maker/#prj-rg-red)
+- [RGBlink Venus X1Pro: the wall is black, the BLACK button is lit](/projectors-led-by-maker/#prj-rg-blk)
+
 ### RMX-1000 and RMX-IGNITE
 
 - [The RMX or other effects unit is on and does nothing](/mixer-button/#mx-rmx)
@@ -1555,9 +2190,68 @@ Find the name on the box. Each link goes to the row.
 - [LED or moving light flickers or acts odd on a dimmer pack](/moving-lights/#mv-dled)
 - [A light hangs crooked, a clamp looks loose, or a safety bond is off](/moving-lights/#mv-ohbad)
 
+### Rode
+
+- [Lapel mic rustles](/mics/#gf-lav-rustle)
+- [Nothing to clip a lapel mic to](/mics/#gf-lav-tshirt)
+- [Wireless GO II blue light flashes](/wireless-by-model/#wms-rode-link)
+- [Wireless GO II button does not mute](/wireless-by-model/#wms-rode-mute)
+- [Wireless GO II: one speaker left, one right](/wireless-by-model/#wms-rode-side)
+- [Wireless GO II gives nothing on an iPhone with a Lightning port](/wireless-by-model/#wms-rode-cable)
+
+### Roland and Boss boxes
+
+- [TR-8S tempo is not the one you set](/live-acts/#la-btr)
+- [Looper plays nothing back](/live-acts/#la-lpnone)
+- [Looper runs at the wrong tempo](/live-acts/#la-lptempo)
+- [Looper stops recording early](/live-acts/#la-lpstop)
+- [Looper will not change memory](/live-acts/#la-lpmem)
+- [TR-8S pads and patterns make no sound of their own](/samplers-synths/#smp-local)
+- [TR-8S instrument missing from the main mix](/samplers-synths/#smp-assign)
+- [SP-404MKII in DJ mode: the sample plays and nothing comes out](/samplers-synths/#smp-404dj1)
+- [SP-404MKII sample cuts off when you play one from another bank](/samplers-synths/#smp-404bank)
+- [TR-8S is far louder than the decks](/samplers-synths/#smp-trboost)
+- [TR-8S or MC-101 with only one cable](/samplers-synths/#smp-tronemono)
+- [SP-404MKII changes tempo by itself](/samplers-synths/#smp-404clk)
+- [SP-404MKII is in time but always a little early](/samplers-synths/#smp-404late)
+- [Boxes synced to the SP-404MKII do not follow when you bend the tempo in DJ mode](/samplers-synths/#smp-404bend)
+- [TR-8S tempo knob does nothing](/samplers-synths/#smp-trtemp)
+- [TR-8S has the right tempo but runs early or late next to the deck](/samplers-synths/#smp-trnudge)
+- [Boss RC-505mkII tempo will not change](/samplers-synths/#smp-rcclk)
+- [TR-8S keeps ringing after stop](/samplers-synths/#smp-stucktr)
+- [TR-8S says MIDI Offline!, or Boss RC-505mkII says OFFLINE](/samplers-synths/#smp-midicable)
+- [Sound leaps when you touch a knob](/samplers-synths/#smp-jump)
+- [TR-8S pattern or kit went back to how it was](/samplers-synths/#smp-trlost)
+- [SP-404MKII says Protected!](/samplers-synths/#smp-404prot)
+- [SP-404MKII says No SD CARD!](/samplers-synths/#smp-404nosd)
+- [SP-404MKII says Unsupported SD Card!](/samplers-synths/#smp-404sdun)
+- [SP-404MKII says SD CARD Protected!](/samplers-synths/#smp-404lock)
+- [SP-404MKII says Storage Error!](/samplers-synths/#smp-404stor)
+- [TR-8S says SDCard NotReady!](/samplers-synths/#smp-trsd)
+- [TR-8S says Sys Mem Damaged!](/samplers-synths/#smp-trsys)
+- [TR-8S sample will not import](/samplers-synths/#smp-trnf)
+- [Boss RC-505mkII says MEMORY FULL or EVENT FULL](/samplers-synths/#smp-rcfull)
+- [Boss RC-505mkII says DATA DAMAGED](/samplers-synths/#smp-rcdam)
+- [SP-404MKII says Switch to batteries, or will not run from a USB hub or a USB-A cable](/samplers-synths/#smp-404pow)
+
 ### Safety Curtain
 
 - [Resolume crashed or quit, and your desktop picture is on the big screen](/black-screen/#bs-wallpaper)
+
+### Samsung TVs and signs
+
+- [Samsung TV plays ads, or its settings keep resetting](/picture-wrong/#ov-tv-demo)
+- [Samsung TV turns itself off](/picture-wrong/#ov-tv-off)
+- [Samsung TV: where to set PCM](/house-system/#zon-optsam)
+- [Samsung TV: surround from an HDMI box will not come out of the optical socket](/house-system/#zon-51opt)
+- [Screen goes off in the middle of the night with a good picture](/projectors-led-by-maker/#prj-tv-4h)
+- [Screen turns on and off at set hours](/projectors-led-by-maker/#prj-tv-sched)
+- [Samsung sign: black, the power light blinks about once a second](/projectors-led-by-maker/#prj-tv-blink)
+- [Samsung sign: jumps to another input by itself](/projectors-led-by-maker/#prj-tv-src)
+- [Samsung sign or box: "Not Optimum Mode"](/projectors-led-by-maker/#prj-tv-opt)
+- [Samsung sign: is it the screen or the source](/projectors-led-by-maker/#prj-tv-test)
+- [Samsung sign: the remote does next to nothing](/projectors-led-by-maker/#prj-sm-lock)
+- [Samsung sign: too dim, or its brightness changes with the hour](/projectors-led-by-maker/#prj-tv-energy)
 
 ### Sennheiser
 
@@ -1631,6 +2325,7 @@ Find the name on the box. Each link goes to the row.
 - [Shure QLX-D receiver shows FAIL](/mics/#mi-wl-fail)
 - [Shure PSM300: no sound in the pack](/live-acts/#la-iemnone)
 - [Pack or rack will not take settings](/live-acts/#la-iemlock)
+- [PSM900 pack light is red](/live-acts/#la-iembatt)
 - [BLX mic will not turn off, light flashes red fast](/wireless-by-model/#wms-blx-lock)
 - [BLX receiver is on, ready light stays off, no sound](/wireless-by-model/#wms-blx-off)
 - [BLX sounds distorted, audio light is red](/wireless-by-model/#wms-blx-dist)
@@ -1642,6 +2337,59 @@ Find the name on the box. Each link goes to the row.
 - [QLX-D shows Err.002 or Err.003, no sound](/wireless-by-model/#wms-qlxd-enc)
 - [QLX-D shows Err.004 or Err.005](/wireless-by-model/#wms-qlxd-band)
 - [QLX-D shows Err.010 or Err.011](/wireless-by-model/#wms-qlxd-hot)
+- [GLX-D+ shows LK, or the mic will not turn off](/wireless-by-model/#wms-glx-lock)
+- [GLX-D+ RF light keeps flashing blue](/wireless-by-model/#wms-glx-link)
+- [GLX-D+ mic is silent while it charges by cable](/wireless-by-model/#wms-glx-usb)
+- [GLX-D+ crackles or drops near a router](/wireless-by-model/#wms-glx-wifi)
+- [PSM300 plays in one ear with one cable in](/wireless-by-model/#wms-p3-one)
+- [PSM300 sync changes the wrong unit](/wireless-by-model/#wms-p3-way)
+- [PSM900 pack finds nothing, transmitter looks fine](/wireless-by-model/#wms-p9-rf)
+- [PSM900 pack hisses in bursts](/wireless-by-model/#wms-p9-hiss)
+- [PSM900 or PSM1000 says Battery Hot](/wireless-by-model/#wms-p9-hot)
+- [PSM1000 pack plays someone else's mix](/wireless-by-model/#wms-p10-cue)
+
+### Smoke Factory
+
+- [Look Solutions Unique 2 or Smoke Factory Tour Hazer II: E-4](/lighting-desks/#ldk-hz-lk4)
+- [Look Solutions Unique 2 or Smoke Factory Tour Hazer II: E-8 or E-1](/lighting-desks/#ldk-hz-lk8)
+
+### Sonos
+
+- [Sonos speaker or zone is missing from the app](/house-system/#zon-somiss)
+- [All of Sonos vanished after a new router or Wi-Fi password](/house-system/#zon-soroute)
+- [Sonos slider is at full and it is still quiet](/house-system/#zon-solimit)
+- [Sonos Amp is silent and its light flashes orange and white](/house-system/#zon-soamp)
+- [DJ or laptop plugged into Sonos Line-In, no sound](/house-system/#zon-soline)
+- [Line-In through Sonos comes out late](/house-system/#zon-solag)
+- [Sonos Port plays into an amp and it is very quiet](/house-system/#zon-soport)
+- [Sonos Port shows music playing and the amp is silent](/house-system/#zon-soportno)
+- [Sonos light is solid orange](/house-system/#zon-soorange)
+- [Sonos light is solid green and there is no sound](/house-system/#zon-sogreen)
+- [TV on optical, no sound from the amp or converter](/house-system/#zon-optical)
+- [TV on HDMI ARC, no sound](/house-system/#zon-tvarc)
+
+### Sony projectors and TVs
+
+- [Sony UWP-D: no sound](/mics/#gf-sony-none)
+- [Sony UWP-D battery light flashes green](/mics/#gf-sony-bat)
+- [Sony UWP-D channel will not change](/mics/#gf-sony-chan)
+- [Sony SRS-XV900: CHARGE light flashes three times and goes off](/speaker-amp-lights/#spk-sx-empty)
+- [Sony SRS-XV900: power light flashes orange twice, over and over](/speaker-amp-lights/#spk-sx-chgerr)
+- [Sony SRS-XV900: power light flashes orange three times, over and over](/speaker-amp-lights/#spk-sx-three)
+- [Sony SRS-XB501G: power light flashes red](/speaker-amp-lights/#spk-sx-red)
+- [Sony UWP-D says NO TONE](/wireless-by-model/#wms-sony-tone)
+- [Sony UWP-D says PLL ERROR or EEP ERROR](/wireless-by-model/#wms-sony-err)
+- [Two phones are fighting for one speaker](/phones-tablets/#tab-two)
+- [A third phone connected and somebody dropped off](/phones-tablets/#tab-third)
+- [A call rang out of the Bluetooth speaker](/phones-tablets/#tab-btcall)
+- [Sony VPL-PHZ51 or CWZ10: WARNING flashes twice, the other light is steady red](/projectors-led-by-maker/#prj-sny-2)
+- [Sony laser projector: WARNING flashes three times, the other light is steady red](/projectors-led-by-maker/#prj-sny-3)
+- [Sony laser projector: both lights flash red, twice](/projectors-led-by-maker/#prj-sny-hot)
+- [Sony VPL-FHZ85: two flashes, or eight](/projectors-led-by-maker/#prj-sny-fhz)
+- [Sony VPL-GTZ380: WARNING flashes six times](/projectors-led-by-maker/#prj-sny-gtz)
+- [Your model is not here](/projectors-led-by-maker/#prj-oth-other)
+- [Sony BRAVIA pro screen: no menus, only one input](/projectors-led-by-maker/#prj-sn-pro)
+- [Sony BRAVIA pro screen: turns on and changes input by itself](/projectors-led-by-maker/#prj-sn-wake)
 
 ### Soundcraft
 
@@ -1667,6 +2415,12 @@ Find the name on the box. Each link goes to the row.
 - [Project will not open on another laptop](/lighting-software/#lw2-ssmove)
 - [Traktor or djay will not run scripted tracks](/lighting-software/#lw2-ssapps)
 - [rekordbox will not link to SoundSwitch](/lighting-software/#lw2-ssrb)
+
+### Stanton
+
+- [Stanton ST.150: key lock and the digital output do nothing](/gear-by-model/#mdl-st-key)
+- [Stanton ST.150: power is on and the platter will not start](/gear-by-model/#mdl-st-motor)
+- [Stanton ST.150: the pitch fader does nothing](/gear-by-model/#mdl-st-pitch)
 
 ### Technics and other turntables
 
@@ -1696,6 +2450,33 @@ Find the name on the box. Each link goes to the row.
 - [Reloop RP-8000 MK2: the pads work a different deck](/gear-by-model/#mdl-rp-ch)
 - [PLX-CRSS12: dead after a long break](/gear-by-model/#mdl-cr-sleep)
 - [PLX-500: no sound, or very little, from a mixer with no phono input](/gear-by-model/#mdl-p5-line)
+
+### Teenage Engineering
+
+- [Modular is far too loud and distorts in the DJ mixer](/samplers-synths/#smp-eurohot)
+- [OP-Z whines while USB is connected](/samplers-synths/#smp-opznoise)
+- [OP-1 or OP-Z is about to go into a mic input](/samplers-synths/#smp-phantom)
+- [EP-133 K.O. II ignores MIDI clock](/samplers-synths/#smp-koclk)
+- [EP-133 runs at double or half speed on a sync cable](/samplers-synths/#smp-kosync)
+- [EP-133 will not sync an old drum machine with a MIDI cable](/samplers-synths/#smp-kodin)
+- [OP-Z ignores MIDI clock](/samplers-synths/#smp-opzclk)
+- [OP-1 will not follow or send clock](/samplers-synths/#smp-op1clk)
+- [OP-Z note rings on after a stop](/samplers-synths/#smp-stuckopz)
+- [EP-133 answers to every keyboard on stage](/samplers-synths/#smp-kochan)
+- [EP-133 shows E.10, E.11 or E.12](/samplers-synths/#smp-koerr)
+- [EP-133 shows E.01, E.02 or E.03](/samplers-synths/#smp-koerr2)
+- [EP-133 forgets everything you change](/samplers-synths/#smp-kolock)
+- [OP-Z lost the changes from tonight](/samplers-synths/#smp-opzsave)
+- [Modular does not react to a clock from another box](/samplers-synths/#smp-eurotrig)
+
+### TORAIZ
+
+- [MiniFreak, Nord Electro 6 or TORAIZ AS-1 keys do nothing but send MIDI](/samplers-synths/#smp-local2)
+- [TORAIZ AS-1 lights are on but the screen is blank](/samplers-synths/#smp-as1scr)
+- [TORAIZ AS-1 is quiet or silent on one sound](/samplers-synths/#smp-as1low)
+- [TORAIZ SP-16 ignores the decks](/samplers-synths/#smp-sp16clk)
+- [TORAIZ AS-1 sequencer or arpeggiator will not run](/samplers-synths/#smp-as1seq)
+- [TORAIZ SP-16 went dark in a break](/samplers-synths/#smp-sp16off)
 
 ### TouchDesigner
 
@@ -1758,6 +2539,10 @@ Find the name on the box. Each link goes to the row.
 - [Traktor or djay will not run scripted tracks](/lighting-software/#lw2-ssapps)
 - [Traktor controller and an iPhone](/phones-tablets/#tab-nics)
 
+### Turbosound
+
+- [Turbosound iQ: sent sound by ULTRANET and it is silent](/speaker-amp-lights/#spk-ts-ultra)
+
 ### UPS, any make
 
 - [UPS went off and its breaker button is sticking out](/power/#up-over)
@@ -1784,6 +2569,14 @@ Find the name on the box. Each link goes to the row.
 - [OSC works on one computer and not from another](/sync-and-timecode/#sy-osc-local)
 - [One H.264 clip is fine, three layers stutter](/video-software/#vs-many)
 - [Files will not load in VDMX or cannot be relinked](/video-software/#vs-mac-perm)
+
+### ViewSonic
+
+- [Part of the LED wall is black](/black-screen/#bs-ledpart)
+- [One tile dead, rest fine](/picture-wrong/#lw-tile)
+- [ViewSonic PS502W: temperature light flashes, or stays on](/projectors-led-by-maker/#prj-vs-ps)
+- [ViewSonic: turns off by itself in the show](/projectors-led-by-maker/#prj-vs-off)
+- [ViewSonic ViewBoard: shuts down in the talk](/projectors-led-by-maker/#prj-tc-vs)
 
 ### VirtualDJ
 
@@ -1930,6 +2723,11 @@ Find the name on the box. Each link goes to the row.
 - [Deck menus are in the wrong language](/deck-acting-up/#nd-dk-lang)
 - [Player number is wrong and will not change](/deck-acting-up/#nd-dk-number)
 
+### XDJ-700
+
+- [CDJ-2000NXS2, 900NXS or XDJ-700: you cannot load a track while one plays](/gear-by-model/#mdl-2k-lock)
+- [CDJ-2000NXS2, 900NXS or XDJ-700: settings you changed have gone after a restart](/gear-by-model/#mdl-2k-lost)
+
 ### XDJ-AN
 
 - [Bluetooth audio cuts out while Wi-Fi is on, XDJ-AN](/cutting-out/#co-bt-wifi)
@@ -1959,6 +2757,10 @@ Find the name on the box. Each link goes to the row.
 - [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 - [Deck screen cannot be read in the sun](/odd-nights/#on-sun-screen)
 
+### XDJ-RR
+
+- [XDJ-RR: the crossfader does nothing](/gear-by-model/#mdl-rr-thru)
+
 ### XDJ-RX3 and XDJ-RX
 
 - [Headphones got quieter when a second pair went in. XDJ-RX3, XDJ-AZ or OPUS-QUAD](/headphones/#nd-hp-both)
@@ -1973,6 +2775,12 @@ Find the name on the box. Each link goes to the row.
 - [XDJ-RX: deck 2 comes out of channel 1](/laptop-wont-connect/#lc-rx-midi)
 - [XDJ-RX2: a deck plays and the channel is silent](/gear-by-model/#mdl-rx2-src)
 - [XDJ-RX2 or XDJ-XZ: touching the waveform does nothing during play](/gear-by-model/#mdl-rx2-needle)
+
+### XDJ-XZ
+
+- [XDJ-RX2 or XDJ-XZ: touching the waveform does nothing during play](/gear-by-model/#mdl-rx2-needle)
+- [XDJ-XZ: the master EQ changes the booth too](/gear-by-model/#mdl-xz-eq)
+- [XDJ-XZ: timecode on channel 3 or 4 is too loud or too thin in the laptop](/gear-by-model/#mdl-xz-ct)
 
 ### Yamaha digital desks
 
@@ -2002,14 +2810,46 @@ Find the name on the box. Each link goes to the row.
 - [Every control is dead, a lock screen is up](/mixing-desks/#md-lock)
 - [Hired desk is full of somebody's settings](/mixing-desks/#md-unknown)
 
-### Yamaha speakers
+### Yamaha speakers and amps
 
 - [Tops play, no bass from the sub](/pa-and-amps/#ms-nosub)
 - [Turned the sub down and the tops went down too](/pa-and-amps/#ms-linked)
 - [Yamaha DXS: LIMIT light is on a lot and there is no more bass](/pa-and-amps/#ms-limit)
 - [Tops still get all the deep bass with a sub connected](/pa-and-amps/#ms-hpf)
 - [Original Yamaha DXR or DXS: PROTECTION light is on, no sound](/speaker-amp-lights/#spk-ydxr-prot)
+- [Original Yamaha DXR: one speaker on its own and part of the music is missing](/speaker-amp-lights/#spk-ydxr-link)
 - [Original Yamaha DXR or DXS: LIMIT light stays on](/speaker-amp-lights/#spk-ydxr-lim)
 - [Yamaha DZR or DXS-XLF: power light flashes green, no sound](/speaker-amp-lights/#spk-ydzr-green)
 - [Yamaha DZR or DXS-XLF suddenly quieter, screen says THERMAL](/speaker-amp-lights/#spk-ydzr-therm)
 - [Yamaha DZR or DXS-XLF does not come on when you flip the switch](/speaker-amp-lights/#spk-ydzr-slow)
+- [Yamaha DZR: Input meter moves, SP Output meter does not](/speaker-amp-lights/#spk-ydzr-route)
+- [Yamaha PX amp: PROTECT light and OUTPUT CURRENT OVER](/speaker-amp-lights/#spk-ypx-prot)
+- [Yamaha PX amp: PROTECT light and AMP TEMP TOO HIGH](/speaker-amp-lights/#spk-ypx-hot)
+- [Yamaha PX amp: red ALERT light](/speaker-amp-lights/#spk-ypx-alert)
+- [Yamaha PX amp: screen is blank and it still plays](/speaker-amp-lights/#spk-ypx-dark)
+- [Yamaha XMS amp: screen is blank](/speaker-amp-lights/#spk-yxms-dark)
+- [Yamaha XMS amp switches off and does it again when you turn it on](/speaker-amp-lights/#spk-yxms-off)
+
+### Zero 88
+
+- [Zero 88 FLX S: lights on the second DMX socket copy the first](/lighting-desks/#ldk-flx-uni)
+- [Zero 88 FLX S: it wants a PIN](/lighting-desks/#ldk-lock-flx)
+- [Zero 88 FLX S48: the outside touch screen shows a picture, touch is dead](/lighting-desks/#ldk-flx-ts)
+- [Zero 88 FLX S: does not start properly](/lighting-desks/#ldk-flx-start)
+- [Zero 88 remote app does not connect](/lighting-desks/#ldk-app-flx)
+
+### Zoom
+
+- [Edges are cut off, or only part of the picture shows](/picture-wrong/#pw-cut)
+- [Picture shakes when zoomed in](/video-software/#vs-ptz-shake)
+- [Zoom callers see the video, no sound](/talks-and-calls/#tlk-zm-share)
+- [Live music sounds thin or drops out on Zoom](/talks-and-calls/#tlk-zm-music)
+- [Echo on Zoom once Original Sound is on](/talks-and-calls/#tlk-zm-echo)
+- [Zoom keeps changing the mic level](/talks-and-calls/#tlk-zm-level)
+- [Zoom uses the laptop mic, not the desk](/talks-and-calls/#tlk-zm-dev)
+- [Guest speaker is stuck in the Zoom waiting room](/talks-and-calls/#tlk-zm-wait)
+- [Someone cannot record the Zoom meeting](/talks-and-calls/#tlk-zm-rec)
+- [A stranger shares their screen onto your wall](/talks-and-calls/#tlk-zm-take)
+- [Callers hear a distant, boomy room](/talks-and-calls/#tlk-rm-far)
+- [Callers hear their own voice come back](/talks-and-calls/#tlk-rm-echo)
+- [Sound to the call lags over Bluetooth](/talks-and-calls/#tlk-rm-bt)
