@@ -38,6 +38,67 @@
 
 If a restart does not fix it, stop trying. Move to the other deck, tell the next DJ, put tape on it. After a restart, the manual's next step is the dealer or a service company.[^cdj3k-man]
 
+## Somebody changed the settings
+
+On the CDJ-3000 and XDJ-RX3, hold MENU/UTILITY to open the settings. On the CDJ-3000X and XDJ-AZ, hold MENU. On the OPUS-QUAD, hold SHORTCUT.[^cdj3k-man][^xdjrx3][^cdj3x][^xdjaz][^opus2]
+
+[[TABLE:nd-set|Settings left odd by the last DJ]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| nd-dk-lang | Deck menus are in the wrong language | LANGUAGE was changed | Utility settings, LANGUAGE | It also decides which letters track names can use | cdj3k-man xdj1000 |
+| nd-dk-number | Player number is wrong and will not change | A stick or card is in the deck | Stop it and take it out, then set PLAYER No. | XDJ-1000MK2: the link has to be off too | cdj3k-man cdj3x xdj1000 |
+| nd-dk-dim | Deck screen is too dark or too bright | LCD BRIGHTNESS. It goes from 1 to 5, and 3 is normal | Set it in the Utility settings | The jog wheel screen has its own, JOG LCD BRIGHTNESS | cdj3k-man xdjrx3 |
+| nd-dk-off20 | CDJ-3000X looks dead and only QUANTIZE is lit | Off mode. It comes after 20 minutes with no stick, computer or link | Use any control | Set Power Management to Never | cdj3x |
+| nd-dk-demo | Every button on a CDJ-3000X is lit | Demo Mode is on | Utility settings, Demo Mode, Off | - | cdj3x |
+| nd-dk-att | One deck is quieter than the others | OUTPUT ATT. is cutting its level | Set it to 0 dB on that deck | It does nothing while you use DJ software | cdj3k-man cdj3x |
+| nd-dk-cont | The next track loads by itself when one ends | PLAY MODE is CONTINUE | Set PLAY MODE to SINGLE | On an XDJ-RX3, REPEAT plays the same track again | cdj3k-man xdjrx3 |
+| nd-dk-needle | Touching the waveform does not jump. XDJ-RX3 | NEEDLE LOCK is on | Pause first, or hold the top of the wheel in Vinyl mode | Set NEEDLE LOCK to unlock | xdjrx3 |
+| nd-dk-mine | You want the CDJ-3000 set your way at the changeover | Your settings can live on your stick | Pause, put the stick in, press SOURCE and pick it. SHORTCUT, then LOAD under MY SETTINGS | Save them there first with SAVE | cdj3k-man |
+| nd-dk-dup | One CDJ is right and the rest are not | Each deck keeps its own settings | On the right one: Utility, DUPLICATION, ALL | A deck that is playing is skipped | cdj3k-man cdj3x |
+| nd-dk-control | CDJ-3000 is stuck controlling a laptop | CONTROL MODE is on | Load a track from a stick | - | cdj3k-man |
+| nd-dn-layer | SC6000 Layer button does nothing | Layer B is turned off | Layout, Deck Behavior, Layer B, On | - | engine54 |
+| nd-dn-swap | SC6000 layers come up on the wrong mixer channels | Deck Swap is on Swapped | Layout, Deck Behavior, Deck Swap, Regular | Bring up the other fader for now | engine54 |
+| nd-dn-pitch | Pitch fader on an SC6000 or SC5000 does nothing | It is synced and another player leads | Press Sync. If it stays on, hold Shift and press Sync | Move the fader on the lead player. All of them follow | engine54 |
+| nd-dn-key | SC6000 track plays in the wrong key | The key was shifted, or the pitch moved it | Hold Shift and press Key Lock | Key Lock on its own keeps the key steady when the speed changes | engine54 |
+| nd-dn-title | Denon DJ player hides the track title | Hide Title/Artist is on, so nobody can read it | Settings, Device, Hide Title/Artist, off | - | engine54 |
+| nd-dn-view | SC6000 screen layout looks wrong | Somebody customized that view | Layout, Reset Current View | Hold Shift and press View for the next layout | engine54 |
+
+## All-in-ones, Denon DJ players and firmware
+
+[[TABLE:nd-frozen|Frozen, off, or stuck in an update]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| nd-fr-aio | XDJ-RX3, XDJ-AZ or OPUS-QUAD is frozen | The makers name no single cause. A restart may bring it back | Eject the stick if the unit lets you, then turn it off and on | Unplug what is connected and try again. Then service | xdjrx3 xdjaz opus2 |
+| nd-fr-off | All-in-one went dark while nobody used it | It turns itself off to save power | XDJ-RX3: press MASTER REC (WAKE UP). XDJ-AZ: QUANTIZE. OPUS-QUAD: QUANTIZE on deck 1/3 | Turn it off in the settings. See [the table](#nd-reset) | xdjrx3 xdjaz opus2 |
+| nd-fr-sc6 | SC6000, SC6000M or SC5000 is frozen | - | Hold its power button for 10 seconds. That resets it | - | engine54 |
+| nd-fr-sclost | SC6000 lost power and dropped its drives | A protection circuit ejects them to save your data | Put the power back | - | engine54 |
+| nd-fr-lead | Power lead will not come out of an SC6000 | It locks | Push the yellow tab down and pull | A standard IEC lead works too | engine54 |
+| nd-fr-upwait | Denon DJ player sits on "Updating..." | It is working. It restarts by itself | Do not power it off | When it is back, turn it off and on once more | nd-en-upd |
+| nd-fr-upno | Engine OS player finds no update over Wi-Fi | Updating over the network needs version 1.6.0 or later | Check it is on the network | Use the update file on a FAT32 or exFAT stick, or the installer on a computer | nd-en-upd |
+| nd-fr-cdjfw | CDJ-3000 does not see the update file on the stick | The stick, or where the file is | FAT32, and the file loose on the stick, not in a folder | Try another stick. Some play music fine and fail at this | nd-3k-ddt |
+| nd-fr-x18 | SC6000 or SC5000 player numbers went wrong after an update | The X1800 or X1850 mixer still has old firmware | Set Player # by hand in Settings, Device | Update the mixer too | nd-en-x18 engine54 |
+| nd-fr-wpa3 | Engine OS player will not join the Wi-Fi | The network uses WPA3. These players do not support it | Join a WPA2 network | Play from a stick. The router's owner can change the setting later | nd-en-wpa3 |
+
+### Back to factory settings
+
+A reset throws away the settings the venue or its owner chose. Ask before you do it, and do it with nothing playing. These manuals describe it as restoring settings and do not say it erases a stick. Take the stick out first anyway.
+
+[[TABLE:nd-reset|Standby and factory reset, players and all-in-ones]]
+
+| id | Model | Goes dark by itself | Turn that off | Factory settings | Source |
+|---|---|---|---|---|---|
+| nd-rs-3000 | CDJ-3000 | After 4 hours | AUTO STANDBY, OFF | Utility, DEFAULT. Not during playback. It restores the settings marked in the manual's table | cdj3k-man |
+| nd-rs-3000x | CDJ-3000X | After 20 minutes | Power Management, Never | Utility, Restore Defaults, Ok | cdj3x |
+| nd-rs-1000 | XDJ-1000MK2 | After more than 4 hours | AUTO STANDBY, OFF | Utility, DUPLICATION, DEFAULT | xdj1000 |
+| nd-rs-rx3 | XDJ-RX3 | After 20 minutes | POWER MANAGEMENT, NEVER | None in the manual | xdjrx3 |
+| nd-rs-az | XDJ-AZ | After 20 minutes | Power Management, Never | Utility, Restore Defaults, Ok | xdjaz |
+| nd-rs-opus | OPUS-QUAD | After 4 hours | Auto Standby, Off | Utility, Default, Ok | opus2 |
+| nd-rs-sc6 | Denon DJ SC6000, SC5000 | Screen saver only | Screen Saver Time, Off | Settings, About / Update, Factory Reset | engine54 |
+
+A stick, a computer or a link cable keeps a CDJ-3000 or CDJ-3000X from going dark.[^cdj3k-man][^cdj3x]
+
 ## Error messages and codes
 
 [[TABLE:error-codes|Deck and rekordbox error messages, as of December 2026]]

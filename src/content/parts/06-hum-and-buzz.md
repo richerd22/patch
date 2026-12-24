@@ -36,3 +36,19 @@ Work backward from the amps, one connection at a time, with the amps turned off 
 ### The unsafe test
 
 Do not lift a mains earth. If a fault happens in the lifted box, the fault current goes down the audio cable to the next one.[^whit-ground] HSE lists removed earths as a common cause of shocks to entertainers, some of them fatal.[^hse-inde] Isolating the audio line with a transformer box is a different thing. The mains earth stays connected.
+
+### Phones, radio and intercom
+
+[[TABLE:ms-rf|Radio noise, one hissing channel and intercom noise]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ms-rf-phone | Blip-blip-blip and a buzz through the speakers | An older type of phone signal is getting into the audio | Switch the phone off, or move it at least 5 feet (1.5 m) from the gear | Look for a damaged or badly shielded cable near it | ms-sh-noise ms-foh-rf |
+| ms-rf-station | Radio station, taxi or police voices in the speakers | A cable is acting as an antenna | Swap the cable for one with a better shield | Clip a ferrite on it where it enters the gear | ms-sos-rf ms-foh-rf |
+| ms-rf-walkie | Wireless mic has noise when crew radios are near | Two-way radios can interfere with it | Keep the radios away from the receiver | Rescan for a clear frequency | shure-blx ms-sh-drop |
+| ms-rf-crowd | Wireless mics were fine at soundcheck and drop out with a full room | A crowd's phones can overload the receivers | Move the antennas close to the stage, in sight of the mics | Ask the audio crew about filters or attenuators on the antennas | ms-sh-noise |
+| ms-rf-panel | Mic hums, and stops when you turn it | A dynamic mic picks up the field from mains wiring | Turn it, or move away from the electrical panel | Use a condenser mic there | ms-sh-noise |
+| ms-rf-leg | Buzz and a thin, weak sound on one XLR line | One of the three wires in the cable is broken | Change the cable | - | ms-yam-tr2 |
+| ms-rf-chan | One channel hisses, the rest are clean | A weak source with the gain turned far up | Turn the source up and the gain down | Take off any pad, then lower the high EQ | ms-yam-tr2 |
+| ms-ic-hum | Wired intercom hums | A bad cable, or a power lead with no proper ground | Unplug sections one at a time until it stops | Move the line away from power cables | ms-cc-hum |
+| ms-ic-howl | Intercom headsets howl | A listen level is too high, or the line has no termination | Turn the listen levels down | One termination per channel, on. Take out headset extension cords | ms-cc-fb |

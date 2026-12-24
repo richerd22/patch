@@ -1,0 +1,645 @@
+[
+ {
+  "id": "nd-lt-bsod",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-bsod",
+  "symptom": "Windows blue or black screen: \"Your device ran into a problem and needs to restart\"",
+  "likely_cause": "A driver, a device or a program failed",
+  "first_try": "Let it restart. That is usually the end of it",
+  "next_try": "If it comes back, shut down and unplug the newest thing you added",
+  "sources": [
+   {
+    "title": "Resolving blue screen errors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Microsoft says the restart fixes most of them."
+  ],
+  "see_rows": [
+   "nd-lt-winblack"
+  ],
+  "more_to_try": [
+   "Note the stop code at the bottom of the screen. It helps to find the cause.",
+   "Keep 10 to 15 per cent of the drive free, and install the updates."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6"
+  ]
+ },
+ {
+  "id": "nd-lt-winblack",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-winblack",
+  "symptom": "Windows laptop is on and the screen is black",
+  "likely_cause": "The graphics driver, or the picture is going to another screen",
+  "first_try": "Press Windows, Ctrl, Shift and B",
+  "next_try": "Hold the power button for 20 seconds, then start it",
+  "sources": [
+   {
+    "title": "Troubleshooting blank screens in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/fix-black-screen-problems-in-windows-51ef7b96-47cb-b454-fcab-fac643784457",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The shortcut resets the graphics driver. A beep or a flicker means it worked."
+  ],
+  "other_causes": [
+   {
+    "cause": "The picture went to another screen",
+    "how_to_tell": "A projector or second screen was plugged in",
+    "what_to_do": "Press Windows and P, press P again and Enter"
+   },
+   {
+    "cause": "Explorer has stuck",
+    "how_to_tell": "Ctrl, Alt and Delete still brings up a menu",
+    "what_to_do": "Open Task Manager and restart Windows Explorer"
+   }
+  ],
+  "see_rows": [
+   "nd-lt-bsod"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/fix-black-screen-problems-in-windows-51ef7b96-47cb-b454-fcab-fac643784457"
+  ]
+ },
+ {
+  "id": "nd-lt-macblack",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-macblack",
+  "symptom": "Mac laptop screen went black and will not wake",
+  "likely_cause": "Asleep, or the battery is empty",
+  "first_try": "Press a key. Then plug in the charger and unplug everything else",
+  "next_try": "Hold Command and Control and press the power button. That restarts it",
+  "sources": [
+   {
+    "title": "If your Mac screen goes black",
+    "url": "https://support.apple.com/guide/mac-help/if-your-screen-goes-black-mchlp1025/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The picture is on an outside screen",
+    "how_to_tell": "The Mac has no screen of its own, or the lid is shut",
+    "what_to_do": "Check that screen is plugged in and on"
+   }
+  ],
+  "see_rows": [
+   "nd-lt-macoff",
+   "nd-lt-drain"
+  ],
+  "more_to_try": [
+   "Let it reach at least 10 per cent before you plug the controller back in."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102623",
+   "https://support.apple.com/guide/mac-help/if-your-screen-goes-black-mchlp1025/mac"
+  ]
+ },
+ {
+  "id": "nd-lt-macoff",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-macoff",
+  "symptom": "Mac will not turn on",
+  "likely_cause": "Power, or something plugged into it",
+  "first_try": "Charger in. Hold the power button about 10 seconds, let go, press again",
+  "next_try": "Unplug every accessory and repeat",
+  "sources": [
+   {
+    "title": "If your Mac doesn't turn on",
+    "url": "https://support.apple.com/en-us/102623",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The charger, cable or outlet is dead",
+    "how_to_tell": "Nothing else works in that outlet either",
+    "what_to_do": "Try another adapter and outlet"
+   }
+  ],
+  "see_rows": [
+   "nd-lt-macblack"
+  ],
+  "more_to_try": [
+   "The power button is the Touch ID button on laptops that have one."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102623",
+   "https://support.apple.com/en-us/102464"
+  ]
+ },
+ {
+  "id": "nd-lt-macstuck",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-macstuck",
+  "symptom": "Mac starts to a blank screen and stays there",
+  "likely_cause": "It did not finish starting",
+  "first_try": "Hold the power button up to 10 seconds, then turn it on",
+  "next_try": "Play from a stick. The next step is Recovery, and that is not a booth job",
+  "sources": [
+   {
+    "title": "If your Mac starts up to a blank screen",
+    "url": "https://support.apple.com/en-us/102575",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A blank screen once or more while starting is normal. Staying there is not."
+  ],
+  "when_to_stop": [
+   "Reinstalling or a firmware repair is for home or a service desk."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102575"
+  ]
+ },
+ {
+  "id": "nd-lt-pw",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-pw",
+  "symptom": "Mac says the password is wrong",
+  "likely_cause": "Caps Lock, or the keyboard is on another language",
+  "first_try": "Look for the Caps Lock symbol, then the input menu in the corner",
+  "next_try": "Restart, try up to three times, then follow the reset message",
+  "sources": [
+   {
+    "title": "If you forgot your Mac login password",
+    "url": "https://support.apple.com/en-us/102633",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "You typed the Apple Account password",
+    "how_to_tell": "They are not always the same",
+    "what_to_do": "Use the password for logging in to this Mac"
+   },
+   {
+    "cause": "The account is locked after too many tries",
+    "how_to_tell": "It shows a time",
+    "what_to_do": "Wait it out, then restart"
+   }
+  ],
+  "see_rows": [
+   "nd-lt-pwwin"
+  ],
+  "more_to_try": [
+   "The reset can ask for your recovery key, or your Apple Account and a code sent to another device. Have your phone on you."
+  ],
+  "when_to_stop": [
+   "If it offers to erase the Mac, stop. Apple says that removes every account and all data."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102633"
+  ]
+ },
+ {
+  "id": "nd-lt-pwwin",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-pwwin",
+  "symptom": "Windows password is forgotten",
+  "likely_cause": "-",
+  "first_try": "Sign-in screen: I forgot my password. Or reset it from a browser on your phone",
+  "next_try": "A local account: the arrow, OK, Reset password, then your security questions",
+  "sources": [
+   {
+    "title": "Change or reset your password in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/change-or-reset-your-password-in-windows-8271d17c-9f9e-443f-835a-8318c8f68b9c",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "nd-lt-pw"
+  ],
+  "more_to_try": [
+   "Web sign-in under Sign-in options also leads to a reset."
+  ],
+  "when_to_stop": [
+   "Microsoft says its support cannot get a lost password back or go around one."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/change-or-reset-your-password-in-windows-8271d17c-9f9e-443f-835a-8318c8f68b9c"
+  ]
+ },
+ {
+  "id": "nd-lt-upwin",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-upwin",
+  "symptom": "Windows wants to restart for an update before the set",
+  "likely_cause": "It has to restart to finish",
+  "first_try": "Settings, Windows Update, Schedule the restart, after the gig",
+  "next_try": "Pause updates",
+  "sources": [
+   {
+    "title": "Windows Update FAQ",
+    "url": "https://support.microsoft.com/en-us/windows/windows-update-faq-8a903416-6f45-0718-f5c7-375e92dddeb2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Windows tries to restart when you are not using it. If it cannot, it asks you to pick a time."
+  ],
+  "see_rows": [
+   "sb-win-upd",
+   "nd-lt-upmac"
+  ],
+  "more_to_try": [
+   "Active hours keep automatic restarts out of the times you set."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/windows-update-faq-8a903416-6f45-0718-f5c7-375e92dddeb2"
+  ]
+ },
+ {
+  "id": "nd-lt-upmac",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-upmac",
+  "symptom": "Mac is updating at showtime",
+  "likely_cause": "It may restart and go blank several times",
+  "first_try": "Leave it on, lid open",
+  "next_try": "Play from a stick",
+  "sources": [
+   {
+    "title": "Update macOS on Mac",
+    "url": "https://support.apple.com/en-us/108382",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Apple says not to close the lid or let it sleep until it has finished."
+  ],
+  "see_rows": [
+   "sb-mac-upd"
+  ],
+  "more_to_try": [
+   "If you get the notice before a set, choose to install later."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/108382",
+   "https://support.apple.com/guide/mac-help/mchlpx1065/mac"
+  ]
+ },
+ {
+  "id": "nd-lt-beepmac",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-beepmac",
+  "symptom": "Mac alert sounds come out of the PA",
+  "likely_cause": "They follow the sound output",
+  "first_try": "System Settings, Sound, Play sound effects through, pick the laptop's speakers",
+  "next_try": "Turn off user interface sound effects and pull Alert volume down",
+  "sources": [
+   {
+    "title": "Change Sound settings on Mac",
+    "url": "https://support.apple.com/guide/mac-help/mchl9777ee30/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Alert volume is set separately and follows the Mac's own volume."
+  ],
+  "see_rows": [
+   "sb-mac-focus",
+   "nd-lt-beepwin"
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/mchl9777ee30/mac"
+  ]
+ },
+ {
+  "id": "nd-lt-beepwin",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-beepwin",
+  "symptom": "Windows notifications pop up in the set",
+  "likely_cause": "An app is allowed to send them",
+  "first_try": "Settings, System, Notifications, turn on Do not disturb",
+  "next_try": "Turn that app off in the same list",
+  "sources": [
+   {
+    "title": "Notifications and do not disturb in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/notifications-and-do-not-disturb-in-windows-feeca47f-0baf-5680-16f0-8801db1a8466",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "sb-win-dnd",
+   "sb-win-default"
+  ]
+ },
+ {
+  "id": "nd-lt-fullmac",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-fullmac",
+  "symptom": "Mac disk is full",
+  "likely_cause": "-",
+  "first_try": "Empty the Trash. Files in it still take up space",
+  "next_try": "Move big files to another drive. System Settings, General, Storage shows what is large",
+  "sources": [
+   {
+    "title": "Free up storage space on Mac",
+    "url": "https://support.apple.com/en-us/102624",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "cr-slow"
+  ],
+  "more_to_try": [
+   "Safe mode clears some system caches, which can free enough for one job.",
+   "Look in Downloads, old phone backups and apps you no longer use."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102624"
+  ]
+ },
+ {
+  "id": "nd-lt-fullwin",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-fullwin",
+  "symptom": "Windows laptop is out of disk space",
+  "likely_cause": "-",
+  "first_try": "Delete files you do not need, or move them to another drive",
+  "next_try": "Keep 10 to 15 per cent free",
+  "sources": [
+   {
+    "title": "Windows Update FAQ",
+    "url": "https://support.microsoft.com/en-us/windows/windows-update-faq-8a903416-6f45-0718-f5c7-375e92dddeb2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolving blue screen errors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Low space slows Windows and can stop its updates."
+  ],
+  "more_to_try": [
+   "File Explorer, This PC shows how much is left."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/free-up-drive-space-in-windows-85529ccb-c365-490d-b548-831022bc9b32"
+  ]
+ },
+ {
+  "id": "nd-lt-drvgone",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-drvgone",
+  "symptom": "External drive does not show up on the Mac",
+  "likely_cause": "The cable, the drive's power, or the drive itself",
+  "first_try": "Check its cable, its connections and its power",
+  "next_try": "Shut the Mac down, unplug everything you do not need, start it and look in Disk Utility. Still missing: the drive or the Mac may need service",
+  "sources": [
+   {
+    "title": "Apple: How to repair a Mac storage device with Disk Utility",
+    "url": "https://support.apple.com/en-us/102611",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-lt-drvro",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-drvro",
+  "symptom": "Mac reads the external drive and cannot save to it",
+  "likely_cause": "It is NTFS. A Mac may read that and not write it",
+  "first_try": "Keep playing from it. Reading works",
+  "next_try": "File, Get Info shows the format. Changing it erases the drive",
+  "sources": [
+   {
+    "title": "If your Mac can't save files to an external drive",
+    "url": "https://support.apple.com/en-us/101830",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The drive is full",
+    "how_to_tell": "The Mac says so",
+    "what_to_do": "Delete something from it"
+   },
+   {
+    "cause": "Permissions",
+    "how_to_tell": "The format is one a Mac can write",
+    "what_to_do": "Get Info, Sharing & Permissions, tick \"Ignore ownership on this volume\""
+   },
+   {
+    "cause": "Errors on the drive",
+    "how_to_tell": "None of that helps",
+    "what_to_do": "Run First Aid in Disk Utility"
+   }
+  ],
+  "see_rows": [
+   "nd-st-repair",
+   "us-ntfs"
+  ],
+  "when_to_stop": [
+   "Erasing and reformatting is the last step. Copy the music off first."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/101830",
+   "https://support.numark.com/en/support/solutions/articles/69000855099"
+  ]
+ },
+ {
+  "id": "nd-lt-drvtm",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-drvtm",
+  "symptom": "Mac cannot put music on a drive it backs up to",
+  "likely_cause": "A Time Machine drive takes backups only",
+  "first_try": "Use another drive",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "If your Mac can't save files to an external drive",
+    "url": "https://support.apple.com/en-us/101830",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-lt-usbbad",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-usbbad",
+  "symptom": "Windows says \"USB device not recognized\"",
+  "likely_cause": "The device or its driver has a problem",
+  "first_try": "Open Device Manager and find it. It has a yellow mark",
+  "next_try": "Right-click, Properties. The error code there says what to do",
+  "sources": [
+   {
+    "title": "Fix USB-C problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/fix-usb-c-problems-in-windows-f4e0e529-74f5-cdae-3194-43743f30eed2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-lt-drain",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-drain",
+  "symptom": "Battery goes down with the charger in. Mac",
+  "likely_cause": "It uses more than the charger gives",
+  "first_try": "Turn the screen brightness down and unplug what you can",
+  "next_try": "Use a stronger charger",
+  "sources": [
+   {
+    "title": "If your Mac battery won't charge",
+    "url": "https://support.apple.com/guide/mac-help/mh29198/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Apple says a Mac at a very high performance level can use more power than the source provides."
+  ],
+  "other_causes": [
+   {
+    "cause": "It stopped short of full",
+    "how_to_tell": "The battery menu says so",
+    "what_to_do": "That is normal. It protects the battery"
+   },
+   {
+    "cause": "The laptop is hot",
+    "how_to_tell": "Charging stops at 80 per cent",
+    "what_to_do": "Get air to it"
+   }
+  ],
+  "see_rows": [
+   "nd-lt-slowmac",
+   "nd-lt-hold",
+   "cr-hot"
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/mh29198/mac"
+  ]
+ },
+ {
+  "id": "nd-lt-slowmac",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-slowmac",
+  "symptom": "Mac says \"Slow Charger\"",
+  "likely_cause": "The charger gives too few watts for that model",
+  "first_try": "Use a bigger one with a cable to match",
+  "next_try": "A second charger in another port does not help",
+  "sources": [
+   {
+    "title": "Charge your Mac laptop computer",
+    "url": "https://support.apple.com/en-us/102397",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The message is in macOS Tahoe 26.4 and later."
+  ],
+  "see_rows": [
+   "nd-lt-drain"
+  ],
+  "more_to_try": [
+   "Apple menu, held with Option, System Information, Power shows the watts you are getting.",
+   "Apple lists 67, 70 or 96 W for a 14-inch MacBook Pro from 2021 on, and 140 W for the 16-inch."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102397",
+   "https://support.apple.com/en-us/109509"
+  ]
+ },
+ {
+  "id": "nd-lt-slowwin",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-slowwin",
+  "symptom": "Windows says \"Slow charger\" or \"PC isn't charging\"",
+  "likely_cause": "Wrong charger, cable or port, or it goes through a hub",
+  "first_try": "Use the charger that came with it, straight into the charging port",
+  "next_try": "Clean the port with compressed air",
+  "sources": [
+   {
+    "title": "Fix USB-C problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/fix-usb-c-problems-in-windows-f4e0e529-74f5-cdae-3194-43743f30eed2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The cable",
+    "how_to_tell": "The charger is right and it still says so",
+    "what_to_do": "Not every cable carries enough power"
+   }
+  ],
+  "see_rows": [
+   "nd-lt-surface"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/fix-usb-c-problems-in-windows-f4e0e529-74f5-cdae-3194-43743f30eed2"
+  ]
+ },
+ {
+  "id": "nd-lt-wiggle",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-wiggle",
+  "symptom": "Laptop charges only when you wiggle the cable. Mac",
+  "likely_cause": "A bad cable",
+  "first_try": "Stop using it. Try another USB-C cable that can charge",
+  "next_try": "Look for dirt in the port",
+  "sources": [
+   {
+    "title": "If your USB-C power adapter isn't charging your Mac laptop",
+    "url": "https://support.apple.com/en-us/102464",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The adapter shut itself off",
+    "how_to_tell": "It is hot, or it works after you unplug it for 30 seconds",
+    "what_to_do": "Give it air. If it was the wait that fixed it, Apple blames noise on that power circuit"
+   },
+   {
+    "cause": "The cable only carries data",
+    "how_to_tell": "It never charges anything",
+    "what_to_do": "Use one made for charging"
+   }
+  ],
+  "see_rows": [
+   "nd-lt-slowmac"
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102464"
+  ]
+ },
+ {
+  "id": "nd-lt-hold",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-hold",
+  "symptom": "Mac says \"Charging On Hold\"",
+  "likely_cause": "It is protecting the battery",
+  "first_try": "Battery menu, Charge to Full Now",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Charge your Mac laptop computer",
+    "url": "https://support.apple.com/en-us/102397",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-lt-surface",
+  "url": "https://patch.cold.fyi/crashed/#nd-lt-surface",
+  "symptom": "Empty Surface will not start on a small charger",
+  "likely_cause": "Under 60 W, it must reach 10 per cent first",
+  "first_try": "Wait, or use 60 W or more",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "USB-C and Fast Charging for Surface",
+    "url": "https://support.microsoft.com/surface/battery/usb-c-and-fast-charging-for-surface",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

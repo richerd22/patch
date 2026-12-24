@@ -20,6 +20,18 @@
 | hp-fx | DJUCED: echo or reverb is in the room but not in your headphones | DJUCED adds those effects after the fader. Cue is taken before it | Turn on the master cue and bring the cue/master knob toward master | Leave it. The effect is working | djuced-pfx |
 | hp-both-cues | Two tracks in the headphones at once | Cue is still on for the channel that is playing | Turn off the cue button on the channel that is out in the room | Turn the cue/master knob back toward cue | djma9-man |
 
+[[TABLE:nd-hp|Lead, adapter and socket]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| nd-hp-share | Two DJs, one mixer, and only one can hear | DJM-A9 and DJM-V10 have two headphone sections, A and B | One DJ in PHONES A, one in PHONES B | Each has its own cue buttons | djma9-man djmv10b |
+| nd-hp-both | Headphones got quieter when a second pair went in. XDJ-RX3, XDJ-AZ or OPUS-QUAD | The manual warns that using both sockets can cost level and quality | Use one socket at a time | - | xdjrx3 xdjaz opus2 |
+| nd-hp-size | No adapter for the big headphone socket | Small plug, big hole | Look for a 3.5 mm socket too. DJM-A9, DJM-V10, XDJ-RX3, XDJ-AZ and OPUS-QUAD have both sizes | - | djma9-man djmv10b xdjrx3 xdjaz opus2 |
+| nd-hp-x5 | Lead falls out of HDJ-X5 headphones | It is in but not locked | Push it in and turn it 45 degrees clockwise | - | nd-hdjx5 |
+| nd-hp-x10 | Lead comes loose from HDJ-X10 headphones | The plug is not all the way in | Line up the button and push it fully in | Press the button to take it out | nd-hdjx10 |
+| nd-hp-spare | Spare lead does not fit or lock. Pioneer DJ HDJ headphones | The models use different plugs | HDJ-X5: only leads from the X5 and X7. Not from the HDJ-1500, 700 or 500 | HDJ-X10: leads from the HDJ-2000 and 2000MK2 do not work | nd-hdjx5 nd-hdjx10 |
+| nd-hp-dirt | Headphones cut in and out | A dirty plug | Wipe it with a soft dry cloth | - | nd-hdjx5 |
+
 ### Four things, in order
 
 Cue button. Cue/master knob. Headphone level. Plug. Native Instruments and Hercules both list the cue button and the level too, in their own order, along with the output settings in the software.[^ni-hp][^djuced-hp]

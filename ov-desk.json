@@ -1,0 +1,515 @@
+[
+ {
+  "id": "ov-ma3-back",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-ma3-back",
+  "symptom": "grandMA3: show file lost, or it will not open",
+  "likely_cause": "A backup is made each time the show is saved. Look there",
+  "first_try": "Menu, Backup, Load. Tap Shows until it says Backup Shows",
+  "next_try": "Pick by the date and time in the name. That time is UTC, not local",
+  "sources": [
+   {
+    "title": "MA Lighting: grandMA3 backup of shows",
+    "url": "https://help.malighting.com/grandMA3/2.5/HTML/sfh_backup.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The desk keeps up to 10 backups of the same show."
+  ],
+  "see_rows": [
+   "ov-ma3-newer"
+  ],
+  "more_to_try": [
+   "No show file at all in the list: check the drive at the top right. Tap it to go between Internal and a USB stick.",
+   "The Load window has four boxes. DMX ports are in Output Stations, Art-Net and sACN in DMX Protocols. A box that is off keeps what the desk has now.",
+   "With every box off, the Load button is disabled."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.5/HTML/sfh_backup.html",
+   "https://help.malighting.com/grandMA3/2.5/HTML/show_file_management.html",
+   "https://help.malighting.com/grandMA3/2.3/HTML/sfh_load.html"
+  ]
+ },
+ {
+  "id": "ov-ma3-newer",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-ma3-newer",
+  "symptom": "grandMA3: show will not load on an older desk",
+  "likely_cause": "It was saved in newer software. Shows only move forward",
+  "first_try": "Load it on a desk with that version or a newer one",
+  "next_try": "Look for a copy saved before the update",
+  "sources": [
+   {
+    "title": "MA Lighting: grandMA3 show file handling",
+    "url": "https://help.malighting.com/grandMA3/2.5/HTML/show_file_management.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Once an old show is saved in new software, that file cannot go back."
+  ],
+  "more_to_try": [
+   "Before an update, save the show under a new name. The old one still opens on the old software."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.5/HTML/show_file_management.html"
+  ]
+ },
+ {
+  "id": "ov-ma3-full",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-ma3-full",
+  "symptom": "grandMA3: warning that the show was not saved, or only partly saved",
+  "likely_cause": "The drive is full",
+  "first_try": "Backup menu. Pick a USB stick at the top right and save there",
+  "next_try": "Free space shows in the same corner. Red means under 5 GB",
+  "sources": [
+   {
+    "title": "MA Lighting: grandMA3 save show",
+    "url": "https://help.malighting.com/grandMA3/2.4/HTML/sfh_save.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MA Lighting: grandMA3 show file handling",
+    "url": "https://help.malighting.com/grandMA3/2.5/HTML/show_file_management.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Orange text means under 15 GB free, red means under 5 GB."
+  ],
+  "other_causes": [
+   {
+    "cause": "The show file itself is huge",
+    "how_to_tell": "Look at its size in System Information",
+    "what_to_do": "Show files stop at 10 GB"
+   }
+  ],
+  "more_to_try": [
+   "The name can be 31 characters at most, with no slashes, colons or question marks."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.5/HTML/show_file_management.html",
+   "https://help.malighting.com/grandMA3/2.4/HTML/sfh_save.html"
+  ]
+ },
+ {
+  "id": "ov-ma3-oops",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-ma3-oops",
+  "symptom": "grandMA3: someone recorded over a look",
+  "likely_cause": "-",
+  "first_try": "Press Oops. It cancels the last action",
+  "next_try": "Too late for that: load a backup of the show",
+  "sources": [
+   {
+    "title": "MA Lighting: grandMA3 Oops keyword",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/keyword_oops.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MA Lighting: grandMA3 backup of shows",
+    "url": "https://help.malighting.com/grandMA3/2.5/HTML/sfh_backup.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Oops cancels the last action in the command line, the last selection, or the last action in the programmer."
+  ],
+  "more_to_try": [
+   "Undo is the same command.",
+   "Set an AutoSave Interval in the Backup menu, such as 15 minutes. Pressing Menu twice quickly also saves."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/keyword_oops.html",
+   "https://help.malighting.com/grandMA3/2.4/HTML/sfh_save.html"
+  ]
+ },
+ {
+  "id": "ov-mq-back",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-mq-back",
+  "symptom": "MagicQ: show is gone, or someone recorded over it",
+  "likely_cause": "The desk keeps a copy for each quarter hour and each day",
+  "first_try": "Setup Window, SHIFT and LOAD SHOW",
+  "next_try": "Pick by the time in the file name. backup0530.sbk is from just before 5:30 am",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ system management",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/system-management.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Quarter-hour copies are overwritten after 24 hours. The daily ones last seven days."
+  ],
+  "see_rows": [
+   "ov-mq-lock"
+  ],
+  "more_to_try": [
+   "The daily files have the day in the name. backupfri.sbk is from the start of Friday.",
+   "No copies at all: they are only made when auto save is on."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/system-management.html"
+  ]
+ },
+ {
+  "id": "ov-mq-boot",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-mq-boot",
+  "symptom": "MagicQ desk takes very long to start",
+  "likely_cause": "It lost power while running and is repairing its disk",
+  "first_try": "Let it finish",
+  "next_try": "Next time press QUIT in the Setup Window. It turns itself off when done",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ system management",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/system-management.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Pulling the power usually costs only a slow start. In some cases it damages the file system."
+  ],
+  "see_rows": [
+   "ds-cs-slow",
+   "ov-mq-back"
+  ],
+  "more_to_try": [
+   "It starts with the last file saved, either yours or its own backup."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/system-management.html"
+  ]
+ },
+ {
+  "id": "ov-mq-lock",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-mq-lock",
+  "symptom": "MagicQ: screen is locked",
+  "likely_cause": "Somebody locked it. The show keeps running underneath",
+  "first_try": "Pick the user and type the password",
+  "next_try": "Nobody knows the password: contact ChamSys support",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ system management",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/system-management.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock stops hands, not the output."
+  ],
+  "other_causes": [
+   {
+    "cause": "The show file has its own password",
+    "how_to_tell": "It asks when the show is loaded",
+    "what_to_do": "A wrong password means the show does not load"
+   },
+   {
+    "cause": "A show with a password will not open on an older desk",
+    "how_to_tell": "It was made in 1.9.2.2 or later, and the desk is older than 1.9.2.1",
+    "what_to_do": "Remove the passwords on the newer desk first"
+   }
+  ],
+  "see_rows": [
+   "ds-cs-frozen"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/system-management.html"
+  ]
+ },
+ {
+  "id": "ov-avo-crash",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-avo-crash",
+  "symptom": "Avolites Titan crashed and the show will not come back",
+  "likely_cause": "The latest file cannot be loaded",
+  "first_try": "Start it again and press Recover Show if it is offered",
+  "next_try": "Load Show, then filter the list for autosave files",
+  "sources": [
+   {
+    "title": "Avolites: Titan loading and saving shows",
+    "url": "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Recover Show loads from a temporary folder. It only shows when the latest file cannot be loaded."
+  ],
+  "see_rows": [
+   "ov-avo-old",
+   "ov-avo-dead"
+  ],
+  "more_to_try": [
+   "Pressing Disk twice makes a quick save."
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows"
+  ]
+ },
+ {
+  "id": "ov-avo-old",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-avo-old",
+  "symptom": "Titan: somebody saved over the show",
+  "likely_cause": "Each save makes a new version, so the old one is still there",
+  "first_try": "Disk, Load Show, then pick an earlier version on the right",
+  "next_try": "It also autosaves every 30 minutes unless that was changed",
+  "sources": [
+   {
+    "title": "Avolites: Titan loading and saving shows",
+    "url": "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The show came from a newer desk",
+    "how_to_tell": "It loads and does not work right",
+    "what_to_do": "Newer shows in older software are not supported"
+   }
+  ],
+  "more_to_try": [
+   "Versions can have a tag, typed when the show is saved. Look for it in the list."
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows"
+  ]
+ },
+ {
+  "id": "ov-avo-start",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-avo-start",
+  "symptom": "Titan starts with the wrong show, and today's work is gone",
+  "likely_cause": "Start Up Show is locked. With it on, unsaved changes are lost at shutdown",
+  "first_try": "Disk, Start Up Show, Unlock",
+  "next_try": "Disk, Load Show for your own",
+  "sources": [
+   {
+    "title": "Avolites: Titan loading and saving shows",
+    "url": "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is there for venues that want the same show every night, whatever the last operator loaded."
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows"
+  ]
+ },
+ {
+  "id": "ov-avo-dead",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-avo-dead",
+  "symptom": "Titan desk will not boot at all",
+  "likely_cause": "The software may need putting back",
+  "first_try": "Plan on an hour or more. It is no use in the middle of a show",
+  "next_try": "Recovery USB stick, Standard Recovery. That one keeps your shows",
+  "sources": [
+   {
+    "title": "Avolites: Titan recovering the console",
+    "url": "https://manual.avolites.com/docs/system-settings/recovering-reinstalling-the-console",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The desk is a PC inside. Its software can be put back from the stick that came with it."
+  ],
+  "more_to_try": [
+   "No stick: Avolites has a download that makes one.",
+   "After the restart it installs for about 30 minutes and reboots several times. Do not turn it off."
+  ],
+  "when_to_stop": [
+   "Factory Restore and Full Erase delete the shows on the desk."
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/system-settings/recovering-reinstalling-the-console"
+  ]
+ },
+ {
+  "id": "ov-eos-crash",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-eos-crash",
+  "symptom": "Eos crashes as soon as it starts",
+  "likely_cause": "It loads the last show each time, and that file may be damaged",
+  "first_try": "Check you have a copy of the show. Then in the Shell: Maintenance, Deep Clear",
+  "next_try": "Still crashing: call ETC",
+  "sources": [
+   {
+    "title": "ETC: Eos software crashes on start",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_software_crashes_immediately_after_or_while_starting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Deep Clear empties the show in memory. It does not delete files in the Show File Archive."
+  ],
+  "other_causes": [
+   {
+    "cause": "A startup macro calls a very big snapshot",
+    "how_to_tell": "ETC has seen this one too",
+    "what_to_do": "Deep Clear, then ETC support"
+   }
+  ],
+  "see_rows": [
+   "ov-eos-save"
+  ],
+  "when_to_stop": [
+   "Your screen layout goes back to the factory one."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_software_crashes_immediately_after_or_while_starting"
+  ]
+ },
+ {
+  "id": "ov-eos-save",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-eos-save",
+  "symptom": "Eos says \"unable to save to persistent storage\"",
+  "likely_cause": "Something in the show is missing, or the drive is failing",
+  "first_try": "Save to a USB stick before anything else",
+  "next_try": "USB fails too: call ETC. It may be the hardware",
+  "sources": [
+   {
+    "title": "ETC: Eos fails to save a show file",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Failure_to_Save_Show_File",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Pictures or icons in the show are missing",
+    "how_to_tell": "The warning comes back after that",
+    "what_to_do": "The cues are probably safe. Merge \"Resources and Media\" from an older copy"
+   }
+  ],
+  "more_to_try": [
+   "Saved to USB fine: exit to the Shell, Settings, Maintenance, Deep Clear. Load the show from the stick, then Save As to the archive.",
+   "A star next to the show name at the top means it is not saved."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Failure_to_Save_Show_File",
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/How_to_Save_an_Eos_Showfile_to_USB"
+  ]
+ },
+ {
+  "id": "ov-eos-undo",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-eos-undo",
+  "symptom": "Eos: someone recorded over a cue",
+  "likely_cause": "-",
+  "first_try": "Press Undo twice, then Enter. Press Enter again if it asks",
+  "next_try": "Only the user who did it can undo it. Each user has a separate history",
+  "sources": [
+   {
+    "title": "ETC: Eos undo and command history",
+    "url": "https://www.etcconnect.com/WebDocs/Controls/EosFamilyOnlineHelp/en/Content/08_Manual_Control/04_Advanced_Manual_Control/%5BUndo%5D.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It covers changes to the show and manual levels typed in Live. It does not cover playback or encoder moves."
+  ],
+  "more_to_try": [
+   "Went too far: Redo, then Enter.",
+   "A grayed-out command cannot be undone."
+  ],
+  "more_sources": [
+   "https://www.etcconnect.com/WebDocs/Controls/EosFamilyOnlineHelp/en/Content/08_Manual_Control/04_Advanced_Manual_Control/%5BUndo%5D.htm"
+  ]
+ },
+ {
+  "id": "ov-cso-undo",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-cso-undo",
+  "symptom": "ETC ColorSource: someone recorded over a playback",
+  "likely_cause": "-",
+  "first_try": "Undo. It puts the last recording back",
+  "next_try": "One step only. It does not bring back several things erased together",
+  "sources": [
+   {
+    "title": "ETC: ColorSource undo",
+    "url": "https://www.etcconnect.com/webdocs/controls/colorsource_onlinehelp/en/Content/ButtonUndo.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Press it again and it goes back the other way, so you can compare the two."
+  ],
+  "more_to_try": [
+   "Recorded several steps in one go: Undo takes back all of them."
+  ],
+  "more_sources": [
+   "https://www.etcconnect.com/webdocs/controls/colorsource_onlinehelp/en/Content/ButtonUndo.html"
+  ]
+ },
+ {
+  "id": "ov-st-hold",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-st-hold",
+  "symptom": "Lights stay on after the desk is turned off",
+  "likely_cause": "They hold the last look when the data stops",
+  "first_try": "Turn the desk on again. They follow it once data is back",
+  "next_try": "Look for DMX loss in the light's menu and set it to black out",
+  "sources": [
+   {
+    "title": "ETC: lights stuck on when the console is powered off",
+    "url": "https://support.etcconnect.com/ETC/FAQ/Lights_Stuck_on_When_Power_Off_Console",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Aputure: STORM 400x DMX settings",
+    "url": "https://help.aputure.com/en/storm-400x/dmx-settings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet Freedom H1 IP manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2026/04/Freedom_H1_IP_ILS_X4_and_ACY_UM_Rev2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many lights and racks have a setting for losing DMX."
+  ],
+  "other_causes": [
+   {
+    "cause": "ETC Source Four LED",
+    "how_to_tell": "DMX screen, red encoder",
+    "what_to_do": "HLL holds and is the default. HLL 2min holds for two minutes, then fades"
+   },
+   {
+    "cause": "Chauvet Freedom H1 IP",
+    "how_to_tell": "Menu, DMX Loss",
+    "what_to_do": "Hold, Black or Auto"
+   },
+   {
+    "cause": "Lights powered from an ETC Sensor3 rack",
+    "how_to_tell": "The rack is holding the look",
+    "what_to_do": "The venue's technician changes Data Loss Behavior in the rack's Setup"
+   },
+   {
+    "cause": "A light changes to its own look when the desk goes off",
+    "how_to_tell": "A preset is running behind the desk. ETC names its Selador Desire lights",
+    "what_to_do": "Turn that preset off at the light"
+   }
+  ],
+  "see_rows": [
+   "ov-up-lost",
+   "ln-auto"
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/FAQ/Lights_Stuck_on_When_Power_Off_Console",
+   "https://www.etcconnect.com/webdocs/Fixtures/SourceFourLED_Series3/Content/CommonSoftware/DMX_DMXLoss.htm",
+   "https://www.chauvetdj.com/wp-content/uploads/2026/04/Freedom_H1_IP_ILS_X4_and_ACY_UM_Rev2.pdf",
+   "https://support.etcconnect.com/ETC/Power_Controls/Sensor/Sensor3/Software/Setting_Data_Loss_Behavior_On_The_CEM3"
+  ]
+ }
+]

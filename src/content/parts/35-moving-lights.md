@@ -150,6 +150,25 @@ Anything overhead stays shut and stays up until the show is over. From the floor
 | mv-ballstop | Mirror ball stopped turning | It may be the motor. AVSL says its small one is not for users to open or repair | Leave it up and light it still | Hand the motor to a qualified repairer after the show | mv-mball3 |
 | mv-ballload | Bigger mirror ball going up | The motor has a weight limit | Read the limit on the motor. It includes chain and fixings on some | It also needs a separate safety attachment | mv-mball mv-mball2 |
 
+[[TABLE:ov-pixel|LED strip and pixel strip]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-px-color | LED strip shows the wrong color. Red comes out green | Strips are wired in different color orders | WLED: Config, LED Preferences, Hardware Setup. Change the color order | Try BRG first, then the others | ov-adacfg |
+| ov-px-none | LED strip does not light at all | The controller has the wrong pin, or is on the wrong end | Check the data wire goes to the end marked IN | Check the pin number in LED Preferences | ov-adacfg |
+| ov-px-half | Only half the LED strip lights | The controller has the wrong count | Fix the length in LED Preferences | - | ov-adacfg |
+| ov-px-after | LED strip works up to one point, then is dead or wrong | One pixel failed. Every one after it goes too | Swap that section for a spare | The rest of the strip is not damaged | ov-adabest |
+| ov-px-hot | LED strip controller gets hot or keeps restarting | Power and ground may be swapped | Unplug it right away | Check those two wires before it goes on again | ov-adacfg |
+| ov-px-flick | LED strip is unreliable on a long wire | The data signal is weak by the time it arrives | Put the controller within a meter or two of the first pixel | A 3.3 V controller needs a level shifter for a 5 V strip | ov-adabest |
+
+[[TABLE:ov-uplight|Uplighters running by themselves]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-up-music | Uplighter changes with the music and nobody asked it to | It is in sound mode | Menu on the light. Leave Snd and pick a fixed color or a DMX mode | - | ov-frpar |
+| ov-up-lost | Wireless uplighter starts a color show when the desk is off | DMX Loss is set to Auto | Menu, DMX Loss. Choose Hold or Black | - | ov-frh1 |
+| ov-up-remote | Uplighter ignores its little remote | Infrared is off, or something is in the way | Point it straight at the light | Chauvet Freedom Par: Menu to SET, then ON | ov-frpar |
+
 [[TABLE:mv-codes|Messages on the display]]
 
 | id | Maker and model | Message | What the maker says | What to do | Source |

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "ov-li-igkey",
+  "url": "https://patch.cold.fyi/stream/#ov-li-igkey",
+  "symptom": "Instagram stream key worked before and not today",
+  "likely_cause": "It is a new key each time",
+  "first_try": "Copy the new one from Live Producer",
+  "next_try": "Add it as Custom RTMP",
+  "sources": [
+   {
+    "title": "Instagram: Live Producer",
+    "url": "https://about.instagram.com/blog/tips-and-tricks/instagram-live-producer/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ov-li-fbkey",
+  "url": "https://patch.cold.fyi/stream/#ov-li-fbkey",
+  "symptom": "Facebook shows no picture from the encoder",
+  "likely_cause": "Wrong server address or key, or an old key",
+  "first_try": "Copy both again from the Facebook page",
+  "next_try": "A key that is not a persistent one lasts seven days",
+  "sources": [
+   {
+    "title": "Haivision: troubleshooting streaming to Facebook",
+    "url": "https://doc.haivision.com/KB/5.9.2/troubleshooting-streaming-to-facebook",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The picture is in Facebook's preview but not on the page",
+    "how_to_tell": "Nobody pressed Go Live",
+    "what_to_do": "Press it. You have five hours from the preview"
+   },
+   {
+    "cause": "Several Facebook live pages are open",
+    "how_to_tell": "It behaves oddly",
+    "what_to_do": "Close them all and open one"
+   },
+   {
+    "cause": "The venue's network blocks it",
+    "how_to_tell": "Works on another network",
+    "what_to_do": "It needs TCP port 1935"
+   }
+  ],
+  "more_sources": [
+   "https://doc.haivision.com/KB/5.9.2/troubleshooting-streaming-to-facebook"
+  ]
+ },
+ {
+  "id": "ov-li-fbend",
+  "url": "https://patch.cold.fyi/stream/#ov-li-fbend",
+  "symptom": "Facebook live stopped by itself",
+  "likely_cause": "Over 8 hours, or a setting was changed while live",
+  "first_try": "Start a new broadcast",
+  "next_try": "Leave the encoder settings alone once you are live",
+  "sources": [
+   {
+    "title": "Meta: Live Video API reference",
+    "url": "https://developers.facebook.com/documentation/live-video-api/reference",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Facebook asks for a keyframe every 2 seconds, never more than 4.",
+   "1080p at 30 frames wants 3,000 to 6,000 kbps. 720p at 30 wants 1,500 to 4,000."
+  ],
+  "more_sources": [
+   "https://developers.facebook.com/documentation/live-video-api/reference"
+  ]
+ },
+ {
+  "id": "ov-li-slow",
+  "url": "https://patch.cold.fyi/stream/#ov-li-slow",
+  "symptom": "Upload is too slow for the size you picked",
+  "likely_cause": "The bitrate is more than the connection carries",
+  "first_try": "Run a speed test, then pick a smaller size",
+  "next_try": "YouTube, H.264 at 30 frames: at least 5 Mbps for 1080p, 3 for 720p",
+  "sources": [
+   {
+    "title": "YouTube: encoder settings, bitrates and resolutions",
+    "url": "https://support.google.com/youtube/answer/2853702?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "YouTube recommends 14 Mbps for 1080p at 30 frames and 8 for 720p. The numbers in the row are its minimum."
+  ],
+  "see_rows": [
+   "st-drop"
+  ],
+  "more_to_try": [
+   "Test with sound and movement like the real show."
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/2853702?hl=en"
+  ]
+ },
+ {
+  "id": "ov-li-left",
+  "url": "https://patch.cold.fyi/stream/#ov-li-left",
+  "symptom": "Viewers hear only the left side",
+  "likely_cause": "One channel in a stereo source",
+  "first_try": "OBS: Advanced Audio, Downmix to Mono",
+  "next_try": "Check that both meters move",
+  "sources": [
+   {
+    "title": "OBS: audio mixer guide",
+    "url": "https://obsproject.com/kb/audio-mixer-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "OBS shows left first and right second. Viewers hear them the same way."
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/audio-mixer-guide"
+  ]
+ },
+ {
+  "id": "ov-li-loud",
+  "url": "https://patch.cold.fyi/stream/#ov-li-loud",
+  "symptom": "Stream sound is too low or distorts",
+  "likely_cause": "The level going into OBS",
+  "first_try": "Set it at the mixer first, then in OBS",
+  "next_try": "Speech belongs at the top of the yellow. Red is close to clipping",
+  "sources": [
+   {
+    "title": "OBS: audio mixer guide",
+    "url": "https://obsproject.com/kb/audio-mixer-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "st-quiet"
+  ],
+  "more_to_try": [
+   "The mixer has a gain for each source and a master. Set those before you touch OBS.",
+   "In Windows, set the recording level of the device to about 0 dB.",
+   "Record a bit first and listen back."
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/audio-mixer-guide"
+  ]
+ },
+ {
+  "id": "ov-li-sync",
+  "url": "https://patch.cold.fyi/stream/#ov-li-sync",
+  "symptom": "Sound comes before the picture on the stream",
+  "likely_cause": "The capture card's sound runs ahead of its video",
+  "first_try": "OBS: Edit, Advanced Audio Properties, Sync Offset. Adjust in small steps",
+  "next_try": "Plugable says about 470 ms for theirs",
+  "sources": [
+   {
+    "title": "Plugable: audio out of sync in OBS",
+    "url": "https://kb.plugable.com/video-capture/373567-when-i-am-setting-the-audio-input-capture-source-inside-of-obs-the-sound-is-not-synced-with-the-video-can-this-be-fixed",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It starts in time, then slides",
+    "how_to_tell": "Worse the longer it runs",
+    "what_to_do": "Set OBS and the computer both to 48 kHz"
+   }
+  ],
+  "more_to_try": [
+   "Record a clap on camera and play it back."
+  ],
+  "more_sources": [
+   "https://kb.plugable.com/video-capture/373567-when-i-am-setting-the-audio-input-capture-source-inside-of-obs-the-sound-is-not-synced-with-the-video-can-this-be-fixed"
+  ]
+ },
+ {
+  "id": "ov-li-backup",
+  "url": "https://patch.cold.fyi/stream/#ov-li-backup",
+  "symptom": "Second encoder as a backup for YouTube",
+  "likely_cause": "YouTube takes a main and a backup feed",
+  "first_try": "Send both at once. Same key, backup server address",
+  "next_try": "Both must have the same settings",
+  "sources": [
+   {
+    "title": "Upstream: YouTube backup ingest",
+    "url": "https://upstream.so/blog/youtube-backup-ingest/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "YouTube: live streaming error messages",
+    "url": "https://support.google.com/youtube/answer/3006768?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The guide used here reports about two minutes before YouTube switches over."
+  ],
+  "other_causes": [
+   {
+    "cause": "On Facebook",
+    "how_to_tell": "It has a backup feed too",
+    "what_to_do": "Turn it on before any video is sent. After a switch it stays on the backup"
+   }
+  ],
+  "more_to_try": [
+   "Stop the main encoder in rehearsal and time it."
+  ],
+  "more_sources": [
+   "https://upstream.so/blog/youtube-backup-ingest/",
+   "https://developers.facebook.com/docs/live-video-api/backup_stream"
+  ]
+ }
+]

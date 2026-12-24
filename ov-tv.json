@@ -1,0 +1,129 @@
+[
+ {
+  "id": "ov-tv-demo",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-tv-demo",
+  "symptom": "Samsung TV plays ads, or its settings keep resetting",
+  "likely_cause": "It is in store demo mode",
+  "first_try": "Settings, General & Privacy, System Manager, Usage Mode, Home Mode",
+  "next_try": "It may ask for a PIN. The default is 0000",
+  "sources": [
+   {
+    "title": "Samsung: TV stuck in store demo mode",
+    "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002346",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mode is meant for shops."
+  ],
+  "more_to_try": [
+   "Menus differ by model. Older ones are in the manual."
+  ],
+  "more_sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10002346"
+  ]
+ },
+ {
+  "id": "ov-tv-off",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-tv-off",
+  "symptom": "Samsung TV turns itself off",
+  "likely_cause": "Auto Power Off, after no signal or four hours without a button",
+  "first_try": "Press OK when the countdown shows",
+  "next_try": "Settings, General, Eco Solution, Auto Power Off",
+  "sources": [
+   {
+    "title": "Samsung: TV switches itself off",
+    "url": "https://www.samsung.com/uk/support/tv-audio-video/my-tv-switches-itself-off",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The standby light flashes when it goes off",
+    "how_to_tell": "Look at the light",
+    "what_to_do": "Samsung says the TV is faulty. Book a repair"
+   },
+   {
+    "cause": "It happened once only",
+    "how_to_tell": "A sleep timer",
+    "what_to_do": "Settings, General, System Manager, Time, Sleep Timer, Off"
+   },
+   {
+    "cause": "It goes on and off with the box plugged into it",
+    "how_to_tell": "Anynet+ is on",
+    "what_to_do": "Turn Anynet+ off in External Device Manager"
+   }
+  ],
+  "see_rows": [
+   "ov-tv-lg"
+  ],
+  "more_sources": [
+   "https://www.samsung.com/uk/support/tv-audio-video/my-tv-switches-itself-off"
+  ]
+ },
+ {
+  "id": "ov-tv-lg",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-tv-lg",
+  "symptom": "LG TV turns itself off",
+  "likely_cause": "Four hours without a button, or a sound bar telling it to",
+  "first_try": "Turn off \"Auto Power Off after 4 Hours\"",
+  "next_try": "Turn off the sound bar's own timer",
+  "sources": [
+   {
+    "title": "LG: TV turns off by itself",
+    "url": "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT20098005-20151022022922/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The case LG saw was a Bose sound bar. After 20 minutes with nothing to play it told the TV to go off too."
+  ],
+  "other_causes": [
+   {
+    "cause": "It turns off suddenly",
+    "how_to_tell": "The TV is hot inside",
+    "what_to_do": "Its protection may have shut it down"
+   },
+   {
+    "cause": "A timer was set",
+    "how_to_tell": "Look at Power Off Timer",
+    "what_to_do": "Turn it off"
+   }
+  ],
+  "more_sources": [
+   "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT20098005-20151022022922/"
+  ]
+ },
+ {
+  "id": "ov-tv-edge",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-tv-edge",
+  "symptom": "TV cuts off the edges of the picture",
+  "likely_cause": "Overscan. The TV enlarges the picture",
+  "first_try": "Set Aspect, Picture or Format to 1:1, Just Scan or Screen Fit",
+  "next_try": "Set the input's mode or label to PC",
+  "sources": [
+   {
+    "title": "NVIDIA: resizing your desktop to fit the screen",
+    "url": "https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-us/mergedProjects/nvdsp/Resizing_your_desktop_reference.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "TVs do this to hide rough edges in broadcast pictures."
+  ],
+  "see_rows": [
+   "pw-cut"
+  ],
+  "more_to_try": [
+   "You have it right when the whole taskbar is visible.",
+   "Still wrong: look for HD Size or Display Area in the picture menu."
+  ],
+  "more_sources": [
+   "https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-us/mergedProjects/nvdsp/Resizing_your_desktop_reference.htm"
+  ]
+ }
+]

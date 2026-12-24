@@ -1,0 +1,500 @@
+[
+ {
+  "id": "ms-nosub",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-nosub",
+  "symptom": "Tops play, no bass from the sub",
+  "likely_cause": "The sub has no power, no signal, or has muted itself",
+  "first_try": "Check its power, then push its input cable home",
+  "next_try": "Yamaha DXS: a PROTECTION light means it is muted. Let it cool",
+  "sources": [
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On Mackie and Yamaha DXS setups the sound goes to the sub first and then on to the tops. Tops that play mean the sound gets that far."
+  ],
+  "other_causes": [
+   {
+    "cause": "It got too hot",
+    "how_to_tell": "The sound stopped suddenly in the middle of the night",
+    "what_to_do": "Wait. If it does not come back by itself, switch it off and on once it is cool"
+   },
+   {
+    "cause": "It was only just switched on",
+    "how_to_tell": "Yamaha DXS mutes itself for a moment after power-up",
+    "what_to_do": "Wait"
+   },
+   {
+    "cause": "The driver is blown",
+    "how_to_tell": "It has power and signal and there is no low end",
+    "what_to_do": "Swap the box"
+   }
+  ],
+  "see_rows": [
+   "pa-signal-nosound",
+   "pa-thermal-mute"
+  ],
+  "more_sources": [
+   "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html",
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/"
+  ]
+ },
+ {
+  "id": "ms-notops",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-notops",
+  "symptom": "Sub plays, tops are silent",
+  "likely_cause": "The tops are fed from the sub's output",
+  "first_try": "Check the cable from the sub to the top",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mackie: How to set up your subwoofer",
+    "url": "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ms-linked",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-linked",
+  "symptom": "Turned the sub down and the tops went down too",
+  "likely_cause": "Yamaha DXS on HPF POST: its LEVEL also sets what it sends on",
+  "first_try": "Put LEVEL back and balance at the tops",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In HPF POST the outputs follow the LEVEL control. In THROUGH they carry the input untouched."
+  ],
+  "see_rows": [
+   "ms-hpf"
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf"
+  ]
+ },
+ {
+  "id": "ms-upside",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-upside",
+  "symptom": "Bass gets thinner when the subs come on, or when you push them",
+  "likely_cause": "Sub and tops are canceling each other",
+  "first_try": "Flip the sub's polarity switch and keep whichever has more bass",
+  "next_try": "Put the sub next to the top",
+  "sources": [
+   {
+    "title": "Mackie: How to set up your subwoofer",
+    "url": "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If two boxes push and pull at opposite moments, the bass you hear is what is left. Mackie says it can sound as if part of the music was sucked out, and more volume can make it worse."
+  ],
+  "other_causes": [
+   {
+    "cause": "The distance between sub and top does it",
+    "how_to_tell": "Polarity changes it but does not cure it",
+    "what_to_do": "Move them together, or use the sub's delay if it has one"
+   }
+  ],
+  "see_rows": [
+   "gl-phase"
+  ],
+  "more_to_try": [
+   "On a Yamaha DXS the INVRT light means polarity is flipped. Yamaha says normal is right most of the time."
+  ],
+  "more_sources": [
+   "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html",
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf"
+  ]
+ },
+ {
+  "id": "ms-differ",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-differ",
+  "symptom": "Two of the same sub do not sound the same",
+  "likely_cause": "Their switches are set differently",
+  "first_try": "Set level, crossover, polarity and mode the same on both",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ms-weaker",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-weaker",
+  "symptom": "Sub is weaker or dirtier than it was",
+  "likely_cause": "The driver may be failing",
+  "first_try": "Listen to it at a low level",
+  "next_try": "Rattle or distortion at a low level: take it out of use",
+  "sources": [
+   {
+    "title": "My New Microphone: Loudspeaker blow-out",
+    "url": "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A blown sub gives distorted low end or none. A loose wire can sound the same."
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody moved a control",
+    "how_to_tell": "The other sub is set differently",
+    "what_to_do": "Match them"
+   }
+  ],
+  "see_rows": [
+   "sw-low-rattle",
+   "ms-limit",
+   "ms-differ"
+  ],
+  "more_sources": [
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf"
+  ]
+ },
+ {
+  "id": "ms-limit",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-limit",
+  "symptom": "Yamaha DXS: LIMIT light is on a lot and there is no more bass",
+  "likely_cause": "The sub is holding itself down to protect the driver",
+  "first_try": "Turn its LEVEL or the mixer down",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The limiter turns the output down to save the speaker and amp. A flash on the loudest notes is fine."
+  ],
+  "see_rows": [
+   "pa-quiet-cap",
+   "sw-crush"
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf"
+  ]
+ },
+ {
+  "id": "ms-spot",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-spot",
+  "symptom": "Bass is huge in one spot and gone a few steps away",
+  "likely_cause": "Subs on both sides of the stage cancel everywhere except the center line",
+  "first_try": "Do not blame the sub. Walk the floor before you change anything",
+  "next_try": "Next time, all subs in one place",
+  "sources": [
+   {
+    "title": "ProSoundWeb: the power alley",
+    "url": "https://www.prosoundweb.com/the-power-alley-discussion-solutions-to-the-troubling-interaction-of-subwoofers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Off the center line, one side reaches you before the other. Bass waves are meters long, so the holes are big enough to walk through."
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk is in the middle",
+    "how_to_tell": "The mix is bass-heavy there and thin at the sides",
+    "what_to_do": "Mix knowing that the center has more bass than anywhere else"
+   }
+  ],
+  "more_to_try": [
+   "Delaying one side does not cure it. It moves the good spot.",
+   "Indoors the room smooths some of it and adds loud and quiet spots of its own."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/the-power-alley-discussion-solutions-to-the-troubling-interaction-of-subwoofers/"
+  ]
+ },
+ {
+  "id": "ms-corner",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-corner",
+  "symptom": "Bass is boomy with the sub in a corner",
+  "likely_cause": "Walls and corners throw bass back",
+  "first_try": "Move it out by a few feet",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mackie: How to set up your subwoofer",
+    "url": "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Mackie says to keep the sub fairly close to the tops, so they cover the same area."
+  ],
+  "more_sources": [
+   "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html"
+  ]
+ },
+ {
+  "id": "ms-where",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-where",
+  "symptom": "Nobody knows where the sub should go",
+  "likely_cause": "Walls and distance change the bass",
+  "first_try": "Put it on the dance floor, walk the room, and note where it sounds best",
+  "next_try": "That spot is where the sub goes",
+  "sources": [
+   {
+    "title": "Mackie: How to set up your subwoofer",
+    "url": "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ms-nextdoor",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-nextdoor",
+  "symptom": "Neighbors hear nothing but bass",
+  "likely_cause": "Low notes pass through walls and windows most easily",
+  "first_try": "Turn the bass down. Keep doors and windows shut",
+  "next_try": "Get speakers off shared walls and onto a rubber mat",
+  "sources": [
+   {
+    "title": "North Yorkshire Council: noise from pubs, clubs and licensed premises",
+    "url": "https://www.northyorks.gov.uk/environment-and-neighbourhoods/pollution/noise-pollution/noise-pollution-pubs-clubs-and-licensed-premises",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bath and North East Somerset Council: how to prevent noise nuisance",
+    "url": "https://www.bathnes.gov.uk/how-prevent-noise-nuisance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Low sound goes through windows and walls without being soaked up."
+  ],
+  "see_rows": [
+   "pa-quiet-cap",
+   "ms-cardio"
+  ],
+  "more_to_try": [
+   "Close doors, and use a lobby where one door shuts before the next opens. Fire exits must still open fast.",
+   "Several small speakers you can control one by one are better than one big one.",
+   "Cardioid subs send less bass out of the back."
+  ],
+  "when_to_stop": [
+   "If the venue has a noise limiter, leave it alone. It is there to hold the venue to its noise limit."
+  ],
+  "more_sources": [
+   "https://www.northyorks.gov.uk/environment-and-neighbourhoods/pollution/noise-pollution/noise-pollution-pubs-clubs-and-licensed-premises",
+   "https://www.basingstoke.gov.uk/content/pagepdf/noise-licensed-premises.pdf",
+   "https://blogs.qsc.com/live-sound/how-to-correctly-position-multiple-subwoofers-for-cardioid-deployment/"
+  ]
+ },
+ {
+  "id": "ms-xover",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-xover",
+  "symptom": "Sub and tops do not blend",
+  "likely_cause": "The crossover does not suit the pair",
+  "first_try": "QSC KS118: 80 Hz with K.2 and CP, 100 Hz with KW, KLA and older K",
+  "next_try": "No table for yours: change it and listen",
+  "sources": [
+   {
+    "title": "QSC KS118 FAQ",
+    "url": "https://in.qscaudio.com/resource-files/productresources/spk/ks/ks118/q_spk_ks_118_faq.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mackie: How to set up your subwoofer",
+    "url": "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The crossover is where the sub stops and the tops take over."
+  ],
+  "see_rows": [
+   "ms-hpf",
+   "ms-upside"
+  ],
+  "more_to_try": [
+   "The Yamaha DXS has 80, 100 and 120 Hz on a switch."
+  ],
+  "more_sources": [
+   "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html",
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf"
+  ]
+ },
+ {
+  "id": "ms-hpf",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-hpf",
+  "symptom": "Tops still get all the deep bass with a sub connected",
+  "likely_cause": "The sub passes the full signal through",
+  "first_try": "Yamaha DXS: input down, then set THROUGH/HPF POST to HPF POST",
+  "next_try": "Or use the high-pass filter in the top",
+  "sources": [
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HPF POST cuts the lows from the sound going on to the tops, at the crossover you picked."
+  ],
+  "other_causes": [
+   {
+    "cause": "There is a second sub on the output",
+    "how_to_tell": "It needs the lows",
+    "what_to_do": "Use THROUGH for that one"
+   }
+  ],
+  "see_rows": [
+   "ms-linked"
+  ],
+  "when_to_stop": [
+   "Turn the input down before you move the switch."
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf"
+  ]
+ },
+ {
+  "id": "ms-cardio",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-cardio",
+  "symptom": "Cardioid subs, and the bass is still loud on stage",
+  "likely_cause": "A sub is on the wrong preset or facing the wrong way",
+  "first_try": "At least one faces the stage, on the rear setting",
+  "next_try": "Same model, same input and settings on each. Off the walls",
+  "sources": [
+   {
+    "title": "QSC: positioning multiple subwoofers for cardioid deployment",
+    "url": "https://blogs.qsc.com/live-sound/how-to-correctly-position-multiple-subwoofers-for-cardioid-deployment/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One sub faces the stage with its sound delayed and flipped. Behind the pair it cancels, in front it adds."
+  ],
+  "other_causes": [
+   {
+    "cause": "Three subs, two of them facing the crowd",
+    "how_to_tell": "Yamaha has a different level for the odd one",
+    "what_to_do": "About 6 dB more on the one facing the stage"
+   }
+  ],
+  "more_to_try": [
+   "QSC KS118: the front preset on subs facing the crowd, the rear preset on the one facing the stage.",
+   "Yamaha DXS: CARDIOID on only for the sub that faces the stage, and more than 1.2 m from any wall.",
+   "QSC rates back to back as the best of its layouts, with 15 dB less behind."
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+   "https://in.qscaudio.com/resource-files/productresources/spk/ks/ks118/q_spk_ks_118_faq.pdf",
+   "https://blogs.qsc.com/live-sound/how-to-correctly-position-multiple-subwoofers-for-cardioid-deployment/"
+  ]
+ },
+ {
+  "id": "ms-cardlock",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-cardlock",
+  "symptom": "QSC KS118 menu says locked",
+  "likely_cause": "A cardioid rear mode is on",
+  "first_try": "Leave it if the subs are set up as cardioid",
+  "next_try": "Setting cardioid to OFF frees the menu",
+  "sources": [
+   {
+    "title": "QSC KS118 FAQ",
+    "url": "https://in.qscaudio.com/resource-files/productresources/spk/ks/ks118/q_spk_ks_118_faq.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ms-cardio"
+  ],
+  "more_to_try": [
+   "Choosing front or rear also puts the delay back to zero. If you add delay after that, give every sub in the group the same."
+  ],
+  "more_sources": [
+   "https://in.qscaudio.com/resource-files/productresources/spk/ks/ks118/q_spk_ks_118_faq.pdf"
+  ]
+ },
+ {
+  "id": "ms-tthowl",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-tthowl",
+  "symptom": "Low howl builds up when a record is on",
+  "likely_cause": "The tonearm picks up the speakers",
+  "first_try": "Turn the booth monitor down",
+  "next_try": "Move the speaker away. A heavy base with shock mounts helps",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ProSoundWeb: advice for DJs",
+    "url": "https://www.prosoundweb.com/?p=37923",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The cartridge works like a small microphone. It hears the bass, the bass goes back out of the speakers, and it grows."
+  ],
+  "see_rows": [
+   "on-table",
+   "mi-monitor"
+  ],
+  "more_to_try": [
+   "Start the booth monitor low and bring it up only as far as you need."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/?p=37923",
+   "https://jblpro.com/en/site_elements/eon700-series-user-guide"
+  ]
+ }
+]

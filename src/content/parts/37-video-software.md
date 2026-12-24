@@ -26,6 +26,18 @@ What goes wrong inside the app, the slideshow, the switcher and the LED processo
 
 A watermark is a license message. It is not a fault in the cable, the screen or the clip.
 
+[[TABLE:ov-show|Windows, slides, countdowns and karaoke words]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-sh-saver | Windows screen saver or lock screen comes up on the wall | Nobody touched the laptop for the time that was set | Move the mouse | Settings, Personalization, Lock screen, Screen saver. Raise the Wait minutes | ov-mssaver |
+| ov-sh-mouse | Mouse pointer shows on top of a PowerPoint | - | Press Ctrl and H. On a Mac, Command and I | - | ov-ppkeys |
+| ov-sh-loop | Sponsor logos or slides stop at the end | The slide show is not set to loop | Slide Show, Set Up Slide Show, Browsed at a kiosk | It runs until Esc. Use Rehearse Timings so the slides move by themselves | ov-ppself |
+| ov-sh-count | vMix countdown runs the wrong way or stops at the wrong time | Countdown settings | Open the title's Countdown Settings. Check Duration, Stop Time and Reverse | 15 minutes is written 00:15:00 | ov-vmtitle |
+| ov-sh-pro | ProPresenter countdown runs but the crowd cannot see it | It needs a Timer, a Theme and a Message | Show the Message. That puts it on the audience screen | Check the Theme's text box is linked to that Timer | ov-ppcount |
+| ov-sh-words | Karaoke words are only on the laptop | The words window has not been moved over | KaraFun: extend the display, click Dual screen, drag the words across | Double-click it for full screen | ov-kfwin |
+| ov-sh-sound | Video plays on the wall but there is no sound from the laptop | The laptop is sending sound to a different output | Windows: speaker icon, arrow, pick the output. Mac: System Settings, Sound, Output | Some screens have no speakers. Do not leave one of those picked | ov-winsnd ov-applesnd |
+
 [[TABLE:vs-licence|Logo, lines or watermark over the picture]]
 
 | id | Symptom | Likely cause | First try | Next try | Source |

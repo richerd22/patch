@@ -69,6 +69,18 @@ This chapter tells you what happened and who fixes it. It does not tell you how 
 | gf-eco-stays | EcoFlow DELTA Pro alarm is still there after a restart | A fault inside | Stop using it. Do not charge it or run anything from it | EcoFlow | gf-ecodp |
 | gf-eco-rain | EcoFlow DELTA 2 Max at an outdoor party and it starts to rain | It is not for use in the rain | Stop using it and get it somewhere dry | If there is water inside, do not use it or turn it on again. Call EcoFlow | gf-ecod2 |
 
+[[TABLE:pp-power|Smoke, hot plugs, water and a dark building]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| pp-smoke | Smoke or a burning smell from a box or a plug | Something electrical is overheating | Only if it is safe, pull the plug or have the power switched off at the panel | Never water. If there is fire, get out, stay out and call your local emergency number | pp-sfrs pp-bucks |
+| pp-hotplug | Plug or socket is hot, buzzing or has burn marks | Overload, loose wiring or a fault | Stop using it. Unplug it if that is safe | An electrician looks at it before anyone uses it again | pp-esf-ext pp-sfrs |
+| pp-daisy | Extension lead plugged into an extension lead | Not enough sockets | Take the second one out. One lead to one wall socket | Read the rating on the lead. Add up what is on it | pp-esf-ext pp-bucks |
+| pp-reel | Cable reel gets warm | It is still wound up, so the heat stays in | Unwind it all the way | Wound, it may carry only 3 or 4 A. The rating is on the front | pp-esf-ext pp-sfrs |
+| pp-dim | Lights dim or flicker when the bass hits | Too much on one circuit, or loose wiring | Find out if the lights and the amps share a circuit | It keeps flickering: a qualified electrician checks it without delay | pp-mrapp pp-sfrs |
+| pp-out | Whole building or street lost power | - | Amps off, master down. Switch off most of the rest too | Leave one light on, so you see when it is back | pp-dwf-pc fs-sentry |
+| pp-leak | Water is dripping near the gear or the sockets | A leak. Power can travel through water and wet floors | Keep everyone off the wet floor | Whoever runs the building has the supply switched off if that is safe. Nothing wet or damp goes back on | pp-esa pp-cald pp-qld |
+
 ### Who does what
 
 You can push in a plug, turn off a strip and unplug your own box. A tripped breaker belongs to the person the venue names. In US workplaces it may not be reset until someone has found out it is safe, and resetting it over and over is banned.[^lii-1910334] Repairs are for someone competent.[^hse-inde] The IET says the people working on temporary supplies must be competent, and that somebody should be put in charge of the whole installation.[^iet-temp]

@@ -107,3 +107,50 @@ A locked box in the rack with a security cover is a different thing. It is there
 | pl-sentry-over | Formula Sound Sentry noise limiter | OVER LIMIT | Third red section lit | Over. A timer is running, 20 seconds from the factory | fs-sentry |
 | pl-sentry-reset | Formula Sound Sentry noise limiter | RESET | On | It has tripped, or it has just been powered up | fs-sentry |
 | pl-dateq | Dateq SPL-D3 display | Level | Green, orange, red | Under, near, over the set level | dateq-d3 |
+
+## Subs and bass
+
+[[TABLE:ms-subs|No bass, wrong bass, bass in the wrong place]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ms-nosub | Tops play, no bass from the sub | The sub has no power, no signal, or has muted itself | Check its power, then push its input cable home | Yamaha DXS: a PROTECTION light means it is muted. Let it cool | ms-dxs15 |
+| ms-notops | Sub plays, tops are silent | The tops are fed from the sub's output | Check the cable from the sub to the top | - | ms-mk-sub ms-dxs15 |
+| ms-linked | Turned the sub down and the tops went down too | Yamaha DXS on HPF POST: its LEVEL also sets what it sends on | Put LEVEL back and balance at the tops | - | ms-dxs15 |
+| ms-upside | Bass gets thinner when the subs come on, or when you push them | Sub and tops are canceling each other | Flip the sub's polarity switch and keep whichever has more bass | Put the sub next to the top | ms-mk-sub ms-dxs15 |
+| ms-differ | Two of the same sub do not sound the same | Their switches are set differently | Set level, crossover, polarity and mode the same on both | - | ms-dxs15 |
+| ms-weaker | Sub is weaker or dirtier than it was | The driver may be failing | Listen to it at a low level | Rattle or distortion at a low level: take it out of use | mnm-blow |
+| ms-limit | Yamaha DXS: LIMIT light is on a lot and there is no more bass | The sub is holding itself down to protect the driver | Turn its LEVEL or the mixer down | - | ms-dxs15 |
+| ms-spot | Bass is huge in one spot and gone a few steps away | Subs on both sides of the stage cancel everywhere except the center line | Do not blame the sub. Walk the floor before you change anything | Next time, all subs in one place | ms-psw-alley |
+| ms-corner | Bass is boomy with the sub in a corner | Walls and corners throw bass back | Move it out by a few feet | - | ms-mk-sub |
+| ms-where | Nobody knows where the sub should go | Walls and distance change the bass | Put it on the dance floor, walk the room, and note where it sounds best | That spot is where the sub goes | ms-mk-sub |
+| ms-nextdoor | Neighbors hear nothing but bass | Low notes pass through walls and windows most easily | Turn the bass down. Keep doors and windows shut | Get speakers off shared walls and onto a rubber mat | ms-n-york ms-n-bath |
+| ms-xover | Sub and tops do not blend | The crossover does not suit the pair | QSC KS118: 80 Hz with K.2 and CP, 100 Hz with KW, KLA and older K | No table for yours: change it and listen | ms-ks118 ms-mk-sub |
+| ms-hpf | Tops still get all the deep bass with a sub connected | The sub passes the full signal through | Yamaha DXS: input down, then set THROUGH/HPF POST to HPF POST | Or use the high-pass filter in the top | ms-dxs15 |
+| ms-cardio | Cardioid subs, and the bass is still loud on stage | A sub is on the wrong preset or facing the wrong way | At least one faces the stage, on the rear setting | Same model, same input and settings on each. Off the walls | ms-qsc-card ms-dxs15 |
+| ms-cardlock | QSC KS118 menu says locked | A cardioid rear mode is on | Leave it if the subs are set up as cardioid | Setting cardioid to OFF frees the menu | ms-ks118 |
+| ms-tthowl | Low howl builds up when a record is on | The tonearm picks up the speakers | Turn the booth monitor down | Move the speaker away. A heavy base with shock mounts helps | jbl-eon ms-psw-dj |
+
+### One box, and the bang
+
+[[TABLE:ms-box|One speaker crackles, and thumps at switch-on]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ms-crackle | One speaker crackles or pops | Loose wire, damaged driver, or a bad signal going in | Swap the left and right feeds | Crackle stays with the box: check its wiring, then stop using it | mnm-blow ms-ww |
+| ms-nomids | One speaker has highs and no body | The woofer may be blown | Compare it with the other side at a low level | Swap the feeds. If it stays with the box, it needs service | mnm-blow ms-ww |
+| ms-thump | Bang in the speakers when something is switched on or off | A mixer or processor thumps while the amps are on | Amps and powered speakers on last, off first | Wait a moment after the amps go off before the rest | ms-psw-seq |
+| ms-miclevel | Mixer into a powered speaker distorts right away | The speaker's input is set to mic | Turn down, then set it to line | - | ms-yam-tr2 |
+
+### Echo and delay speakers
+
+[[TABLE:ms-delay|Echo between front and rear speakers]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ms-dl-echo | Echo at the back, near the second pair of speakers | Their sound arrives before the sound from the stage | Delay the output that feeds them | Set it by the distance between the two pairs | ms-qsc-delay ms-qsc-delay2 |
+| ms-dl-sum | How much delay for the rear speakers | It depends on distance | About 29 ms per 10 m, or 89 ms per 100 ft | QSC K.2 and KS take the distance in meters or feet | ms-qsc-delay2 ms-psw-delay |
+| ms-dl-ear | No way to measure the distance to the rear speakers | The delay can be set by ear | Play a click. Stand by the rear speaker and add delay until two clicks become one | Then stand in front of it and check again | ms-psw-delay |
+| ms-dl-early | Music seems to come from the rear speakers, not the stage | Their delay is a little short | Add a few milliseconds | - | ms-psw-delay |
+| ms-dl-front | People nearer the stage hear the rear speakers | They are too loud and wrap round the back | Turn them down until you hardly notice them | - | ms-psw-delay |
+| ms-dl-cold | Outdoor delay was right at soundcheck and is off at night | Sound is slower in cold air | Set it again | 344 m/s at 20 C, 334 m/s at 5 C | ms-qsc-delay2 |

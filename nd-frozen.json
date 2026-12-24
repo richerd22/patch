@@ -1,0 +1,297 @@
+[
+ {
+  "id": "nd-fr-aio",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-aio",
+  "symptom": "XDJ-RX3, XDJ-AZ or OPUS-QUAD is frozen",
+  "likely_cause": "The makers name no single cause. A restart may bring it back",
+  "first_try": "Eject the stick if the unit lets you, then turn it off and on",
+  "next_try": "Unplug what is connected and try again. Then service",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The three manuals say the unit may work again after you turn it off and on."
+  ],
+  "see_rows": [
+   "dk-weird",
+   "nd-fr-off"
+  ],
+  "more_to_try": [
+   "The XDJ-AZ and OPUS-QUAD manuals say that turning off with a stick connected can damage the stick's library."
+  ],
+  "when_to_stop": [
+   "If it happens again, use something else tonight. The manuals send you to an authorized service company or your dealer."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-fr-off",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-off",
+  "symptom": "All-in-one went dark while nobody used it",
+  "likely_cause": "It turns itself off to save power",
+  "first_try": "XDJ-RX3: press MASTER REC (WAKE UP). XDJ-AZ: QUANTIZE. OPUS-QUAD: QUANTIZE on deck 1/3",
+  "next_try": "Turn it off in the settings. See the table",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It takes 20 minutes on the XDJ-RX3 and XDJ-AZ and four hours on the OPUS-QUAD."
+  ],
+  "see_rows": [
+   "nd-rs-rx3",
+   "nd-rs-az",
+   "nd-rs-opus"
+  ],
+  "more_to_try": [
+   "It only happens with no sound coming in and no stick or computer connected. Leave a stick in."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-fr-sc6",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-sc6",
+  "symptom": "SC6000, SC6000M or SC5000 is frozen",
+  "likely_cause": "-",
+  "first_try": "Hold its power button for 10 seconds. That resets it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "nd-rs-sc6",
+   "nd-fr-sclost"
+  ],
+  "more_to_try": [
+   "The manual lists the 10 second reset for the SC6000, SC6000M and SC5000."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "nd-fr-sclost",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-sclost",
+  "symptom": "SC6000 lost power and dropped its drives",
+  "likely_cause": "A protection circuit ejects them to save your data",
+  "first_try": "Put the power back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The SC5000 has the same circuit."
+  ],
+  "see_rows": [
+   "us-engine-eject"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "nd-fr-lead",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-lead",
+  "symptom": "Power lead will not come out of an SC6000",
+  "likely_cause": "It locks",
+  "first_try": "Push the yellow tab down and pull",
+  "next_try": "A standard IEC lead works too",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-fr-upwait",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-upwait",
+  "symptom": "Denon DJ player sits on \"Updating...\"",
+  "likely_cause": "It is working. It restarts by itself",
+  "first_try": "Do not power it off",
+  "next_try": "When it is back, turn it off and on once more",
+  "sources": [
+   {
+    "title": "Denon DJ: how to update Engine DJ OS",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000797882",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ct2-fwstuck",
+   "nd-fr-upno"
+  ],
+  "more_to_try": [
+   "Unplug lighting boxes, an LC6000 and anything else before an update.",
+   "If a stick holds an update file, the player uses that one instead of the computer. Take it out first."
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000797882"
+  ]
+ },
+ {
+  "id": "nd-fr-upno",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-upno",
+  "symptom": "Engine OS player finds no update over Wi-Fi",
+  "likely_cause": "Updating over the network needs version 1.6.0 or later",
+  "first_try": "Check it is on the network",
+  "next_try": "Use the update file on a FAT32 or exFAT stick, or the installer on a computer",
+  "sources": [
+   {
+    "title": "Denon DJ: how to update Engine DJ OS",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000797882",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The file ends in .img and goes loose on the stick, not in a folder. Then Control Panel, About/Update, Update Firmware, Reboot."
+  ],
+  "see_rows": [
+   "nd-fr-upwait",
+   "nd-fr-wpa3"
+  ],
+  "more_to_try": [
+   "The installer on a computer needs the player started in update mode. On an SC5000 or SC6000, hold MEDIA EJECT, SOURCE and LAYER while turning it on.",
+   "On a PRIME 2, PRIME 4 or PRIME 4+, hold SHIFT and EJECT on the right deck.",
+   "On a PRIME GO or GO+, hold both LOAD buttons."
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000797882"
+  ]
+ },
+ {
+  "id": "nd-fr-cdjfw",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-cdjfw",
+  "symptom": "CDJ-3000 does not see the update file on the stick",
+  "likely_cause": "The stick, or where the file is",
+  "first_try": "FAT32, and the file loose on the stick, not in a folder",
+  "next_try": "Try another stick. Some play music fine and fail at this",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: update CDJ-3000 firmware",
+    "url": "https://www.digitaldjtips.com/how-to-update-the-firmware-on-pioneer-dj-cdj-3000-media-players/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This is from Digital DJ Tips, not the maker."
+  ],
+  "see_rows": [
+   "nd-st-fw330"
+  ],
+  "more_to_try": [
+   "They say to hold IN/CUE and the RELOOP button two to its right while turning it on, then wait for \"insert USB\" before you put the stick in.",
+   "The version number is at the top right of the Utility screen."
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/how-to-update-the-firmware-on-pioneer-dj-cdj-3000-media-players/"
+  ]
+ },
+ {
+  "id": "nd-fr-x18",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-x18",
+  "symptom": "SC6000 or SC5000 player numbers went wrong after an update",
+  "likely_cause": "The X1800 or X1850 mixer still has old firmware",
+  "first_try": "Set Player # by hand in Settings, Device",
+  "next_try": "Update the mixer too",
+  "sources": [
+   {
+    "title": "SC6000, SC5000 and X1800 after an update",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000793760",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-fr-wpa3",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-fr-wpa3",
+  "symptom": "Engine OS player will not join the Wi-Fi",
+  "likely_cause": "The network uses WPA3. These players do not support it",
+  "first_try": "Join a WPA2 network",
+  "next_try": "Play from a stick. The router's owner can change the setting later",
+  "sources": [
+   {
+    "title": "Engine OS: Wi-Fi fails with a WPA3 router",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000828119",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The router runs WPA2 and WPA3 together",
+    "how_to_tell": "It sometimes works",
+    "what_to_do": "The router's PMF setting must be \"optional\""
+   }
+  ],
+  "see_rows": [
+   "nd-sm-amengine"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000828119"
+  ]
+ }
+]

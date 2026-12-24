@@ -1,0 +1,212 @@
+[
+ {
+  "id": "ov-sh-saver",
+  "url": "https://patch.cold.fyi/video-software/#ov-sh-saver",
+  "symptom": "Windows screen saver or lock screen comes up on the wall",
+  "likely_cause": "Nobody touched the laptop for the time that was set",
+  "first_try": "Move the mouse",
+  "next_try": "Settings, Personalization, Lock screen, Screen saver. Raise the Wait minutes",
+  "sources": [
+   {
+    "title": "Microsoft: screen saver settings",
+    "url": "https://support.microsoft.com/windows/change-your-screen-saver-settings-a9dc2a0c-dc8e-9161-d270-aaccc252082a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The password after it is a separate box called \"On resume, display logon screen\"."
+  ],
+  "other_causes": [
+   {
+    "cause": "The screen turns off or the laptop sleeps",
+    "how_to_tell": "No screen saver first",
+    "what_to_do": "Settings, System, Power & battery. Lengthen the screen and sleep times"
+   }
+  ],
+  "see_rows": [
+   "vs-saver",
+   "vs-lock"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/windows/change-your-screen-saver-settings-a9dc2a0c-dc8e-9161-d270-aaccc252082a",
+   "https://support.microsoft.com/en-ca/help/4027067/windows-10-how-to-adjust-power-and-sleep-settings"
+  ]
+ },
+ {
+  "id": "ov-sh-mouse",
+  "url": "https://patch.cold.fyi/video-software/#ov-sh-mouse",
+  "symptom": "Mouse pointer shows on top of a PowerPoint",
+  "likely_cause": "-",
+  "first_try": "Press Ctrl and H. On a Mac, Command and I",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: slide show keyboard shortcuts",
+    "url": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "vs-cursor"
+  ],
+  "more_to_try": [
+   "On a Mac, Control and H hides it when the mouse moves.",
+   "B makes the screen black, and B again brings the slide back."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0"
+  ]
+ },
+ {
+  "id": "ov-sh-loop",
+  "url": "https://patch.cold.fyi/video-software/#ov-sh-loop",
+  "symptom": "Sponsor logos or slides stop at the end",
+  "likely_cause": "The slide show is not set to loop",
+  "first_try": "Slide Show, Set Up Slide Show, Browsed at a kiosk",
+  "next_try": "It runs until Esc. Use Rehearse Timings so the slides move by themselves",
+  "sources": [
+   {
+    "title": "Microsoft: create a self-running presentation",
+    "url": "https://support.microsoft.com/en-us/powerpoint/training/create-a-self-running-presentation",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Kiosk mode turns on \"Loop continuously until 'Esc'\" for you."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/powerpoint/training/create-a-self-running-presentation"
+  ]
+ },
+ {
+  "id": "ov-sh-count",
+  "url": "https://patch.cold.fyi/video-software/#ov-sh-count",
+  "symptom": "vMix countdown runs the wrong way or stops at the wrong time",
+  "likely_cause": "Countdown settings",
+  "first_try": "Open the title's Countdown Settings. Check Duration, Stop Time and Reverse",
+  "next_try": "15 minutes is written 00:15:00",
+  "sources": [
+   {
+    "title": "vMix: titles and countdown",
+    "url": "https://www.vmix.com/help25/Title.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A 15 minute countdown with a Stop Time of 5 minutes runs from 20 to 5."
+  ],
+  "more_to_try": [
+   "Set to mm:ss, the hours are added to the minutes, so two hours shows as 120."
+  ],
+  "more_sources": [
+   "https://www.vmix.com/help25/Title.html"
+  ]
+ },
+ {
+  "id": "ov-sh-pro",
+  "url": "https://patch.cold.fyi/video-software/#ov-sh-pro",
+  "symptom": "ProPresenter countdown runs but the crowd cannot see it",
+  "likely_cause": "It needs a Timer, a Theme and a Message",
+  "first_try": "Show the Message. That puts it on the audience screen",
+  "next_try": "Check the Theme's text box is linked to that Timer",
+  "sources": [
+   {
+    "title": "Renewed Vision: ProPresenter timers",
+    "url": "https://support.renewedvision.com/hc/en-us/articles/360050782494",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It has to hit zero at an exact time",
+    "how_to_tell": "Midnight, or doors",
+    "what_to_do": "Use Countdown to Time, not the plain timer"
+   }
+  ],
+  "more_to_try": [
+   "Five minutes is typed 5:00. It fills in the zeros."
+  ],
+  "more_sources": [
+   "https://support.renewedvision.com/hc/en-us/articles/360050782494"
+  ]
+ },
+ {
+  "id": "ov-sh-words",
+  "url": "https://patch.cold.fyi/video-software/#ov-sh-words",
+  "symptom": "Karaoke words are only on the laptop",
+  "likely_cause": "The words window has not been moved over",
+  "first_try": "KaraFun: extend the display, click Dual screen, drag the words across",
+  "next_try": "Double-click it for full screen",
+  "sources": [
+   {
+    "title": "KaraFun: dual screen on Windows",
+    "url": "https://www.karafun.com/help/windows_405.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Words lag on the TV",
+    "how_to_tell": "The link is wireless",
+    "what_to_do": "Use an HDMI cable"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-sound"
+  ],
+  "more_to_try": [
+   "The HDMI cable usually carries the sound too. For a mixer, use the laptop's sound output instead."
+  ],
+  "more_sources": [
+   "https://www.karafun.com/help/windows_405.html",
+   "https://www.karafun.com/en-nz/help/display_150.html"
+  ]
+ },
+ {
+  "id": "ov-sh-sound",
+  "url": "https://patch.cold.fyi/video-software/#ov-sh-sound",
+  "symptom": "Video plays on the wall but there is no sound from the laptop",
+  "likely_cause": "The laptop is sending sound to a different output",
+  "first_try": "Windows: speaker icon, arrow, pick the output. Mac: System Settings, Sound, Output",
+  "next_try": "Some screens have no speakers. Do not leave one of those picked",
+  "sources": [
+   {
+    "title": "Microsoft: fix sound problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: change the sound output settings on Mac",
+    "url": "https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "You want the sound out of the screen",
+    "how_to_tell": "Its name is not picked in Sound",
+    "what_to_do": "Pick the HDMI device under Output"
+   },
+   {
+    "cause": "The output you want is not in the list",
+    "how_to_tell": "Windows only",
+    "what_to_do": "More sound settings, Playback, Properties. Check it was not disabled"
+   }
+  ],
+  "see_rows": [
+   "vi-sound"
+  ],
+  "more_sources": [
+   "https://www.samsung.com/hk_en/support/computing/there-is-no-sound-from-an-external-display-after-hdmi-connection",
+   "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8"
+  ]
+ }
+]

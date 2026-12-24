@@ -1,0 +1,138 @@
+[
+ {
+  "id": "ov-ho-exit",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-ho-exit",
+  "symptom": "Exit sign or emergency light is spoiling the look",
+  "likely_cause": "It has to be on. British event guidance wants these lit the whole time",
+  "first_try": "Leave it on and uncovered",
+  "next_try": "Keep decor and screens from hiding it",
+  "sources": [
+   {
+    "title": "HSE: event safety guide, copy hosted by Huntingdonshire council",
+    "url": "https://www.huntingdonshire.gov.uk/media/2746/hse-event-safety-guide.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These lights are how people get out if the power fails, so they run from a separate supply."
+  ],
+  "more_to_try": [
+   "The same guide says to keep them lit and unhidden when the house lights are down."
+  ],
+  "when_to_stop": [
+   "Nobody covers, dims or unplugs one."
+  ],
+  "more_sources": [
+   "https://www.huntingdonshire.gov.uk/media/2746/hse-event-safety-guide.pdf"
+  ]
+ },
+ {
+  "id": "ov-ho-exitoff",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-ho-exitoff",
+  "symptom": "Exit sign or emergency light is off",
+  "likely_cause": "It should be lit all the time, from its own supply",
+  "first_try": "Tell the venue's manager now",
+  "next_try": "The venue's electrician deals with it",
+  "sources": [
+   {
+    "title": "HSE: event safety guide, copy hosted by Huntingdonshire council",
+    "url": "https://www.huntingdonshire.gov.uk/media/2746/hse-event-safety-guide.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "British guidance wants normal and emergency lighting in every part the audience can get to and on all escape routes."
+  ],
+  "when_to_stop": [
+   "This one is not yours to repair. Tell the person in charge of the venue."
+  ],
+  "more_sources": [
+   "https://www.huntingdonshire.gov.uk/media/2746/hse-event-safety-guide.pdf",
+   "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm"
+  ]
+ },
+ {
+  "id": "ov-ho-stuck",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-ho-stuck",
+  "symptom": "House lights will not go all the way down from the desk",
+  "likely_cause": "ETC Unison holds its old levels after a restart. A desk cannot pull them below that",
+  "first_try": "Press a wall preset that covers those lights",
+  "next_try": "The venue's technician can play All Zones Off at the processor",
+  "sources": [
+   {
+    "title": "ETC: some lights stay on when Unison reboots",
+    "url": "https://support.etcconnect.com/ETC/Architectural/Legacy_Unison/Legacy_Unison_Processors/Hardware/Why_Do_Some_Lights_Stay_Stuck_On_When_Unison_Reboots",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "After a restart the processor plays back the levels it had. No panel shows a preset, because none is running."
+  ],
+  "more_to_try": [
+   "If it has timed events, it fades to those by itself."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Architectural/Legacy_Unison/Legacy_Unison_Processors/Hardware/Why_Do_Some_Lights_Stay_Stuck_On_When_Unison_Reboots"
+  ]
+ },
+ {
+  "id": "ov-ho-panels",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-ho-panels",
+  "symptom": "Wall panels for the house lights are dead",
+  "likely_cause": "ETC Unison: all of them at once points to the processor. One points to that panel or its wire",
+  "first_try": "Call the venue's technician",
+  "next_try": "If it is the processor, it goes away for repair",
+  "sources": [
+   {
+    "title": "ETC: Unison stations not working at all",
+    "url": "https://support.etcconnect.com/ETC/Architectural/Legacy_Unison/Legacy_Unison_Stations/Unison_Stations_Not_Working_At_All",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Button lights scroll when you press one",
+    "how_to_tell": "ETC Unison, older kind",
+    "what_to_do": "The panel is not linked to the processor. The technician links it again"
+   },
+   {
+    "cause": "Only one panel is dead",
+    "how_to_tell": "Others work",
+    "what_to_do": "They try it in a good panel's place to see if it is the wire"
+   }
+  ],
+  "when_to_stop": [
+   "Wall panels and dimmer processors are for the venue's technician."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Architectural/Legacy_Unison/Legacy_Unison_Stations/Unison_Station_Not_Working",
+   "https://support.etcconnect.com/ETC/Architectural/Legacy_Unison/Legacy_Unison_Stations/Unison_Stations_Not_Working_At_All"
+  ]
+ },
+ {
+  "id": "ov-ho-self",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-ho-self",
+  "symptom": "House or work lights go off by themselves",
+  "likely_cause": "An occupancy sensor turned them off after its set time",
+  "first_try": "Press a button on the wall panel",
+  "next_try": "Ask the venue which sensor it is. Some only turn lights off",
+  "sources": [
+   {
+    "title": "ETC: Echo occupancy sensor not activating lights",
+    "url": "https://support.etcconnect.com/ETC/Architectural/Echo/Echo_Stations/Echo_Occupancy_Sensor_Not_Activating_Lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ETC's first Echo sensors turn lights off but not on when there is a button panel in the same room."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Architectural/Echo/Echo_Stations/Echo_Occupancy_Sensor_Not_Activating_Lights"
+  ]
+ }
+]

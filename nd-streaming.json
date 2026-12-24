@@ -1,0 +1,401 @@
+[
+ {
+  "id": "nd-sm-two",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-two",
+  "symptom": "Spotify stops in rekordbox when something plays on your phone",
+  "likely_cause": "One account plays on one device at a time",
+  "first_try": "Stop Spotify on the phone",
+  "next_try": "Beatport works the same way",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "rekordbox lists this limit for Spotify and Beatport. It says other services may have limits too."
+  ],
+  "see_rows": [
+   "nd-as-rb"
+  ],
+  "more_to_try": [
+   "Two laptops on one account hit the same wall."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/streaming-7/"
+  ]
+ },
+ {
+  "id": "nd-sm-offapp",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-offapp",
+  "symptom": "You downloaded songs in Spotify, TIDAL or Apple Music and djay will not play them offline",
+  "likely_cause": "Downloads in the service's own app do not carry over",
+  "first_try": "Get the laptop online",
+  "next_try": "Play your own files. Beatport has its own offline store in djay",
+  "sources": [
+   {
+    "title": "Algoriddim: What streaming service options are available in djay",
+    "url": "https://help.algoriddim.com/topic/music-streaming/streaming-services",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-sm-bsource",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-bsource",
+  "symptom": "Beatsource is gone from the app or the player",
+  "likely_cause": "It moved into Beatport",
+  "first_try": "Choose Beatport and sign in",
+  "next_try": "Moving the account cannot be undone. Download what you bought first",
+  "sources": [
+   {
+    "title": "Engine DJ - Beatsource has transferred to Beatport",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000878066",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Engine DJ players have shown only Beatport since June 2, 2026."
+  ],
+  "see_rows": [
+   "sw2-beatport"
+  ],
+  "more_to_try": [
+   "Playlists and the plan move with you. Songs you bought on Beatsource cannot be downloaded again after the move.",
+   "rekordbox asks to migrate the library. Choosing Later leaves your imported Beatsource tracks unplayable for now."
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000878066",
+   "https://rekordbox.com/en/support/faq/streaming-7/"
+  ]
+ },
+ {
+  "id": "nd-sm-logout",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-logout",
+  "symptom": "rekordbox wants every streaming login again",
+  "likely_cause": "An update can sign you out",
+  "first_try": "Log in again while you have internet",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-sm-export",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-export",
+  "symptom": "No Spotify or SoundCloud in rekordbox",
+  "likely_cause": "You are in EXPORT mode",
+  "first_try": "Switch to PERFORMANCE mode",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In EXPORT mode rekordbox has Apple Music, Beatport and TIDAL. None of them can go to a stick or over the link."
+  ],
+  "see_rows": [
+   "sw2-rb-noexport"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/streaming-7/"
+  ]
+ },
+ {
+  "id": "nd-sm-missing",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-missing",
+  "symptom": "A song is in the streaming app and not in the DJ app",
+  "likely_cause": "Its owner does not allow use in other apps",
+  "first_try": "Play a different track. No setting brings it back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Serato: music streaming in Serato DJ Pro",
+    "url": "https://serato.com/dj/pro/music-streaming",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-sm-explicit",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-explicit",
+  "symptom": "Apple Music songs marked E will not play",
+  "likely_cause": "A content restriction",
+  "first_try": "rekordbox: Preferences, Advanced, Others, Apple Music, Explicit",
+  "next_try": "Engine OS players: change the restriction in your Apple Music account",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine OS - Apple Music Explicit Tracks Not Responding",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000874312",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "rekordbox says the setting may be missing in some countries.",
+   "On an iPhone or a Mac, look in Screen Time, Content & Privacy Restrictions."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/streaming-7/",
+   "https://support.numark.com/en/support/solutions/articles/69000874312"
+  ]
+ },
+ {
+  "id": "nd-sm-shift",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-shift",
+  "symptom": "Cues and grids on streaming tracks moved",
+  "likely_cause": "The streaming audio quality was changed",
+  "first_try": "In rekordbox, analyze the tracks again and set the cues again",
+  "next_try": "Spotify: remove it from rekordbox first, then load it again",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The setting is in Preferences, Advanced, Others, Streaming Audio Quality. Beatport shares it with every device on the same account."
+  ],
+  "other_causes": [
+   {
+    "cause": "rekordbox was updated",
+    "how_to_tell": "Apple Music tracks analyzed before 7.2.8, or SoundCloud tracks before 7.2.10",
+    "what_to_do": "Analyze them again"
+   }
+  ],
+  "see_rows": [
+   "sw2-streamwave"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/streaming-7/"
+  ]
+ },
+ {
+  "id": "nd-sm-stems",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-stems",
+  "symptom": "Stems do nothing on a streaming track",
+  "likely_cause": "rekordbox and djay do not allow them on Apple Music or Spotify",
+  "first_try": "Use your own file",
+  "next_try": "TIDAL, SoundCloud and Beatport tracks work in djay",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: What streaming service options are available in djay",
+    "url": "https://help.algoriddim.com/topic/music-streaming/streaming-services",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-sm-tidwin",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-tidwin",
+  "symptom": "TIDAL login page is broken when rekordbox opens it",
+  "likely_cause": "TIDAL does not support that browser",
+  "first_try": "Make a browser TIDAL supports the default",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-sm-sclogin",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-sclogin",
+  "symptom": "SoundCloud will not log in from rekordbox",
+  "likely_cause": "Version 7.0.6 and older no longer can",
+  "first_try": "Update rekordbox",
+  "next_try": "Grids and cues on SoundCloud tracks may need doing again",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-sm-expire",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-expire",
+  "symptom": "Offline SoundCloud or TIDAL tracks are gone or will not play in rekordbox",
+  "likely_cause": "The 30 days ran out",
+  "first_try": "Go online and store them again",
+  "next_try": "Log in near the end of the 30 days to renew them",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "SoundCloud DJ renews if you log in between day 21 and day 30. TIDAL renews between day 27 and day 30."
+  ],
+  "see_rows": [
+   "sw2-tidal-gray"
+  ],
+  "more_to_try": [
+   "Beatport offline tracks have no time limit in rekordbox.",
+   "Not every track can be stored. Some labels do not allow it."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/streaming-7/"
+  ]
+ },
+ {
+  "id": "nd-sm-bplock",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-bplock",
+  "symptom": "Beatport has no offline option",
+  "likely_cause": "Your plan, or the player",
+  "first_try": "Offline storage needs Professional or Professional+",
+  "next_try": "It does not work on Engine OS, CDJ-3000, CDJ-3000X, OPUS-QUAD, OMNIS-DUO or XDJ-AZ",
+  "sources": [
+   {
+    "title": "Beatport Streaming",
+    "url": "https://stream.beatport.com/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The plan stores up to 1,000 tracks, in DJ software."
+  ],
+  "see_rows": [
+   "nd-as-en"
+  ],
+  "more_sources": [
+   "https://stream.beatport.com/"
+  ]
+ },
+ {
+  "id": "nd-sm-scplus",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-scplus",
+  "symptom": "SoundCloud Go+ will not link to an Engine OS player",
+  "likely_cause": "It was bought in the App Store",
+  "first_try": "Cancel it there and buy it at soundcloud.com",
+  "next_try": "Then Source, SoundCloud, and type the pairing code on the web",
+  "sources": [
+   {
+    "title": "Engine OS - SoundCloud Go +",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000842779",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A plan bought through Apple is tied to your Apple account."
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000842779"
+  ]
+ },
+ {
+  "id": "nd-sm-amengine",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-amengine",
+  "symptom": "Apple Music is not in the Source menu of an Engine OS player",
+  "likely_cause": "Not linked, not updated, or not that model",
+  "first_try": "Link it at your Engine DJ profile on the web, Connected Services",
+  "next_try": "Log in to the profile on the player, under About/Update",
+  "sources": [
+   {
+    "title": "Engine OS: getting started with Apple Music",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000867426",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine OS hardware that supports Apple Music",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000866826",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "inMusic lists the PRIME 4+, PRIME 4 G2, PRIME GO+, SC LIVE 2, SC LIVE 4, Mixstream Pro+, Mixstream Pro Go and Rane System One."
+  ],
+  "see_rows": [
+   "nd-as-en",
+   "nd-fr-wpa3"
+  ],
+  "more_to_try": [
+   "The first PRIME 4 and the SC6000 are not on that list."
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000866826"
+  ]
+ },
+ {
+  "id": "nd-sm-3000x",
+  "url": "https://patch.cold.fyi/dj-software/#nd-sm-3000x",
+  "symptom": "CDJ-3000X has no Beatport or TIDAL to log in to",
+  "likely_cause": "You must be in CloudDirectPlay first",
+  "first_try": "Log in to rekordbox CloudDirectPlay",
+  "next_try": "SOURCE, then LOG IN for Beatport. TIDAL comes with the first login",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The first login is a QR code you scan with your phone, or a tap of the phone on the front of the deck."
+  ],
+  "see_rows": [
+   "us-stream",
+   "us-cloud"
+  ],
+  "more_to_try": [
+   "Tracks not showing afterward means the plan does not cover it, or there is no internet."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
+  ]
+ }
+]

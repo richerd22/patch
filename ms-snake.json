@@ -1,0 +1,122 @@
+[
+ {
+  "id": "ms-sn-one",
+  "url": "https://patch.cold.fyi/mixing-desks/#ms-sn-one",
+  "symptom": "One channel on the snake is dead",
+  "likely_cause": "Desk channel, snake line, mic cable or mic",
+  "first_try": "At the desk, plug a working line into the dead channel",
+  "next_try": "Desk is fine: at the stage box, plug a working mic into the dead socket",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each swap rules out half the line. Put the cables back where they were after each test."
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk channel",
+    "how_to_tell": "A working line plugged into it is dead too",
+    "what_to_do": "Look for a wrong assignment or a dirty insert socket"
+   },
+   {
+    "cause": "The snake",
+    "how_to_tell": "A working mic is dead in that stage socket",
+    "what_to_do": "Use another line"
+   },
+   {
+    "cause": "The mic or its cable",
+    "how_to_tell": "The working mic plays in that socket",
+    "what_to_do": "Change the cable, then the mic"
+   }
+  ],
+  "see_rows": [
+   "md-patch-local",
+   "mi-phantom-needed"
+  ],
+  "more_sources": [
+   "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems"
+  ]
+ },
+ {
+  "id": "ms-sn-many",
+  "url": "https://patch.cold.fyi/mixing-desks/#ms-sn-many",
+  "symptom": "A whole row of channels is dead on a digital desk",
+  "likely_cause": "The channels are listening to another device",
+  "first_try": "Open the input patch and pick the box the mics are in",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: live sound troubleshooting tips, part 2",
+    "url": "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many digital desks can take each channel from local sockets, a network or a card."
+  ],
+  "see_rows": [
+   "md-patch-local",
+   "md-sbox",
+   "ms-co-dgone"
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/"
+  ]
+ },
+ {
+  "id": "ms-sn-out",
+  "url": "https://patch.cold.fyi/mixing-desks/#ms-sn-out",
+  "symptom": "Digital desk: a mix has level and its output socket is silent",
+  "likely_cause": "The mix is patched to another socket",
+  "first_try": "Check the output patch",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: live sound troubleshooting tips, part 2",
+    "url": "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On most digital mixers any mix can go to any socket, so the label on the back proves nothing."
+  ],
+  "see_rows": [
+   "md-silent"
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/"
+  ]
+ },
+ {
+  "id": "ms-sn-amp",
+  "url": "https://patch.cold.fyi/mixing-desks/#ms-sn-amp",
+  "symptom": "One amp of several gets no signal",
+  "likely_cause": "The fault is somewhere between the desk and that amp",
+  "first_try": "Swap left and right, starting at the desk",
+  "next_try": "The point where the fault changes sides is the bad one",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pa-powered-nosignal"
+  ],
+  "when_to_stop": [
+   "With separate amps for lows and highs, do not try the bass line in the amp that feeds the horns."
+  ],
+  "more_sources": [
+   "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems"
+  ]
+ }
+]

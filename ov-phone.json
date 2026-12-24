@@ -1,0 +1,121 @@
+[
+ {
+  "id": "ov-ph-crop",
+  "url": "https://patch.cold.fyi/stream/#ov-ph-crop",
+  "symptom": "Instagram live from a laptop is not upright",
+  "likely_cause": "Instagram recommends 9:16, and the canvas is wide",
+  "first_try": "Set the canvas to 720 by 1280",
+  "next_try": "30 frames, 2,250 to 6,000 kbps",
+  "sources": [
+   {
+    "title": "Instagram: Live Producer",
+    "url": "https://about.instagram.com/blog/tips-and-tricks/instagram-live-producer/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ov-li-igkey"
+  ],
+  "more_to_try": [
+   "As of November 2022, when the page was written, not every account had Live Producer.",
+   "Choose Practice first. It goes out to nobody.",
+   "End it on Instagram before you stop the encoder, or the last frame stays up."
+  ],
+  "more_sources": [
+   "https://about.instagram.com/blog/tips-and-tricks/instagram-live-producer/"
+  ]
+ },
+ {
+  "id": "ov-ph-yt",
+  "url": "https://patch.cold.fyi/stream/#ov-ph-yt",
+  "symptom": "YouTube will not let you go live from a phone",
+  "likely_cause": "Under 50 subscribers, not verified, or live was only just turned on",
+  "first_try": "Turn live on the day before. The first one can take 24 hours",
+  "next_try": "A live restriction in the last 90 days also stops it",
+  "sources": [
+   {
+    "title": "YouTube: create a live stream on mobile",
+    "url": "https://support.google.com/youtube/answer/9228390?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The phone needs Android 8 or iOS 8, or newer."
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/9228390?hl=en"
+  ]
+ },
+ {
+  "id": "ov-ph-ig",
+  "url": "https://patch.cold.fyi/stream/#ov-ph-ig",
+  "symptom": "Instagram will not let you go live",
+  "likely_cause": "The account is private, or has under 1,000 followers",
+  "first_try": "Make the account public",
+  "next_try": "A new account may have to wait",
+  "sources": [
+   {
+    "title": "Upstream: Instagram live from a computer",
+    "url": "https://upstream.so/instagram-live-streaming/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This is from a third-party guide, checked in December 2026. Instagram's own help page would not open."
+  ],
+  "more_to_try": [
+   "Under 16, a parent has to allow it."
+  ],
+  "more_sources": [
+   "https://upstream.so/instagram-live-streaming/"
+  ]
+ },
+ {
+  "id": "ov-ph-fb",
+  "url": "https://patch.cold.fyi/stream/#ov-ph-fb",
+  "symptom": "Facebook will not let you go live",
+  "likely_cause": "Account under 60 days old, or page under 100 followers",
+  "first_try": "Use an older account and a page with followers",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Meta: Live Video API reference",
+    "url": "https://developers.facebook.com/documentation/live-video-api/reference",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Both rules have been there since June 2024."
+  ],
+  "more_sources": [
+   "https://developers.facebook.com/documentation/live-video-api/reference"
+  ]
+ },
+ {
+  "id": "ov-ph-both",
+  "url": "https://patch.cold.fyi/stream/#ov-ph-both",
+  "symptom": "Twitch stream has to be wide and upright at once",
+  "likely_cause": "One canvas makes one shape",
+  "first_try": "OBS 32 or newer, the Aitum Vertical plugin and Enhanced Broadcasting",
+  "next_try": "It needs at least 12.5 Mbps upload for 1080p",
+  "sources": [
+   {
+    "title": "Elgato: stream vertically and horizontally on Twitch",
+    "url": "https://www.elgato.com/explorer/news/streaming/how-to-stream-vertically-and-horizontally-on-twitch/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Make an upright copy of each scene. The plugin links them, so both change together.",
+   "Check both in Preview for cut-off heads and text before you go live."
+  ],
+  "more_sources": [
+   "https://www.elgato.com/explorer/news/streaming/how-to-stream-vertically-and-horizontally-on-twitch/"
+  ]
+ }
+]

@@ -1,0 +1,188 @@
+[
+ {
+  "id": "nd-as-rb",
+  "url": "https://patch.cold.fyi/dj-software/#nd-as-rb",
+  "app_or_player": "rekordbox 7 on a computer",
+  "services_its_maker_lists": "Apple Music, Beatport, SoundCloud, Spotify, TIDAL. No Spotify or SoundCloud in EXPORT mode",
+  "offline_tracks": "Beatport, SoundCloud DJ and TIDAL. Not Apple Music or Spotify",
+  "recording_a_mix": "No",
+  "sources": [
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-as-se",
+  "url": "https://patch.cold.fyi/dj-software/#nd-as-se",
+  "app_or_player": "Serato DJ Pro",
+  "services_its_maker_lists": "Apple Music, Beatport, SoundCloud, Spotify, TIDAL",
+  "offline_tracks": "Beatport Professional, up to 1,000 tracks",
+  "recording_a_mix": "No",
+  "sources": [
+   {
+    "title": "Serato: music streaming in Serato DJ Pro",
+    "url": "https://serato.com/dj/pro/music-streaming",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-as-dy",
+  "url": "https://patch.cold.fyi/dj-software/#nd-as-dy",
+  "app_or_player": "djay",
+  "services_its_maker_lists": "Apple Music, Beatport, SoundCloud, Spotify, TIDAL",
+  "offline_tracks": "Beatport Professional or Professional+, up to 1,000 tracks",
+  "recording_a_mix": "No",
+  "sources": [
+   {
+    "title": "Algoriddim: What streaming service options are available in djay",
+    "url": "https://help.algoriddim.com/topic/music-streaming/streaming-services",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-as-tr",
+  "url": "https://patch.cold.fyi/dj-software/#nd-as-tr",
+  "app_or_player": "Traktor Pro 4",
+  "services_its_maker_lists": "Beatport. The manual also lists Beatsource, now part of Beatport",
+  "offline_tracks": "Up to 1,000 tracks, set by your plan",
+  "recording_a_mix": "No",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ, streaming (ver. 7)",
+    "url": "https://rekordbox.com/en/support/faq/streaming-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-as-dc",
+  "url": "https://patch.cold.fyi/dj-software/#nd-as-dc",
+  "app_or_player": "DJUCED",
+  "services_its_maker_lists": "Beatport, SoundCloud, TIDAL",
+  "offline_tracks": "Beatport Professional. TIDAL as a beta",
+  "recording_a_mix": "No",
+  "sources": [
+   {
+    "title": "DJUCED: Beatport streaming information and troubleshooting",
+    "url": "https://www.djuced.com/kb/beatport-link-information-and-troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: TIDAL information and troubleshooting",
+    "url": "https://www.djuced.com/kb/tidal-information-and-troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: SoundCloud Go+ information and troubleshooting",
+    "url": "https://www.djuced.com/kb/soundcloud-go-information-and-troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-as-vdj",
+  "url": "https://patch.cold.fyi/dj-software/#nd-as-vdj",
+  "app_or_player": "VirtualDJ",
+  "services_its_maker_lists": "Spotify, SoundCloud, Beatport, TIDAL",
+  "offline_tracks": "It can store online tracks in its cache. Beatport needs the Pro plan for that. Not Spotify",
+  "recording_a_mix": "Not checked",
+  "sources": [
+   {
+    "title": "Spotify: DJ integration",
+    "url": "https://support.spotify.com/us/article/dj-integration/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-as-en",
+  "url": "https://patch.cold.fyi/dj-software/#nd-as-en",
+  "app_or_player": "Engine OS players",
+  "services_its_maker_lists": "Beatport, SoundCloud, TIDAL. Apple Music and Amazon Music on some models",
+  "offline_tracks": "TIDAL only",
+  "recording_a_mix": "Not checked",
+  "sources": [
+   {
+    "title": "Engine DJ standalone streaming",
+    "url": "https://enginedj.com/streaming",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine OS - TIDAL Offline Library FAQ",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000885642",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-as-3000x",
+  "url": "https://patch.cold.fyi/dj-software/#nd-as-3000x",
+  "app_or_player": "CDJ-3000X",
+  "services_its_maker_lists": "Beatport, TIDAL",
+  "offline_tracks": "Beatport: no. TIDAL: not checked",
+  "recording_a_mix": "-",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Beatport Streaming",
+    "url": "https://stream.beatport.com/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-as-az",
+  "url": "https://patch.cold.fyi/dj-software/#nd-as-az",
+  "app_or_player": "XDJ-AZ",
+  "services_its_maker_lists": "Beatport",
+  "offline_tracks": "No",
+  "recording_a_mix": "Not checked",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Beatport Streaming",
+    "url": "https://stream.beatport.com/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

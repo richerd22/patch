@@ -1,0 +1,301 @@
+[
+ {
+  "id": "ms-rf-phone",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-rf-phone",
+  "symptom": "Blip-blip-blip and a buzz through the speakers",
+  "likely_cause": "An older type of phone signal is getting into the audio",
+  "first_try": "Switch the phone off, or move it at least 5 feet (1.5 m) from the gear",
+  "next_try": "Look for a damaged or badly shielded cable near it",
+  "sources": [
+   {
+    "title": "Shure: what's that noise and how to fix it",
+    "url": "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "FOH: using ferrite chokes to suppress cellular RFI",
+    "url": "https://fohonline.com/?p=119264",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Older GSM phones talk in bursts, 217 a second, and audio gear turns that into sound. Shure says that system is now essentially gone."
+  ],
+  "more_to_try": [
+   "A snap-on ferrite at the input helps. Two or three in a row help more.",
+   "The usual way in is a lapel mic lead or an intercom headset lead with poor or damaged shielding."
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it",
+   "https://fohonline.com/?p=119264"
+  ]
+ },
+ {
+  "id": "ms-rf-station",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-rf-station",
+  "symptom": "Radio station, taxi or police voices in the speakers",
+  "likely_cause": "A cable is acting as an antenna",
+  "first_try": "Swap the cable for one with a better shield",
+  "next_try": "Clip a ferrite on it where it enters the gear",
+  "sources": [
+   {
+    "title": "Sound On Sound: Net Notes, RF interference",
+    "url": "https://www.soundonsound.com/techniques/net-notes-2",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "FOH: using ferrite chokes to suppress cellular RFI",
+    "url": "https://fohonline.com/?p=119264",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Audio and mains cables both act as antennas. Sound On Sound mentions police radio and passing taxis coming out of monitor speakers in bad cases."
+  ],
+  "other_causes": [
+   {
+    "cause": "Dirty contacts",
+    "how_to_tell": "The plugs are old or dull",
+    "what_to_do": "Clean them with contact cleaner"
+   }
+  ],
+  "more_to_try": [
+   "Braided shield covers better than the lapped kind."
+  ],
+  "more_sources": [
+   "https://www.soundonsound.com/techniques/net-notes-2"
+  ]
+ },
+ {
+  "id": "ms-rf-walkie",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-rf-walkie",
+  "symptom": "Wireless mic has noise when crew radios are near",
+  "likely_cause": "Two-way radios can interfere with it",
+  "first_try": "Keep the radios away from the receiver",
+  "next_try": "Rescan for a clear frequency",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: troubleshooting wireless dropouts, 10 simple steps",
+    "url": "https://www.shure.com/en-gb/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Shure lists two-way radios with phones and Wi-Fi among things to move away from a wireless mic."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mic lead is bad, not the radio",
+    "how_to_tell": "The receiver's RF meter stays up when the sound goes",
+    "what_to_do": "Change the lapel or headset lead"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-noise",
+   "mi-wl-audio-rf"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+   "https://www.shure.com/en-gb/insights/troubleshooting-wireless-dropouts-10-simple-steps"
+  ]
+ },
+ {
+  "id": "ms-rf-crowd",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-rf-crowd",
+  "symptom": "Wireless mics were fine at soundcheck and drop out with a full room",
+  "likely_cause": "A crowd's phones can overload the receivers",
+  "first_try": "Move the antennas close to the stage, in sight of the mics",
+  "next_try": "Ask the audio crew about filters or attenuators on the antennas",
+  "sources": [
+   {
+    "title": "Shure: what's that noise and how to fix it",
+    "url": "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One phone rarely matters. Hundreds together can swamp the receivers and any powered antennas."
+  ],
+  "see_rows": [
+   "mi-wl-drop"
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it"
+  ]
+ },
+ {
+  "id": "ms-rf-panel",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-rf-panel",
+  "symptom": "Mic hums, and stops when you turn it",
+  "likely_cause": "A dynamic mic picks up the field from mains wiring",
+  "first_try": "Turn it, or move away from the electrical panel",
+  "next_try": "Use a condenser mic there",
+  "sources": [
+   {
+    "title": "Shure: what's that noise and how to fix it",
+    "url": "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The coil in a dynamic mic picks up the hum field. Some models resist it better, none are immune."
+  ],
+  "other_causes": [
+   {
+    "cause": "A condenser with an output transformer",
+    "how_to_tell": "It hums as well",
+    "what_to_do": "Use one without a transformer"
+   }
+  ],
+  "see_rows": [
+   "hb-neon"
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it"
+  ]
+ },
+ {
+  "id": "ms-rf-leg",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-rf-leg",
+  "symptom": "Buzz and a thin, weak sound on one XLR line",
+  "likely_cause": "One of the three wires in the cable is broken",
+  "first_try": "Change the cable",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: live sound troubleshooting tips, part 2",
+    "url": "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A balanced cable has three connections. Lose one and you get buzz, low level or missing lows."
+  ],
+  "other_causes": [
+   {
+    "cause": "A ground loop through a DI",
+    "how_to_tell": "The level is fine, only the buzz is there",
+    "what_to_do": "Use the ground lift switch on the DI"
+   }
+  ],
+  "see_rows": [
+   "hb-loop",
+   "hb-lift"
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/"
+  ]
+ },
+ {
+  "id": "ms-rf-chan",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-rf-chan",
+  "symptom": "One channel hisses, the rest are clean",
+  "likely_cause": "A weak source with the gain turned far up",
+  "first_try": "Turn the source up and the gain down",
+  "next_try": "Take off any pad, then lower the high EQ",
+  "sources": [
+   {
+    "title": "Yamaha: live sound troubleshooting tips, part 2",
+    "url": "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The mic or DI is in a line input",
+    "how_to_tell": "The gain has to go very high",
+    "what_to_do": "Move it to the mic input"
+   }
+  ],
+  "see_rows": [
+   "hb-hiss"
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/"
+  ]
+ },
+ {
+  "id": "ms-ic-hum",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-ic-hum",
+  "symptom": "Wired intercom hums",
+  "likely_cause": "A bad cable, or a power lead with no proper ground",
+  "first_try": "Unplug sections one at a time until it stops",
+  "next_try": "Move the line away from power cables",
+  "sources": [
+   {
+    "title": "Clear-Com: sources of hum on a party-line system",
+    "url": "https://clear-com.atlassian.net/wiki/spaces/SF/pages/158845259/Partyline+Sources+of+Hum+on+Party-line+system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Clear-Com's party line is an unbalanced system, so it does not take much to get noise into it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The main station's own power supply",
+    "how_to_tell": "It hums with nothing but a couple of beltpacks on good cables",
+    "what_to_do": "It needs service"
+   },
+   {
+    "cause": "Pin 1 is joined to the plug's shell",
+    "how_to_tell": "You can see it inside the plug",
+    "what_to_do": "On Clear-Com they should not be joined"
+   }
+  ],
+  "see_rows": [
+   "hb-lift"
+  ],
+  "when_to_stop": [
+   "Clear-Com lists ungrounded power leads and ground lifts as a cause of hum. The mains ground stays connected."
+  ],
+  "more_sources": [
+   "https://clear-com.atlassian.net/wiki/spaces/SF/pages/158845259/Partyline+Sources+of+Hum+on+Party-line+system"
+  ]
+ },
+ {
+  "id": "ms-ic-howl",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-ic-howl",
+  "symptom": "Intercom headsets howl",
+  "likely_cause": "A listen level is too high, or the line has no termination",
+  "first_try": "Turn the listen levels down",
+  "next_try": "One termination per channel, on. Take out headset extension cords",
+  "sources": [
+   {
+    "title": "Clear-Com: system feedback",
+    "url": "https://clear-com.atlassian.net/wiki/spaces/SF/pages/158808915",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An extension cord on the headset lets the earphone signal leak into the mic."
+  ],
+  "other_causes": [
+   {
+    "cause": "Sidetone is set wrong",
+    "how_to_tell": "It happens at one station",
+    "what_to_do": "Adjust the sidetone, or null, there"
+   }
+  ],
+  "more_sources": [
+   "https://clear-com.atlassian.net/wiki/spaces/SF/pages/158808915"
+  ]
+ }
+]

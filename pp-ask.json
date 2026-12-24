@@ -1,0 +1,104 @@
+[
+ {
+  "id": "pp-ask-who",
+  "url": "https://patch.cold.fyi/before-doors/#pp-ask-who",
+  "ask": "Who runs the night, who does the sound, and their phone numbers",
+  "why": "The person who booked you is rarely the sound engineer. Email is slow when something breaks",
+  "sources": [
+   {
+    "title": "Sonicbids: how to advance a show",
+    "url": "https://blog.sonicbids.com/how-to-advance-a-show-like-a-pro",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pp-ask-gear",
+  "url": "https://patch.cold.fyi/before-doors/#pp-ask-gear",
+  "ask": "Which decks and mixer are there?",
+  "why": "You find out now that your set-up does not fit, not at the booth",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: DJ technical riders",
+    "url": "https://www.digitaldjtips.com/all-you-need-to-know-about-dj-technical-riders/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pp-ask-own",
+  "url": "https://patch.cold.fyi/before-doors/#pp-ask-own",
+  "ask": "Can I bring my controller, and can house gear be moved for it?",
+  "why": "It needs space, cables, a socket and a yes",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: DJ technical riders",
+    "url": "https://www.digitaldjtips.com/all-you-need-to-know-about-dj-technical-riders/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ho-box",
+   "pp-ask-gear"
+  ],
+  "more_to_try": [
+   "Take a photo of your set-up on a table and send it along.",
+   "Name every cable you need to reach their mixer, and the kind of socket."
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/all-you-need-to-know-about-dj-technical-riders/"
+  ]
+ },
+ {
+  "id": "pp-ask-in",
+  "url": "https://patch.cold.fyi/before-doors/#pp-ask-in",
+  "ask": "When and where do I load in? When is sound check and how long is it?",
+  "why": "You may not be meant to use the front door",
+  "sources": [
+   {
+    "title": "Sonicbids: how to advance a show",
+    "url": "https://blog.sonicbids.com/how-to-advance-a-show-like-a-pro",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pp-ask-limit",
+  "url": "https://patch.cold.fyi/before-doors/#pp-ask-limit",
+  "ask": "Is there a sound limiter or a noise limit, and when does music end?",
+  "why": [
+   "One UK agency says limiters usually act around 95 dB, which is quiet for most bands."
+  ],
+  "sources": [
+   {
+    "title": "Function Central: wedding band or DJ",
+    "url": "https://www.functioncentral.co.uk/wedding-band-or-dj",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Alive Network: booking a wedding band",
+    "url": "https://www.alivenetwork.com/blogs/customer-advice.asp?id=172",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: preparing wedding playlists",
+    "url": "https://virtualdj.com/articles/how-to-prepare-wedding-playlists",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "es-limiter",
+   "wc-limiter-level"
+  ],
+  "more_sources": [
+   "https://www.functioncentral.co.uk/wedding-band-or-dj"
+  ]
+ }
+]

@@ -32,6 +32,37 @@ If the wall shows a clean test pattern, the wall is fine and the fault is in wha
 | pj-ghost | An old picture is still faintly there | Afterimage | On an Epson: Management menu, Refresh Mode, Start | - | eps-after |
 | pj-locked | Projector ignores its own buttons | Buttons are locked | Use the remote | Unlock them. The way is in its manual | eps-noimg |
 
+[[TABLE:ov-proj|Projector: heat, fan, lamp and position]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-pj-flip | Projector picture is upside down or backwards | It is set for a different position | Installation menu. Epson: Projection. BenQ: Projector Position | Choose front or rear, table or ceiling | ov-epsup ov-bqtk |
+| ov-pj-hot | Projector says it is too hot, or shut itself off from heat | Dirty filter, blocked vents or a hot room | Clear the space round the vents. Clean the filter | BenQ: off, 45 minutes to cool, then try. If the warning is back, call the dealer | ov-epfilt ov-sonyfan ov-bqtk |
+| ov-pj-filter | Projector says clean the filter | Dust | Turn it off and unplug it. Use a small vacuum or a very soft brush | Message still there after cleaning: new filter | ov-epfilt |
+| ov-pj-fan | Projector fan is loud | Full brightness, a hot room, a blocked filter, or High Altitude Mode | Choose ECO if the picture can be dimmer | High Altitude Mode is for above 1,500 m. BenQ says not to use it lower | ov-sonyfan ov-epeco ov-bqtk |
+| ov-pj-sun | Projector picture is washed out by sun or house lights | The room's light is beating the projector | Cut the light from windows, lamps and overhead | Make the picture smaller. The same light on less screen is brighter | ov-bqlum |
+| ov-pj-remote | Projector remote does nothing | Flat batteries, something in the way, or too far | New batteries, and a clear line to the projector | BenQ says within 8 m (26 ft) and 30 degrees | ov-bqtk |
+| ov-pj-off | Projector turns itself off between acts | It had no signal or was on mute, and a timer ran out | Keep a picture going to it | BenQ: Auto Power Off. Epson: Sleep Mode and A/V Mute Timer | ov-bqtk ov-epeco |
+| ov-pj-lamp | Projector says replace the lamp | The lamp has done its hours | Press OK to clear the message | At "Out of lamp usage time" it needs a new lamp. BenQ leaves that to service people | ov-bqtk |
+| ov-pj-center | Projector picture is not centered on the screen | A position setting | Epson: Image Shift or Screen Position in the menus | Position, in the Image menu | eps-part |
+
+[[TABLE:ov-wall|LED wall: dots, brightness and phones]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-lw-dead | LED wall has dead dots | An LED or its module failed | The wall crew swaps the module | No spare: they move the bad one to the edge | ov-dakdead |
+| ov-lw-bright | LED wall is too bright for the room | Indoor walls are almost never run at full | Ask the wall operator to bring it down | One maker finds most indoor walls run at 30 to 40 percent | ov-digiled |
+| ov-lw-moire | LED wall shows wavy lines on phones and cameras | The wall's dots and the camera's sensor are two grids that clash | Put people well in front of the wall and focus on them | Move the camera back and zoom in. Open the iris | ov-pana |
+
+[[TABLE:ov-tv|TV as a screen]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-tv-demo | Samsung TV plays ads, or its settings keep resetting | It is in store demo mode | Settings, General & Privacy, System Manager, Usage Mode, Home Mode | It may ask for a PIN. The default is 0000 | ov-samdemo |
+| ov-tv-off | Samsung TV turns itself off | Auto Power Off, after no signal or four hours without a button | Press OK when the countdown shows | Settings, General, Eco Solution, Auto Power Off | ov-samoff |
+| ov-tv-lg | LG TV turns itself off | Four hours without a button, or a sound bar telling it to | Turn off "Auto Power Off after 4 Hours" | Turn off the sound bar's own timer | ov-lgoff |
+| ov-tv-edge | TV cuts off the edges of the picture | Overscan. The TV enlarges the picture | Set Aspect, Picture or Format to 1:1, Just Scan or Screen Fit | Set the input's mode or label to PC | ov-nvover |
+
 [[TABLE:ledwall|LED walls]]
 
 | id | Symptom | Likely cause | First try | Next try | Source |

@@ -122,6 +122,45 @@ Do not rebuild a library in the middle of a set. Play from files, a stick or a s
 | sw2-rbstems | Stems take a long time in rekordbox 7.3 | It is set to favor sound quality | Preferences, STEMS Analysis Process, Prioritize speed | Do it before the set | sw2-rb-730 |
 | sw2-enstems | Stems do nothing on an Engine DJ player | No license, or the track was not rendered | Play without them | Render in Engine DJ 4.2 or later on a computer. Only the PRIME 4+ has the license free | sw2-a862792 |
 
+## Which app plays which service
+
+[[TABLE:nd-apps|Streaming services by app, as of December 2026]]
+
+| id | App or player | Services its maker lists | Offline tracks | Recording a mix | Source |
+|---|---|---|---|---|---|
+| nd-as-rb | rekordbox 7 on a computer | Apple Music, Beatport, SoundCloud, Spotify, TIDAL. No Spotify or SoundCloud in EXPORT mode | Beatport, SoundCloud DJ and TIDAL. Not Apple Music or Spotify | No | nd-rb-st7 |
+| nd-as-se | Serato DJ Pro | Apple Music, Beatport, SoundCloud, Spotify, TIDAL | Beatport Professional, up to 1,000 tracks | No | nd-se-stream |
+| nd-as-dy | djay | Apple Music, Beatport, SoundCloud, Spotify, TIDAL | Beatport Professional or Professional+, up to 1,000 tracks | No | sw2-dy-serv |
+| nd-as-tr | Traktor Pro 4 | Beatport. The manual also lists Beatsource, now part of Beatport | Up to 1,000 tracks, set by your plan | No | sw2-tp4 nd-rb-st7 |
+| nd-as-dc | DJUCED | Beatport, SoundCloud, TIDAL | Beatport Professional. TIDAL as a beta | No | sw2-dc-beatport sw2-dc-tidal sw2-dc-sc |
+| nd-as-vdj | VirtualDJ | Spotify, SoundCloud, Beatport, TIDAL | It can store online tracks in its cache. Beatport needs the Pro plan for that. Not Spotify | Not checked | nd-sp-dj sw2-vdj-man |
+| nd-as-en | Engine OS players | Beatport, SoundCloud, TIDAL. Apple Music and Amazon Music on some models | TIDAL only | Not checked | nd-en-stream sw2-a885642 |
+| nd-as-3000x | CDJ-3000X | Beatport, TIDAL | Beatport: no. TIDAL: not checked | - | cdj3x nd-bp-st |
+| nd-as-az | XDJ-AZ | Beatport | No | Not checked | xdjaz nd-bp-st |
+
+The plan matters as much as the app. In djay and Serato, Spotify needs Premium and TIDAL needs its DJ extension.[^sw2-dy-serv][^nd-se-stream] Spotify also says its music in DJ software is for personal use, and does not allow mixes in clubs, events or livestreams.[^nd-sp-dj]
+
+[[TABLE:nd-streaming|Sign-in, plans and tracks that will not load]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| nd-sm-two | Spotify stops in rekordbox when something plays on your phone | One account plays on one device at a time | Stop Spotify on the phone | Beatport works the same way | nd-rb-st7 |
+| nd-sm-offapp | You downloaded songs in Spotify, TIDAL or Apple Music and djay will not play them offline | Downloads in the service's own app do not carry over | Get the laptop online | Play your own files. Beatport has its own offline store in djay | sw2-dy-serv |
+| nd-sm-bsource | Beatsource is gone from the app or the player | It moved into Beatport | Choose Beatport and sign in | Moving the account cannot be undone. Download what you bought first | sw2-a878066 nd-rb-st7 |
+| nd-sm-logout | rekordbox wants every streaming login again | An update can sign you out | Log in again while you have internet | - | nd-rb-st7 |
+| nd-sm-export | No Spotify or SoundCloud in rekordbox | You are in EXPORT mode | Switch to PERFORMANCE mode | - | nd-rb-st7 |
+| nd-sm-missing | A song is in the streaming app and not in the DJ app | Its owner does not allow use in other apps | Play a different track. No setting brings it back | - | nd-rb-st7 nd-se-stream |
+| nd-sm-explicit | Apple Music songs marked E will not play | A content restriction | rekordbox: Preferences, Advanced, Others, Apple Music, Explicit | Engine OS players: change the restriction in your Apple Music account | nd-rb-st7 sw2-a874312 |
+| nd-sm-shift | Cues and grids on streaming tracks moved | The streaming audio quality was changed | In rekordbox, analyze the tracks again and set the cues again | Spotify: remove it from rekordbox first, then load it again | nd-rb-st7 |
+| nd-sm-stems | Stems do nothing on a streaming track | rekordbox and djay do not allow them on Apple Music or Spotify | Use your own file | TIDAL, SoundCloud and Beatport tracks work in djay | nd-rb-st7 sw2-dy-serv |
+| nd-sm-tidwin | TIDAL login page is broken when rekordbox opens it | TIDAL does not support that browser | Make a browser TIDAL supports the default | - | nd-rb-st7 |
+| nd-sm-sclogin | SoundCloud will not log in from rekordbox | Version 7.0.6 and older no longer can | Update rekordbox | Grids and cues on SoundCloud tracks may need doing again | nd-rb-st7 |
+| nd-sm-expire | Offline SoundCloud or TIDAL tracks are gone or will not play in rekordbox | The 30 days ran out | Go online and store them again | Log in near the end of the 30 days to renew them | nd-rb-st7 |
+| nd-sm-bplock | Beatport has no offline option | Your plan, or the player | Offline storage needs Professional or Professional+ | It does not work on Engine OS, CDJ-3000, CDJ-3000X, OPUS-QUAD, OMNIS-DUO or XDJ-AZ | nd-bp-st |
+| nd-sm-scplus | SoundCloud Go+ will not link to an Engine OS player | It was bought in the App Store | Cancel it there and buy it at soundcloud.com | Then Source, SoundCloud, and type the pairing code on the web | sw2-a842779 |
+| nd-sm-amengine | Apple Music is not in the Source menu of an Engine OS player | Not linked, not updated, or not that model | Link it at your Engine DJ profile on the web, Connected Services | Log in to the profile on the player, under About/Update | nd-en-amstart nd-en-amhw |
+| nd-sm-3000x | CDJ-3000X has no Beatport or TIDAL to log in to | You must be in CloudDirectPlay first | Log in to rekordbox CloudDirectPlay | SOURCE, then LOG IN for Beatport. TIDAL comes with the first login | cdj3x |
+
 ## Keys and menu places that matter mid-set
 
 These are the makers' default keys. Somebody may have changed them. On a Mac read Cmd for Ctrl and Option for Alt unless the cell says otherwise. The Serato keys come from a 2014 page, so test them first.[^sw2-serato-keys] The rekordbox keys are for PERFORMANCE mode, Performance 1 set.[^sw2-rb-keys]

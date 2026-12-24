@@ -1,0 +1,297 @@
+[
+ {
+  "id": "ms-sd-one",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd-one",
+  "symptom": "One pair of headphones is silent, the others work",
+  "likely_cause": "It is off, turned down or on a channel nobody is sending",
+  "first_try": "Check its power, its volume and its channel",
+  "next_try": "Swap it for a charged pair",
+  "sources": [
+   {
+    "title": "Sound Off: no sound coming through the headphones",
+    "url": "https://soundoffexperience.freshdesk.com/support/solutions/articles/32000020611-there-is-no-sound-coming-through-the-headphones",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Silence: what if my silent disco headphones have low battery",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/what-to-do-if-silent-disco-headphones-have-low-battery/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each pair has its own power switch, volume and channel, so one silent pair is a fault in that pair or a wrong setting on it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The battery is flat",
+    "how_to_tell": "No light, or it goes off soon after you switch it on",
+    "what_to_do": "Swap it"
+   }
+  ],
+  "see_rows": [
+   "ms-sd-all",
+   "ms-sd-batt"
+  ],
+  "more_to_try": [
+   "Bring the silent pair close to the transmitter before you give up on it. Being out of range can look the same."
+  ],
+  "more_sources": [
+   "https://soundoffexperience.freshdesk.com/support/solutions/articles/32000020611-there-is-no-sound-coming-through-the-headphones",
+   "https://silenceactivations.com/support/setup-troubleshooting/what-to-do-if-silent-disco-headphones-have-low-battery/"
+  ]
+ },
+ {
+  "id": "ms-sd-all",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd-all",
+  "symptom": "Every pair of headphones is silent",
+  "likely_cause": "The transmitter is off, or nothing is reaching it",
+  "first_try": "Look for the transmitter's power light, then check its channel",
+  "next_try": "Check the mixer's volume and the cable between the two",
+  "sources": [
+   {
+    "title": "Sound Off: no sound coming through the headphones",
+    "url": "https://soundoffexperience.freshdesk.com/support/solutions/articles/32000020611-there-is-no-sound-coming-through-the-headphones",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Silence: why is my silent disco audio cutting out",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The cable is half in",
+    "how_to_tell": "It cuts in and out, or crackles",
+    "what_to_do": "Unplug and reseat both ends"
+   },
+   {
+    "cause": "The transmitter was moved to another channel",
+    "how_to_tell": "Its channel does not match the headphones",
+    "what_to_do": "Set it back"
+   }
+  ],
+  "see_rows": [
+   "ms-sd-one",
+   "ns-everything"
+  ],
+  "more_to_try": [
+   "Silence suggests switching off the transmitter and the headphones for 10 to 15 seconds, then on again."
+  ],
+  "more_sources": [
+   "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+   "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-signal-fuzzy-or-static/",
+   "https://soundoffexperience.freshdesk.com/support/solutions/articles/32000020611-there-is-no-sound-coming-through-the-headphones"
+  ]
+ },
+ {
+  "id": "ms-sd-wrong",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd-wrong",
+  "symptom": "Headphones play the other DJ, or nothing at all",
+  "likely_cause": "They are on the other channel",
+  "first_try": "Switch the channel on the headphones and match the LED color",
+  "next_try": "Check that each transmitter is on. Each one works on its own",
+  "sources": [
+   {
+    "title": "Silence: why is my silent disco audio cutting out",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Silence: why is my silent disco signal fuzzy",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-signal-fuzzy-or-static/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ms-sd-cut",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd-cut",
+  "symptom": "Silent disco sound cuts out across the room",
+  "likely_cause": "The transmitter is low, off to one side or behind metal",
+  "first_try": "Put it in the middle of the room, higher than the crowd",
+  "next_try": "Push both ends of its audio cable home",
+  "sources": [
+   {
+    "title": "Silence: why is my silent disco audio cutting out",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Silence: why is my silent disco signal fuzzy",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-signal-fuzzy-or-static/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These are radio systems. Large metal structures, thick walls, stages and closed booths get in the way of the signal."
+  ],
+  "other_causes": [
+   {
+    "cause": "Low battery",
+    "how_to_tell": "It is only one pair",
+    "what_to_do": "Swap it"
+   },
+   {
+    "cause": "Wrong channel",
+    "how_to_tell": "The LED color does not match the feed you want",
+    "what_to_do": "Change channel"
+   }
+  ],
+  "more_to_try": [
+   "Walk the whole floor with a pair on before guests arrive."
+  ],
+  "more_sources": [
+   "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+   "https://silenceactivations.com/support/setup-troubleshooting/what-to-do-if-silent-disco-headphones-have-low-battery/",
+   "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-signal-fuzzy-or-static/"
+  ]
+ },
+ {
+  "id": "ms-sd-edge",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd-edge",
+  "symptom": "Headphones cut out only at the far end",
+  "likely_cause": "Too far from the transmitter",
+  "first_try": "Move the transmitter closer to the middle",
+  "next_try": "On a Retekess TA003 or TA004, check it is on the high setting",
+  "sources": [
+   {
+    "title": "Silence: why is my silent disco audio cutting out",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Retekess: FAQ for TA003 and TA004 silent disco headphones",
+    "url": "https://retekess.com/blog/FAQ-for-Retekess-TA003-TA004-Silent-Disco-Headphones",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Range depends on the system. Silence gives about 50 yards indoors and up to 500 outdoors in the best conditions. Retekess gives about 300 feet on high and 100 on low for the TA003 and TA004."
+  ],
+  "see_rows": [
+   "ms-sd-cut"
+  ],
+  "more_sources": [
+   "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+   "https://retekess.com/blog/FAQ-for-Retekess-TA003-TA004-Silent-Disco-Headphones"
+  ]
+ },
+ {
+  "id": "ms-sd-fuzz",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd-fuzz",
+  "symptom": "Static or fuzz in all the headphones",
+  "likely_cause": "Something is blocking the radio, or other radio gear is close",
+  "first_try": "Raise the transmitter and move it off metal",
+  "next_try": "Move it away from the wireless mic receivers and other transmitters",
+  "sources": [
+   {
+    "title": "Silence: why is my silent disco signal fuzzy",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-signal-fuzzy-or-static/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Silence calls real radio clashes uncommon. It is usually where the transmitter stands."
+  ],
+  "other_causes": [
+   {
+    "cause": "The audio cable is not fully in",
+    "how_to_tell": "The plug is loose at the mixer or the transmitter",
+    "what_to_do": "Reseat it"
+   },
+   {
+    "cause": "Wireless mics or crew radios are close by",
+    "how_to_tell": "They sit beside the transmitter",
+    "what_to_do": "Keep some space between them"
+   }
+  ],
+  "see_rows": [
+   "ms-rf-walkie"
+  ],
+  "more_sources": [
+   "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-signal-fuzzy-or-static/"
+  ]
+ },
+ {
+  "id": "ms-sd-batt",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd-batt",
+  "symptom": "Headphones fade or switch off late in the night",
+  "likely_cause": "Battery is flat",
+  "first_try": "Swap the pair for a charged one",
+  "next_try": "Switch off the pairs nobody is wearing",
+  "sources": [
+   {
+    "title": "Silence: what if my silent disco headphones have low battery",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/what-to-do-if-silent-disco-headphones-have-low-battery/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Silence says 8 to 12 hours on a full charge. Lower volume stretches it a little."
+  ],
+  "other_causes": [
+   {
+    "cause": "Several pairs die early",
+    "how_to_tell": "The event has not run long",
+    "what_to_do": "Check that they were all fully charged at the start"
+   }
+  ],
+  "more_sources": [
+   "https://silenceactivations.com/support/setup-troubleshooting/what-to-do-if-silent-disco-headphones-have-low-battery/"
+  ]
+ },
+ {
+  "id": "ms-sd-txbatt",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd-txbatt",
+  "symptom": "Retekess TA003 or TA004: all headphones die at once",
+  "likely_cause": "The transmitter ran on its battery and that is flat",
+  "first_try": "Charge the transmitter",
+  "next_try": "It runs about 5 hours on battery. The headphones run about 8",
+  "sources": [
+   {
+    "title": "Retekess: FAQ for TA003 and TA004 silent disco headphones",
+    "url": "https://retekess.com/blog/FAQ-for-Retekess-TA003-TA004-Silent-Disco-Headphones",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ms-sd-all"
+  ],
+  "more_to_try": [
+   "Allow at least 6 hours for a full charge."
+  ],
+  "more_sources": [
+   "https://retekess.com/blog/FAQ-for-Retekess-TA003-TA004-Silent-Disco-Headphones"
+  ]
+ },
+ {
+  "id": "ms-sd-pair",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd-pair",
+  "symptom": "Retekess TA003 or TA004: how to pair more headphones",
+  "likely_cause": "There is no pairing",
+  "first_try": "Press TUNE on the headphones until the channel matches",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Retekess: FAQ for TA003 and TA004 silent disco headphones",
+    "url": "https://retekess.com/blog/FAQ-for-Retekess-TA003-TA004-Silent-Disco-Headphones",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

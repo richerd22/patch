@@ -28,3 +28,19 @@ Test with something playing in the center at a low master level. Swap one thing,
 ### When it is the whole room
 
 If every light on every amp went out together, or a siren is going, stop walking the mixer. It may be the power, the fire system, or a sound level limiter, which can be wired to cut the mains.[^fs-sentry] None of those are fixed at the booth.
+
+### Silent disco
+
+[[TABLE:ms-sd|Silent disco headphones]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ms-sd-one | One pair of headphones is silent, the others work | It is off, turned down or on a channel nobody is sending | Check its power, its volume and its channel | Swap it for a charged pair | ms-soundoff ms-sil-batt |
+| ms-sd-all | Every pair of headphones is silent | The transmitter is off, or nothing is reaching it | Look for the transmitter's power light, then check its channel | Check the mixer's volume and the cable between the two | ms-soundoff ms-silact |
+| ms-sd-wrong | Headphones play the other DJ, or nothing at all | They are on the other channel | Switch the channel on the headphones and match the LED color | Check that each transmitter is on. Each one works on its own | ms-silact ms-sil-fuzz |
+| ms-sd-cut | Silent disco sound cuts out across the room | The transmitter is low, off to one side or behind metal | Put it in the middle of the room, higher than the crowd | Push both ends of its audio cable home | ms-silact ms-sil-fuzz |
+| ms-sd-edge | Headphones cut out only at the far end | Too far from the transmitter | Move the transmitter closer to the middle | On a Retekess TA003 or TA004, check it is on the high setting | ms-silact ms-ret-faq |
+| ms-sd-fuzz | Static or fuzz in all the headphones | Something is blocking the radio, or other radio gear is close | Raise the transmitter and move it off metal | Move it away from the wireless mic receivers and other transmitters | ms-sil-fuzz |
+| ms-sd-batt | Headphones fade or switch off late in the night | Battery is flat | Swap the pair for a charged one | Switch off the pairs nobody is wearing | ms-sil-batt |
+| ms-sd-txbatt | Retekess TA003 or TA004: all headphones die at once | The transmitter ran on its battery and that is flat | Charge the transmitter | It runs about 5 hours on battery. The headphones run about 8 | ms-ret-faq |
+| ms-sd-pair | Retekess TA003 or TA004: how to pair more headphones | There is no pairing | Press TUNE on the headphones until the channel matches | - | ms-ret-faq |

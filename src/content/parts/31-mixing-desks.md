@@ -57,6 +57,15 @@ The big digital desk at the back of the room, the small analog one behind the ba
 | md-qlio | Yamaha QL: rack has no input | Unit ID or DIP switches set after power-up, or wrong | Look for the SIG light on the rack | Power down, set ID and switches, power up | md-qlom |
 | md-phantom | Condenser mic or active DI is dead on a Yamaha | Master phantom is off as well as the channel's | Mute the channel, then turn +48V Master on in SETUP, then the channel's | On a QL the rack has its own +48V master | md-tfqg md-dm3ts md-qlom md-x32 |
 
+[[TABLE:ms-snake|Dead lines on a snake or stage box]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ms-sn-one | One channel on the snake is dead | Desk channel, snake line, mic cable or mic | At the desk, plug a working line into the dead channel | Desk is fine: at the stage box, plug a working mic into the dead socket | ms-ww |
+| ms-sn-many | A whole row of channels is dead on a digital desk | The channels are listening to another device | Open the input patch and pick the box the mics are in | - | ms-yam-tr2 |
+| ms-sn-out | Digital desk: a mix has level and its output socket is silent | The mix is patched to another socket | Check the output patch | - | ms-yam-tr2 |
+| ms-sn-amp | One amp of several gets no signal | The fault is somewhere between the desk and that amp | Swap left and right, starting at the desk | The point where the fault changes sides is the bad one | ms-ww |
+
 [[TABLE:md-scene|Scenes, shows and safes]]
 
 | id | Symptom | Likely cause | First try | Next try | Source |

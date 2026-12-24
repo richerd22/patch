@@ -1,0 +1,151 @@
+[
+ {
+  "id": "ov-px-color",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-px-color",
+  "symptom": "LED strip shows the wrong color. Red comes out green",
+  "likely_cause": "Strips are wired in different color orders",
+  "first_try": "WLED: Config, LED Preferences, Hardware Setup. Change the color order",
+  "next_try": "Try BRG first, then the others",
+  "sources": [
+   {
+    "title": "Adafruit: WLED config",
+    "url": "https://learn.adafruit.com/programmable-12v-outdoor-cafe-lights/wled-config",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The red, green and blue parts are not wired in the same order on every strip."
+  ],
+  "other_causes": [
+   {
+    "cause": "Colors look random, not just swapped",
+    "how_to_tell": "Odd mixes all over",
+    "what_to_do": "The strip type is wrong, such as RGB against RGBW. Pick the right one"
+   }
+  ],
+  "more_to_try": [
+   "Set the picker to solid red and change the order until the strip is red."
+  ],
+  "more_sources": [
+   "https://learn.adafruit.com/programmable-12v-outdoor-cafe-lights/wled-config"
+  ]
+ },
+ {
+  "id": "ov-px-none",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-px-none",
+  "symptom": "LED strip does not light at all",
+  "likely_cause": "The controller has the wrong pin, or is on the wrong end",
+  "first_try": "Check the data wire goes to the end marked IN",
+  "next_try": "Check the pin number in LED Preferences",
+  "sources": [
+   {
+    "title": "Adafruit: WLED config",
+    "url": "https://learn.adafruit.com/programmable-12v-outdoor-cafe-lights/wled-config",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ov-px-hot"
+  ],
+  "more_to_try": [
+   "Strips are not always marked well. Try the data wire on the other end."
+  ],
+  "more_sources": [
+   "https://learn.adafruit.com/programmable-12v-outdoor-cafe-lights/wled-config"
+  ]
+ },
+ {
+  "id": "ov-px-half",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-px-half",
+  "symptom": "Only half the LED strip lights",
+  "likely_cause": "The controller has the wrong count",
+  "first_try": "Fix the length in LED Preferences",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Adafruit: WLED config",
+    "url": "https://learn.adafruit.com/programmable-12v-outdoor-cafe-lights/wled-config",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ov-px-after",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-px-after",
+  "symptom": "LED strip works up to one point, then is dead or wrong",
+  "likely_cause": "One pixel failed. Every one after it goes too",
+  "first_try": "Swap that section for a spare",
+  "next_try": "The rest of the strip is not damaged",
+  "sources": [
+   {
+    "title": "Adafruit: NeoPixel best practices",
+    "url": "https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each pixel passes the signal to the next one."
+  ],
+  "see_rows": [
+   "ov-px-half"
+  ],
+  "more_to_try": [
+   "Build it from short sections with plugs, so one can be swapped."
+  ],
+  "more_sources": [
+   "https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices"
+  ]
+ },
+ {
+  "id": "ov-px-hot",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-px-hot",
+  "symptom": "LED strip controller gets hot or keeps restarting",
+  "likely_cause": "Power and ground may be swapped",
+  "first_try": "Unplug it right away",
+  "next_try": "Check those two wires before it goes on again",
+  "sources": [
+   {
+    "title": "Adafruit: WLED config",
+    "url": "https://learn.adafruit.com/programmable-12v-outdoor-cafe-lights/wled-config",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This can kill the controller quickly."
+  ],
+  "more_sources": [
+   "https://learn.adafruit.com/programmable-12v-outdoor-cafe-lights/wled-config"
+  ]
+ },
+ {
+  "id": "ov-px-flick",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-px-flick",
+  "symptom": "LED strip is unreliable on a long wire",
+  "likely_cause": "The data signal is weak by the time it arrives",
+  "first_try": "Put the controller within a meter or two of the first pixel",
+  "next_try": "A 3.3 V controller needs a level shifter for a 5 V strip",
+  "sources": [
+   {
+    "title": "Adafruit: NeoPixel best practices",
+    "url": "https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The strip and the controller have separate power supplies",
+    "how_to_tell": "Two power bricks",
+    "what_to_do": "Their grounds must be joined"
+   }
+  ],
+  "more_sources": [
+   "https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices"
+  ]
+ }
+]

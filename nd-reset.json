@@ -1,0 +1,123 @@
+[
+ {
+  "id": "nd-rs-3000",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-rs-3000",
+  "model": "CDJ-3000",
+  "goes_dark_by_itself": "After 4 hours",
+  "turn_that_off": "AUTO STANDBY, OFF",
+  "factory_settings": "Utility, DEFAULT. Not during playback. It restores the settings marked in the manual's table",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-rs-3000x",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-rs-3000x",
+  "model": "CDJ-3000X",
+  "goes_dark_by_itself": "After 20 minutes",
+  "turn_that_off": "Power Management, Never",
+  "factory_settings": "Utility, Restore Defaults, Ok",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-rs-1000",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-rs-1000",
+  "model": "XDJ-1000MK2",
+  "goes_dark_by_itself": "After more than 4 hours",
+  "turn_that_off": "AUTO STANDBY, OFF",
+  "factory_settings": "Utility, DUPLICATION, DEFAULT",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dk-settings"
+  ],
+  "more_to_try": [
+   "Wait at least 10 seconds after a change before you turn the player off, or it may not be saved."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-rs-rx3",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-rs-rx3",
+  "model": "XDJ-RX3",
+  "goes_dark_by_itself": "After 20 minutes",
+  "turn_that_off": "POWER MANAGEMENT, NEVER",
+  "factory_settings": "None in the manual",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-rs-az",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-rs-az",
+  "model": "XDJ-AZ",
+  "goes_dark_by_itself": "After 20 minutes",
+  "turn_that_off": "Power Management, Never",
+  "factory_settings": "Utility, Restore Defaults, Ok",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-rs-opus",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-rs-opus",
+  "model": "OPUS-QUAD",
+  "goes_dark_by_itself": "After 4 hours",
+  "turn_that_off": "Auto Standby, Off",
+  "factory_settings": "Utility, Default, Ok",
+  "sources": [
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-rs-sc6",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-rs-sc6",
+  "model": "Denon DJ SC6000, SC5000",
+  "goes_dark_by_itself": "Screen saver only",
+  "turn_that_off": "Screen Saver Time, Off",
+  "factory_settings": "Settings, About / Update, Factory Reset",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

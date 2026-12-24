@@ -44,6 +44,22 @@ Decks, lights, video, sound and the stream may all share one network. When three
 
 Which Wi-Fi channels are legal, and how loud they can be, depends on the country.[^app-wifi] A router set up for another country may use channels that are not allowed where you are.
 
+[[TABLE:pp-net|Login pages, routers, hotspots and card readers]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| pp-captive | Joined the venue or hotel Wi-Fi and the login page never shows | The network wants you to log in or accept terms first | iPhone: Settings, Wi-Fi, tap the network and wait for the login page | Tap the More Info button next to the name, then Join Network | pp-ap-captive |
+| pp-reboot | Wi-Fi works, internet is dead for everybody | The link to the internet provider needs a fresh start | Ask first. Then unplug the router, then the modem, and wait 30 seconds | Modem in first. When its lights stop blinking, the router. Give it a few minutes | pp-ms-wifi |
+| pp-resetbtn | Someone held the router's reset button and the Wi-Fi name is gone | That was a factory reset. It wipes every setting | The default login is on the label under a TP-Link router | It needs the internet settings again, or a saved backup file | pp-tp-reset |
+| pp-tworouters | You added your own router and half the gear cannot see the other half | Two routers make two private networks | Put everything that has to talk on one router | Set the second to access point mode, or the first to bridge mode | pp-net-two pp-net-fix |
+| pp-wifidrop | Wi-Fi keeps dropping. The cable is fine | Interference, a bad spot for the router, or crowded channels | Move the router up high, away from microwaves, fridges and Bluetooth gear | Join the 5 GHz band | pp-tp-drop |
+| pp-tablet | Setting up a router for a tablet mixer | Hundreds of phones will try to join it | Hide the network name, set a password, use 5 GHz | Put it above people's heads. One engineer uses a stand at about 7 feet (2 m) | pp-psw-tab |
+| pp-hotspot | iPhone hotspot does not show up on the laptop | It is switched off, or the carrier does not allow it | Settings, Personal Hotspot, Allow Others to Join. Stay on that screen | Turn on Maximize Compatibility if you have it. Or use a USB cable | pp-ap-hot |
+| pp-nocall | No phone signal in the basement and you need to call | No coverage down there | Join the venue Wi-Fi. iPhone: Settings, Cellular, Wi-Fi Calling | Move, or go outside | pp-ap-wcall pp-goo-net |
+| pp-streamset | You plan to play the whole set from streaming on venue Wi-Fi | One lost connection and you have no tracks | Put the tracks you cannot do without on the machine or a stick, as files | A backup on a second device or drive | pp-vdj-wed |
+| pp-reader | Card reader will not connect. Square, over Bluetooth | Flat battery, too far away, or Bluetooth is stuck | Bring it within 10 feet (3 m). Turn the phone's Bluetooth off and on | Charge it 20 minutes, then hold its button for 20 seconds | pp-sq-rd |
+| pp-readerlost | Taking card payments offline and somebody wants to reset the app | Payments not yet uploaded live on that device | Do not sign out, delete the app or factory reset. Those payments are lost for good | Get it online. Square gives you 72 hours from the first one | pp-sq-rd |
+
 [[TABLE:ports|Ports and addresses]]
 
 | id | Protocol | Port | Address range or group | How it travels | Source |

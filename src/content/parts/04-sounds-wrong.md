@@ -34,3 +34,27 @@ The makers do not agree on a target. AlphaTheta says peaks around 0 dB on its DJ
 Headphones settle it. They tap the sound inside the mixer, before the PA. If it is wrong in the headphones, nothing after the mixer is to blame.
 
 For what the speakers are doing, see [The Stack](https://stack.cold.fyi/).
+
+### Recording the set
+
+[[TABLE:ms-rec|Recording is silent, distorted, split or lost]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ms-rec-rbsil | rekordbox recorded the set and the file is silent | The recording level is at zero, or the wrong input is picked | Turn up the recording level knob and watch its meter | Preferences, Audio, Input channels, Input Record. Pick your mixer | rb-faq5 |
+| ms-rec-rbstop | rekordbox stopped recording in the middle of the set | It stops by itself after 20 seconds of silence | Start it again | Preferences, Recordings. Set the start and stop to the button | sw2-rb-man |
+| ms-rec-rbsplit | rekordbox cut the recording into many files, or never split it | The silence settings do not fit the music | Too many files: lower Silence Level Threshold | Then make When silence continues for longer. Do the opposite if it never splits | rb-faq5 |
+| ms-rec-ser | Serato recording is silent or distorted | Wrong recording input, or the level is in the red | Pick MIX in the REC panel | Set the level so the meter sits high in the yellow | sw2-serato-g4m |
+| ms-rec-serlost | Serato recording is gone after closing the program | It was never saved | Look for the Recording temp folder | Next time type a name and press SAVE before you close it | sw2-serato-g4m |
+| ms-rec-nomic | The MC is missing from the recording | The mixer is set to leave the mic out of REC OUT | DJM-A9: Utility, MIC TO REC OUT, EXCLUDE MIC to OFF | Recording over USB: pick REC OUT with MIC | djma9-man |
+| ms-rec-line | Mixer into a handheld recorder is badly distorted | A line signal is going into a mic input | Set the recorder's input to line | Zoom H4essential: use TRS plugs, not XLR. Zoom H5: turn PAD on | ms-dr40xp ms-h4ess ms-h5 |
+| ms-rec-hot | Recorder still distorts with its input turned down | The signal is too hot before it gets there | Turn down the output that feeds the recorder | On a Zoom H5 check PAD as well | ms-dr40xp ms-h5 |
+| ms-rec-level | What level to record a set at | Makers differ | Loudest part of the night at about -12 dB on a Zoom H5 | Audacity's manual says peaks around -6 dB | ms-h5 ms-aud-rec |
+| ms-rec-wont | Handheld recorder will not start | HOLD is on, the card is locked or full, or it is only paused | Slide HOLD off, then check the lock tab on the SD card | Tascam DR-40XP: a blinking REC light means paused | ms-h5 ms-dr40xp |
+| ms-rec-two | One long set came out as two or more files | The recorder starts a new file at 2 GB | Keep every part. The sound runs on into the next file | On a Zoom H4essential there is no gap between them | ms-h4ess ms-h5 ms-dr40xp |
+| ms-rec-dead | Recorder lost power and the file will not play | The take was cut off before it was finished | Zoom H4essential: play it on the recorder, which repairs it | Zoom H5: PROJECT, REBUILD, for a multi-file project | ms-h4ess ms-h5 |
+| ms-rec-phantom | About to plug a mixer into a recorder's XLR sockets | Phantom power may be on | Switch phantom off on the recorder first | - | ms-dr40xp |
+| ms-rec-mac | Mac records a flat line from the mixer | The app has no permission to use audio inputs | Quit it. System Settings, Privacy & Security, Microphone, on | Open the app and try again | ms-ap-rec |
+| ms-rec-skip | Audacity recording has little gaps in it | The disk cannot keep up | Record to the laptop's own drive, not a USB one | Close everything else and minimize the window | ms-aud-rec |
+| ms-rec-crash | Audacity crashed in the middle of recording | It may still have it | Open it again and press Recover Selected | Save the project straight away. Discard cannot be undone | ms-aud-crash |
+| ms-rec-phone | Recording the mixer on an iPhone or iPad | It needs a mixer that sends sound over USB, or an audio interface | DJM-REC and one USB cable, on a mixer that app lists | Update the mixer's firmware first | ms-djmrec |

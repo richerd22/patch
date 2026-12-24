@@ -23,6 +23,9 @@
 | co-exclusive | djay on Windows drops out | Another program and exclusive mode | Sound > Properties > Advanced, flip "Allow applications to take exclusive control of this device" and compare | Try the other audio driver, WASAPI or ASIO | djay-drop motu-win |
 | co-rate | Crackle after changing interface or settings | Sample rate set differently in Windows and the software | Set both to the same rate | 44.1 kHz is the CD rate and 48 kHz is common on pro gear. Pick one for both | ni-win |
 | co-plug-wiggle | One channel cuts out when a cable is touched | A bad cable or a loose RCA | Swap that cable now | Mark the bad one and take it out of the booth | yam-live1 |
+| ms-co-gate | A mic or channel chatters on and off | Noise gate threshold is too high | Lower the threshold | If it stays, swap the cable | ms-yam-tr2 |
+| ms-co-dclick | Dante audio clicks and pops | Two devices on different sample rates, or a clock problem | Check that everything is on one rate, 44.1 or 48 kHz | In Dante Controller, delete the subscription and make it again | ms-qs-click |
+| ms-co-dgone | Dante devices show up and then vanish, and the sound goes with them | A network fault, such as two devices on one IP address | Look for doubled addresses and swap the suspect cable | Laptop: check that a firewall or VPN is not in the way | ms-qs-disc |
 
 ### Mid-show
 

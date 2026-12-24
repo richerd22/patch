@@ -37,6 +37,26 @@ Nights when the gear is not the only problem and someone in the booth has to act
 | on-strobe-ill | A guest says the strobe is making them ill | Flashing light can trigger a seizure in some people | Stop the strobe | Tell them to cover one eye with a palm and turn away. Eyes stay open | epi-act epi-uk |
 | on-strobe-ask | A guest asks whether there are strobes tonight | They may be photosensitive | Tell them before they go in. Epilepsy Action tells people to ask, because shows do not always warn | HSE recommends four flashes a second or fewer in clubs, says the Epilepsy Society | epi-act epi-uk |
 
+[[TABLE:pp-hurt|Choking, bleeding, burns, drink and drugs]]
+
+The steps are the health services' own, in their order. They are for adults. Call your local emergency number when the row says so.
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| pp-choke | Someone is choking | The airway is partly or completely blocked | Ask "are you choking?" If they can breathe, speak or cough, get them to keep coughing | If coughing fails, five sharp back blows, then five abdominal thrusts. Not cleared: call your local emergency number and repeat both | pp-sja-choke |
+| pp-bleed | Someone is bleeding badly | Losing a lot of blood can lead to shock, which is a threat to life | Gloves if you have them. Press firmly on the wound with a clean, non-fluffy cloth | A helper calls your local emergency number. On your own, put the phone on speaker and keep pressing | pp-sja-bleed |
+| pp-inwound | There is glass or a knife still in the wound | It may be plugging the hole | Leave it in. Press on either side of it | A helper calls your local emergency number | pp-sja-bleed |
+| pp-burn | Someone got burned on a hot light, a drink or a machine | Heat, a hot liquid or steam. Electricity and chemicals burn too | Cool running water for 20 minutes, as soon as possible | Large, deep, on the face, genitals or bottom, or from electricity or a chemical: call your local emergency number | pp-nhs-burn |
+| pp-spiked | Someone thinks their drink was spiked | Alcohol or drugs put in without their knowledge | Tell venue staff and the police. Get them somewhere safe. Someone stays with them all the time | Call an ambulance if they get worse in any way | pp-sja-spike pp-bhc-spike |
+| pp-od | Someone took something and is in trouble | A drug overdose | Call your local emergency number now if they will not wake, struggle to breathe or have stopped, have blue lips or fingertips, or have a seizure | Stay with them. Not breathing: start CPR. The operator talks you through it | pp-frank pp-sja-od |
+| pp-nowake | They will not wake up but they are breathing normally | The smell of drink can hide a head injury, a stroke, a heart attack or low blood sugar | On their side, in the recovery position, head tilted back | Call your local emergency number. Watch their breathing until help comes | pp-sja-recov pp-sja-alc |
+| pp-drunk-ill | Someone is very drunk, confused and being sick | It may be alcohol poisoning | Reassure them. Cover them with a coat. Check for injuries, above all to the head | Recovery position so they do not choke. If you are worried or unsure, call your local emergency number | pp-sja-alc |
+| pp-panic | Someone is panicking or seeing things after taking something | The drug | A quiet, calm space, away from bright lights and loud noise | Speak calmly, encourage slow deep breaths, stay until they feel better | pp-frank |
+| pp-head | Someone fell and hit their head | Any head injury can be serious | Sit them down. Hold something cold on it | Confused, not alert or not responding: call your local emergency number | pp-sja-head |
+| pp-asthma | Someone cannot get their breath and has an inhaler | An asthma attack | Their own reliever inhaler, usually blue. Slow, deep breaths. Sit them down | No inhaler, a first attack, or getting worse: call your local emergency number | pp-sja-asthma |
+| pp-allergy | Lips, mouth or throat swell up after food or a sting | A severe allergic reaction, anaphylaxis | Use their adrenaline auto-injector if they have one. Then call your local emergency number | Lie them down. No standing or walking, even if they feel better | pp-nhs-anaph |
+| pp-cold-ill | Someone is soaked, shivering and slurring after hours outdoors | Hypothermia, body temperature under 35 C | Call your local emergency number. Get them indoors or into shelter | Wet clothes off, blanket on, head covered. Keep them awake | pp-nhs-cold |
+
 [[TABLE:on-hearing|Your ears]]
 
 | id | Symptom | Likely cause | First try | Next try | Source |
@@ -100,6 +120,22 @@ In Great Britain an employer has to give out hearing protection when the average
 | on-android-gone | Android phone is missing | Left behind, or stolen | Open Find Hub in any browser, or on a friend's phone as a guest | It needs power, a connection and a Google account signed in | on-goo-find |
 | on-accounts | The laptop is gone for good | Your logins are on it | Change your Apple, email, bank and shopping passwords | You can erase a Mac from a distance. After that you cannot find it | on-ap-lost |
 
+[[TABLE:pp-travel|Flying, borders and bags]]
+
+Airlines can be stricter than the rules below. Check yours before you pack.[^pp-iata]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| pp-fly-batt | Can I put a power bank or spare batteries in my checked bag? | No. A battery fire in the hold cannot be reached | In your carry-on, every one of them | Tape over the terminals, or keep each in its own bag | pp-faa pp-iata |
+| pp-fly-many | How many power banks can I fly with? | A new international rule took effect on 27 March 2026 | Two per person, as the UK regulator gives it | Do not charge them on board. They should not charge other things on board either | pp-caa-uk |
+| pp-fly-big | The battery is bigger than 100 Wh | That is the size limit without approval | Ask the airline before the day. Over 100 and up to 160 Wh needs its approval | Not printed on it? Volts times amp hours is Wh | pp-faa pp-caa-uk |
+| pp-fly-gate | They are taking your carry-on at the gate | It has to go in the hold | Take out the power banks and spare batteries. IATA says devices too | Keep them with you in the cabin | pp-faa pp-iata |
+| pp-fly-hot | Laptop or power bank is hot, swelling or smoking on the plane | Lithium batteries can overheat without warning | Tell the crew at once. Switch it off if you can | Do not cool it or move it yourself | pp-iata pp-faa |
+| pp-fly-ctrl | Can I take my DJ controller as hand luggage? | It may or may not count as an instrument | Read your airline's own rules. They vary widely | Board early. Cabin space goes to whoever gets there first | pp-ddt-fly pp-us-instr |
+| pp-bag | Your bag with the gear did not arrive | It is delayed or lost | Report it to the airline straight away. The form at the airport is called a property irregularity report | You still have to claim after that, and there are deadlines | pp-citad pp-cta |
+| pp-stolen | DJ gear was stolen | - | Report it to the police with the serial numbers | A phone or laptop went too? Lock it from another device | on-ap-lost pp-immob |
+| pp-carnet | Customs wants papers for your gear | Goods that cross a border can owe duty, even for one show | Ask the carnet office in your country before the trip. Over 80 countries accept an ATA Carnet | Show it at every border, both ways | pp-ata pp-ata-us pp-ata-uk |
+
 [[TABLE:on-crowd|Neighbors, crowd and stacks]]
 
 | id | Symptom | Likely cause | First try | Next try | Source |
@@ -112,6 +148,28 @@ In Great Britain an employer has to give out hearing protection when the average
 | on-walk | A speaker is creeping across the stage | It moves by its own vibration on a slippery floor | Turn it down and keep people out of the way | Whoever set it up secures it so it cannot move or fall off | jbl-eon on-omni-sub |
 | on-stack | A stack of speakers is leaning or rocking | Not held against slipping and tipping, or stacked in a way the maker does not allow | Keep everyone clear of it. Bass down | The crew that built it deals with it. If it puts people at risk, stop the show | on-omni-sub gf-rcfg on-hse-inc |
 | on-hung | A speaker hangs by its handle | Handles are not made for that. Only the proper anchor points are | Clear everyone from under it | Only a qualified installer touches it | gf-rcfg |
+
+[[TABLE:pp-people|Booth and crowd trouble]]
+
+If anyone is in danger, call your local emergency number first.
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| pp-drunk | Drunk person will not leave the DJ booth alone | They want a song or a chat | Stay polite and do not argue. Hold up a finger, one minute, and finish the mix | Ask for security beside the booth | pp-hh-req |
+| pp-grab | Someone grabbed the mixer or leaned on the decks | The gear is within reach of the crowd | Get staff or a guest you trust to keep people back | Then check what moved. See [ten seconds](/handover/#step-up) | pp-alive pp-hh-req on-hse-evel |
+| pp-threat | Someone is threatening or swearing at you | HSE counts abuse and threats as violence at work, not only hitting | Use what the venue taught you to calm it down. Do not argue back | If they get angrier, think about the police. Tell whoever hired you, even if it was only words | pp-hse-viow pp-hse-ind69 pp-hh-req pp-brad-ang |
+| pp-fight | A fight breaks out on the dance floor | - | Tell security or whoever runs the night where it is | Do what the person giving the orders tonight says. See [who decides](#on-stop-who) | pp-hse-crin on-hse-inc |
+| pp-grope | Someone keeps touching you or making sexual comments while you play | Sexual harassment. A customer can do it as well as a boss | Tell the venue. In the UK whoever hired you must take steps to prevent it, and that covers the self-employed | Write down what happened, when, where and who saw it | pp-acas pp-hse-ind69 |
+| pp-angela | A guest at the booth says someone will not leave them alone | They may ask for "Angela". It is a code some venues use | Get venue staff. They take the guest out of sight of that person and ask what they want to do | Staff ask the other person to leave. The guest does not leave in their sight | pp-brad-ang |
+| pp-weapon | Someone has a gun or a knife | - | Run if there is a safe route. Leave your things | Cannot run? Hide, stay quiet, phone silent with vibrate off. Call your local emergency number when it is safe | pp-rht on-hse-inc |
+| pp-full | Too many people in the room | More are in than the exits or the space allow | Tell whoever counts at the door. The safe number is theirs to give | Ask them to look at the exits, the stairs and the front of the stage | pp-hse-crmoni pp-hse-venue |
+| pp-crushsign | Crowd moves and stops, moves and stops, and faces look scared | Too many people in one spot. Five or six to a square meter is where trouble starts | Tell security now, and say where | See [the crowd is pushing](#on-lean) | pp-sciam pp-hse-crmoni |
+| pp-crushme | You are stuck in a crush | The crowd moves you, not you | Go with it. Do not push against it. Do not bend down for anything | Keep your arms bent in front of your chest. Work forward and sideways to the edge if it thins out | pp-sciam |
+| pp-child | A lost child is at the booth | - | Keep them with you and reassure them. Get two members of staff | Do not say the child's name on the mic or an open radio | pp-cam-child |
+| pp-childgone | A parent says their child is missing | - | Tell whoever runs the event. A member of staff stays with the parent | Staff check who somebody is before a child goes with them | pp-cam-child |
+| pp-wind | Wind is moving the canopy, the screen or the stands | Each structure is only safe up to a set wind | Tell whoever put it up and whoever runs the event. They act if it could blow over | Measure it with a wind meter on site. A phone app does not know your field | pp-purp pp-hse-infl |
+| pp-slip | Floor by the booth is wet and people slip | Spills or bad weather | Clean it up now | Mark it until it is dry. Keep it lit | pp-ccohs |
+| pp-sweat | Turntable or deck acts up in a hot, damp room | Water drops can form inside when the room warms up fast or cold air blows on it | Move it out of the air conditioner's blast | Pioneer DJ says off for 1 to 2 hours for a PLX-1000 | plx-man |
 
 ## When the music has to stop
 

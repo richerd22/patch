@@ -26,6 +26,26 @@
 | us-names | Track names are garbage characters | Language setting | Set the language on the deck | Play by position. The audio is fine | cdj3k-man |
 | us-wholelib | Playlists vanished from the stick after moving to rekordbox 6 | The update reset the sync settings for that stick | Set the stick up again in SYNC MANAGER | | rb-ts6 |
 
+[[TABLE:nd-sticks|Sticks: ejecting, old playlists, missing hot cues]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| nd-st-stop | Stick will not eject, or its light keeps blinking | The light means the deck and the stick are still talking | Hold USB STOP until the light stops blinking | Do not pull it while it blinks. The library on it can be lost | cdj3k-man xdjaz |
+| nd-st-opus | No button to eject a stick from an OPUS-QUAD | It is on the screen | Press SOURCE, pick the stick, touch USB STOP | Pull it straight out once it has left the list | opus2 |
+| nd-st-yank | Stick was pulled out while its track was playing. CDJ-3000X or XDJ-AZ | A track the deck has finished caching plays on, with limits | Let it play and get another deck ready | If it loops a few beats, load any track to clear it | cdj3x xdjaz |
+| nd-st-macej | Mac will not eject the stick | An app or another user may still have a file open on it | Quit the DJ app, then use the eject button next to its name in the Finder sidebar | - | nd-ap-conn |
+| nd-st-winej | Windows shows no way to eject the stick | The icon is hidden | Taskbar, Show hidden icons, right-click Safely Remove Hardware and Eject Media | Settings, Personalization, Taskbar, Other system tray icons turns it on | nd-ms-usbdrv |
+| nd-st-loose | Stick is loose or keeps cutting out | Not in straight, or it is on an extension lead | Push it in straight until it stops. Take the extension out | Do not force the port cover. It can break | cdj3x xdjaz |
+| nd-st-nohot | Hot cues are missing on the deck. They are in rekordbox | Hot Cue Auto Load is off on that deck | CDJ-3000 or 3000X: press CALL/DELETE, then the blinking pads | Utility settings, HOT CUE AUTO LOAD, ON | cdj3k-man cdj3x |
+| nd-st-nohotrx | Hot cues are missing on an XDJ-RX3 or XDJ-AZ | Same setting | Press HOT CUE/CALL, then the blinking pads | Utility settings, HOT CUE AUTO LOAD, ON | xdjrx3 xdjaz |
+| nd-st-oldlist | Playlists on the stick are old | The stick has the version you last exported | In rekordbox, drag the playlist to the stick again | Tick the playlist for that stick in SYNC MANAGER. It then follows your changes | sw2-rb-man |
+| nd-st-cuesback | Cues you set on the club deck are not in rekordbox at home | They are on the stick only | EXPORT mode, SYNC MANAGER, pick the stick, click the arrow to the left of Device | Not possible for tracks exported from another computer | sw2-rb-man |
+| nd-st-hist | HISTORY is missing on the deck | No stick or card is in it | Put a stick in | At home, rekordbox saves the history when you plug that stick in | cdj3k-man sw2-rb-man |
+| nd-st-fw330 | CDJ-3000 shows no playlists or tracks from a good stick | Firmware 3.30, from October 2025, did this with some sticks | Play from another deck. The maker says nothing on the stick was deleted | Ask the owner to change the firmware. The maker withdrew 3.30 | nd-3k-330 nd-3k-331 |
+| nd-st-7212 | Tracks exported with rekordbox 7.2.12 will not load | A fault in that version. It was withdrawn in March 2026 | Play from a stick made with another version | Leave 7.2.12, then export those tracks again | nd-djt-7212 |
+| nd-st-repair | Stick looks corrupted. Files on it are damaged | Errors in its file system | On a Mac: Disk Utility, View, Show All Devices, pick it, First Aid | If it says the disk is about to fail, copy off what you can and replace it | nd-ap-repair |
+| nd-st-format | Stick has the wrong format and you must wipe it | Formatting erases everything on it | Copy the music off first | Mac: Disk Utility, Erase. Windows: right-click it in File Explorer, Format. Pick exFAT or FAT32 | nd-en-reform |
+
 ## Which decks read what
 
 [[TABLE:usb-formats|Stick formats each deck reads, as of December 2026]]

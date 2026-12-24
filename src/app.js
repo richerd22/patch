@@ -117,15 +117,25 @@
   var q = $("q"), rd = $("rows-data");
   if (!q || !rd) return;
   var data = JSON.parse(rd.textContent), rows = data.r, ch = data.c, btn = "", shown = 25;
-  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has didnt didn't isnt isn't cant can't dont don't up working work works worked broken broke problem issue issues help please fix ";
+  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has didnt didn't isnt isn't cant can't dont don't up too get gets went working work works worked broken broke problem issue issues help please fix ";
   var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
     lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl",
     beamer: "projector", static: "crackl", popping: "crackl", frozen: "froze", freezing: "froze", freeze: "froze", squeal: "howl", feedback: "howl", screech: "howl", movers: "moving", cord: "cable", lead: "cable", wire: "cable", pc: "laptop", iphone: "phone", android: "phone", thumbdrive: "usb", flashdrive: "usb", karaoke: "backing", breakers: "breaker", fuse: "breaker", wall: "led",
-    beatgrid: "grid", grid: "beatgrid", grids: "grid", sub: "bass", subs: "sub", subwoofer: "sub", woofer: "sub", eject: "remove", bluescreen: "restart", dongle: "adapter", karaoke: "words", police: "officer", neighbors: "neighbor", neighbours: "neighbor", vocalist: "sing", mc: "mic", overheating: "hot", overheat: "hot", smell: "smoke", upside: "flip", wallpaper: "desktop picture", background: "desktop", crashed: "crash", iem: "in-ear", ears: "in-ear", inears: "in-ear", spilled: "drink", spill: "drink", beer: "drink", fainted: "faint", collapsed: "faint", passed: "faint", noshow: "arrived", powerpoint: "powerpoint", ppt: "powerpoint", keynote: "keynote", singer: "sing", movinghead: "moving", spark: "spark", sparkular: "spark", generator: "generator", genny: "generator", stolen: "lost", evacuate: "evacuat", police: "officer", neighbor: "neighbour", neighbour: "neighbor", quieter: "noise" };
+    beatgrid: "grid", grid: "beatgrid", grids: "grid", sub: "bass", subs: "sub", subwoofer: "sub", woofer: "sub", eject: "remove", bluescreen: "restart", dongle: "adapter", karaoke: "words", police: "officer", neighbors: "neighbor", neighbours: "neighbor", vocalist: "sing", mc: "mic", overheating: "hot", overheat: "hot", smell: "smoke", upside: "flip", wallpaper: "desktop picture", background: "desktop", crashed: "crash", stagebox: "stage box", flooding: "water", flood: "water", leak: "water", froze: "frozen", hang: "frozen", beachball: "frozen", beach: "frozen", spinning: "frozen", hung: "frozen", iem: "in-ear", ears: "in-ear", inears: "in-ear", spilled: "drink", spill: "drink", beer: "drink", fainted: "faint", collapsed: "faint", passed: "faint", noshow: "arrived", powerpoint: "powerpoint", ppt: "powerpoint", keynote: "keynote", singer: "sing", movinghead: "moving", spark: "spark", sparkular: "spark", generator: "generator", genny: "generator", stolen: "lost", evacuate: "evacuat", police: "officer", neighbor: "neighbour", neighbour: "neighbor", quieter: "noise" };
   rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
   /* a word counts for more when few rows have it, and when it starts a word */
-  function at(hay, w) { var i = hay.indexOf(w); if (i < 0) return 0; while (i > -1) { if (!i || !/[a-z0-9]/.test(hay[i - 1])) return 1; i = hay.indexOf(w, i + 1); } return 0.4; }
-  function rare(w) { var n = 0; rows.forEach(function (r) { if (at(r.S, w) === 1) n++; }); return 1 + Math.log(rows.length / (n + 1)) / 4; }
+  /* whole word or plain ending 1, start of a longer word 0.6, inside a word 0.15 */
+  function at(hay, w) {
+    var i = hay.indexOf(w), b = 0;
+    while (i > -1) {
+      if (i && /[a-z0-9]/.test(hay[i - 1])) b = Math.max(b, 0.15);
+      else if (/^(s|es|ed|d|ing|er|ers|ning|ping|ting)?($|[^a-z0-9])/.test(hay.slice(i + w.length, i + w.length + 5))) return 1;
+      else b = 0.6;
+      i = hay.indexOf(w, i + 1);
+    }
+    return b;
+  }
+  function rare(w) { var n = 0; rows.forEach(function (r) { if (at(r.S, w) >= 0.6) n++; }); return 1 + Math.log(rows.length / (n + 1)) / 4; }
   /* a word no row has is read as the closest one that some row does */
   var vocab = {}, fixed = "", typed = "";
   rows.forEach(function (r) { (r.S + " " + r.A + " " + r.T + " " + r.Z).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) vocab[w] = (vocab[w] || 0) + 1; }); });
@@ -150,7 +160,43 @@
     words1.forEach(function (v) { var d = dist(w, v, m); if (d < bd || (d === bd && d <= m && vocab[v] > (vocab[best] || 0))) { bd = d; best = v; } });
     return bd <= m ? best : w;
   }
+  /* set phrases go straight to their row, whatever the word count says */
+  var PIN = [
+    [/^(no (sound|music|audio)|(sound|music)( is)?( not| isn.?t| stopped)? ?work\w*|its? silent)$/, "master-down ns-everything channel-input wrong-output power-loose"],
+    [/^(the )?(mic|microphone)( is)?( not|n.?t| wont| won.?t| doesn.?t| isn.?t| stopped)? ?(work\w*|dead|silent|broken|on)?$|^no mic( sound)?$/, "mi-mic-button mi-dead-wired mi-cable"],
+    [/^(usb|stick|usb stick)( is)? ?(not|wont|won.?t|doesn.?t|isn.?t)? ?(read\w*|work\w*|show\w*|load\w*|recogni\w*)$/, "us-nothing us-hub us-exfat us-ntfs"],
+    [/^(black screen|(screen|projector|tv|led wall)( is| went)? (black|blank|dead|not working)|no (picture|signal|video|image))$/, "bs-input bs-mute bs-pconly bs-mac"],
+    [/^(no lights|lights?( are)?( not| won.?t| don.?t)? ?(work\w*|dead|respond\w*|come on|turn on))$/, "ln-gm ln-cable1 ln-blind"],
+    [/^headphones?( is)?( not|n.?t| wont| won.?t| doesn.?t| isn.?t| stopped)? ?(work\w*|dead|silent|broken|on)?$/, "hp-cue-off hp-mix-cue hp-level hp-ab"],
+    [/^(hum|humming|buzz|buzzing)$/, "hb-mic-on hb-find hb-charger hb-loop"],
+    [/^(decks?|cdjs?) (not|wont|won.?t|arent|aren.?t) link\w*$|^link not working$/, "ln-cable ln-hub-off ln-number"],
+    [/medical|ambulance|unconscious|passed out|collapsed|^emergency$/, "on-faint pp-nowake on-seizure pp-od"],
+    [/overdos|on drugs|took drugs|bad trip|\bod\b/, "pp-od pp-panic"],
+    [/spiked|drink spik/, "pp-spiked"],
+    [/chok(e|ing)/, "pp-choke"],
+    [/bleeding/, "pp-bleed pp-inwound"],
+    [/crush|crowd surge/, "pp-crushme pp-crushsign on-lean"],
+    [/electrocut|got a shock|got shocked/, "on-shock on-shock-ok"],
+    [/^fire$|on fire|flames?$|burning|smoke from|smells? (hot|of plastic)/, "pp-smoke pp-hotplug"],
+    [/\bfight/, "pp-fight"],
+    [/weapon|\bgun\b|\bknife\b/, "pp-weapon"],
+    [/lost (child|kid)|missing (child|kid)/, "pp-child pp-childgone"],
+    [/harass|grop/, "pp-grope pp-angela"],
+    [/\bdrunk/, "pp-drunk pp-drunk-ill"],
+    [/(power|electric\w*) (is |went |has gone )?(out|off|cut|gone)|power ?cut|power outage|lost power$|no power anywhere/, "pp-out"],
+    [/dj.*(won.?t|not|never|doesn.?t|refuses).*(get off|stop|leave|finish|end)|kick.*dj off/, "pp-wontstop"],
+    [/dj.*(late|delayed)\b/, "pp-late on-noshow"],
+    [/neighbou?r|noise complaint/, "on-quieter ms-nextdoor"],
+    [/noise limiter|limiter.*(power|cut|trip)/, "es-limiter es-limiter-again es-limiter-wait"],
+    [/stolen|robbed|nicked/, "pp-stolen on-mac-gone on-win-gone"],
+    [/beach ?ball|spinning (wheel|ball|cursor)|laptop.*(froze|frozen|hung)/, "cr-mac-hang cr-mac-dead"],
+    [/external (drive|disk|ssd).*(show|see|appear|missing|found)/, "nd-lt-drvgone"],
+    [/(turn|switch|power) ?(it )?(on|off|up|down)? ?order|order.*(turn|switch|power)/, "ms-thump"],
+    [/^wind$|windy|\bwind (is|blow|outside)/, "pp-wind"],
+    [/(light\w*|lx) desk.*(crash|dead|boot|froze|lost)|show ?file/, "ov-ma3-back ov-avo-dead"]
+  ];
   function hits(t) {
+    var pin = []; PIN.forEach(function (p) { if (p[0].test(norm(t))) pin = pin.concat(p[1].split(" ")); });
     t = norm(t).replace(/\b(didn'?t|not|never|hasn'?t) (show|turn|shown|turned|come|arrive)d?\b(?! (on|off))( up)?|\bno[- ]?show\b/g, "not turned up");
     var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
     typed = words.join(" ");
@@ -164,10 +210,12 @@
       var sc = 0, n = 0;
       words.forEach(function (w, j) {
         var alt = SAME[w], s = Math.max(at(r.S, w), alt ? 0.9 * at(r.S, alt) : 0), a = Math.max(at(r.A, w), alt ? 0.9 * at(r.A, alt) : 0), c = Math.max(at(r.T, w), alt ? 0.9 * at(r.T, alt) : 0);
-        var z = Math.max(at(r.Z, w), 0) === 1 ? 1 : 0, model = /\d/.test(w) && /[a-z]/.test(w);
+        var z = Math.max(at(r.Z, w), 0) >= 0.6 ? 1 : 0, model = /\d/.test(w) && /[a-z]/.test(w);
         if (s || a || c || z) { sc += (s ? 5 * s : a ? a * (model ? 4 : 1) : 0) * wt[j] + 2 * c + z * (model ? 4 / Math.max(1, r.z.length / 2) : 1); n++; }
       });
-      if (n < need) return;
+      var pn = pin.indexOf(r.i);
+      if (n < need && pn < 0) return;
+      if (pn > -1) sc += 500 - pn;
       pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; else if (r.A.indexOf(x) > -1) sc += 8 * (words.length === 2) + 1; });
       out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.S ? 20 : 0) - r.k * 2, r]);
     });

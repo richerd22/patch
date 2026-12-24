@@ -1,0 +1,338 @@
+@ms-sd-one
+why: Each pair has its own power switch, volume and channel, so one silent pair is a fault in that pair or a wrong setting on it. {ms-soundoff ms-sil-batt}
+also: The battery is flat :: No light, or it goes off soon after you switch it on :: Swap it {ms-sil-batt}
+fix: Bring the silent pair close to the transmitter before you give up on it. Being out of range can look the same. {ms-sil-batt}
+see: ms-sd-all ms-sd-batt
+
+@ms-sd-all
+also: The cable is half in :: It cuts in and out, or crackles :: Unplug and reseat both ends {ms-silact ms-sil-fuzz}
+also: The transmitter was moved to another channel :: Its channel does not match the headphones :: Set it back {ms-soundoff}
+fix: Silence suggests switching off the transmitter and the headphones for 10 to 15 seconds, then on again. {ms-silact}
+see: ms-sd-one ns-everything
+
+@ms-sd-cut
+why: These are radio systems. Large metal structures, thick walls, stages and closed booths get in the way of the signal. {ms-silact}
+also: Low battery :: It is only one pair :: Swap it {ms-silact ms-sil-batt}
+also: Wrong channel :: The LED color does not match the feed you want :: Change channel {ms-silact}
+fix: Walk the whole floor with a pair on before guests arrive. {ms-sil-fuzz}
+
+@ms-sd-edge
+why: Range depends on the system. Silence gives about 50 yards indoors and up to 500 outdoors in the best conditions. Retekess gives about 300 feet on high and 100 on low for the TA003 and TA004. {ms-silact ms-ret-faq}
+see: ms-sd-cut
+
+@ms-sd-fuzz
+why: Silence calls real radio clashes uncommon. It is usually where the transmitter stands. {ms-sil-fuzz}
+also: The audio cable is not fully in :: The plug is loose at the mixer or the transmitter :: Reseat it {ms-sil-fuzz}
+also: Wireless mics or crew radios are close by :: They sit beside the transmitter :: Keep some space between them {ms-sil-fuzz}
+see: ms-rf-walkie
+
+@ms-sd-batt
+why: Silence says 8 to 12 hours on a full charge. Lower volume stretches it a little. {ms-sil-batt}
+also: Several pairs die early :: The event has not run long :: Check that they were all fully charged at the start {ms-sil-batt}
+
+@ms-sd-txbatt
+fix: Allow at least 6 hours for a full charge. {ms-ret-faq}
+see: ms-sd-all
+
+@ms-rec-rbsil
+why: In PERFORMANCE mode rekordbox can record its own master or the sound from Pioneer DJ gear. The settings have to match what you use. {rb-faq5}
+also: No DJ gear connected :: You play on the laptop alone :: Audio must be on the built-in speakers and Mixer Mode on Internal {rb-faq5}
+also: A DJM is connected :: Input Record is right and the meter is still flat :: Setting Utility, MIXER OUTPUT, and pick what the mixer sends {rb-faq5}
+also: The disk is full, or the file went elsewhere :: Look at Location of Files in the Recordings settings :: Free up space or change the folder {rb-faq5}
+see: sw2-rb-rec sw2-norec
+
+@ms-rec-rbstop
+why: It starts when sound comes in, and 20 seconds with none ends the recording. {sw2-rb-man}
+fix: The setting is in Preferences, Controller, Recordings in PERFORMANCE mode. In EXPORT mode it is in Preferences, Advanced, Recordings. {sw2-rb-man}
+
+@ms-rec-rbsplit
+why: rekordbox can start a new file when it hears a silence of a set length. It is there for recording a vinyl album track by track. {sw2-rb-man}
+fix: Set the recording level first, just short of all the meters going red. {rb-faq5}
+
+@ms-rec-ser
+why: MIX records after the faders and EQ and before the master gain, so the master knob does not change the recording. {sw2-serato-g4m}
+also: The mixer needs its own recording setup :: MIX is not there or stays flat :: Serato says some hardware has limits. Look up your mixer {sw2-serato-g4m}
+fix: This comes from an older copy of the Serato manual. Names on screen may have changed. {sw2-serato-g4m}
+see: sw-record-red
+
+@ms-rec-serlost
+why: Close Serato without saving and the take goes into the Recording temp folder. {sw2-serato-g4m}
+fix: Click Rec Location to see where files go. The default is a Recording folder inside _Serato_ in your music. {sw2-serato-g4m}
+also: The set was long :: There is more than one file :: WAV and AIFF stop at 2 GB and carry on in a new file {sw2-serato-g4m}
+
+@ms-rec-nomic
+why: EXCLUDE MIC is OFF from the factory, so somebody turned it on. It affects only the REC OUT sockets. {djma9-man}
+see: mi-mic-button
+
+@ms-rec-line
+why: Recorders treat mics and line gear such as mixers differently. A switch, a setting or the shape of the plug tells them which it is. {ms-dr40xp ms-h4ess ms-h5}
+fix: Tascam DR-40XP: slide EXT IN to LINE. {ms-dr40xp}
+fix: Zoom H4essential: it sets the level by the plug. TRS means line, XLR means mic. {ms-h4ess}
+fix: Zoom H5: TRS plugs into inputs 1 and 2, with PAD on for a mixer that puts out +4 dB. {ms-h5}
+stop: Before you move the switch on the Tascam, turn it off or bring its output right down. The level can jump. {ms-dr40xp}
+see: ms-rec-hot ms-rec-phantom
+
+@ms-rec-hot
+why: On the DR-40XP a lit PEAK light means the signal itself is too strong. Tascam says the input level cannot cure that. {ms-dr40xp}
+fix: 32-bit float does not help here. It saves a take that went over 0 dB, as long as PEAK stayed dark. {ms-dr40xp}
+see: ms-rec-line
+
+@ms-rec-level
+why: A clipped 16 or 24-bit recording stays clipped when you turn it down later. A quiet one can be turned up, with some loss of detail. {ms-h4ess}
+also: The recorder is 32-bit float :: The H4essential records nothing else :: Loud parts can be turned down afterward without damage {ms-h4ess}
+fix: In rekordbox, turn it up until just before all the meters hit red. Too low adds noise. {sw2-rb-man}
+fix: A limiter catches sudden peaks. It can still distort if the sound is far too loud. {ms-dr40xp}
+
+@ms-rec-wont
+also: No track is armed :: Zoom H5: the track button is not lit red :: Press it {ms-h5}
+also: The recorder does not know the card :: Tascam shows Format Error or Card Error :: Format it in the recorder for the first, change the card for the second. Formatting wipes it {ms-dr40xp}
+fix: The lock is a small switch on the SD card. The H5 shows Card Protected when it is on. {ms-h5}
+
+@ms-rec-two
+why: The H4essential, H5 and DR-40XP all start a new file at 2 GB while they keep recording. {=}
+fix: The DR-40XP also starts a new one after 24 hours. {ms-dr40xp}
+
+@ms-rec-dead
+why: The H4essential saves at intervals while it records, so a take that was cut off can be repaired. {ms-h4ess}
+fix: On the H5, REBUILD is for MULTI FILE projects only, and Zoom says it might work, not that it will. {ms-h5}
+
+@ms-rec-phantom
+why: Phantom power is a voltage meant for mics. Tascam says it can damage a line device and the recorder. {ms-dr40xp}
+fix: On the DR-40XP phantom is on when EXT IN is set to MIC+PHANTOM. {ms-dr40xp}
+see: mi-phantom-needed
+
+@ms-rec-mac
+why: macOS asks for each app. Without permission an app may show no error, just no sound and no meters. {ms-ap-rec}
+fix: On macOS Monterey and older it is System Preferences, Security & Privacy, Privacy. {ms-ap-rec}
+also: The app was open before you plugged in the mixer :: Audacity does not list it :: Transport, Rescan Audio Devices {ms-aud-rec}
+
+@ms-rec-skip
+why: You may not hear the gaps while it records. They are in the file. {ms-aud-rec}
+fix: Turn off effects on the tracks, and stop antivirus from scanning Audacity's temporary folder. {ms-aud-rec}
+see: co-background
+
+@ms-rec-crash
+why: Audacity looks for unsaved work the next time it opens. You may lose the last thing you did. {ms-aud-crash}
+fix: Not sure? Press Skip. It asks again next time. {ms-aud-crash}
+
+@ms-rec-phone
+why: As of December 2026 the app lists the DJM-V10, V10-LF, V5, A9, A7, 900NXS2, 750MK2 and 450, and the XDJ-AN. {ms-djmrec}
+also: You play on a controller :: It is not on that list :: DJM-REC can also record through an audio interface {ms-djmrec}
+fix: A WAV recording ends at about 6 hours. Use AAC for longer. All features are free for 30 days. {ms-djmrec}
+
+@ms-co-gate
+why: A gate shuts a channel when the sound falls below its threshold. Set too high, it opens and closes on the voice, or never opens. {ms-yam-tr2}
+also: A bad cable :: The gate is off and it still cuts out :: Change it. Yamaha calls that the most likely cause of sound that comes and goes {ms-yam-tr2}
+see: md-gate mi-cable
+
+@ms-co-dclick
+why: Q-SYS lists three causes: sample rates that do not match, subscription errors, and network or clock trouble. {ms-qs-click}
+see: md-tfclock md-click nw-crack
+
+@ms-co-dgone
+why: Q-SYS says faults like this are nearly always the network. {ms-qs-disc}
+also: Boxes on different subnets or VLANs :: Their addresses do not match :: Get them on one subnet {ms-qs-disc}
+also: A switch port has dropped to 100 Mbps :: The switch shows the link speed :: Try another cable or port {ms-qs-disc}
+also: More than one clock master :: Dante Controller shows clock changes :: It should settle on one {ms-qs-disc}
+fix: IGMP and QoS settings on the switch are on the list as well. Those belong to whoever runs the network. {ms-qs-disc}
+
+@ms-rf-phone
+why: Older GSM phones talk in bursts, 217 a second, and audio gear turns that into sound. Shure says that system is now essentially gone. {ms-sh-noise}
+fix: A snap-on ferrite at the input helps. Two or three in a row help more. {ms-foh-rf}
+fix: The usual way in is a lapel mic lead or an intercom headset lead with poor or damaged shielding. {ms-foh-rf}
+
+@ms-rf-station
+why: Audio and mains cables both act as antennas. Sound On Sound mentions police radio and passing taxis coming out of monitor speakers in bad cases. {ms-sos-rf}
+also: Dirty contacts :: The plugs are old or dull :: Clean them with contact cleaner {ms-sos-rf}
+fix: Braided shield covers better than the lapped kind. {ms-sos-rf}
+
+@ms-rf-walkie
+why: Shure lists two-way radios with phones and Wi-Fi among things to move away from a wireless mic. {shure-blx}
+also: The mic lead is bad, not the radio :: The receiver's RF meter stays up when the sound goes :: Change the lapel or headset lead {ms-sh-drop}
+see: mi-wl-noise mi-wl-audio-rf
+
+@ms-rf-crowd
+why: One phone rarely matters. Hundreds together can swamp the receivers and any powered antennas. {ms-sh-noise}
+see: mi-wl-drop
+
+@ms-rf-panel
+why: The coil in a dynamic mic picks up the hum field. Some models resist it better, none are immune. {ms-sh-noise}
+also: A condenser with an output transformer :: It hums as well :: Use one without a transformer {ms-sh-noise}
+see: hb-neon
+
+@ms-rf-leg
+why: A balanced cable has three connections. Lose one and you get buzz, low level or missing lows. {ms-yam-tr2}
+also: A ground loop through a DI :: The level is fine, only the buzz is there :: Use the ground lift switch on the DI {ms-yam-tr2}
+see: hb-loop hb-lift
+
+@ms-rf-chan
+also: The mic or DI is in a line input :: The gain has to go very high :: Move it to the mic input {ms-yam-tr2}
+see: hb-hiss
+
+@ms-ic-hum
+why: Clear-Com's party line is an unbalanced system, so it does not take much to get noise into it. {ms-cc-hum}
+also: The main station's own power supply :: It hums with nothing but a couple of beltpacks on good cables :: It needs service {ms-cc-hum}
+also: Pin 1 is joined to the plug's shell :: You can see it inside the plug :: On Clear-Com they should not be joined {ms-cc-hum}
+stop: Clear-Com lists ungrounded power leads and ground lifts as a cause of hum. The mains ground stays connected. {ms-cc-hum}
+see: hb-lift
+
+@ms-ic-howl
+also: Sidetone is set wrong :: It happens at one station :: Adjust the sidetone, or null, there {ms-cc-fb}
+why: An extension cord on the headset lets the earphone signal leak into the mic. {ms-cc-fb}
+
+@ms-sp-lav
+why: The closer the mic is to the mouth, the louder it goes before it howls. A lapel mic is always some way off. {ms-sh-pres ms-psw-pres}
+also: The host is standing in front of the speakers :: It stops when they walk away from them :: Keep them behind the speakers {la-shlive}
+fix: An all-round lapel mic is fine for a recording. Into a PA, use one with a directional pattern. {ms-psw-pres}
+see: la-pa mi-feedback gf-lav-place
+
+@ms-sp-lect
+fix: If they walk to the screen to point at something, the mic loses them. {ms-sh-pres}
+
+@ms-sp-two
+why: The voice reaches the two heads at different times and parts of it cancel. Shure calls the result poor. {ms-sh-noise}
+fix: Mics on both corners need an automatic mixer that opens one at a time. {ms-sh-noise}
+see: la-3to1
+
+@ms-sp-hug
+fix: Sending the two mics to different speakers also works. {ms-sh-noise}
+
+@ms-sp-drift
+fix: For a shout, move the mic a few inches away. For a quiet line, bring it closer. {ms-sh-pres}
+see: mi-cup
+
+@ms-sp-reverb
+why: The DJM-A9 has its own reverb for the mic, on a lit button. {djma9-man}
+see: mi-fx la-chfx
+
+@ms-sp-choose
+why: A lapel mic leaves the hands free but may not go loud enough in a big room. A headset sits closer to the mouth. A handheld gives more control and asks for more discipline. {ms-sh-pres}
+fix: Clip a lapel mic at about breast-pocket height, clear of necklaces. {ms-sh-pres}
+
+@ms-nosub
+why: On Mackie and Yamaha DXS setups the sound goes to the sub first and then on to the tops. Tops that play mean the sound gets that far. {ms-mk-sub ms-dxs15}
+also: It got too hot :: The sound stopped suddenly in the middle of the night :: Wait. If it does not come back by itself, switch it off and on once it is cool {ms-dxs15}
+also: It was only just switched on :: Yamaha DXS mutes itself for a moment after power-up :: Wait {ms-dxs15}
+also: The driver is blown :: It has power and signal and there is no low end :: Swap the box {mnm-blow}
+see: pa-signal-nosound pa-thermal-mute
+
+@ms-linked
+why: In HPF POST the outputs follow the LEVEL control. In THROUGH they carry the input untouched. {ms-dxs15}
+see: ms-hpf
+
+@ms-upside
+why: If two boxes push and pull at opposite moments, the bass you hear is what is left. Mackie says it can sound as if part of the music was sucked out, and more volume can make it worse. {ms-mk-sub}
+also: The distance between sub and top does it :: Polarity changes it but does not cure it :: Move them together, or use the sub's delay if it has one {ms-mk-sub}
+fix: On a Yamaha DXS the INVRT light means polarity is flipped. Yamaha says normal is right most of the time. {ms-dxs15}
+see: gl-phase
+
+@ms-weaker
+why: A blown sub gives distorted low end or none. A loose wire can sound the same. {mnm-blow}
+also: Somebody moved a control :: The other sub is set differently :: Match them {ms-dxs15}
+see: sw-low-rattle ms-limit ms-differ
+
+@ms-limit
+why: The limiter turns the output down to save the speaker and amp. A flash on the loudest notes is fine. {ms-dxs15}
+see: pa-quiet-cap sw-crush
+
+@ms-spot
+why: Off the center line, one side reaches you before the other. Bass waves are meters long, so the holes are big enough to walk through. {ms-psw-alley}
+also: The desk is in the middle :: The mix is bass-heavy there and thin at the sides :: Mix knowing that the center has more bass than anywhere else {ms-psw-alley}
+fix: Delaying one side does not cure it. It moves the good spot. {ms-psw-alley}
+fix: Indoors the room smooths some of it and adds loud and quiet spots of its own. {ms-psw-alley}
+
+@ms-corner
+fix: Mackie says to keep the sub fairly close to the tops, so they cover the same area. {ms-mk-sub}
+
+@ms-nextdoor
+why: Low sound goes through windows and walls without being soaked up. {ms-n-york}
+fix: Close doors, and use a lobby where one door shuts before the next opens. Fire exits must still open fast. {ms-n-york ms-n-basing}
+fix: Several small speakers you can control one by one are better than one big one. {ms-n-york}
+fix: Cardioid subs send less bass out of the back. {ms-qsc-card}
+stop: If the venue has a noise limiter, leave it alone. It is there to hold the venue to its noise limit. {ms-n-basing}
+see: pa-quiet-cap ms-cardio
+
+@ms-xover
+why: The crossover is where the sub stops and the tops take over. {ms-mk-sub}
+fix: The Yamaha DXS has 80, 100 and 120 Hz on a switch. {ms-dxs15}
+see: ms-hpf ms-upside
+
+@ms-hpf
+why: HPF POST cuts the lows from the sound going on to the tops, at the crossover you picked. {ms-dxs15}
+also: There is a second sub on the output :: It needs the lows :: Use THROUGH for that one {ms-dxs15}
+stop: Turn the input down before you move the switch. {ms-dxs15}
+see: ms-linked
+
+@ms-cardio
+why: One sub faces the stage with its sound delayed and flipped. Behind the pair it cancels, in front it adds. {ms-dxs15}
+fix: QSC KS118: the front preset on subs facing the crowd, the rear preset on the one facing the stage. {ms-ks118 ms-qsc-card}
+fix: Yamaha DXS: CARDIOID on only for the sub that faces the stage, and more than 1.2 m from any wall. {ms-dxs15}
+also: Three subs, two of them facing the crowd :: Yamaha has a different level for the odd one :: About 6 dB more on the one facing the stage {ms-dxs15}
+fix: QSC rates back to back as the best of its layouts, with 15 dB less behind. {ms-qsc-card}
+
+@ms-cardlock
+fix: Choosing front or rear also puts the delay back to zero. If you add delay after that, give every sub in the group the same. {ms-ks118}
+see: ms-cardio
+
+@ms-tthowl
+why: The cartridge works like a small microphone. It hears the bass, the bass goes back out of the speakers, and it grows. {ms-psw-dj jbl-eon}
+fix: Start the booth monitor low and bring it up only as far as you need. {ms-psw-dj}
+see: on-table mi-monitor
+
+@ms-crackle
+why: Rattle, pops and crackle can come from a torn cone, a burned coil, a loose wire or a loose grille. {mnm-blow}
+also: The signal is already bad :: The crackle moves to the other side when you swap the feeds :: Work back toward the mixer {ms-ww}
+fix: Listen at a low level. Any speaker can distort when it is pushed. One that distorts at normal levels may be blown. {mnm-blow}
+stop: Amps off before you touch a speaker cable. {yam-live1}
+see: sw-low-rattle co-plug-wiggle
+
+@ms-nomids
+why: In a box with several drivers, each one covers its own range. Lose one and that range goes. No highs means the tweeter, no middle means the woofer. {mnm-blow}
+stop: On a system with separate amps for lows and highs, never plug the bass line into the amp that feeds the horns. {ms-ww}
+see: sw-no-highs
+
+@ms-thump
+why: Many boxes send out a spike when they are switched. With the amps on, it goes straight to the speakers and can damage them. {ms-psw-seq}
+fix: On: effects, mixer, processors, then amps or powered speakers. Off: the same list backward. {ms-psw-seq}
+also: It happens when someone knocks the mixer's power :: The amps are still on :: Some people put the mixer and processors on a battery backup {ms-psw-seq}
+see: mi-phantom-pop la-chbang
+
+@ms-miclevel
+also: The mixer's own output is too hot :: The mixer's meters are high as well :: Bring the channels down {ms-yam-tr2}
+see: mi-line-speaker sw-master-red
+
+@ms-dl-echo
+why: Sound from the stage takes time to walk down the room. The cable to the rear speakers takes none, so the near sound comes first and the far one after it. {ms-psw-delay}
+fix: On a QSC TouchMix-30 Pro it is in the setup of the output that feeds those speakers. {ms-qsc-delay}
+see: ms-dl-sum ms-dl-ear
+
+@ms-dl-sum
+why: Sound covers 344 m, or 1128 feet, in a second at 20 C. {ms-qsc-delay2}
+fix: Measure from the main speakers to the rear ones, not to the listener. {ms-qsc-delay2}
+
+@ms-dl-ear
+fix: Start with the rear speakers turned down, then bring them up until they match the sound from the stage. {ms-psw-delay}
+fix: A rimshot or cowbell works. So does someone clicking their tongue into a mic. {ms-psw-delay}
+fix: Afterward, walk the room with music on and listen for echo. {ms-psw-delay}
+
+@ms-dl-early
+why: The author of this advice sets delays slightly long. A late echo sounds like the room, and an early one gives the speaker away. {ms-psw-delay}
+
+@ms-sn-one
+why: Each swap rules out half the line. Put the cables back where they were after each test. {ms-ww}
+also: The desk channel :: A working line plugged into it is dead too :: Look for a wrong assignment or a dirty insert socket {ms-ww}
+also: The snake :: A working mic is dead in that stage socket :: Use another line {ms-ww}
+also: The mic or its cable :: The working mic plays in that socket :: Change the cable, then the mic {ms-ww}
+see: md-patch-local mi-phantom-needed
+
+@ms-sn-many
+why: Many digital desks can take each channel from local sockets, a network or a card. {ms-yam-tr2}
+see: md-patch-local md-sbox ms-co-dgone
+
+@ms-sn-out
+why: On most digital mixers any mix can go to any socket, so the label on the back proves nothing. {ms-yam-tr2}
+see: md-silent
+
+@ms-sn-amp
+stop: With separate amps for lows and highs, do not try the bass line in the amp that feeds the horns. {ms-ww}
+see: pa-powered-nosignal

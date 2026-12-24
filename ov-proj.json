@@ -1,0 +1,287 @@
+[
+ {
+  "id": "ov-pj-flip",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-pj-flip",
+  "symptom": "Projector picture is upside down or backwards",
+  "likely_cause": "It is set for a different position",
+  "first_try": "Installation menu. Epson: Projection. BenQ: Projector Position",
+  "next_try": "Choose front or rear, table or ceiling",
+  "sources": [
+   {
+    "title": "Epson: projection modes, upside down",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/basic_use/concepts/projection_modes_upside_down.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "BenQ TK700ST user manual",
+    "url": "https://www.richersounds.com/content/product_files/TK700STManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Rear flips it left to right, for a screen you shoot from behind. Upside Down flips it top to bottom, for a ceiling."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/basic_use/concepts/projection_modes_upside_down.html"
+  ]
+ },
+ {
+  "id": "ov-pj-hot",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-pj-hot",
+  "symptom": "Projector says it is too hot, or shut itself off from heat",
+  "likely_cause": "Dirty filter, blocked vents or a hot room",
+  "first_try": "Clear the space round the vents. Clean the filter",
+  "next_try": "BenQ: off, 45 minutes to cool, then try. If the warning is back, call the dealer",
+  "sources": [
+   {
+    "title": "Epson: when to clean or replace the air filter",
+    "url": "https://epson.com/faq/SPT_V11HA14020~faq-00003f1-ef12",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony: projector, loud fan noise",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435433.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "BenQ TK700ST user manual",
+    "url": "https://www.richersounds.com/content/product_files/TK700STManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "You are high up",
+    "how_to_tell": "Above 1,500 m the air is thin and cools less",
+    "what_to_do": "Turn on High Altitude Mode"
+   },
+   {
+    "cause": "Epson with its temperature and lamp lights flashing together",
+    "how_to_tell": "Seen on an ELP-3500",
+    "what_to_do": "Off, unplug, plug in, on. If it does not change, service"
+   }
+  ],
+  "see_rows": [
+   "ov-pj-filter"
+  ],
+  "more_to_try": [
+   "Do not wait for the message. Running hot shortens its life."
+  ],
+  "when_to_stop": [
+   "Unplug it before you touch the filter."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd6/cpd64101/source/menus/reference/ebpq2008b_2220b/extended_high_altitude_mode_ebpq2008b_2220b.html",
+   "https://www.richersounds.com/content/product_files/TK700STManual.pdf",
+   "https://epson.com/faq/SPT_ELP-3500~faq-46931",
+   "https://epson.com/faq/SPT_V11HA14020~faq-00003f1-ef12"
+  ]
+ },
+ {
+  "id": "ov-pj-filter",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-pj-filter",
+  "symptom": "Projector says clean the filter",
+  "likely_cause": "Dust",
+  "first_try": "Turn it off and unplug it. Use a small vacuum or a very soft brush",
+  "next_try": "Message still there after cleaning: new filter",
+  "sources": [
+   {
+    "title": "Epson: when to clean or replace the air filter",
+    "url": "https://epson.com/faq/SPT_V11HA14020~faq-00003f1-ef12",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Do not wash the filter in water.",
+   "Epson suggests every 5,000 hours for its EF12, and more often in dust or smoke."
+  ],
+  "when_to_stop": [
+   "No canned air. Epson says it may leave something that burns, or push dust into the optics."
+  ],
+  "more_sources": [
+   "https://epson.com/faq/SPT_V11HA14020~faq-00003f1-ef12"
+  ]
+ },
+ {
+  "id": "ov-pj-fan",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-pj-fan",
+  "symptom": "Projector fan is loud",
+  "likely_cause": "Full brightness, a hot room, a blocked filter, or High Altitude Mode",
+  "first_try": "Choose ECO if the picture can be dimmer",
+  "next_try": "High Altitude Mode is for above 1,500 m. BenQ says not to use it lower",
+  "sources": [
+   {
+    "title": "Sony: projector, loud fan noise",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435433.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: ECO menu",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59124/source/menus/reference/ple20_1288/menu_eco_settings_ple20_1288.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "BenQ TK700ST user manual",
+    "url": "https://www.richersounds.com/content/product_files/TK700STManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A louder fan can be normal. Sony counts 25 C (77 F) as a normal room, and its fan speeds up above that."
+  ],
+  "see_rows": [
+   "ov-pj-hot"
+  ],
+  "more_to_try": [
+   "Sony: Projection Setting, Light Settings, Light Output Mode. Standard is one of the loud ones."
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/vpl/xw8100/v1/en/contents/TP1001688656.html",
+   "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435433.html"
+  ]
+ },
+ {
+  "id": "ov-pj-sun",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-pj-sun",
+  "symptom": "Projector picture is washed out by sun or house lights",
+  "likely_cause": "The room's light is beating the projector",
+  "first_try": "Cut the light from windows, lamps and overhead",
+  "next_try": "Make the picture smaller. The same light on less screen is brighter",
+  "sources": [
+   {
+    "title": "BenQ: projector brightness and ambient light",
+    "url": "https://www.benq.com/en-us/knowledge-center/knowledge/projector-brightness-lumens/.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "BenQ suggests 3,000 lumens or more once there is light in the room, against 1,500 to 2,000 for a dark one."
+  ],
+  "see_rows": [
+   "pj-dim",
+   "pw-washed"
+  ],
+  "more_sources": [
+   "https://www.benq.com/en-us/knowledge-center/knowledge/projector-brightness-lumens/.html"
+  ]
+ },
+ {
+  "id": "ov-pj-remote",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-pj-remote",
+  "symptom": "Projector remote does nothing",
+  "likely_cause": "Flat batteries, something in the way, or too far",
+  "first_try": "New batteries, and a clear line to the projector",
+  "next_try": "BenQ says within 8 m (26 ft) and 30 degrees",
+  "sources": [
+   {
+    "title": "BenQ TK700ST user manual",
+    "url": "https://www.richersounds.com/content/product_files/TK700STManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ov-pj-off",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-pj-off",
+  "symptom": "Projector turns itself off between acts",
+  "likely_cause": "It had no signal or was on mute, and a timer ran out",
+  "first_try": "Keep a picture going to it",
+  "next_try": "BenQ: Auto Power Off. Epson: Sleep Mode and A/V Mute Timer",
+  "sources": [
+   {
+    "title": "BenQ TK700ST user manual",
+    "url": "https://www.richersounds.com/content/product_files/TK700STManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: ECO menu",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59124/source/menus/reference/ple20_1288/menu_eco_settings_ple20_1288.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "BenQ's timer can be set from 3 to 30 minutes, or turned off."
+  ],
+  "more_to_try": [
+   "Epson's A/V Mute Timer turns it off after 30 minutes on mute. The Lens Cover Timer does the same with the cover closed.",
+   "Pressed power again and nothing happens: a BenQ ignores you while it cools, about 90 seconds."
+  ],
+  "more_sources": [
+   "https://www.richersounds.com/content/product_files/TK700STManual.pdf",
+   "https://files.support.epson.com/docid/cpd5/cpd59124/source/menus/reference/ple20_1288/menu_eco_settings_ple20_1288.html"
+  ]
+ },
+ {
+  "id": "ov-pj-lamp",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-pj-lamp",
+  "symptom": "Projector says replace the lamp",
+  "likely_cause": "The lamp has done its hours",
+  "first_try": "Press OK to clear the message",
+  "next_try": "At \"Out of lamp usage time\" it needs a new lamp. BenQ leaves that to service people",
+  "sources": [
+   {
+    "title": "BenQ TK700ST user manual",
+    "url": "https://www.richersounds.com/content/product_files/TK700STManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light source gets extremely hot. It needs about 45 minutes to cool before anyone takes it out."
+  ],
+  "see_rows": [
+   "pj-dim"
+  ],
+  "more_to_try": [
+   "The hours are in the Information menu, under Light Source Usage Time.",
+   "ECO and the other lamp-saving modes make a lamp last longer."
+  ],
+  "more_sources": [
+   "https://www.richersounds.com/content/product_files/TK700STManual.pdf",
+   "https://files.support.epson.com/docid/cpd5/cpd59124/source/menus/reference/ple20_1288/menu_eco_settings_ple20_1288.html"
+  ]
+ },
+ {
+  "id": "ov-pj-center",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-pj-center",
+  "symptom": "Projector picture is not centered on the screen",
+  "likely_cause": "A position setting",
+  "first_try": "Epson: Image Shift or Screen Position in the menus",
+  "next_try": "Position, in the Image menu",
+  "sources": [
+   {
+    "title": "Epson: Solutions When Only a Partial Image Appears",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_partial_image.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Several projectors share one picture and it is wrong",
+    "how_to_tell": "More than one projector",
+    "what_to_do": "Epson: set Screen Type to 16:9 in the Installation menu"
+   }
+  ],
+  "see_rows": [
+   "pj-keystone",
+   "pw-cut"
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_partial_image.html"
+  ]
+ }
+]

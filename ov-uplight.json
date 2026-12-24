@@ -1,0 +1,84 @@
+[
+ {
+  "id": "ov-up-music",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-up-music",
+  "symptom": "Uplighter changes with the music and nobody asked it to",
+  "likely_cause": "It is in sound mode",
+  "first_try": "Menu on the light. Leave Snd and pick a fixed color or a DMX mode",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Chauvet Freedom Par Quad-4 IRC manual",
+    "url": "https://www.adorama.com/col/productManuals/CHFRDMPRQD4I.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It reacts only to bass and drums."
+  ],
+  "other_causes": [
+   {
+    "cause": "It also upsets the other lights on the cable",
+    "how_to_tell": "A light in sound or auto mode can send DMX of its own",
+    "what_to_do": "Set it to a DMX mode, or take it off the cable"
+   }
+  ],
+  "see_rows": [
+   "ln-auto"
+  ],
+  "more_to_try": [
+   "To keep it but calm it down, lower the sensitivity. It is SenS in the menu."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/CHFRDMPRQD4I.pdf"
+  ]
+ },
+ {
+  "id": "ov-up-lost",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-up-lost",
+  "symptom": "Wireless uplighter starts a color show when the desk is off",
+  "likely_cause": "DMX Loss is set to Auto",
+  "first_try": "Menu, DMX Loss. Choose Hold or Black",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Chauvet Freedom H1 IP manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2026/04/Freedom_H1_IP_ILS_X4_and_ACY_UM_Rev2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Hold keeps the last color. Black turns it off. Auto runs a built-in show."
+  ],
+  "see_rows": [
+   "ov-st-hold"
+  ],
+  "more_sources": [
+   "https://www.chauvetdj.com/wp-content/uploads/2026/04/Freedom_H1_IP_ILS_X4_and_ACY_UM_Rev2.pdf"
+  ]
+ },
+ {
+  "id": "ov-up-remote",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-up-remote",
+  "symptom": "Uplighter ignores its little remote",
+  "likely_cause": "Infrared is off, or something is in the way",
+  "first_try": "Point it straight at the light",
+  "next_try": "Chauvet Freedom Par: Menu to SET, then ON",
+  "sources": [
+   {
+    "title": "Chauvet Freedom Par Quad-4 IRC manual",
+    "url": "https://www.adorama.com/col/productManuals/CHFRDMPRQD4I.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The remote works by infrared, so it has to be pointed at the light."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/CHFRDMPRQD4I.pdf"
+  ]
+ }
+]

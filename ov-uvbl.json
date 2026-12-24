@@ -1,0 +1,137 @@
+[
+ {
+  "id": "ov-ul-close",
+  "url": "https://patch.cold.fyi/lights-flickering/#ov-ul-close",
+  "symptom": "UV or black light is close to dancers or staff",
+  "likely_cause": "Strong UV fixtures come with a distance to keep from eyes and skin",
+  "first_try": "Find the distance in the manual and keep people past it",
+  "next_try": "ADJ says 1 m (3.3 ft) for one and 3.3 m (11 ft) for another",
+  "sources": [
+   {
+    "title": "ADJ UVLED 24 manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_UVLED_24_-_User_Manual_2023-02-22.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ UV Cannon manual",
+    "url": "https://www.fullcompass.com/common/files/40653-UVCannonUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Both ADJ lights are Risk Group 3."
+  ],
+  "other_causes": [
+   {
+    "cause": "Someone feels unwell near it",
+    "how_to_tell": "Eye conditions, sunlight disorders and some medicines make people react",
+    "what_to_do": "Turn it off and move them away"
+   }
+  ],
+  "when_to_stop": [
+   "Do not look into the beam. For its UVLED 24, ADJ says not within 3.3 m (11 ft)."
+  ],
+  "more_sources": [
+   "https://www.adj.com/cdn/shop/files/ADJ_UVLED_24_-_User_Manual_2023-02-22.pdf",
+   "https://www.fullcompass.com/common/files/40653-UVCannonUserManual.pdf"
+  ]
+ },
+ {
+  "id": "ov-ul-glass",
+  "url": "https://patch.cold.fyi/lights-flickering/#ov-ul-glass",
+  "symptom": "UV light has a cracked cover or a missing filter",
+  "likely_cause": "That glass or filter takes out the harmful part",
+  "first_try": "Turn it off. Do not use it",
+  "next_try": "The wrong lamp is a danger too. Follow the maker on parts",
+  "sources": [
+   {
+    "title": "HSE: event safety guide, copy hosted by Huntingdonshire council",
+    "url": "https://www.huntingdonshire.gov.uk/media/2746/hse-event-safety-guide.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ UV Cannon manual",
+    "url": "https://www.fullcompass.com/common/files/40653-UVCannonUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some lamps have a double skin that removes UVB. Others rely on a filter in the housing."
+  ],
+  "more_sources": [
+   "https://www.huntingdonshire.gov.uk/media/2746/hse-event-safety-guide.pdf"
+  ]
+ },
+ {
+  "id": "ov-bl-face",
+  "url": "https://patch.cold.fyi/lights-flickering/#ov-bl-face",
+  "symptom": "Blinders are pointed straight at faces",
+  "likely_cause": "Makers say never look straight into them. They can set off a seizure",
+  "first_try": "Tell the crew and the act not to look into them",
+  "next_try": "Flashing them is strobing. British guidance says four flashes a second at most, and a warning at the door",
+  "sources": [
+   {
+    "title": "Eurolite IP Audience Blinder manual",
+    "url": "https://steinigke.de/download/41604170-Manual-148606-1.100-eurolite-ip-audience-blinder-2x100w-led-cob-ww-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Flash-Butrym ART BlindOne manual",
+    "url": "https://www.la-bs.com/ObjetsMultimedia/69775/FR/ART-BLINDONE_FLASH-ART_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: event safety guide, copy hosted by Huntingdonshire council",
+    "url": "https://www.huntingdonshire.gov.uk/media/2746/hse-event-safety-guide.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Eurolite warns that people with light-sensitive epilepsy may have a seizure or pass out."
+  ],
+  "see_rows": [
+   "ov-bl-hot"
+  ],
+  "more_sources": [
+   "https://steinigke.de/download/41604170-Manual-148606-1.100-eurolite-ip-audience-blinder-2x100w-led-cob-ww-de_en.pdf"
+  ]
+ },
+ {
+  "id": "ov-bl-hot",
+  "url": "https://patch.cold.fyi/lights-flickering/#ov-bl-hot",
+  "symptom": "Halogen blinder was left on full",
+  "likely_cause": "Some are built for short bursts",
+  "first_try": "Take it down now",
+  "next_try": "Prolight, for its DB1300: a minute on full, then three minutes off",
+  "sources": [
+   {
+    "title": "Prolight DB1300 DMX Stage Blinder manual",
+    "url": "https://r2.gear4music.com/media/48/488861/download_488861.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Prolight says the housing and lamps get extremely hot."
+  ],
+  "more_to_try": [
+   "The same manual wants half a meter to anything that burns easily, and more than 2 m to anything it lights.",
+   "The ART BlindOne is LED and still wants 3 m to what it lights."
+  ],
+  "when_to_stop": [
+   "Moving it is a job for the lighting crew."
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/48/488861/download_488861.pdf",
+   "https://www.la-bs.com/ObjetsMultimedia/69775/FR/ART-BLINDONE_FLASH-ART_me.pdf",
+   "https://steinigke.de/download/41604170-Manual-148606-1.100-eurolite-ip-audience-blinder-2x100w-led-cob-ww-de_en.pdf"
+  ]
+ }
+]

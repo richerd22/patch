@@ -1,0 +1,316 @@
+[
+ {
+  "id": "nd-mx-dead",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-dead",
+  "symptom": "Mixer will not turn on",
+  "likely_cause": "The power lead is not in properly",
+  "first_try": "Push the lead in at the mixer and at the wall",
+  "next_try": "DJM-A9: the power button is on the rear",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-V10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It is asleep, not dead",
+    "how_to_tell": "One button is lit",
+    "what_to_do": "Press the wake button for that mixer"
+   }
+  ],
+  "see_rows": [
+   "nd-mx-off20",
+   "nd-mx-off10"
+  ],
+  "more_to_try": [
+   "A DJM-750MK2 that froze after static: unplug the power lead and plug it in again."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-mx-off20",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-off20",
+  "symptom": "Mixer went dead during a quiet spell. DJM-A9, DJM-V10 or DJM-V5",
+  "likely_cause": "Off mode, after 20 minutes with no sound coming in and no link",
+  "first_try": "A9: press QUANTIZE/UTILITY. V10: MIDI START/STOP. V5: TALKOVER",
+  "next_try": "POWER MANAGEMENT, OFF",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-V10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These are the buttons marked WAKE UP. On a DJM-V5 it lights up while the mixer is off."
+  ],
+  "see_rows": [
+   "nd-mx-dead",
+   "nd-mx-dim"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-mx-off10",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-off10",
+  "symptom": "DJM-750MK2 or DJM-250MK2 is on standby",
+  "likely_cause": "It sleeps after 10 hours unused",
+  "first_try": "750: press UTILITY. 250: press FILTER",
+  "next_try": "AUTO STANDBY, OFF",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-250MK2 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/642661-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On a DJM-750MK2 the UTILITY light is on in standby. On a DJM-250MK2 it is the STANDBY light."
+  ],
+  "see_rows": [
+   "nd-mx-dead"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+   "https://imagescdn.juno.co.uk/manual/642661-01U.pdf"
+  ]
+ },
+ {
+  "id": "nd-mx-lock",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-lock",
+  "symptom": "Mixer settings will not change. DJM-A9 or DJM-V10",
+  "likely_cause": "LOCK is on",
+  "first_try": "Ask the venue. Somebody locked it on purpose",
+  "next_try": "Utility, LOCK, UNLOCKED",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-V10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On a DJM-A9 it covers MIXER SETTINGS. On a DJM-V10 it covers the UTILITY settings."
+  ],
+  "see_rows": [
+   "nd-mx-owner"
+  ],
+  "more_to_try": [
+   "There is a second lock on a DJM-A9, for the MIC 1 phantom power button. It is on from the factory."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-mx-owner",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-owner",
+  "symptom": "Mixer settings go back when it is turned off and on. DJM-A9, V10 or V5",
+  "likely_cause": "It starts with the saved OWNER SETTING",
+  "first_try": "Change what you need for tonight",
+  "next_try": "To keep it, OWNER SETTING, SAVE. That replaces the venue's, so ask",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-V10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "nd-mx-lock",
+   "nd-rm-a9"
+  ],
+  "more_to_try": [
+   "LOAD under OWNER SETTING brings the saved ones back without restarting."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-mx-split",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-split",
+  "symptom": "Headphones turned to split cue after somebody loaded a stick's settings. DJM-A9",
+  "likely_cause": "MY SETTINGS holds the split setting for each headphone section",
+  "first_try": "Press MONO SPLIT for your section",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A DJ can keep their mixer settings on a stick and load them at the changeover."
+  ],
+  "see_rows": [
+   "hp-split",
+   "nd-dk-mine"
+  ],
+  "more_to_try": [
+   "Each section can be STEREO, MONO SPLIT or NONE in MY SETTINGS."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "nd-mx-booth",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-booth",
+  "symptom": "Mic is in the room and not in the booth. XDJ-RX3 or DJM-V5",
+  "likely_cause": "A setting keeps it out",
+  "first_try": "XDJ-RX3: MIC OUT TO BOOTH, ON",
+  "next_try": "DJM-V5: MIC TO BOOTH, raise LEVEL from OFF",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-mx-recmic",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-recmic",
+  "symptom": "Mic is missing from the recording. DJM-A9 or DJM-V5",
+  "likely_cause": "REC OUT is set to leave it out",
+  "first_try": "A9: EXCLUDE MIC, OFF",
+  "next_try": "V5: REC OUT, SOURCE, REC w/ MIC",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On a DJM-V5, MASTER as the source gives exactly what the master output has."
+  ],
+  "more_to_try": [
+   "On a DJM-A9 it is in the Utility menu under MIC TO REC OUT. ON leaves the mic out."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "nd-mx-dim",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-dim",
+  "symptom": "DJM-V5 screen went dim",
+  "likely_cause": "No sound for five minutes",
+  "first_try": "Play something. It comes back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-mx-250fw",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mx-250fw",
+  "symptom": "DJM-250MK2 has a blinking MASTER meter after a stopped update",
+  "likely_cause": "It is still in update mode",
+  "first_try": "Close rekordbox",
+  "next_try": "Turn the mixer off and on",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

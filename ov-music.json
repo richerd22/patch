@@ -1,0 +1,143 @@
+[
+ {
+  "id": "ov-mu-yt",
+  "url": "https://patch.cold.fyi/stream/#ov-mu-yt",
+  "symptom": "YouTube put up a still picture, or a copyright warning, in the middle of a live",
+  "likely_cause": "It matched the music to somebody's recording",
+  "first_try": "Stop that track now. The stream can carry on",
+  "next_try": "Left playing, YouTube interrupts or ends the stream",
+  "sources": [
+   {
+    "title": "YouTube: copyright issues with live streams",
+    "url": "https://support.google.com/youtube/answer/3367684?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "YouTube scans every live stream while it runs."
+  ],
+  "other_causes": [
+   {
+    "cause": "The live went fine and a claim came later",
+    "how_to_tell": "You kept the video",
+    "what_to_do": "Those claims are only made after the stream ends"
+   },
+   {
+    "cause": "You have a license for the music",
+    "how_to_tell": "Your channel is not on the owner's allowlist",
+    "what_to_do": "Ask the owner to add it through Content ID"
+   }
+  ],
+  "see_rows": [
+   "ov-mu-ytend"
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/3367684?hl=en"
+  ]
+ },
+ {
+  "id": "ov-mu-ytend",
+  "url": "https://patch.cold.fyi/stream/#ov-mu-ytend",
+  "symptom": "YouTube ended the live stream",
+  "likely_cause": "A copyright match, or a strike",
+  "first_try": "Open the YouTube Studio dashboard and look for strikes",
+  "next_try": "Fix what is listed there to get live back",
+  "sources": [
+   {
+    "title": "YouTube: copyright issues with live streams",
+    "url": "https://support.google.com/youtube/answer/3367684?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A Community Guidelines strike ends it as well as a copyright one."
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/3367684?hl=en"
+  ]
+ },
+ {
+  "id": "ov-mu-ig",
+  "url": "https://patch.cold.fyi/stream/#ov-mu-ig",
+  "symptom": "Instagram or Facebook muted or blocked the live",
+  "likely_cause": "Recorded music. More full tracks make it more likely",
+  "first_try": "Act on the warning when it shows. It comes early to give you time",
+  "next_try": "Bands playing live are allowed. Keep a picture going, not only sound",
+  "sources": [
+   {
+    "title": "Instagram: updates and guidelines for including music in video",
+    "url": "https://about.instagram.com/blog/announcements/updates-and-guidelines-for-including-music-in-video",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The rules are the same on both, for live and recorded, and for every kind of account.",
+   "Music is not available on them in every country, so a video with recorded music can be missing in some."
+  ],
+  "more_to_try": [
+   "Short clips are safer than whole tracks."
+  ],
+  "more_sources": [
+   "https://about.instagram.com/blog/announcements/updates-and-guidelines-for-including-music-in-video"
+  ]
+ },
+ {
+  "id": "ov-mu-tw",
+  "url": "https://patch.cold.fyi/stream/#ov-mu-tw",
+  "symptom": "Will Twitch mute or ban a DJ set",
+  "likely_cause": "Twitch has a DJ Program you have to join",
+  "first_try": "Join in the Creator Dashboard, then play only tracks in its catalog",
+  "next_try": "It covers the live set only. Recordings and highlights are not kept",
+  "sources": [
+   {
+    "title": "Streams Charts: Twitch DJ Program",
+    "url": "https://streamscharts.com/news/twitch-dj-program",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "As of December 2026, by a third-party guide. Twitch's own rights pages would not open."
+  ],
+  "more_to_try": [
+   "You do not have to be an Affiliate or Partner.",
+   "Unreleased music can end the stream or suspend the channel.",
+   "Do not play whole albums or a set of one artist."
+  ],
+  "more_sources": [
+   "https://streamscharts.com/news/twitch-dj-program"
+  ]
+ },
+ {
+  "id": "ov-mu-mix",
+  "url": "https://patch.cold.fyi/stream/#ov-mu-mix",
+  "symptom": "DJ stream that will not be taken down for music",
+  "likely_cause": "Mixcloud Pro pays the artists out of the subscription",
+  "first_try": "Set up Mixcloud Live. It needs Mixcloud Pro",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mixcloud: live streaming with OBS",
+    "url": "https://www.mixcloud.com/blog/2025/01/02/an-introduction-to-live-streaming-with-obs/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixcloud: get set up for your first live stream",
+    "url": "https://www.mixcloud.com/blog/2020/05/28/how-to-get-set-up-on-mixcloud-live/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The address is rtmp://rtmp.mixcloud.com/broadcast. The key is on the stream setup page.",
+   "Somebody else has the key: press Reset stream key."
+  ],
+  "more_sources": [
+   "https://www.mixcloud.com/blog/2020/05/28/how-to-get-set-up-on-mixcloud-live/"
+  ]
+ }
+]

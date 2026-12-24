@@ -503,5 +503,107 @@
    "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
+ },
+ {
+  "id": "ms-co-gate",
+  "url": "https://patch.cold.fyi/cutting-out/#ms-co-gate",
+  "symptom": "A mic or channel chatters on and off",
+  "likely_cause": "Noise gate threshold is too high",
+  "first_try": "Lower the threshold",
+  "next_try": "If it stays, swap the cable",
+  "sources": [
+   {
+    "title": "Yamaha: live sound troubleshooting tips, part 2",
+    "url": "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A gate shuts a channel when the sound falls below its threshold. Set too high, it opens and closes on the voice, or never opens."
+  ],
+  "other_causes": [
+   {
+    "cause": "A bad cable",
+    "how_to_tell": "The gate is off and it still cuts out",
+    "what_to_do": "Change it. Yamaha calls that the most likely cause of sound that comes and goes"
+   }
+  ],
+  "see_rows": [
+   "md-gate",
+   "mi-cable"
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/"
+  ]
+ },
+ {
+  "id": "ms-co-dclick",
+  "url": "https://patch.cold.fyi/cutting-out/#ms-co-dclick",
+  "symptom": "Dante audio clicks and pops",
+  "likely_cause": "Two devices on different sample rates, or a clock problem",
+  "first_try": "Check that everything is on one rate, 44.1 or 48 kHz",
+  "next_try": "In Dante Controller, delete the subscription and make it again",
+  "sources": [
+   {
+    "title": "Q-SYS: Dante audio clicks and pops",
+    "url": "https://support.qsys.com/troubleshooting-%7C-dante-audio-produces-clicks-and-pops-in-the-signal-path",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Q-SYS lists three causes: sample rates that do not match, subscription errors, and network or clock trouble."
+  ],
+  "see_rows": [
+   "md-tfclock",
+   "md-click",
+   "nw-crack"
+  ],
+  "more_sources": [
+   "https://support.qsys.com/troubleshooting-%7C-dante-audio-produces-clicks-and-pops-in-the-signal-path"
+  ]
+ },
+ {
+  "id": "ms-co-dgone",
+  "url": "https://patch.cold.fyi/cutting-out/#ms-co-dgone",
+  "symptom": "Dante devices show up and then vanish, and the sound goes with them",
+  "likely_cause": "A network fault, such as two devices on one IP address",
+  "first_try": "Look for doubled addresses and swap the suspect cable",
+  "next_try": "Laptop: check that a firewall or VPN is not in the way",
+  "sources": [
+   {
+    "title": "Q-SYS: Dante discovery and subscription failures",
+    "url": "https://qsys.helpjuice.com/en_US/network-troubleshooting/troubleshooting-%7C-dante-discovery-and-subscription-failures",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Q-SYS says faults like this are nearly always the network."
+  ],
+  "other_causes": [
+   {
+    "cause": "Boxes on different subnets or VLANs",
+    "how_to_tell": "Their addresses do not match",
+    "what_to_do": "Get them on one subnet"
+   },
+   {
+    "cause": "A switch port has dropped to 100 Mbps",
+    "how_to_tell": "The switch shows the link speed",
+    "what_to_do": "Try another cable or port"
+   },
+   {
+    "cause": "More than one clock master",
+    "how_to_tell": "Dante Controller shows clock changes",
+    "what_to_do": "It should settle on one"
+   }
+  ],
+  "more_to_try": [
+   "IGMP and QoS settings on the switch are on the list as well. Those belong to whoever runs the network."
+  ],
+  "more_sources": [
+   "https://qsys.helpjuice.com/en_US/network-troubleshooting/troubleshooting-%7C-dante-discovery-and-subscription-failures"
+  ]
  }
 ]

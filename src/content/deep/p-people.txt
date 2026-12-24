@@ -1,0 +1,411 @@
+@pp-choke
+why: They may point to their throat or hold their neck. If they cannot breathe, cough or make any noise, they need your help straight away. {pp-sja-choke}
+fix: Encourage them to cough. Take out anything you can clearly see in the mouth. {pp-sja-choke}
+fix: Back blows: lean them forward and support the upper body with one hand. With the heel of the other hand give five sharp blows between the shoulder blades. Check the mouth after each one. {pp-sja-choke}
+fix: Abdominal thrusts: stand behind them, arms around the waist. Put a clenched fist between the belly button and the bottom of the chest. Hold it with your other hand and pull sharply inwards and upwards, up to five times. Check the mouth after each one. {pp-sja-choke}
+fix: Not cleared: call your local emergency number straight away. Repeat five back blows and five thrusts until help arrives, checking the mouth each time. {pp-sja-choke}
+stop: If they stop responding at any point, get ready to start CPR. {pp-sja-choke}
+
+@pp-bleed
+why: Your priority is to stop the bleeding. {pp-sja-bleed}
+fix: If clothing covers the wound, take it off or cut it so you can see the wound. {pp-sja-bleed}
+fix: Tie a bandage over the dressing, firm but not so tight that it stops the circulation. Press a nail or the skin past the bandage for five seconds. If the color is not back within two seconds, loosen it. {pp-sja-bleed}
+fix: Help them lie down and raise the legs above the level of the heart. Loosen tight clothing and cover them with a blanket. {pp-sja-bleed}
+fix: Blood comes through the dressing: take it off and press again with a new one. {pp-sja-bleed}
+stop: If something is stuck in the wound, do not pull it out. If they stop responding, get ready to start CPR. {pp-sja-bleed}
+see: pp-inwound
+
+@pp-inwound
+why: The object may be acting as a plug. Press on either side of it to push the edges together. {pp-sja-bleed}
+fix: Tell the emergency operator where the wound is and how much it bleeds. {pp-sja-bleed}
+see: pp-bleed pp-weapon
+
+@pp-burn
+why: Cool it as soon as possible, within 3 hours of it happening. No running water? Cool bottled water or a wet towel will do. {pp-nhs-burn}
+fix: Take off clothing or jewelry near the burn. Leave anything that is stuck to it. {pp-nhs-burn}
+fix: Once it has cooled, lay cling film over it. Do not wrap it around. {pp-nhs-burn}
+stop: No creams, oils or butter. No sticky dressings. Do not burst blisters. {pp-nhs-burn}
+see: fx-burn on-shock
+
+@pp-spiked
+why: Signs include feeling drunker than expected, confusion, slurring, memory loss, being sick, trouble breathing, muscle spasms and passing out. {pp-sja-spike}
+fix: No more alcohol. Do not try to flush it out. Get them to drink water, little and often. {pp-sja-spike}
+fix: If they become unresponsive, put them in the recovery position and call your local emergency number. If they stop breathing, be ready to do CPR. {pp-sja-spike}
+fix: The person who stays with them should be someone they trust. Keep a close eye on them. {pp-bhc-spike}
+see: pp-nowake pp-angela
+
+@pp-od
+why: Say you suspect drug poisoning, name the drug if you know it, and say where you are. {pp-sja-od pp-frank}
+also: An opioid, such as heroin and some prescription painkillers :: Very slow breathing, blue or gray lips, pinpoint pupils, cannot be woken :: Call. If you have naloxone, use it now, follow the kit and tell the crew {pp-frank}
+also: They are overheating :: Hot after taking something :: Somewhere cool, extra clothing off, sips of water, fan them. Call if their temperature does not drop {pp-frank}
+also: Drowsy and hard to wake :: Still answers you :: Keep them sitting up and talking. No coffee, no cold bath. Cannot wake them: call at once {pp-frank}
+fix: Give any drugs that are left to the ambulance crew. It helps treatment. {pp-frank}
+stop: Do not make them vomit. Do not leave them alone, even for a moment. {pp-sja-od pp-frank}
+see: pp-nowake pp-panic on-seizure on-heat
+
+@pp-nowake
+why: On the side, the airway stays open and vomit can drain out. This is for someone who does not respond but is breathing normally. {pp-sja-recov}
+fix: Kneel by them. Straighten the legs. Take off glasses and anything bulky in the pockets. {pp-sja-recov}
+fix: Near arm out at a right angle, elbow bent, palm up. Bring the other arm across the chest and hold the back of that hand against the cheek nearest to you. {pp-sja-recov}
+fix: Pull the far knee up so the foot is flat. Keep the hand on the cheek and pull on the far leg to roll them toward you. Bend the top leg at a right angle. {pp-sja-recov}
+fix: Tilt the head back and lift the chin so the airway stays open. {pp-sja-recov}
+fix: Still like that after 30 minutes: roll them onto the other side. {pp-sja-recov}
+stop: If they stop breathing, start CPR. The emergency operator will talk you through it. {pp-frank}
+see: pp-od pp-drunk-ill on-faint
+
+@pp-drunk-ill
+why: A strong smell of alcohol, slurring, deep noisy breathing and less and less response are signs. Later the breathing can turn shallow. {pp-sja-alc}
+also: A head injury :: They fell, or there is a mark :: A health professional should see them {pp-sja-alc}
+fix: Keep checking how they respond until they recover or a responsible adult takes over. {pp-sja-alc}
+stop: Do not try to make them sick. If they stop responding, open the airway, check breathing and get ready to give CPR. {pp-sja-alc}
+see: pp-nowake pp-head
+
+@pp-head
+why: Keep checking how they respond. Are the eyes open? Can they answer a simple question? {pp-sja-head}
+also: Serious head injury :: Being sick, double vision, a seizure, one pupil bigger than the other, blood or thin fluid from the ear or nose :: Call, say you suspect a serious head injury, and try not to move them {pp-sja-head}
+fix: They should get medical help if it gets worse, or if they are over 65, have had brain surgery, take anti-clotting medicine, have been drinking or taking drugs, or have nobody to look after them. {pp-sja-head}
+see: pp-bleed on-seizure
+
+@pp-asthma
+why: A mild attack normally eases after a few minutes. If it does not, it may be a severe one. {pp-sja-asthma}
+fix: No better after a few minutes: one puff every 30 to 60 seconds, until they have had 10 puffs. {pp-sja-asthma}
+fix: No ambulance within 10 minutes: repeat those puffs. {pp-sja-asthma}
+stop: This does not fit people on a MART plan. They know which inhaler to use and may carry a written plan. {pp-sja-asthma}
+
+@pp-allergy
+why: Other signs are trouble breathing or swallowing, wheezing, sudden confusion, and skin, tongue or lips turning blue, gray or pale. {pp-nhs-anaph}
+fix: The injector has instructions on its side. {pp-nhs-anaph}
+fix: Lying down, the legs can be raised. If breathing is hard, raise the shoulders or sit up slowly. If pregnant, lie on the left side. {pp-nhs-anaph}
+fix: No better after 5 minutes: use a second injector. {pp-nhs-anaph}
+see: pp-asthma
+
+@pp-cold-ill
+fix: If they are fully awake, give them a warm drink without alcohol and something sugary. {pp-nhs-cold}
+stop: No hot bath, hot water bottle or heat lamp. Do not rub their arms, legs, hands or feet. No alcohol. {pp-nhs-cold}
+
+@pp-panic
+stop: Will not wake, trouble breathing, blue lips or a seizure is something else. Call your local emergency number. {pp-frank}
+see: pp-od
+
+@pp-fly-batt
+why: In the cabin the crew can deal with a battery that overheats. {pp-iata}
+also: A battery that is swollen, damaged or recalled :: It bulges, or its maker has recalled it :: It does not fly, in either bag {pp-faa}
+fix: Laptops, cameras and other gear with a battery in it go in hand baggage too, says IATA. {pp-iata}
+see: pp-fly-gate pp-fly-many
+
+@pp-fly-many
+why: The rule comes from ICAO, the international aviation body. UK airlines have it from 27 March 2026. Some airlines are stricter. {pp-caa-uk pp-faa}
+fix: Up to 100 Wh needs no approval. Over 100 and up to 160 Wh does. {pp-caa-uk}
+see: pp-fly-big
+
+@pp-fly-big
+why: In the US an airline can approve up to two spare batteries of 101 to 160 Wh per person. {pp-faa}
+fix: 20 amp hours at 3.7 volts is 74 Wh. For mAh, divide by 1000 first. {pp-faa}
+
+@pp-fly-hot
+why: A lithium battery can run away with no warning if it is damaged, overheated, wet, overcharged or badly packed. {pp-faa}
+fix: Move away from it if that is safe, and do what the crew says. {pp-iata}
+see: mv-bhot
+
+@pp-fly-ctrl
+why: US rules make airlines take a small instrument in the cabin if it fits and there is still space when you board. They name violins and guitars, not DJ controllers. {pp-us-instr}
+also: It has to go in the hold :: The airline will not have it in the cabin :: A hard flight case is the safest way {pp-ddt-fly}
+fix: You can buy a seat for it. {pp-ddt-fly}
+fix: In the US, screeners may break a lock to look inside a checked case. {pp-psw-fly}
+see: pp-fly-batt
+
+@pp-bag
+why: Reporting a lost bag is not the same as claiming for it. {pp-citad}
+also: The bag came and the gear is broken :: Damage in the airline's care :: Canada's regulator gives you 7 days from getting the bag. UK advice also says you may have only 7 {pp-cta pp-citad}
+fix: Canada gives 21 days from getting a delayed bag on an international flight. A bag gone for 21 days counts as lost. {pp-cta}
+fix: Airlines usually want receipts, and usually will not pay for valuable or fragile things in checked bags. {pp-citad}
+fix: Travel or home insurance that covers luggage will often pay more. {pp-citad}
+see: pp-stolen
+
+@pp-stolen
+why: Police use serial numbers to find the owner of things they recover. {pp-immob}
+fix: Write down the serial number of every box now, while you have it. In the UK, Immobilise keeps them for you free and makes ownership certificates for a claim or a police report. {pp-immob}
+see: on-mac-gone on-win-gone on-accounts
+
+@pp-carnet
+why: It is one customs document for gear that goes abroad and comes back. Instruments and touring gear are on the list of what it is for. {pp-ata}
+also: You bring things to sell, or that get used up :: They will not all come home with you :: Those do not belong on a carnet {pp-ata pp-ata-us}
+fix: In the US it can take two business days, and it lasts up to a year. {pp-ata-us}
+fix: Check what the country you are going to accepts. The rules differ. {pp-ata-uk}
+fix: Lost it? Ask the office that issued it for a duplicate. {pp-ata-us}
+
+@pp-drunk
+why: Drunk people say things bluntly and often do not notice they insulted you. An argument makes a complaint about you more likely. {pp-hh-req}
+fix: Nobody comes into the booth. No drinks near the decks or held over them. {pp-hh-req}
+see: on-spill-mixer pp-reqspam pp-threat
+
+@pp-grab
+why: HSE tells organizers to put electrical gear where the public cannot touch it. {on-hse-evel}
+fix: At a private party, ask one reliable guest beforehand to step in. {pp-alive}
+see: on-lean on-table
+
+@pp-threat
+why: In the UK the duty to protect you covers freelancers and the self-employed who work for a venue. {pp-hse-viow}
+fix: Write down what happened, who did it, who saw it, where, and how it ended. {pp-hse-ind69}
+see: pp-drunk pp-grope pp-weapon
+
+@pp-fight
+why: Trouble in a crowd can develop very quickly. Staff need to hear from you fast. {pp-hse-crin}
+see: on-stop-who on-stop-mic pp-bleed pp-weapon
+
+@pp-grope
+why: Remarks about your body, questions about your sex life and touching you against your will all count. It counts even if they say it was a joke. {pp-acas}
+fix: It can be one incident. It does not have to be a pattern. {pp-acas}
+see: pp-threat pp-angela
+
+@pp-angela
+why: Ask for Angela is a UK scheme. Someone who feels unsafe can discreetly ask staff for Angela, and staff know they need help. {pp-brad-ang}
+fix: They may want help to leave, a taxi, or someone to watch while they get their things. Ask. {pp-brad-ang}
+stop: If the other person gets angry, think about calling the police. {pp-brad-ang}
+see: pp-spiked pp-grope
+
+@pp-weapon
+why: This is what UK counter terrorism police tell the public. {pp-rht}
+fix: Tell others to come with you. Do not let them slow you down. {pp-rht}
+fix: Hiding: lock and block the door, then move away from it. Glass, brick, wood and metal may not stop bullets. {pp-rht}
+stop: Do not stop to film. {pp-rht}
+see: pp-inwound pp-bleed
+
+@pp-full
+why: The safe number depends on the space and often on the exits. {pp-hse-venue}
+fix: Staff walking through the crowd see faces and signs of distress that nobody sees from the booth. {pp-hse-crmoni}
+see: pp-crushsign on-stop-out
+
+@pp-crushsign
+why: A crowd expert puts the start of trouble at five or six people to a square meter, and says it is hard to judge by eye. {pp-sciam}
+also: The main act is about to start :: People surge to get a better view :: Warn security before it happens {pp-hse-crin}
+also: It starts to rain outdoors :: The crowd moves toward anything with a roof :: Same {pp-hse-crin}
+fix: Have a loud hailer ready in case the PA is off. {pp-hse-crin}
+see: on-lean on-stop-mic pp-crushme
+
+@pp-crushme
+why: Most people hurt in a crush cannot get enough air, because of the pressure on the body. {pp-sciam}
+also: Two experts asked did not agree on the arms :: One says bend them to protect the chest. The other says that once you are in there, little helps :: Keep out of it in the first place. Look behind you for a way out before you go in {pp-sciam}
+see: pp-crushsign
+
+@pp-child
+why: These steps are from one UK council's procedure for events. {pp-cam-child}
+fix: Two staff wait with the child where they were found for 10 minutes. After that, the welfare point. {pp-cam-child}
+fix: Nobody found: the event tells the police. {pp-cam-child}
+stop: Check who somebody is before the child goes with them. In doubt, the child stays with staff. {pp-cam-child}
+see: pp-childgone
+
+@pp-childgone
+fix: Staff write down the name, the age and where the child was last seen. {pp-cam-child}
+see: pp-child
+
+@pp-wind
+why: The people who put up a big structure should give a signed report that it is safe to use. {pp-purp}
+also: Bouncy castle or other inflatable outdoors :: Wind over 24 mph (38 km/h). Small trees start to sway :: Out of use. Some have a lower limit in their manual {pp-hse-infl}
+also: The weather service has a wind warning out :: In the US, a High Wind Warning :: Seek shelter {pp-nws-wind}
+fix: HSE says not to use a phone app for wind speed, because it misses local gusts. It says so about inflatables. {pp-hse-infl}
+see: on-rain on-thunder on-walk
+
+@pp-slip
+fix: Cover cables that cross a walkway. {pp-ccohs}
+also: Haze or bubbles :: The wet patch is near a machine :: Dry it and move the machine {hse-smoke}
+see: hz-floor fx-fo-floor bd-floor
+
+@pp-sweat
+why: The PLX-1000 is rated for less than 85% humidity. The DJM-A9 and CDJ-3000 say 5% to 85% with no condensation, and 5 to 35 C (41 to 95 F). {plx-man djma9-man cdj3k-man}
+fix: The 1 to 2 hours depend on how wet it is inside. Leave the power off for all of it. {plx-man}
+see: on-cold-in tt-cold
+
+@pp-wontstop
+why: A DJ who mixes in one more long track just before the hour takes it out of your set. {ho-hh}
+fix: Agree the change before it is due. Ask if they want their last track to play out. {ho-hh}
+see: pp-late ho-pulled
+
+@pp-late
+why: If their set-up takes longer than planned, somebody has to keep the music going. That is you. {ho-hh}
+see: on-noshow ho-dvs
+
+@pp-twobooked
+fix: Find out before the day who is in charge on the night, and get a phone number. {pp-sonic}
+see: pp-ask-who pp-b2b
+
+@pp-loudset
+why: The limiter cuts the loudest peaks. In dance music that is the kick drum, so that goes first. {pp-psw-dj}
+also: You just took over and it is already too loud :: The last DJ ended louder than they began :: Start low, the booth monitor too, and bring it up slowly {pp-psw-dj}
+fix: At sound check, set the mixer to the loudest you will go. Then come down, so there is room to build. {pp-psw-dj}
+see: sw-master-red ho-booth ho-gain
+
+@pp-warm
+also: Every DJ on the bill is a guest with an hour :: A festival or a line-up of short slots :: Play your own set {pp-ddt-warm}
+also: You may repeat what the last DJ played :: You were not there to hear it :: Ask to see their play history {ho-hh}
+fix: Ask the next DJ if there is a tempo they want you to finish on. {ho-hh}
+
+@pp-b2b
+why: Nerves on the night make it harder to agree on things. Do it before. {pp-pdj-b2b}
+fix: In a long set, start with longer turns and end one for one. {pp-pdj-b2b}
+fix: Your partner's track is playing: let it breathe before you mix out of it. {pp-tf-b2b}
+fix: Before you hand over, filters and effects off, EQ at 12 o'clock, headphones not too loud. {pp-pdj-b2b}
+see: pp-b2bstick pp-b2bmix ho-eq
+
+@pp-b2bmix
+why: Two people often correct the same thing at the same time. {pp-pdj-b2b}
+also: They asked for help, or they are drunk :: The two exceptions Pioneer DJ's guide allows :: Then step in {pp-pdj-b2b}
+fix: If gear fails, one of you fixes it and the other keeps the music going. {pp-tf-b2b}
+
+@pp-b2bstick
+why: With LINK, a stick in one deck can be playing on another. Check the player number to find which. {pp-pdj-b2b}
+fix: One DJ puts a zip tie through the loop on his stick, so he knows it at a glance. {pp-pdj-b2b}
+see: ho-stick ho-loop on-left
+
+@pp-noeng
+fix: The back or the ends of the rows may be much quieter or duller than the booth. Know it, and mix for it. {pp-psw-three}
+stop: Leave the venue's processor settings alone. {pp-psw-three}
+see: bd-walk bd-left
+
+@pp-lang
+why: One engineer ran a whole show this way with a visiting crew. They needed a translator once. {pp-lost-tr}
+fix: To say two minutes, point at your watch and hold up two fingers. {pp-lost-tr}
+
+@pp-bandshare
+why: With several acts, sound check may only be a check that each line works. {pp-harman}
+fix: Say what you bring that is not on the house list, and bring the cables to connect it. {pp-sos-sc}
+fix: Put your phone number and the date on the list, so they know it is the current one. {pp-sos-sc}
+see: pp-changeover ho-pulled
+
+@pp-changeover
+why: The order one engineer uses: band gear, cables, everyone on stage, mic positions, how many monitor mixes, then the monitors. {pp-psw-fest}
+fix: Players test at the volume they will play. {pp-psw-fest}
+see: pp-lang
+
+@pp-overrun
+why: The band needs the same time however late it is. {pp-alive}
+fix: A DJ can play before the band and again after it. {pp-func}
+see: pp-ask-limit
+
+@pp-firstdance
+why: A radio edit may be wrong if the couple expects the original. {pp-vdj-wed}
+fix: Get the full timeline from the planner or the couple. Ask how long the speeches may run. {pp-vdj-wed}
+fix: Keep a second choice ready for every formal dance, and a copy on a backup device or drive. {pp-vdj-wed}
+see: on-wrongtrack on-ph-onesong
+
+@pp-reqspam
+fix: A friend can take requests for you. Tell them first what they may say yes to. {pp-ddt-req}
+fix: You do not have the song? Say so. {pp-djcity}
+see: pp-drunk pp-reqboss
+
+@pp-reqban
+why: Some songs have bad memories attached, and only the couple knows which. {pp-hh-req}
+fix: Ask if they want clean versions. {pp-hh-req}
+see: on-explicit-off
+
+@pp-smoke
+why: Other signs are a smell of hot plastic, sparks, scorch marks and melted plastic. {pp-bucks}
+stop: Do not use anything with melted plastic, bare wires or a frayed cable. {pp-bucks}
+see: mv-smell mv-bhot po-tingle
+
+@pp-hotplug
+also: Too much on one lead :: Add up what is plugged in :: Take load off {pp-esf-ext}
+also: Loose wiring :: Scorch marks, lights that flicker, breakers that trip for no clear reason :: An electrician {pp-dwf-el}
+see: po-strip po-trip-load pp-smoke
+
+@pp-daisy
+why: It can make the plug in the wall overheat. {pp-esf-ext}
+fix: UK advice: most extension leads carry 13 A. Older ones and many reels carry 10 A or less. {pp-esf-ext}
+see: po-ext pp-reel
+
+@pp-reel
+fix: The advice is to use reels with a thermal cut-out. {pp-esf-ext}
+see: po-ext po-strip
+
+@pp-dim
+why: Fire services list flickering lights as a sign of loose wiring. Nothing we found is about bass in particular. {pp-sfrs}
+also: Lights go bright and dim by themselves :: It happens with the music off too :: Possible bad neutral at the main panel, a fire risk. Power company or electrician {pp-mrapp}
+see: po-lights-hum po-trip-load pp-hotplug
+
+@pp-out
+why: Disconnected gear is safe from power surges. {pp-ready-out}
+fix: When it is back: mixer first, then the amps. {yam-live1}
+stop: No generator, camping stove or charcoal inside. They make carbon monoxide. {pp-dwf-pc}
+see: es-limiter gn-indoors up-short on-stop-out
+
+@pp-leak
+also: Water is up to the sockets or near the panel :: Basement :: Do not go in. The power company cuts the supply first {pp-esa}
+fix: Portable gear is moved away from the wet area. {pp-cald}
+fix: Take photos of the damage and keep records for the insurance. {pp-cald}
+stop: The supply stays off until a professional says it is safe. {pp-cald}
+see: on-rain po-rcd-wet on-shock
+
+@pp-captive
+why: If you press Cancel before you log in, the phone leaves the network. {pp-ap-captive}
+also: It said No Internet and you kept the network :: You chose to use it without internet, which turns Auto-Login off :: Turn Auto-Login on again under More Info {pp-ap-captive}
+see: wf-nonet on-hotspot
+
+@pp-reboot
+why: Everyone on that Wi-Fi drops off while it restarts, the card readers too. {pp-ms-wifi}
+fix: Modem lights still on after you unplug it? Some have a backup battery. Take it out, and put it back before you plug in. {pp-ms-wifi}
+stop: Unplug it. Do not hold the reset button. {pp-tp-reset}
+see: pp-resetbtn wf-nonet
+
+@pp-resetbtn
+why: On TP-Link routers it takes more than 10 seconds on the button. The WPS button can be the same one. {pp-tp-reset}
+see: pp-reboot
+
+@pp-tworouters
+why: Each router makes its own network. Netgear calls it double NAT. {pp-net-two}
+fix: You only need more sockets? A plain network switch does that. {pp-net-fix}
+see: nw-self nw-all
+
+@pp-wifidrop
+fix: Test with a cable to the router first. If that drops too, it is not the Wi-Fi. {pp-tp-drop}
+fix: In a TP-Link router, set the channel width to 20 MHz, update the firmware, and last turn off Smart Connect. {pp-tp-drop}
+see: wf-24 wf-wide wf-full
+
+@pp-tablet
+why: Some mixers have no login of their own. Anyone on that Wi-Fi could take over the mix. {pp-psw-tab}
+also: The tablet battery runs low :: Remote apps use a lot. One engineer gets about 4 hours :: A power bank in a pocket gives about 4 more. Carry a second one {pp-psw-tab}
+fix: Write the name and password on the bottom of the router, not the top. {pp-psw-tab}
+see: wf-control wf-24
+
+@pp-hotspot
+why: The carrier may limit how many devices can join. {pp-ap-hot}
+fix: Check that Cellular Data is on. Restart both devices. {pp-ap-hot}
+fix: Look for the name of the iPhone in the Wi-Fi list. The password is on the hotspot screen. {pp-ap-hot}
+see: on-hotspot
+
+@pp-nocall
+why: Emergency calls may use Wi-Fi Calling too if there is no cell service. {pp-ap-wcall}
+fix: Set it up before the night. It can ask for your address for emergency services. {pp-ap-wcall}
+fix: Android: airplane mode on, wait 10 seconds, off. {pp-goo-net}
+see: on-ph-nosignal
+
+@pp-streamset
+also: rekordbox :: Streaming tracks cannot be exported to a stick or played over LINK EXPORT :: Buy the files you cannot do without {sw2-rb-stream}
+see: co-stream sw2-rb-noexport on-hotspot
+
+@pp-reader
+why: Metal between the reader and the phone gets in the way of Bluetooth. {pp-sq-rd}
+also: A Stripe smart reader on Wi-Fi :: It does not do Wi-Fi 6, or networks without a password :: Give it a password-protected network, the same one as the till {pp-stripe}
+fix: Hold the button until the red lights stop flashing, then let go. {pp-sq-rd}
+see: pp-readerlost on-cards
+
+@pp-readerlost
+why: You may restart the phone or the reader. Turn it on again, or the payments do not go through. {pp-sq-rd}
+see: on-cards on-cards-tap
+
+@pp-ask-own
+fix: Take a photo of your set-up on a table and send it along. {pp-ddt-rider}
+fix: Name every cable you need to reach their mixer, and the kind of socket. {pp-ddt-rider}
+see: ho-box pp-ask-gear
+
+@pp-ask-limit
+why: One UK agency says limiters usually act around 95 dB, which is quiet for most bands. {pp-func}
+see: es-limiter wc-limiter-level
+
+@pp-m30
+why: Check the room first, then the lines, then the mix. A bad cable cannot be mixed away. {pp-psw-three}
+see: bd-walk bd-mic pp-noeng
+
+@pp-m10
+why: One small fault can eat all ten minutes, and then the vocal turns out to be dead. {pp-psw-three}
+fix: Skipped sound check: use the first songs to get it right. {pp-harman}
+see: pp-changeover bd-mic

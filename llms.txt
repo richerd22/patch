@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-1969 rows, 170 tables, 751 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
+2326 rows, 210 tables, 996 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -53,25 +53,39 @@
 - Walk it back, one stage at a time: https://patch.cold.fyi/walk-back.json
 - The same walk, flat: https://patch.cold.fyi/master-knob.json
 - No sound: https://patch.cold.fyi/no-sound.json
+- Silent disco headphones: https://patch.cold.fyi/ms-sd.json
 - Nothing in the headphones: https://patch.cold.fyi/headphones.json
+- Lead, adapter and socket: https://patch.cold.fyi/nd-hp.json
 - It sounds wrong: https://patch.cold.fyi/sounds-wrong.json
+- Recording is silent, distorted, split or lost: https://patch.cold.fyi/ms-rec.json
 - It keeps cutting in and out: https://patch.cold.fyi/cutting-out.json
 - Hum, buzz and hiss: https://patch.cold.fyi/hum.json
+- Radio noise, one hissing channel and intercom noise: https://patch.cold.fyi/ms-rf.json
 - Microphone faults: https://patch.cold.fyi/mics.json
 - How long a set of batteries lasts, says the maker: https://patch.cold.fyi/gf-mic-battery.json
 - Wireless mic frequencies, as of December 2026: https://patch.cold.fyi/mic-frequencies.json
+- Speeches, hosts and lecterns: https://patch.cold.fyi/ms-speech.json
 - PA, amps and booth monitor faults: https://patch.cold.fyi/pa.json
 - Front-panel lights: https://patch.cold.fyi/panel-lights.json
+- No bass, wrong bass, bass in the wrong place: https://patch.cold.fyi/ms-subs.json
+- One speaker crackles, and thumps at switch-on: https://patch.cold.fyi/ms-box.json
+- Echo between front and rear speakers: https://patch.cold.fyi/ms-delay.json
 - Everything stopped. Which kind is it?: https://patch.cold.fyi/all-stopped.json
 - Everything stopped at once: https://patch.cold.fyi/stopped.json
 - Who to call: https://patch.cold.fyi/who-to-call.json
 - USB and SD faults: https://patch.cold.fyi/usb.json
+- Sticks: ejecting, old playlists, missing hot cues: https://patch.cold.fyi/nd-sticks.json
 - Stick formats each deck reads, as of December 2026: https://patch.cold.fyi/usb-formats.json
 - File types each deck plays, as of July 2026: https://patch.cold.fyi/file-formats.json
 - Link faults: https://patch.cold.fyi/link.json
 - Deck faults: https://patch.cold.fyi/deck.json
+- Settings left odd by the last DJ: https://patch.cold.fyi/nd-set.json
+- Frozen, off, or stuck in an update: https://patch.cold.fyi/nd-frozen.json
+- Standby and factory reset, players and all-in-ones: https://patch.cold.fyi/nd-reset.json
 - Deck and rekordbox error messages, as of December 2026: https://patch.cold.fyi/error-codes.json
 - Mixer button and effects faults: https://patch.cold.fyi/mixer.json
+- Mixer power, lock and saved settings: https://patch.cold.fyi/nd-mixoff.json
+- Factory reset by mixer: https://patch.cold.fyi/nd-mixreset.json
 - Laptop does not see the gear: https://patch.cold.fyi/connect-tree.json
 - Laptop connection faults: https://patch.cold.fyi/connect.json
 - After an update or a new laptop: https://patch.cold.fyi/updated.json
@@ -82,7 +96,10 @@
 - No light, or lights that ignore the desk: https://patch.cold.fyi/lights-tree.json
 - Lights not responding: https://patch.cold.fyi/lights.json
 - Desk and software faults: https://patch.cold.fyi/desks.json
+- Desk crashed, will not boot, or the show is gone: https://patch.cold.fyi/ov-desk.json
+- House, work and emergency lights: https://patch.cold.fyi/ov-house.json
 - Flicker and ghosts: https://patch.cold.fyi/flicker.json
+- UV lights and blinders: https://patch.cold.fyi/ov-uvbl.json
 - Haze and fog faults: https://patch.cold.fyi/haze.json
 - Haze and the fire alarm: who does what: https://patch.cold.fyi/haze-who.json
 - Laser faults: https://patch.cold.fyi/lasers.json
@@ -93,32 +110,47 @@
 - Cables and adapters: https://patch.cold.fyi/cables.json
 - Any screen: https://patch.cold.fyi/picture.json
 - Projectors: https://patch.cold.fyi/projector.json
+- Projector: heat, fan, lamp and position: https://patch.cold.fyi/ov-proj.json
+- LED wall: dots, brightness and phones: https://patch.cold.fyi/ov-wall.json
+- TV as a screen: https://patch.cold.fyi/ov-tv.json
 - LED walls: https://patch.cold.fyi/ledwall.json
 - Capture cards and cameras: https://patch.cold.fyi/capture.json
 - NDI and video over the network: https://patch.cold.fyi/ndi.json
+- Extenders, SDI, converters and long USB: https://patch.cold.fyi/ov-long.json
 - Two boxes cannot see each other: https://patch.cold.fyi/net-tree.json
 - Network faults: https://patch.cold.fyi/network.json
 - Wi-Fi: https://patch.cold.fyi/wifi.json
+- Login pages, routers, hotspots and card readers: https://patch.cold.fyi/pp-net.json
 - Ports and addresses: https://patch.cold.fyi/ports.json
 - Something has no power: https://patch.cold.fyi/power-tree.json
 - Power faults: https://patch.cold.fyi/power.json
 - UPS: https://patch.cold.fyi/ups.json
 - Generators: https://patch.cold.fyi/generator.json
 - Battery power stations: https://patch.cold.fyi/gf-station.json
+- Smoke, hot plugs, water and a dark building: https://patch.cold.fyi/pp-power.json
 - Timecode: https://patch.cold.fyi/timecode.json
 - Tempo sync: https://patch.cold.fyi/sync.json
 - Software crashes: https://patch.cold.fyi/crashed.json
+- Laptop will not start, open, save or charge: https://patch.cold.fyi/nd-laptop.json
 - Stream faults: https://patch.cold.fyi/stream.json
+- The stream was muted, blocked or cut off for music: https://patch.cold.fyi/ov-music.json
+- Phone streams and upright video: https://patch.cold.fyi/ov-phone.json
+- Key, sound and backup: https://patch.cold.fyi/ov-live.json
 - You just took over and there is no sound: https://patch.cold.fyi/handover-tree.json
 - Handover faults: https://patch.cold.fyi/handover.json
 - Before your first track, ten seconds: https://patch.cold.fyi/step-up.json
+- Who plays when: https://patch.cold.fyi/pp-slot.json
+- Bands, weddings and requests: https://patch.cold.fyi/pp-event.json
 - The walk-round, in order: https://patch.cold.fyi/doors.json
 - The update freeze: https://patch.cold.fyi/freeze.json
 - Spare kit: https://patch.cold.fyi/kit.json
+- Ask the venue before the day: https://patch.cold.fyi/pp-ask.json
+- Short on time before doors: https://patch.cold.fyi/pp-mins.json
 - Nothing comes out of a digital desk: https://patch.cold.fyi/md-tree.json
 - No sound, or the wrong sound, from the main: https://patch.cold.fyi/md-main.json
 - The fader does nothing, or does the wrong thing: https://patch.cold.fyi/md-fader.json
 - Patching and stage boxes: https://patch.cold.fyi/md-patch.json
+- Dead lines on a snake or stage box: https://patch.cold.fyi/ms-snake.json
 - Scenes, shows and safes: https://patch.cold.fyi/md-scene.json
 - Headphones, solo and talkback: https://patch.cold.fyi/md-solo.json
 - USB recording and playback: https://patch.cold.fyi/md-usb.json
@@ -157,6 +189,8 @@
 - The whole library is gone or damaged: https://patch.cold.fyi/sw2-library.json
 - Streaming and offline tracks: https://patch.cold.fyi/sw2-stream.json
 - Recording and stems: https://patch.cold.fyi/sw2-rec.json
+- Streaming services by app, as of December 2026: https://patch.cold.fyi/nd-apps.json
+- Sign-in, plans and tracks that will not load: https://patch.cold.fyi/nd-streaming.json
 - Default keyboard shortcuts: https://patch.cold.fyi/sw2-keys.json
 - Where things are in each app: https://patch.cold.fyi/sw2-places.json
 - One light is misbehaving: https://patch.cold.fyi/mv-tree.json
@@ -169,6 +203,8 @@
 - Battery lights: https://patch.cold.fyi/mv-batt.json
 - Dimmer packs and racks: https://patch.cold.fyi/mv-dimmers.json
 - Overhead: mirror balls, clamps and safety bonds: https://patch.cold.fyi/mv-over.json
+- LED strip and pixel strip: https://patch.cold.fyi/ov-pixel.json
+- Uplighters running by themselves: https://patch.cold.fyi/ov-uplight.json
 - Messages on the display: https://patch.cold.fyi/mv-codes.json
 - The program runs and no light answers: https://patch.cold.fyi/lw2-tree.json
 - USB boxes and nodes, any program: https://patch.cold.fyi/lw2-boxes.json
@@ -186,6 +222,7 @@
 - What the free and small versions leave out: https://patch.cold.fyi/lw2-limits.json
 - Laptop looks right, screen does not: https://patch.cold.fyi/vs-tree.json
 - Things the crowd should not see: https://patch.cold.fyi/vs-extra.json
+- Windows, slides, countdowns and karaoke words: https://patch.cold.fyi/ov-show.json
 - Logo, lines or watermark over the picture: https://patch.cold.fyi/vs-licence.json
 - The clip is the problem: https://patch.cold.fyi/vs-files.json
 - What each app plays best: https://patch.cold.fyi/vs-codecs.json
@@ -209,12 +246,15 @@
 - Wet effects and fans: https://patch.cold.fyi/fx-wet.json
 - Spills, rain, heat, cold and dust: https://patch.cold.fyi/on-wet.json
 - Somebody is hurt or unwell: https://patch.cold.fyi/on-people.json
+- Choking, bleeding, burns, drink and drugs: https://patch.cold.fyi/pp-hurt.json
 - Your ears: https://patch.cold.fyi/on-hearing.json
 - How long is safe in a week, says WHO: https://patch.cold.fyi/on-ear-time.json
 - One song off a phone: https://patch.cold.fyi/on-phone.json
 - No DJ, no music, no mic, no internet: https://patch.cold.fyi/on-gone.json
 - Left behind, lost or stolen: https://patch.cold.fyi/on-lost.json
+- Flying, borders and bags: https://patch.cold.fyi/pp-travel.json
 - Neighbors, crowd and stacks: https://patch.cold.fyi/on-crowd.json
+- Booth and crowd trouble: https://patch.cold.fyi/pp-people.json
 - Stopping the show and clearing the room: https://patch.cold.fyi/on-stop.json
 - Closing down, in order: https://patch.cold.fyi/on-close.json
 - 25 things to check first: https://patch.cold.fyi/suspects.json

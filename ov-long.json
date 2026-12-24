@@ -1,0 +1,145 @@
+[
+ {
+  "id": "ov-lg-none",
+  "url": "https://patch.cold.fyi/video-in/#ov-lg-none",
+  "symptom": "HDMI extender gives no picture",
+  "likely_cause": "Power, the network cable, or the wrong way round",
+  "first_try": "Laptop into HDMI IN on the sender. Check power at both ends",
+  "next_try": "BZBGEAR: steady green is a good link, flashing is poor, dark is none",
+  "sources": [
+   {
+    "title": "BZBGEAR: HDMI over Ethernet extender troubleshooting",
+    "url": "https://bzbgear.com/knowledge-base/troubleshooting-your-hdmi-over-ethernet-extender/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The screen shows the picture, but wrong",
+    "how_to_tell": "The link light is fine",
+    "what_to_do": "The laptop, extender and screen must all support that size"
+   },
+   {
+    "cause": "The green link light is steady and the yellow one is dark",
+    "how_to_tell": "No HDMI is reaching the sender",
+    "what_to_do": "Check the HDMI cable and the laptop"
+   }
+  ],
+  "more_to_try": [
+   "BZBGEAR: solid yellow is HDMI with copy protection, flashing yellow is HDMI without it."
+  ],
+  "more_sources": [
+   "https://bzbgear.com/knowledge-base/troubleshooting-your-hdmi-over-ethernet-extender/"
+  ]
+ },
+ {
+  "id": "ov-lg-sdi",
+  "url": "https://patch.cold.fyi/video-in/#ov-lg-sdi",
+  "symptom": "SDI to HDMI converter shows nothing",
+  "likely_cause": "No power, no SDI, or no screen found",
+  "first_try": "Blackmagic: the white light means it has power",
+  "next_try": "Lock light flashing: SDI is there, the HDMI screen is not",
+  "sources": [
+   {
+    "title": "Blackmagic Converters manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicConvertersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock light is on when SDI is coming in and an HDMI screen is connected. Off means neither."
+  ],
+  "other_causes": [
+   {
+    "cause": "The lock light flashes on a model with two SDI inputs",
+    "how_to_tell": "It is on the spare input",
+    "what_to_do": "The main SDI feed failed"
+   }
+  ],
+  "see_rows": [
+   "ov-lg-level"
+  ],
+  "more_sources": [
+   "https://documents.blackmagicdesign.com/UserManuals/BlackmagicConvertersManual.pdf"
+  ]
+ },
+ {
+  "id": "ov-lg-level",
+  "url": "https://patch.cold.fyi/video-in/#ov-lg-level",
+  "symptom": "SDI works on one box and is black on another",
+  "likely_cause": "3G SDI comes as Level A or Level B, and some gear takes only one",
+  "first_try": "Change the level on the converter",
+  "next_try": "Blackmagic's default is Level B",
+  "sources": [
+   {
+    "title": "Blackmagic Converters manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicConvertersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Use the Blackmagic Converters Setup app, with the converter on USB.",
+   "Models with an SDI loop out can change the level there."
+  ],
+  "more_sources": [
+   "https://documents.blackmagicdesign.com/UserManuals/BlackmagicConvertersManual.pdf"
+  ]
+ },
+ {
+  "id": "ov-lg-far",
+  "url": "https://patch.cold.fyi/video-in/#ov-lg-far",
+  "symptom": "SDI drops out on a long cable",
+  "likely_cause": "The cable is too long for that format or that receiver",
+  "first_try": "Use a shorter cable",
+  "next_try": "SDI is mostly run on 75 ohm coax. 12G may reach half the distance in the tables",
+  "sources": [
+   {
+    "title": "Belden: going the distance with serial digital coax",
+    "url": "https://www.belden.com/blog/going-the-distance-with-serial-digital-coax",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "12G runs close to its limit, and past it the picture fails suddenly. 3G has more room."
+  ],
+  "more_to_try": [
+   "Cable tables count the cable only. Connectors and joins take more off."
+  ],
+  "more_sources": [
+   "https://www.belden.com/blog/broadcast/12g-sdi-distance-challenges-to-consider-for-media-av-projects"
+  ]
+ },
+ {
+  "id": "ov-lg-usb",
+  "url": "https://patch.cold.fyi/video-in/#ov-lg-usb",
+  "symptom": "Webcam or capture box drops out on a long USB cable",
+  "likely_cause": "USB video does not like length. Plugable sees trouble after about 2 m (6 ft)",
+  "first_try": "Short cable, and move the computer closer",
+  "next_try": "A powered USB hub",
+  "sources": [
+   {
+    "title": "Plugable: extending a webcam's USB",
+    "url": "https://support.plugable.com/t/any-suggestions-on-how-to-extend-a-logitech-c920-webcam/10585",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Kramer puts plain USB 3.0 cable at about 2 m, and sells an active one up to 15 m."
+  ],
+  "see_rows": [
+   "vi-lag"
+  ],
+  "more_to_try": [
+   "Run a power extension to the computer, not a USB extension to the camera."
+  ],
+  "more_sources": [
+   "https://www.kramerav.com/Product/CA-USB3/AAE",
+   "https://support.plugable.com/t/any-suggestions-on-how-to-extend-a-logitech-c920-webcam/10585"
+  ]
+ }
+]

@@ -1,0 +1,347 @@
+@nd-st-stop
+why: The light blinks while the deck and the stick are communicating. {xdjaz}
+also: You are on a Denon DJ player :: It has no USB STOP :: Press Media Eject and tap the Eject icon. It asks first if a track from that stick is playing, and OK stops that track {engine54}
+fix: Do not turn the deck off either while the light blinks. It can leave the stick unreadable, the same as pulling it. {cdj3k-man}
+see: nd-st-opus nd-st-yank us-cuegone
+
+@nd-st-opus
+fix: Do not turn the OPUS-QUAD off with a stick in it. The manual says that can delete the library on the stick or leave it unreadable. {=}
+see: nd-st-stop
+
+@nd-st-yank
+why: These decks read ahead and store the track. The CDJ-3000X shows a file cache mark once the whole track is in. {cdj3x}
+also: The track was not fully stored :: The deck repeats a few beats :: That is Emergency Loop. You cannot mix on that deck until you load a track {cdj3x}
+fix: Check the stick before you trust it again. Pulling it without USB STOP can damage the library on it. {xdjaz}
+see: dk-loop nd-st-stop nd-st-repair
+
+@nd-st-macej
+fix: You can also select it and choose File, Eject, or drag it to the Trash. {=}
+see: nd-st-stop
+
+@nd-st-winej
+why: The menu lists each drive with Eject in front of its name. Wait for "Safe To Remove Hardware". {=}
+fix: The same goes for external hard drives. Microsoft says to do it every time, or you can lose data. {=}
+
+@nd-st-loose
+also: The stick is on a hub :: There is a box with several ports in between :: These decks do not support hubs {cdj3x xdjaz}
+see: us-hub us-nothing
+
+@nd-st-nohot
+why: The setting decides whether hot cues load with the track or wait for you to call them. {cdj3k-man cdj3x}
+also: It is on rekordbox SETTING :: Only some tracks bring their cues :: Set it to ON. The other choice loads cues only for tracks you marked in rekordbox. CDJ-3000 {cdj3k-man}
+also: The files were copied by hand :: There are no playlists either :: Export from rekordbox {cdj3k-man}
+fix: The same switch is on the SHORTCUT screen, which is quicker. {cdj3k-man cdj3x}
+see: us-noplaylist us-cuegone
+
+@nd-st-nohotrx
+fix: On an XDJ-AZ you can also touch A. HOT CUE on the waveform screen to turn the setting on. {xdjaz}
+see: nd-st-nohot
+
+@nd-st-oldlist
+why: A normal export happens once. A synced playlist is exported again when you start rekordbox and click the stick. {=}
+also: Your changes are in Engine DJ, not rekordbox :: The stick has an Engine Library folder :: Use its Sync Manager {sw2-a815206}
+fix: Eject it in rekordbox before you pull it. Do not pull it while tracks are still copying. {=}
+see: sw2-en-playlist us-onelib us-wholelib
+
+@nd-st-cuesback
+why: The deck writes to the stick. rekordbox takes cues, beat positions and ratings back only when you ask. {=}
+fix: Right-clicking works too. Select the stick in the tree and choose Update Collection. {=}
+
+@nd-st-fw330
+why: The deck was being moved from Device Library to OneLibrary. Sticks made with older rekordbox versions showed nothing. {nd-3k-331}
+fix: The maker's advice at the time was to go back to version 3.20. In January 2026 it said the CDJ-3000 uses Device Library again and needs no OneLibrary. {nd-3k-330 nd-3k-331}
+fix: The CDJ-3000X, OPUS-QUAD, OMNIS-DUO and XDJ-AZ are the other way round. They need a OneLibrary export. {nd-3k-331}
+see: us-onelib us-old-nolib nu-cdj364
+
+@nd-st-7212
+fix: To find the bad ones, open the stick in rekordbox, USB, Device Library, All Tracks. Turn on the Preview and Location columns. Tracks with no waveform in Preview are the ones. {=}
+fix: The report said to delete those tracks from the stick, go back to 7.2.11 and export again. {=}
+see: nd-st-fw330
+
+@nd-st-repair
+why: First Aid checks the format and the folder structure. It cannot find or repair everything. {=}
+fix: Run it on each volume first, then on the stick itself. {=}
+stop: If it cannot be repaired, copy off as much as you can before you reformat it. Reformatting erases it. {nd-ap-repair nd-en-reform}
+see: nd-st-format
+
+@nd-st-format
+why: inMusic recommends exFAT for most of its players and says some older ones need FAT32. {=}
+fix: On older Pioneer DJ decks, pick FAT32. exFAT does not work on them. {rb-c-trouble-shooting-7}
+see: us-exfat nd-st-repair
+
+@nd-dk-lang
+why: The setting is in the Utility menu. The CDJ-3000 has it with the screen settings. {cdj3k-man}
+see: us-names
+
+@nd-dk-number
+why: The deck locks the number while a stick or card is in it. {cdj3k-man cdj3x}
+fix: Match it to the mixer channel its audio goes to. AUTO is the factory setting. {cdj3k-man cdj3x}
+see: ln-number nd-fr-x18
+
+@nd-dk-dim
+also: The room is cold :: The deck has only just been turned on :: It gets brighter by itself {cdj3k-man xdjrx3}
+also: Sun is on it :: You see reflections :: Shade it {cdj3k-man xdjrx3}
+also: The screen saver is on :: It came up after five minutes with no track, or 100 minutes on pause :: Touch any control {cdj3k-man xdjrx3}
+see: dk-screen-dark on-cold-dark
+
+@nd-dk-off20
+why: The QUANTIZE button is lit while it is in Off mode. {=}
+see: nd-rs-3000x
+
+@nd-dk-att
+why: It can cut a deck by up to 12 dB. {=}
+see: mx-quiet
+
+@nd-dk-cont
+why: On SINGLE the deck stops at the end of the track. {=}
+fix: The XDJ-RX3 has two repeat choices, one track or the whole list. {xdjrx3}
+
+@nd-dk-mine
+why: MY SETTINGS holds the way you like the deck to behave, stored on a stick or card. {=}
+fix: You can call it up from a stick in another linked player. {=}
+see: nd-dk-dup nd-mx-split
+
+@nd-dk-dup
+why: It sends the Utility settings and also things like jog mode, tempo range, Master Tempo, Quantize and Beat Sync. {=}
+fix: You can also pick one player by number. {=}
+see: nd-dk-mine
+
+@nd-dn-pitch
+why: With Sync on, only the lead player's fader changes the speed. {=}
+see: ln-denon
+
+@nd-fr-aio
+why: The three manuals say the unit may work again after you turn it off and on. {=}
+fix: The XDJ-AZ and OPUS-QUAD manuals say that turning off with a stick connected can damage the stick's library. {xdjaz opus2}
+stop: If it happens again, use something else tonight. The manuals send you to an authorized service company or your dealer. {=}
+see: dk-weird nd-fr-off
+
+@nd-fr-off
+why: It takes 20 minutes on the XDJ-RX3 and XDJ-AZ and four hours on the OPUS-QUAD. {=}
+fix: It only happens with no sound coming in and no stick or computer connected. Leave a stick in. {=}
+see: nd-rs-rx3 nd-rs-az nd-rs-opus
+
+@nd-fr-sc6
+fix: The manual lists the 10 second reset for the SC6000, SC6000M and SC5000. {=}
+see: nd-rs-sc6 nd-fr-sclost
+
+@nd-fr-sclost
+why: The SC5000 has the same circuit. {=}
+see: us-engine-eject
+
+@nd-fr-upwait
+fix: Unplug lighting boxes, an LC6000 and anything else before an update. {=}
+fix: If a stick holds an update file, the player uses that one instead of the computer. Take it out first. {=}
+see: ct2-fwstuck nd-fr-upno
+
+@nd-fr-upno
+why: The file ends in .img and goes loose on the stick, not in a folder. Then Control Panel, About/Update, Update Firmware, Reboot. {=}
+fix: The installer on a computer needs the player started in update mode. On an SC5000 or SC6000, hold MEDIA EJECT, SOURCE and LAYER while turning it on. {=}
+fix: On a PRIME 2, PRIME 4 or PRIME 4+, hold SHIFT and EJECT on the right deck. {=}
+fix: On a PRIME GO or GO+, hold both LOAD buttons. {=}
+see: nd-fr-upwait nd-fr-wpa3
+
+@nd-fr-cdjfw
+why: This is from Digital DJ Tips, not the maker. {=}
+fix: They say to hold IN/CUE and the RELOOP button two to its right while turning it on, then wait for "insert USB" before you put the stick in. {=}
+fix: The version number is at the top right of the Utility screen. {=}
+see: nd-st-fw330
+
+@nd-fr-wpa3
+also: The router runs WPA2 and WPA3 together :: It sometimes works :: The router's PMF setting must be "optional" {=}
+see: nd-sm-amengine
+
+@nd-rs-1000
+fix: Wait at least 10 seconds after a change before you turn the player off, or it may not be saved. {=}
+see: dk-settings
+
+@nd-mx-dead
+fix: A DJM-750MK2 that froze after static: unplug the power lead and plug it in again. {djm750-man}
+also: It is asleep, not dead :: One button is lit :: Press the wake button for that mixer {djmv5-man djm750-man}
+see: nd-mx-off20 nd-mx-off10
+
+@nd-mx-off20
+why: These are the buttons marked WAKE UP. On a DJM-V5 it lights up while the mixer is off. {=}
+see: nd-mx-dead nd-mx-dim
+
+@nd-mx-off10
+why: On a DJM-750MK2 the UTILITY light is on in standby. On a DJM-250MK2 it is the STANDBY light. {=}
+see: nd-mx-dead
+
+@nd-mx-lock
+why: On a DJM-A9 it covers MIXER SETTINGS. On a DJM-V10 it covers the UTILITY settings. {=}
+fix: There is a second lock on a DJM-A9, for the MIC 1 phantom power button. It is on from the factory. {djma9-man}
+see: nd-mx-owner
+
+@nd-mx-owner
+fix: LOAD under OWNER SETTING brings the saved ones back without restarting. {=}
+see: nd-mx-lock nd-rm-a9
+
+@nd-mx-split
+why: A DJ can keep their mixer settings on a stick and load them at the changeover. {=}
+fix: Each section can be STEREO, MONO SPLIT or NONE in MY SETTINGS. {=}
+see: hp-split nd-dk-mine
+
+@nd-mx-recmic
+why: On a DJM-V5, MASTER as the source gives exactly what the master output has. {djmv5-man}
+fix: On a DJM-A9 it is in the Utility menu under MIC TO REC OUT. ON leaves the mic out. {djma9-man}
+
+@nd-sm-two
+why: rekordbox lists this limit for Spotify and Beatport. It says other services may have limits too. {=}
+fix: Two laptops on one account hit the same wall. {=}
+see: nd-as-rb
+
+@nd-sm-bsource
+why: Engine DJ players have shown only Beatport since June 2, 2026. {sw2-a878066}
+fix: Playlists and the plan move with you. Songs you bought on Beatsource cannot be downloaded again after the move. {sw2-a878066}
+fix: rekordbox asks to migrate the library. Choosing Later leaves your imported Beatsource tracks unplayable for now. {nd-rb-st7}
+see: sw2-beatport
+
+@nd-sm-export
+why: In EXPORT mode rekordbox has Apple Music, Beatport and TIDAL. None of them can go to a stick or over the link. {=}
+see: sw2-rb-noexport
+
+@nd-sm-explicit
+fix: rekordbox says the setting may be missing in some countries. {nd-rb-st7}
+fix: On an iPhone or a Mac, look in Screen Time, Content & Privacy Restrictions. {sw2-a874312}
+
+@nd-sm-shift
+why: The setting is in Preferences, Advanced, Others, Streaming Audio Quality. Beatport shares it with every device on the same account. {=}
+also: rekordbox was updated :: Apple Music tracks analyzed before 7.2.8, or SoundCloud tracks before 7.2.10 :: Analyze them again {=}
+see: sw2-streamwave
+
+@nd-sm-expire
+why: SoundCloud DJ renews if you log in between day 21 and day 30. TIDAL renews between day 27 and day 30. {=}
+fix: Beatport offline tracks have no time limit in rekordbox. {=}
+fix: Not every track can be stored. Some labels do not allow it. {=}
+see: sw2-tidal-gray
+
+@nd-sm-bplock
+why: The plan stores up to 1,000 tracks, in DJ software. {=}
+see: nd-as-en
+
+@nd-sm-scplus
+why: A plan bought through Apple is tied to your Apple account. {=}
+
+@nd-sm-amengine
+why: inMusic lists the PRIME 4+, PRIME 4 G2, PRIME GO+, SC LIVE 2, SC LIVE 4, Mixstream Pro+, Mixstream Pro Go and Rane System One. {nd-en-amhw}
+fix: The first PRIME 4 and the SC6000 are not on that list. {nd-en-amhw}
+see: nd-as-en nd-fr-wpa3
+
+@nd-sm-3000x
+why: The first login is a QR code you scan with your phone, or a tap of the phone on the front of the deck. {=}
+fix: Tracks not showing afterward means the plan does not cover it, or there is no internet. {=}
+see: us-stream us-cloud
+
+@nd-lt-bsod
+why: Microsoft says the restart fixes most of them. {=}
+fix: Note the stop code at the bottom of the screen. It helps to find the cause. {=}
+fix: Keep 10 to 15 per cent of the drive free, and install the updates. {=}
+see: nd-lt-winblack
+
+@nd-lt-winblack
+why: The shortcut resets the graphics driver. A beep or a flicker means it worked. {=}
+also: The picture went to another screen :: A projector or second screen was plugged in :: Press Windows and P, press P again and Enter {=}
+also: Explorer has stuck :: Ctrl, Alt and Delete still brings up a menu :: Open Task Manager and restart Windows Explorer {=}
+see: nd-lt-bsod
+
+@nd-lt-macblack
+also: The picture is on an outside screen :: The Mac has no screen of its own, or the lid is shut :: Check that screen is plugged in and on {nd-ap-on}
+fix: Let it reach at least 10 per cent before you plug the controller back in. {=}
+see: nd-lt-macoff nd-lt-drain
+
+@nd-lt-macoff
+also: The charger, cable or outlet is dead :: Nothing else works in that outlet either :: Try another adapter and outlet {nd-ap-on nd-ap-usbcchg}
+fix: The power button is the Touch ID button on laptops that have one. {=}
+see: nd-lt-macblack
+
+@nd-lt-macstuck
+why: A blank screen once or more while starting is normal. Staying there is not. {=}
+stop: Reinstalling or a firmware repair is for home or a service desk. {=}
+
+@nd-lt-pw
+also: You typed the Apple Account password :: They are not always the same :: Use the password for logging in to this Mac {=}
+also: The account is locked after too many tries :: It shows a time :: Wait it out, then restart {=}
+fix: The reset can ask for your recovery key, or your Apple Account and a code sent to another device. Have your phone on you. {=}
+stop: If it offers to erase the Mac, stop. Apple says that removes every account and all data. {=}
+see: nd-lt-pwwin
+
+@nd-lt-pwwin
+fix: Web sign-in under Sign-in options also leads to a reset. {=}
+stop: Microsoft says its support cannot get a lost password back or go around one. {=}
+see: nd-lt-pw
+
+@nd-lt-upwin
+why: Windows tries to restart when you are not using it. If it cannot, it asks you to pick a time. {=}
+fix: Active hours keep automatic restarts out of the times you set. {=}
+see: sb-win-upd nd-lt-upmac
+
+@nd-lt-upmac
+why: Apple says not to close the lid or let it sleep until it has finished. {=}
+fix: If you get the notice before a set, choose to install later. {nd-ap-upd2}
+see: sb-mac-upd
+
+@nd-lt-beepmac
+why: Alert volume is set separately and follows the Mac's own volume. {=}
+see: sb-mac-focus nd-lt-beepwin
+
+@nd-lt-beepwin
+see: sb-win-dnd sb-win-default
+
+@nd-lt-fullmac
+fix: Safe mode clears some system caches, which can free enough for one job. {=}
+fix: Look in Downloads, old phone backups and apps you no longer use. {=}
+see: cr-slow
+
+@nd-lt-fullwin
+why: Low space slows Windows and can stop its updates. {nd-ms-space}
+fix: File Explorer, This PC shows how much is left. {nd-ms-space}
+
+@nd-lt-drvro
+also: The drive is full :: The Mac says so :: Delete something from it {=}
+also: Permissions :: The format is one a Mac can write :: Get Info, Sharing & Permissions, tick "Ignore ownership on this volume" {=}
+also: Errors on the drive :: None of that helps :: Run First Aid in Disk Utility {=}
+stop: Erasing and reformatting is the last step. Copy the music off first. {nd-ap-save nd-en-reform}
+see: nd-st-repair us-ntfs
+
+@nd-lt-drain
+why: Apple says a Mac at a very high performance level can use more power than the source provides. {=}
+also: It stopped short of full :: The battery menu says so :: That is normal. It protects the battery {=}
+also: The laptop is hot :: Charging stops at 80 per cent :: Get air to it {=}
+see: nd-lt-slowmac nd-lt-hold cr-hot
+
+@nd-lt-slowmac
+why: The message is in macOS Tahoe 26.4 and later. {=}
+fix: Apple menu, held with Option, System Information, Power shows the watts you are getting. {nd-ap-watt}
+fix: Apple lists 67, 70 or 96 W for a 14-inch MacBook Pro from 2021 on, and 140 W for the 16-inch. {nd-ap-watt}
+see: nd-lt-drain
+
+@nd-lt-slowwin
+also: The cable :: The charger is right and it still says so :: Not every cable carries enough power {=}
+see: nd-lt-surface
+
+@nd-lt-wiggle
+also: The adapter shut itself off :: It is hot, or it works after you unplug it for 30 seconds :: Give it air. If it was the wait that fixed it, Apple blames noise on that power circuit {=}
+also: The cable only carries data :: It never charges anything :: Use one made for charging {=}
+see: nd-lt-slowmac
+
+@nd-hp-share
+why: Each section has its own MIX and LEVEL knobs, so neither DJ changes the other's. {djma9-man}
+see: hp-ab
+
+@nd-hp-both
+why: The sockets are a 1/4 inch and a 3.5 mm. {=}
+see: nd-hp-share
+
+@nd-hp-x5
+why: To take it out, turn it 45 degrees the other way first. {=}
+fix: The HDJ-1500 locks too. Line up the marks and turn the plug 90 degrees to the right. {nd-hdj1500}
+see: nd-hp-spare
+
+@nd-hp-spare
+why: The HDJ-X10 lead has four contacts and the HDJ-2000 lead has three. {nd-hdjx10}
+see: hp-dead nd-hp-x5
+
+@nd-hp-dirt
+also: The lead is not locked in at the headphones :: You can move it in its socket :: Push it in and lock it {nd-hdjx5 nd-hdjx10}
+see: hp-one-ear

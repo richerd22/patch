@@ -1,0 +1,553 @@
+[
+ {
+  "id": "pp-drunk",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-drunk",
+  "symptom": "Drunk person will not leave the DJ booth alone",
+  "likely_cause": "They want a song or a chat",
+  "first_try": "Stay polite and do not argue. Hold up a finger, one minute, and finish the mix",
+  "next_try": "Ask for security beside the booth",
+  "sources": [
+   {
+    "title": "Heavy Hits: how to deal with requesters",
+    "url": "https://heavyhits.com/blog/how-to-deal-with-requesters/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Drunk people say things bluntly and often do not notice they insulted you. An argument makes a complaint about you more likely."
+  ],
+  "see_rows": [
+   "on-spill-mixer",
+   "pp-reqspam",
+   "pp-threat"
+  ],
+  "more_to_try": [
+   "Nobody comes into the booth. No drinks near the decks or held over them."
+  ],
+  "more_sources": [
+   "https://heavyhits.com/blog/how-to-deal-with-requesters/"
+  ]
+ },
+ {
+  "id": "pp-grab",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-grab",
+  "symptom": "Someone grabbed the mixer or leaned on the decks",
+  "likely_cause": "The gear is within reach of the crowd",
+  "first_try": "Get staff or a guest you trust to keep people back",
+  "next_try": "Then check what moved. See ten seconds",
+  "sources": [
+   {
+    "title": "Alive Network: booking a wedding band",
+    "url": "https://www.alivenetwork.com/blogs/customer-advice.asp?id=172",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Heavy Hits: how to deal with requesters",
+    "url": "https://heavyhits.com/blog/how-to-deal-with-requesters/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Electrical safety at events",
+    "url": "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HSE tells organizers to put electrical gear where the public cannot touch it."
+  ],
+  "see_rows": [
+   "on-lean",
+   "on-table"
+  ],
+  "more_to_try": [
+   "At a private party, ask one reliable guest beforehand to step in."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
+   "https://www.alivenetwork.com/blogs/customer-advice.asp?id=172"
+  ]
+ },
+ {
+  "id": "pp-threat",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-threat",
+  "symptom": "Someone is threatening or swearing at you",
+  "likely_cause": "HSE counts abuse and threats as violence at work, not only hitting",
+  "first_try": "Use what the venue taught you to calm it down. Do not argue back",
+  "next_try": "If they get angrier, think about the police. Tell whoever hired you, even if it was only words",
+  "sources": [
+   {
+    "title": "HSE: violence at work, advice for workers",
+    "url": "https://www.hse.gov.uk/violence/worker/index.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG69: Violence at work",
+    "url": "https://www.hse.gov.uk/pubns/indg69.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Heavy Hits: how to deal with requesters",
+    "url": "https://heavyhits.com/blog/how-to-deal-with-requesters/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bradford Council: Ask for Angela",
+    "url": "https://www.bradford.gov.uk/business/licensing/ask-for-angela/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In the UK the duty to protect you covers freelancers and the self-employed who work for a venue."
+  ],
+  "see_rows": [
+   "pp-drunk",
+   "pp-grope",
+   "pp-weapon"
+  ],
+  "more_to_try": [
+   "Write down what happened, who did it, who saw it, where, and how it ended."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/violence/worker/index.htm",
+   "https://www.hse.gov.uk/pubns/indg69.pdf"
+  ]
+ },
+ {
+  "id": "pp-fight",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-fight",
+  "symptom": "A fight breaks out on the dance floor",
+  "likely_cause": "-",
+  "first_try": "Tell security or whoever runs the night where it is",
+  "next_try": "Do what the person giving the orders tonight says. See who decides",
+  "sources": [
+   {
+    "title": "HSE: Crowd controls inside the venue",
+    "url": "https://www.hse.gov.uk/event-safety/crowd-management-control-inside.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Trouble in a crowd can develop very quickly. Staff need to hear from you fast."
+  ],
+  "see_rows": [
+   "on-stop-who",
+   "on-stop-mic",
+   "pp-bleed",
+   "pp-weapon"
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/crowd-management-control-inside.htm"
+  ]
+ },
+ {
+  "id": "pp-grope",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-grope",
+  "symptom": "Someone keeps touching you or making sexual comments while you play",
+  "likely_cause": "Sexual harassment. A customer can do it as well as a boss",
+  "first_try": "Tell the venue. In the UK whoever hired you must take steps to prevent it, and that covers the self-employed",
+  "next_try": "Write down what happened, when, where and who saw it",
+  "sources": [
+   {
+    "title": "Acas: sexual harassment",
+    "url": "https://www.acas.org.uk/sexual-harassment",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG69: Violence at work",
+    "url": "https://www.hse.gov.uk/pubns/indg69.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Remarks about your body, questions about your sex life and touching you against your will all count. It counts even if they say it was a joke."
+  ],
+  "see_rows": [
+   "pp-threat",
+   "pp-angela"
+  ],
+  "more_to_try": [
+   "It can be one incident. It does not have to be a pattern."
+  ],
+  "more_sources": [
+   "https://www.acas.org.uk/sexual-harassment"
+  ]
+ },
+ {
+  "id": "pp-angela",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-angela",
+  "symptom": "A guest at the booth says someone will not leave them alone",
+  "likely_cause": "They may ask for \"Angela\". It is a code some venues use",
+  "first_try": "Get venue staff. They take the guest out of sight of that person and ask what they want to do",
+  "next_try": "Staff ask the other person to leave. The guest does not leave in their sight",
+  "sources": [
+   {
+    "title": "Bradford Council: Ask for Angela",
+    "url": "https://www.bradford.gov.uk/business/licensing/ask-for-angela/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Ask for Angela is a UK scheme. Someone who feels unsafe can discreetly ask staff for Angela, and staff know they need help."
+  ],
+  "see_rows": [
+   "pp-spiked",
+   "pp-grope"
+  ],
+  "more_to_try": [
+   "They may want help to leave, a taxi, or someone to watch while they get their things. Ask."
+  ],
+  "when_to_stop": [
+   "If the other person gets angry, think about calling the police."
+  ],
+  "more_sources": [
+   "https://www.bradford.gov.uk/business/licensing/ask-for-angela/"
+  ]
+ },
+ {
+  "id": "pp-weapon",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-weapon",
+  "symptom": "Someone has a gun or a knife",
+  "likely_cause": "-",
+  "first_try": "Run if there is a safe route. Leave your things",
+  "next_try": "Cannot run? Hide, stay quiet, phone silent with vibrate off. Call your local emergency number when it is safe",
+  "sources": [
+   {
+    "title": "ProtectUK: Run Hide Tell",
+    "url": "https://www.protectuk.police.uk/advice-and-guidance/response/run-hide-tell",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This is what UK counter terrorism police tell the public."
+  ],
+  "see_rows": [
+   "pp-inwound",
+   "pp-bleed"
+  ],
+  "more_to_try": [
+   "Tell others to come with you. Do not let them slow you down.",
+   "Hiding: lock and block the door, then move away from it. Glass, brick, wood and metal may not stop bullets."
+  ],
+  "when_to_stop": [
+   "Do not stop to film."
+  ],
+  "more_sources": [
+   "https://www.protectuk.police.uk/advice-and-guidance/response/run-hide-tell"
+  ]
+ },
+ {
+  "id": "pp-full",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-full",
+  "symptom": "Too many people in the room",
+  "likely_cause": "More are in than the exits or the space allow",
+  "first_try": "Tell whoever counts at the door. The safe number is theirs to give",
+  "next_try": "Ask them to look at the exits, the stairs and the front of the stage",
+  "sources": [
+   {
+    "title": "HSE: Monitor the crowd",
+    "url": "https://www.hse.gov.uk/event-safety/crowd-management-monitoring.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Venue and site design",
+    "url": "https://www.hse.gov.uk/event-safety/venue-site-design.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The safe number depends on the space and often on the exits."
+  ],
+  "see_rows": [
+   "pp-crushsign",
+   "on-stop-out"
+  ],
+  "more_to_try": [
+   "Staff walking through the crowd see faces and signs of distress that nobody sees from the booth."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/venue-site-design.htm",
+   "https://www.hse.gov.uk/event-safety/crowd-management-monitoring.htm"
+  ]
+ },
+ {
+  "id": "pp-crushsign",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-crushsign",
+  "symptom": "Crowd moves and stops, moves and stops, and faces look scared",
+  "likely_cause": "Too many people in one spot. Five or six to a square meter is where trouble starts",
+  "first_try": "Tell security now, and say where",
+  "next_try": "See the crowd is pushing",
+  "sources": [
+   {
+    "title": "Scientific American: crowd crush experts",
+    "url": "https://www.scientificamerican.com/article/what-to-do-if-youre-trapped-in-a-surging-crowd/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Monitor the crowd",
+    "url": "https://www.hse.gov.uk/event-safety/crowd-management-monitoring.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A crowd expert puts the start of trouble at five or six people to a square meter, and says it is hard to judge by eye."
+  ],
+  "other_causes": [
+   {
+    "cause": "The main act is about to start",
+    "how_to_tell": "People surge to get a better view",
+    "what_to_do": "Warn security before it happens"
+   },
+   {
+    "cause": "It starts to rain outdoors",
+    "how_to_tell": "The crowd moves toward anything with a roof",
+    "what_to_do": "Same"
+   }
+  ],
+  "see_rows": [
+   "on-lean",
+   "on-stop-mic",
+   "pp-crushme"
+  ],
+  "more_to_try": [
+   "Have a loud hailer ready in case the PA is off."
+  ],
+  "more_sources": [
+   "https://www.scientificamerican.com/article/what-to-do-if-youre-trapped-in-a-surging-crowd/",
+   "https://www.hse.gov.uk/event-safety/crowd-management-control-inside.htm"
+  ]
+ },
+ {
+  "id": "pp-crushme",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-crushme",
+  "symptom": "You are stuck in a crush",
+  "likely_cause": "The crowd moves you, not you",
+  "first_try": "Go with it. Do not push against it. Do not bend down for anything",
+  "next_try": "Keep your arms bent in front of your chest. Work forward and sideways to the edge if it thins out",
+  "sources": [
+   {
+    "title": "Scientific American: crowd crush experts",
+    "url": "https://www.scientificamerican.com/article/what-to-do-if-youre-trapped-in-a-surging-crowd/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Most people hurt in a crush cannot get enough air, because of the pressure on the body."
+  ],
+  "other_causes": [
+   {
+    "cause": "Two experts asked did not agree on the arms",
+    "how_to_tell": "One says bend them to protect the chest. The other says that once you are in there, little helps",
+    "what_to_do": "Keep out of it in the first place. Look behind you for a way out before you go in"
+   }
+  ],
+  "see_rows": [
+   "pp-crushsign"
+  ],
+  "more_sources": [
+   "https://www.scientificamerican.com/article/what-to-do-if-youre-trapped-in-a-surging-crowd/"
+  ]
+ },
+ {
+  "id": "pp-child",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-child",
+  "symptom": "A lost child is at the booth",
+  "likely_cause": "-",
+  "first_try": "Keep them with you and reassure them. Get two members of staff",
+  "next_try": "Do not say the child's name on the mic or an open radio",
+  "sources": [
+   {
+    "title": "Cambridge City Council: lost child procedure for events",
+    "url": "https://www.cambridge.gov.uk/media/un5er05b/safety-advisory-group-lost-children-and-vulnerable-persons-procedure.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These steps are from one UK council's procedure for events."
+  ],
+  "see_rows": [
+   "pp-childgone"
+  ],
+  "more_to_try": [
+   "Two staff wait with the child where they were found for 10 minutes. After that, the welfare point.",
+   "Nobody found: the event tells the police."
+  ],
+  "when_to_stop": [
+   "Check who somebody is before the child goes with them. In doubt, the child stays with staff."
+  ],
+  "more_sources": [
+   "https://www.cambridge.gov.uk/media/un5er05b/safety-advisory-group-lost-children-and-vulnerable-persons-procedure.pdf"
+  ]
+ },
+ {
+  "id": "pp-childgone",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-childgone",
+  "symptom": "A parent says their child is missing",
+  "likely_cause": "-",
+  "first_try": "Tell whoever runs the event. A member of staff stays with the parent",
+  "next_try": "Staff check who somebody is before a child goes with them",
+  "sources": [
+   {
+    "title": "Cambridge City Council: lost child procedure for events",
+    "url": "https://www.cambridge.gov.uk/media/un5er05b/safety-advisory-group-lost-children-and-vulnerable-persons-procedure.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pp-child"
+  ],
+  "more_to_try": [
+   "Staff write down the name, the age and where the child was last seen."
+  ],
+  "more_sources": [
+   "https://www.cambridge.gov.uk/media/un5er05b/safety-advisory-group-lost-children-and-vulnerable-persons-procedure.pdf"
+  ]
+ },
+ {
+  "id": "pp-wind",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-wind",
+  "symptom": "Wind is moving the canopy, the screen or the stands",
+  "likely_cause": "Each structure is only safe up to a set wind",
+  "first_try": "Tell whoever put it up and whoever runs the event. They act if it could blow over",
+  "next_try": "Measure it with a wind meter on site. A phone app does not know your field",
+  "sources": [
+   {
+    "title": "The Purple Guide: temporary structures",
+    "url": "https://thepurpleguide.co.uk/temporary-demountable-structures",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Bouncy castles and inflatables",
+    "url": "https://www.hse.gov.uk/entertainment/fairgrounds/inflatables.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The people who put up a big structure should give a signed report that it is safe to use."
+  ],
+  "other_causes": [
+   {
+    "cause": "Bouncy castle or other inflatable outdoors",
+    "how_to_tell": "Wind over 24 mph (38 km/h). Small trees start to sway",
+    "what_to_do": "Out of use. Some have a lower limit in their manual"
+   },
+   {
+    "cause": "The weather service has a wind warning out",
+    "how_to_tell": "In the US, a High Wind Warning",
+    "what_to_do": "Seek shelter"
+   }
+  ],
+  "see_rows": [
+   "on-rain",
+   "on-thunder",
+   "on-walk"
+  ],
+  "more_to_try": [
+   "HSE says not to use a phone app for wind speed, because it misses local gusts. It says so about inflatables."
+  ],
+  "more_sources": [
+   "https://thepurpleguide.co.uk/temporary-demountable-structures",
+   "https://www.hse.gov.uk/entertainment/fairgrounds/inflatables.htm",
+   "https://www.weather.gov/safety/wind-ww"
+  ]
+ },
+ {
+  "id": "pp-slip",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-slip",
+  "symptom": "Floor by the booth is wet and people slip",
+  "likely_cause": "Spills or bad weather",
+  "first_try": "Clean it up now",
+  "next_try": "Mark it until it is dry. Keep it lit",
+  "sources": [
+   {
+    "title": "CCOHS: preventing slips, trips and falls",
+    "url": "https://www.ccohs.ca/oshanswers/safety_haz/falls.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Haze or bubbles",
+    "how_to_tell": "The wet patch is near a machine",
+    "what_to_do": "Dry it and move the machine"
+   }
+  ],
+  "see_rows": [
+   "hz-floor",
+   "fx-fo-floor",
+   "bd-floor"
+  ],
+  "more_to_try": [
+   "Cover cables that cross a walkway."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/pubns/etis3.pdf",
+   "https://www.ccohs.ca/oshanswers/safety_haz/falls.html"
+  ]
+ },
+ {
+  "id": "pp-sweat",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-sweat",
+  "symptom": "Turntable or deck acts up in a hot, damp room",
+  "likely_cause": "Water drops can form inside when the room warms up fast or cold air blows on it",
+  "first_try": "Move it out of the air conditioner's blast",
+  "next_try": "Pioneer DJ says off for 1 to 2 hours for a PLX-1000",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The PLX-1000 is rated for less than 85% humidity. The DJM-A9 and CDJ-3000 say 5% to 85% with no condensation, and 5 to 35 C (41 to 95 F)."
+  ],
+  "see_rows": [
+   "on-cold-in",
+   "tt-cold"
+  ],
+  "more_to_try": [
+   "The 1 to 2 hours depend on how wet it is inside. Leave the power off for all of it."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
+  ]
+ }
+]

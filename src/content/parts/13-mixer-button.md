@@ -35,3 +35,32 @@ An RMX or another effects unit sits on the mixer's send and return. Sound goes o
 There are two ways to bring it back. Insert puts the unit in the path of the channel you picked. Return puts it on a channel of its own, and you mix it in with that fader.[^djma9-man] If the unit works and you cannot find its sound, check which of the two the mixer is set for. A DJM-V5 has insert only.[^djmv5-man]
 
 The button has a different name on each mixer: INSERT on a DJM-A9, ON/OFF under MULTI I/O on a DJM-V5, SEND/RETURN ON/OFF on a DJM-750MK2, EXT ON on a Xone:23.[^djma9-man][^djmv5-man][^djm750-man][^xone23-man]
+
+## Mixer is dead, or its settings are odd
+
+[[TABLE:nd-mixoff|Mixer power, lock and saved settings]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| nd-mx-dead | Mixer will not turn on | The power lead is not in properly | Push the lead in at the mixer and at the wall | DJM-A9: the power button is on the rear | djma9-man djmv10b djmv5-man djm750-man |
+| nd-mx-off20 | Mixer went dead during a quiet spell. DJM-A9, DJM-V10 or DJM-V5 | Off mode, after 20 minutes with no sound coming in and no link | A9: press QUANTIZE/UTILITY. V10: MIDI START/STOP. V5: TALKOVER | POWER MANAGEMENT, OFF | djma9-man djmv10b djmv5-man |
+| nd-mx-off10 | DJM-750MK2 or DJM-250MK2 is on standby | It sleeps after 10 hours unused | 750: press UTILITY. 250: press FILTER | AUTO STANDBY, OFF | djm750-man djm250-man |
+| nd-mx-lock | Mixer settings will not change. DJM-A9 or DJM-V10 | LOCK is on | Ask the venue. Somebody locked it on purpose | Utility, LOCK, UNLOCKED | djma9-man djmv10b |
+| nd-mx-owner | Mixer settings go back when it is turned off and on. DJM-A9, V10 or V5 | It starts with the saved OWNER SETTING | Change what you need for tonight | To keep it, OWNER SETTING, SAVE. That replaces the venue's, so ask | djma9-man djmv10b djmv5-man |
+| nd-mx-split | Headphones turned to split cue after somebody loaded a stick's settings. DJM-A9 | MY SETTINGS holds the split setting for each headphone section | Press MONO SPLIT for your section | - | djma9-man |
+| nd-mx-booth | Mic is in the room and not in the booth. XDJ-RX3 or DJM-V5 | A setting keeps it out | XDJ-RX3: MIC OUT TO BOOTH, ON | DJM-V5: MIC TO BOOTH, raise LEVEL from OFF | xdjrx3 djmv5-man |
+| nd-mx-recmic | Mic is missing from the recording. DJM-A9 or DJM-V5 | REC OUT is set to leave it out | A9: EXCLUDE MIC, OFF | V5: REC OUT, SOURCE, REC w/ MIC | djma9-man djmv5-man |
+| nd-mx-dim | DJM-V5 screen went dim | No sound for five minutes | Play something. It comes back | - | djmv5-man |
+| nd-mx-250fw | DJM-250MK2 has a blinking MASTER meter after a stopped update | It is still in update mode | Close rekordbox | Turn the mixer off and on | rb-faq5 |
+
+[[TABLE:nd-mixreset|Factory reset by mixer]]
+
+| id | Mixer | How the maker says to do it | Source |
+|---|---|---|---|
+| nd-rm-a9 | DJM-A9 | Hold QUANTIZE/UTILITY and press the power button. TIME knob to YES, press TAP, then power off | djma9-man |
+| nd-rm-v10 | DJM-V10 | Hold MIDI START/STOP and press the power button. Touch YES, then OK, then power off | djmv10b |
+| nd-rm-v5 | DJM-V5 | Hold TALKOVER and press the power button. CUE on channel 1 or 3 to pick YES, CUE on channel 2, then power off | djmv5-man |
+| nd-rm-750 | DJM-750MK2 | Hold UTILITY and press POWER. BEAT buttons to YES, press TAP, then power off | djm750-man |
+| nd-rm-250 | DJM-250MK2 | Hold FILTER and press the switch. Channel 1 CUE until the bottom channel 1 light flashes. Channel 2 CUE until its lights are orange. FILTER, then hold FILTER for over a second | djm250-man |
+
+A reset wipes the venue's settings on that mixer. Ask first.

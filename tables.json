@@ -44,6 +44,21 @@
   "url": "https://patch.cold.fyi/no-sound/#no-sound"
  },
  {
+  "id": "ms-sd",
+  "title": "Silent disco headphones",
+  "kind": "table",
+  "chapter": "no-sound",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/ms-sd.json",
+  "url": "https://patch.cold.fyi/no-sound/#ms-sd"
+ },
+ {
   "id": "headphones",
   "title": "Nothing in the headphones",
   "kind": "table",
@@ -57,6 +72,21 @@
   "rows": 15,
   "json": "https://patch.cold.fyi/headphones.json",
   "url": "https://patch.cold.fyi/headphones/#headphones"
+ },
+ {
+  "id": "nd-hp",
+  "title": "Lead, adapter and socket",
+  "kind": "table",
+  "chapter": "headphones",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/nd-hp.json",
+  "url": "https://patch.cold.fyi/headphones/#nd-hp"
  },
  {
   "id": "sounds-wrong",
@@ -74,6 +104,21 @@
   "url": "https://patch.cold.fyi/sounds-wrong/#sounds-wrong"
  },
  {
+  "id": "ms-rec",
+  "title": "Recording is silent, distorted, split or lost",
+  "kind": "table",
+  "chapter": "sounds-wrong",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 17,
+  "json": "https://patch.cold.fyi/ms-rec.json",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec"
+ },
+ {
   "id": "cutting-out",
   "title": "It keeps cutting in and out",
   "kind": "table",
@@ -84,7 +129,7 @@
    "First try",
    "Next try"
   ],
-  "rows": 19,
+  "rows": 22,
   "json": "https://patch.cold.fyi/cutting-out.json",
   "url": "https://patch.cold.fyi/cutting-out/#cutting-out"
  },
@@ -102,6 +147,21 @@
   "rows": 18,
   "json": "https://patch.cold.fyi/hum.json",
   "url": "https://patch.cold.fyi/hum-and-buzz/#hum"
+ },
+ {
+  "id": "ms-rf",
+  "title": "Radio noise, one hissing channel and intercom noise",
+  "kind": "table",
+  "chapter": "hum-and-buzz",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/ms-rf.json",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#ms-rf"
  },
  {
   "id": "mics",
@@ -148,6 +208,21 @@
   "url": "https://patch.cold.fyi/mics/#mic-frequencies"
  },
  {
+  "id": "ms-speech",
+  "title": "Speeches, hosts and lecterns",
+  "kind": "table",
+  "chapter": "mics",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/ms-speech.json",
+  "url": "https://patch.cold.fyi/mics/#ms-speech"
+ },
+ {
   "id": "pa",
   "title": "PA, amps and booth monitor faults",
   "kind": "table",
@@ -176,6 +251,51 @@
   "rows": 56,
   "json": "https://patch.cold.fyi/panel-lights.json",
   "url": "https://patch.cold.fyi/pa-and-amps/#panel-lights"
+ },
+ {
+  "id": "ms-subs",
+  "title": "No bass, wrong bass, bass in the wrong place",
+  "kind": "table",
+  "chapter": "pa-and-amps",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/ms-subs.json",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-subs"
+ },
+ {
+  "id": "ms-box",
+  "title": "One speaker crackles, and thumps at switch-on",
+  "kind": "table",
+  "chapter": "pa-and-amps",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/ms-box.json",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-box"
+ },
+ {
+  "id": "ms-delay",
+  "title": "Echo between front and rear speakers",
+  "kind": "table",
+  "chapter": "pa-and-amps",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/ms-delay.json",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-delay"
  },
  {
   "id": "all-stopped",
@@ -234,6 +354,21 @@
   "rows": 21,
   "json": "https://patch.cold.fyi/usb.json",
   "url": "https://patch.cold.fyi/usb-not-reading/#usb"
+ },
+ {
+  "id": "nd-sticks",
+  "title": "Sticks: ejecting, old playlists, missing hot cues",
+  "kind": "table",
+  "chapter": "usb-not-reading",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/nd-sticks.json",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-sticks"
  },
  {
   "id": "usb-formats",
@@ -299,6 +434,51 @@
   "url": "https://patch.cold.fyi/deck-acting-up/#deck"
  },
  {
+  "id": "nd-set",
+  "title": "Settings left odd by the last DJ",
+  "kind": "table",
+  "chapter": "deck-acting-up",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 17,
+  "json": "https://patch.cold.fyi/nd-set.json",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-set"
+ },
+ {
+  "id": "nd-frozen",
+  "title": "Frozen, off, or stuck in an update",
+  "kind": "table",
+  "chapter": "deck-acting-up",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/nd-frozen.json",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-frozen"
+ },
+ {
+  "id": "nd-reset",
+  "title": "Standby and factory reset, players and all-in-ones",
+  "kind": "table",
+  "chapter": "deck-acting-up",
+  "columns": [
+   "Model",
+   "Goes dark by itself",
+   "Turn that off",
+   "Factory settings"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/nd-reset.json",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-reset"
+ },
+ {
   "id": "error-codes",
   "title": "Deck and rekordbox error messages, as of December 2026",
   "kind": "table",
@@ -327,6 +507,34 @@
   "rows": 23,
   "json": "https://patch.cold.fyi/mixer.json",
   "url": "https://patch.cold.fyi/mixer-button/#mixer"
+ },
+ {
+  "id": "nd-mixoff",
+  "title": "Mixer power, lock and saved settings",
+  "kind": "table",
+  "chapter": "mixer-button",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/nd-mixoff.json",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mixoff"
+ },
+ {
+  "id": "nd-mixreset",
+  "title": "Factory reset by mixer",
+  "kind": "table",
+  "chapter": "mixer-button",
+  "columns": [
+   "Mixer",
+   "How the maker says to do it"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/nd-mixreset.json",
+  "url": "https://patch.cold.fyi/mixer-button/#nd-mixreset"
  },
  {
   "id": "connect-tree",
@@ -477,6 +685,36 @@
   "url": "https://patch.cold.fyi/lights-not-responding/#desks"
  },
  {
+  "id": "ov-desk",
+  "title": "Desk crashed, will not boot, or the show is gone",
+  "kind": "table",
+  "chapter": "lights-not-responding",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/ov-desk.json",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-desk"
+ },
+ {
+  "id": "ov-house",
+  "title": "House, work and emergency lights",
+  "kind": "table",
+  "chapter": "lights-not-responding",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/ov-house.json",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ov-house"
+ },
+ {
   "id": "flicker",
   "title": "Flicker and ghosts",
   "kind": "table",
@@ -490,6 +728,21 @@
   "rows": 18,
   "json": "https://patch.cold.fyi/flicker.json",
   "url": "https://patch.cold.fyi/lights-flickering/#flicker"
+ },
+ {
+  "id": "ov-uvbl",
+  "title": "UV lights and blinders",
+  "kind": "table",
+  "chapter": "lights-flickering",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/ov-uvbl.json",
+  "url": "https://patch.cold.fyi/lights-flickering/#ov-uvbl"
  },
  {
   "id": "haze",
@@ -636,6 +889,51 @@
   "url": "https://patch.cold.fyi/picture-wrong/#projector"
  },
  {
+  "id": "ov-proj",
+  "title": "Projector: heat, fan, lamp and position",
+  "kind": "table",
+  "chapter": "picture-wrong",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/ov-proj.json",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-proj"
+ },
+ {
+  "id": "ov-wall",
+  "title": "LED wall: dots, brightness and phones",
+  "kind": "table",
+  "chapter": "picture-wrong",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/ov-wall.json",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-wall"
+ },
+ {
+  "id": "ov-tv",
+  "title": "TV as a screen",
+  "kind": "table",
+  "chapter": "picture-wrong",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/ov-tv.json",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-tv"
+ },
+ {
   "id": "ledwall",
   "title": "LED walls",
   "kind": "table",
@@ -681,6 +979,21 @@
   "url": "https://patch.cold.fyi/video-in/#ndi"
  },
  {
+  "id": "ov-long",
+  "title": "Extenders, SDI, converters and long USB",
+  "kind": "table",
+  "chapter": "video-in",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/ov-long.json",
+  "url": "https://patch.cold.fyi/video-in/#ov-long"
+ },
+ {
   "id": "net-tree",
   "title": "Two boxes cannot see each other",
   "kind": "tree",
@@ -723,6 +1036,21 @@
   "rows": 8,
   "json": "https://patch.cold.fyi/wifi.json",
   "url": "https://patch.cold.fyi/network-and-wifi/#wifi"
+ },
+ {
+  "id": "pp-net",
+  "title": "Login pages, routers, hotspots and card readers",
+  "kind": "table",
+  "chapter": "network-and-wifi",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/pp-net.json",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-net"
  },
  {
   "id": "ports",
@@ -814,6 +1142,21 @@
   "url": "https://patch.cold.fyi/power/#gf-station"
  },
  {
+  "id": "pp-power",
+  "title": "Smoke, hot plugs, water and a dark building",
+  "kind": "table",
+  "chapter": "power",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/pp-power.json",
+  "url": "https://patch.cold.fyi/power/#pp-power"
+ },
+ {
   "id": "timecode",
   "title": "Timecode",
   "kind": "table",
@@ -859,6 +1202,21 @@
   "url": "https://patch.cold.fyi/crashed/#crashed"
  },
  {
+  "id": "nd-laptop",
+  "title": "Laptop will not start, open, save or charge",
+  "kind": "table",
+  "chapter": "crashed",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 23,
+  "json": "https://patch.cold.fyi/nd-laptop.json",
+  "url": "https://patch.cold.fyi/crashed/#nd-laptop"
+ },
+ {
   "id": "stream",
   "title": "Stream faults",
   "kind": "table",
@@ -872,6 +1230,51 @@
   "rows": 20,
   "json": "https://patch.cold.fyi/stream.json",
   "url": "https://patch.cold.fyi/stream/#stream"
+ },
+ {
+  "id": "ov-music",
+  "title": "The stream was muted, blocked or cut off for music",
+  "kind": "table",
+  "chapter": "stream",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/ov-music.json",
+  "url": "https://patch.cold.fyi/stream/#ov-music"
+ },
+ {
+  "id": "ov-phone",
+  "title": "Phone streams and upright video",
+  "kind": "table",
+  "chapter": "stream",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/ov-phone.json",
+  "url": "https://patch.cold.fyi/stream/#ov-phone"
+ },
+ {
+  "id": "ov-live",
+  "title": "Key, sound and backup",
+  "kind": "table",
+  "chapter": "stream",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/ov-live.json",
+  "url": "https://patch.cold.fyi/stream/#ov-live"
  },
  {
   "id": "handover-tree",
@@ -916,6 +1319,36 @@
   "url": "https://patch.cold.fyi/handover/#step-up"
  },
  {
+  "id": "pp-slot",
+  "title": "Who plays when",
+  "kind": "table",
+  "chapter": "handover",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/pp-slot.json",
+  "url": "https://patch.cold.fyi/handover/#pp-slot"
+ },
+ {
+  "id": "pp-event",
+  "title": "Bands, weddings and requests",
+  "kind": "table",
+  "chapter": "handover",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/pp-event.json",
+  "url": "https://patch.cold.fyi/handover/#pp-event"
+ },
+ {
   "id": "doors",
   "title": "The walk-round, in order",
   "kind": "table",
@@ -955,6 +1388,33 @@
   "rows": 18,
   "json": "https://patch.cold.fyi/kit.json",
   "url": "https://patch.cold.fyi/before-doors/#kit"
+ },
+ {
+  "id": "pp-ask",
+  "title": "Ask the venue before the day",
+  "kind": "table",
+  "chapter": "before-doors",
+  "columns": [
+   "Ask",
+   "Why"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/pp-ask.json",
+  "url": "https://patch.cold.fyi/before-doors/#pp-ask"
+ },
+ {
+  "id": "pp-mins",
+  "title": "Short on time before doors",
+  "kind": "table",
+  "chapter": "before-doors",
+  "columns": [
+   "Time left",
+   "Do first",
+   "Then"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/pp-mins.json",
+  "url": "https://patch.cold.fyi/before-doors/#pp-mins"
  },
  {
   "id": "md-tree",
@@ -1014,6 +1474,21 @@
   "rows": 8,
   "json": "https://patch.cold.fyi/md-patch.json",
   "url": "https://patch.cold.fyi/mixing-desks/#md-patch"
+ },
+ {
+  "id": "ms-snake",
+  "title": "Dead lines on a snake or stage box",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/ms-snake.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#ms-snake"
  },
  {
   "id": "md-scene",
@@ -1587,6 +2062,36 @@
   "url": "https://patch.cold.fyi/dj-software/#sw2-rec"
  },
  {
+  "id": "nd-apps",
+  "title": "Streaming services by app, as of December 2026",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "App or player",
+   "Services its maker lists",
+   "Offline tracks",
+   "Recording a mix"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/nd-apps.json",
+  "url": "https://patch.cold.fyi/dj-software/#nd-apps"
+ },
+ {
+  "id": "nd-streaming",
+  "title": "Sign-in, plans and tracks that will not load",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/nd-streaming.json",
+  "url": "https://patch.cold.fyi/dj-software/#nd-streaming"
+ },
+ {
   "id": "sw2-keys",
   "title": "Default keyboard shortcuts",
   "kind": "table",
@@ -1765,6 +2270,36 @@
   "rows": 4,
   "json": "https://patch.cold.fyi/mv-over.json",
   "url": "https://patch.cold.fyi/moving-lights/#mv-over"
+ },
+ {
+  "id": "ov-pixel",
+  "title": "LED strip and pixel strip",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/ov-pixel.json",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-pixel"
+ },
+ {
+  "id": "ov-uplight",
+  "title": "Uplighters running by themselves",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/ov-uplight.json",
+  "url": "https://patch.cold.fyi/moving-lights/#ov-uplight"
  },
  {
   "id": "mv-codes",
@@ -2017,6 +2552,21 @@
   "rows": 6,
   "json": "https://patch.cold.fyi/vs-extra.json",
   "url": "https://patch.cold.fyi/video-software/#vs-extra"
+ },
+ {
+  "id": "ov-show",
+  "title": "Windows, slides, countdowns and karaoke words",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/ov-show.json",
+  "url": "https://patch.cold.fyi/video-software/#ov-show"
  },
  {
   "id": "vs-licence",
@@ -2361,6 +2911,21 @@
   "url": "https://patch.cold.fyi/odd-nights/#on-people"
  },
  {
+  "id": "pp-hurt",
+  "title": "Choking, bleeding, burns, drink and drugs",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/pp-hurt.json",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-hurt"
+ },
+ {
   "id": "on-hearing",
   "title": "Your ears",
   "kind": "table",
@@ -2434,6 +2999,21 @@
   "url": "https://patch.cold.fyi/odd-nights/#on-lost"
  },
  {
+  "id": "pp-travel",
+  "title": "Flying, borders and bags",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/pp-travel.json",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-travel"
+ },
+ {
   "id": "on-crowd",
   "title": "Neighbors, crowd and stacks",
   "kind": "table",
@@ -2447,6 +3027,21 @@
   "rows": 8,
   "json": "https://patch.cold.fyi/on-crowd.json",
   "url": "https://patch.cold.fyi/odd-nights/#on-crowd"
+ },
+ {
+  "id": "pp-people",
+  "title": "Booth and crowd trouble",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/pp-people.json",
+  "url": "https://patch.cold.fyi/odd-nights/#pp-people"
  },
  {
   "id": "on-stop",

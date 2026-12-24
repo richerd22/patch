@@ -1,0 +1,219 @@
+[
+ {
+  "id": "nd-hp-share",
+  "url": "https://patch.cold.fyi/headphones/#nd-hp-share",
+  "symptom": "Two DJs, one mixer, and only one can hear",
+  "likely_cause": "DJM-A9 and DJM-V10 have two headphone sections, A and B",
+  "first_try": "One DJ in PHONES A, one in PHONES B",
+  "next_try": "Each has its own cue buttons",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-V10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each section has its own MIX and LEVEL knobs, so neither DJ changes the other's."
+  ],
+  "see_rows": [
+   "hp-ab"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "nd-hp-both",
+  "url": "https://patch.cold.fyi/headphones/#nd-hp-both",
+  "symptom": "Headphones got quieter when a second pair went in. XDJ-RX3, XDJ-AZ or OPUS-QUAD",
+  "likely_cause": "The manual warns that using both sockets can cost level and quality",
+  "first_try": "Use one socket at a time",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The sockets are a 1/4 inch and a 3.5 mm."
+  ],
+  "see_rows": [
+   "nd-hp-share"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-hp-size",
+  "url": "https://patch.cold.fyi/headphones/#nd-hp-size",
+  "symptom": "No adapter for the big headphone socket",
+  "likely_cause": "Small plug, big hole",
+  "first_try": "Look for a 3.5 mm socket too. DJM-A9, DJM-V10, XDJ-RX3, XDJ-AZ and OPUS-QUAD have both sizes",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-V10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-hp-x5",
+  "url": "https://patch.cold.fyi/headphones/#nd-hp-x5",
+  "symptom": "Lead falls out of HDJ-X5 headphones",
+  "likely_cause": "It is in but not locked",
+  "first_try": "Push it in and turn it 45 degrees clockwise",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ HDJ-X5 manual",
+    "url": "https://djcenter.ee/images/kasutusjuhendid/Pioneer-HDJ-X5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "To take it out, turn it 45 degrees the other way first."
+  ],
+  "see_rows": [
+   "nd-hp-spare"
+  ],
+  "more_to_try": [
+   "The HDJ-1500 locks too. Line up the marks and turn the plug 90 degrees to the right."
+  ],
+  "more_sources": [
+   "https://djcenter.ee/images/kasutusjuhendid/Pioneer-HDJ-X5.pdf",
+   "https://www.appliancesonline.com.au/ak/6/b/7/8/6b78d5853aa24bdc64db7f8d48d61745dc918fa6_Pioneer_HDJ1500W_Professional_DJ_Headphones_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-hp-x10",
+  "url": "https://patch.cold.fyi/headphones/#nd-hp-x10",
+  "symptom": "Lead comes loose from HDJ-X10 headphones",
+  "likely_cause": "The plug is not all the way in",
+  "first_try": "Line up the button and push it fully in",
+  "next_try": "Press the button to take it out",
+  "sources": [
+   {
+    "title": "Pioneer DJ HDJ-X10 manual",
+    "url": "https://www.la-bs.com/Objets/HDJ-X10_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-hp-spare",
+  "url": "https://patch.cold.fyi/headphones/#nd-hp-spare",
+  "symptom": "Spare lead does not fit or lock. Pioneer DJ HDJ headphones",
+  "likely_cause": "The models use different plugs",
+  "first_try": "HDJ-X5: only leads from the X5 and X7. Not from the HDJ-1500, 700 or 500",
+  "next_try": "HDJ-X10: leads from the HDJ-2000 and 2000MK2 do not work",
+  "sources": [
+   {
+    "title": "Pioneer DJ HDJ-X5 manual",
+    "url": "https://djcenter.ee/images/kasutusjuhendid/Pioneer-HDJ-X5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ HDJ-X10 manual",
+    "url": "https://www.la-bs.com/Objets/HDJ-X10_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The HDJ-X10 lead has four contacts and the HDJ-2000 lead has three."
+  ],
+  "see_rows": [
+   "hp-dead",
+   "nd-hp-x5"
+  ],
+  "more_sources": [
+   "https://www.la-bs.com/Objets/HDJ-X10_me.pdf"
+  ]
+ },
+ {
+  "id": "nd-hp-dirt",
+  "url": "https://patch.cold.fyi/headphones/#nd-hp-dirt",
+  "symptom": "Headphones cut in and out",
+  "likely_cause": "A dirty plug",
+  "first_try": "Wipe it with a soft dry cloth",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ HDJ-X5 manual",
+    "url": "https://djcenter.ee/images/kasutusjuhendid/Pioneer-HDJ-X5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The lead is not locked in at the headphones",
+    "how_to_tell": "You can move it in its socket",
+    "what_to_do": "Push it in and lock it"
+   }
+  ],
+  "see_rows": [
+   "hp-one-ear"
+  ],
+  "more_sources": [
+   "https://djcenter.ee/images/kasutusjuhendid/Pioneer-HDJ-X5.pdf",
+   "https://www.la-bs.com/Objets/HDJ-X10_me.pdf"
+  ]
+ }
+]

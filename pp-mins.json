@@ -1,0 +1,72 @@
+[
+ {
+  "id": "pp-m30",
+  "url": "https://patch.cold.fyi/before-doors/#pp-m30",
+  "time_left": "Thirty minutes",
+  "do_first": "One track you know, and walk every part of the room",
+  "then": "Then check every input, five to ten seconds each. Mix last",
+  "sources": [
+   {
+    "title": "ProSoundWeb: sound check in three steps",
+    "url": "https://www.prosoundweb.com/backstage-class-gimme-three-steps/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Check the room first, then the lines, then the mix. A bad cable cannot be mixed away."
+  ],
+  "see_rows": [
+   "bd-walk",
+   "bd-mic",
+   "pp-noeng"
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/backstage-class-gimme-three-steps/"
+  ]
+ },
+ {
+  "id": "pp-m10",
+  "url": "https://patch.cold.fyi/before-doors/#pp-m10",
+  "time_left": "Ten minutes for a sound check",
+  "do_first": "Every input once. Does it arrive, on the right channel, without a hum?",
+  "then": "Lead vocal before anything else that is broken. Note the small faults for later",
+  "sources": [
+   {
+    "title": "ProSoundWeb: sound check in three steps",
+    "url": "https://www.prosoundweb.com/backstage-class-gimme-three-steps/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One small fault can eat all ten minutes, and then the vocal turns out to be dead."
+  ],
+  "see_rows": [
+   "pp-changeover",
+   "bd-mic"
+  ],
+  "more_to_try": [
+   "Skipped sound check: use the first songs to get it right."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/backstage-class-gimme-three-steps/",
+   "https://pro.harman.com/insights/entertainment/touring/tech-talks-keeping-the-show-on-track-when-sharing-a-music-venue-pa/"
+  ]
+ },
+ {
+  "id": "pp-m2",
+  "url": "https://patch.cold.fyi/before-doors/#pp-m2",
+  "time_left": "Two minutes",
+  "do_first": "Ask that all exits are unlocked and the ways out are clear",
+  "then": "Mixer to neutral. See ten seconds",
+  "sources": [
+   {
+    "title": "HSE: Put crowd controls in place",
+    "url": "https://www.hse.gov.uk/event-safety/crowd-management-controls.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

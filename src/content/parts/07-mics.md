@@ -96,3 +96,20 @@ Phantom is 48 V that the mixer puts on the mic's XLR socket for a condenser mic.
 | mf-24-all | Most of the world | 2.4 GHz | No license, says Shure | Wi-Fi. About eight systems at most | shure-uklic |
 
 The law is per country, and a wireless mic may be able to tune to frequencies that are not allowed where you are.[^shure-blx] The band is on the label of the transmitter and the receiver.[^shure-qlxd] 2.4 GHz is shared with Wi-Fi and does not reach as far as the lower bands.[^shure-uklic] If the regulator's own page and this table disagree, the regulator is right.
+
+## Speeches and hosts
+
+[[TABLE:ms-speech|Speeches, hosts and lecterns]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ms-sp-lav | Lapel mic howls before it is loud enough | It is too far from the mouth for a big room | Use a headset mic | If it has to be a lapel mic, use a directional one | ms-sh-pres ms-psw-pres |
+| ms-sp-breath | Headset mic picks up breathing | It sits in front of the mouth or under the nose | Move the tip to one side of the mouth | - | ms-sh-pres |
+| ms-sp-lect | Person at the lectern sounds muffled or faint | The mic is still set for the last speaker | Aim it at the head, not the chest | Ask them to stay behind it | ms-sh-pres |
+| ms-sp-two | Two mics on the lectern and the voice sounds hollow | Both are open and pick up the same voice | Mute one | Put both heads together in the center, one above the other | ms-sh-noise |
+| ms-sp-hug | Voice turns hollow when two people with lapel mics stand close | Each mic hears both people | Turn one mic down while they are close | An automatic mixer does this for you | ms-sh-noise |
+| ms-sp-drift | Voice comes and goes with a handheld mic | The mic is drifting away from the mouth | Tell them to hold it still and speak into it | - | ms-sh-pres |
+| ms-sp-private | The room heard a private chat | The mic was still on | Switch the mic off | Do it before and after every speech | ms-sh-pres |
+| ms-sp-thump | Knocks and thumps from the lectern | Noise in the surface travels up the mic's gooseneck | Put an isolation clip on the mic | - | ms-psw-pres |
+| ms-sp-reverb | Speech is swimming in reverb | The mic reverb is still on | DJM-A9: press MIC REVERB so its light goes out | On a mixing desk, mute the effects return | djma9-man md-qu |
+| ms-sp-choose | Lapel, headset or handheld for a speech | Each has a weak point | Big loud room: headset. Moving hands in a smaller room: lapel | Handheld gives the most control and needs a steady hand | ms-sh-pres |

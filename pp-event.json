@@ -1,0 +1,216 @@
+[
+ {
+  "id": "pp-bandshare",
+  "url": "https://patch.cold.fyi/handover/#pp-bandshare",
+  "symptom": "DJ and band are on the same PA",
+  "likely_cause": "One desk, one set of cables, two set-ups",
+  "first_try": "Send the house engineer a list of what you plug in",
+  "next_try": "Do not repatch or move anything without asking",
+  "sources": [
+   {
+    "title": "Harman: sharing a venue PA",
+    "url": "https://pro.harman.com/insights/entertainment/touring/tech-talks-keeping-the-show-on-track-when-sharing-a-music-venue-pa/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sound On Sound: effective soundchecking",
+    "url": "https://www.soundonsound.com/techniques/effective-soundchecking",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With several acts, sound check may only be a check that each line works."
+  ],
+  "see_rows": [
+   "pp-changeover",
+   "ho-pulled"
+  ],
+  "more_to_try": [
+   "Say what you bring that is not on the house list, and bring the cables to connect it.",
+   "Put your phone number and the date on the list, so they know it is the current one."
+  ],
+  "more_sources": [
+   "https://pro.harman.com/insights/entertainment/touring/tech-talks-keeping-the-show-on-track-when-sharing-a-music-venue-pa/",
+   "https://www.soundonsound.com/techniques/effective-soundchecking"
+  ]
+ },
+ {
+  "id": "pp-changeover",
+  "url": "https://patch.cold.fyi/handover/#pp-changeover",
+  "symptom": "The band changeover is taking forever",
+  "likely_cause": "People stop on one small fault",
+  "first_try": "Note the fault, move on, come back to it",
+  "next_try": "Five to ten seconds per input is enough to know it works",
+  "sources": [
+   {
+    "title": "ProSoundWeb: sound check in three steps",
+    "url": "https://www.prosoundweb.com/backstage-class-gimme-three-steps/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Harman: sharing a venue PA",
+    "url": "https://pro.harman.com/insights/entertainment/touring/tech-talks-keeping-the-show-on-track-when-sharing-a-music-venue-pa/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The order one engineer uses: band gear, cables, everyone on stage, mic positions, how many monitor mixes, then the monitors."
+  ],
+  "see_rows": [
+   "pp-lang"
+  ],
+  "more_to_try": [
+   "Players test at the volume they will play."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/max-efficiency-a-simple-straightforward-process-for-quick-effective-festival-changeovers/"
+  ]
+ },
+ {
+  "id": "pp-overrun",
+  "url": "https://patch.cold.fyi/handover/#pp-overrun",
+  "symptom": "The wedding is running late and the band is not set up",
+  "likely_cause": "Speeches ran over",
+  "first_try": "Tell the couple or planner the band still needs its time. A UK agency says 60 to 90 minutes",
+  "next_try": "Play background music while they set up",
+  "sources": [
+   {
+    "title": "Alive Network: booking a wedding band",
+    "url": "https://www.alivenetwork.com/blogs/customer-advice.asp?id=172",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The band needs the same time however late it is."
+  ],
+  "see_rows": [
+   "pp-ask-limit"
+  ],
+  "more_to_try": [
+   "A DJ can play before the band and again after it."
+  ],
+  "more_sources": [
+   "https://www.alivenetwork.com/blogs/customer-advice.asp?id=172",
+   "https://www.functioncentral.co.uk/wedding-band-or-dj"
+  ]
+ },
+ {
+  "id": "pp-firstdance",
+  "url": "https://patch.cold.fyi/handover/#pp-firstdance",
+  "symptom": "Wrong version of the first dance, or the file will not play",
+  "likely_cause": "Nobody checked the edit, the intro or the ending",
+  "first_try": "Go to your backup choice",
+  "next_try": "Next time, play each special song through beforehand and keep a copy on the machine",
+  "sources": [
+   {
+    "title": "VirtualDJ: preparing wedding playlists",
+    "url": "https://virtualdj.com/articles/how-to-prepare-wedding-playlists",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A radio edit may be wrong if the couple expects the original."
+  ],
+  "see_rows": [
+   "on-wrongtrack",
+   "on-ph-onesong"
+  ],
+  "more_to_try": [
+   "Get the full timeline from the planner or the couple. Ask how long the speeches may run.",
+   "Keep a second choice ready for every formal dance, and a copy on a backup device or drive."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/articles/how-to-prepare-wedding-playlists"
+  ]
+ },
+ {
+  "id": "pp-reqspam",
+  "url": "https://patch.cold.fyi/handover/#pp-reqspam",
+  "symptom": "The same person keeps asking for a song",
+  "likely_cause": "-",
+  "first_try": "Give them a pen and paper",
+  "next_try": "Listen to requests, but you do not have to play them right away, or at all",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: handling requests",
+    "url": "https://www.digitaldjtips.com/how-to-handle-requests-when-djing/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Heavy Hits: how to deal with requesters",
+    "url": "https://heavyhits.com/blog/how-to-deal-with-requesters/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pp-drunk",
+   "pp-reqboss"
+  ],
+  "more_to_try": [
+   "A friend can take requests for you. Tell them first what they may say yes to.",
+   "You do not have the song? Say so."
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/how-to-handle-requests-when-djing/",
+   "https://djcity.com.au/blog/how-to-handle-annoying-song-requests-as-a-dj/"
+  ]
+ },
+ {
+  "id": "pp-reqboss",
+  "url": "https://patch.cold.fyi/handover/#pp-reqboss",
+  "symptom": "The couple or the client wants a song you think is wrong",
+  "likely_cause": "It is their party",
+  "first_try": "Say what worries you",
+  "next_try": "They still want it? Play it",
+  "sources": [
+   {
+    "title": "DJcity Australia: song requests",
+    "url": "https://djcity.com.au/blog/how-to-handle-annoying-song-requests-as-a-dj/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pp-reqban",
+  "url": "https://patch.cold.fyi/handover/#pp-reqban",
+  "symptom": "A guest asks for a song the couple banned",
+  "likely_cause": "Guests do not know the list",
+  "first_try": "Say no politely",
+  "next_try": "Get a must-play and a do-not-play list before every private party",
+  "sources": [
+   {
+    "title": "VirtualDJ: preparing wedding playlists",
+    "url": "https://virtualdj.com/articles/how-to-prepare-wedding-playlists",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Heavy Hits: how to deal with requesters",
+    "url": "https://heavyhits.com/blog/how-to-deal-with-requesters/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some songs have bad memories attached, and only the couple knows which."
+  ],
+  "see_rows": [
+   "on-explicit-off"
+  ],
+  "more_to_try": [
+   "Ask if they want clean versions."
+  ],
+  "more_sources": [
+   "https://heavyhits.com/blog/how-to-deal-with-requesters/"
+  ]
+ }
+]

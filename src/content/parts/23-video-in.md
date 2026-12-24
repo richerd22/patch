@@ -34,3 +34,13 @@ Check the source on a plain screen first. If the camera shows nothing there, the
 | nd-server | NDI: a source vanished after somebody set up a Discovery Server | One computer uses the server and the other does not | Set both the same way | Take the server address out of both | ndi-net ndi-ds |
 | nd-screen | NDI Screen Capture runs and nobody sees it | Look on the same computer first | Open Studio Monitor there. If you see it, the network is the fault | Check the firewall and groups | ndi-scr |
 | nd-sound | NDI picture without sound | Audio source is not picked | Screen Capture settings, Audio Source | Check the receiving app is not muted | ndi-scr |
+
+[[TABLE:ov-long|Extenders, SDI, converters and long USB]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-lg-none | HDMI extender gives no picture | Power, the network cable, or the wrong way round | Laptop into HDMI IN on the sender. Check power at both ends | BZBGEAR: steady green is a good link, flashing is poor, dark is none | ov-bzb |
+| ov-lg-sdi | SDI to HDMI converter shows nothing | No power, no SDI, or no screen found | Blackmagic: the white light means it has power | Lock light flashing: SDI is there, the HDMI screen is not | ov-bmconv |
+| ov-lg-level | SDI works on one box and is black on another | 3G SDI comes as Level A or Level B, and some gear takes only one | Change the level on the converter | Blackmagic's default is Level B | ov-bmconv |
+| ov-lg-far | SDI drops out on a long cable | The cable is too long for that format or that receiver | Use a shorter cable | SDI is mostly run on 75 ohm coax. 12G may reach half the distance in the tables | ov-belfar |
+| ov-lg-usb | Webcam or capture box drops out on a long USB cable | USB video does not like length. Plugable sees trouble after about 2 m (6 ft) | Short cable, and move the computer closer | A powered USB hub | ov-plusb |

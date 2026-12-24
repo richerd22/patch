@@ -1,0 +1,493 @@
+[
+ {
+  "id": "nd-st-stop",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-stop",
+  "symptom": "Stick will not eject, or its light keeps blinking",
+  "likely_cause": "The light means the deck and the stick are still talking",
+  "first_try": "Hold USB STOP until the light stops blinking",
+  "next_try": "Do not pull it while it blinks. The library on it can be lost",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light blinks while the deck and the stick are communicating."
+  ],
+  "other_causes": [
+   {
+    "cause": "You are on a Denon DJ player",
+    "how_to_tell": "It has no USB STOP",
+    "what_to_do": "Press Media Eject and tap the Eject icon. It asks first if a track from that stick is playing, and OK stops that track"
+   }
+  ],
+  "see_rows": [
+   "nd-st-opus",
+   "nd-st-yank",
+   "us-cuegone"
+  ],
+  "more_to_try": [
+   "Do not turn the deck off either while the light blinks. It can leave the stick unreadable, the same as pulling it."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
+  ]
+ },
+ {
+  "id": "nd-st-opus",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-opus",
+  "symptom": "No button to eject a stick from an OPUS-QUAD",
+  "likely_cause": "It is on the screen",
+  "first_try": "Press SOURCE, pick the stick, touch USB STOP",
+  "next_try": "Pull it straight out once it has left the list",
+  "sources": [
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "nd-st-stop"
+  ],
+  "more_to_try": [
+   "Do not turn the OPUS-QUAD off with a stick in it. The manual says that can delete the library on the stick or leave it unreadable."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-st-yank",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-yank",
+  "symptom": "Stick was pulled out while its track was playing. CDJ-3000X or XDJ-AZ",
+  "likely_cause": "A track the deck has finished caching plays on, with limits",
+  "first_try": "Let it play and get another deck ready",
+  "next_try": "If it loops a few beats, load any track to clear it",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These decks read ahead and store the track. The CDJ-3000X shows a file cache mark once the whole track is in."
+  ],
+  "other_causes": [
+   {
+    "cause": "The track was not fully stored",
+    "how_to_tell": "The deck repeats a few beats",
+    "what_to_do": "That is Emergency Loop. You cannot mix on that deck until you load a track"
+   }
+  ],
+  "see_rows": [
+   "dk-loop",
+   "nd-st-stop",
+   "nd-st-repair"
+  ],
+  "more_to_try": [
+   "Check the stick before you trust it again. Pulling it without USB STOP can damage the library on it."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-st-macej",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-macej",
+  "symptom": "Mac will not eject the stick",
+  "likely_cause": "An app or another user may still have a file open on it",
+  "first_try": "Quit the DJ app, then use the eject button next to its name in the Finder sidebar",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Connect and use other storage devices with Mac",
+    "url": "https://support.apple.com/guide/mac-help/connect-storage-devices-mac-mchl027f1d66/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "nd-st-stop"
+  ],
+  "more_to_try": [
+   "You can also select it and choose File, Eject, or drag it to the Trash."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/connect-storage-devices-mac-mchl027f1d66/mac"
+  ]
+ },
+ {
+  "id": "nd-st-winej",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-winej",
+  "symptom": "Windows shows no way to eject the stick",
+  "likely_cause": "The icon is hidden",
+  "first_try": "Taskbar, Show hidden icons, right-click Safely Remove Hardware and Eject Media",
+  "next_try": "Settings, Personalization, Taskbar, Other system tray icons turns it on",
+  "sources": [
+   {
+    "title": "Windows: safely remove hardware",
+    "url": "https://support.microsoft.com/en-us/windows/safely-remove-hardware-in-windows-1ee6677d-4e6c-4359-efca-fd44b9cec369",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The menu lists each drive with Eject in front of its name. Wait for \"Safe To Remove Hardware\"."
+  ],
+  "more_to_try": [
+   "The same goes for external hard drives. Microsoft says to do it every time, or you can lose data."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/safely-remove-hardware-in-windows-1ee6677d-4e6c-4359-efca-fd44b9cec369"
+  ]
+ },
+ {
+  "id": "nd-st-loose",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-loose",
+  "symptom": "Stick is loose or keeps cutting out",
+  "likely_cause": "Not in straight, or it is on an extension lead",
+  "first_try": "Push it in straight until it stops. Take the extension out",
+  "next_try": "Do not force the port cover. It can break",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The stick is on a hub",
+    "how_to_tell": "There is a box with several ports in between",
+    "what_to_do": "These decks do not support hubs"
+   }
+  ],
+  "see_rows": [
+   "us-hub",
+   "us-nothing"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-st-nohot",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-nohot",
+  "symptom": "Hot cues are missing on the deck. They are in rekordbox",
+  "likely_cause": "Hot Cue Auto Load is off on that deck",
+  "first_try": "CDJ-3000 or 3000X: press CALL/DELETE, then the blinking pads",
+  "next_try": "Utility settings, HOT CUE AUTO LOAD, ON",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The setting decides whether hot cues load with the track or wait for you to call them."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is on rekordbox SETTING",
+    "how_to_tell": "Only some tracks bring their cues",
+    "what_to_do": "Set it to ON. The other choice loads cues only for tracks you marked in rekordbox. CDJ-3000"
+   },
+   {
+    "cause": "The files were copied by hand",
+    "how_to_tell": "There are no playlists either",
+    "what_to_do": "Export from rekordbox"
+   }
+  ],
+  "see_rows": [
+   "us-noplaylist",
+   "us-cuegone"
+  ],
+  "more_to_try": [
+   "The same switch is on the SHORTCUT screen, which is quicker."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-st-nohotrx",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-nohotrx",
+  "symptom": "Hot cues are missing on an XDJ-RX3 or XDJ-AZ",
+  "likely_cause": "Same setting",
+  "first_try": "Press HOT CUE/CALL, then the blinking pads",
+  "next_try": "Utility settings, HOT CUE AUTO LOAD, ON",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "nd-st-nohot"
+  ],
+  "more_to_try": [
+   "On an XDJ-AZ you can also touch A. HOT CUE on the waveform screen to turn the setting on."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-st-oldlist",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-oldlist",
+  "symptom": "Playlists on the stick are old",
+  "likely_cause": "The stick has the version you last exported",
+  "first_try": "In rekordbox, drag the playlist to the stick again",
+  "next_try": "Tick the playlist for that stick in SYNC MANAGER. It then follows your changes",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A normal export happens once. A synced playlist is exported again when you start rekordbox and click the stick."
+  ],
+  "other_causes": [
+   {
+    "cause": "Your changes are in Engine DJ, not rekordbox",
+    "how_to_tell": "The stick has an Engine Library folder",
+    "what_to_do": "Use its Sync Manager"
+   }
+  ],
+  "see_rows": [
+   "sw2-en-playlist",
+   "us-onelib",
+   "us-wholelib"
+  ],
+  "more_to_try": [
+   "Eject it in rekordbox before you pull it. Do not pull it while tracks are still copying."
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+   "https://support.numark.com/en/support/solutions/articles/69000815206"
+  ]
+ },
+ {
+  "id": "nd-st-cuesback",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-cuesback",
+  "symptom": "Cues you set on the club deck are not in rekordbox at home",
+  "likely_cause": "They are on the stick only",
+  "first_try": "EXPORT mode, SYNC MANAGER, pick the stick, click the arrow to the left of Device",
+  "next_try": "Not possible for tracks exported from another computer",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The deck writes to the stick. rekordbox takes cues, beat positions and ratings back only when you ask."
+  ],
+  "more_to_try": [
+   "Right-clicking works too. Select the stick in the tree and choose Update Collection."
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "nd-st-hist",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-hist",
+  "symptom": "HISTORY is missing on the deck",
+  "likely_cause": "No stick or card is in it",
+  "first_try": "Put a stick in",
+  "next_try": "At home, rekordbox saves the history when you plug that stick in",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-st-fw330",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-fw330",
+  "symptom": "CDJ-3000 shows no playlists or tracks from a good stick",
+  "likely_cause": "Firmware 3.30, from October 2025, did this with some sticks",
+  "first_try": "Play from another deck. The maker says nothing on the stick was deleted",
+  "next_try": "Ask the owner to change the firmware. The maker withdrew 3.30",
+  "sources": [
+   {
+    "title": "CDJ-3000 firmware 3.30 notice, November 2025",
+    "url": "https://www.pioneerdj.com/en/news/2025/important-notice-cdj-3000-firmware-ver330/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "CDJ-3000 firmware 3.30 notice, January 2026",
+    "url": "https://www.pioneerdj.com/en/news/2026/cdj-3000-firmware-ver330-important-notice",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The deck was being moved from Device Library to OneLibrary. Sticks made with older rekordbox versions showed nothing."
+  ],
+  "see_rows": [
+   "us-onelib",
+   "us-old-nolib",
+   "nu-cdj364"
+  ],
+  "more_to_try": [
+   "The maker's advice at the time was to go back to version 3.20. In January 2026 it said the CDJ-3000 uses Device Library again and needs no OneLibrary.",
+   "The CDJ-3000X, OPUS-QUAD, OMNIS-DUO and XDJ-AZ are the other way round. They need a OneLibrary export."
+  ],
+  "more_sources": [
+   "https://www.pioneerdj.com/en/news/2026/cdj-3000-firmware-ver330-important-notice",
+   "https://www.pioneerdj.com/en/news/2025/important-notice-cdj-3000-firmware-ver330/"
+  ]
+ },
+ {
+  "id": "nd-st-7212",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-7212",
+  "symptom": "Tracks exported with rekordbox 7.2.12 will not load",
+  "likely_cause": "A fault in that version. It was withdrawn in March 2026",
+  "first_try": "Play from a stick made with another version",
+  "next_try": "Leave 7.2.12, then export those tracks again",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: rekordbox 7.2.12 pulled",
+    "url": "https://www.digitaldjtips.com/alphatheta-pulls-rekordbox-7-2-12-over-usb-export-bug/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "nd-st-fw330"
+  ],
+  "more_to_try": [
+   "To find the bad ones, open the stick in rekordbox, USB, Device Library, All Tracks. Turn on the Preview and Location columns. Tracks with no waveform in Preview are the ones.",
+   "The report said to delete those tracks from the stick, go back to 7.2.11 and export again."
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/alphatheta-pulls-rekordbox-7-2-12-over-usb-export-bug/"
+  ]
+ },
+ {
+  "id": "nd-st-repair",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-repair",
+  "symptom": "Stick looks corrupted. Files on it are damaged",
+  "likely_cause": "Errors in its file system",
+  "first_try": "On a Mac: Disk Utility, View, Show All Devices, pick it, First Aid",
+  "next_try": "If it says the disk is about to fail, copy off what you can and replace it",
+  "sources": [
+   {
+    "title": "Repair a storage device in Disk Utility",
+    "url": "https://support.apple.com/guide/disk-utility/dskutl1040/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "First Aid checks the format and the folder structure. It cannot find or repair everything."
+  ],
+  "see_rows": [
+   "nd-st-format"
+  ],
+  "more_to_try": [
+   "Run it on each volume first, then on the stick itself."
+  ],
+  "when_to_stop": [
+   "If it cannot be repaired, copy off as much as you can before you reformat it. Reformatting erases it."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/disk-utility/dskutl1040/mac",
+   "https://support.numark.com/en/support/solutions/articles/69000855099"
+  ]
+ },
+ {
+  "id": "nd-st-format",
+  "url": "https://patch.cold.fyi/usb-not-reading/#nd-st-format",
+  "symptom": "Stick has the wrong format and you must wipe it",
+  "likely_cause": "Formatting erases everything on it",
+  "first_try": "Copy the music off first",
+  "next_try": "Mac: Disk Utility, Erase. Windows: right-click it in File Explorer, Format. Pick exFAT or FAT32",
+  "sources": [
+   {
+    "title": "inMusic: reformatting storage devices",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000855099",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "inMusic recommends exFAT for most of its players and says some older ones need FAT32."
+  ],
+  "see_rows": [
+   "us-exfat",
+   "nd-st-repair"
+  ],
+  "more_to_try": [
+   "On older Pioneer DJ decks, pick FAT32. exFAT does not work on them."
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000855099",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-7/"
+  ]
+ }
+]

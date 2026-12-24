@@ -1,0 +1,428 @@
+[
+ {
+  "id": "nd-dk-lang",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-lang",
+  "symptom": "Deck menus are in the wrong language",
+  "likely_cause": "LANGUAGE was changed",
+  "first_try": "Utility settings, LANGUAGE",
+  "next_try": "It also decides which letters track names can use",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The setting is in the Utility menu. The CDJ-3000 has it with the screen settings."
+  ],
+  "see_rows": [
+   "us-names"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
+  ]
+ },
+ {
+  "id": "nd-dk-number",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-number",
+  "symptom": "Player number is wrong and will not change",
+  "likely_cause": "A stick or card is in the deck",
+  "first_try": "Stop it and take it out, then set PLAYER No.",
+  "next_try": "XDJ-1000MK2: the link has to be off too",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The deck locks the number while a stick or card is in it."
+  ],
+  "see_rows": [
+   "ln-number",
+   "nd-fr-x18"
+  ],
+  "more_to_try": [
+   "Match it to the mixer channel its audio goes to. AUTO is the factory setting."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-dk-dim",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-dim",
+  "symptom": "Deck screen is too dark or too bright",
+  "likely_cause": "LCD BRIGHTNESS. It goes from 1 to 5, and 3 is normal",
+  "first_try": "Set it in the Utility settings",
+  "next_try": "The jog wheel screen has its own, JOG LCD BRIGHTNESS",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The room is cold",
+    "how_to_tell": "The deck has only just been turned on",
+    "what_to_do": "It gets brighter by itself"
+   },
+   {
+    "cause": "Sun is on it",
+    "how_to_tell": "You see reflections",
+    "what_to_do": "Shade it"
+   },
+   {
+    "cause": "The screen saver is on",
+    "how_to_tell": "It came up after five minutes with no track, or 100 minutes on pause",
+    "what_to_do": "Touch any control"
+   }
+  ],
+  "see_rows": [
+   "dk-screen-dark",
+   "on-cold-dark"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-dk-off20",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-off20",
+  "symptom": "CDJ-3000X looks dead and only QUANTIZE is lit",
+  "likely_cause": "Off mode. It comes after 20 minutes with no stick, computer or link",
+  "first_try": "Use any control",
+  "next_try": "Set Power Management to Never",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The QUANTIZE button is lit while it is in Off mode."
+  ],
+  "see_rows": [
+   "nd-rs-3000x"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-dk-demo",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-demo",
+  "symptom": "Every button on a CDJ-3000X is lit",
+  "likely_cause": "Demo Mode is on",
+  "first_try": "Utility settings, Demo Mode, Off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-dk-att",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-att",
+  "symptom": "One deck is quieter than the others",
+  "likely_cause": "OUTPUT ATT. is cutting its level",
+  "first_try": "Set it to 0 dB on that deck",
+  "next_try": "It does nothing while you use DJ software",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It can cut a deck by up to 12 dB."
+  ],
+  "see_rows": [
+   "mx-quiet"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-dk-cont",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-cont",
+  "symptom": "The next track loads by itself when one ends",
+  "likely_cause": "PLAY MODE is CONTINUE",
+  "first_try": "Set PLAY MODE to SINGLE",
+  "next_try": "On an XDJ-RX3, REPEAT plays the same track again",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On SINGLE the deck stops at the end of the track."
+  ],
+  "more_to_try": [
+   "The XDJ-RX3 has two repeat choices, one track or the whole list."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-dk-needle",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-needle",
+  "symptom": "Touching the waveform does not jump. XDJ-RX3",
+  "likely_cause": "NEEDLE LOCK is on",
+  "first_try": "Pause first, or hold the top of the wheel in Vinyl mode",
+  "next_try": "Set NEEDLE LOCK to unlock",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-dk-mine",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-mine",
+  "symptom": "You want the CDJ-3000 set your way at the changeover",
+  "likely_cause": "Your settings can live on your stick",
+  "first_try": "Pause, put the stick in, press SOURCE and pick it. SHORTCUT, then LOAD under MY SETTINGS",
+  "next_try": "Save them there first with SAVE",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "MY SETTINGS holds the way you like the deck to behave, stored on a stick or card."
+  ],
+  "see_rows": [
+   "nd-dk-dup",
+   "nd-mx-split"
+  ],
+  "more_to_try": [
+   "You can call it up from a stick in another linked player."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
+  ]
+ },
+ {
+  "id": "nd-dk-dup",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-dup",
+  "symptom": "One CDJ is right and the rest are not",
+  "likely_cause": "Each deck keeps its own settings",
+  "first_try": "On the right one: Utility, DUPLICATION, ALL",
+  "next_try": "A deck that is playing is skipped",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It sends the Utility settings and also things like jog mode, tempo range, Master Tempo, Quantize and Beat Sync."
+  ],
+  "see_rows": [
+   "nd-dk-mine"
+  ],
+  "more_to_try": [
+   "You can also pick one player by number."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "nd-dk-control",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dk-control",
+  "symptom": "CDJ-3000 is stuck controlling a laptop",
+  "likely_cause": "CONTROL MODE is on",
+  "first_try": "Load a track from a stick",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-dn-layer",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dn-layer",
+  "symptom": "SC6000 Layer button does nothing",
+  "likely_cause": "Layer B is turned off",
+  "first_try": "Layout, Deck Behavior, Layer B, On",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-dn-swap",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dn-swap",
+  "symptom": "SC6000 layers come up on the wrong mixer channels",
+  "likely_cause": "Deck Swap is on Swapped",
+  "first_try": "Layout, Deck Behavior, Deck Swap, Regular",
+  "next_try": "Bring up the other fader for now",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-dn-pitch",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dn-pitch",
+  "symptom": "Pitch fader on an SC6000 or SC5000 does nothing",
+  "likely_cause": "It is synced and another player leads",
+  "first_try": "Press Sync. If it stays on, hold Shift and press Sync",
+  "next_try": "Move the fader on the lead player. All of them follow",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With Sync on, only the lead player's fader changes the speed."
+  ],
+  "see_rows": [
+   "ln-denon"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "nd-dn-key",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dn-key",
+  "symptom": "SC6000 track plays in the wrong key",
+  "likely_cause": "The key was shifted, or the pitch moved it",
+  "first_try": "Hold Shift and press Key Lock",
+  "next_try": "Key Lock on its own keeps the key steady when the speed changes",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-dn-title",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dn-title",
+  "symptom": "Denon DJ player hides the track title",
+  "likely_cause": "Hide Title/Artist is on, so nobody can read it",
+  "first_try": "Settings, Device, Hide Title/Artist, off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nd-dn-view",
+  "url": "https://patch.cold.fyi/deck-acting-up/#nd-dn-view",
+  "symptom": "SC6000 screen layout looks wrong",
+  "likely_cause": "Somebody customized that view",
+  "first_try": "Layout, Reset Current View",
+  "next_try": "Hold Shift and press View for the next layout",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

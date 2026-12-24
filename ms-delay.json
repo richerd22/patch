@@ -1,0 +1,147 @@
+[
+ {
+  "id": "ms-dl-echo",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-dl-echo",
+  "symptom": "Echo at the back, near the second pair of speakers",
+  "likely_cause": "Their sound arrives before the sound from the stage",
+  "first_try": "Delay the output that feeds them",
+  "next_try": "Set it by the distance between the two pairs",
+  "sources": [
+   {
+    "title": "QSC: Sound Advice, using delay loudspeakers in a venue",
+    "url": "https://support.qsc.com/en_US/sound-advice/sound-advice-%7C-using-delay-loudspeakers-in-a-venue",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QSC: How to set up delayed loudspeakers",
+    "url": "https://blogs.qsc.com/live-sound/how-to-setup-delayed-loudspeakers/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sound from the stage takes time to walk down the room. The cable to the rear speakers takes none, so the near sound comes first and the far one after it."
+  ],
+  "see_rows": [
+   "ms-dl-sum",
+   "ms-dl-ear"
+  ],
+  "more_to_try": [
+   "On a QSC TouchMix-30 Pro it is in the setup of the output that feeds those speakers."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/why-wait-the-where-how-why-of-delay-loudspeakers/",
+   "https://support.qsc.com/en_US/sound-advice/sound-advice-%7C-using-delay-loudspeakers-in-a-venue"
+  ]
+ },
+ {
+  "id": "ms-dl-sum",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-dl-sum",
+  "symptom": "How much delay for the rear speakers",
+  "likely_cause": "It depends on distance",
+  "first_try": "About 29 ms per 10 m, or 89 ms per 100 ft",
+  "next_try": "QSC K.2 and KS take the distance in meters or feet",
+  "sources": [
+   {
+    "title": "QSC: How to set up delayed loudspeakers",
+    "url": "https://blogs.qsc.com/live-sound/how-to-setup-delayed-loudspeakers/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ProSoundWeb: why wait, delay loudspeakers",
+    "url": "https://www.prosoundweb.com/why-wait-the-where-how-why-of-delay-loudspeakers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sound covers 344 m, or 1128 feet, in a second at 20 C."
+  ],
+  "more_to_try": [
+   "Measure from the main speakers to the rear ones, not to the listener."
+  ],
+  "more_sources": [
+   "https://blogs.qsc.com/live-sound/how-to-setup-delayed-loudspeakers/"
+  ]
+ },
+ {
+  "id": "ms-dl-ear",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-dl-ear",
+  "symptom": "No way to measure the distance to the rear speakers",
+  "likely_cause": "The delay can be set by ear",
+  "first_try": "Play a click. Stand by the rear speaker and add delay until two clicks become one",
+  "next_try": "Then stand in front of it and check again",
+  "sources": [
+   {
+    "title": "ProSoundWeb: why wait, delay loudspeakers",
+    "url": "https://www.prosoundweb.com/why-wait-the-where-how-why-of-delay-loudspeakers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Start with the rear speakers turned down, then bring them up until they match the sound from the stage.",
+   "A rimshot or cowbell works. So does someone clicking their tongue into a mic.",
+   "Afterward, walk the room with music on and listen for echo."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/why-wait-the-where-how-why-of-delay-loudspeakers/"
+  ]
+ },
+ {
+  "id": "ms-dl-early",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-dl-early",
+  "symptom": "Music seems to come from the rear speakers, not the stage",
+  "likely_cause": "Their delay is a little short",
+  "first_try": "Add a few milliseconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "ProSoundWeb: why wait, delay loudspeakers",
+    "url": "https://www.prosoundweb.com/why-wait-the-where-how-why-of-delay-loudspeakers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The author of this advice sets delays slightly long. A late echo sounds like the room, and an early one gives the speaker away."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/why-wait-the-where-how-why-of-delay-loudspeakers/"
+  ]
+ },
+ {
+  "id": "ms-dl-front",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-dl-front",
+  "symptom": "People nearer the stage hear the rear speakers",
+  "likely_cause": "They are too loud and wrap round the back",
+  "first_try": "Turn them down until you hardly notice them",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "ProSoundWeb: why wait, delay loudspeakers",
+    "url": "https://www.prosoundweb.com/why-wait-the-where-how-why-of-delay-loudspeakers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ms-dl-cold",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-dl-cold",
+  "symptom": "Outdoor delay was right at soundcheck and is off at night",
+  "likely_cause": "Sound is slower in cold air",
+  "first_try": "Set it again",
+  "next_try": "344 m/s at 20 C, 334 m/s at 5 C",
+  "sources": [
+   {
+    "title": "QSC: How to set up delayed loudspeakers",
+    "url": "https://blogs.qsc.com/live-sound/how-to-setup-delayed-loudspeakers/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

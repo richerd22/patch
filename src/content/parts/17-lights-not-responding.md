@@ -65,3 +65,38 @@
 | ds-ss-engine | Engine Lighting does nothing | Wrong project picked | Pick the drive, then the project and venue you exported | Export again | ss-engine |
 
 If a desk has to be restarted during the show, have the house lights ready first.
+
+## When the desk is the problem
+
+[[TABLE:ov-desk|Desk crashed, will not boot, or the show is gone]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-ma3-back | grandMA3: show file lost, or it will not open | A backup is made each time the show is saved. Look there | Menu, Backup, Load. Tap Shows until it says Backup Shows | Pick by the date and time in the name. That time is UTC, not local | ov-ma3bak |
+| ov-ma3-newer | grandMA3: show will not load on an older desk | It was saved in newer software. Shows only move forward | Load it on a desk with that version or a newer one | Look for a copy saved before the update | ov-ma3show |
+| ov-ma3-full | grandMA3: warning that the show was not saved, or only partly saved | The drive is full | Backup menu. Pick a USB stick at the top right and save there | Free space shows in the same corner. Red means under 5 GB | ov-ma3save ov-ma3show |
+| ov-ma3-oops | grandMA3: someone recorded over a look | - | Press Oops. It cancels the last action | Too late for that: load a backup of the show | ov-ma3oopsk ov-ma3bak |
+| ov-mq-back | MagicQ: show is gone, or someone recorded over it | The desk keeps a copy for each quarter hour and each day | Setup Window, SHIFT and LOAD SHOW | Pick by the time in the file name. backup0530.sbk is from just before 5:30 am | ov-cssys |
+| ov-mq-boot | MagicQ desk takes very long to start | It lost power while running and is repairing its disk | Let it finish | Next time press QUIT in the Setup Window. It turns itself off when done | ov-cssys |
+| ov-mq-lock | MagicQ: screen is locked | Somebody locked it. The show keeps running underneath | Pick the user and type the password | Nobody knows the password: contact ChamSys support | ov-cssys |
+| ov-avo-crash | Avolites Titan crashed and the show will not come back | The latest file cannot be loaded | Start it again and press Recover Show if it is offered | Load Show, then filter the list for autosave files | ov-avoload |
+| ov-avo-old | Titan: somebody saved over the show | Each save makes a new version, so the old one is still there | Disk, Load Show, then pick an earlier version on the right | It also autosaves every 30 minutes unless that was changed | ov-avoload |
+| ov-avo-start | Titan starts with the wrong show, and today's work is gone | Start Up Show is locked. With it on, unsaved changes are lost at shutdown | Disk, Start Up Show, Unlock | Disk, Load Show for your own | ov-avoload |
+| ov-avo-dead | Titan desk will not boot at all | The software may need putting back | Plan on an hour or more. It is no use in the middle of a show | Recovery USB stick, Standard Recovery. That one keeps your shows | ov-avorec |
+| ov-eos-crash | Eos crashes as soon as it starts | It loads the last show each time, and that file may be damaged | Check you have a copy of the show. Then in the Shell: Maintenance, Deep Clear | Still crashing: call ETC | ov-eoscrash |
+| ov-eos-save | Eos says "unable to save to persistent storage" | Something in the show is missing, or the drive is failing | Save to a USB stick before anything else | USB fails too: call ETC. It may be the hardware | ov-eossave |
+| ov-eos-undo | Eos: someone recorded over a cue | - | Press Undo twice, then Enter. Press Enter again if it asks | Only the user who did it can undo it. Each user has a separate history | ov-eosundo |
+| ov-cso-undo | ETC ColorSource: someone recorded over a playback | - | Undo. It puts the last recording back | One step only. It does not bring back several things erased together | ov-csundo |
+| ov-st-hold | Lights stay on after the desk is turned off | They hold the last look when the data stops | Turn the desk on again. They follow it once data is back | Look for DMX loss in the light's menu and set it to black out | ov-etcstuck ov-aputure ov-frh1 |
+
+## House, work and emergency lights
+
+[[TABLE:ov-house|House, work and emergency lights]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-ho-exit | Exit sign or emergency light is spoiling the look | It has to be on. British event guidance wants these lit the whole time | Leave it on and uncovered | Keep decor and screens from hiding it | ov-hseg |
+| ov-ho-exitoff | Exit sign or emergency light is off | It should be lit all the time, from its own supply | Tell the venue's manager now | The venue's electrician deals with it | ov-hseg |
+| ov-ho-stuck | House lights will not go all the way down from the desk | ETC Unison holds its old levels after a restart. A desk cannot pull them below that | Press a wall preset that covers those lights | The venue's technician can play All Zones Off at the processor | ov-unistuck |
+| ov-ho-panels | Wall panels for the house lights are dead | ETC Unison: all of them at once points to the processor. One points to that panel or its wire | Call the venue's technician | If it is the processor, it goes away for repair | ov-unidead2 |
+| ov-ho-self | House or work lights go off by themselves | An occupancy sensor turned them off after its set time | Press a button on the wall panel | Ask the venue which sensor it is. Some only turn lights off | ov-echosens |

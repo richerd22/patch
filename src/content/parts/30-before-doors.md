@@ -61,6 +61,24 @@ Three of whatever you need. One in use, one to swap in, one to lend and not get 
 
 A cable that failed gets tape on it that night. It will not be remembered in the morning.
 
+[[TABLE:pp-ask|Ask the venue before the day]]
+
+| id | Ask | Why | Source |
+|---|---|---|---|
+| pp-ask-who | Who runs the night, who does the sound, and their phone numbers | The person who booked you is rarely the sound engineer. Email is slow when something breaks | pp-sonic |
+| pp-ask-gear | Which decks and mixer are there? | You find out now that your set-up does not fit, not at the booth | pp-ddt-rider |
+| pp-ask-own | Can I bring my controller, and can house gear be moved for it? | It needs space, cables, a socket and a yes | pp-ddt-rider |
+| pp-ask-in | When and where do I load in? When is sound check and how long is it? | You may not be meant to use the front door | pp-sonic |
+| pp-ask-limit | Is there a sound limiter or a noise limit, and when does music end? | Some limiters cut the power when it gets too loud. Bands need to know before they are booked | pp-func pp-alive pp-vdj-wed |
+
+[[TABLE:pp-mins|Short on time before doors]]
+
+| id | Time left | Do first | Then | Source |
+|---|---|---|---|---|
+| pp-m30 | Thirty minutes | One track you know, and walk every part of the room | Then check every input, five to ten seconds each. Mix last | pp-psw-three |
+| pp-m10 | Ten minutes for a sound check | Every input once. Does it arrive, on the right channel, without a hum? | Lead vocal before anything else that is broken. Note the small faults for later | pp-psw-three |
+| pp-m2 | Two minutes | Ask that all exits are unlocked and the ways out are clear | Mixer to neutral. See [ten seconds](/handover/#step-up) | pp-hse-crowdctl |
+
 ### Phantom, amps and the last person out
 
 Phantom power off before you unplug mics.[^djma9-man] Amps off first at the end of the night, mixer last.[^bd-stage]

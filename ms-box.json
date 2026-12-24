@@ -1,0 +1,150 @@
+[
+ {
+  "id": "ms-crackle",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-crackle",
+  "symptom": "One speaker crackles or pops",
+  "likely_cause": "Loose wire, damaged driver, or a bad signal going in",
+  "first_try": "Swap the left and right feeds",
+  "next_try": "Crackle stays with the box: check its wiring, then stop using it",
+  "sources": [
+   {
+    "title": "My New Microphone: Loudspeaker blow-out",
+    "url": "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Rattle, pops and crackle can come from a torn cone, a burned coil, a loose wire or a loose grille."
+  ],
+  "other_causes": [
+   {
+    "cause": "The signal is already bad",
+    "how_to_tell": "The crackle moves to the other side when you swap the feeds",
+    "what_to_do": "Work back toward the mixer"
+   }
+  ],
+  "see_rows": [
+   "sw-low-rattle",
+   "co-plug-wiggle"
+  ],
+  "more_to_try": [
+   "Listen at a low level. Any speaker can distort when it is pushed. One that distorts at normal levels may be blown."
+  ],
+  "when_to_stop": [
+   "Amps off before you touch a speaker cable."
+  ],
+  "more_sources": [
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+   "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
+  ]
+ },
+ {
+  "id": "ms-nomids",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-nomids",
+  "symptom": "One speaker has highs and no body",
+  "likely_cause": "The woofer may be blown",
+  "first_try": "Compare it with the other side at a low level",
+  "next_try": "Swap the feeds. If it stays with the box, it needs service",
+  "sources": [
+   {
+    "title": "My New Microphone: Loudspeaker blow-out",
+    "url": "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In a box with several drivers, each one covers its own range. Lose one and that range goes. No highs means the tweeter, no middle means the woofer."
+  ],
+  "see_rows": [
+   "sw-no-highs"
+  ],
+  "when_to_stop": [
+   "On a system with separate amps for lows and highs, never plug the bass line into the amp that feeds the horns."
+  ],
+  "more_sources": [
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+   "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems"
+  ]
+ },
+ {
+  "id": "ms-thump",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-thump",
+  "symptom": "Bang in the speakers when something is switched on or off",
+  "likely_cause": "A mixer or processor thumps while the amps are on",
+  "first_try": "Amps and powered speakers on last, off first",
+  "next_try": "Wait a moment after the amps go off before the rest",
+  "sources": [
+   {
+    "title": "ProSoundWeb: proper PA power sequencing",
+    "url": "https://www.prosoundweb.com/tech-tip-of-the-day-proper-pa-power-sequencing/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many boxes send out a spike when they are switched. With the amps on, it goes straight to the speakers and can damage them."
+  ],
+  "other_causes": [
+   {
+    "cause": "It happens when someone knocks the mixer's power",
+    "how_to_tell": "The amps are still on",
+    "what_to_do": "Some people put the mixer and processors on a battery backup"
+   }
+  ],
+  "see_rows": [
+   "mi-phantom-pop",
+   "la-chbang"
+  ],
+  "more_to_try": [
+   "On: effects, mixer, processors, then amps or powered speakers. Off: the same list backward."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/tech-tip-of-the-day-proper-pa-power-sequencing/"
+  ]
+ },
+ {
+  "id": "ms-miclevel",
+  "url": "https://patch.cold.fyi/pa-and-amps/#ms-miclevel",
+  "symptom": "Mixer into a powered speaker distorts right away",
+  "likely_cause": "The speaker's input is set to mic",
+  "first_try": "Turn down, then set it to line",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: live sound troubleshooting tips, part 2",
+    "url": "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The mixer's own output is too hot",
+    "how_to_tell": "The mixer's meters are high as well",
+    "what_to_do": "Bring the channels down"
+   }
+  ],
+  "see_rows": [
+   "mi-line-speaker",
+   "sw-master-red"
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/tools-of-the-trade-live-sound-troubleshooting-tips-part-2/"
+  ]
+ }
+]

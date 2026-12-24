@@ -32,3 +32,14 @@ A flickering fault can land in that range by accident. If a light is flickering 
 If somebody says a light is making them feel ill, tell them to cover one eye with a palm and turn away.[^epi-act] The same page says not to close your eyes. Then stop the strobe. If somebody is having a seizure, get your first aider.
 
 Rules on strobes and warning signs differ by country and by license. Look at yours.
+
+## UV and blinders
+
+[[TABLE:ov-uvbl|UV lights and blinders]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| ov-ul-close | UV or black light is close to dancers or staff | Strong UV fixtures come with a distance to keep from eyes and skin | Find the distance in the manual and keep people past it | ADJ says 1 m (3.3 ft) for one and 3.3 m (11 ft) for another | ov-uv24 ov-uvcan |
+| ov-ul-glass | UV light has a cracked cover or a missing filter | That glass or filter takes out the harmful part | Turn it off. Do not use it | The wrong lamp is a danger too. Follow the maker on parts | ov-hseg ov-uvcan |
+| ov-bl-face | Blinders are pointed straight at faces | Makers say never look straight into them. They can set off a seizure | Tell the crew and the act not to look into them | Flashing them is strobing. British guidance says four flashes a second at most, and a warning at the door | ov-blind1 ov-blind3 ov-hseg |
+| ov-bl-hot | Halogen blinder was left on full | Some are built for short bursts | Take it down now | Prolight, for its DB1300: a minute on full, then three minutes off | ov-blind2 |

@@ -44,6 +44,33 @@ Two DJs, one mixer, music still playing. Two things to watch for. A cable gets p
 | su-mic | Mic | Off | ho-dco djma9-man |
 | su-master | Master | Leave it. It was fine a minute ago | yam-live1 |
 
+[[TABLE:pp-slot|Who plays when]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| pp-wontstop | The DJ before you will not stop | - | Tap them on the shoulder and point at your watch | Still going? Call the person who runs the night. Finish your own set on time anyway | pp-mm-shift pp-mm-booth pp-sonic |
+| pp-late | The next DJ is late, or still setting up | - | Play on. Be ready for that at every gig | Keep it easy to leave, and ask "two more, then you?" when they are set | ho-hh |
+| pp-twobooked | Two DJs were booked for the same slot | The bookings crossed | Call the person who runs the night and let them settle it | If you share it, split it in two halves or take turns. Agree who starts and who ends | pp-sonic pp-tf-b2b |
+| pp-loudset | The DJ keeps turning it up and it sounds harsh | The engineer often sets a limiter just over the agreed level. Past it, louder only distorts | Bring the mixer down until the harshness goes | Ask the engineer where the limit is | pp-psw-dj |
+| pp-warm | You are the warm-up DJ. How hard can you go? | - | Start quieter than the night will end. Leave the big tunes for later | Do not play the main act's own tracks unless they said yes | pp-ddt-warm ho-hh |
+| pp-b2b | First time playing back to back with someone | - | Agree four things. Who starts, who ends, how many tracks each, who has the mic | Keep a safe track loaded on a spare deck | pp-pdj-b2b pp-tf-b2b |
+| pp-b2bmix | Your B2B partner's mix is falling apart | You both reach for the same jog wheel and it gets worse | Hands off. Let them fix it | Agree a hand sign beforehand that means go to the safe track | pp-pdj-b2b pp-tf-b2b |
+| pp-b2bstick | Every USB stick looks the same and you need yours out | - | Look at the deck. USB means it plays its own stick. LINK means the music is on a stick in another deck | Playing, with the fader up? That stick stays in. Hang a tag on yours | pp-pdj-b2b |
+| pp-noeng | There is no sound engineer tonight | - | Before doors, play a track you know and walk the whole room | Walk it again once it is full. It will sound different | pp-psw-three pp-sg |
+| pp-lang | You and the sound tech do not share a language | - | Point at the thing, then point up or down | Finger up means more. A fist means stop. Hold up fingers for minutes | pp-sg pp-psw-fest pp-lost-tr |
+
+[[TABLE:pp-event|Bands, weddings and requests]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| pp-bandshare | DJ and band are on the same PA | One desk, one set of cables, two set-ups | Send the house engineer a list of what you plug in | Do not repatch or move anything without asking | pp-harman pp-sos-sc |
+| pp-changeover | The band changeover is taking forever | People stop on one small fault | Note the fault, move on, come back to it | Five to ten seconds per input is enough to know it works | pp-psw-three pp-harman |
+| pp-overrun | The wedding is running late and the band is not set up | Speeches ran over | Tell the couple or planner the band still needs its time. A UK agency says 60 to 90 minutes | Play background music while they set up | pp-alive |
+| pp-firstdance | Wrong version of the first dance, or the file will not play | Nobody checked the edit, the intro or the ending | Go to your backup choice | Next time, play each special song through beforehand and keep a copy on the machine | pp-vdj-wed |
+| pp-reqspam | The same person keeps asking for a song | - | Give them a pen and paper | Listen to requests, but you do not have to play them right away, or at all | pp-ddt-req pp-hh-req |
+| pp-reqboss | The couple or the client wants a song you think is wrong | It is their party | Say what worries you | They still want it? Play it | pp-djcity |
+| pp-reqban | A guest asks for a song the couple banned | Guests do not know the list | Say no politely | Get a must-play and a do-not-play list before every private party | pp-vdj-wed pp-hh-req |
+
 ### What to say to each other
 
 There is no rule everyone agrees on for how the change should sound. Some DJs want their last track to play out. Some are happy to be mixed.[^ho-hh] So ask, before the last ten minutes. Ask if they use the crossfader too.[^ho-hh]

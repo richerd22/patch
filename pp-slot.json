@@ -1,0 +1,359 @@
+[
+ {
+  "id": "pp-wontstop",
+  "url": "https://patch.cold.fyi/handover/#pp-wontstop",
+  "symptom": "The DJ before you will not stop",
+  "likely_cause": "-",
+  "first_try": "Tap them on the shoulder and point at your watch",
+  "next_try": "Still going? Call the person who runs the night. Finish your own set on time anyway",
+  "sources": [
+   {
+    "title": "Mixmag: the DJ shift change",
+    "url": "https://mixmag.net/feature/the-secret-dj-shift-change",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixmag: DJ booth etiquette",
+    "url": "https://mixmag.net/read/dj-booth-etiquette-the-dos-and-donts-",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sonicbids: how to advance a show",
+    "url": "https://blog.sonicbids.com/how-to-advance-a-show-like-a-pro",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A DJ who mixes in one more long track just before the hour takes it out of your set."
+  ],
+  "see_rows": [
+   "pp-late",
+   "ho-pulled"
+  ],
+  "more_to_try": [
+   "Agree the change before it is due. Ask if they want their last track to play out."
+  ],
+  "more_sources": [
+   "https://heavyhits.com/?p=21490"
+  ]
+ },
+ {
+  "id": "pp-late",
+  "url": "https://patch.cold.fyi/handover/#pp-late",
+  "symptom": "The next DJ is late, or still setting up",
+  "likely_cause": "-",
+  "first_try": "Play on. Be ready for that at every gig",
+  "next_try": "Keep it easy to leave, and ask \"two more, then you?\" when they are set",
+  "sources": [
+   {
+    "title": "Heavy Hits: The dos and don'ts of DJ changeovers",
+    "url": "https://heavyhits.com/?p=21490",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If their set-up takes longer than planned, somebody has to keep the music going. That is you."
+  ],
+  "see_rows": [
+   "on-noshow",
+   "ho-dvs"
+  ],
+  "more_sources": [
+   "https://heavyhits.com/?p=21490"
+  ]
+ },
+ {
+  "id": "pp-twobooked",
+  "url": "https://patch.cold.fyi/handover/#pp-twobooked",
+  "symptom": "Two DJs were booked for the same slot",
+  "likely_cause": "The bookings crossed",
+  "first_try": "Call the person who runs the night and let them settle it",
+  "next_try": "If you share it, split it in two halves or take turns. Agree who starts and who ends",
+  "sources": [
+   {
+    "title": "Sonicbids: how to advance a show",
+    "url": "https://blog.sonicbids.com/how-to-advance-a-show-like-a-pro",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ticket Fairy: back-to-back DJ agreements",
+    "url": "https://www.ticketfairy.com/blog/back-to-back-festival-dj-etiquette-agreements-that-save-the-set",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pp-ask-who",
+   "pp-b2b"
+  ],
+  "more_to_try": [
+   "Find out before the day who is in charge on the night, and get a phone number."
+  ],
+  "more_sources": [
+   "https://blog.sonicbids.com/how-to-advance-a-show-like-a-pro"
+  ]
+ },
+ {
+  "id": "pp-loudset",
+  "url": "https://patch.cold.fyi/handover/#pp-loudset",
+  "symptom": "The DJ keeps turning it up and it sounds harsh",
+  "likely_cause": "The engineer often sets a limiter just over the agreed level. Past it, louder only distorts",
+  "first_try": "Bring the mixer down until the harshness goes",
+  "next_try": "Ask the engineer where the limit is",
+  "sources": [
+   {
+    "title": "ProSoundWeb: advice for DJs from an engineer",
+    "url": "https://www.prosoundweb.com/advice-for-djs-some-obvious-not-so-obvious-things-that-make-a-big-difference/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The limiter cuts the loudest peaks. In dance music that is the kick drum, so that goes first."
+  ],
+  "other_causes": [
+   {
+    "cause": "You just took over and it is already too loud",
+    "how_to_tell": "The last DJ ended louder than they began",
+    "what_to_do": "Start low, the booth monitor too, and bring it up slowly"
+   }
+  ],
+  "see_rows": [
+   "sw-master-red",
+   "ho-booth",
+   "ho-gain"
+  ],
+  "more_to_try": [
+   "At sound check, set the mixer to the loudest you will go. Then come down, so there is room to build."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/advice-for-djs-some-obvious-not-so-obvious-things-that-make-a-big-difference/"
+  ]
+ },
+ {
+  "id": "pp-warm",
+  "url": "https://patch.cold.fyi/handover/#pp-warm",
+  "symptom": "You are the warm-up DJ. How hard can you go?",
+  "likely_cause": "-",
+  "first_try": "Start quieter than the night will end. Leave the big tunes for later",
+  "next_try": "Do not play the main act's own tracks unless they said yes",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: warm-up sets",
+    "url": "https://www.digitaldjtips.com/how-to-dj-warm-up-sets/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Heavy Hits: The dos and don'ts of DJ changeovers",
+    "url": "https://heavyhits.com/?p=21490",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Every DJ on the bill is a guest with an hour",
+    "how_to_tell": "A festival or a line-up of short slots",
+    "what_to_do": "Play your own set"
+   },
+   {
+    "cause": "You may repeat what the last DJ played",
+    "how_to_tell": "You were not there to hear it",
+    "what_to_do": "Ask to see their play history"
+   }
+  ],
+  "more_to_try": [
+   "Ask the next DJ if there is a tempo they want you to finish on."
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/how-to-dj-warm-up-sets/",
+   "https://heavyhits.com/?p=21490"
+  ]
+ },
+ {
+  "id": "pp-b2b",
+  "url": "https://patch.cold.fyi/handover/#pp-b2b",
+  "symptom": "First time playing back to back with someone",
+  "likely_cause": "-",
+  "first_try": "Agree four things. Who starts, who ends, how many tracks each, who has the mic",
+  "next_try": "Keep a safe track loaded on a spare deck",
+  "sources": [
+   {
+    "title": "Pioneer DJ: How to DJ back-to-back",
+    "url": "https://blog.pioneerdj.com/djtips/how-to-dj-back-to-back/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ticket Fairy: back-to-back DJ agreements",
+    "url": "https://www.ticketfairy.com/blog/back-to-back-festival-dj-etiquette-agreements-that-save-the-set",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Nerves on the night make it harder to agree on things. Do it before."
+  ],
+  "see_rows": [
+   "pp-b2bstick",
+   "pp-b2bmix",
+   "ho-eq"
+  ],
+  "more_to_try": [
+   "In a long set, start with longer turns and end one for one.",
+   "Your partner's track is playing: let it breathe before you mix out of it.",
+   "Before you hand over, filters and effects off, EQ at 12 o'clock, headphones not too loud."
+  ],
+  "more_sources": [
+   "https://blog.pioneerdj.com/djtips/how-to-dj-back-to-back/",
+   "https://www.ticketfairy.com/blog/back-to-back-festival-dj-etiquette-agreements-that-save-the-set"
+  ]
+ },
+ {
+  "id": "pp-b2bmix",
+  "url": "https://patch.cold.fyi/handover/#pp-b2bmix",
+  "symptom": "Your B2B partner's mix is falling apart",
+  "likely_cause": "You both reach for the same jog wheel and it gets worse",
+  "first_try": "Hands off. Let them fix it",
+  "next_try": "Agree a hand sign beforehand that means go to the safe track",
+  "sources": [
+   {
+    "title": "Pioneer DJ: How to DJ back-to-back",
+    "url": "https://blog.pioneerdj.com/djtips/how-to-dj-back-to-back/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ticket Fairy: back-to-back DJ agreements",
+    "url": "https://www.ticketfairy.com/blog/back-to-back-festival-dj-etiquette-agreements-that-save-the-set",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two people often correct the same thing at the same time."
+  ],
+  "other_causes": [
+   {
+    "cause": "They asked for help, or they are drunk",
+    "how_to_tell": "The two exceptions Pioneer DJ's guide allows",
+    "what_to_do": "Then step in"
+   }
+  ],
+  "more_to_try": [
+   "If gear fails, one of you fixes it and the other keeps the music going."
+  ],
+  "more_sources": [
+   "https://blog.pioneerdj.com/djtips/how-to-dj-back-to-back/",
+   "https://www.ticketfairy.com/blog/back-to-back-festival-dj-etiquette-agreements-that-save-the-set"
+  ]
+ },
+ {
+  "id": "pp-b2bstick",
+  "url": "https://patch.cold.fyi/handover/#pp-b2bstick",
+  "symptom": "Every USB stick looks the same and you need yours out",
+  "likely_cause": "-",
+  "first_try": "Look at the deck. USB means it plays its own stick. LINK means the music is on a stick in another deck",
+  "next_try": "Playing, with the fader up? That stick stays in. Hang a tag on yours",
+  "sources": [
+   {
+    "title": "Pioneer DJ: How to DJ back-to-back",
+    "url": "https://blog.pioneerdj.com/djtips/how-to-dj-back-to-back/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With LINK, a stick in one deck can be playing on another. Check the player number to find which."
+  ],
+  "see_rows": [
+   "ho-stick",
+   "ho-loop",
+   "on-left"
+  ],
+  "more_to_try": [
+   "One DJ puts a zip tie through the loop on his stick, so he knows it at a glance."
+  ],
+  "more_sources": [
+   "https://blog.pioneerdj.com/djtips/how-to-dj-back-to-back/"
+  ]
+ },
+ {
+  "id": "pp-noeng",
+  "url": "https://patch.cold.fyi/handover/#pp-noeng",
+  "symptom": "There is no sound engineer tonight",
+  "likely_cause": "-",
+  "first_try": "Before doors, play a track you know and walk the whole room",
+  "next_try": "Walk it again once it is full. It will sound different",
+  "sources": [
+   {
+    "title": "ProSoundWeb: sound check in three steps",
+    "url": "https://www.prosoundweb.com/backstage-class-gimme-three-steps/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "SoundGirls: small venue survival guide, part 2",
+    "url": "https://soundgirls.org/small-venue-survival-guide-part-2/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "bd-walk",
+   "bd-left"
+  ],
+  "more_to_try": [
+   "The back or the ends of the rows may be much quieter or duller than the booth. Know it, and mix for it."
+  ],
+  "when_to_stop": [
+   "Leave the venue's processor settings alone."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/backstage-class-gimme-three-steps/"
+  ]
+ },
+ {
+  "id": "pp-lang",
+  "url": "https://patch.cold.fyi/handover/#pp-lang",
+  "symptom": "You and the sound tech do not share a language",
+  "likely_cause": "-",
+  "first_try": "Point at the thing, then point up or down",
+  "next_try": "Finger up means more. A fist means stop. Hold up fingers for minutes",
+  "sources": [
+   {
+    "title": "SoundGirls: small venue survival guide, part 2",
+    "url": "https://soundgirls.org/small-venue-survival-guide-part-2/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ProSoundWeb: festival changeovers",
+    "url": "https://www.prosoundweb.com/max-efficiency-a-simple-straightforward-process-for-quick-effective-festival-changeovers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ProSoundWeb: working without a shared language",
+    "url": "https://www.prosoundweb.com/lost-in-translation/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One engineer ran a whole show this way with a visiting crew. They needed a translator once."
+  ],
+  "more_to_try": [
+   "To say two minutes, point at your watch and hold up two fingers."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/lost-in-translation/"
+  ]
+ }
+]

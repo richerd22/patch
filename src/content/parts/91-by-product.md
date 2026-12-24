@@ -2,7 +2,7 @@
 
 Find the name on the box. Each link goes to the row.
 
-[Ableton Live](#ableton-live) · [ADJ](#adj) · [Allen & Heath digital desks](#allen-amp-heath-digital-desks) · [Allen & Heath Xone:23](#allen-amp-heath-xone-23) · [Android phones](#android-phones) · [Avolites Titan](#avolites-titan) · [Behringer X32 and Midas M32](#behringer-x32-and-midas-m32) · [Blackmagic](#blackmagic) · [CDJ-2000 and CDJ-2000NXS2](#cdj-2000-and-cdj-2000nxs2) · [CDJ-3000](#cdj-3000) · [CDJ-3000X](#cdj-3000x) · [ChamSys MagicQ](#chamsys-magicq) · [Chauvet](#chauvet) · [Clay Paky](#clay-paky) · [CO2 effects](#co2-effects) · [Cold sparks](#cold-sparks) · [Colorlight and Linsn](#colorlight-and-linsn) · [Confetti](#confetti) · [Dante](#dante) · [Daslight](#daslight) · [DDJ controllers](#ddj-controllers) · [Denon DJ and Engine DJ](#denon-dj-and-engine-dj) · [djay](#djay) · [DJM-250MK2](#djm-250mk2) · [DJM-750MK2](#djm-750mk2) · [DJM-900NXS2](#djm-900nxs2) · [DJM-A9](#djm-a9) · [DJM-V5](#djm-v5) · [DJUCED and Hercules](#djuced-and-hercules) · [Elation](#elation) · [Electro-Voice](#electro-voice) · [ENTTEC nodes](#enttec-nodes) · [Epson projectors](#epson-projectors) · [ETC Eos and ColorSource](#etc-eos-and-colorsource) · [ETC Hog](#etc-hog) · [Generators and power stations](#generators-and-power-stations) · [grandMA3](#grandma3) · [iPhone](#iphone) · [JBL speakers](#jbl-speakers) · [Lasers, any make](#lasers-any-make) · [Lightkey](#lightkey) · [Mac](#mac) · [MadMapper](#madmapper) · [MADRIX](#madrix) · [MainStage](#mainstage) · [Martin and High End Systems haze](#martin-and-high-end-systems-haze) · [Martin moving lights](#martin-moving-lights) · [Millumin](#millumin) · [Mixing Station](#mixing-station) · [Mixxx](#mixxx) · [NDI](#ndi) · [Numark](#numark) · [OBS](#obs) · [Obsidian Onyx](#obsidian-onyx) · [OMNIS-DUO](#omnis-duo) · [OPUS-QUAD](#opus-quad) · [PowerPoint and Keynote](#powerpoint-and-keynote) · [PreSonus](#presonus) · [ProPresenter](#propresenter) · [QLab](#qlab) · [QLC+](#qlc) · [QSC speakers and amps](#qsc-speakers-and-amps) · [Rane](#rane) · [RCF](#rcf) · [rekordbox](#rekordbox) · [Reloop](#reloop) · [Resolume](#resolume) · [RMX-1000 and RMX-IGNITE](#rmx-1000-and-rmx-ignite) · [Robe](#robe) · [Safety Curtain](#safety-curtain) · [Sennheiser](#sennheiser) · [Serato](#serato) · [Shure wireless](#shure-wireless) · [Soundcraft](#soundcraft) · [SoundSwitch](#soundswitch) · [Technics and other turntables](#technics-and-other-turntables) · [TouchDesigner](#touchdesigner) · [Traktor](#traktor) · [UPS, any make](#ups-any-make) · [VDMX](#vdmx) · [VirtualDJ](#virtualdj) · [vMix](#vmix) · [Windows laptops](#windows-laptops) · [Wireless DMX](#wireless-dmx) · [XDJ-1000MK2](#xdj-1000mk2) · [XDJ-AN](#xdj-an) · [XDJ-AZ](#xdj-az) · [XDJ-RX3 and XDJ-RX](#xdj-rx3-and-xdj-rx) · [Yamaha digital desks](#yamaha-digital-desks)
+[Ableton Live](#ableton-live) · [ADJ](#adj) · [Allen & Heath digital desks](#allen-amp-heath-digital-desks) · [Allen & Heath Xone:23](#allen-amp-heath-xone-23) · [Android phones](#android-phones) · [Avolites Titan](#avolites-titan) · [Behringer X32 and Midas M32](#behringer-x32-and-midas-m32) · [Blackmagic](#blackmagic) · [CDJ-2000 and CDJ-2000NXS2](#cdj-2000-and-cdj-2000nxs2) · [CDJ-3000](#cdj-3000) · [CDJ-3000X](#cdj-3000x) · [ChamSys MagicQ](#chamsys-magicq) · [Chauvet](#chauvet) · [Clay Paky](#clay-paky) · [CO2 effects](#co2-effects) · [Cold sparks](#cold-sparks) · [Colorlight and Linsn](#colorlight-and-linsn) · [Confetti](#confetti) · [Dante](#dante) · [Daslight](#daslight) · [DDJ controllers](#ddj-controllers) · [Denon DJ and Engine DJ](#denon-dj-and-engine-dj) · [djay](#djay) · [DJM-250MK2](#djm-250mk2) · [DJM-750MK2](#djm-750mk2) · [DJM-900NXS2](#djm-900nxs2) · [DJM-A9](#djm-a9) · [DJM-V5](#djm-v5) · [DJUCED and Hercules](#djuced-and-hercules) · [Elation](#elation) · [Electro-Voice](#electro-voice) · [ENTTEC nodes](#enttec-nodes) · [Epson projectors](#epson-projectors) · [ETC Eos and ColorSource](#etc-eos-and-colorsource) · [ETC Hog](#etc-hog) · [Generators and power stations](#generators-and-power-stations) · [grandMA3](#grandma3) · [iPhone](#iphone) · [JBL speakers](#jbl-speakers) · [Lasers, any make](#lasers-any-make) · [Lightkey](#lightkey) · [Mac](#mac) · [MadMapper](#madmapper) · [MADRIX](#madrix) · [MainStage](#mainstage) · [Martin and High End Systems haze](#martin-and-high-end-systems-haze) · [Martin moving lights](#martin-moving-lights) · [Millumin](#millumin) · [Mixing Station](#mixing-station) · [Mixxx](#mixxx) · [NDI](#ndi) · [Numark](#numark) · [OBS](#obs) · [Obsidian Onyx](#obsidian-onyx) · [OMNIS-DUO](#omnis-duo) · [OPUS-QUAD](#opus-quad) · [PowerPoint and Keynote](#powerpoint-and-keynote) · [PreSonus](#presonus) · [ProPresenter](#propresenter) · [QLab](#qlab) · [QLC+](#qlc) · [QSC speakers and amps](#qsc-speakers-and-amps) · [Rane](#rane) · [RCF](#rcf) · [rekordbox](#rekordbox) · [Reloop](#reloop) · [Resolume](#resolume) · [RMX-1000 and RMX-IGNITE](#rmx-1000-and-rmx-ignite) · [Robe](#robe) · [Safety Curtain](#safety-curtain) · [Sennheiser](#sennheiser) · [Serato](#serato) · [Shure wireless](#shure-wireless) · [Soundcraft](#soundcraft) · [SoundSwitch](#soundswitch) · [Technics and other turntables](#technics-and-other-turntables) · [TouchDesigner](#touchdesigner) · [Traktor](#traktor) · [UPS, any make](#ups-any-make) · [VDMX](#vdmx) · [VirtualDJ](#virtualdj) · [vMix](#vmix) · [Windows laptops](#windows-laptops) · [Wireless DMX](#wireless-dmx) · [XDJ-1000MK2](#xdj-1000mk2) · [XDJ-AN](#xdj-an) · [XDJ-AZ](#xdj-az) · [XDJ-RX3 and XDJ-RX](#xdj-rx3-and-xdj-rx) · [Yamaha digital desks](#yamaha-digital-desks) · [Yamaha speakers](#yamaha-speakers)
 
 ### Ableton Live
 
@@ -14,6 +14,8 @@ Find the name on the box. Each link goes to the row.
 ### ADJ
 
 - [Track winds down slowly after pause](/deck-acting-up/#dk-brake)
+- [UV or black light is close to dancers or staff](/lights-flickering/#ov-ul-close)
+- [UV light has a cracked cover or a missing filter](/lights-flickering/#ov-ul-glass)
 - [Elation Proteus Hybrid or ADJ Vizi Beam Hybrid 2R keeps trying to reset](/moving-lights/#mv-resets)
 - [ADJ Pocket Pro points at the wrong place after a knock](/moving-lights/#mv-lost)
 - [ADJ Vizi Beam Hybrid 2R cooled down and the lamp stayed off](/moving-lights/#mv-manual)
@@ -32,6 +34,7 @@ Find the name on the box. Each link goes to the row.
 
 ### Allen & Heath digital desks
 
+- [Speech is swimming in reverb](/mics/#ms-sp-reverb)
 - [Faders jumped, and moving them does not change the room](/mixing-desks/#md-sof)
 - [Pulling the DCA down does not quiet the monitors](/mixing-desks/#md-dcamon)
 - [Stage box is not found](/mixing-desks/#md-sbox)
@@ -91,6 +94,10 @@ Find the name on the box. Each link goes to the row.
 - [Avolites Titan on a PC stays on the pulsing gray screen](/lights-not-responding/#ds-avo-grey)
 - [Avolites touch screen jumps about](/lights-not-responding/#ds-avo-touch)
 - [Titan One or Mobile cannot find its dongle after an update](/lights-not-responding/#ds-avo-dongle)
+- [Avolites Titan crashed and the show will not come back](/lights-not-responding/#ov-avo-crash)
+- [Titan: somebody saved over the show](/lights-not-responding/#ov-avo-old)
+- [Titan starts with the wrong show, and today's work is gone](/lights-not-responding/#ov-avo-start)
+- [Titan desk will not boot at all](/lights-not-responding/#ov-avo-dead)
 
 ### Behringer X32 and Midas M32
 
@@ -116,6 +123,8 @@ Find the name on the box. Each link goes to the row.
 - [Blackmagic card ignores a laptop or camera](/video-in/#vi-format)
 - [Blackmagic box does input or output, no input](/video-in/#vi-dir)
 - [Blackmagic card is black from a disc player or cable box](/video-in/#vi-hdcp)
+- [SDI to HDMI converter shows nothing](/video-in/#ov-lg-sdi)
+- [SDI works on one box and is black on another](/video-in/#ov-lg-level)
 - [Blackmagic output missing on a Mac after an update](/video-software/#vs-pro-card)
 
 ### CDJ-2000 and CDJ-2000NXS2
@@ -138,6 +147,10 @@ Find the name on the box. Each link goes to the row.
 - [Cues will not save to the card](/usb-not-reading/#us-readonly)
 - [Cues saved last night are gone](/usb-not-reading/#us-cuegone)
 - [Track names are garbage characters](/usb-not-reading/#us-names)
+- [Stick will not eject, or its light keeps blinking](/usb-not-reading/#nd-st-stop)
+- [Hot cues are missing on the deck. They are in rekordbox](/usb-not-reading/#nd-st-nohot)
+- [HISTORY is missing on the deck](/usb-not-reading/#nd-st-hist)
+- [CDJ-3000 shows no playlists or tracks from a good stick](/usb-not-reading/#nd-st-fw330)
 - [One deck cannot see the others](/decks-not-linked/#ln-cable)
 - [No deck can see any other](/decks-not-linked/#ln-hub-off)
 - [Two decks show the same player number](/decks-not-linked/#ln-number)
@@ -170,11 +183,20 @@ Find the name on the box. Each link goes to the row.
 - [Noise or distortion from one deck](/deck-acting-up/#dk-noise)
 - [No waveform scale on a very long track](/deck-acting-up/#dk-wave)
 - [Search takes for ever to reach the next track](/deck-acting-up/#dk-sizemode)
+- [Deck menus are in the wrong language](/deck-acting-up/#nd-dk-lang)
+- [Deck screen is too dark or too bright](/deck-acting-up/#nd-dk-dim)
+- [One deck is quieter than the others](/deck-acting-up/#nd-dk-att)
+- [The next track loads by itself when one ends](/deck-acting-up/#nd-dk-cont)
+- [You want the CDJ-3000 set your way at the changeover](/deck-acting-up/#nd-dk-mine)
+- [One CDJ is right and the rest are not](/deck-acting-up/#nd-dk-dup)
+- [CDJ-3000 is stuck controlling a laptop](/deck-acting-up/#nd-dk-control)
+- [CDJ-3000 does not see the update file on the stick](/deck-acting-up/#nd-fr-cdjfw)
 - [CDJ-3000 stopped loading some tracks after a firmware update](/new-or-updated-laptop/#nu-cdj364)
 - [CDJ-3000 drifts out of sync in Traktor when the bass is heavy](/turntables-dvs/#dv-rumble)
 - [A deck repeats a few beats after someone reached behind it](/handover/#ho-loop)
 - [The last DJ's track stopped when you pulled a stick](/handover/#ho-stick)
 - [The deck behaves differently from yours](/handover/#ho-settings)
+- [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 - [Deck screen cannot be read in the sun](/odd-nights/#on-sun-screen)
 - [Deck screen is dark for a while in a cold room](/odd-nights/#on-cold-dark)
 - [The DJ's stick has nothing that plays](/odd-nights/#on-nostick)
@@ -189,10 +211,19 @@ Find the name on the box. Each link goes to the row.
 - [CloudDirectPlay shows no tracks](/usb-not-reading/#us-cloud)
 - [CloudDirectPlay says there is not enough space](/usb-not-reading/#us-cloud-space)
 - [Beatport or TIDAL shows nothing](/usb-not-reading/#us-stream)
+- [Stick was pulled out while its track was playing. CDJ-3000X or XDJ-AZ](/usb-not-reading/#nd-st-yank)
+- [Stick is loose or keeps cutting out](/usb-not-reading/#nd-st-loose)
+- [Hot cues are missing on the deck. They are in rekordbox](/usb-not-reading/#nd-st-nohot)
 - [CDJ-3000X cannot see an old stick in another deck](/decks-not-linked/#ln-mixeds)
 - [Cannot load a track onto a playing deck](/deck-acting-up/#dk-noload)
 - [CDJ-3000X will not let go of a track](/deck-acting-up/#dk-noeject)
 - [Deck is stuck or doing something odd](/deck-acting-up/#dk-weird)
+- [CDJ-3000X looks dead and only QUANTIZE is lit](/deck-acting-up/#nd-dk-off20)
+- [Every button on a CDJ-3000X is lit](/deck-acting-up/#nd-dk-demo)
+- [One deck is quieter than the others](/deck-acting-up/#nd-dk-att)
+- [One CDJ is right and the rest are not](/deck-acting-up/#nd-dk-dup)
+- [Beatport has no offline option](/dj-software/#nd-sm-bplock)
+- [CDJ-3000X has no Beatport or TIDAL to log in to](/dj-software/#nd-sm-3000x)
 - [The DJ's stick has nothing that plays](/odd-nights/#on-nostick)
 
 ### ChamSys MagicQ
@@ -204,6 +235,9 @@ Find the name on the box. Each link goes to the row.
 - [MagicQ is slow](/lights-not-responding/#ds-cs-slow)
 - [MagicQ screen is blank](/lights-not-responding/#ds-cs-blank)
 - [MagicQ: all ten S buttons flash blue](/lights-not-responding/#ds-cs-blue)
+- [MagicQ: show is gone, or someone recorded over it](/lights-not-responding/#ov-mq-back)
+- [MagicQ desk takes very long to start](/lights-not-responding/#ov-mq-boot)
+- [MagicQ: screen is locked](/lights-not-responding/#ov-mq-lock)
 - [Lights twitch or lag on sACN with a ChamSys desk on a managed network](/lights-flickering/#fl-twitch-cs)
 
 ### Chauvet
@@ -234,6 +268,9 @@ Find the name on the box. Each link goes to the row.
 - [Putting battery lights away for weeks](/moving-lights/#mv-bstore)
 - [One channel of a dimmer pack is dead](/moving-lights/#mv-d1ch)
 - [LED or moving light flickers or acts odd on a dimmer pack](/moving-lights/#mv-dled)
+- [Uplighter changes with the music and nobody asked it to](/moving-lights/#ov-up-music)
+- [Wireless uplighter starts a color show when the desk is off](/moving-lights/#ov-up-lost)
+- [Uplighter ignores its little remote](/moving-lights/#ov-up-remote)
 - [USB light on the XPRESS box is not flashing](/lighting-software/#lw2-sled)
 - [Art-Net node gets nothing from ShowXpress](/lighting-software/#lw2-sart)
 - [Second universe is missing](/lighting-software/#lw2-suni)
@@ -279,6 +316,8 @@ Find the name on the box. Each link goes to the row.
 
 ### Dante
 
+- [Dante audio clicks and pops](/cutting-out/#ms-co-dclick)
+- [Dante devices show up and then vanish, and the sound goes with them](/cutting-out/#ms-co-dgone)
 - [Dante audio cracks or drops now and then](/network-and-wifi/#nw-crack)
 - [A Dante device mutes itself](/network-and-wifi/#nw-mute)
 - [Dante Controller shows orange icons](/network-and-wifi/#nw-orange)
@@ -337,6 +376,17 @@ Find the name on the box. Each link goes to the row.
 - [Touching the top of the wheel does not stop the track](/deck-acting-up/#dk-touch)
 - [Track winds down slowly after pause](/deck-acting-up/#dk-brake)
 - [SC6000M platter does not turn](/deck-acting-up/#dk-motor)
+- [SC6000 Layer button does nothing](/deck-acting-up/#nd-dn-layer)
+- [SC6000 layers come up on the wrong mixer channels](/deck-acting-up/#nd-dn-swap)
+- [Pitch fader on an SC6000 or SC5000 does nothing](/deck-acting-up/#nd-dn-pitch)
+- [SC6000 track plays in the wrong key](/deck-acting-up/#nd-dn-key)
+- [Denon DJ player hides the track title](/deck-acting-up/#nd-dn-title)
+- [SC6000 screen layout looks wrong](/deck-acting-up/#nd-dn-view)
+- [SC6000, SC6000M or SC5000 is frozen](/deck-acting-up/#nd-fr-sc6)
+- [SC6000 lost power and dropped its drives](/deck-acting-up/#nd-fr-sclost)
+- [Power lead will not come out of an SC6000](/deck-acting-up/#nd-fr-lead)
+- [Denon DJ player sits on "Updating..."](/deck-acting-up/#nd-fr-upwait)
+- [SC6000 or SC5000 player numbers went wrong after an update](/deck-acting-up/#nd-fr-x18)
 - [Denon DJ LC6000 plugged into a Mac, other controllers stop](/laptop-wont-connect/#lc-lc6000)
 - [Engine Lighting does nothing](/lights-not-responding/#ds-ss-engine)
 - [Mic is not in the headphones. Denon DJ](/controllers/#ct2-micphones)
@@ -360,6 +410,7 @@ Find the name on the box. Each link goes to the row.
 - [Downloaded TIDAL tracks are gray on an Engine DJ player](/dj-software/#sw2-tidal-gray)
 - [Streaming waveform does not match the sound. Engine DJ player](/dj-software/#sw2-streamwave)
 - [Stems do nothing on an Engine DJ player](/dj-software/#sw2-enstems)
+- [Apple Music is not in the Source menu of an Engine OS player](/dj-software/#nd-sm-amengine)
 - [Your DMX box is not offered](/lighting-software/#lw2-sslist)
 
 ### djay
@@ -380,12 +431,16 @@ Find the name on the box. Each link goes to the row.
 - [djay "Error reading djay Media Library database" or "Version mismatch"](/dj-software/#sw2-dj-db)
 - [TIDAL does not work in djay or DJUCED](/dj-software/#sw2-tidal-plan)
 - [Record is gray or refused. djay, rekordbox or DJUCED](/dj-software/#sw2-norec)
+- [You downloaded songs in Spotify, TIDAL or Apple Music and djay will not play them offline](/dj-software/#nd-sm-offapp)
+- [Stems do nothing on a streaming track](/dj-software/#nd-sm-stems)
 - [Traktor or djay will not run scripted tracks](/lighting-software/#lw2-ssapps)
 
 ### DJM-250MK2
 
 - [One channel dead, the rest fine](/master-knob/#channel-input)
 - [Turntable is distorted and the trim does nothing](/sounds-wrong/#sw-phono-line)
+- [DJM-750MK2 or DJM-250MK2 is on standby](/mixer-button/#nd-mx-off10)
+- [DJM-250MK2 has a blinking MASTER meter after a stopped update](/mixer-button/#nd-mx-250fw)
 
 ### DJM-750MK2
 
@@ -397,6 +452,7 @@ Find the name on the box. Each link goes to the row.
 - [Color FX does nothing](/mixer-button/#mx-colorfx)
 - [Buttons do nothing in the software](/mixer-button/#mx-midi)
 - [No sound or low sound from one socket](/mixer-button/#mx-dirty)
+- [DJM-750MK2 or DJM-250MK2 is on standby](/mixer-button/#nd-mx-off10)
 - [Laptop plays, meters on the app move, nothing on the mixer channel](/laptop-wont-connect/#lc-djm-input)
 
 ### DJM-900NXS2
@@ -423,6 +479,8 @@ Find the name on the box. Each link goes to the row.
 - [Cue in one ear, the room in the other](/headphones/#hp-split)
 - [Cue is lit but very faint](/headphones/#hp-trim)
 - [Two tracks in the headphones at once](/headphones/#hp-both-cues)
+- [Two DJs, one mixer, and only one can hear](/headphones/#nd-hp-share)
+- [No adapter for the big headphone socket](/headphones/#nd-hp-size)
 - [One channel distorted, others clean](/sounds-wrong/#sw-channel-red)
 - [Meters look fine, still distorted](/sounds-wrong/#sw-green-dirty)
 - [Turntable is distorted and the trim does nothing](/sounds-wrong/#sw-phono-line)
@@ -430,6 +488,7 @@ Find the name on the box. Each link goes to the row.
 - [You push the level and it stops getting louder](/sounds-wrong/#sw-crush)
 - [Stereo effects do nothing, everything is in the middle](/sounds-wrong/#sw-mono)
 - [The effects unit is distorted, the dry sound is clean](/sounds-wrong/#sw-fx-return)
+- [The MC is missing from the recording](/sounds-wrong/#ms-rec-nomic)
 - [Bluetooth audio into the mixer cuts out](/cutting-out/#co-bluetooth)
 - [Mic is plugged into the DJ mixer and nothing comes out](/mics/#mi-mic-button)
 - [Condenser mic is silent, ordinary mic works on the same lead](/mics/#mi-phantom-needed)
@@ -437,6 +496,7 @@ Find the name on the box. Each link goes to the row.
 - [Music drops every time the mic picks something up](/mics/#mi-duck)
 - [Booth monitor goes quiet when the mic is on](/mics/#mi-booth-gone)
 - [Voice sounds like a robot or a megaphone](/mics/#mi-fx)
+- [Speech is swimming in reverb](/mics/#ms-sp-reverb)
 - [Room is fine, booth monitor is silent](/pa-and-amps/#pa-booth-only)
 - [The RMX or other effects unit is on and does nothing](/mixer-button/#mx-rmx)
 - [Effects unit works on one channel only](/mixer-button/#mx-sendch)
@@ -457,6 +517,12 @@ Find the name on the box. Each link goes to the row.
 - [Whole mixer is quieter than it should be](/mixer-button/#mx-quiet)
 - [No sound or low sound from one socket](/mixer-button/#mx-dirty)
 - [Digital output gives nothing](/mixer-button/#mx-digital)
+- [Mixer will not turn on](/mixer-button/#nd-mx-dead)
+- [Mixer went dead during a quiet spell. DJM-A9, DJM-V10 or DJM-V5](/mixer-button/#nd-mx-off20)
+- [Mixer settings will not change. DJM-A9 or DJM-V10](/mixer-button/#nd-mx-lock)
+- [Mixer settings go back when it is turned off and on. DJM-A9, V10 or V5](/mixer-button/#nd-mx-owner)
+- [Headphones turned to split cue after somebody loaded a stick's settings. DJM-A9](/mixer-button/#nd-mx-split)
+- [Mic is missing from the recording. DJM-A9 or DJM-V5](/mixer-button/#nd-mx-recmic)
 - [DJM-A9 USB light blinks slowly](/laptop-wont-connect/#lc-djm-usb)
 - [DJM-A9 will not work through a hub](/laptop-wont-connect/#lc-djm-hub)
 - [Laptop plays, meters on the app move, nothing on the mixer channel](/laptop-wont-connect/#lc-djm-input)
@@ -480,6 +546,10 @@ Find the name on the box. Each link goes to the row.
 - [Effects unit is in, INSERT is on, still nothing](/mixer-button/#mx-source)
 - [DJM-V5 send effect is not heard](/mixer-button/#mx-v5send)
 - [Effects app on the phone does nothing](/mixer-button/#mx-phone)
+- [Mixer went dead during a quiet spell. DJM-A9, DJM-V10 or DJM-V5](/mixer-button/#nd-mx-off20)
+- [Mic is in the room and not in the booth. XDJ-RX3 or DJM-V5](/mixer-button/#nd-mx-booth)
+- [Mic is missing from the recording. DJM-A9 or DJM-V5](/mixer-button/#nd-mx-recmic)
+- [DJM-V5 screen went dim](/mixer-button/#nd-mx-dim)
 
 ### DJUCED and Hercules
 
@@ -541,9 +611,16 @@ Find the name on the box. Each link goes to the row.
 ### Epson projectors
 
 - [An old picture is still faintly there](/picture-wrong/#pj-ghost)
+- [Projector picture is upside down or backwards](/picture-wrong/#ov-pj-flip)
+- [Projector turns itself off between acts](/picture-wrong/#ov-pj-off)
+- [Projector picture is not centered on the screen](/picture-wrong/#ov-pj-center)
 
 ### ETC Eos and ColorSource
 
+- [Eos crashes as soon as it starts](/lights-not-responding/#ov-eos-crash)
+- [Eos says "unable to save to persistent storage"](/lights-not-responding/#ov-eos-save)
+- [Eos: someone recorded over a cue](/lights-not-responding/#ov-eos-undo)
+- [ETC ColorSource: someone recorded over a playback](/lights-not-responding/#ov-cso-undo)
 - [ETC ColorSource flashes white or a color for an instant](/moving-lights/#mv-csflash)
 - [Nomad is in Primary with the dongle, no light](/lighting-software/#lw2-egate)
 - [Eos console does not output](/lighting-software/#lw2-emode)
@@ -572,13 +649,21 @@ Find the name on the box. Each link goes to the row.
 - [grandMA3: Art-Net or sACN is set up, nothing arrives](/lights-not-responding/#ds-ma3-enable)
 - [grandMA3 on its own, not in a session, no Art-Net](/lights-not-responding/#ds-ma3-idle)
 - [grandMA3: a DMX socket does nothing](/lights-not-responding/#ds-ma3-port)
+- [grandMA3: show file lost, or it will not open](/lights-not-responding/#ov-ma3-back)
+- [grandMA3: show will not load on an older desk](/lights-not-responding/#ov-ma3-newer)
+- [grandMA3: warning that the show was not saved, or only partly saved](/lights-not-responding/#ov-ma3-full)
+- [grandMA3: someone recorded over a look](/lights-not-responding/#ov-ma3-oops)
 - [grandMA3 does not get timecode](/sync-and-timecode/#tc-ma-slot)
 - [grandMA3 keeps running after timecode stops](/sync-and-timecode/#tc-ma-run)
 - [grandMA3: timecode stopped being received after a change](/sync-and-timecode/#tc-ma-bits)
 
 ### iPhone
 
+- [Recording the mixer on an iPhone or iPad](/sounds-wrong/#ms-rec-phone)
 - [djay on an iPhone or iPad glitches](/cutting-out/#co-phone)
+- [Joined the venue or hotel Wi-Fi and the login page never shows](/network-and-wifi/#pp-captive)
+- [iPhone hotspot does not show up on the laptop](/network-and-wifi/#pp-hotspot)
+- [No phone signal in the basement and you need to call](/network-and-wifi/#pp-nocall)
 - [iPhone says liquid was detected and will not charge or play out](/odd-nights/#on-iphone-liquid)
 - [iPhone or iPad shows a temperature warning](/odd-nights/#on-phone-hot)
 - [iPhone dies in the cold with charge left](/odd-nights/#on-cold-phone)
@@ -624,8 +709,12 @@ Find the name on the box. Each link goes to the row.
 
 - [Music comes out of the laptop, not the PA](/no-sound/#ns-laptop-itself)
 - [Audio on a Mac turned thin and quiet over Bluetooth](/sounds-wrong/#sw-bt-phone)
+- [Mac records a flat line from the mixer](/sounds-wrong/#ms-rec-mac)
 - [Drops when the laptop is busy](/cutting-out/#co-background)
 - [Denon DJ player will not read a Mac stick](/usb-not-reading/#us-denon-fs)
+- [Mac will not eject the stick](/usb-not-reading/#nd-st-macej)
+- [Stick looks corrupted. Files on it are damaged](/usb-not-reading/#nd-st-repair)
+- [Stick has the wrong format and you must wipe it](/usb-not-reading/#nd-st-format)
 - [Mac laptop charges the thing, or it lights up, but nothing connects](/laptop-wont-connect/#lc-allow)
 - [A controller that always worked does not connect to a Mac laptop](/laptop-wont-connect/#lc-locked3)
 - [Nothing connects with the Mac's lid shut](/laptop-wont-connect/#lc-lid)
@@ -655,6 +744,20 @@ Find the name on the box. Each link goes to the row.
 - [Whole Mac is frozen](/crashed/#cr-mac-dead)
 - [Traktor 3.9 on an Apple silicon Mac crashes when you load a new track](/crashed/#cr-tr-load)
 - [Everything on a Mac is slow](/crashed/#cr-slow)
+- [Mac laptop screen went black and will not wake](/crashed/#nd-lt-macblack)
+- [Mac will not turn on](/crashed/#nd-lt-macoff)
+- [Mac starts to a blank screen and stays there](/crashed/#nd-lt-macstuck)
+- [Mac says the password is wrong](/crashed/#nd-lt-pw)
+- [Mac is updating at showtime](/crashed/#nd-lt-upmac)
+- [Mac alert sounds come out of the PA](/crashed/#nd-lt-beepmac)
+- [Mac disk is full](/crashed/#nd-lt-fullmac)
+- [External drive does not show up on the Mac](/crashed/#nd-lt-drvgone)
+- [Mac reads the external drive and cannot save to it](/crashed/#nd-lt-drvro)
+- [Mac cannot put music on a drive it backs up to](/crashed/#nd-lt-drvtm)
+- [Battery goes down with the charger in. Mac](/crashed/#nd-lt-drain)
+- [Mac says "Slow Charger"](/crashed/#nd-lt-slowmac)
+- [Laptop charges only when you wiggle the cable. Mac](/crashed/#nd-lt-wiggle)
+- [Mac says "Charging On Hold"](/crashed/#nd-lt-hold)
 - [OBS on a Mac: screen capture is black](/stream/#st-macblack)
 - [Windows laptop does not see the desk as a sound card](/mixing-desks/#md-driver)
 - [A cue that worked elsewhere is broken here with License required](/live-acts/#la-qlic)
@@ -684,6 +787,8 @@ Find the name on the box. Each link goes to the row.
 - [Screen saver starts in the middle of the show on a Mac](/video-software/#vs-saver)
 - [The Mac wants a password after the screen saver](/video-software/#vs-lock)
 - [Messages and pop-ups on the output](/video-software/#vs-pop)
+- [Mouse pointer shows on top of a PowerPoint](/video-software/#ov-sh-mouse)
+- [Video plays on the wall but there is no sound from the laptop](/video-software/#ov-sh-sound)
 - [MadMapper cannot reach the server to authorise](/video-software/#vs-lic-madauth)
 - [Files will not load in VDMX or cannot be relinked](/video-software/#vs-mac-perm)
 - [Several outputs piled on one screen on a Mac](/video-software/#vs-res-pile)
@@ -815,6 +920,10 @@ Find the name on the box. Each link goes to the row.
 - [OBS window capture went blank](/stream/#st-window)
 - [SRT link breaks up](/stream/#st-srt)
 - [You cannot fix the network tonight](/stream/#st-dynamic)
+- [Twitch stream has to be wide and upright at once](/stream/#ov-ph-both)
+- [Viewers hear only the left side](/stream/#ov-li-left)
+- [Stream sound is too low or distorts](/stream/#ov-li-loud)
+- [Sound comes before the picture on the stream](/stream/#ov-li-sync)
 - [MadMapper crashes on opening, on Windows with OBS installed](/video-software/#vs-mad-obs)
 
 ### Obsidian Onyx
@@ -828,13 +937,21 @@ Find the name on the box. Each link goes to the row.
 ### OMNIS-DUO
 
 - ["rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN](/usb-not-reading/#us-onelib)
+- [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 
 ### OPUS-QUAD
 
+- [Headphones got quieter when a second pair went in. XDJ-RX3, XDJ-AZ or OPUS-QUAD](/headphones/#nd-hp-both)
+- [No adapter for the big headphone socket](/headphones/#nd-hp-size)
 - ["rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN](/usb-not-reading/#us-onelib)
+- [No button to eject a stick from an OPUS-QUAD](/usb-not-reading/#nd-st-opus)
+- [XDJ-RX3, XDJ-AZ or OPUS-QUAD is frozen](/deck-acting-up/#nd-fr-aio)
+- [All-in-one went dark while nobody used it](/deck-acting-up/#nd-fr-off)
+- [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 
 ### PowerPoint and Keynote
 
+- [Mouse pointer shows on top of a PowerPoint](/video-software/#ov-sh-mouse)
 - [Video will not play in PowerPoint](/video-software/#vs-qt)
 - [vMix will not add a PowerPoint](/video-software/#vs-vm-slides)
 - [The audience can see the speaker's notes, PowerPoint on Windows](/video-software/#vs-pp-swap)
@@ -853,6 +970,7 @@ Find the name on the box. Each link goes to the row.
 
 ### ProPresenter
 
+- [ProPresenter countdown runs but the crowd cannot see it](/video-software/#ov-sh-pro)
 - [You have lost access to ProPresenter](/video-software/#vs-lic-pro)
 - [Media imports do nothing in ProPresenter, or give a blank slide](/video-software/#vs-avg)
 - [Words show on one ProPresenter screen and not the other](/video-software/#vs-pro-layer)
@@ -898,6 +1016,9 @@ Find the name on the box. Each link goes to the row.
 
 - [Mic straight into a powered speaker is very faint](/mics/#mi-line-speaker)
 - [Limit light is on with the gain at zero](/pa-and-amps/#pa-limit-idle)
+- [Sub and tops do not blend](/pa-and-amps/#ms-xover)
+- [QSC KS118 menu says locked](/pa-and-amps/#ms-cardlock)
+- [How much delay for the rear speakers](/pa-and-amps/#ms-dl-sum)
 
 ### Rane
 
@@ -936,10 +1057,18 @@ Find the name on the box. Each link goes to the row.
 ### rekordbox
 
 - [rekordbox plays, no sound](/no-sound/#ns-rekordbox)
+- [rekordbox recorded the set and the file is silent](/sounds-wrong/#ms-rec-rbsil)
+- [rekordbox stopped recording in the middle of the set](/sounds-wrong/#ms-rec-rbstop)
+- [rekordbox cut the recording into many files, or never split it](/sounds-wrong/#ms-rec-rbsplit)
 - ["rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN](/usb-not-reading/#us-onelib)
 - [Folders and file names, no playlists](/usb-not-reading/#us-noplaylist)
 - [New OneLibrary stick shows no playlists on an older deck](/usb-not-reading/#us-old-nolib)
 - [Playlists vanished from the stick after moving to rekordbox 6](/usb-not-reading/#us-wholelib)
+- [Hot cues are missing on the deck. They are in rekordbox](/usb-not-reading/#nd-st-nohot)
+- [Playlists on the stick are old](/usb-not-reading/#nd-st-oldlist)
+- [Cues you set on the club deck are not in rekordbox at home](/usb-not-reading/#nd-st-cuesback)
+- [HISTORY is missing on the deck](/usb-not-reading/#nd-st-hist)
+- [Tracks exported with rekordbox 7.2.12 will not load](/usb-not-reading/#nd-st-7212)
 - [rekordbox shows no LINK button](/decks-not-linked/#ln-laptop)
 - [rekordbox is in EXPORT mode and still does not link](/decks-not-linked/#ln-firewall)
 - [rekordbox shows a "Non-secure connection" screen](/decks-not-linked/#ln-nonsecure)
@@ -947,6 +1076,7 @@ Find the name on the box. Each link goes to the row.
 - [SYNC does nothing](/decks-not-linked/#ln-sync)
 - [Hot cue fires late](/deck-acting-up/#dk-latecue)
 - [Quantize, sync or beat loops do nothing](/deck-acting-up/#dk-noquant)
+- [DJM-250MK2 has a blinking MASTER meter after a stopped update](/mixer-button/#nd-mx-250fw)
 - [rekordbox is open, gear is plugged in, no sound](/laptop-wont-connect/#lc-rb-audio)
 - [rekordbox plays the track too fast with no sound](/laptop-wont-connect/#lc-rb-fast)
 - [No LINK button in rekordbox](/laptop-wont-connect/#lc-rb-mode)
@@ -986,6 +1116,16 @@ Find the name on the box. Each link goes to the row.
 - [Record is gray or refused. djay, rekordbox or DJUCED](/dj-software/#sw2-norec)
 - [rekordbox will not record the mix](/dj-software/#sw2-rb-rec)
 - [Stems take a long time in rekordbox 7.3](/dj-software/#sw2-rbstems)
+- [Spotify stops in rekordbox when something plays on your phone](/dj-software/#nd-sm-two)
+- [rekordbox wants every streaming login again](/dj-software/#nd-sm-logout)
+- [No Spotify or SoundCloud in rekordbox](/dj-software/#nd-sm-export)
+- [Apple Music songs marked E will not play](/dj-software/#nd-sm-explicit)
+- [Cues and grids on streaming tracks moved](/dj-software/#nd-sm-shift)
+- [Stems do nothing on a streaming track](/dj-software/#nd-sm-stems)
+- [TIDAL login page is broken when rekordbox opens it](/dj-software/#nd-sm-tidwin)
+- [SoundCloud will not log in from rekordbox](/dj-software/#nd-sm-sclogin)
+- [Offline SoundCloud or TIDAL tracks are gone or will not play in rekordbox](/dj-software/#nd-sm-expire)
+- [CDJ-3000X has no Beatport or TIDAL to log in to](/dj-software/#nd-sm-3000x)
 - [rekordbox will not link to SoundSwitch](/lighting-software/#lw2-ssrb)
 
 ### Reloop
@@ -1078,6 +1218,8 @@ Find the name on the box. Each link goes to the row.
 
 ### Serato
 
+- [Serato recording is silent or distorted](/sounds-wrong/#ms-rec-ser)
+- [Serato recording is gone after closing the program](/sounds-wrong/#ms-rec-serlost)
 - [Denon DJ LC6000 plugged into a Mac, other controllers stop](/laptop-wont-connect/#lc-lc6000)
 - [SoundSwitch says Not Connected with Serato open](/lights-not-responding/#ds-ss-serato)
 - [SoundSwitch will not connect on a Mac](/lights-not-responding/#ds-ss-mac)
@@ -1154,6 +1296,7 @@ Find the name on the box. Each link goes to the row.
 - [Traktor deck has no turntable buttons](/dj-software/#sw2-timecode)
 - [Serato turntable or player dies mid-track](/dj-software/#sw2-safety)
 - [Gear has just come in from the cold](/odd-nights/#on-cold-in)
+- [Turntable or deck acts up in a hot, damp room](/odd-nights/#pp-sweat)
 
 ### TouchDesigner
 
@@ -1269,6 +1412,7 @@ Find the name on the box. Each link goes to the row.
 ### vMix
 
 - [Mouse pointer sitting on a vMix output](/video-software/#vs-cursor)
+- [vMix countdown runs the wrong way or stops at the wrong time](/video-software/#ov-sh-count)
 - [vMix fullscreen lands on the wrong display](/video-software/#vs-vm-screen)
 - [Output window in vMix looks fine, the screen is black](/video-software/#vs-vm-black)
 - [Camera is stuck on one frame in vMix](/video-software/#vs-vm-frozen)
@@ -1289,6 +1433,8 @@ Find the name on the box. Each link goes to the row.
 - [djay on Windows drops out](/cutting-out/#co-exclusive)
 - [Crackle after changing interface or settings](/cutting-out/#co-rate)
 - [Works on a Windows laptop, no deck sees it](/usb-not-reading/#us-ntfs)
+- [Windows shows no way to eject the stick](/usb-not-reading/#nd-st-winej)
+- [Stick has the wrong format and you must wipe it](/usb-not-reading/#nd-st-format)
 - [VirtualDJ shows a Connection Error on Windows](/laptop-wont-connect/#lc-vdj-winerr)
 - [VirtualDJ says "Error in ASIO Sound Driver"](/laptop-wont-connect/#lc-vdj-asio)
 - [Audio worked in one USB port and not in the next one](/laptop-wont-connect/#lc-portdriver)
@@ -1312,6 +1458,14 @@ Find the name on the box. Each link goes to the row.
 - [rekordbox: MFReadWrite.dll is missing](/crashed/#cr-rb-dll)
 - [Serato DJ Pro crashes as it opens, on Windows](/crashed/#cr-serato-win)
 - [DJUCED is stuck on "Initialising Audio Engine"](/crashed/#cr-dj-audioeng)
+- [Windows blue or black screen: "Your device ran into a problem and needs to restart"](/crashed/#nd-lt-bsod)
+- [Windows laptop is on and the screen is black](/crashed/#nd-lt-winblack)
+- [Windows password is forgotten](/crashed/#nd-lt-pwwin)
+- [Windows wants to restart for an update before the set](/crashed/#nd-lt-upwin)
+- [Windows notifications pop up in the set](/crashed/#nd-lt-beepwin)
+- [Windows laptop is out of disk space](/crashed/#nd-lt-fullwin)
+- [Windows says "USB device not recognized"](/crashed/#nd-lt-usbbad)
+- [Windows says "Slow charger" or "PC isn't charging"](/crashed/#nd-lt-slowwin)
 - [OBS on a Windows laptop: display capture is black](/stream/#st-blackdc)
 - [Stream drops at random on Windows](/stream/#st-antivirus)
 - [Windows laptop does not see the desk as a sound card](/mixing-desks/#md-driver)
@@ -1334,6 +1488,8 @@ Find the name on the box. Each link goes to the row.
 - [Windows: controller works in the DJ program or SoundSwitch, not both](/lighting-software/#lw2-ssmidi)
 - [Desk software on the same Windows PC is not seen, no network plugged in](/lighting-software/#lw2-csame)
 - [Messages and pop-ups on the output](/video-software/#vs-pop)
+- [Windows screen saver or lock screen comes up on the wall](/video-software/#ov-sh-saver)
+- [Video plays on the wall but there is no sound from the laptop](/video-software/#ov-sh-sound)
 - [Frame rate falls a lot when output goes to an external screen, on an Nvidia laptop](/video-software/#vs-res-optimus)
 - [Effects from the old laptop are missing](/video-software/#vs-res-fx)
 - [MadMapper crashes on opening, on Windows with OBS installed](/video-software/#vs-mad-obs)
@@ -1358,6 +1514,8 @@ Find the name on the box. Each link goes to the row.
 - [Deck repeats a few beats and will not respond](/deck-acting-up/#dk-loop)
 - [Touch screen is so far off you cannot reach the menu](/deck-acting-up/#dk-touch-start)
 - [Deck or mixer froze after a static shock](/deck-acting-up/#dk-static)
+- [Deck menus are in the wrong language](/deck-acting-up/#nd-dk-lang)
+- [Player number is wrong and will not change](/deck-acting-up/#nd-dk-number)
 
 ### XDJ-AN
 
@@ -1367,15 +1525,33 @@ Find the name on the box. Each link goes to the row.
 
 ### XDJ-AZ
 
+- [Headphones got quieter when a second pair went in. XDJ-RX3, XDJ-AZ or OPUS-QUAD](/headphones/#nd-hp-both)
+- [No adapter for the big headphone socket](/headphones/#nd-hp-size)
 - ["rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN](/usb-not-reading/#us-onelib)
 - [USB light blinks and the deck ignores the stick](/usb-not-reading/#us-blink)
 - [CloudDirectPlay shows no tracks](/usb-not-reading/#us-cloud)
+- [Stick will not eject, or its light keeps blinking](/usb-not-reading/#nd-st-stop)
+- [Stick was pulled out while its track was playing. CDJ-3000X or XDJ-AZ](/usb-not-reading/#nd-st-yank)
+- [Stick is loose or keeps cutting out](/usb-not-reading/#nd-st-loose)
+- [Hot cues are missing on an XDJ-RX3 or XDJ-AZ](/usb-not-reading/#nd-st-nohotrx)
 - [XDJ-AZ will not link to a player](/decks-not-linked/#ln-az)
 - [Bluetooth audio to an all-in-one drops out](/deck-acting-up/#dk-bt)
+- [XDJ-RX3, XDJ-AZ or OPUS-QUAD is frozen](/deck-acting-up/#nd-fr-aio)
+- [All-in-one went dark while nobody used it](/deck-acting-up/#nd-fr-off)
+- [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 - [Deck screen cannot be read in the sun](/odd-nights/#on-sun-screen)
 
 ### XDJ-RX3 and XDJ-RX
 
+- [Headphones got quieter when a second pair went in. XDJ-RX3, XDJ-AZ or OPUS-QUAD](/headphones/#nd-hp-both)
+- [No adapter for the big headphone socket](/headphones/#nd-hp-size)
+- [Hot cues are missing on an XDJ-RX3 or XDJ-AZ](/usb-not-reading/#nd-st-nohotrx)
+- [Deck screen is too dark or too bright](/deck-acting-up/#nd-dk-dim)
+- [The next track loads by itself when one ends](/deck-acting-up/#nd-dk-cont)
+- [Touching the waveform does not jump. XDJ-RX3](/deck-acting-up/#nd-dk-needle)
+- [XDJ-RX3, XDJ-AZ or OPUS-QUAD is frozen](/deck-acting-up/#nd-fr-aio)
+- [All-in-one went dark while nobody used it](/deck-acting-up/#nd-fr-off)
+- [Mic is in the room and not in the booth. XDJ-RX3 or DJM-V5](/mixer-button/#nd-mx-booth)
 - [XDJ-RX: deck 2 comes out of channel 1](/laptop-wont-connect/#lc-rx-midi)
 
 ### Yamaha digital desks
@@ -1405,3 +1581,10 @@ Find the name on the box. Each link goes to the row.
 - [TF says Linked at 10/100Mbps](/mixing-desks/#md-gigabit)
 - [Every control is dead, a lock screen is up](/mixing-desks/#md-lock)
 - [Hired desk is full of somebody's settings](/mixing-desks/#md-unknown)
+
+### Yamaha speakers
+
+- [Tops play, no bass from the sub](/pa-and-amps/#ms-nosub)
+- [Turned the sub down and the tops went down too](/pa-and-amps/#ms-linked)
+- [Yamaha DXS: LIMIT light is on a lot and there is no more bass](/pa-and-amps/#ms-limit)
+- [Tops still get all the deep bass with a sub connected](/pa-and-amps/#ms-hpf)

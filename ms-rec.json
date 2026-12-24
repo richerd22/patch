@@ -1,0 +1,569 @@
+[
+ {
+  "id": "ms-rec-rbsil",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-rbsil",
+  "symptom": "rekordbox recorded the set and the file is silent",
+  "likely_cause": "The recording level is at zero, or the wrong input is picked",
+  "first_try": "Turn up the recording level knob and watch its meter",
+  "next_try": "Preferences, Audio, Input channels, Input Record. Pick your mixer",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In PERFORMANCE mode rekordbox can record its own master or the sound from Pioneer DJ gear. The settings have to match what you use."
+  ],
+  "other_causes": [
+   {
+    "cause": "No DJ gear connected",
+    "how_to_tell": "You play on the laptop alone",
+    "what_to_do": "Audio must be on the built-in speakers and Mixer Mode on Internal"
+   },
+   {
+    "cause": "A DJM is connected",
+    "how_to_tell": "Input Record is right and the meter is still flat",
+    "what_to_do": "Setting Utility, MIXER OUTPUT, and pick what the mixer sends"
+   },
+   {
+    "cause": "The disk is full, or the file went elsewhere",
+    "how_to_tell": "Look at Location of Files in the Recordings settings",
+    "what_to_do": "Free up space or change the folder"
+   }
+  ],
+  "see_rows": [
+   "sw2-rb-rec",
+   "sw2-norec"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
+  ]
+ },
+ {
+  "id": "ms-rec-rbstop",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-rbstop",
+  "symptom": "rekordbox stopped recording in the middle of the set",
+  "likely_cause": "It stops by itself after 20 seconds of silence",
+  "first_try": "Start it again",
+  "next_try": "Preferences, Recordings. Set the start and stop to the button",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It starts when sound comes in, and 20 seconds with none ends the recording."
+  ],
+  "more_to_try": [
+   "The setting is in Preferences, Controller, Recordings in PERFORMANCE mode. In EXPORT mode it is in Preferences, Advanced, Recordings."
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-rbsplit",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-rbsplit",
+  "symptom": "rekordbox cut the recording into many files, or never split it",
+  "likely_cause": "The silence settings do not fit the music",
+  "first_try": "Too many files: lower Silence Level Threshold",
+  "next_try": "Then make When silence continues for longer. Do the opposite if it never splits",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "rekordbox can start a new file when it hears a silence of a set length. It is there for recording a vinyl album track by track."
+  ],
+  "more_to_try": [
+   "Set the recording level first, just short of all the meters going red."
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
+  ]
+ },
+ {
+  "id": "ms-rec-ser",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-ser",
+  "symptom": "Serato recording is silent or distorted",
+  "likely_cause": "Wrong recording input, or the level is in the red",
+  "first_try": "Pick MIX in the REC panel",
+  "next_try": "Set the level so the meter sits high in the yellow",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "MIX records after the faders and EQ and before the master gain, so the master knob does not change the recording."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mixer needs its own recording setup",
+    "how_to_tell": "MIX is not there or stays flat",
+    "what_to_do": "Serato says some hardware has limits. Look up your mixer"
+   }
+  ],
+  "see_rows": [
+   "sw-record-red"
+  ],
+  "more_to_try": [
+   "This comes from an older copy of the Serato manual. Names on screen may have changed."
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-serlost",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-serlost",
+  "symptom": "Serato recording is gone after closing the program",
+  "likely_cause": "It was never saved",
+  "first_try": "Look for the Recording temp folder",
+  "next_try": "Next time type a name and press SAVE before you close it",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Close Serato without saving and the take goes into the Recording temp folder."
+  ],
+  "other_causes": [
+   {
+    "cause": "The set was long",
+    "how_to_tell": "There is more than one file",
+    "what_to_do": "WAV and AIFF stop at 2 GB and carry on in a new file"
+   }
+  ],
+  "more_to_try": [
+   "Click Rec Location to see where files go. The default is a Recording folder inside _Serato_ in your music."
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-nomic",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-nomic",
+  "symptom": "The MC is missing from the recording",
+  "likely_cause": "The mixer is set to leave the mic out of REC OUT",
+  "first_try": "DJM-A9: Utility, MIC TO REC OUT, EXCLUDE MIC to OFF",
+  "next_try": "Recording over USB: pick REC OUT with MIC",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "EXCLUDE MIC is OFF from the factory, so somebody turned it on. It affects only the REC OUT sockets."
+  ],
+  "see_rows": [
+   "mi-mic-button"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-line",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-line",
+  "symptom": "Mixer into a handheld recorder is badly distorted",
+  "likely_cause": "A line signal is going into a mic input",
+  "first_try": "Set the recorder's input to line",
+  "next_try": "Zoom H4essential: use TRS plugs, not XLR. Zoom H5: turn PAD on",
+  "sources": [
+   {
+    "title": "Tascam DR-40XP owner's manual",
+    "url": "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Zoom H4essential operation manual",
+    "url": "https://zoomcorp.com/manuals/h4essential-en/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Zoom H5 operation manual (Montana State Library copy)",
+    "url": "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Recorders treat mics and line gear such as mixers differently. A switch, a setting or the shape of the plug tells them which it is."
+  ],
+  "see_rows": [
+   "ms-rec-hot",
+   "ms-rec-phantom"
+  ],
+  "more_to_try": [
+   "Tascam DR-40XP: slide EXT IN to LINE.",
+   "Zoom H4essential: it sets the level by the plug. TRS means line, XLR means mic.",
+   "Zoom H5: TRS plugs into inputs 1 and 2, with PAD on for a mixer that puts out +4 dB."
+  ],
+  "when_to_stop": [
+   "Before you move the switch on the Tascam, turn it off or bring its output right down. The level can jump."
+  ],
+  "more_sources": [
+   "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf",
+   "https://zoomcorp.com/manuals/h4essential-en/",
+   "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-hot",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-hot",
+  "symptom": "Recorder still distorts with its input turned down",
+  "likely_cause": "The signal is too hot before it gets there",
+  "first_try": "Turn down the output that feeds the recorder",
+  "next_try": "On a Zoom H5 check PAD as well",
+  "sources": [
+   {
+    "title": "Tascam DR-40XP owner's manual",
+    "url": "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Zoom H5 operation manual (Montana State Library copy)",
+    "url": "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the DR-40XP a lit PEAK light means the signal itself is too strong. Tascam says the input level cannot cure that."
+  ],
+  "see_rows": [
+   "ms-rec-line"
+  ],
+  "more_to_try": [
+   "32-bit float does not help here. It saves a take that went over 0 dB, as long as PEAK stayed dark."
+  ],
+  "more_sources": [
+   "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-level",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-level",
+  "symptom": "What level to record a set at",
+  "likely_cause": "Makers differ",
+  "first_try": "Loudest part of the night at about -12 dB on a Zoom H5",
+  "next_try": "Audacity's manual says peaks around -6 dB",
+  "sources": [
+   {
+    "title": "Zoom H5 operation manual (Montana State Library copy)",
+    "url": "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audacity development manual: recording troubleshooting",
+    "url": "https://manual.audacityteam.org/man/faq_recording_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A clipped 16 or 24-bit recording stays clipped when you turn it down later. A quiet one can be turned up, with some loss of detail."
+  ],
+  "other_causes": [
+   {
+    "cause": "The recorder is 32-bit float",
+    "how_to_tell": "The H4essential records nothing else",
+    "what_to_do": "Loud parts can be turned down afterward without damage"
+   }
+  ],
+  "more_to_try": [
+   "In rekordbox, turn it up until just before all the meters hit red. Too low adds noise.",
+   "A limiter catches sudden peaks. It can still distort if the sound is far too loud."
+  ],
+  "more_sources": [
+   "https://zoomcorp.com/manuals/h4essential-en/",
+   "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+   "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-wont",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-wont",
+  "symptom": "Handheld recorder will not start",
+  "likely_cause": "HOLD is on, the card is locked or full, or it is only paused",
+  "first_try": "Slide HOLD off, then check the lock tab on the SD card",
+  "next_try": "Tascam DR-40XP: a blinking REC light means paused",
+  "sources": [
+   {
+    "title": "Zoom H5 operation manual (Montana State Library copy)",
+    "url": "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Tascam DR-40XP owner's manual",
+    "url": "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "No track is armed",
+    "how_to_tell": "Zoom H5: the track button is not lit red",
+    "what_to_do": "Press it"
+   },
+   {
+    "cause": "The recorder does not know the card",
+    "how_to_tell": "Tascam shows Format Error or Card Error",
+    "what_to_do": "Format it in the recorder for the first, change the card for the second. Formatting wipes it"
+   }
+  ],
+  "more_to_try": [
+   "The lock is a small switch on the SD card. The H5 shows Card Protected when it is on."
+  ],
+  "more_sources": [
+   "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf",
+   "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-two",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-two",
+  "symptom": "One long set came out as two or more files",
+  "likely_cause": "The recorder starts a new file at 2 GB",
+  "first_try": "Keep every part. The sound runs on into the next file",
+  "next_try": "On a Zoom H4essential there is no gap between them",
+  "sources": [
+   {
+    "title": "Zoom H4essential operation manual",
+    "url": "https://zoomcorp.com/manuals/h4essential-en/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Zoom H5 operation manual (Montana State Library copy)",
+    "url": "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Tascam DR-40XP owner's manual",
+    "url": "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The H4essential, H5 and DR-40XP all start a new file at 2 GB while they keep recording."
+  ],
+  "more_to_try": [
+   "The DR-40XP also starts a new one after 24 hours."
+  ],
+  "more_sources": [
+   "https://zoomcorp.com/manuals/h4essential-en/",
+   "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf",
+   "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-dead",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-dead",
+  "symptom": "Recorder lost power and the file will not play",
+  "likely_cause": "The take was cut off before it was finished",
+  "first_try": "Zoom H4essential: play it on the recorder, which repairs it",
+  "next_try": "Zoom H5: PROJECT, REBUILD, for a multi-file project",
+  "sources": [
+   {
+    "title": "Zoom H4essential operation manual",
+    "url": "https://zoomcorp.com/manuals/h4essential-en/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Zoom H5 operation manual (Montana State Library copy)",
+    "url": "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The H4essential saves at intervals while it records, so a take that was cut off can be repaired."
+  ],
+  "more_to_try": [
+   "On the H5, REBUILD is for MULTI FILE projects only, and Zoom says it might work, not that it will."
+  ],
+  "more_sources": [
+   "https://zoomcorp.com/manuals/h4essential-en/",
+   "https://docs.msl.mt.gov/mmpweb/Oralhistory/ZoomH5manual.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-phantom",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-phantom",
+  "symptom": "About to plug a mixer into a recorder's XLR sockets",
+  "likely_cause": "Phantom power may be on",
+  "first_try": "Switch phantom off on the recorder first",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Tascam DR-40XP owner's manual",
+    "url": "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Phantom power is a voltage meant for mics. Tascam says it can damage a line device and the recorder."
+  ],
+  "see_rows": [
+   "mi-phantom-needed"
+  ],
+  "more_to_try": [
+   "On the DR-40XP phantom is on when EXT IN is set to MIC+PHANTOM."
+  ],
+  "more_sources": [
+   "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf"
+  ]
+ },
+ {
+  "id": "ms-rec-mac",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-mac",
+  "symptom": "Mac records a flat line from the mixer",
+  "likely_cause": "The app has no permission to use audio inputs",
+  "first_try": "Quit it. System Settings, Privacy & Security, Microphone, on",
+  "next_try": "Open the app and try again",
+  "sources": [
+   {
+    "title": "Apple: can't record audio from an external source on Mac",
+    "url": "https://support.apple.com/en-euro/102071",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "macOS asks for each app. Without permission an app may show no error, just no sound and no meters."
+  ],
+  "other_causes": [
+   {
+    "cause": "The app was open before you plugged in the mixer",
+    "how_to_tell": "Audacity does not list it",
+    "what_to_do": "Transport, Rescan Audio Devices"
+   }
+  ],
+  "more_to_try": [
+   "On macOS Monterey and older it is System Preferences, Security & Privacy, Privacy."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-euro/102071",
+   "https://manual.audacityteam.org/man/faq_recording_troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ms-rec-skip",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-skip",
+  "symptom": "Audacity recording has little gaps in it",
+  "likely_cause": "The disk cannot keep up",
+  "first_try": "Record to the laptop's own drive, not a USB one",
+  "next_try": "Close everything else and minimize the window",
+  "sources": [
+   {
+    "title": "Audacity development manual: recording troubleshooting",
+    "url": "https://manual.audacityteam.org/man/faq_recording_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "You may not hear the gaps while it records. They are in the file."
+  ],
+  "see_rows": [
+   "co-background"
+  ],
+  "more_to_try": [
+   "Turn off effects on the tracks, and stop antivirus from scanning Audacity's temporary folder."
+  ],
+  "more_sources": [
+   "https://manual.audacityteam.org/man/faq_recording_troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ms-rec-crash",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-crash",
+  "symptom": "Audacity crashed in the middle of recording",
+  "likely_cause": "It may still have it",
+  "first_try": "Open it again and press Recover Selected",
+  "next_try": "Save the project straight away. Discard cannot be undone",
+  "sources": [
+   {
+    "title": "Audacity development manual: automatic crash recovery",
+    "url": "https://manual.audacityteam.org/man/recovery.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Audacity looks for unsaved work the next time it opens. You may lose the last thing you did."
+  ],
+  "more_to_try": [
+   "Not sure? Press Skip. It asks again next time."
+  ],
+  "more_sources": [
+   "https://manual.audacityteam.org/man/recovery.html"
+  ]
+ },
+ {
+  "id": "ms-rec-phone",
+  "url": "https://patch.cold.fyi/sounds-wrong/#ms-rec-phone",
+  "symptom": "Recording the mixer on an iPhone or iPad",
+  "likely_cause": "It needs a mixer that sends sound over USB, or an audio interface",
+  "first_try": "DJM-REC and one USB cable, on a mixer that app lists",
+  "next_try": "Update the mixer's firmware first",
+  "sources": [
+   {
+    "title": "DJM-REC on the App Store",
+    "url": "https://apps.apple.com/us/app/djm-rec/id1292535659",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "As of December 2026 the app lists the DJM-V10, V10-LF, V5, A9, A7, 900NXS2, 750MK2 and 450, and the XDJ-AN."
+  ],
+  "other_causes": [
+   {
+    "cause": "You play on a controller",
+    "how_to_tell": "It is not on that list",
+    "what_to_do": "DJM-REC can also record through an audio interface"
+   }
+  ],
+  "more_to_try": [
+   "A WAV recording ends at about 6 hours. Use AAC for longer. All features are free for 30 days."
+  ],
+  "more_sources": [
+   "https://apps.apple.com/us/app/djm-rec/id1292535659"
+  ]
+ }
+]

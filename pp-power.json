@@ -1,0 +1,282 @@
+[
+ {
+  "id": "pp-smoke",
+  "url": "https://patch.cold.fyi/power/#pp-smoke",
+  "symptom": "Smoke or a burning smell from a box or a plug",
+  "likely_cause": "Something electrical is overheating",
+  "first_try": "Only if it is safe, pull the plug or have the power switched off at the panel",
+  "next_try": "Never water. If there is fire, get out, stay out and call your local emergency number",
+  "sources": [
+   {
+    "title": "Suffolk Fire and Rescue: electrical fire safety",
+    "url": "https://www.suffolk.gov.uk/asset-library/imported/sfrs-electrical-fire-safety-factsheet.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Buckinghamshire Fire and Rescue: electrical safety",
+    "url": "https://bucksfire.gov.uk/safety-hub/electrical-safety/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Other signs are a smell of hot plastic, sparks, scorch marks and melted plastic."
+  ],
+  "see_rows": [
+   "mv-smell",
+   "mv-bhot",
+   "po-tingle"
+  ],
+  "when_to_stop": [
+   "Do not use anything with melted plastic, bare wires or a frayed cable."
+  ],
+  "more_sources": [
+   "https://bucksfire.gov.uk/safety-hub/electrical-safety/"
+  ]
+ },
+ {
+  "id": "pp-hotplug",
+  "url": "https://patch.cold.fyi/power/#pp-hotplug",
+  "symptom": "Plug or socket is hot, buzzing or has burn marks",
+  "likely_cause": "Overload, loose wiring or a fault",
+  "first_try": "Stop using it. Unplug it if that is safe",
+  "next_try": "An electrician looks at it before anyone uses it again",
+  "sources": [
+   {
+    "title": "Electrical Safety First: overloading sockets",
+    "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/overloading-sockets/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Suffolk Fire and Rescue: electrical fire safety",
+    "url": "https://www.suffolk.gov.uk/asset-library/imported/sfrs-electrical-fire-safety-factsheet.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Too much on one lead",
+    "how_to_tell": "Add up what is plugged in",
+    "what_to_do": "Take load off"
+   },
+   {
+    "cause": "Loose wiring",
+    "how_to_tell": "Scorch marks, lights that flicker, breakers that trip for no clear reason",
+    "what_to_do": "An electrician"
+   }
+  ],
+  "see_rows": [
+   "po-strip",
+   "po-trip-load",
+   "pp-smoke"
+  ],
+  "more_sources": [
+   "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/overloading-sockets/",
+   "https://www.dwfire.org.uk/safety/safer-homes/electrical-safety/"
+  ]
+ },
+ {
+  "id": "pp-daisy",
+  "url": "https://patch.cold.fyi/power/#pp-daisy",
+  "symptom": "Extension lead plugged into an extension lead",
+  "likely_cause": "Not enough sockets",
+  "first_try": "Take the second one out. One lead to one wall socket",
+  "next_try": "Read the rating on the lead. Add up what is on it",
+  "sources": [
+   {
+    "title": "Electrical Safety First: overloading sockets",
+    "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/overloading-sockets/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Buckinghamshire Fire and Rescue: electrical safety",
+    "url": "https://bucksfire.gov.uk/safety-hub/electrical-safety/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It can make the plug in the wall overheat."
+  ],
+  "see_rows": [
+   "po-ext",
+   "pp-reel"
+  ],
+  "more_to_try": [
+   "UK advice: most extension leads carry 13 A. Older ones and many reels carry 10 A or less."
+  ],
+  "more_sources": [
+   "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/overloading-sockets/"
+  ]
+ },
+ {
+  "id": "pp-reel",
+  "url": "https://patch.cold.fyi/power/#pp-reel",
+  "symptom": "Cable reel gets warm",
+  "likely_cause": "It is still wound up, so the heat stays in",
+  "first_try": "Unwind it all the way",
+  "next_try": "Wound, it may carry only 3 or 4 A. The rating is on the front",
+  "sources": [
+   {
+    "title": "Electrical Safety First: overloading sockets",
+    "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/overloading-sockets/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Suffolk Fire and Rescue: electrical fire safety",
+    "url": "https://www.suffolk.gov.uk/asset-library/imported/sfrs-electrical-fire-safety-factsheet.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "po-ext",
+   "po-strip"
+  ],
+  "more_to_try": [
+   "The advice is to use reels with a thermal cut-out."
+  ],
+  "more_sources": [
+   "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/overloading-sockets/"
+  ]
+ },
+ {
+  "id": "pp-dim",
+  "url": "https://patch.cold.fyi/power/#pp-dim",
+  "symptom": "Lights dim or flicker when the bass hits",
+  "likely_cause": "Too much on one circuit, or loose wiring",
+  "first_try": "Find out if the lights and the amps share a circuit",
+  "next_try": "It keeps flickering: a qualified electrician checks it without delay",
+  "sources": [
+   {
+    "title": "Mr. Appliance: why lights dim",
+    "url": "https://www.mrappliance.com/blog/is-it-bad-if-my-house-lights-dim-when-i-turn-on-/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Suffolk Fire and Rescue: electrical fire safety",
+    "url": "https://www.suffolk.gov.uk/asset-library/imported/sfrs-electrical-fire-safety-factsheet.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Fire services list flickering lights as a sign of loose wiring. Nothing we found is about bass in particular."
+  ],
+  "other_causes": [
+   {
+    "cause": "Lights go bright and dim by themselves",
+    "how_to_tell": "It happens with the music off too",
+    "what_to_do": "Possible bad neutral at the main panel, a fire risk. Power company or electrician"
+   }
+  ],
+  "see_rows": [
+   "po-lights-hum",
+   "po-trip-load",
+   "pp-hotplug"
+  ],
+  "more_sources": [
+   "https://www.suffolk.gov.uk/asset-library/imported/sfrs-electrical-fire-safety-factsheet.pdf",
+   "https://www.mrappliance.com/blog/is-it-bad-if-my-house-lights-dim-when-i-turn-on-/"
+  ]
+ },
+ {
+  "id": "pp-out",
+  "url": "https://patch.cold.fyi/power/#pp-out",
+  "symptom": "Whole building or street lost power",
+  "likely_cause": "-",
+  "first_try": "Amps off, master down. Switch off most of the rest too",
+  "next_try": "Leave one light on, so you see when it is back",
+  "sources": [
+   {
+    "title": "Dorset and Wiltshire Fire: power cuts",
+    "url": "https://www.dwfire.org.uk/safety/safer-communities/power-cuts/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Disconnected gear is safe from power surges."
+  ],
+  "see_rows": [
+   "es-limiter",
+   "gn-indoors",
+   "up-short",
+   "on-stop-out"
+  ],
+  "more_to_try": [
+   "When it is back: mixer first, then the amps."
+  ],
+  "when_to_stop": [
+   "No generator, camping stove or charcoal inside. They make carbon monoxide."
+  ],
+  "more_sources": [
+   "https://www.ready.gov/power-outages",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.dwfire.org.uk/safety/safer-communities/power-cuts/"
+  ]
+ },
+ {
+  "id": "pp-leak",
+  "url": "https://patch.cold.fyi/power/#pp-leak",
+  "symptom": "Water is dripping near the gear or the sockets",
+  "likely_cause": "A leak. Power can travel through water and wet floors",
+  "first_try": "Keep everyone off the wet floor",
+  "next_try": "Whoever runs the building has the supply switched off if that is safe. Nothing wet or damp goes back on",
+  "sources": [
+   {
+    "title": "Electrical Safety Authority, Ontario: flood safety",
+    "url": "https://esasafe.com/safety/storm-safety/flood-safety/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Calderdale Council: flooding and electrical safety",
+    "url": "https://new.calderdale.gov.uk/housing/private-landlords-and-tenants/repair-and-maintenance-houses/flooding-problems-your-home",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Queensland Government: electrical safety",
+    "url": "https://www.qld.gov.au/emergency/safety/home/electrical-safety",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Water is up to the sockets or near the panel",
+    "how_to_tell": "Basement",
+    "what_to_do": "Do not go in. The power company cuts the supply first"
+   }
+  ],
+  "see_rows": [
+   "on-rain",
+   "po-rcd-wet",
+   "on-shock"
+  ],
+  "more_to_try": [
+   "Portable gear is moved away from the wet area.",
+   "Take photos of the damage and keep records for the insurance."
+  ],
+  "when_to_stop": [
+   "The supply stays off until a professional says it is safe."
+  ],
+  "more_sources": [
+   "https://esasafe.com/safety/storm-safety/flood-safety/",
+   "https://new.calderdale.gov.uk/housing/private-landlords-and-tenants/repair-and-maintenance-houses/flooding-problems-your-home"
+  ]
+ }
+]

@@ -1,0 +1,249 @@
+[
+ {
+  "id": "ms-sp-lav",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-lav",
+  "symptom": "Lapel mic howls before it is loud enough",
+  "likely_cause": "It is too far from the mouth for a big room",
+  "first_try": "Use a headset mic",
+  "next_try": "If it has to be a lapel mic, use a directional one",
+  "sources": [
+   {
+    "title": "Shure: a basic guide to mics and mic techniques for presenters",
+    "url": "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ProSoundWeb: Enterprising Pursuits, mics for corporate events",
+    "url": "https://www.prosoundweb.com/enterprising-pursuits/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The closer the mic is to the mouth, the louder it goes before it howls. A lapel mic is always some way off."
+  ],
+  "other_causes": [
+   {
+    "cause": "The host is standing in front of the speakers",
+    "how_to_tell": "It stops when they walk away from them",
+    "what_to_do": "Keep them behind the speakers"
+   }
+  ],
+  "see_rows": [
+   "la-pa",
+   "mi-feedback",
+   "gf-lav-place"
+  ],
+  "more_to_try": [
+   "An all-round lapel mic is fine for a recording. Into a PA, use one with a directional pattern."
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters",
+   "https://www.prosoundweb.com/enterprising-pursuits/",
+   "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf"
+  ]
+ },
+ {
+  "id": "ms-sp-breath",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-breath",
+  "symptom": "Headset mic picks up breathing",
+  "likely_cause": "It sits in front of the mouth or under the nose",
+  "first_try": "Move the tip to one side of the mouth",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure: a basic guide to mics and mic techniques for presenters",
+    "url": "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ms-sp-lect",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-lect",
+  "symptom": "Person at the lectern sounds muffled or faint",
+  "likely_cause": "The mic is still set for the last speaker",
+  "first_try": "Aim it at the head, not the chest",
+  "next_try": "Ask them to stay behind it",
+  "sources": [
+   {
+    "title": "Shure: a basic guide to mics and mic techniques for presenters",
+    "url": "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "If they walk to the screen to point at something, the mic loses them."
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters"
+  ]
+ },
+ {
+  "id": "ms-sp-two",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-two",
+  "symptom": "Two mics on the lectern and the voice sounds hollow",
+  "likely_cause": "Both are open and pick up the same voice",
+  "first_try": "Mute one",
+  "next_try": "Put both heads together in the center, one above the other",
+  "sources": [
+   {
+    "title": "Shure: what's that noise and how to fix it",
+    "url": "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The voice reaches the two heads at different times and parts of it cancel. Shure calls the result poor."
+  ],
+  "see_rows": [
+   "la-3to1"
+  ],
+  "more_to_try": [
+   "Mics on both corners need an automatic mixer that opens one at a time."
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it"
+  ]
+ },
+ {
+  "id": "ms-sp-hug",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-hug",
+  "symptom": "Voice turns hollow when two people with lapel mics stand close",
+  "likely_cause": "Each mic hears both people",
+  "first_try": "Turn one mic down while they are close",
+  "next_try": "An automatic mixer does this for you",
+  "sources": [
+   {
+    "title": "Shure: what's that noise and how to fix it",
+    "url": "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Sending the two mics to different speakers also works."
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-GB/insights/whats-that-noise-and-how-to-fix-it"
+  ]
+ },
+ {
+  "id": "ms-sp-drift",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-drift",
+  "symptom": "Voice comes and goes with a handheld mic",
+  "likely_cause": "The mic is drifting away from the mouth",
+  "first_try": "Tell them to hold it still and speak into it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure: a basic guide to mics and mic techniques for presenters",
+    "url": "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "mi-cup"
+  ],
+  "more_to_try": [
+   "For a shout, move the mic a few inches away. For a quiet line, bring it closer."
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters"
+  ]
+ },
+ {
+  "id": "ms-sp-private",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-private",
+  "symptom": "The room heard a private chat",
+  "likely_cause": "The mic was still on",
+  "first_try": "Switch the mic off",
+  "next_try": "Do it before and after every speech",
+  "sources": [
+   {
+    "title": "Shure: a basic guide to mics and mic techniques for presenters",
+    "url": "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ms-sp-thump",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-thump",
+  "symptom": "Knocks and thumps from the lectern",
+  "likely_cause": "Noise in the surface travels up the mic's gooseneck",
+  "first_try": "Put an isolation clip on the mic",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "ProSoundWeb: Enterprising Pursuits, mics for corporate events",
+    "url": "https://www.prosoundweb.com/enterprising-pursuits/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ms-sp-reverb",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-reverb",
+  "symptom": "Speech is swimming in reverb",
+  "likely_cause": "The mic reverb is still on",
+  "first_try": "DJM-A9: press MIC REVERB so its light goes out",
+  "next_try": "On a mixing desk, mute the effects return",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The DJM-A9 has its own reverb for the mic, on a lit button."
+  ],
+  "see_rows": [
+   "mi-fx",
+   "la-chfx"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "ms-sp-choose",
+  "url": "https://patch.cold.fyi/mics/#ms-sp-choose",
+  "symptom": "Lapel, headset or handheld for a speech",
+  "likely_cause": "Each has a weak point",
+  "first_try": "Big loud room: headset. Moving hands in a smaller room: lapel",
+  "next_try": "Handheld gives the most control and needs a steady hand",
+  "sources": [
+   {
+    "title": "Shure: a basic guide to mics and mic techniques for presenters",
+    "url": "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A lapel mic leaves the hands free but may not go loud enough in a big room. A headset sits closer to the mouth. A handheld gives more control and asks for more discipline."
+  ],
+  "more_to_try": [
+   "Clip a lapel mic at about breast-pocket height, clear of necklaces."
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-US/conferencing-meetings/ignite/a-basic-guide-to-mics-and-mic-techniques-for-presenters"
+  ]
+ }
+]

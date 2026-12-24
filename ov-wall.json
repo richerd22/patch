@@ -1,0 +1,102 @@
+[
+ {
+  "id": "ov-lw-dead",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-lw-dead",
+  "symptom": "LED wall has dead dots",
+  "likely_cause": "An LED or its module failed",
+  "first_try": "The wall crew swaps the module",
+  "next_try": "No spare: they move the bad one to the edge",
+  "sources": [
+   {
+    "title": "Daktronics: blank or dead pixels",
+    "url": "https://www.daktronics.com/en-us/support/kb/000009041",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Move the module and the dots go with it. That is how the crew knows."
+  ],
+  "other_causes": [
+   {
+    "cause": "One bad tile discolors its neighbors",
+    "how_to_tell": "They share a board",
+    "what_to_do": "The crew swaps tiles until the bad one shows"
+   }
+  ],
+  "see_rows": [
+   "lw-one",
+   "lw-red"
+  ],
+  "when_to_stop": [
+   "The wall crew does this, not the VJ."
+  ],
+  "more_sources": [
+   "https://www.daktronics.com/en-us/support/kb/000009041",
+   "https://www.daktronics.com/en-us/support/kb/000024748"
+  ]
+ },
+ {
+  "id": "ov-lw-bright",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-lw-bright",
+  "symptom": "LED wall is too bright for the room",
+  "likely_cause": "Indoor walls are almost never run at full",
+  "first_try": "Ask the wall operator to bring it down",
+  "next_try": "One maker finds most indoor walls run at 30 to 40 percent",
+  "sources": [
+   {
+    "title": "digiLED: nits and grayscale",
+    "url": "https://www.digiled.com/nits-grayscale-how-they-affect-image-quality/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Bands show in soft fades after it was turned down",
+    "how_to_tell": "Dark parts look worst",
+    "what_to_do": "Turning it down at the processor throws away fine steps"
+   },
+   {
+    "cause": "The wall is outdoors and looks dull",
+    "how_to_tell": "Daylight",
+    "what_to_do": "An indoor wall runs about 800 to 1,200 nits. Direct sun takes 4,000 or more"
+   }
+  ],
+  "see_rows": [
+   "lw-wash"
+  ],
+  "more_sources": [
+   "https://www.digiled.com/nits-grayscale-how-they-affect-image-quality/",
+   "https://europe.4wall.com/help/help-outdoor-led-brightness-nits-n-112"
+  ]
+ },
+ {
+  "id": "ov-lw-moire",
+  "url": "https://patch.cold.fyi/picture-wrong/#ov-lw-moire",
+  "symptom": "LED wall shows wavy lines on phones and cameras",
+  "likely_cause": "The wall's dots and the camera's sensor are two grids that clash",
+  "first_try": "Put people well in front of the wall and focus on them",
+  "next_try": "Move the camera back and zoom in. Open the iris",
+  "sources": [
+   {
+    "title": "Panasonic Connect: managing moire in live production",
+    "url": "https://latam.connect.panasonic.com/mx/en/blog/how-manage-moire-effect-live-productions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is worst where one LED and one sensor dot are close to the same size. Zoom slowly and you see it come and go."
+  ],
+  "see_rows": [
+   "lw-cam"
+  ],
+  "more_to_try": [
+   "A longer lens and an open iris both leave the wall softer."
+  ],
+  "more_sources": [
+   "https://latam.connect.panasonic.com/mx/en/blog/how-manage-moire-effect-live-productions"
+  ]
+ }
+]

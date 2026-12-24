@@ -26,6 +26,36 @@ If the crowd can hear silence, start another source first. A stick in a deck, th
 | cr-cpu | CPU meter is high in VirtualDJ | Power saving, tracks not analyzed, or a drive going to sleep | Turn power saving off | Close other apps | vdj-cpu |
 | cr-stems | Audio crackles when stems are on | Stems need a lot of processor | Turn stems off | Raise the buffer size. See [cutting out](/cutting-out/) | djuced-lat2 |
 
+## The laptop itself
+
+[[TABLE:nd-laptop|Laptop will not start, open, save or charge]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| nd-lt-bsod | Windows blue or black screen: "Your device ran into a problem and needs to restart" | A driver, a device or a program failed | Let it restart. That is usually the end of it | If it comes back, shut down and unplug the newest thing you added | nd-ms-bsod |
+| nd-lt-winblack | Windows laptop is on and the screen is black | The graphics driver, or the picture is going to another screen | Press Windows, Ctrl, Shift and B | Hold the power button for 20 seconds, then start it | nd-ms-blank |
+| nd-lt-macblack | Mac laptop screen went black and will not wake | Asleep, or the battery is empty | Press a key. Then plug in the charger and unplug everything else | Hold Command and Control and press the power button. That restarts it | nd-ap-black |
+| nd-lt-macoff | Mac will not turn on | Power, or something plugged into it | Charger in. Hold the power button about 10 seconds, let go, press again | Unplug every accessory and repeat | nd-ap-on |
+| nd-lt-macstuck | Mac starts to a blank screen and stays there | It did not finish starting | Hold the power button up to 10 seconds, then turn it on | Play from a stick. The next step is Recovery, and that is not a booth job | nd-ap-blank3 |
+| nd-lt-pw | Mac says the password is wrong | Caps Lock, or the keyboard is on another language | Look for the Caps Lock symbol, then the input menu in the corner | Restart, try up to three times, then follow the reset message | nd-ap-pw |
+| nd-lt-pwwin | Windows password is forgotten | - | Sign-in screen: I forgot my password. Or reset it from a browser on your phone | A local account: the arrow, OK, Reset password, then your security questions | nd-ms-pw |
+| nd-lt-upwin | Windows wants to restart for an update before the set | It has to restart to finish | Settings, Windows Update, Schedule the restart, after the gig | Pause updates | nd-ms-wu |
+| nd-lt-upmac | Mac is updating at showtime | It may restart and go blank several times | Leave it on, lid open | Play from a stick | nd-ap-softupd |
+| nd-lt-beepmac | Mac alert sounds come out of the PA | They follow the sound output | System Settings, Sound, Play sound effects through, pick the laptop's speakers | Turn off user interface sound effects and pull Alert volume down | nd-ap-sound |
+| nd-lt-beepwin | Windows notifications pop up in the set | An app is allowed to send them | Settings, System, Notifications, turn on Do not disturb | Turn that app off in the same list | nd-ms-dndset |
+| nd-lt-fullmac | Mac disk is full | - | Empty the Trash. Files in it still take up space | Move big files to another drive. System Settings, General, Storage shows what is large | nd-ap-storage |
+| nd-lt-fullwin | Windows laptop is out of disk space | - | Delete files you do not need, or move them to another drive | Keep 10 to 15 per cent free | nd-ms-wu nd-ms-bsod |
+| nd-lt-drvgone | External drive does not show up on the Mac | The cable, the drive's power, or the drive itself | Check its cable, its connections and its power | Shut the Mac down, unplug everything you do not need, start it and look in Disk Utility. Still missing: the drive or the Mac may need service | q-ap-repair |
+| nd-lt-drvro | Mac reads the external drive and cannot save to it | It is NTFS. A Mac may read that and not write it | Keep playing from it. Reading works | File, Get Info shows the format. Changing it erases the drive | nd-ap-save |
+| nd-lt-drvtm | Mac cannot put music on a drive it backs up to | A Time Machine drive takes backups only | Use another drive | - | nd-ap-save |
+| nd-lt-usbbad | Windows says "USB device not recognized" | The device or its driver has a problem | Open Device Manager and find it. It has a yellow mark | Right-click, Properties. The error code there says what to do | nd-ms-charge |
+| nd-lt-drain | Battery goes down with the charger in. Mac | It uses more than the charger gives | Turn the screen brightness down and unplug what you can | Use a stronger charger | nd-ap-nochg |
+| nd-lt-slowmac | Mac says "Slow Charger" | The charger gives too few watts for that model | Use a bigger one with a cable to match | A second charger in another port does not help | nd-ap-chg |
+| nd-lt-slowwin | Windows says "Slow charger" or "PC isn't charging" | Wrong charger, cable or port, or it goes through a hub | Use the charger that came with it, straight into the charging port | Clean the port with compressed air | nd-ms-charge |
+| nd-lt-wiggle | Laptop charges only when you wiggle the cable. Mac | A bad cable | Stop using it. Try another USB-C cable that can charge | Look for dirt in the port | nd-ap-usbcchg |
+| nd-lt-hold | Mac says "Charging On Hold" | It is protecting the battery | Battery menu, Charge to Full Now | - | nd-ap-chg |
+| nd-lt-surface | Empty Surface will not start on a small charger | Under 60 W, it must reach 10 per cent first | Wait, or use 60 W or more | - | nd-ms-surfchg |
+
 ## Do these in this order
 
 Force quit before you restart. Restart before you hold the power button down. That is Apple's order too.[^apple-force]

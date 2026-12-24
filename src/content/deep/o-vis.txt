@@ -1,0 +1,361 @@
+@ov-ma3-back
+why: The desk keeps up to 10 backups of the same show. {ov-ma3bak}
+fix: No show file at all in the list: check the drive at the top right. Tap it to go between Internal and a USB stick. {ov-ma3show}
+fix: The Load window has four boxes. DMX ports are in Output Stations, Art-Net and sACN in DMX Protocols. A box that is off keeps what the desk has now. {ov-ma3load}
+fix: With every box off, the Load button is disabled. {ov-ma3load}
+see: ov-ma3-newer
+
+@ov-ma3-newer
+why: Once an old show is saved in new software, that file cannot go back. {ov-ma3show}
+fix: Before an update, save the show under a new name. The old one still opens on the old software. {ov-ma3show}
+
+@ov-ma3-full
+why: Orange text means under 15 GB free, red means under 5 GB. {ov-ma3show}
+also: The show file itself is huge :: Look at its size in System Information :: Show files stop at 10 GB {ov-ma3show}
+fix: The name can be 31 characters at most, with no slashes, colons or question marks. {ov-ma3save}
+
+@ov-ma3-oops
+why: Oops cancels the last action in the command line, the last selection, or the last action in the programmer. {ov-ma3oopsk}
+fix: Undo is the same command. {ov-ma3oopsk}
+fix: Set an AutoSave Interval in the Backup menu, such as 15 minutes. Pressing Menu twice quickly also saves. {ov-ma3save}
+
+@ov-mq-back
+why: Quarter-hour copies are overwritten after 24 hours. The daily ones last seven days. {ov-cssys}
+fix: The daily files have the day in the name. backupfri.sbk is from the start of Friday. {ov-cssys}
+fix: No copies at all: they are only made when auto save is on. {ov-cssys}
+see: ov-mq-lock
+
+@ov-mq-boot
+why: Pulling the power usually costs only a slow start. In some cases it damages the file system. {ov-cssys}
+fix: It starts with the last file saved, either yours or its own backup. {ov-cssys}
+see: ds-cs-slow ov-mq-back
+
+@ov-mq-lock
+why: The lock stops hands, not the output. {ov-cssys}
+also: The show file has its own password :: It asks when the show is loaded :: A wrong password means the show does not load {ov-cssys}
+also: A show with a password will not open on an older desk :: It was made in 1.9.2.2 or later, and the desk is older than 1.9.2.1 :: Remove the passwords on the newer desk first {ov-cssys}
+see: ds-cs-frozen
+
+@ov-avo-crash
+why: Recover Show loads from a temporary folder. It only shows when the latest file cannot be loaded. {ov-avoload}
+fix: Pressing Disk twice makes a quick save. {ov-avoload}
+see: ov-avo-old ov-avo-dead
+
+@ov-avo-old
+fix: Versions can have a tag, typed when the show is saved. Look for it in the list. {ov-avoload}
+also: The show came from a newer desk :: It loads and does not work right :: Newer shows in older software are not supported {ov-avoload}
+
+@ov-avo-start
+why: It is there for venues that want the same show every night, whatever the last operator loaded. {ov-avoload}
+
+@ov-avo-dead
+why: The desk is a PC inside. Its software can be put back from the stick that came with it. {ov-avorec}
+stop: Factory Restore and Full Erase delete the shows on the desk. {ov-avorec}
+fix: No stick: Avolites has a download that makes one. {ov-avorec}
+fix: After the restart it installs for about 30 minutes and reboots several times. Do not turn it off. {ov-avorec}
+
+@ov-eos-crash
+why: Deep Clear empties the show in memory. It does not delete files in the Show File Archive. {ov-eoscrash}
+also: A startup macro calls a very big snapshot :: ETC has seen this one too :: Deep Clear, then ETC support {ov-eoscrash}
+stop: Your screen layout goes back to the factory one. {ov-eoscrash}
+see: ov-eos-save
+
+@ov-eos-save
+fix: Saved to USB fine: exit to the Shell, Settings, Maintenance, Deep Clear. Load the show from the stick, then Save As to the archive. {ov-eossave}
+also: Pictures or icons in the show are missing :: The warning comes back after that :: The cues are probably safe. Merge "Resources and Media" from an older copy {ov-eossave}
+fix: A star next to the show name at the top means it is not saved. {ov-eosusb}
+
+@ov-eos-undo
+why: It covers changes to the show and manual levels typed in Live. It does not cover playback or encoder moves. {ov-eosundo}
+fix: Went too far: Redo, then Enter. {ov-eosundo}
+fix: A grayed-out command cannot be undone. {ov-eosundo}
+
+@ov-cso-undo
+why: Press it again and it goes back the other way, so you can compare the two. {ov-csundo}
+fix: Recorded several steps in one go: Undo takes back all of them. {ov-csundo}
+
+@ov-st-hold
+why: Many lights and racks have a setting for losing DMX. {ov-etcstuck}
+also: ETC Source Four LED :: DMX screen, red encoder :: HLL holds and is the default. HLL 2min holds for two minutes, then fades {ov-etcloss}
+also: Chauvet Freedom H1 IP :: Menu, DMX Loss :: Hold, Black or Auto {ov-frh1}
+also: Lights powered from an ETC Sensor3 rack :: The rack is holding the look :: The venue's technician changes Data Loss Behavior in the rack's Setup {ov-etcres}
+also: A light changes to its own look when the desk goes off :: A preset is running behind the desk. ETC names its Selador Desire lights :: Turn that preset off at the light {ov-etcstuck}
+see: ov-up-lost ln-auto
+
+@ov-ho-exit
+why: These lights are how people get out if the power fails, so they run from a separate supply. {ov-hseg}
+fix: The same guide says to keep them lit and unhidden when the house lights are down. {ov-hseg}
+stop: Nobody covers, dims or unplugs one. {ov-hseg}
+
+@ov-ho-exitoff
+why: British guidance wants normal and emergency lighting in every part the audience can get to and on all escape routes. {ov-hseg ov-hseem}
+stop: This one is not yours to repair. Tell the person in charge of the venue. {ov-hseg}
+
+@ov-ho-stuck
+why: After a restart the processor plays back the levels it had. No panel shows a preset, because none is running. {ov-unistuck}
+fix: If it has timed events, it fades to those by itself. {ov-unistuck}
+
+@ov-ho-panels
+also: Button lights scroll when you press one :: ETC Unison, older kind :: The panel is not linked to the processor. The technician links it again {ov-unidead}
+also: Only one panel is dead :: Others work :: They try it in a good panel's place to see if it is the wire {ov-unidead2}
+stop: Wall panels and dimmer processors are for the venue's technician. {ov-unidead2}
+
+@ov-ho-self
+why: ETC's first Echo sensors turn lights off but not on when there is a button panel in the same room. {ov-echosens}
+
+@ov-ul-close
+why: Both ADJ lights are Risk Group 3. {ov-uv24 ov-uvcan}
+also: Someone feels unwell near it :: Eye conditions, sunlight disorders and some medicines make people react :: Turn it off and move them away {ov-uv24 ov-uvcan}
+stop: Do not look into the beam. For its UVLED 24, ADJ says not within 3.3 m (11 ft). {ov-uv24}
+
+@ov-ul-glass
+why: Some lamps have a double skin that removes UVB. Others rely on a filter in the housing. {ov-hseg}
+
+@ov-bl-face
+why: Eurolite warns that people with light-sensitive epilepsy may have a seizure or pass out. {ov-blind1}
+see: ov-bl-hot
+
+@ov-bl-hot
+why: Prolight says the housing and lamps get extremely hot. {ov-blind2}
+fix: The same manual wants half a meter to anything that burns easily, and more than 2 m to anything it lights. {ov-blind2}
+fix: The ART BlindOne is LED and still wants 3 m to what it lights. {ov-blind3}
+stop: Moving it is a job for the lighting crew. {ov-blind1}
+
+@ov-px-color
+why: The red, green and blue parts are not wired in the same order on every strip. {ov-adacfg}
+fix: Set the picker to solid red and change the order until the strip is red. {ov-adacfg}
+also: Colors look random, not just swapped :: Odd mixes all over :: The strip type is wrong, such as RGB against RGBW. Pick the right one {ov-adacfg}
+
+@ov-px-none
+fix: Strips are not always marked well. Try the data wire on the other end. {ov-adacfg}
+see: ov-px-hot
+
+@ov-px-after
+why: Each pixel passes the signal to the next one. {ov-adabest}
+fix: Build it from short sections with plugs, so one can be swapped. {ov-adabest}
+see: ov-px-half
+
+@ov-px-hot
+why: This can kill the controller quickly. {ov-adacfg}
+
+@ov-px-flick
+also: The strip and the controller have separate power supplies :: Two power bricks :: Their grounds must be joined {ov-adabest}
+
+@ov-up-music
+fix: To keep it but calm it down, lower the sensitivity. It is SenS in the menu. {ov-frpar}
+why: It reacts only to bass and drums. {ov-frpar}
+also: It also upsets the other lights on the cable :: A light in sound or auto mode can send DMX of its own :: Set it to a DMX mode, or take it off the cable {ov-frpar}
+see: ln-auto
+
+@ov-up-lost
+why: Hold keeps the last color. Black turns it off. Auto runs a built-in show. {ov-frh1}
+see: ov-st-hold
+
+@ov-up-remote
+why: The remote works by infrared, so it has to be pointed at the light. {ov-frpar}
+
+@ov-pj-flip
+why: Rear flips it left to right, for a screen you shoot from behind. Upside Down flips it top to bottom, for a ceiling. {ov-epsup}
+
+@ov-pj-hot
+stop: Unplug it before you touch the filter. {ov-epfilt}
+also: You are high up :: Above 1,500 m the air is thin and cools less :: Turn on High Altitude Mode {ov-epalt ov-bqtk}
+also: Epson with its temperature and lamp lights flashing together :: Seen on an ELP-3500 :: Off, unplug, plug in, on. If it does not change, service {ov-eptemp2}
+fix: Do not wait for the message. Running hot shortens its life. {ov-epfilt}
+see: ov-pj-filter
+
+@ov-pj-filter
+stop: No canned air. Epson says it may leave something that burns, or push dust into the optics. {ov-epfilt}
+fix: Do not wash the filter in water. {ov-epfilt}
+fix: Epson suggests every 5,000 hours for its EF12, and more often in dust or smoke. {ov-epfilt}
+
+@ov-pj-fan
+why: A louder fan can be normal. Sony counts 25 C (77 F) as a normal room, and its fan speeds up above that. {ov-sonyfan2}
+fix: Sony: Projection Setting, Light Settings, Light Output Mode. Standard is one of the loud ones. {ov-sonyfan}
+see: ov-pj-hot
+
+@ov-pj-sun
+why: BenQ suggests 3,000 lumens or more once there is light in the room, against 1,500 to 2,000 for a dark one. {ov-bqlum}
+see: pj-dim pw-washed
+
+@ov-pj-off
+why: BenQ's timer can be set from 3 to 30 minutes, or turned off. {ov-bqtk}
+fix: Epson's A/V Mute Timer turns it off after 30 minutes on mute. The Lens Cover Timer does the same with the cover closed. {ov-epeco}
+fix: Pressed power again and nothing happens: a BenQ ignores you while it cools, about 90 seconds. {ov-bqtk}
+
+@ov-pj-lamp
+why: The light source gets extremely hot. It needs about 45 minutes to cool before anyone takes it out. {ov-bqtk}
+fix: The hours are in the Information menu, under Light Source Usage Time. {ov-bqtk}
+fix: ECO and the other lamp-saving modes make a lamp last longer. {ov-bqtk ov-epeco}
+see: pj-dim
+
+@ov-pj-center
+also: Several projectors share one picture and it is wrong :: More than one projector :: Epson: set Screen Type to 16:9 in the Installation menu {eps-part}
+see: pj-keystone pw-cut
+
+@ov-lw-dead
+why: Move the module and the dots go with it. That is how the crew knows. {ov-dakdead}
+also: One bad tile discolors its neighbors :: They share a board :: The crew swaps tiles until the bad one shows {ov-dakcol}
+stop: The wall crew does this, not the VJ. {ov-dakdead}
+see: lw-one lw-red
+
+@ov-lw-bright
+also: Bands show in soft fades after it was turned down :: Dark parts look worst :: Turning it down at the processor throws away fine steps {ov-digiled}
+also: The wall is outdoors and looks dull :: Daylight :: An indoor wall runs about 800 to 1,200 nits. Direct sun takes 4,000 or more {ov-4wall}
+see: lw-wash
+
+@ov-lw-moire
+why: It is worst where one LED and one sensor dot are close to the same size. Zoom slowly and you see it come and go. {ov-pana}
+fix: A longer lens and an open iris both leave the wall softer. {ov-pana}
+see: lw-cam
+
+@ov-tv-demo
+why: The mode is meant for shops. {ov-samdemo}
+fix: Menus differ by model. Older ones are in the manual. {ov-samdemo}
+
+@ov-tv-off
+also: The standby light flashes when it goes off :: Look at the light :: Samsung says the TV is faulty. Book a repair {ov-samoff}
+also: It happened once only :: A sleep timer :: Settings, General, System Manager, Time, Sleep Timer, Off {ov-samoff}
+also: It goes on and off with the box plugged into it :: Anynet+ is on :: Turn Anynet+ off in External Device Manager {ov-samoff}
+see: ov-tv-lg
+
+@ov-tv-lg
+why: The case LG saw was a Bose sound bar. After 20 minutes with nothing to play it told the TV to go off too. {ov-lgoff}
+also: It turns off suddenly :: The TV is hot inside :: Its protection may have shut it down {ov-lgoff}
+also: A timer was set :: Look at Power Off Timer :: Turn it off {ov-lgoff}
+
+@ov-tv-edge
+why: TVs do this to hide rough edges in broadcast pictures. {ov-nvover}
+fix: You have it right when the whole taskbar is visible. {ov-nvover}
+fix: Still wrong: look for HD Size or Display Area in the picture menu. {ov-nvover}
+see: pw-cut
+
+@ov-lg-none
+also: The screen shows the picture, but wrong :: The link light is fine :: The laptop, extender and screen must all support that size {ov-bzb}
+also: The green link light is steady and the yellow one is dark :: No HDMI is reaching the sender :: Check the HDMI cable and the laptop {ov-bzb}
+fix: BZBGEAR: solid yellow is HDMI with copy protection, flashing yellow is HDMI without it. {ov-bzb}
+
+@ov-lg-sdi
+why: The lock light is on when SDI is coming in and an HDMI screen is connected. Off means neither. {ov-bmconv}
+also: The lock light flashes on a model with two SDI inputs :: It is on the spare input :: The main SDI feed failed {ov-bmconv}
+see: ov-lg-level
+
+@ov-lg-level
+fix: Use the Blackmagic Converters Setup app, with the converter on USB. {ov-bmconv}
+fix: Models with an SDI loop out can change the level there. {ov-bmconv}
+
+@ov-lg-far
+why: 12G runs close to its limit, and past it the picture fails suddenly. 3G has more room. {ov-bel12}
+fix: Cable tables count the cable only. Connectors and joins take more off. {ov-bel12}
+
+@ov-lg-usb
+why: Kramer puts plain USB 3.0 cable at about 2 m, and sells an active one up to 15 m. {ov-krusb3}
+fix: Run a power extension to the computer, not a USB extension to the camera. {ov-plusb}
+see: vi-lag
+
+@ov-sh-saver
+why: The password after it is a separate box called "On resume, display logon screen". {ov-mssaver}
+also: The screen turns off or the laptop sleeps :: No screen saver first :: Settings, System, Power & battery. Lengthen the screen and sleep times {ov-mspower}
+see: vs-saver vs-lock
+
+@ov-sh-mouse
+fix: On a Mac, Control and H hides it when the mouse moves. {ov-ppkeys}
+fix: B makes the screen black, and B again brings the slide back. {ov-ppkeys}
+see: vs-cursor
+
+@ov-sh-loop
+why: Kiosk mode turns on "Loop continuously until 'Esc'" for you. {ov-ppself}
+
+@ov-sh-count
+why: A 15 minute countdown with a Stop Time of 5 minutes runs from 20 to 5. {ov-vmtitle}
+fix: Set to mm:ss, the hours are added to the minutes, so two hours shows as 120. {ov-vmtitle}
+
+@ov-sh-pro
+also: It has to hit zero at an exact time :: Midnight, or doors :: Use Countdown to Time, not the plain timer {ov-ppcount}
+fix: Five minutes is typed 5:00. It fills in the zeros. {ov-ppcount}
+
+@ov-sh-words
+also: Words lag on the TV :: The link is wireless :: Use an HDMI cable {ov-kfwin}
+fix: The HDMI cable usually carries the sound too. For a mixer, use the laptop's sound output instead. {ov-kfscr}
+see: ov-sh-sound
+
+@ov-sh-sound
+also: You want the sound out of the screen :: Its name is not picked in Sound :: Pick the HDMI device under Output {ov-samhdmi}
+also: The output you want is not in the list :: Windows only :: More sound settings, Playback, Properties. Check it was not disabled {ov-winsnd}
+see: vi-sound
+
+@ov-mu-yt
+why: YouTube scans every live stream while it runs. {ov-ytlive}
+also: The live went fine and a claim came later :: You kept the video :: Those claims are only made after the stream ends {ov-ytlive}
+also: You have a license for the music :: Your channel is not on the owner's allowlist :: Ask the owner to add it through Content ID {ov-ytlive}
+see: ov-mu-ytend
+
+@ov-mu-ytend
+why: A Community Guidelines strike ends it as well as a copyright one. {ov-ytlive}
+
+@ov-mu-ig
+why: The rules are the same on both, for live and recorded, and for every kind of account. {ov-igblog}
+why: Music is not available on them in every country, so a video with recorded music can be missing in some. {ov-igblog}
+fix: Short clips are safer than whole tracks. {ov-igblog}
+
+@ov-mu-tw
+why: As of December 2026, by a third-party guide. Twitch's own rights pages would not open. {ov-twdj}
+fix: You do not have to be an Affiliate or Partner. {ov-twdj}
+fix: Unreleased music can end the stream or suspend the channel. {ov-twdj}
+fix: Do not play whole albums or a set of one artist. {ov-twdj}
+
+@ov-mu-mix
+fix: The address is rtmp://rtmp.mixcloud.com/broadcast. The key is on the stream setup page. {ov-mxblog}
+fix: Somebody else has the key: press Reset stream key. {ov-mxblog}
+
+@ov-ph-crop
+fix: As of November 2022, when the page was written, not every account had Live Producer. {ov-igprod}
+fix: Choose Practice first. It goes out to nobody. {ov-igprod}
+fix: End it on Instagram before you stop the encoder, or the last frame stays up. {ov-igprod}
+see: ov-li-igkey
+
+@ov-ph-yt
+fix: The phone needs Android 8 or iOS 8, or newer. {ov-ytvert}
+
+@ov-ph-ig
+why: This is from a third-party guide, checked in December 2026. Instagram's own help page would not open. {ov-igup}
+fix: Under 16, a parent has to allow it. {ov-igup}
+
+@ov-ph-fb
+why: Both rules have been there since June 2024. {ov-fbspec}
+
+@ov-ph-both
+fix: Make an upright copy of each scene. The plugin links them, so both change together. {ov-elgvert}
+fix: Check both in Preview for cut-off heads and text before you go live. {ov-elgvert}
+
+@ov-li-fbkey
+also: The picture is in Facebook's preview but not on the page :: Nobody pressed Go Live :: Press it. You have five hours from the preview {ov-haivfb}
+also: Several Facebook live pages are open :: It behaves oddly :: Close them all and open one {ov-haivfb}
+also: The venue's network blocks it :: Works on another network :: It needs TCP port 1935 {ov-haivfb}
+
+@ov-li-fbend
+fix: Facebook asks for a keyframe every 2 seconds, never more than 4. {ov-fbspec}
+fix: 1080p at 30 frames wants 3,000 to 6,000 kbps. 720p at 30 wants 1,500 to 4,000. {ov-fbspec}
+
+@ov-li-slow
+why: YouTube recommends 14 Mbps for 1080p at 30 frames and 8 for 720p. The numbers in the row are its minimum. {ov-ytbackup}
+fix: Test with sound and movement like the real show. {ov-ytbackup}
+see: st-drop
+
+@ov-li-left
+why: OBS shows left first and right second. Viewers hear them the same way. {ov-obsaud}
+
+@ov-li-loud
+fix: The mixer has a gain for each source and a master. Set those before you touch OBS. {ov-obsaud}
+fix: In Windows, set the recording level of the device to about 0 dB. {ov-obsaud}
+fix: Record a bit first and listen back. {ov-obsaud}
+see: st-quiet
+
+@ov-li-sync
+also: It starts in time, then slides :: Worse the longer it runs :: Set OBS and the computer both to 48 kHz {ov-plugsync}
+fix: Record a clap on camera and play it back. {ov-plugsync}
+
+@ov-li-backup
+why: The guide used here reports about two minutes before YouTube switches over. {ov-ytbk}
+also: On Facebook :: It has a backup feed too :: Turn it on before any video is sent. After a switch it stays on the backup {ov-fbback}
+fix: Stop the main encoder in rehearsal and time it. {ov-ytbk}

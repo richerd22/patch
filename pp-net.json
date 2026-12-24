@@ -1,0 +1,352 @@
+[
+ {
+  "id": "pp-captive",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-captive",
+  "symptom": "Joined the venue or hotel Wi-Fi and the login page never shows",
+  "likely_cause": "The network wants you to log in or accept terms first",
+  "first_try": "iPhone: Settings, Wi-Fi, tap the network and wait for the login page",
+  "next_try": "Tap the More Info button next to the name, then Join Network",
+  "sources": [
+   {
+    "title": "Apple: captive Wi-Fi networks",
+    "url": "https://support.apple.com/en-us/102554",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If you press Cancel before you log in, the phone leaves the network."
+  ],
+  "other_causes": [
+   {
+    "cause": "It said No Internet and you kept the network",
+    "how_to_tell": "You chose to use it without internet, which turns Auto-Login off",
+    "what_to_do": "Turn Auto-Login on again under More Info"
+   }
+  ],
+  "see_rows": [
+   "wf-nonet",
+   "on-hotspot"
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102554"
+  ]
+ },
+ {
+  "id": "pp-reboot",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-reboot",
+  "symptom": "Wi-Fi works, internet is dead for everybody",
+  "likely_cause": "The link to the internet provider needs a fresh start",
+  "first_try": "Ask first. Then unplug the router, then the modem, and wait 30 seconds",
+  "next_try": "Modem in first. When its lights stop blinking, the router. Give it a few minutes",
+  "sources": [
+   {
+    "title": "Microsoft: fix Wi-Fi connection issues in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Everyone on that Wi-Fi drops off while it restarts, the card readers too."
+  ],
+  "see_rows": [
+   "pp-resetbtn",
+   "wf-nonet"
+  ],
+  "more_to_try": [
+   "Modem lights still on after you unplug it? Some have a backup battery. Take it out, and put it back before you plug in."
+  ],
+  "when_to_stop": [
+   "Unplug it. Do not hold the reset button."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+   "https://www.tp-link.com/us/support/faq/497/"
+  ]
+ },
+ {
+  "id": "pp-resetbtn",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-resetbtn",
+  "symptom": "Someone held the router's reset button and the Wi-Fi name is gone",
+  "likely_cause": "That was a factory reset. It wipes every setting",
+  "first_try": "The default login is on the label under a TP-Link router",
+  "next_try": "It needs the internet settings again, or a saved backup file",
+  "sources": [
+   {
+    "title": "TP-Link: factory reset your router",
+    "url": "https://www.tp-link.com/us/support/faq/497/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On TP-Link routers it takes more than 10 seconds on the button. The WPS button can be the same one."
+  ],
+  "see_rows": [
+   "pp-reboot"
+  ],
+  "more_sources": [
+   "https://www.tp-link.com/us/support/faq/497/"
+  ]
+ },
+ {
+  "id": "pp-tworouters",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-tworouters",
+  "symptom": "You added your own router and half the gear cannot see the other half",
+  "likely_cause": "Two routers make two private networks",
+  "first_try": "Put everything that has to talk on one router",
+  "next_try": "Set the second to access point mode, or the first to bridge mode",
+  "sources": [
+   {
+    "title": "Netgear: What is double NAT",
+    "url": "https://kb.netgear.com/30186/What-is-Double-NAT",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Netgear: fixing double NAT",
+    "url": "https://kb.netgear.com/30187/How-to-fix-issues-with-Double-NAT",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each router makes its own network. Netgear calls it double NAT."
+  ],
+  "see_rows": [
+   "nw-self",
+   "nw-all"
+  ],
+  "more_to_try": [
+   "You only need more sockets? A plain network switch does that."
+  ],
+  "more_sources": [
+   "https://kb.netgear.com/30186/What-is-Double-NAT",
+   "https://kb.netgear.com/30187/How-to-fix-issues-with-Double-NAT"
+  ]
+ },
+ {
+  "id": "pp-wifidrop",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-wifidrop",
+  "symptom": "Wi-Fi keeps dropping. The cable is fine",
+  "likely_cause": "Interference, a bad spot for the router, or crowded channels",
+  "first_try": "Move the router up high, away from microwaves, fridges and Bluetooth gear",
+  "next_try": "Join the 5 GHz band",
+  "sources": [
+   {
+    "title": "TP-Link: fix unstable Wi-Fi",
+    "url": "https://www.omadanetworks.com/cz/support/faq/722/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wf-24",
+   "wf-wide",
+   "wf-full"
+  ],
+  "more_to_try": [
+   "Test with a cable to the router first. If that drops too, it is not the Wi-Fi.",
+   "In a TP-Link router, set the channel width to 20 MHz, update the firmware, and last turn off Smart Connect."
+  ],
+  "more_sources": [
+   "https://www.omadanetworks.com/cz/support/faq/722/"
+  ]
+ },
+ {
+  "id": "pp-tablet",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-tablet",
+  "symptom": "Setting up a router for a tablet mixer",
+  "likely_cause": "Hundreds of phones will try to join it",
+  "first_try": "Hide the network name, set a password, use 5 GHz",
+  "next_try": "Put it above people's heads. One engineer uses a stand at about 7 feet (2 m)",
+  "sources": [
+   {
+    "title": "ProSoundWeb: tablet mixing",
+    "url": "https://www.prosoundweb.com/taking-full-advantage-ways-to-thrive-when-tablet-mixing/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some mixers have no login of their own. Anyone on that Wi-Fi could take over the mix."
+  ],
+  "other_causes": [
+   {
+    "cause": "The tablet battery runs low",
+    "how_to_tell": "Remote apps use a lot. One engineer gets about 4 hours",
+    "what_to_do": "A power bank in a pocket gives about 4 more. Carry a second one"
+   }
+  ],
+  "see_rows": [
+   "wf-control",
+   "wf-24"
+  ],
+  "more_to_try": [
+   "Write the name and password on the bottom of the router, not the top."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/taking-full-advantage-ways-to-thrive-when-tablet-mixing/"
+  ]
+ },
+ {
+  "id": "pp-hotspot",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-hotspot",
+  "symptom": "iPhone hotspot does not show up on the laptop",
+  "likely_cause": "It is switched off, or the carrier does not allow it",
+  "first_try": "Settings, Personal Hotspot, Allow Others to Join. Stay on that screen",
+  "next_try": "Turn on Maximize Compatibility if you have it. Or use a USB cable",
+  "sources": [
+   {
+    "title": "Apple: If Personal Hotspot isn't working",
+    "url": "https://support.apple.com/en-us/119837",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The carrier may limit how many devices can join."
+  ],
+  "see_rows": [
+   "on-hotspot"
+  ],
+  "more_to_try": [
+   "Check that Cellular Data is on. Restart both devices.",
+   "Look for the name of the iPhone in the Wi-Fi list. The password is on the hotspot screen."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/119837"
+  ]
+ },
+ {
+  "id": "pp-nocall",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-nocall",
+  "symptom": "No phone signal in the basement and you need to call",
+  "likely_cause": "No coverage down there",
+  "first_try": "Join the venue Wi-Fi. iPhone: Settings, Cellular, Wi-Fi Calling",
+  "next_try": "Move, or go outside",
+  "sources": [
+   {
+    "title": "Apple: Wi-Fi Calling",
+    "url": "https://support.apple.com/en-us/108066",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: fix internet problems on Android",
+    "url": "https://support.google.com/android/answer/2651367",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Emergency calls may use Wi-Fi Calling too if there is no cell service."
+  ],
+  "see_rows": [
+   "on-ph-nosignal"
+  ],
+  "more_to_try": [
+   "Set it up before the night. It can ask for your address for emergency services.",
+   "Android: airplane mode on, wait 10 seconds, off."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/108066",
+   "https://support.google.com/android/answer/2651367"
+  ]
+ },
+ {
+  "id": "pp-streamset",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-streamset",
+  "symptom": "You plan to play the whole set from streaming on venue Wi-Fi",
+  "likely_cause": "One lost connection and you have no tracks",
+  "first_try": "Put the tracks you cannot do without on the machine or a stick, as files",
+  "next_try": "A backup on a second device or drive",
+  "sources": [
+   {
+    "title": "VirtualDJ: preparing wedding playlists",
+    "url": "https://virtualdj.com/articles/how-to-prepare-wedding-playlists",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "rekordbox",
+    "how_to_tell": "Streaming tracks cannot be exported to a stick or played over LINK EXPORT",
+    "what_to_do": "Buy the files you cannot do without"
+   }
+  ],
+  "see_rows": [
+   "co-stream",
+   "sw2-rb-noexport",
+   "on-hotspot"
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20240910072120/rekordbox7.0.3_streaming_service_usage_guide_EN.pdf"
+  ]
+ },
+ {
+  "id": "pp-reader",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-reader",
+  "symptom": "Card reader will not connect. Square, over Bluetooth",
+  "likely_cause": "Flat battery, too far away, or Bluetooth is stuck",
+  "first_try": "Bring it within 10 feet (3 m). Turn the phone's Bluetooth off and on",
+  "next_try": "Charge it 20 minutes, then hold its button for 20 seconds",
+  "sources": [
+   {
+    "title": "Square: reader Bluetooth troubleshooting",
+    "url": "https://squareup.com/help/us/en/article/8299-troubleshoot-bluetooth-pairing-on-square-reader",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Metal between the reader and the phone gets in the way of Bluetooth."
+  ],
+  "other_causes": [
+   {
+    "cause": "A Stripe smart reader on Wi-Fi",
+    "how_to_tell": "It does not do Wi-Fi 6, or networks without a password",
+    "what_to_do": "Give it a password-protected network, the same one as the till"
+   }
+  ],
+  "see_rows": [
+   "pp-readerlost",
+   "on-cards"
+  ],
+  "more_to_try": [
+   "Hold the button until the red lights stop flashing, then let go."
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/8299-troubleshoot-bluetooth-pairing-on-square-reader",
+   "https://docs.stripe.com/terminal/network-requirements"
+  ]
+ },
+ {
+  "id": "pp-readerlost",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pp-readerlost",
+  "symptom": "Taking card payments offline and somebody wants to reset the app",
+  "likely_cause": "Payments not yet uploaded live on that device",
+  "first_try": "Do not sign out, delete the app or factory reset. Those payments are lost for good",
+  "next_try": "Get it online. Square gives you 72 hours from the first one",
+  "sources": [
+   {
+    "title": "Square: reader Bluetooth troubleshooting",
+    "url": "https://squareup.com/help/us/en/article/8299-troubleshoot-bluetooth-pairing-on-square-reader",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "You may restart the phone or the reader. Turn it on again, or the payments do not go through."
+  ],
+  "see_rows": [
+   "on-cards",
+   "on-cards-tap"
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/8299-troubleshoot-bluetooth-pairing-on-square-reader"
+  ]
+ }
+]

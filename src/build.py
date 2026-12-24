@@ -72,7 +72,7 @@ for f in sorted(glob.glob(f"{R}/frag/*-sources.tsv")):
         if p[0] in src and src[p[0]]["url"] != p[2]:
             problems.append(f"source key {p[0]} used for two URLs")
         src.setdefault(p[0], {"title": p[1], "url": p[2], "kind": p[3], "opened": p[4]})
-KIND = {"maker": "Maker", "standard": "Standard", "regulator": "Regulator or public body", "third": "Third party", "forum": "Forum", "mirror": "Maker document, hosted elsewhere"}
+KIND = {"maker": "Maker", "standard": "Standard", "regulator": "Regulator or public body", "health": "First aid or health charity", "third": "Third party", "forum": "Forum", "mirror": "Maker document, hosted elsewhere"}
 order, missing = {}, set()
 
 
