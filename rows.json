@@ -427,5 +427,1703 @@
     "opened": "2026-12-24"
    }
   ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-new-dj",
+  "url": "https://patch.cold.fyi/no-sound/#ns-new-dj",
+  "symptom": "Next DJ plugs in, nothing comes out",
+  "likely_cause": "The channel's input selector is still on the last source",
+  "first_try": "Set the selector to the input they plugged into: line, phono, digital or USB",
+  "next_try": "Raise the trim until the channel meter peaks around 0 dB",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-everything",
+  "url": "https://patch.cold.fyi/no-sound/#ns-everything",
+  "symptom": "Nothing from any channel",
+  "likely_cause": "Master down, master muted, or the PA has no power",
+  "first_try": "Raise the master fader slowly and release any mute",
+  "next_try": "Check every box has a power light, then the cables between mixer and amps",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-one-side",
+  "url": "https://patch.cold.fyi/no-sound/#ns-one-side",
+  "symptom": "Only the left or only the right side plays",
+  "likely_cause": "A cable. Yamaha calls cables the first suspect",
+  "first_try": "Reseat both ends of the cable to the dead side, with the amps off",
+  "next_try": "Swap left and right at the mixer output. If the dead side moves, the cable between mixer and amp is bad",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-side-stays",
+  "url": "https://patch.cold.fyi/no-sound/#ns-side-stays",
+  "symptom": "Swapped left and right at the mixer, the dead side did not move",
+  "likely_cause": "The amp channel or speaker on that side",
+  "first_try": "Check the volume control on that amp or powered speaker",
+  "next_try": "Check the amp is not in protect, then swap the speaker cables at the amp with it switched off",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-speakon",
+  "url": "https://patch.cold.fyi/no-sound/#ns-speakon",
+  "symptom": "One speaker dead after someone moved it",
+  "likely_cause": "Speaker connector not turned until it locks",
+  "first_try": "Turn the amp off, push the Speakon in and twist until it locks",
+  "next_try": "Try the cable from the other side",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-laptop-itself",
+  "url": "https://patch.cold.fyi/no-sound/#ns-laptop-itself",
+  "symptom": "Music comes out of the laptop, not the PA",
+  "likely_cause": "The laptop is still set to its own speakers",
+  "first_try": "In the DJ software, pick the mixer or interface as the audio device",
+  "next_try": "On a Mac: System Settings, Sound, Output. On Windows: the speaker icon, then the arrow beside the volume slider",
+  "sources": [
+   {
+    "title": "Apple: Play sound through multiple devices / change sound output settings",
+    "url": "https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Fix sound or audio problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-hdmi",
+  "url": "https://patch.cold.fyi/no-sound/#ns-hdmi",
+  "symptom": "Laptop sound vanished when the projector or screen was plugged in",
+  "likely_cause": "The computer picked the display as its sound output",
+  "first_try": "Pick the audio interface again as the output",
+  "next_try": "Set it as the default device in the system sound settings",
+  "sources": [
+   {
+    "title": "Microsoft: Fix sound or audio problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-rekordbox",
+  "url": "https://patch.cold.fyi/no-sound/#ns-rekordbox",
+  "symptom": "rekordbox plays, no sound",
+  "likely_cause": "Wrong audio device, or a mixer mode that does not match the setup",
+  "first_try": "[Preferences] > [Audio] > [Audio], check the device",
+  "next_try": "In PERFORMANCE mode check [Mixer Mode] and [Output channels] on the same tab",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-usb-mixer",
+  "url": "https://patch.cold.fyi/no-sound/#ns-usb-mixer",
+  "symptom": "Laptop is on the mixer by USB, waveforms move, channel meter does not",
+  "likely_cause": "The channel is not switched to USB, or the software is sending to another device",
+  "first_try": "Set the channel's input selector to the USB port the laptop is in",
+  "next_try": "Select the mixer in the software's audio settings. Plug in direct, not through a hub",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-djay-route",
+  "url": "https://patch.cold.fyi/no-sound/#ns-djay-route",
+  "symptom": "djay plays from the wrong output, or one deck only in the left or right",
+  "likely_cause": "Mixer mode was changed by hand and no longer matches the hardware",
+  "first_try": "Settings > Audio Devices > Reset to Defaults",
+  "next_try": "Reselect the output device",
+  "sources": [
+   {
+    "title": "Algoriddim: How to set up audio and pre-cueing in djay",
+    "url": "https://help.algoriddim.com/topic/first-steps/audio-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-vdj-asio",
+  "url": "https://patch.cold.fyi/no-sound/#ns-vdj-asio",
+  "symptom": "VirtualDJ says \"Error in ASIO Sound Driver\"",
+  "likely_cause": "Sound settings do not match the sound card",
+  "first_try": "Connect the sound card before starting VirtualDJ, then check CONFIG > Sound Setup",
+  "next_try": "On Windows, set the default playback device back to the built-in card. Being the default can stop a card running as ASIO",
+  "sources": [
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-controller-master",
+  "url": "https://patch.cold.fyi/no-sound/#ns-controller-master",
+  "symptom": "Controller, channel fader up, no sound",
+  "likely_cause": "The master gain on the controller is down",
+  "first_try": "Turn up the master gain",
+  "next_try": "Check the speakers are on the master output pair",
+  "sources": [
+   {
+    "title": "Numark: Mixtrack Pro troubleshooting guide",
+    "url": "https://www.numark.com/images/product_downloads/Mixtrack_Pro_Troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-booth-only",
+  "url": "https://patch.cold.fyi/no-sound/#ns-booth-only",
+  "symptom": "Room is fine, the booth monitor is silent",
+  "likely_cause": "Booth level is down, or the booth output is attenuated in the menu",
+  "first_try": "Turn up the booth level knob",
+  "next_try": "On a DJM, check [BOOTH OUT] [ATT.] in the Utility settings, then the monitor's own power and volume",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-dirty-plug",
+  "url": "https://patch.cold.fyi/no-sound/#ns-dirty-plug",
+  "symptom": "Sound comes back when the plug is wiggled",
+  "likely_cause": "Dirt on the plug, or a worn RCA",
+  "first_try": "Wipe the plug and socket and reseat",
+  "next_try": "Move to a balanced output if the mixer has one. RCA grounds wear loose under heavy use",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-aux-monitor",
+  "url": "https://patch.cold.fyi/no-sound/#ns-aux-monitor",
+  "symptom": "A stage monitor on an aux send is silent, the PA is fine",
+  "likely_cause": "The aux send is down on the channel or at its master",
+  "first_try": "Set the channel's aux send to 12 o'clock and bring up the aux master slowly",
+  "next_try": "Check the aux is pre-fader, then swap aux output cables",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "no-sound",
+  "chapter": "no-sound",
+  "id": "ns-loud-tab",
+  "url": "https://patch.cold.fyi/no-sound/#ns-loud-tab",
+  "symptom": "Windows laptop, one app silent",
+  "likely_cause": "That app is muted in the volume mixer",
+  "first_try": "Open the volume mixer from the speaker icon and look for a muted slider",
+  "next_try": "Check the device is enabled under More sound settings",
+  "sources": [
+   {
+    "title": "Microsoft: Fix sound or audio problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-cue-off",
+  "url": "https://patch.cold.fyi/headphones/#hp-cue-off",
+  "symptom": "No sound in the headphones, PA is fine",
+  "likely_cause": "The channel's cue button is not on",
+  "first_try": "Press the cue button on the channel you want. It should light",
+  "next_try": "Turn the headphone level up slowly",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-mix-master",
+  "url": "https://patch.cold.fyi/headphones/#hp-mix-master",
+  "symptom": "You hear what the room hears, not the next track",
+  "likely_cause": "The cue/master knob is turned all the way to master",
+  "first_try": "Turn it toward cue",
+  "next_try": "Check the cue button is lit on the right channel",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-mix-cue",
+  "url": "https://patch.cold.fyi/headphones/#hp-mix-cue",
+  "symptom": "You hear the next track but not the room",
+  "likely_cause": "The cue/master knob is all the way to cue",
+  "first_try": "Bring it back toward the middle",
+  "next_try": "On a mixer with a master cue button, press it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-level",
+  "url": "https://patch.cold.fyi/headphones/#hp-level",
+  "symptom": "Cue is lit, still silent",
+  "likely_cause": "Headphone level is at zero",
+  "first_try": "Turn it up from zero with the headphones off your ears",
+  "next_try": "Check the plug is pushed all the way in",
+  "sources": [
+   {
+    "title": "DJUCED: headphone and output setup",
+    "url": "https://www.djuced.com/?p=7464",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-ab",
+  "url": "https://patch.cold.fyi/headphones/#hp-ab",
+  "symptom": "Cue is lit, headphones silent, two-headphone mixer",
+  "likely_cause": "CUE A feeds PHONES A and CUE B feeds PHONES B. The wrong one is pressed",
+  "first_try": "Press the cue button for the socket you are in",
+  "next_try": "Move the plug to the other socket",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-split",
+  "url": "https://patch.cold.fyi/headphones/#hp-split",
+  "symptom": "Cue in one ear, the room in the other",
+  "likely_cause": "Split cue is on. On a DJM the button is MONO SPLIT",
+  "first_try": "Turn the split button off",
+  "next_try": "On a DJM-A9 the default for each socket is also set in the Utility menu",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-one-ear",
+  "url": "https://patch.cold.fyi/headphones/#hp-one-ear",
+  "symptom": "One ear dead, split is off",
+  "likely_cause": "A half-seated plug, the adapter or the headphones",
+  "first_try": "Reseat the plug, then try without the adapter",
+  "next_try": "Try another pair",
+  "sources": [
+   {
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-dead",
+  "url": "https://patch.cold.fyi/headphones/#hp-dead",
+  "symptom": "Nothing at all, every setting looks right",
+  "likely_cause": "Dead headphones or adapter",
+  "first_try": "Try another pair in the same socket",
+  "next_try": "Try the headphones on a phone. If they work, the mixer's socket is the fault",
+  "sources": [
+   {
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-trim",
+  "url": "https://patch.cold.fyi/headphones/#hp-trim",
+  "symptom": "Cue is lit but very faint",
+  "likely_cause": "The channel trim is down. Cue is taken before the fader, not before the trim",
+  "first_try": "Raise the trim until the meter peaks around 0 dB",
+  "next_try": "Check the cue/master knob",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-traktor",
+  "url": "https://patch.cold.fyi/headphones/#hp-traktor",
+  "symptom": "Traktor: no headphone signal",
+  "likely_cause": "Output Monitor is not set to the headphone outputs",
+  "first_try": "Preferences > Output Routing, set Output Monitor left and right to the headphone channels",
+  "next_try": "Turn on the headphones button for that deck in the Mixer layout. Check MIX and VOL",
+  "sources": [
+   {
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-djuced",
+  "url": "https://patch.cold.fyi/headphones/#hp-djuced",
+  "symptom": "DJUCED: no headphone signal",
+  "likely_cause": "Headphones not assigned to their own outputs",
+  "first_try": "Audio tab: Master to Outputs 1-2, Headphones to Outputs 3-4",
+  "next_try": "Reset the audio settings to default",
+  "sources": [
+   {
+    "title": "DJUCED: headphone and output setup",
+    "url": "https://www.djuced.com/?p=7464",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-djay",
+  "url": "https://patch.cold.fyi/headphones/#hp-djay",
+  "symptom": "djay: no headphones icon in the toolbar",
+  "likely_cause": "Pre-cueing is not available on this setup. It needs a second output, or a split cable, and a PRO subscription",
+  "first_try": "Settings > Audio Devices, check Pre-Cueing",
+  "next_try": "With one stereo output, choose Split Output and use a DJ split cable",
+  "sources": [
+   {
+    "title": "Algoriddim: How to set up audio and pre-cueing in djay",
+    "url": "https://help.algoriddim.com/topic/first-steps/audio-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-in-master",
+  "url": "https://patch.cold.fyi/headphones/#hp-in-master",
+  "symptom": "The room hears your cue",
+  "likely_cause": "Speakers are plugged into the wrong output pair, or the software sends both to one pair",
+  "first_try": "Check the speakers are on the master output",
+  "next_try": "On Windows with a Hercules controller, install its ASIO driver and pick ASIO, not WASAPI",
+  "sources": [
+   {
+    "title": "Numark: Mixtrack Pro troubleshooting guide",
+    "url": "https://www.numark.com/images/product_downloads/Mixtrack_Pro_Troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: Preview audio is heard in the master on Windows",
+    "url": "https://www.djuced.com/?p=10912",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-fx",
+  "url": "https://patch.cold.fyi/headphones/#hp-fx",
+  "symptom": "Echo or reverb is in the room but not in your headphones",
+  "likely_cause": "The effect is applied after the fader. Cue is taken before it",
+  "first_try": "Turn on the master cue and bring the cue/master knob toward master",
+  "next_try": "Leave it. The effect is working",
+  "sources": [
+   {
+    "title": "DJUCED: Post-fader effects explained",
+    "url": "https://www.djuced.com/kb/i-cant-hear-some-effects-in-my-headphones-why-post-fader-effects-explained/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "headphones",
+  "chapter": "headphones",
+  "id": "hp-both-cues",
+  "url": "https://patch.cold.fyi/headphones/#hp-both-cues",
+  "symptom": "Two tracks in the headphones at once",
+  "likely_cause": "Cue is still on for the channel that is playing",
+  "first_try": "Turn off the cue button on the channel that is out in the room",
+  "next_try": "Turn the cue/master knob back toward cue",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-master-red",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-master-red",
+  "symptom": "Distorted in the whole room, mixer in the red",
+  "likely_cause": "Master output too hot",
+  "first_try": "Turn the master down until the peaks sit around 0 dB",
+  "next_try": "Then turn the PA up at the amps or processor, by whoever runs it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-channel-red",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-channel-red",
+  "symptom": "One channel distorted, others clean",
+  "likely_cause": "Trim too high on that channel",
+  "first_try": "Turn the trim down until peaks sit around 0 dB",
+  "next_try": "Lower the output of the source if the trim is already low",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-green-dirty",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-green-dirty",
+  "symptom": "Meters look fine, still distorted",
+  "likely_cause": "Distorted before it reached the mixer, or after it",
+  "first_try": "Listen in the headphones. Dirty there means the source or the file",
+  "next_try": "Clean there means the amps, the processor or a speaker",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "My New Microphone: Loudspeaker blow-out",
+    "url": "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-line-phono",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-line-phono",
+  "symptom": "Loud, harsh and bassy from a CD player or laptop",
+  "likely_cause": "A line-level source in a phono input",
+  "first_try": "Set the input switch to line, or move the plug to the line input",
+  "next_try": "Trim down first. It will be loud",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-phono-line",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-phono-line",
+  "symptom": "Turntable is distorted and the trim does nothing",
+  "likely_cause": "The turntable has its own phono stage and is plugged into PHONO",
+  "first_try": "Move it to a LINE input",
+  "next_try": "Or set the turntable's PHONO/LINE switch to PHONO",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-250MK2 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/642661-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-vocals-gone",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-vocals-gone",
+  "symptom": "Music plays but the vocals are missing or far away",
+  "likely_cause": "A stereo signal went into one mono balanced input, so left and right cancel",
+  "first_try": "Unplug one side. If the vocal comes back, that is it",
+  "next_try": "Split left and right to two inputs, or two speakers",
+  "sources": [
+   {
+    "title": "JBL Professional: Phase cancellation, balanced vs stereo",
+    "url": "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-aux-cable",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-aux-cable",
+  "symptom": "A phone on a mini-jack cable into a powered speaker sounds hollow",
+  "likely_cause": "Same thing. A stereo plug fits a balanced socket and is wired differently",
+  "first_try": "Use a cable that splits to two mono plugs",
+  "next_try": "Go through a mixer channel instead",
+  "sources": [
+   {
+    "title": "JBL Professional: Phase cancellation, balanced vs stereo",
+    "url": "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-no-highs",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-no-highs",
+  "symptom": "One speaker is dull, no cymbals",
+  "likely_cause": "Dead tweeter or horn in that box",
+  "first_try": "Listen close to that box and then to its twin",
+  "next_try": "Swap the feed between the two. If the dullness stays with the box, it needs service",
+  "sources": [
+   {
+    "title": "My New Microphone: Loudspeaker blow-out",
+    "url": "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-low-rattle",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-low-rattle",
+  "symptom": "Rattle or scraping on bass notes",
+  "likely_cause": "A damaged woofer or a loose coil",
+  "first_try": "Turn that box down and listen at low level",
+  "next_try": "If it is dirty at low level too, stop using the box",
+  "sources": [
+   {
+    "title": "My New Microphone: Loudspeaker blow-out",
+    "url": "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-too-quiet",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-too-quiet",
+  "symptom": "Clean but too quiet with the mixer at full",
+  "likely_cause": "An output attenuator, or the amps are turned down",
+  "first_try": "On a DJM check [MASTER OUT] [ATT.] in the Utility settings",
+  "next_try": "Check the amp volume, then ask who set the processor",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-crush",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-crush",
+  "symptom": "Gets louder, then stops getting louder and pumps",
+  "likely_cause": "A limiter is holding it",
+  "first_try": "Turn the mixer down until the pumping stops",
+  "next_try": "Do not change the limiter. Find who set it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-mono",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-mono",
+  "symptom": "Stereo effects do nothing, everything is in the middle",
+  "likely_cause": "An output is set to mono",
+  "first_try": "On a DJM-A9 check MONO/STEREO under [MASTER OUT]",
+  "next_try": "Leave it if the room is run in mono on purpose. Ask first",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-bt-phone",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-bt-phone",
+  "symptom": "Audio on a Mac turned thin and quiet over Bluetooth",
+  "likely_cause": "An app opened the headphones' microphone and Bluetooth dropped to its two-way mode",
+  "first_try": "Quit the app that is using the microphone",
+  "next_try": "Reselect the headphones in Sound",
+  "sources": [
+   {
+    "title": "Apple: Sound quality reduced when using Bluetooth headphones with your Mac",
+    "url": "https://support.apple.com/en-us/102217",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-record-red",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-record-red",
+  "symptom": "The recording is distorted, the room was fine",
+  "likely_cause": "Recording level too high",
+  "first_try": "Turn the recording level down until the meter stops hitting red",
+  "next_try": "Record again. A clipped file stays clipped",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-enhance",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-enhance",
+  "symptom": "Windows laptop sounds processed or pumps",
+  "likely_cause": "Audio enhancements are on",
+  "first_try": "Settings > Sound, pick the device, set Audio enhancements to Off",
+  "next_try": "Restart the DJ software",
+  "sources": [
+   {
+    "title": "Microsoft: Fix sound or audio problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-slow",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-slow",
+  "symptom": "Music sounds slow and torn up on a controller",
+  "likely_cause": "USB buffer too small for the computer",
+  "first_try": "Raise the USB buffer size or latency in the software",
+  "next_try": "Close everything else that is running",
+  "sources": [
+   {
+    "title": "Numark: Mixtrack Pro troubleshooting guide",
+    "url": "https://www.numark.com/images/product_downloads/Mixtrack_Pro_Troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-fx-return",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-fx-return",
+  "symptom": "The effects unit is distorted, the dry sound is clean",
+  "likely_cause": "The effects unit's own level is too high",
+  "first_try": "Turn down the output on the effects unit",
+  "next_try": "Then the send level into it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "sounds-wrong",
+  "chapter": "sounds-wrong",
+  "id": "sw-late-night",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-late-night",
+  "symptom": "It sounds duller and quieter than at doors, meters unchanged",
+  "likely_cause": "Your ears. They compress when it is loud for long",
+  "first_try": "Step out for a few minutes and listen again",
+  "next_try": "Do not chase it with the master. The cones are hot too",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-tap",
+  "url": "https://patch.cold.fyi/cutting-out/#co-tap",
+  "symptom": "Laptop audio drops for a split second when the bass hits",
+  "likely_cause": "Worn USB plug losing contact",
+  "first_try": "Tap the USB plugs at both ends while it plays. If it drops, change the cable",
+  "next_try": "Use another port",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-cable",
+  "url": "https://patch.cold.fyi/cutting-out/#co-cable",
+  "symptom": "Random dropouts from a laptop",
+  "likely_cause": "The USB cable",
+  "first_try": "Swap it for a short one that works. MOTU says no more than six feet (about 1.8 m)",
+  "next_try": "Plug in direct, not through a hub",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-hub",
+  "url": "https://patch.cold.fyi/cutting-out/#co-hub",
+  "symptom": "Drops out when something else is plugged in",
+  "likely_cause": "A USB hub with no power of its own",
+  "first_try": "Plug the audio device straight into the computer",
+  "next_try": "If you need a hub, use one with its own power supply",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-crackle",
+  "url": "https://patch.cold.fyi/cutting-out/#co-crackle",
+  "symptom": "Constant crackle or clicks",
+  "likely_cause": "Audio buffer too small",
+  "first_try": "Raise the buffer. 256 or 512 samples is a fair start",
+  "next_try": "One step higher again. Bigger buffers respond slower",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-home-fine",
+  "url": "https://patch.cold.fyi/cutting-out/#co-home-fine",
+  "symptom": "Works at home, glitches in the club",
+  "likely_cause": "USB run beside speaker or power cables, or a ground loop",
+  "first_try": "Move the USB cable away from speakers and power. Cross them, do not run them side by side",
+  "next_try": "Put the laptop and the mixer on the same power strip",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-vibration",
+  "url": "https://patch.cold.fyi/cutting-out/#co-vibration",
+  "symptom": "Glitches only when it is loud",
+  "likely_cause": "Vibration on the table",
+  "first_try": "Take speakers off the DJ table",
+  "next_try": "Foam or rubber feet under the gear",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-win-power",
+  "url": "https://patch.cold.fyi/cutting-out/#co-win-power",
+  "symptom": "Windows laptop drops audio on and off",
+  "likely_cause": "Windows is powering down the USB port to save energy",
+  "first_try": "Device Manager > USB Root Hub > Power Management, untick \"Allow the computer to turn off this device to save power\". Do it for each hub",
+  "next_try": "Turn off USB selective suspend in the power plan",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-power-plan",
+  "url": "https://patch.cold.fyi/cutting-out/#co-power-plan",
+  "symptom": "Windows laptop crackles on battery",
+  "likely_cause": "The power plan is set to save energy, not for audio",
+  "first_try": "Set the power plan to High Performance",
+  "next_try": "Plug the charger in. If that adds a whine, see hum",
+  "sources": [
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-background",
+  "url": "https://patch.cold.fyi/cutting-out/#co-background",
+  "symptom": "Drops when the laptop is busy",
+  "likely_cause": "Cloud sync, browser, antivirus",
+  "first_try": "Quit the browser and pause Dropbox, OneDrive or iCloud Drive",
+  "next_try": "On a Mac, wait for Spotlight to finish indexing a new drive",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-stream",
+  "url": "https://patch.cold.fyi/cutting-out/#co-stream",
+  "symptom": "Only streaming tracks stutter",
+  "likely_cause": "The internet connection",
+  "first_try": "Play a local file. If it is clean, it is the network",
+  "next_try": "Keep a folder of local tracks and use it",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-usb3",
+  "url": "https://patch.cold.fyi/cutting-out/#co-usb3",
+  "symptom": "A controller misbehaves on one port",
+  "likely_cause": "Some USB 2.0 gear does not get on with some USB 3.0 ports",
+  "first_try": "Try a USB 2.0 port, or a different port",
+  "next_try": "Try a powered USB 2.0 hub",
+  "sources": [
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-phone",
+  "url": "https://patch.cold.fyi/cutting-out/#co-phone",
+  "symptom": "djay on an iPhone or iPad glitches",
+  "likely_cause": "Low Power Mode, or the phone is hot",
+  "first_try": "Settings > Battery, turn off Low Power Mode",
+  "next_try": "Take the case off and keep it out of the sun",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-android",
+  "url": "https://patch.cold.fyi/cutting-out/#co-android",
+  "symptom": "djay on Android glitches",
+  "likely_cause": "Battery optimisation",
+  "first_try": "Settings > Apps > djay > Battery > Unrestricted",
+  "next_try": "Turn off Bluetooth devices you do not need",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-bluetooth",
+  "url": "https://patch.cold.fyi/cutting-out/#co-bluetooth",
+  "symptom": "Bluetooth audio into the mixer cuts out",
+  "likely_cause": "Distance, or something in the way",
+  "first_try": "Move the phone next to the mixer",
+  "next_try": "Use a cable",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-bt-wifi",
+  "url": "https://patch.cold.fyi/cutting-out/#co-bt-wifi",
+  "symptom": "Bluetooth audio cuts out while Wi-Fi is on, XDJ-AN",
+  "likely_cause": "The two radios are clashing",
+  "first_try": "Turn Wi-Fi off on the unit",
+  "next_try": "Or set [Wi-Fi Frequency] to 5GHz in the Utility settings",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-latencymon",
+  "url": "https://patch.cold.fyi/cutting-out/#co-latencymon",
+  "symptom": "Windows laptop crackles whatever you do",
+  "likely_cause": "A driver is hogging the processor",
+  "first_try": "Run LatencyMon for five minutes and look at the highest execution times",
+  "next_try": "Update or disable the device it names. Not mid-show",
+  "sources": [
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-exclusive",
+  "url": "https://patch.cold.fyi/cutting-out/#co-exclusive",
+  "symptom": "djay on Windows crackles or loses the device",
+  "likely_cause": "Another program and exclusive mode",
+  "first_try": "Sound > Properties > Advanced, flip \"Allow applications to take exclusive control of this device\" and compare",
+  "next_try": "Try the other audio driver, WASAPI or ASIO",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-rate",
+  "url": "https://patch.cold.fyi/cutting-out/#co-rate",
+  "symptom": "Crackle or wrong pitch after changing interface",
+  "likely_cause": "Sample rate set differently in Windows and the software",
+  "first_try": "Set both to the same rate",
+  "next_try": "Restart the software",
+  "sources": [
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "cutting-out",
+  "chapter": "cutting-out",
+  "id": "co-plug-wiggle",
+  "url": "https://patch.cold.fyi/cutting-out/#co-plug-wiggle",
+  "symptom": "One channel cuts out when a cable is touched",
+  "likely_cause": "A bad cable or a loose RCA",
+  "first_try": "Swap that cable now",
+  "next_try": "Mark the bad one and take it out of the booth",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-mic-on",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-mic-on",
+  "symptom": "Buzz, rumble or hiss with no music playing",
+  "likely_cause": "A mic is on. An open mic picks up the room and its own noise",
+  "first_try": "Turn the mic channel off, and its level to minimum",
+  "next_try": "Pull faders down one at a time until it stops",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-find",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-find",
+  "symptom": "Hum from the whole PA",
+  "likely_cause": "Could be any box",
+  "first_try": "Pull all channel faders down. If it stops, it comes from a channel. Bring them up one by one",
+  "next_try": "If it stays, turn the amps off, unplug the mixer from them, turn them on. Hum now means the amp or its power",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-charger",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-charger",
+  "symptom": "Whine or buzz that starts when the laptop charger goes in",
+  "likely_cause": "The charger's supply is getting onto the USB ground",
+  "first_try": "Unplug the charger. If it goes, that is it",
+  "next_try": "Charge right up to the set and play on battery. A two-channel transformer DI between interface and PA may also cure it",
+  "sources": [
+   {
+    "title": "Sound On Sound: Is my stage laptop causing PA system noise?",
+    "url": "https://www.soundonsound.com/sound-advice/q-my-stage-laptop-causing-pa-system-noise",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-loop",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-loop",
+  "symptom": "Steady low hum that comes when you connect two boxes",
+  "likely_cause": "Ground loop. Two boxes are earthed in two places",
+  "first_try": "Run both from the same outlet or strip, if the load allows",
+  "next_try": "Put a transformer isolator in the audio line between them",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-turntable",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-turntable",
+  "symptom": "Hum from one turntable",
+  "likely_cause": "Its ground wire is off",
+  "first_try": "Connect the ground wire to the mixer's ground post",
+  "next_try": "If the wire is on, have an electrician check the earthing in the booth",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-dimmer",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-dimmer",
+  "symptom": "Buzz that changes when the lights change",
+  "likely_cause": "Dimmers putting noise on the power",
+  "first_try": "Move the dimmer to full or off and listen",
+  "next_try": "Run sound from a different circuit. That is an electrician's job if it means new wiring",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-neon",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-neon",
+  "symptom": "Buzz near a sign or an old tube light",
+  "likely_cause": "Fluorescent or neon fitting close to a cable",
+  "first_try": "Turn it off and listen",
+  "next_try": "Move the audio cable away from it",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-long-rca",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-long-rca",
+  "symptom": "Buzz on a long run of RCA cable",
+  "likely_cause": "Unbalanced cable that is too long. Rane's limit is 10 feet (3 m)",
+  "first_try": "Shorten it, or use the balanced outputs",
+  "next_try": "Transformer-isolate the line",
+  "sources": [
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-hiss",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-hiss",
+  "symptom": "Steady hiss, no hum",
+  "likely_cause": "Some hiss is normal. More means gain set in the wrong place",
+  "first_try": "Turn the amps down and the mixer up to its proper level",
+  "next_try": "Turn down any channel with nothing on it",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-adaptor",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-adaptor",
+  "symptom": "Hum after connecting unbalanced gear to balanced gear",
+  "likely_cause": "The two do not connect cleanly with a plain cable",
+  "first_try": "Use a transformer isolation box or a DI",
+  "next_try": "A cable built for that pairing is the second choice",
+  "sources": [
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-moving-cable",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-moving-cable",
+  "symptom": "Hum changes when you move a cable",
+  "likely_cause": "The cable is picking up a field from something near it",
+  "first_try": "Move it away from power supplies and mains cable",
+  "next_try": "Cross power cables if you must. Do not run beside them",
+  "sources": [
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-usb",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-usb",
+  "symptom": "Digital whine that follows what the laptop is doing",
+  "likely_cause": "Computer noise on the USB ground",
+  "first_try": "Run on battery. If it is still there, use a transformer DI on the interface's outputs",
+  "next_try": "Try another interface. Some are worse than others",
+  "sources": [
+   {
+    "title": "Sound On Sound: Is my stage laptop causing PA system noise?",
+    "url": "https://www.soundonsound.com/sound-advice/q-my-stage-laptop-causing-pa-system-noise",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-lift",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-lift",
+  "symptom": "Someone suggests taking the earth pin off a plug",
+  "likely_cause": "Dangerous. Whitlock's handout calls it illegal too",
+  "first_try": "Never do it. People are electrocuted this way",
+  "next_try": "Isolate the audio line instead. The earth stays",
+  "sources": [
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-bad-psu",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-bad-psu",
+  "symptom": "Hum with nothing connected to the powered speaker",
+  "likely_cause": "A damaged power lead or a fault inside",
+  "first_try": "Check the plug's earth pin is there and whole. Replace the lead",
+  "next_try": "Take the speaker out of service",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "hum",
+  "chapter": "hum-and-buzz",
+  "id": "hb-tv",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-tv",
+  "symptom": "Hum starts when a video feed is connected",
+  "likely_cause": "The cable TV or video ground is another path to earth",
+  "first_try": "Unplug the video cable and listen",
+  "next_try": "A ground isolator on that cable, fitted where it reaches the system",
+  "sources": [
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
  }
 ]

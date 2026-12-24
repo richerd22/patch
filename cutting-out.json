@@ -1,0 +1,360 @@
+[
+ {
+  "id": "co-tap",
+  "url": "https://patch.cold.fyi/cutting-out/#co-tap",
+  "symptom": "Laptop audio drops for a split second when the bass hits",
+  "likely_cause": "Worn USB plug losing contact",
+  "first_try": "Tap the USB plugs at both ends while it plays. If it drops, change the cable",
+  "next_try": "Use another port",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-cable",
+  "url": "https://patch.cold.fyi/cutting-out/#co-cable",
+  "symptom": "Random dropouts from a laptop",
+  "likely_cause": "The USB cable",
+  "first_try": "Swap it for a short one that works. MOTU says no more than six feet (about 1.8 m)",
+  "next_try": "Plug in direct, not through a hub",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-hub",
+  "url": "https://patch.cold.fyi/cutting-out/#co-hub",
+  "symptom": "Drops out when something else is plugged in",
+  "likely_cause": "A USB hub with no power of its own",
+  "first_try": "Plug the audio device straight into the computer",
+  "next_try": "If you need a hub, use one with its own power supply",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-crackle",
+  "url": "https://patch.cold.fyi/cutting-out/#co-crackle",
+  "symptom": "Constant crackle or clicks",
+  "likely_cause": "Audio buffer too small",
+  "first_try": "Raise the buffer. 256 or 512 samples is a fair start",
+  "next_try": "One step higher again. Bigger buffers respond slower",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-home-fine",
+  "url": "https://patch.cold.fyi/cutting-out/#co-home-fine",
+  "symptom": "Works at home, glitches in the club",
+  "likely_cause": "USB run beside speaker or power cables, or a ground loop",
+  "first_try": "Move the USB cable away from speakers and power. Cross them, do not run them side by side",
+  "next_try": "Put the laptop and the mixer on the same power strip",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-vibration",
+  "url": "https://patch.cold.fyi/cutting-out/#co-vibration",
+  "symptom": "Glitches only when it is loud",
+  "likely_cause": "Vibration on the table",
+  "first_try": "Take speakers off the DJ table",
+  "next_try": "Foam or rubber feet under the gear",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-win-power",
+  "url": "https://patch.cold.fyi/cutting-out/#co-win-power",
+  "symptom": "Windows laptop drops audio on and off",
+  "likely_cause": "Windows is powering down the USB port to save energy",
+  "first_try": "Device Manager > USB Root Hub > Power Management, untick \"Allow the computer to turn off this device to save power\". Do it for each hub",
+  "next_try": "Turn off USB selective suspend in the power plan",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-power-plan",
+  "url": "https://patch.cold.fyi/cutting-out/#co-power-plan",
+  "symptom": "Windows laptop crackles on battery",
+  "likely_cause": "The power plan is set to save energy, not for audio",
+  "first_try": "Set the power plan to High Performance",
+  "next_try": "Plug the charger in. If that adds a whine, see hum",
+  "sources": [
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-background",
+  "url": "https://patch.cold.fyi/cutting-out/#co-background",
+  "symptom": "Drops when the laptop is busy",
+  "likely_cause": "Cloud sync, browser, antivirus",
+  "first_try": "Quit the browser and pause Dropbox, OneDrive or iCloud Drive",
+  "next_try": "On a Mac, wait for Spotlight to finish indexing a new drive",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-stream",
+  "url": "https://patch.cold.fyi/cutting-out/#co-stream",
+  "symptom": "Only streaming tracks stutter",
+  "likely_cause": "The internet connection",
+  "first_try": "Play a local file. If it is clean, it is the network",
+  "next_try": "Keep a folder of local tracks and use it",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-usb3",
+  "url": "https://patch.cold.fyi/cutting-out/#co-usb3",
+  "symptom": "A controller misbehaves on one port",
+  "likely_cause": "Some USB 2.0 gear does not get on with some USB 3.0 ports",
+  "first_try": "Try a USB 2.0 port, or a different port",
+  "next_try": "Try a powered USB 2.0 hub",
+  "sources": [
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-phone",
+  "url": "https://patch.cold.fyi/cutting-out/#co-phone",
+  "symptom": "djay on an iPhone or iPad glitches",
+  "likely_cause": "Low Power Mode, or the phone is hot",
+  "first_try": "Settings > Battery, turn off Low Power Mode",
+  "next_try": "Take the case off and keep it out of the sun",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-android",
+  "url": "https://patch.cold.fyi/cutting-out/#co-android",
+  "symptom": "djay on Android glitches",
+  "likely_cause": "Battery optimisation",
+  "first_try": "Settings > Apps > djay > Battery > Unrestricted",
+  "next_try": "Turn off Bluetooth devices you do not need",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-bluetooth",
+  "url": "https://patch.cold.fyi/cutting-out/#co-bluetooth",
+  "symptom": "Bluetooth audio into the mixer cuts out",
+  "likely_cause": "Distance, or something in the way",
+  "first_try": "Move the phone next to the mixer",
+  "next_try": "Use a cable",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-bt-wifi",
+  "url": "https://patch.cold.fyi/cutting-out/#co-bt-wifi",
+  "symptom": "Bluetooth audio cuts out while Wi-Fi is on, XDJ-AN",
+  "likely_cause": "The two radios are clashing",
+  "first_try": "Turn Wi-Fi off on the unit",
+  "next_try": "Or set [Wi-Fi Frequency] to 5GHz in the Utility settings",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-latencymon",
+  "url": "https://patch.cold.fyi/cutting-out/#co-latencymon",
+  "symptom": "Windows laptop crackles whatever you do",
+  "likely_cause": "A driver is hogging the processor",
+  "first_try": "Run LatencyMon for five minutes and look at the highest execution times",
+  "next_try": "Update or disable the device it names. Not mid-show",
+  "sources": [
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-exclusive",
+  "url": "https://patch.cold.fyi/cutting-out/#co-exclusive",
+  "symptom": "djay on Windows crackles or loses the device",
+  "likely_cause": "Another program and exclusive mode",
+  "first_try": "Sound > Properties > Advanced, flip \"Allow applications to take exclusive control of this device\" and compare",
+  "next_try": "Try the other audio driver, WASAPI or ASIO",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-rate",
+  "url": "https://patch.cold.fyi/cutting-out/#co-rate",
+  "symptom": "Crackle or wrong pitch after changing interface",
+  "likely_cause": "Sample rate set differently in Windows and the software",
+  "first_try": "Set both to the same rate",
+  "next_try": "Restart the software",
+  "sources": [
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "co-plug-wiggle",
+  "url": "https://patch.cold.fyi/cutting-out/#co-plug-wiggle",
+  "symptom": "One channel cuts out when a cable is touched",
+  "likely_cause": "A bad cable or a loose RCA",
+  "first_try": "Swap that cable now",
+  "next_try": "Mark the bad one and take it out of the booth",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

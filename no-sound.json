@@ -1,0 +1,288 @@
+[
+ {
+  "id": "ns-new-dj",
+  "url": "https://patch.cold.fyi/no-sound/#ns-new-dj",
+  "symptom": "Next DJ plugs in, nothing comes out",
+  "likely_cause": "The channel's input selector is still on the last source",
+  "first_try": "Set the selector to the input they plugged into: line, phono, digital or USB",
+  "next_try": "Raise the trim until the channel meter peaks around 0 dB",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-everything",
+  "url": "https://patch.cold.fyi/no-sound/#ns-everything",
+  "symptom": "Nothing from any channel",
+  "likely_cause": "Master down, master muted, or the PA has no power",
+  "first_try": "Raise the master fader slowly and release any mute",
+  "next_try": "Check every box has a power light, then the cables between mixer and amps",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-one-side",
+  "url": "https://patch.cold.fyi/no-sound/#ns-one-side",
+  "symptom": "Only the left or only the right side plays",
+  "likely_cause": "A cable. Yamaha calls cables the first suspect",
+  "first_try": "Reseat both ends of the cable to the dead side, with the amps off",
+  "next_try": "Swap left and right at the mixer output. If the dead side moves, the cable between mixer and amp is bad",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-side-stays",
+  "url": "https://patch.cold.fyi/no-sound/#ns-side-stays",
+  "symptom": "Swapped left and right at the mixer, the dead side did not move",
+  "likely_cause": "The amp channel or speaker on that side",
+  "first_try": "Check the volume control on that amp or powered speaker",
+  "next_try": "Check the amp is not in protect, then swap the speaker cables at the amp with it switched off",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-speakon",
+  "url": "https://patch.cold.fyi/no-sound/#ns-speakon",
+  "symptom": "One speaker dead after someone moved it",
+  "likely_cause": "Speaker connector not turned until it locks",
+  "first_try": "Turn the amp off, push the Speakon in and twist until it locks",
+  "next_try": "Try the cable from the other side",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-laptop-itself",
+  "url": "https://patch.cold.fyi/no-sound/#ns-laptop-itself",
+  "symptom": "Music comes out of the laptop, not the PA",
+  "likely_cause": "The laptop is still set to its own speakers",
+  "first_try": "In the DJ software, pick the mixer or interface as the audio device",
+  "next_try": "On a Mac: System Settings, Sound, Output. On Windows: the speaker icon, then the arrow beside the volume slider",
+  "sources": [
+   {
+    "title": "Apple: Play sound through multiple devices / change sound output settings",
+    "url": "https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Fix sound or audio problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-hdmi",
+  "url": "https://patch.cold.fyi/no-sound/#ns-hdmi",
+  "symptom": "Laptop sound vanished when the projector or screen was plugged in",
+  "likely_cause": "The computer picked the display as its sound output",
+  "first_try": "Pick the audio interface again as the output",
+  "next_try": "Set it as the default device in the system sound settings",
+  "sources": [
+   {
+    "title": "Microsoft: Fix sound or audio problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-rekordbox",
+  "url": "https://patch.cold.fyi/no-sound/#ns-rekordbox",
+  "symptom": "rekordbox plays, no sound",
+  "likely_cause": "Wrong audio device, or a mixer mode that does not match the setup",
+  "first_try": "[Preferences] > [Audio] > [Audio], check the device",
+  "next_try": "In PERFORMANCE mode check [Mixer Mode] and [Output channels] on the same tab",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-usb-mixer",
+  "url": "https://patch.cold.fyi/no-sound/#ns-usb-mixer",
+  "symptom": "Laptop is on the mixer by USB, waveforms move, channel meter does not",
+  "likely_cause": "The channel is not switched to USB, or the software is sending to another device",
+  "first_try": "Set the channel's input selector to the USB port the laptop is in",
+  "next_try": "Select the mixer in the software's audio settings. Plug in direct, not through a hub",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-djay-route",
+  "url": "https://patch.cold.fyi/no-sound/#ns-djay-route",
+  "symptom": "djay plays from the wrong output, or one deck only in the left or right",
+  "likely_cause": "Mixer mode was changed by hand and no longer matches the hardware",
+  "first_try": "Settings > Audio Devices > Reset to Defaults",
+  "next_try": "Reselect the output device",
+  "sources": [
+   {
+    "title": "Algoriddim: How to set up audio and pre-cueing in djay",
+    "url": "https://help.algoriddim.com/topic/first-steps/audio-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-vdj-asio",
+  "url": "https://patch.cold.fyi/no-sound/#ns-vdj-asio",
+  "symptom": "VirtualDJ says \"Error in ASIO Sound Driver\"",
+  "likely_cause": "Sound settings do not match the sound card",
+  "first_try": "Connect the sound card before starting VirtualDJ, then check CONFIG > Sound Setup",
+  "next_try": "On Windows, set the default playback device back to the built-in card. Being the default can stop a card running as ASIO",
+  "sources": [
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-controller-master",
+  "url": "https://patch.cold.fyi/no-sound/#ns-controller-master",
+  "symptom": "Controller, channel fader up, no sound",
+  "likely_cause": "The master gain on the controller is down",
+  "first_try": "Turn up the master gain",
+  "next_try": "Check the speakers are on the master output pair",
+  "sources": [
+   {
+    "title": "Numark: Mixtrack Pro troubleshooting guide",
+    "url": "https://www.numark.com/images/product_downloads/Mixtrack_Pro_Troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-booth-only",
+  "url": "https://patch.cold.fyi/no-sound/#ns-booth-only",
+  "symptom": "Room is fine, the booth monitor is silent",
+  "likely_cause": "Booth level is down, or the booth output is attenuated in the menu",
+  "first_try": "Turn up the booth level knob",
+  "next_try": "On a DJM, check [BOOTH OUT] [ATT.] in the Utility settings, then the monitor's own power and volume",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-dirty-plug",
+  "url": "https://patch.cold.fyi/no-sound/#ns-dirty-plug",
+  "symptom": "Sound comes back when the plug is wiggled",
+  "likely_cause": "Dirt on the plug, or a worn RCA",
+  "first_try": "Wipe the plug and socket and reseat",
+  "next_try": "Move to a balanced output if the mixer has one. RCA grounds wear loose under heavy use",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-aux-monitor",
+  "url": "https://patch.cold.fyi/no-sound/#ns-aux-monitor",
+  "symptom": "A stage monitor on an aux send is silent, the PA is fine",
+  "likely_cause": "The aux send is down on the channel or at its master",
+  "first_try": "Set the channel's aux send to 12 o'clock and bring up the aux master slowly",
+  "next_try": "Check the aux is pre-fader, then swap aux output cables",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ns-loud-tab",
+  "url": "https://patch.cold.fyi/no-sound/#ns-loud-tab",
+  "symptom": "Windows laptop, one app silent",
+  "likely_cause": "That app is muted in the volume mixer",
+  "first_try": "Open the volume mixer from the speaker icon and look for a muted slider",
+  "next_try": "Check the device is enabled under More sound settings",
+  "sources": [
+   {
+    "title": "Microsoft: Fix sound or audio problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

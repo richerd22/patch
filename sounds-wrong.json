@@ -1,0 +1,338 @@
+[
+ {
+  "id": "sw-master-red",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-master-red",
+  "symptom": "Distorted in the whole room, mixer in the red",
+  "likely_cause": "Master output too hot",
+  "first_try": "Turn the master down until the peaks sit around 0 dB",
+  "next_try": "Then turn the PA up at the amps or processor, by whoever runs it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-channel-red",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-channel-red",
+  "symptom": "One channel distorted, others clean",
+  "likely_cause": "Trim too high on that channel",
+  "first_try": "Turn the trim down until peaks sit around 0 dB",
+  "next_try": "Lower the output of the source if the trim is already low",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-green-dirty",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-green-dirty",
+  "symptom": "Meters look fine, still distorted",
+  "likely_cause": "Distorted before it reached the mixer, or after it",
+  "first_try": "Listen in the headphones. Dirty there means the source or the file",
+  "next_try": "Clean there means the amps, the processor or a speaker",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "My New Microphone: Loudspeaker blow-out",
+    "url": "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-line-phono",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-line-phono",
+  "symptom": "Loud, harsh and bassy from a CD player or laptop",
+  "likely_cause": "A line-level source in a phono input",
+  "first_try": "Set the input switch to line, or move the plug to the line input",
+  "next_try": "Trim down first. It will be loud",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-phono-line",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-phono-line",
+  "symptom": "Turntable is distorted and the trim does nothing",
+  "likely_cause": "The turntable has its own phono stage and is plugged into PHONO",
+  "first_try": "Move it to a LINE input",
+  "next_try": "Or set the turntable's PHONO/LINE switch to PHONO",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-250MK2 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/642661-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-vocals-gone",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-vocals-gone",
+  "symptom": "Music plays but the vocals are missing or far away",
+  "likely_cause": "A stereo signal went into one mono balanced input, so left and right cancel",
+  "first_try": "Unplug one side. If the vocal comes back, that is it",
+  "next_try": "Split left and right to two inputs, or two speakers",
+  "sources": [
+   {
+    "title": "JBL Professional: Phase cancellation, balanced vs stereo",
+    "url": "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-aux-cable",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-aux-cable",
+  "symptom": "A phone on a mini-jack cable into a powered speaker sounds hollow",
+  "likely_cause": "Same thing. A stereo plug fits a balanced socket and is wired differently",
+  "first_try": "Use a cable that splits to two mono plugs",
+  "next_try": "Go through a mixer channel instead",
+  "sources": [
+   {
+    "title": "JBL Professional: Phase cancellation, balanced vs stereo",
+    "url": "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-no-highs",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-no-highs",
+  "symptom": "One speaker is dull, no cymbals",
+  "likely_cause": "Dead tweeter or horn in that box",
+  "first_try": "Listen close to that box and then to its twin",
+  "next_try": "Swap the feed between the two. If the dullness stays with the box, it needs service",
+  "sources": [
+   {
+    "title": "My New Microphone: Loudspeaker blow-out",
+    "url": "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-low-rattle",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-low-rattle",
+  "symptom": "Rattle or scraping on bass notes",
+  "likely_cause": "A damaged woofer or a loose coil",
+  "first_try": "Turn that box down and listen at low level",
+  "next_try": "If it is dirty at low level too, stop using the box",
+  "sources": [
+   {
+    "title": "My New Microphone: Loudspeaker blow-out",
+    "url": "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-too-quiet",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-too-quiet",
+  "symptom": "Clean but too quiet with the mixer at full",
+  "likely_cause": "An output attenuator, or the amps are turned down",
+  "first_try": "On a DJM check [MASTER OUT] [ATT.] in the Utility settings",
+  "next_try": "Check the amp volume, then ask who set the processor",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-crush",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-crush",
+  "symptom": "Gets louder, then stops getting louder and pumps",
+  "likely_cause": "A limiter is holding it",
+  "first_try": "Turn the mixer down until the pumping stops",
+  "next_try": "Do not change the limiter. Find who set it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-mono",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-mono",
+  "symptom": "Stereo effects do nothing, everything is in the middle",
+  "likely_cause": "An output is set to mono",
+  "first_try": "On a DJM-A9 check MONO/STEREO under [MASTER OUT]",
+  "next_try": "Leave it if the room is run in mono on purpose. Ask first",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-bt-phone",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-bt-phone",
+  "symptom": "Audio on a Mac turned thin and quiet over Bluetooth",
+  "likely_cause": "An app opened the headphones' microphone and Bluetooth dropped to its two-way mode",
+  "first_try": "Quit the app that is using the microphone",
+  "next_try": "Reselect the headphones in Sound",
+  "sources": [
+   {
+    "title": "Apple: Sound quality reduced when using Bluetooth headphones with your Mac",
+    "url": "https://support.apple.com/en-us/102217",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-record-red",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-record-red",
+  "symptom": "The recording is distorted, the room was fine",
+  "likely_cause": "Recording level too high",
+  "first_try": "Turn the recording level down until the meter stops hitting red",
+  "next_try": "Record again. A clipped file stays clipped",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-enhance",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-enhance",
+  "symptom": "Windows laptop sounds processed or pumps",
+  "likely_cause": "Audio enhancements are on",
+  "first_try": "Settings > Sound, pick the device, set Audio enhancements to Off",
+  "next_try": "Restart the DJ software",
+  "sources": [
+   {
+    "title": "Microsoft: Fix sound or audio problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-slow",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-slow",
+  "symptom": "Music sounds slow and torn up on a controller",
+  "likely_cause": "USB buffer too small for the computer",
+  "first_try": "Raise the USB buffer size or latency in the software",
+  "next_try": "Close everything else that is running",
+  "sources": [
+   {
+    "title": "Numark: Mixtrack Pro troubleshooting guide",
+    "url": "https://www.numark.com/images/product_downloads/Mixtrack_Pro_Troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-fx-return",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-fx-return",
+  "symptom": "The effects unit is distorted, the dry sound is clean",
+  "likely_cause": "The effects unit's own level is too high",
+  "first_try": "Turn down the output on the effects unit",
+  "next_try": "Then the send level into it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw-late-night",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sw-late-night",
+  "symptom": "It sounds duller and quieter than at doors, meters unchanged",
+  "likely_cause": "Your ears. They compress when it is loud for long",
+  "first_try": "Step out for a few minutes and listen again",
+  "next_try": "Do not chase it with the master. The cones are hot too",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

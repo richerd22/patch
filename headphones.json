@@ -1,0 +1,284 @@
+[
+ {
+  "id": "hp-cue-off",
+  "url": "https://patch.cold.fyi/headphones/#hp-cue-off",
+  "symptom": "No sound in the headphones, PA is fine",
+  "likely_cause": "The channel's cue button is not on",
+  "first_try": "Press the cue button on the channel you want. It should light",
+  "next_try": "Turn the headphone level up slowly",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-mix-master",
+  "url": "https://patch.cold.fyi/headphones/#hp-mix-master",
+  "symptom": "You hear what the room hears, not the next track",
+  "likely_cause": "The cue/master knob is turned all the way to master",
+  "first_try": "Turn it toward cue",
+  "next_try": "Check the cue button is lit on the right channel",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-mix-cue",
+  "url": "https://patch.cold.fyi/headphones/#hp-mix-cue",
+  "symptom": "You hear the next track but not the room",
+  "likely_cause": "The cue/master knob is all the way to cue",
+  "first_try": "Bring it back toward the middle",
+  "next_try": "On a mixer with a master cue button, press it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-level",
+  "url": "https://patch.cold.fyi/headphones/#hp-level",
+  "symptom": "Cue is lit, still silent",
+  "likely_cause": "Headphone level is at zero",
+  "first_try": "Turn it up from zero with the headphones off your ears",
+  "next_try": "Check the plug is pushed all the way in",
+  "sources": [
+   {
+    "title": "DJUCED: headphone and output setup",
+    "url": "https://www.djuced.com/?p=7464",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-ab",
+  "url": "https://patch.cold.fyi/headphones/#hp-ab",
+  "symptom": "Cue is lit, headphones silent, two-headphone mixer",
+  "likely_cause": "CUE A feeds PHONES A and CUE B feeds PHONES B. The wrong one is pressed",
+  "first_try": "Press the cue button for the socket you are in",
+  "next_try": "Move the plug to the other socket",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-split",
+  "url": "https://patch.cold.fyi/headphones/#hp-split",
+  "symptom": "Cue in one ear, the room in the other",
+  "likely_cause": "Split cue is on. On a DJM the button is MONO SPLIT",
+  "first_try": "Turn the split button off",
+  "next_try": "On a DJM-A9 the default for each socket is also set in the Utility menu",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-one-ear",
+  "url": "https://patch.cold.fyi/headphones/#hp-one-ear",
+  "symptom": "One ear dead, split is off",
+  "likely_cause": "A half-seated plug, the adapter or the headphones",
+  "first_try": "Reseat the plug, then try without the adapter",
+  "next_try": "Try another pair",
+  "sources": [
+   {
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-dead",
+  "url": "https://patch.cold.fyi/headphones/#hp-dead",
+  "symptom": "Nothing at all, every setting looks right",
+  "likely_cause": "Dead headphones or adapter",
+  "first_try": "Try another pair in the same socket",
+  "next_try": "Try the headphones on a phone. If they work, the mixer's socket is the fault",
+  "sources": [
+   {
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-trim",
+  "url": "https://patch.cold.fyi/headphones/#hp-trim",
+  "symptom": "Cue is lit but very faint",
+  "likely_cause": "The channel trim is down. Cue is taken before the fader, not before the trim",
+  "first_try": "Raise the trim until the meter peaks around 0 dB",
+  "next_try": "Check the cue/master knob",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-traktor",
+  "url": "https://patch.cold.fyi/headphones/#hp-traktor",
+  "symptom": "Traktor: no headphone signal",
+  "likely_cause": "Output Monitor is not set to the headphone outputs",
+  "first_try": "Preferences > Output Routing, set Output Monitor left and right to the headphone channels",
+  "next_try": "Turn on the headphones button for that deck in the Mixer layout. Check MIX and VOL",
+  "sources": [
+   {
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-djuced",
+  "url": "https://patch.cold.fyi/headphones/#hp-djuced",
+  "symptom": "DJUCED: no headphone signal",
+  "likely_cause": "Headphones not assigned to their own outputs",
+  "first_try": "Audio tab: Master to Outputs 1-2, Headphones to Outputs 3-4",
+  "next_try": "Reset the audio settings to default",
+  "sources": [
+   {
+    "title": "DJUCED: headphone and output setup",
+    "url": "https://www.djuced.com/?p=7464",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-djay",
+  "url": "https://patch.cold.fyi/headphones/#hp-djay",
+  "symptom": "djay: no headphones icon in the toolbar",
+  "likely_cause": "Pre-cueing is not available on this setup. It needs a second output, or a split cable, and a PRO subscription",
+  "first_try": "Settings > Audio Devices, check Pre-Cueing",
+  "next_try": "With one stereo output, choose Split Output and use a DJ split cable",
+  "sources": [
+   {
+    "title": "Algoriddim: How to set up audio and pre-cueing in djay",
+    "url": "https://help.algoriddim.com/topic/first-steps/audio-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-in-master",
+  "url": "https://patch.cold.fyi/headphones/#hp-in-master",
+  "symptom": "The room hears your cue",
+  "likely_cause": "Speakers are plugged into the wrong output pair, or the software sends both to one pair",
+  "first_try": "Check the speakers are on the master output",
+  "next_try": "On Windows with a Hercules controller, install its ASIO driver and pick ASIO, not WASAPI",
+  "sources": [
+   {
+    "title": "Numark: Mixtrack Pro troubleshooting guide",
+    "url": "https://www.numark.com/images/product_downloads/Mixtrack_Pro_Troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: Preview audio is heard in the master on Windows",
+    "url": "https://www.djuced.com/?p=10912",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-fx",
+  "url": "https://patch.cold.fyi/headphones/#hp-fx",
+  "symptom": "Echo or reverb is in the room but not in your headphones",
+  "likely_cause": "The effect is applied after the fader. Cue is taken before it",
+  "first_try": "Turn on the master cue and bring the cue/master knob toward master",
+  "next_try": "Leave it. The effect is working",
+  "sources": [
+   {
+    "title": "DJUCED: Post-fader effects explained",
+    "url": "https://www.djuced.com/kb/i-cant-hear-some-effects-in-my-headphones-why-post-fader-effects-explained/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hp-both-cues",
+  "url": "https://patch.cold.fyi/headphones/#hp-both-cues",
+  "symptom": "Two tracks in the headphones at once",
+  "likely_cause": "Cue is still on for the channel that is playing",
+  "first_try": "Turn off the cue button on the channel that is out in the room",
+  "next_try": "Turn the cue/master knob back toward cue",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

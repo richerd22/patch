@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nothing in the headphones | The Patch</title><meta name="description" content="No sound in the headphones on a DJ mixer: cue button, cue/master knob, level, split cue, wrong jack, dead headphones."><link rel="canonical" href="https://patch.cold.fyi/headphones/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101010"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Nothing in the headphones | The Patch"><meta property="og:description" content="No sound in the headphones on a DJ mixer: cue button, cue/master knob, level, split cue, wrong jack, dead headphones."><meta property="og:url" content="https://patch.cold.fyi/headphones/">
+<meta property="og:image" content="https://patch.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('patch-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Nothing in the headphones","description":"No sound in the headphones on a DJ mixer: cue button, cue/master knob, level, split cue, wrong jack, dead headphones.","url":"https://patch.cold.fyi/headphones/","inLanguage":"en","datePublished":"2026-12-24","dateModified":"2026-12-24","image":"https://patch.cold.fyi/og.png","author":{"@type":"Organization","name":"Third Polar Arch","url":"https://thirdpolararch.com"},"publisher":{"@type":"Organization","name":"Third Polar Arch","url":"https://thirdpolararch.com"},"isPartOf":{"@type":"CreativeWork","name":"The Patch","url":"https://patch.cold.fyi/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Patch","item":"https://patch.cold.fyi/"},{"@type":"ListItem","position":2,"name":"Nothing in the headphones","item":"https://patch.cold.fyi/headphones/"}]}</script><style>@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Patch: read in the dark, one thumb. Amber on black. */
+:root{
+  color-scheme:dark;
+  --bg:#101010; --paper:#181818; --paper2:#232323; --ink:#f2f2ee; --muted:#a3a39b; --line:rgba(242,242,238,.13); --beam:#ffb000; --beam-ink:#101010; --red:#ffb000; --blue:#58a6ff; --link:#ffc64d; --hl:#3a2a00; --case:#0a0a0a; --case2:#141414; --etch:#b0b0a8; --glow:rgba(255,176,0,.2);
+  --f-display:"Anton","Oswald",Impact,"Arial Narrow",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#efede6; --paper:#f8f7f2; --paper2:#e0ddd2; --ink:#121212; --muted:#5e5c55; --line:rgba(18,18,18,.16); --beam:#8a5200; --beam-ink:#ffffff; --red:#c0391b; --blue:#1d4fd8; --link:#7a4700; --hl:#ffe3a3; --glow:rgba(214,51,26,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* front page: the finder comes first */
+.hero{max-width:54rem;margin:0 auto;padding:1.2rem max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px))}
+.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(2.4rem,9vw,4.4rem)/1 var(--f-display);text-transform:uppercase;margin:0 0 .5rem}
+.title span{color:var(--beam)}
+.dek{font:400 1.12rem/1.4 var(--f-body);margin:0 0 .9rem;color:var(--muted)}
+.finder input{width:100%;font:400 1.15rem/1.2 var(--f-body);padding:.95rem 1rem;border:2px solid var(--beam);border-radius:8px;background:var(--paper);color:var(--ink)}
+.btns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem;margin:.6rem 0}
+.btns button{font:600 1rem/1.15 var(--f-body);min-height:3.4rem;padding:.5rem;border-radius:8px;border:1px solid var(--line);background:var(--paper2);color:var(--ink);cursor:pointer}
+.btns button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+@media (max-width:620px){.btns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hit{display:block;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--beam);border-radius:6px;padding:.75rem .95rem;margin:.5rem 0;color:var(--ink);text-decoration:none}
+.hit b{display:block;font:600 1.1rem/1.3 var(--f-body)}
+.hit span{display:block;font-size:1rem;line-height:1.45;margin-top:.2rem}
+.hit i{font:600 .7rem/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:.35rem}
+.hit .in{font:400 .76rem/1.4 var(--f-mono);color:var(--muted)}
+.more{font:600 .9rem/1 var(--f-body);padding:.8rem 1rem;border:1px solid var(--line);border-radius:6px;background:var(--paper2);color:var(--ink);cursor:pointer}
+.start a{font-weight:600}
+.stats{font:400 .8rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.1em/.82 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.35rem/1.1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1rem/1.25 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th,article td{overflow-wrap:normal}.dc th,.dc td{overflow-wrap:break-word}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ffb000;--paper:#161412;--beam:#ffb000;--beam-ink:#101010}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.15rem/1.25 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.mast .mr{display:flex;gap:.6rem;align-items:center}.mast .find{border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;font-size:.68rem}
+.mod{background:var(--paper);color:var(--ink);border-color:var(--line);--ink:inherit;padding:1rem clamp(.8rem,2vw,1.2rem)}
+:root .mod{--ink:#f2f2ee;--muted:#a3a39b;--line:rgba(242,242,238,.15);--link:#ffc64d;--paper:#181818;--beam:#ffb000;background:#181818;color:#f2f2ee}
+:root[data-theme="light"] .mod{--ink:#121212;--muted:#5e5c55;--line:rgba(18,18,18,.18);--link:#7a4700;--beam:#8a5200;background:#f8f7f2;color:#121212}
+.mod-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.mod-head h2{font:400 1.25rem/1.2 var(--f-display);text-transform:uppercase;margin:.2rem 0 .5rem}.mod-head p.meta{font:400 .74rem/1.4 var(--f-mono);color:var(--muted);margin:0}
+.mod-head p.meta a{color:inherit}
+article table.dc{display:table;margin:0;font-size:1rem;line-height:1.45;min-width:0;table-layout:auto}
+.dc th{color:var(--muted)}.dc td.nm{color:var(--ink);min-width:9rem}
+.dc tr{scroll-margin-top:1rem}.dc tr:target{background:var(--hl);outline:2px solid var(--beam)}
+.dc td.sc{white-space:normal;min-width:3.2rem}
+.rl{display:block;width:max-content;font:400 .72rem/1 var(--f-mono);color:var(--muted);padding:.45rem .5rem .3rem 0}
+.soft{display:block;font:400 .7rem/1.3 var(--f-mono);color:var(--muted);margin-top:.3rem}
+.sk{font:400 .74rem/1.4 var(--f-mono);color:var(--muted)}
+.jump{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .6rem}.jump a{font:600 .85rem/1.2 var(--f-body);text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:.55rem .7rem;background:var(--paper)}
+article p,article ul,article ol{max-width:var(--measure)}
+article h3{margin-top:2rem}
+.go{font-weight:600}
+.step{border:2px solid var(--beam);border-radius:8px;padding:1rem;margin:.4rem 0 1.2rem}
+.step p{font:600 1.25rem/1.35 var(--f-body);margin:0 0 .8rem}.step .yn{display:flex;gap:.6rem;flex-wrap:wrap}
+.step button{font:600 1.1rem/1.2 var(--f-body);min-height:3.2rem;flex:1 1 7rem;border-radius:8px;border:1px solid var(--line);background:var(--beam);color:#101010;cursor:pointer;padding:.5rem 1rem}
+.step button.back{background:transparent;color:var(--ink);flex:0 0 auto}
+:root[data-theme="light"] .step button:not(.back){color:#fff}
+@media (max-width:820px){
+  .dc,.dc tbody,.dc tr,.dc td{display:block;width:100%}.dc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  article table.dc{display:block}
+  .dc tr{padding:.8rem 0;border-bottom:2px solid var(--line)}.dc td{border:0;padding:.25rem .2rem}
+  .dc td::before{content:attr(data-h);display:block;font:600 .68rem/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .dc td.nm::before{display:none}.dc td.nm .sym{font-size:1.18rem}.dc td:empty{display:none}
+  .rl{margin:0}
+}
+.mast,.mast *{white-space:nowrap}.mast .sep{margin:0 .3rem}@media (max-width:420px){.mast{letter-spacing:.03em;gap:.4rem}.theme-btn,.mast .find{letter-spacing:.02em;padding:.5rem}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Patch</a></span><span class="mr"><a href="/#q" class="find">Find</a><button class="theme-btn" id="theme-btn" type="button">House lights</button></span></header>
+<div class="layout"><nav class="tracks" aria-label="Chapters"><p class="sl">Chapters</p><ol><li class="part"><span>Start</span></li><li><a href="/master-knob/"><span class="tn">01</span><span class="tt">Start at the master knob</span></a></li><li class="part"><span>Sound</span></li><li><a href="/no-sound/"><span class="tn">02</span><span class="tt">No sound</span></a></li><li><a href="/headphones/" aria-current=page class=on><span class="tn">03</span><span class="tt">Nothing in the headphones</span></a></li><li><a href="/sounds-wrong/"><span class="tn">04</span><span class="tt">It sounds wrong</span></a></li><li><a href="/cutting-out/"><span class="tn">05</span><span class="tt">It keeps cutting in and out</span></a></li><li><a href="/hum-and-buzz/"><span class="tn">06</span><span class="tt">Hum, buzz and hiss</span></a></li><li class="part"><span>Back matter</span></li><li><a href="/tables/"><span class="tn">-</span><span class="tt">Every table</span></a></li><li><a href="/gaps/"><span class="tn">-</span><span class="tt">Open questions and known gaps</span></a></li><li><a href="/sources/"><span class="tn">-</span><span class="tt">Every source</span></a></li><li><a href="/corrections/"><span class="tn">-</span><span class="tt">Corrections</span></a></li></ol></nav><main class="col wide" id="main">
+<p class="readmeta"><span class="tn">03</span> · Sound · as of December 2026</p>
+<h1>Nothing in the headphones</h1>
+<article><section class="mod" id="headphones"><div class="mod-head"><h2>Nothing in the headphones</h2><p class="meta">15 rows · <a href="/headphones.json">JSON</a></p></div><div class="tbl"><table class="dc rows"><thead><tr><th>Symptom</th><th>Likely cause</th><th>First try</th><th>Next try</th><th>Source</th></tr></thead><tbody><tr id="hp-cue-off"><td data-h="Symptom" class=nm><span class="sym">No sound in the headphones, PA is fine</span><a class="rl" href="/headphones/#hp-cue-off" aria-label="Link to this row">link</a></td><td data-h="Likely cause">The channel's cue button is not on</td><td data-h="First try">Press the cue button on the channel you want. It should light</td><td data-h="Next try">Turn the headphone level up slowly</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-1" data-n="1">1</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-4" data-n="4">4</a></sup></td></tr><tr id="hp-mix-master"><td data-h="Symptom" class=nm><span class="sym">You hear what the room hears, not the next track</span><a class="rl" href="/headphones/#hp-mix-master" aria-label="Link to this row">link</a></td><td data-h="Likely cause">The cue/master knob is turned all the way to master</td><td data-h="First try">Turn it toward cue</td><td data-h="Next try">Check the cue button is lit on the right channel</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-1" data-n="1">1</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-4" data-n="4">4</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-14" data-n="14">14</a></sup></td></tr><tr id="hp-mix-cue"><td data-h="Symptom" class=nm><span class="sym">You hear the next track but not the room</span><a class="rl" href="/headphones/#hp-mix-cue" aria-label="Link to this row">link</a></td><td data-h="Likely cause">The cue/master knob is all the way to cue</td><td data-h="First try">Bring it back toward the middle</td><td data-h="Next try">On a mixer with a master cue button, press it</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-1" data-n="1">1</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-4" data-n="4">4</a></sup></td></tr><tr id="hp-level"><td data-h="Symptom" class=nm><span class="sym">Cue is lit, still silent</span><a class="rl" href="/headphones/#hp-level" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Headphone level is at zero</td><td data-h="First try">Turn it up from zero with the headphones off your ears</td><td data-h="Next try">Check the plug is pushed all the way in</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-15" data-n="15">15</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-4" data-n="4">4</a></sup></td></tr><tr id="hp-ab"><td data-h="Symptom" class=nm><span class="sym">Cue is lit, headphones silent, two-headphone mixer</span><a class="rl" href="/headphones/#hp-ab" aria-label="Link to this row">link</a></td><td data-h="Likely cause">CUE A feeds PHONES A and CUE B feeds PHONES B. The wrong one is pressed</td><td data-h="First try">Press the cue button for the socket you are in</td><td data-h="Next try">Move the plug to the other socket</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td></tr><tr id="hp-split"><td data-h="Symptom" class=nm><span class="sym">Cue in one ear, the room in the other</span><a class="rl" href="/headphones/#hp-split" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Split cue is on. On a DJM the button is MONO SPLIT</td><td data-h="First try">Turn the split button off</td><td data-h="Next try">On a DJM-A9 the default for each socket is also set in the Utility menu</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td></tr><tr id="hp-one-ear"><td data-h="Symptom" class=nm><span class="sym">One ear dead, split is off</span><a class="rl" href="/headphones/#hp-one-ear" aria-label="Link to this row">link</a></td><td data-h="Likely cause">A half-seated plug, the adapter or the headphones</td><td data-h="First try">Reseat the plug, then try without the adapter</td><td data-h="Next try">Try another pair</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-14" data-n="14">14</a></sup></td></tr><tr id="hp-dead"><td data-h="Symptom" class=nm><span class="sym">Nothing at all, every setting looks right</span><a class="rl" href="/headphones/#hp-dead" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Dead headphones or adapter</td><td data-h="First try">Try another pair in the same socket</td><td data-h="Next try">Try the headphones on a phone. If they work, the mixer's socket is the fault</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-14" data-n="14">14</a></sup></td></tr><tr id="hp-trim"><td data-h="Symptom" class=nm><span class="sym">Cue is lit but very faint</span><a class="rl" href="/headphones/#hp-trim" aria-label="Link to this row">link</a></td><td data-h="Likely cause">The channel trim is down. Cue is taken before the fader, not before the trim</td><td data-h="First try">Raise the trim until the meter peaks around 0 dB</td><td data-h="Next try">Check the cue/master knob</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-4" data-n="4">4</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-1" data-n="1">1</a></sup></td></tr><tr id="hp-traktor"><td data-h="Symptom" class=nm><span class="sym">Traktor: no headphone signal</span><a class="rl" href="/headphones/#hp-traktor" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Output Monitor is not set to the headphone outputs</td><td data-h="First try">Preferences &gt; Output Routing, set Output Monitor left and right to the headphone channels</td><td data-h="Next try">Turn on the headphones button for that deck in the Mixer layout. Check MIX and VOL</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-14" data-n="14">14</a></sup></td></tr><tr id="hp-djuced"><td data-h="Symptom" class=nm><span class="sym">DJUCED: no headphone signal</span><a class="rl" href="/headphones/#hp-djuced" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Headphones not assigned to their own outputs</td><td data-h="First try">Audio tab: Master to Outputs 1-2, Headphones to Outputs 3-4</td><td data-h="Next try">Reset the audio settings to default</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-15" data-n="15">15</a></sup></td></tr><tr id="hp-djay"><td data-h="Symptom" class=nm><span class="sym">djay: no headphones icon in the toolbar</span><a class="rl" href="/headphones/#hp-djay" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Pre-cueing is not available on this setup. It needs a second output, or a split cable, and a PRO subscription</td><td data-h="First try">Settings &gt; Audio Devices, check Pre-Cueing</td><td data-h="Next try">With one stereo output, choose Split Output and use a DJ split cable</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-11" data-n="11">11</a></sup></td></tr><tr id="hp-in-master"><td data-h="Symptom" class=nm><span class="sym">The room hears your cue</span><a class="rl" href="/headphones/#hp-in-master" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Speakers are plugged into the wrong output pair, or the software sends both to one pair</td><td data-h="First try">Check the speakers are on the master output</td><td data-h="Next try">On Windows with a Hercules controller, install its ASIO driver and pick ASIO, not WASAPI</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-13" data-n="13">13</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-16" data-n="16">16</a></sup></td></tr><tr id="hp-fx"><td data-h="Symptom" class=nm><span class="sym">Echo or reverb is in the room but not in your headphones</span><a class="rl" href="/headphones/#hp-fx" aria-label="Link to this row">link</a></td><td data-h="Likely cause">The effect is applied after the fader. Cue is taken before it</td><td data-h="First try">Turn on the master cue and bring the cue/master knob toward master</td><td data-h="Next try">Leave it. The effect is working</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-17" data-n="17">17</a></sup></td></tr><tr id="hp-both-cues"><td data-h="Symptom" class=nm><span class="sym">Two tracks in the headphones at once</span><a class="rl" href="/headphones/#hp-both-cues" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Cue is still on for the channel that is playing</td><td data-h="First try">Turn off the cue button on the channel that is out in the room</td><td data-h="Next try">Turn the cue/master knob back toward cue</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td></tr></tbody></table></div></section>
+<h3 id="four-things-in-order">Four things, in order<a class="anchor" href="#four-things-in-order" aria-label="Link to this">#</a></h3>
+<p>Cue button. Cue/master knob. Headphone level. Plug. That order matches Native Instruments' and Hercules' own lists, give or take the plug.<sup class="fn"><a href="#src-14" data-n="14">14</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-15" data-n="15">15</a></sup></p>
+<h3 id="on-controllers">On controllers<a class="anchor" href="#on-controllers" aria-label="Link to this">#</a></h3>
+<p>The headphones are a second pair of outputs on the same USB sound card, often 3 and 4. If the software only sees two outputs there is nothing to send the cue to.<sup class="fn"><a href="#src-15" data-n="15">15</a></sup></p>
+<p>Hearing damage is the other risk at this jack. Allen &amp; Heath prints a warning next to the level knob.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> Turn it down before you change channels.</p></article>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20correction%20-%20headphones">Something here wrong? Report it.</a> · <a href="/corrections/">Corrections</a></p>
+<nav class="pn"><a href="/no-sound/"><span>Previous</span>No sound</a><a class="nx" href="/sounds-wrong/"><span>Next</span>It sounds wrong</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-1" value="1"><a href="https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf" rel="noopener" target="_blank">Pioneer DJ: DJM-A9 instruction manual (4Wall copy)</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-4" value="4"><a href="https://www.adorama.com/col/productManuals/AHXONE23.pdf" rel="noopener" target="_blank">Allen &amp; Heath: Xone:23 user guide</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-11" value="11"><a href="https://help.algoriddim.com/topic/first-steps/audio-setup" rel="noopener" target="_blank">Algoriddim: How to set up audio and pre-cueing in djay</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-13" value="13"><a href="https://www.numark.com/images/product_downloads/Mixtrack_Pro_Troubleshooting.pdf" rel="noopener" target="_blank">Numark: Mixtrack Pro troubleshooting guide</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-14" value="14"><a href="https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor" rel="noopener" target="_blank">Native Instruments: The monitor headphone signal is missing in Traktor</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-15" value="15"><a href="https://www.djuced.com/?p=7464" rel="noopener" target="_blank">DJUCED: headphone and output setup</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-16" value="16"><a href="https://www.djuced.com/?p=10912" rel="noopener" target="_blank">DJUCED: Preview audio is heard in the master on Windows</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-17" value="17"><a href="https://www.djuced.com/kb/i-cant-hear-some-effects-in-my-headphones-why-post-fader-effects-explained/" rel="noopener" target="_blank">DJUCED: Post-fader effects explained</a> <span class="sk">Maker. Opened 2026-12-24.</span></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">Why it works, not how to fix it</p><ul class="sis"><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://club.cold.fyi/">Club</a> <span>- the club guide</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li></ul>
+<p><a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker named here. Product names belong to their owners. General information, not electrical, fire or legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/gaps/">Open questions and known gaps</a> · <a href="/tables/">All 7 tables</a> · <a href="/sources/">All 28 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20headphones">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+  var esc = function (s) { return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); };
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: dark unless the reader asks for light */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function label() { if (tb) tb.textContent = root.dataset.theme === "light" ? "Lights down" : "House lights"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = root.dataset.theme === "light" ? "dark" : "light"; root.dataset.theme = n; store("patch-theme", n); label(); }); }
+
+  all("sup.fn a").forEach(function (a) { var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim(); });
+
+  /* row links copy their address, so one tech can text a fix to another */
+  all(".rl").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(a.href).then(function () { a.textContent = "link copied"; setTimeout(function () { a.textContent = "link"; }, 1600); }, function () {});
+    });
+  });
+
+  /* decision trees: one step at a time, with the flat table underneath */
+  all("table.tree").forEach(function (t) {
+    var box = document.createElement("div"), trail = [];
+    box.className = "step"; box.setAttribute("aria-live", "polite");
+    t.parentNode.parentNode.insertBefore(box, t.parentNode);
+    function show(tr) {
+      var td = tr.children, q = td[0].querySelector(".sym").textContent;
+      box.innerHTML = "<p>" + esc(q) + '</p><div class="yn"></div>';
+      var yn = box.lastChild;
+      ["Yes", "No"].forEach(function (w, i) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = w;
+        b.addEventListener("click", function () {
+          trail.push(tr);
+          var go = td[i + 1].querySelector("a.go");
+          if (go) return show($(go.getAttribute("href").slice(1)));
+          box.innerHTML = "<p>" + td[i + 1].innerHTML + '</p><div class="yn"></div>'; back(box.lastChild);
+        });
+        yn.appendChild(b);
+      });
+      back(yn);
+    }
+    function back(yn) {
+      if (!trail.length) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "back"; b.textContent = "Back";
+      b.addEventListener("click", function () { show(trail.pop()); }); yn.appendChild(b);
+    }
+    show(t.tBodies[0].rows[0]);
+  });
+
+  /* the finder */
+  var q = $("q"), rd = $("rows-data");
+  if (!q || !rd) return;
+  var data = JSON.parse(rd.textContent), rows = data.r, ch = data.c, btn = "", shown = 25;
+  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has ";
+  var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
+    lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl" };
+  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.i.replace(/-/g, " "), (ch[r.c] || {}).t].join(" ")); });
+  function hits(t) {
+    var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
+    if (!words.length) return null;
+    var need = Math.max(1, Math.floor(words.length * 0.6)), out = [];
+    rows.forEach(function (r) {
+      if (btn && ch[r.c].b.indexOf(btn) < 0) return;
+      var sc = 0, n = 0;
+      words.forEach(function (w) {
+        var alt = SAME[w], s = r.S.indexOf(w) > -1 || (alt && r.S.indexOf(alt) > -1), a = r.A.indexOf(w) > -1 || (alt && r.A.indexOf(alt) > -1);
+        if (s) { sc += 5; n++; } else if (a) { sc += 1; n++; }
+      });
+      if (n >= need) out.push([sc + (n === words.length ? 4 : 0) - r.k, r]);
+    });
+    return out.sort(function (a, b) { return b[0] - a[0]; }).map(function (x) { return x[1]; });
+  }
+  function draw() {
+    var t = q.value.trim(), list = t ? hits(t) : null;
+    if (!list) list = btn ? rows.filter(function (r) { return ch[r.c].b.indexOf(btn) > -1; }).sort(function (a, b) { return a.k - b.k; }) : null;
+    if (!list) { $("res").innerHTML = ""; $("cnt").textContent = ""; return; }
+    $("cnt").textContent = list.length ? list.length + (list.length === 1 ? " match" : " matches") : "Nothing matches. Try fewer words, or start at the master knob.";
+    $("res").innerHTML = list.slice(0, shown).map(function (r) {
+      var b = r.k ? "<span>" + [r.w, r.f, r.n].map(function (v, i) { return v && r.h[i + 1] ? "<i>" + esc(r.h[i + 1]) + "</i>" + esc(v) + " " : ""; }).join("") + "</span>"
+        : "<span><i>First</i>" + esc(r.f) + "</span><span><i>Then</i>" + esc(r.n) + "</span>";
+      return '<a class="hit" href="/' + r.c + "/#" + r.i + '"><b>' + esc(r.s) + "</b>" + b + '<span class="in">' + esc(ch[r.c].t) + "</span></a>";
+    }).join("") + (list.length > shown ? '<button type="button" class="more" id="more">Show more</button>' : "");
+    var m = $("more"); if (m) m.addEventListener("click", function () { shown += 50; draw(); });
+  }
+  q.addEventListener("input", function () { shown = 25; draw(); });
+  all(".btns button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      btn = btn === b.dataset.b ? "" : b.dataset.b; shown = 25;
+      all(".btns button").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.b === btn ? "true" : "false"); });
+      draw();
+    });
+  });
+  if (location.hash === "#q") q.focus();
+  draw();
+})();
+</script></body></html>

@@ -1,0 +1,272 @@
+[
+ {
+  "id": "hb-mic-on",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-mic-on",
+  "symptom": "Buzz, rumble or hiss with no music playing",
+  "likely_cause": "A mic is on. An open mic picks up the room and its own noise",
+  "first_try": "Turn the mic channel off, and its level to minimum",
+  "next_try": "Pull faders down one at a time until it stops",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-find",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-find",
+  "symptom": "Hum from the whole PA",
+  "likely_cause": "Could be any box",
+  "first_try": "Pull all channel faders down. If it stops, it comes from a channel. Bring them up one by one",
+  "next_try": "If it stays, turn the amps off, unplug the mixer from them, turn them on. Hum now means the amp or its power",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-charger",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-charger",
+  "symptom": "Whine or buzz that starts when the laptop charger goes in",
+  "likely_cause": "The charger's supply is getting onto the USB ground",
+  "first_try": "Unplug the charger. If it goes, that is it",
+  "next_try": "Charge right up to the set and play on battery. A two-channel transformer DI between interface and PA may also cure it",
+  "sources": [
+   {
+    "title": "Sound On Sound: Is my stage laptop causing PA system noise?",
+    "url": "https://www.soundonsound.com/sound-advice/q-my-stage-laptop-causing-pa-system-noise",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-loop",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-loop",
+  "symptom": "Steady low hum that comes when you connect two boxes",
+  "likely_cause": "Ground loop. Two boxes are earthed in two places",
+  "first_try": "Run both from the same outlet or strip, if the load allows",
+  "next_try": "Put a transformer isolator in the audio line between them",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-turntable",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-turntable",
+  "symptom": "Hum from one turntable",
+  "likely_cause": "Its ground wire is off",
+  "first_try": "Connect the ground wire to the mixer's ground post",
+  "next_try": "If the wire is on, have an electrician check the earthing in the booth",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-dimmer",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-dimmer",
+  "symptom": "Buzz that changes when the lights change",
+  "likely_cause": "Dimmers putting noise on the power",
+  "first_try": "Move the dimmer to full or off and listen",
+  "next_try": "Run sound from a different circuit. That is an electrician's job if it means new wiring",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-neon",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-neon",
+  "symptom": "Buzz near a sign or an old tube light",
+  "likely_cause": "Fluorescent or neon fitting close to a cable",
+  "first_try": "Turn it off and listen",
+  "next_try": "Move the audio cable away from it",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-long-rca",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-long-rca",
+  "symptom": "Buzz on a long run of RCA cable",
+  "likely_cause": "Unbalanced cable that is too long. Rane's limit is 10 feet (3 m)",
+  "first_try": "Shorten it, or use the balanced outputs",
+  "next_try": "Transformer-isolate the line",
+  "sources": [
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-hiss",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-hiss",
+  "symptom": "Steady hiss, no hum",
+  "likely_cause": "Some hiss is normal. More means gain set in the wrong place",
+  "first_try": "Turn the amps down and the mixer up to its proper level",
+  "next_try": "Turn down any channel with nothing on it",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-adaptor",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-adaptor",
+  "symptom": "Hum after connecting unbalanced gear to balanced gear",
+  "likely_cause": "The two do not connect cleanly with a plain cable",
+  "first_try": "Use a transformer isolation box or a DI",
+  "next_try": "A cable built for that pairing is the second choice",
+  "sources": [
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-moving-cable",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-moving-cable",
+  "symptom": "Hum changes when you move a cable",
+  "likely_cause": "The cable is picking up a field from something near it",
+  "first_try": "Move it away from power supplies and mains cable",
+  "next_try": "Cross power cables if you must. Do not run beside them",
+  "sources": [
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-usb",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-usb",
+  "symptom": "Digital whine that follows what the laptop is doing",
+  "likely_cause": "Computer noise on the USB ground",
+  "first_try": "Run on battery. If it is still there, use a transformer DI on the interface's outputs",
+  "next_try": "Try another interface. Some are worse than others",
+  "sources": [
+   {
+    "title": "Sound On Sound: Is my stage laptop causing PA system noise?",
+    "url": "https://www.soundonsound.com/sound-advice/q-my-stage-laptop-causing-pa-system-noise",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-lift",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-lift",
+  "symptom": "Someone suggests taking the earth pin off a plug",
+  "likely_cause": "Dangerous. Whitlock's handout calls it illegal too",
+  "first_try": "Never do it. People are electrocuted this way",
+  "next_try": "Isolate the audio line instead. The earth stays",
+  "sources": [
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-bad-psu",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-bad-psu",
+  "symptom": "Hum with nothing connected to the powered speaker",
+  "likely_cause": "A damaged power lead or a fault inside",
+  "first_try": "Check the plug's earth pin is there and whole. Replace the lead",
+  "next_try": "Take the speaker out of service",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hb-tv",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hb-tv",
+  "symptom": "Hum starts when a video feed is connected",
+  "likely_cause": "The cable TV or video ground is another path to earth",
+  "first_try": "Unplug the video cable and listen",
+  "next_try": "A ground isolator on that cable, fitted where it reaches the system",
+  "sources": [
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

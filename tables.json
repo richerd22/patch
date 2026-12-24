@@ -27,5 +27,80 @@
   "rows": 10,
   "json": "https://patch.cold.fyi/master-knob.json",
   "url": "https://patch.cold.fyi/master-knob/#master-knob"
+ },
+ {
+  "id": "no-sound",
+  "title": "No sound",
+  "kind": "table",
+  "chapter": "no-sound",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/no-sound.json",
+  "url": "https://patch.cold.fyi/no-sound/#no-sound"
+ },
+ {
+  "id": "headphones",
+  "title": "Nothing in the headphones",
+  "kind": "table",
+  "chapter": "headphones",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/headphones.json",
+  "url": "https://patch.cold.fyi/headphones/#headphones"
+ },
+ {
+  "id": "sounds-wrong",
+  "title": "It sounds wrong",
+  "kind": "table",
+  "chapter": "sounds-wrong",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/sounds-wrong.json",
+  "url": "https://patch.cold.fyi/sounds-wrong/#sounds-wrong"
+ },
+ {
+  "id": "cutting-out",
+  "title": "It keeps cutting in and out",
+  "kind": "table",
+  "chapter": "cutting-out",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 19,
+  "json": "https://patch.cold.fyi/cutting-out.json",
+  "url": "https://patch.cold.fyi/cutting-out/#cutting-out"
+ },
+ {
+  "id": "hum",
+  "title": "Hum, buzz and hiss",
+  "kind": "table",
+  "chapter": "hum-and-buzz",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/hum.json",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#hum"
  }
 ]
