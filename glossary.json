@@ -1,0 +1,386 @@
+[
+ {
+  "id": "gl-artnet",
+  "url": "https://patch.cold.fyi/glossary/#gl-artnet",
+  "word": "Art-Net",
+  "what_it_means_here": "Lighting data over a network cable",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-attenuator",
+  "url": "https://patch.cold.fyi/glossary/#gl-attenuator",
+  "word": "Attenuator",
+  "what_it_means_here": "A setting that cuts level on purpose",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-balanced",
+  "url": "https://patch.cold.fyi/glossary/#gl-balanced",
+  "word": "Balanced",
+  "what_it_means_here": "A cable with two signal wires and a shield, so hum picked up on the way cancels. XLR, or a jack with three contacts",
+  "sources": [
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-breaker",
+  "url": "https://patch.cold.fyi/glossary/#gl-breaker",
+  "word": "Breaker",
+  "what_it_means_here": "A switch that opens by itself when a circuit carries too much",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-buffer",
+  "url": "https://patch.cold.fyi/glossary/#gl-buffer",
+  "word": "Buffer",
+  "what_it_means_here": "How much sound the laptop prepares ahead. Bigger is safer and later",
+  "sources": [
+   {
+    "title": "DJUCED: Audio latency or crackles on a PC",
+    "url": "https://www.djuced.com/kb/i-can-feel-latency-on-my-windows-pc-what-can-i-do/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-citp",
+  "url": "https://patch.cold.fyi/glossary/#gl-citp",
+  "word": "CITP",
+  "what_it_means_here": "How lighting desks and media servers swap previews",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-cue",
+  "url": "https://patch.cold.fyi/glossary/#gl-cue",
+  "word": "Cue",
+  "what_it_means_here": "Sends a channel to the headphones",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-di",
+  "url": "https://patch.cold.fyi/glossary/#gl-di",
+  "word": "DI, isolation box",
+  "what_it_means_here": "A box with a transformer that carries the sound across and leaves the hum behind",
+  "sources": [
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-dmx",
+  "url": "https://patch.cold.fyi/glossary/#gl-dmx",
+  "word": "DMX512",
+  "what_it_means_here": "Lighting data over a cable, up to 512 channels on one line",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MADRIX 5: network device page",
+    "url": "https://help.madrix.com/m5/html/madrix/hidd_device_page_net.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-dvs",
+  "url": "https://patch.cold.fyi/glossary/#gl-dvs",
+  "word": "DVS",
+  "what_it_means_here": "Vinyl or CDs with a control signal that steer the laptop",
+  "sources": [
+   {
+    "title": "Crossfader: Switching from a USB DJ to DVS",
+    "url": "https://wearecrossfader.co.uk/blog/switching-from-a-usb-dj-to-dvs-in-a-club-dj-changeover-tutorial/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-edid",
+  "url": "https://patch.cold.fyi/glossary/#gl-edid",
+  "word": "EDID",
+  "what_it_means_here": "What a screen tells the laptop about the sizes it can show",
+  "sources": [
+   {
+    "title": "Extron: Understanding EDID",
+    "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-hdcp",
+  "url": "https://patch.cold.fyi/glossary/#gl-hdcp",
+  "word": "HDCP",
+  "what_it_means_here": "Copy protection on HDMI. Protected films from Apple Music, iTunes and Safari use it",
+  "sources": [
+   {
+    "title": "Apple: Use HDMI with a Mac",
+    "url": "https://support.apple.com/en-us/108928",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-igmp",
+  "url": "https://patch.cold.fyi/glossary/#gl-igmp",
+  "word": "IGMP",
+  "what_it_means_here": "How a switch learns who wants which multicast",
+  "sources": [
+   {
+    "title": "ENTTEC: sACN multicasting and IGMP",
+    "url": "https://support.enttec.com/networking/networking/sacn-multicasting-igmp",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-link",
+  "url": "https://patch.cold.fyi/glossary/#gl-link",
+  "word": "PRO DJ LINK",
+  "what_it_means_here": "Decks sharing one stick over ethernet",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-mdns",
+  "url": "https://patch.cold.fyi/glossary/#gl-mdns",
+  "word": "mDNS",
+  "what_it_means_here": "How boxes on a small network find each other by name with no server",
+  "sources": [
+   {
+    "title": "RFC 6762: Multicast DNS",
+    "url": "https://www.rfc-editor.org/rfc/rfc6762",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-phantom",
+  "url": "https://patch.cold.fyi/glossary/#gl-phantom",
+  "word": "Phantom power",
+  "what_it_means_here": "48 volts sent up a mic cable for mics that need it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-phase",
+  "url": "https://patch.cold.fyi/glossary/#gl-phase",
+  "word": "Phase, polarity",
+  "what_it_means_here": "Two copies of one sound pushing against each other. Bass goes missing",
+  "sources": [
+   {
+    "title": "JBL Professional: Phase cancellation, balanced vs stereo",
+    "url": "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-rcd",
+  "url": "https://patch.cold.fyi/glossary/#gl-rcd",
+  "word": "RCD, GFCI",
+  "what_it_means_here": "A switch that cuts power when current is leaking to earth, maybe through a person",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-sacn",
+  "url": "https://patch.cold.fyi/glossary/#gl-sacn",
+  "word": "sACN",
+  "what_it_means_here": "Lighting data over a network, sent to whoever asks for it",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-smpte",
+  "url": "https://patch.cold.fyi/glossary/#gl-smpte",
+  "word": "SMPTE timecode",
+  "what_it_means_here": "A clock sent as sound down an audio cable",
+  "sources": [
+   {
+    "title": "Resolume: SMPTE",
+    "url": "https://resolume.com/support/en/smpte",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-stp",
+  "url": "https://patch.cold.fyi/glossary/#gl-stp",
+  "word": "Spanning tree",
+  "what_it_means_here": "Lets a switch find a loop and shut it off",
+  "sources": [
+   {
+    "title": "Meraki: loops and spanning tree",
+    "url": "https://documentation.meraki.com/MS/Port_and_VLAN_Configuration/Configuring_Spanning_Tree_on_Meraki_Switches_(MS)",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-terminator",
+  "url": "https://patch.cold.fyi/glossary/#gl-terminator",
+  "word": "Terminator",
+  "what_it_means_here": "A plug with a resistor for the last light on a DMX line",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-thru",
+  "url": "https://patch.cold.fyi/glossary/#gl-thru",
+  "word": "THRU",
+  "what_it_means_here": "Crossfader ignored for that channel",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-trim",
+  "url": "https://patch.cold.fyi/glossary/#gl-trim",
+  "word": "Trim, gain",
+  "what_it_means_here": "Level of a channel before its fader",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-universe",
+  "url": "https://patch.cold.fyi/glossary/#gl-universe",
+  "word": "Universe",
+  "what_it_means_here": "One block of 512 DMX channels",
+  "sources": [
+   {
+    "title": "MADRIX 5: network device page",
+    "url": "https://help.madrix.com/m5/html/madrix/hidd_device_page_net.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-ups",
+  "url": "https://patch.cold.fyi/glossary/#gl-ups",
+  "word": "UPS",
+  "what_it_means_here": "A battery that keeps things on for minutes when the mains goes",
+  "sources": [
+   {
+    "title": "CyberPower: CP1500AVRLCD user's manual",
+    "url": "https://dl4jz3rbrsfum.cloudfront.net/documents/CyberPower_UM_CP1500AVRLCD.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gl-limiter",
+  "url": "https://patch.cold.fyi/glossary/#gl-limiter",
+  "word": "Sound level limiter",
+  "what_it_means_here": "A box that turns the music down or cuts the power when it is louder than the license allows",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

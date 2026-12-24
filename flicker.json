@@ -21,18 +21,18 @@
    }
   ],
   "why": [
-   "DMX is a fast signal on a long wire. With nothing at the far end to soak it up, it bounces back and lands on top of the next bit. The fixtures read garbage now and then and twitch. A 120 ohm resistor across the two data pins at the end stops the bounce."
+   "With nothing at the far end to stop it, the DMX signal bounces back and interferes with itself. Lights flicker and stop obeying. A 120 ohm resistor across the two data wires at the end stops the bounce."
   ],
   "other_causes": [
    {
     "cause": "Somebody added a cable",
-    "how_to_tell": "It was fine until tonight",
+    "how_to_tell": "It was fine until then",
     "what_to_do": "Terminate it, then look at the new cable"
    },
    {
     "cause": "One half of the data pair is broken",
-    "how_to_tell": "It gets worse when you move one cable",
-    "what_to_do": "Swap that cable"
+    "how_to_tell": "The fixture behaves on a short cable straight from the desk",
+    "what_to_do": "The fault is in the cabling. Swap it piece by piece"
    },
    {
     "cause": "The terminator is in the wrong place",
@@ -47,8 +47,8 @@
    "fl-rdm"
   ],
   "more_to_try": [
-   "No terminator in the bag: shorten the line by taking fixtures off the end until it calms down.",
-   "Remote setup over RDM fails first when the end is not terminated. If the desk cannot find fixtures it could find before, look at the terminator."
+   "No terminator in the bag: break the line into shorter groups and see if it stops.",
+   "Remote setup over RDM is extra sensitive to a missing terminator. If the desk cannot find fixtures over RDM, check the end of the line."
   ],
   "more_sources": [
    "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
@@ -131,22 +131,17 @@
    }
   ],
   "why": [
-   "A node with two sources merges them or swaps between them. If merge is off, or there are three sources, it flips from one to the other many times a second."
+   "A node with two sources on one universe can merge them. If merge is off, or there are more than two, the lights can flicker. ENTTEC says flicker on a healthy network is almost always two sources."
   ],
   "other_causes": [
    {
     "cause": "A media server or a show laptop is still sending",
-    "how_to_tell": "The flicker is in a pattern, or a color you did not choose",
-    "what_to_do": "Close its output"
-   },
-   {
-    "cause": "Your own desk is sending twice, on two protocols",
-    "how_to_tell": "The node is set to merge Art-Net and sACN",
-    "what_to_do": "Turn one off"
+    "how_to_tell": "The flicker stops when its output is off",
+    "what_to_do": "Leave its output off"
    },
    {
     "cause": "Both sources have the same address",
-    "how_to_tell": "Merge is on and it still flips",
+    "how_to_tell": "Merge is on and it still flickers",
     "what_to_do": "Change one address. Merging needs two different ones"
    }
   ],
@@ -155,7 +150,7 @@
    "fl-prio"
   ],
   "more_to_try": [
-   "Unplug every source but one at the switch. Then add them back until it starts."
+   "Unplug every source but one. Then add them back until it starts."
   ],
   "more_sources": [
    "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
@@ -178,13 +173,13 @@
    }
   ],
   "why": [
-   "With highest-takes-precedence merging, the loudest number wins on each channel. If a forgotten desk sends 50 per cent, you can go up but never below 50."
+   "With highest-takes-precedence merging, the highest number wins on each channel. If a forgotten desk sends 50 per cent, you can go up but never below 50."
   ],
   "other_causes": [
    {
-    "cause": "A sub-master or a running cue in your own desk",
+    "cause": "Something in your own desk is holding it",
     "how_to_tell": "The output view shows the level",
-    "what_to_do": "Release it"
+    "what_to_do": "Find the playback that is up and take it down"
    }
   ],
   "see_rows": [
@@ -228,7 +223,7 @@
    }
   ],
   "why": [
-   "RDM is a two-way message slipped in between normal DMX. Fixtures built before it was added to the standard may read it as light levels."
+   "Some fixtures follow the 1990 DMX standard, which has no RDM. They can behave erratically and flicker when RDM is mixed in with the DMX."
   ],
   "other_causes": [
    {
@@ -243,7 +238,7 @@
    }
   ],
   "more_to_try": [
-   "ENTTEC's DMX USB Pro has two firmwares, one with RDM and one without. The Pro Mk2 cannot turn it off."
+   "ENTTEC's DMX USB Pro has two firmwares, one with RDM and one without. On the Pro Mk2 it cannot be turned off."
   ],
   "more_sources": [
    "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
@@ -278,13 +273,13 @@
    }
   ],
   "why": [
-   "The standard allows a wide range of timing. Some fixtures cannot follow all of it. They work on one desk and flicker on another, and neither is broken."
+   "The standard allows a very wide range of timing. Some fixtures cannot follow all of it."
   ],
   "other_causes": [
    {
     "cause": "The USB adapter's timing wobbles",
-    "how_to_tell": "Flicker follows how busy the laptop is",
-    "what_to_do": "Close programs, or use a better interface"
+    "how_to_tell": "It is an Open DMX USB, and its timing follows how busy the computer is",
+    "what_to_do": "Close programs, or use an interface that does the timing itself"
    }
   ],
   "see_rows": [
@@ -293,7 +288,7 @@
    "fl-direct"
   ],
   "more_to_try": [
-   "Put the fussy ones on their own universe and slow only that one down."
+   "Try slower first. ETC says that now and then a faster speed is the one that works."
   ],
   "more_sources": [
    "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
@@ -365,17 +360,17 @@
    }
   ],
   "why": [
-   "DMX reads the difference between two wires but still needs both ends to agree roughly on zero. If one end is tied to earth and the other floats, or two feeds sit at different levels, the reading goes wrong."
+   "DMX uses its common wire as the reference for high and low. If one end is tied to earth and the other is isolated, that reference can float. The result can be flicker or no control."
   ],
   "other_causes": [
    {
     "cause": "Splitter in the middle has died",
     "how_to_tell": "Skip it and the flicker stops",
-    "what_to_do": "Replace it"
+    "what_to_do": "Check it has power, then replace it"
    }
   ],
   "when_to_stop": [
-   "Do not cut or tape over an earth pin to stop flicker. The earth is what keeps a faulty fixture from killing someone. An electrician looks at the feeds."
+   "Never cut or tape over an earth pin to stop flicker. Removed earths are a common cause of shocks to entertainers, some of them fatal."
   ],
   "more_sources": [
    "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
@@ -398,23 +393,23 @@
    }
   ],
   "why": [
-   "In broadcast mode every node has to read every universe, wanted or not. Small nodes run out of time and drop frames. Fades turn into steps."
+   "In broadcast mode every node has to look at every universe, wanted or not. Small nodes run out of processor first. Fades turn into steps."
   ],
   "other_causes": [
    {
     "cause": "A slow link in the path",
-    "how_to_tell": "One old 100 Mbit switch or port",
+    "how_to_tell": "One 100 Mbit switch or port",
     "what_to_do": "Go round it"
    },
    {
     "cause": "Wi-Fi in the path",
-    "how_to_tell": "Worse when the room fills",
+    "how_to_tell": "Any part of the route is wireless",
     "what_to_do": "Run a cable"
    },
    {
-    "cause": "Switches chained one after another",
-    "how_to_tell": "Only the far end is jerky",
-    "what_to_do": "Bring each back to one main switch"
+    "cause": "The link between chained switches is full",
+    "how_to_tell": "It shows up only when the whole rig is running",
+    "what_to_do": "Send to each node's own address to cut the traffic"
    }
   ],
   "see_rows": [

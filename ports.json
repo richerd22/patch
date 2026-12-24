@@ -1,0 +1,192 @@
+[
+ {
+  "id": "pt-artnet",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-artnet",
+  "protocol": "Art-Net",
+  "port": "UDP 6454",
+  "address_range_or_group": "Often 2.x.x.x, mask 255.0.0.0. ENTTEC nodes fall back to 192.168.0.10",
+  "how_it_travels": "Broadcast or unicast",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pt-sacn",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-sacn",
+  "protocol": "sACN (E1.31)",
+  "port": "UDP 5568",
+  "address_range_or_group": "239.255.0.0 to 239.255.249.255",
+  "how_it_travels": "Multicast",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pt-kinet",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-kinet",
+  "protocol": "KiNET",
+  "port": "6038",
+  "address_range_or_group": "-",
+  "how_it_travels": "-",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pt-rdmnet",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-rdmnet",
+  "protocol": "RDMnet",
+  "port": "UDP 5569",
+  "address_range_or_group": "-",
+  "how_it_travels": "-",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pt-citp",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-citp",
+  "protocol": "CITP",
+  "port": "UDP 4809, then TCP",
+  "address_range_or_group": "224.0.0.180",
+  "how_it_travels": "Multicast to find, TCP to talk",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pt-titan",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-titan",
+  "protocol": "Avolites TitanNet",
+  "port": "TCP 808",
+  "address_range_or_group": "-",
+  "how_it_travels": "TCP. SLP finds it, on UDP 427",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pt-prolink",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-prolink",
+  "protocol": "PRO DJ LINK",
+  "port": "UDP 50000, 50001, 50002",
+  "address_range_or_group": "The mixer gives itself an address if it gets none",
+  "how_it_travels": "Broadcast to find, then some direct. Worked out by others, not published by the maker",
+  "sources": [
+   {
+    "title": "Deep Symmetry: DJ Link packet analysis",
+    "url": "https://djl-analysis.deepsymmetry.org/djl-analysis/startup.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Deep Symmetry: DJ Link beat packets",
+    "url": "https://djl-analysis.deepsymmetry.org/djl-analysis/beats.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Deep Symmetry: DJ Link status packets",
+    "url": "https://djl-analysis.deepsymmetry.org/djl-analysis/vcdj.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pt-mdns",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-mdns",
+  "protocol": "mDNS, also Bonjour. NDI uses it to find sources",
+  "port": "UDP 5353",
+  "address_range_or_group": "224.0.0.251",
+  "how_it_travels": "Multicast. Stays on one network",
+  "sources": [
+   {
+    "title": "NDI docs: mDNS discovery",
+    "url": "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/mdns",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "RFC 6762: Multicast DNS",
+    "url": "https://www.rfc-editor.org/rfc/rfc6762",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pt-osc",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-osc",
+  "protocol": "OSC into Resolume",
+  "port": "7000, can be changed",
+  "address_range_or_group": "The computer's own",
+  "how_it_travels": "Sent to that address. Some senders find it over Bonjour",
+  "sources": [
+   {
+    "title": "Resolume: OSC",
+    "url": "https://resolume.com/support/en/osc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pt-llocal",
+  "url": "https://patch.cold.fyi/network-and-wifi/#pt-llocal",
+  "protocol": "Self-given address",
+  "port": "-",
+  "address_range_or_group": "169.254.1.0 to 169.254.254.255",
+  "how_it_travels": "Stays on one network",
+  "sources": [
+   {
+    "title": "RFC 3927: link-local addresses",
+    "url": "https://www.rfc-editor.org/rfc/rfc3927",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

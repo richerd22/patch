@@ -1,0 +1,42 @@
+@ho-pulled
+why: Everything on the back of a deck and a mixer is close together. The power lead and the LINK socket on a CDJ come loose easily when the deck is moved. {ho-cf}
+also: The deck was playing from a stick in another deck :: It repeats a few beats and does not stop :: That is a link fault, not sound. Go to that row {cdj3k-man}
+also: The mixer lost power, not the deck :: The mixer's lights are out :: Push the lead in {ho-cf}
+see: ho-loop ho-mixeroff ho-stick
+fix: Take the next pair of cables from the deck nobody is using. Its other end is already in the mixer, so you never reach behind it. {ho-cf}
+fix: Better still, plug in before the first set. {ho-lsa ho-hh}
+
+@ho-xf
+why: One DJ mixes on the crossfader and the next does not. The fader is left at one side and half the mixer is shut. {ho-hh}
+also: Input switch is on the wrong source :: The channel meter does not move :: Turn it {djma9-man}
+also: Channel fader is up but trim is at zero :: The meter hardly moves :: Raise the trim {djma9-man}
+see: crossfader-side mx-xfader channel-input
+fix: Ask before the change if they use the crossfader. {ho-hh}
+
+@ho-gain
+why: The trim is where the last DJ's track needed it. File quality and mastering differ from track to track. {ho-dco}
+also: EQ is cut :: It is only the bass or only the top :: EQ to the middle {djma9-man}
+see: channel-trim ho-eq
+fix: Do not chase the last DJ's level. If the mixer is already red, more makes it worse, not louder. {ho-dco}
+
+@ho-dvs
+why: A sound card sits between the deck and the mixer, so two pairs of cables have to move for each deck while someone plays. {ho-cf}
+also: Phono and line switched wrongly on the sound card :: Look at the switch on the card :: Line for CDJs, phono for turntables {ho-cf}
+also: The mixer's own sound card is not on your software's list :: The app does not see it :: Use your own box {ho-cf}
+see: lc-djm-input ns-usb-mixer
+fix: Order: charger, laptop, sound card into USB, app open, spare cables in the card's inputs. Only then touch a deck. {ho-cf}
+
+@ho-stick
+why: With LINK, one stick can feed every deck in the booth. Pull it and any deck playing from it goes into Emergency Loop. {cdj3k-man}
+also: The deck was still writing to it :: The USB light was blinking :: Wait for the light {cdj3k-man}
+see: ho-loop ln-pulled us-cuegone
+fix: Put your own stick in a deck nobody is using, and leave theirs in until your second track. {cdj3k-man}
+
+@bd-order
+why: Boxes make a thump as they start. With the amps off or not yet on, nobody hears it and no speaker has to take it. {bd-stage}
+fix: At the end it is the other way round. Amps and powered speakers off first, desk last. {bd-stage}
+
+@bd-micoff
+why: An open mic picks up the room all night. It can add a low hum, and every open mic is one more that can feed back. {ho-dco shure-fb}
+also: The mic is off and there is still a hum :: It stays with every channel down :: Hum chapter {yam-live1}
+see: mi-left-on hb-mic-on hb-find

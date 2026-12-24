@@ -1,0 +1,350 @@
+[
+ {
+  "id": "po-loose",
+  "url": "https://patch.cold.fyi/power/#po-loose",
+  "symptom": "One box is dead, the ones beside it are fine",
+  "likely_cause": "Power cable worked loose at the back",
+  "first_try": "Push it home",
+  "next_try": "Its switch, then the strip. Then the fuse on the back, only the kind the maker names, changed by someone competent",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "po-strip",
+  "url": "https://patch.cold.fyi/power/#po-strip",
+  "symptom": "A strip and all on it is dead",
+  "likely_cause": "Its own breaker went. Too much may be on it",
+  "first_try": "Take something off",
+  "next_try": "Spread the gear so each strip is inside its limit",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "po-trip-load",
+  "url": "https://patch.cold.fyi/power/#po-trip-load",
+  "symptom": "Breaker trips with a lot of gear on it",
+  "likely_cause": "Overload. Too much on one circuit",
+  "first_try": "Take load off. Nobody resets it until it is known to be safe",
+  "next_try": "Add up what each box needs, from its manual, with the venue",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A breaker trips on an overload or on a fault. Those need different answers, so somebody finds out which it was before it is reset."
+  ],
+  "other_causes": [
+   {
+    "cause": "One strip is overloaded, not the circuit",
+    "how_to_tell": "Only that strip is dead",
+    "what_to_do": "Move some of its gear"
+   },
+   {
+    "cause": "A fault, not a load",
+    "how_to_tell": "It trips with little on it",
+    "what_to_do": "Leave it off. Someone competent checks it"
+   }
+  ],
+  "see_rows": [
+   "po-strip",
+   "po-trip-now",
+   "es-breaker",
+   "es-breaker-again"
+  ],
+  "more_to_try": [
+   "Volts times amps is watts. 2,300 watts is 10 amps at 230 V, and about 19 amps at 120 V."
+  ],
+  "when_to_stop": [
+   "Nobody changes a fuse or breaker to stop the tripping. US workplace rules do not allow it even for one night."
+  ],
+  "more_sources": [
+   "https://www.law.cornell.edu/cfr/text/29/1910.334",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.hse.gov.uk/pubns/indg247.pdf",
+   "https://manuals.harborfreight.com/manuals/59000-59999/59137-193175458001.pdf",
+   "https://en.wikipedia.org/wiki/Mains_electricity_by_country"
+  ]
+ },
+ {
+  "id": "po-trip-now",
+  "url": "https://patch.cold.fyi/power/#po-trip-now",
+  "symptom": "Breaker trips again when it is reset",
+  "likely_cause": "It may be a fault, not a load",
+  "first_try": "Leave it off. Resetting it over and over is banned in US workplaces",
+  "next_try": "Someone competent, such as an electrician",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "po-rcd",
+  "url": "https://patch.cold.fyi/power/#po-rcd",
+  "symptom": "RCD or GFCI trips when one thing is plugged in",
+  "likely_cause": "That thing leaks current to earth",
+  "first_try": "Take it out of service at once",
+  "next_try": "Someone competent repairs it. The RCD is never bypassed",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "IET: Temporary power for entertainment",
+    "url": "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An RCD watches for small amounts of current leaking to earth and cuts the power quickly. A trip is a sign of a fault that could be dangerous."
+  ],
+  "other_causes": [
+   {
+    "cause": "Too much on one RCD",
+    "how_to_tell": "Each box alone is fine, together they trip it",
+    "what_to_do": "HSE says no more than six items on one RCD"
+   },
+   {
+    "cause": "Dimmers on the same RCD",
+    "how_to_tell": "It trips when several dimmers are on it",
+    "what_to_do": "Lights and sound on different RCDs"
+   },
+   {
+    "cause": "Damp plug or cable",
+    "how_to_tell": "Outdoors, or after a spill",
+    "what_to_do": "Out of service until it has been checked"
+   }
+  ],
+  "see_rows": [
+   "es-rcd",
+   "po-rcd-wet",
+   "po-tingle"
+  ],
+  "when_to_stop": [
+   "Never go round the RCD to keep gear running. HSE says so, and the IET says RCDs on audio gear should not be bypassed or disabled."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/pubns/indg247.pdf",
+   "https://www.law.cornell.edu/cfr/text/29/1910.334",
+   "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf"
+  ]
+ },
+ {
+  "id": "po-rcd-wet",
+  "url": "https://patch.cold.fyi/power/#po-rcd-wet",
+  "symptom": "RCD trips outdoors or behind the bar",
+  "likely_cause": "Water may have got into a connector",
+  "first_try": "Do not touch a wet connector, and plug nothing in with wet hands",
+  "next_try": "Someone competent checks it. Outdoors, connectors have to be made for it or covered",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "IET: Temporary power for entertainment",
+    "url": "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "po-tingle",
+  "url": "https://patch.cold.fyi/power/#po-tingle",
+  "symptom": "You feel a tingle from a mic, mixer or stand",
+  "likely_cause": "Metal on the outside may be live",
+  "first_try": "Let go. Stop using it. Tell everyone",
+  "next_try": "Out of service until someone competent has checked it. HSE says an audio expert might not be an expert in electrical safety",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Metal on the outside can become live if something is connected wrong or an earth is missing. Even a very small current through the body can kill."
+  ],
+  "other_causes": [
+   {
+    "cause": "A plug with the earth pin gone",
+    "how_to_tell": "Look at the plugs with the power off",
+    "what_to_do": "Replace the lead"
+   },
+   {
+    "cause": "Somebody took an earth off to stop a hum",
+    "how_to_tell": "The hum went away and the tingle came",
+    "what_to_do": "Out of service. The earth goes back"
+   }
+  ],
+  "see_rows": [
+   "hb-lift",
+   "hb-bad-psu",
+   "gn-earth"
+  ],
+  "when_to_stop": [
+   "The act stops until someone competent has found it. If a mic or instrument is live you may not be able to let go."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/pubns/indg247.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
+  ]
+ },
+ {
+  "id": "po-lights-hum",
+  "url": "https://patch.cold.fyi/power/#po-lights-hum",
+  "symptom": "Buzz when the lights are dimmed",
+  "likely_cause": "Dimmers get into the sound, through the air or a shared supply",
+  "first_try": "Turn the dimmers fully up and listen again",
+  "next_try": "Feed the lights and the sound from different distribution circuits",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "IET: Temporary power for entertainment",
+    "url": "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "po-ext",
+  "url": "https://patch.cold.fyi/power/#po-ext",
+  "symptom": "Long run of extension leads, gear acts up",
+  "likely_cause": "Voltage drops over the length, and several leads in a row slow the protection down",
+  "first_try": "Use fewer leads in a row",
+  "next_try": "Unwind any lead that is on a reel. A coiled one can overheat",
+  "sources": [
+   {
+    "title": "IET: Temporary power for entertainment",
+    "url": "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Voltage drops along a long lead. Several leads in a row also make the protection slower to cut off."
+  ],
+  "other_causes": [
+   {
+    "cause": "A lead still on its reel",
+    "how_to_tell": "Part of it is still wound up",
+    "what_to_do": "Unwind all of it. A coiled one can overheat"
+   },
+   {
+    "cause": "A damaged lead or connector",
+    "how_to_tell": "Loose parts, crushed or cut outer jacket, missing pins",
+    "what_to_do": "Out of service"
+   }
+  ],
+  "see_rows": [
+   "po-strip",
+   "po-trip-load"
+  ],
+  "more_sources": [
+   "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf",
+   "https://www.hse.gov.uk/pubns/indg247.pdf",
+   "https://www.law.cornell.edu/cfr/text/29/1910.334"
+  ]
+ },
+ {
+  "id": "po-powercon",
+  "url": "https://patch.cold.fyi/power/#po-powercon",
+  "symptom": "Someone wants to pull a powerCON with the rig on",
+  "likely_cause": "It is not made to break a live load",
+  "first_try": "Turn the supply off first",
+  "next_try": "Then unplug",
+  "sources": [
+   {
+    "title": "Neutrik: powerCON warning",
+    "url": "https://www.neutrik.com/en/product/nac3fca",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "po-abroad",
+  "url": "https://patch.cold.fyi/power/#po-abroad",
+  "symptom": "Gear from another country, and nobody is sure it will run here",
+  "likely_cause": "Different mains. Many countries use 220 to 240 V, 50 Hz. The US is 120 V, 60 Hz. Japan is 100 V",
+  "first_try": "Read the rating plate before you plug it in",
+  "next_try": "Gear made only for 110 to 125 V needs a transformer on 230 V. Ask an electrician which one",
+  "sources": [
+   {
+    "title": "Wikipedia: Mains electricity by country",
+    "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

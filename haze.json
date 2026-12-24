@@ -21,30 +21,30 @@
    }
   ],
   "why": [
-   "An optical detector looks for particles that scatter light. Haze is exactly that. The detector cannot tell the difference."
+   "Some smoke detectors, the photoelectric kind above all, read haze particles as smoke."
   ],
   "other_causes": [
    {
     "cause": "It is a real fire",
-    "how_to_tell": "You cannot tell from the booth",
-    "what_to_do": "Treat it as one until the person in charge says otherwise"
+    "how_to_tell": "You cannot tell from the booth, and haze can get in the way of detecting one",
+    "what_to_do": "Treat it as real until the person in charge says otherwise"
    },
    {
-    "cause": "Haze drifted into a corridor or another room",
-    "how_to_tell": "The panel names a zone that is not yours",
-    "what_to_do": "Tell them which way the air was moving"
+    "cause": "Haze drifted into another part of the building",
+    "how_to_tell": "The detector that tripped is not in your room",
+    "what_to_do": "Tell the person in charge the haze has spread"
    },
    {
-    "cause": "Residue on the detector from months of haze",
-    "how_to_tell": "It goes off with less haze than before",
-    "what_to_do": "The alarm company cleans it. Not you"
+    "cause": "Haze residue on the detector's optics",
+    "how_to_tell": "Nobody can say when it was last cleaned",
+    "what_to_do": "Ask the building to put it on a cleaning schedule. Not a job for the booth"
    }
   ],
   "more_to_try": [
-   "Before the next show, ask for a test with haze running and the alarm company told. Use as little as gives you the look."
+   "Before the next show, settle the haze plan with the venue. Then use as little as gives you the look."
   ],
   "when_to_stop": [
-   "Only the building owner and the authority can change how the alarm treats haze, and only with a fire watch in place. Nobody covers, unplugs or isolates a detector to save a show."
+   "Ontario's guide lets an alarm be interrupted for haze only when the building owner and the authority have both approved it and a fire watch is present. Nobody covers, unplugs or isolates a detector to save a show."
   ],
   "more_sources": [
    "https://www.4wall.com/help/will-haze-set-off-fire-alarms-or-smoke-detectors--n-185",
@@ -127,23 +127,23 @@
    }
   ],
   "why": [
-   "Two parts do the work. A pump pushes fluid. A heater turns it into fog. \"Ready\" only tells you the heater is hot. It says nothing about the pump."
+   "A pump moves the fluid and a heater turns it into fog. On the FQ-100 the ready message can show with a bad pump or a clogged heater. It does not prove either one is fine."
   ],
   "other_causes": [
    {
     "cause": "Heater is clogged",
-    "how_to_tell": "You hear the pump and fluid does not get through",
+    "how_to_tell": "The maker's test shows the pump moving plenty of fluid",
     "what_to_do": "Workshop job. On the FQ-100 the heater gets replaced"
    },
    {
     "cause": "Tube is split",
-    "how_to_tell": "Air bubbles in the tube, no fluid",
+    "how_to_tell": "Cracks or damage on the line from the fluid bottle cap. It pulls air, not fluid",
     "what_to_do": "Replace the tube"
    },
    {
-    "cause": "Wrong fluid has gummed it up",
-    "how_to_tell": "Somebody topped it up from an unmarked bottle",
-    "what_to_do": "Stop using it. Read the maker's fluid list"
+    "cause": "Wrong fluid",
+    "how_to_tell": "Nobody can say what is in the tank",
+    "what_to_do": "Stop using it. Follow the machine maker's instructions on fluid"
    }
   ],
   "see_rows": [
@@ -153,7 +153,7 @@
    "hz-dmx"
   ],
   "when_to_stop": [
-   "Do not open a hot machine in the booth. The tests in the maker's guide are for a bench."
+   "Do not open the machine in the booth. The maker's test means taking the housing off, and some parts get very hot."
   ],
   "more_sources": [
    "https://support.etcconnect.com/HES/Atmospherics/FQ-100/No_output%2C_but_heats_up",
@@ -231,13 +231,13 @@
    }
   ],
   "why": [
-   "Haze builds up. What looked right at doors is too much two hours later if the output never changed and the air is not moving."
+   "Haze collects in the air. How it behaves shifts with humidity and ventilation, so a setting that was right earlier can be too much now."
   ],
   "more_to_try": [
-   "Ask the building to run its extraction, away from the crowd and the stage."
+   "Ask the building to run its extraction, away from the audience and nearby work areas."
   ],
   "when_to_stop": [
-   "If you cannot see an exit sign or its light from the floor, turn the machine off. Exits have to stay visible."
+   "If you cannot see an exit sign from the floor, turn the machine off. The effect must not hide exit routes or warning signs."
   ],
   "more_sources": [
    "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
@@ -260,22 +260,22 @@
    }
   ],
   "why": [
-   "Haze goes where the air goes. The same machine at the same setting gives a different room when the weather, the crowd or the air handling changes."
+   "Haze goes where the air goes. The same machine at the same setting can look different from day to day with the weather, the humidity and the air handling."
   ],
   "other_causes": [
    {
-    "cause": "Doors opened",
-    "how_to_tell": "It thins out at the same time each night, when people arrive or leave",
-    "what_to_do": "Expect it. Change the output for that part of the night only"
+    "cause": "The airflow in the room has changed",
+    "how_to_tell": "Haze drifts a different way from last time",
+    "what_to_do": "Watch it and adjust to what the room is doing now"
    },
    {
     "cause": "The machine is not putting out what it used to",
-    "how_to_tell": "You have been turning it up week by week",
-    "what_to_do": "It needs cleaning. The Ontario guide lists rising use as a warning sign"
+    "how_to_tell": "You need more than your notes say",
+    "what_to_do": "It may need cleaning. The Ontario guide lists rising use as a warning sign"
    }
   ],
   "more_to_try": [
-   "Write down the setting, the time and the result. Compare next time."
+   "Write down the timing, the output and how long it ran. Compare next time."
   ],
   "more_sources": [
    "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"

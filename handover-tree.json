@@ -1,0 +1,95 @@
+[
+ {
+  "id": "ht-playing",
+  "url": "https://patch.cold.fyi/handover/#ht-playing",
+  "ask": "Is the last DJ's track still playing?",
+  "yes": "Leave it playing. You have time. Work down this list",
+  "no": "go to ht-master: Put any track on a deck that worked a minute ago. Then go on",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ht-master",
+  "url": "https://patch.cold.fyi/handover/#ht-master",
+  "ask": "Does the master meter move?",
+  "yes": "go to ht-out: Go on",
+  "no": "go to ht-channel: Go on",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ht-out",
+  "url": "https://patch.cold.fyi/handover/#ht-out",
+  "ask": "Are the master level up and the master cable in?",
+  "yes": "The fault is after the mixer. See the amps chapter",
+  "no": "Raise the level slowly, or push the cable in with the level down",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ht-channel",
+  "url": "https://patch.cold.fyi/handover/#ht-channel",
+  "ask": "Does your channel's meter move?",
+  "yes": "Channel fader up. Then the crossfader, or set the channel to THRU",
+  "no": "go to ht-input: Go on",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ht-input",
+  "url": "https://patch.cold.fyi/handover/#ht-input",
+  "ask": "Is the channel's input switch on the thing you are playing from?",
+  "yes": "Check the cable from the deck or sound card. Then raise the trim",
+  "no": "Turn it to the right input",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

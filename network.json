@@ -1,0 +1,387 @@
+[
+ {
+  "id": "nw-all",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-all",
+  "symptom": "Everything on the network went slow or died at once",
+  "likely_cause": "It may be a loop. Both ends of one cable are in the same switch",
+  "first_try": "Unplug the last cable anybody plugged in",
+  "next_try": "Look for a cable that starts and ends at the same switch",
+  "sources": [
+   {
+    "title": "Netgear: What is a network loop",
+    "url": "https://kb.netgear.com/000060475/What-is-a-network-loop",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A switch passes some messages to every port. Give it a loop and those messages go round and grow, instead of stopping where they should."
+  ],
+  "other_causes": [
+   {
+    "cause": "Laptop on Wi-Fi and cable at once",
+    "how_to_tell": "It stops when you turn Wi-Fi off",
+    "what_to_do": "Pick one"
+   },
+   {
+    "cause": "A switch that is off or set up wrong",
+    "how_to_tell": "Only what is on that switch is down",
+    "what_to_do": "Check its power, then its settings"
+   },
+   {
+    "cause": "A flood from lighting data",
+    "how_to_tell": "It started when the lighting desk was connected",
+    "what_to_do": "sACN goes to every port unless the network handles IGMP. Ask whoever runs it"
+   }
+  ],
+  "see_rows": [
+   "nw-two",
+   "nw-storm",
+   "nw-share"
+  ],
+  "more_to_try": [
+   "Pull cables from the switch one at a time. When the network comes back you have found it.",
+   "Some switches can find a loop and shut it off. The feature is called spanning tree. Whoever runs the network turns it on."
+  ],
+  "more_sources": [
+   "https://kb.netgear.com/000060475/What-is-a-network-loop",
+   "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/troubleshooting_switch_configuration_and_cabling.htm",
+   "https://support.enttec.com/networking/networking/sacn-multicasting-igmp",
+   "https://documentation.meraki.com/MS/Port_and_VLAN_Configuration/Configuring_Spanning_Tree_on_Meraki_Switches_(MS)"
+  ]
+ },
+ {
+  "id": "nw-two",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-two",
+  "symptom": "Laptop on Wi-Fi and on cable at once, and the network misbehaves",
+  "likely_cause": "Two routes at once",
+  "first_try": "Turn Wi-Fi off",
+  "next_try": "Or unplug the cable",
+  "sources": [
+   {
+    "title": "Netgear: What is a network loop",
+    "url": "https://kb.netgear.com/000060475/What-is-a-network-loop",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: NDI inputs and outputs",
+    "url": "https://resolume.com/support/en/NDI_inputs_and_outputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nw-self",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-self",
+  "symptom": "Laptop has an address that starts 169.254",
+  "likely_cause": "Nothing gave it one, so it made up its own",
+  "first_try": "If the gear has 169.254 addresses too, leave it. They can talk",
+  "next_try": "If not, set an address by hand in the gear's range",
+  "sources": [
+   {
+    "title": "RFC 3927: link-local addresses",
+    "url": "https://www.rfc-editor.org/rfc/rfc3927",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A computer with no address and nobody to ask can pick one itself in 169.254. It checks that nobody else has it. Two boxes that both did this can talk, on the same network and no further."
+  ],
+  "other_causes": [
+   {
+    "cause": "Nothing on the network hands out addresses",
+    "how_to_tell": "Everything else has 169.254 too",
+    "what_to_do": "Leave it if the boxes only need each other"
+   },
+   {
+    "cause": "Only this laptop's cable is bad",
+    "how_to_tell": "Others have normal addresses",
+    "what_to_do": "Swap the cable"
+   },
+   {
+    "cause": "The lease ran out",
+    "how_to_tell": "A restart fixes it",
+    "what_to_do": "Restart, or renew the address"
+   }
+  ],
+  "see_rows": [
+   "nw-dupe",
+   "ln-node-ip",
+   "nd-offline"
+  ],
+  "more_sources": [
+   "https://www.rfc-editor.org/rfc/rfc3927",
+   "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/troubleshooting_switch_configuration_and_cabling.htm",
+   "https://support.apple.com/en-us/101588"
+  ]
+ },
+ {
+  "id": "nw-dupe",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-dupe",
+  "symptom": "Two boxes on one network, and neither works steadily",
+  "likely_cause": "Same address on both",
+  "first_try": "Unplug one. If the other settles, that is it",
+  "next_try": "Give one a different address, then connect both",
+  "sources": [
+   {
+    "title": "RFC 3927: link-local addresses",
+    "url": "https://www.rfc-editor.org/rfc/rfc3927",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MADRIX 5: network device page",
+    "url": "https://help.madrix.com/m5/html/madrix/hidd_device_page_net.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two boxes with one address on the same network cannot work reliably, whichever way the address was given."
+  ],
+  "other_causes": [
+   {
+    "cause": "Two nodes straight from the factory",
+    "how_to_tell": "Same make, both new",
+    "what_to_do": "Connect and change them one at a time"
+   },
+   {
+    "cause": "Two boxes are both handing out addresses",
+    "how_to_tell": "A modem and a router both have DHCP on",
+    "what_to_do": "Leave it on in one only"
+   }
+  ],
+  "see_rows": [
+   "ln-dupe",
+   "nw-self"
+  ],
+  "more_sources": [
+   "https://www.rfc-editor.org/rfc/rfc3927",
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://support.apple.com/en-us/102766"
+  ]
+ },
+ {
+  "id": "nw-public",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-public",
+  "symptom": "Windows laptop is invisible to everything",
+  "likely_cause": "Windows has the network marked Public",
+  "first_try": "Set it to Private",
+  "next_try": "Check the firewall",
+  "sources": [
+   {
+    "title": "NDI docs: mDNS discovery",
+    "url": "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/mdns",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: Windows, change public network to private",
+    "url": "https://info.chamsyslighting.com/article/154-windows-how-to-change-public-network-to-private",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nw-crack",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-crack",
+  "symptom": "Dante audio cracks or drops now and then",
+  "likely_cause": "Bad cable, or a switch saving power",
+  "first_try": "Swap the cable",
+  "next_try": "Turn off Energy Efficient Ethernet, also called Green Ethernet, on the switch",
+  "sources": [
+   {
+    "title": "Dante Controller: switch configuration and cabling",
+    "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/troubleshooting_switch_configuration_and_cabling.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Dante Controller: clock status",
+    "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/clock_status_monitoring.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Dante devices keep one shared clock. A bad cable loses samples and you hear a crack. A switch that saves power can upset the clock."
+  ],
+  "other_causes": [
+   {
+    "cause": "100 Mb link in a gigabit path",
+    "how_to_tell": "One switch or port on the way is only 100 Mb",
+    "what_to_do": "Replace the old switch or cable"
+   },
+   {
+    "cause": "Switch settings from another job",
+    "how_to_tell": "The switch came from somewhere else and nobody checked it",
+    "what_to_do": "Check its settings against its manual"
+   },
+   {
+    "cause": "Outside clock is bad",
+    "how_to_tell": "An external word clock is the leader",
+    "what_to_do": "Take it out as leader"
+   }
+  ],
+  "see_rows": [
+   "nw-mute",
+   "nw-orange",
+   "co-cable"
+  ],
+  "more_to_try": [
+   "Turn on Clock Status Monitoring in Dante Controller and leave it running. Amber means a clock is not stable. Red means one lost sync."
+  ],
+  "more_sources": [
+   "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/troubleshooting_switch_configuration_and_cabling.htm",
+   "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/clock_status_monitoring.htm"
+  ]
+ },
+ {
+  "id": "nw-mute",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-mute",
+  "symptom": "A Dante device mutes itself",
+  "likely_cause": "Its clock has come loose from the leader",
+  "first_try": "Dante Controller, bottom right. Red icon, click it",
+  "next_try": "Look for a 100 Mb link where it should be gigabit",
+  "sources": [
+   {
+    "title": "Dante Controller: clock status",
+    "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/clock_status_monitoring.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nw-orange",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-orange",
+  "symptom": "Dante Controller shows orange icons",
+  "likely_cause": "A device that was there has gone",
+  "first_try": "Check its power and its cable",
+  "next_try": "Check nobody changed the switch",
+  "sources": [
+   {
+    "title": "Dante Controller: switch configuration and cabling",
+    "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/troubleshooting_switch_configuration_and_cabling.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nw-managed",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-managed",
+  "symptom": "It worked on a plain switch and not on the house one",
+  "likely_cause": "The house switch is set up for something else",
+  "first_try": "Try a plain switch",
+  "next_try": "Whoever runs it looks at VLAN, QoS and IGMP",
+  "sources": [
+   {
+    "title": "Dante Controller: switch configuration and cabling",
+    "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/troubleshooting_switch_configuration_and_cabling.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: sACN multicasting and IGMP",
+    "url": "https://support.enttec.com/networking/networking/sacn-multicasting-igmp",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A managed switch does what it was told. If VLANs, QoS or IGMP were set up for another job, your gear looks broken."
+  ],
+  "other_causes": [
+   {
+    "cause": "Ports are in different groups",
+    "how_to_tell": "Some sockets work together and others do not",
+    "what_to_do": "Ask which ports are yours"
+   },
+   {
+    "cause": "No IGMP querier",
+    "how_to_tell": "sACN lights stop a few minutes after they start",
+    "what_to_do": "See the row on lights that stop later"
+   }
+  ],
+  "see_rows": [
+   "ln-later",
+   "nw-storm"
+  ],
+  "more_sources": [
+   "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/troubleshooting_switch_configuration_and_cabling.htm",
+   "https://support.enttec.com/networking/networking/sacn-multicasting-igmp",
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting"
+  ]
+ },
+ {
+  "id": "nw-storm",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-storm",
+  "symptom": "Lights are jerky, or nodes are not found, on a managed switch",
+  "likely_cause": "Storm control is holding traffic back",
+  "first_try": "Try a plain switch",
+  "next_try": "Its admin turns storm control off, or raises the limit, on the lighting ports",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: sACN multicasting and IGMP",
+    "url": "https://support.enttec.com/networking/networking/sacn-multicasting-igmp",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nw-share",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-share",
+  "symptom": "Decks, lights and video are all on one switch",
+  "likely_cause": "PRO DJ LINK is meant to have a network to itself",
+  "first_try": "A separate switch for the decks and mixer",
+  "next_try": "Only the booth's DJ gear and the DJ's own devices go on it. Keep it off the venue's Wi-Fi",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nw-company",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nw-company",
+  "symptom": "A work laptop does not find NDI sources",
+  "likely_cause": "Its network type is set by its owner and cannot be changed on the laptop",
+  "first_try": "Use another laptop",
+  "next_try": "Its network administrator has to allow it",
+  "sources": [
+   {
+    "title": "NDI docs: mDNS discovery",
+    "url": "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/mdns",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

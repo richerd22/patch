@@ -37,18 +37,18 @@
    }
   ],
   "why": [
-   "USB audio cannot wait and try again as a file copy can. A short loss in the cable is a hole in the sound."
+   "djay's makers list USB trouble as one of the most common causes of dropouts. MOTU says cheap cables and long ones can cause it."
   ],
   "other_causes": [
    {
-    "cause": "Port is loose",
-    "how_to_tell": "It drops when you touch the laptop end and not the other",
-    "what_to_do": "Use another port"
+    "cause": "A plug or port is loose",
+    "how_to_tell": "Tap the plugs at both ends while music plays. It drops out",
+    "what_to_do": "Another cable or another port"
    },
    {
-    "cause": "Windows switched the port off",
-    "how_to_tell": "It comes back after a second or two, with the connect sound",
-    "what_to_do": "Turn off USB power saving"
+    "cause": "Windows is powering the USB port down",
+    "how_to_tell": "The power saving box is ticked for the USB Root Hub in Device Manager",
+    "what_to_do": "Untick it"
    }
   ],
   "see_rows": [
@@ -118,13 +118,13 @@
    }
   ],
   "why": [
-   "The buffer is the time the computer gets to prepare each bit of sound. Small means fast response and hard work. If it cannot finish in time you hear a click. Bigger gives it longer, and the controls feel a little later."
+   "The buffer is the time the computer gets to work on the sound. A small one means a fast response and more load. If the computer cannot keep up you hear pops and clicks. A bigger one gives it longer, and adds delay."
   ],
   "other_causes": [
    {
     "cause": "A driver is holding the processor",
-    "how_to_tell": "It crackles with nothing else open, at any buffer",
-    "what_to_do": "LatencyMon will name it"
+    "how_to_tell": "It still crackles with a bigger buffer and nothing else open",
+    "what_to_do": "Run LatencyMon for at least 5 minutes. It shows which driver"
    },
    {
     "cause": "A generic driver",
@@ -132,14 +132,14 @@
     "what_to_do": "Install it. NI says it usually performs better"
    },
    {
-    "cause": "Laptop is on battery saver",
-    "how_to_tell": "It is fine on the charger",
+    "cause": "The power plan is slowing the laptop",
+    "how_to_tell": "Windows is not set to High Performance",
     "what_to_do": "Change the power plan"
    },
    {
-    "cause": "Analog crackle, not digital",
-    "how_to_tell": "It is there with the laptop out, or when you touch a cable",
-    "what_to_do": "Look for a bad plug"
+    "cause": "A bad plug, not the computer",
+    "how_to_tell": "It changes when you wiggle a cable",
+    "what_to_do": "Reseat it, then swap the cable"
    }
   ],
   "see_rows": [
@@ -150,11 +150,11 @@
    "co-usb3"
   ],
   "more_to_try": [
-   "Change one thing, then listen for a few minutes. NI's advice is to work through the list one at a time."
+   "Change one thing, then listen. NI's advice is to try one suggestion after another."
   ],
   "more_sources": [
    "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
-   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
+   "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf"
   ]
  },
  {
@@ -173,18 +173,18 @@
    }
   ],
   "why": [
-   "The laptop is the same. What changed is the room: other power, other cables, more level, more heat."
+   "The laptop is the same. The setup around it is not. djay's makers name loud bass, speaker and power cables, and ground loops."
   ],
   "other_causes": [
    {
-    "cause": "Bass is shaking the plug",
-    "how_to_tell": "It drops on the kick",
-    "what_to_do": "Move it off the table with the speakers. New cable"
+    "cause": "Bass is shaking a worn plug",
+    "how_to_tell": "It drops when the bass is loud",
+    "what_to_do": "Take the speakers off the DJ table, then try another cable"
    },
    {
     "cause": "The venue's cable",
-    "how_to_tell": "Your own cable is still in your bag",
-    "what_to_do": "Use yours"
+    "how_to_tell": "It stops with a different cable",
+    "what_to_do": "Use your own"
    },
    {
     "cause": "Streaming on the venue's network",
@@ -279,18 +279,18 @@
    }
   ],
   "why": [
-   "A sync program wakes up when it finds a network. At home it finished hours ago. At the club it starts when you do."
+   "Sync programs, browsers and other background apps use the processor and the disk. That can interrupt the sound."
   ],
   "other_causes": [
    {
     "cause": "A new drive is being indexed",
-    "how_to_tell": "Mac, and you just copied music to it",
-    "what_to_do": "Leave it plugged in and awake until it finishes"
+    "how_to_tell": "Mac, and you just plugged the drive in",
+    "what_to_do": "Wait until Spotlight finishes before you play"
    },
    {
-    "cause": "The laptop is hot",
-    "how_to_tell": "Fans at full, and it gets worse through the set",
-    "what_to_do": "Give it air"
+    "cause": "The phone or tablet is hot",
+    "how_to_tell": "iPhone, iPad or Android, warm to the touch",
+    "what_to_do": "Take the case off and keep it out of the sun"
    }
   ],
   "see_rows": [
@@ -298,10 +298,11 @@
    "co-crackle"
   ],
   "more_to_try": [
-   "Turn Wi-Fi off if you do not need it. That stops most of it in one go."
+   "Quit the sync program before the set. NI says to sync only when the music software is not in use."
   ],
   "more_sources": [
-   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+   "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing"
   ]
  },
  {
@@ -476,12 +477,12 @@
    }
   ],
   "why": [
-   "One wire inside has broken, or the contact is worn. It touches when it lies one way and not the other."
+   "Noise that changes when you wiggle a plug means a poor contact. On an RCA the outer ground connection wears loose."
   ],
   "other_causes": [
    {
     "cause": "The socket on the mixer",
-    "how_to_tell": "A new cable does the same in that socket",
+    "how_to_tell": "Another cable does the same in that socket",
     "what_to_do": "Use another channel"
    }
   ],
@@ -489,10 +490,11 @@
    "ns-dirty-plug"
   ],
   "more_to_try": [
-   "Bin it or label it before you leave. Yamaha's point is that a bad cable put back in the bag comes to the next gig.",
-   "With time before doors, a cable tester for XLR, jack, RCA and Speakon finds it in seconds."
+   "Bin it or label it before you leave. Yamaha's point is that a bad cable should not turn up again at the next gig.",
+   "With time before doors, use a cable tester. There are ones that do XLR, jack, RCA and Speakon."
   ],
   "more_sources": [
+   "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  }

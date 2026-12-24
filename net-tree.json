@@ -1,0 +1,113 @@
+[
+ {
+  "id": "nt-light",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nt-light",
+  "ask": "Is there a light on the switch at both cables?",
+  "yes": "go to nt-wifi: Go on",
+  "no": "Check the cable is in at both ends, then swap it. Check the switch has power",
+  "sources": [
+   {
+    "title": "Dante Controller: switch configuration and cabling",
+    "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/troubleshooting_switch_configuration_and_cabling.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nt-wifi",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nt-wifi",
+  "ask": "Is Wi-Fi off on the laptop?",
+  "yes": "go to nt-range: Go on",
+  "no": "Turn it off. A laptop on both can send out of the wrong one",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Netgear: What is a network loop",
+    "url": "https://kb.netgear.com/000060475/What-is-a-network-loop",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: NDI inputs and outputs",
+    "url": "https://resolume.com/support/en/NDI_inputs_and_outputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nt-range",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nt-range",
+  "ask": "Are both addresses in the same range? On most small networks the first three numbers match",
+  "yes": "go to nt-ping: Go on",
+  "no": "Give the laptop an address in the same range as the other box, with the same mask",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nt-ping",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nt-ping",
+  "ask": "Does the other box answer a ping?",
+  "yes": "go to nt-fw: The two can reach each other. Go on",
+  "no": "Connect the two directly with one cable. If that works, the switch or its settings are the fault",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nt-fw",
+  "url": "https://patch.cold.fyi/network-and-wifi/#nt-fw",
+  "ask": "Does it work with the laptop's firewall off for one minute?",
+  "yes": "Turn the firewall on again and add an exception for the app",
+  "no": "Check the app's own network setting. Pick the right adapter in it",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: Invalid net",
+    "url": "https://info.chamsyslighting.com/article/63-invalid-net",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -15,18 +15,13 @@
    }
   ],
   "why": [
-   "OBS makes a steady stream of data. If the line cannot take it, OBS throws frames away to catch up. Enough of that and the platform hangs up. OBS itself is almost never the cause."
+   "If the line is not steady or cannot keep up with the bitrate, OBS drops frames to make up for it. Drop too many and the server may cut you off. OBS itself is very unlikely to be the cause."
   ],
   "other_causes": [
    {
     "cause": "Wi-Fi",
-    "how_to_tell": "It gets worse as the room fills",
-    "what_to_do": "Cable"
-   },
-   {
-    "cause": "Someone else is using the line",
-    "how_to_tell": "Fine in the afternoon, bad at night",
-    "what_to_do": "A line of its own, or a lower bitrate"
+    "how_to_tell": "It is better on a cable",
+    "what_to_do": "Stay on the cable"
    },
    {
     "cause": "Modem or router is in a bad state",
@@ -47,9 +42,9 @@
    "st-encode"
   ],
   "more_to_try": [
-   "Test the upload in the room, on the socket you will use.",
+   "Run a speed test on the connection you will use.",
    "Settings, Advanced, Network: set Bind to IP to Default, and try IPv4 only.",
-   "Still dropping: call the internet provider with times and numbers."
+   "Still dropping: call the internet provider and be exact about what happens."
   ],
   "more_sources": [
    "https://obsproject.com/kb/stream-connection-troubleshooting",
@@ -72,12 +67,12 @@
    }
   ],
   "why": [
-   "OBS needs the graphics card to build the picture before it can send it. If a game, a video app or a second program has the card busy, OBS waits and misses frames."
+   "OBS needs the graphics card to build the picture. If a game or a second program has the card busy, OBS cannot keep up."
   ],
   "other_causes": [
    {
     "cause": "Software encoder on a busy processor",
-    "how_to_tell": "Output says x264",
+    "how_to_tell": "The encoder is set to x264",
     "what_to_do": "Use the hardware encoder"
    },
    {
@@ -86,8 +81,8 @@
     "what_to_do": "Set it to High Performance in Windows"
    },
    {
-    "cause": "Browser sources, filters and hidden scenes",
-    "how_to_tell": "A plain empty scene runs clean",
+    "cause": "Browser sources, filters and big scenes",
+    "how_to_tell": "A simple scene runs clean",
     "what_to_do": "Build simpler scenes"
    }
   ],
@@ -154,17 +149,17 @@
    }
   ],
   "why": [
-   "One complaint is one viewer. Several from one place is that place's network. Several from different places is you."
+   "One complaint is likely that viewer. Several on one connection is likely that network. Several on different connections may be your encoder."
   ],
   "other_causes": [
    {
     "cause": "The source is bad",
-    "how_to_tell": "It looks wrong inside the encoder",
-    "what_to_do": "Camera, capture card or mixer feed"
+    "how_to_tell": "It looks or sounds wrong inside the encoder",
+    "what_to_do": "Check the audio and video going into it"
    },
    {
     "cause": "The encoder is out of date",
-    "how_to_tell": "The platform shows an error by the health light",
+    "how_to_tell": "It is not on the latest version",
     "what_to_do": "Update it before the next show"
    }
   ],
@@ -200,11 +195,17 @@
   "symptom": "YouTube says there is no audio stream",
   "likely_cause": "Encoder is sending no audio",
   "first_try": "Turn audio on in the encoder",
-  "next_try": "Check the mixer feed is the picked device",
+  "next_try": "In OBS, check the right audio device is picked",
   "sources": [
    {
     "title": "YouTube: live streaming errors",
     "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "OBS: audio sources",
+    "url": "https://obsproject.com/kb/audio-sources",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -214,49 +215,46 @@
   "id": "st-quiet",
   "url": "https://patch.cold.fyi/stream/#st-quiet",
   "symptom": "Picture is live, stream is silent",
-  "likely_cause": "The audio source is muted or is the wrong device",
-  "first_try": "Look for a moving meter in OBS",
-  "next_try": "Settings, Audio, pick the interface the mixer feeds",
+  "likely_cause": "The wrong audio device is picked, or audio is off",
+  "first_try": "In OBS, pick the interface the mixer feeds",
+  "next_try": "Check the encoder has audio turned on",
   "sources": [
    {
     "title": "OBS: audio sources",
     "url": "https://obsproject.com/kb/audio-sources",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ],
   "why": [
-   "Picture and sound go into OBS as separate sources. One can be perfect with the other missing. Nobody in the room can tell."
+   "In OBS you pick the audio device yourself. The picture can be perfect with the wrong one picked."
   ],
   "other_causes": [
    {
-    "cause": "The mixer's record output is not connected",
-    "how_to_tell": "No meter movement in OBS",
-    "what_to_do": "Follow the cable"
-   },
-   {
     "cause": "Mac has not allowed the microphone",
-    "how_to_tell": "Every audio device is flat",
+    "how_to_tell": "No audio device works",
     "what_to_do": "OBS Studio menu, Review App Permissions"
    },
    {
-    "cause": "Sound reaches OBS and not the platform",
-    "how_to_tell": "OBS meter moves, the live page is silent",
-    "what_to_do": "Check the encoder has audio on"
+    "cause": "Encoder is sending no audio",
+    "how_to_tell": "YouTube says there is no audio stream",
+    "what_to_do": "Turn audio on in the encoder"
    }
   ],
   "see_rows": [
    "st-noaudio",
    "vi-sound"
   ],
-  "more_to_try": [
-   "Have a phone with headphones on the live page all night, off the venue's network."
-  ],
   "more_sources": [
    "https://obsproject.com/kb/audio-sources",
    "https://obsproject.com/kb/macos-permissions-guide",
-   "https://support.google.com/youtube/answer/3006768",
-   "https://support.google.com/youtube/answer/2853835"
+   "https://support.google.com/youtube/answer/3006768"
   ]
  },
  {
@@ -294,14 +292,20 @@
  {
   "id": "st-interlace",
   "url": "https://patch.cold.fyi/stream/#st-interlace",
-  "symptom": "Comb lines on the stream",
+  "symptom": "Lines or other marks on the stream",
   "likely_cause": "Interlaced video. YouTube does not take it",
   "first_try": "Set the camera or encoder to progressive",
-  "next_try": "De-interlace in the app",
+  "next_try": "Resolume can de-interlace a live input",
   "sources": [
    {
     "title": "YouTube: live streaming errors",
     "url": "https://support.google.com/youtube/answer/3006768",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Live inputs",
+    "url": "https://resolume.com/support/en/live-inputs",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -313,7 +317,7 @@
   "symptom": "YouTube complains about audio channels",
   "likely_cause": "More than two channels",
   "first_try": "Send mono or stereo only",
-  "next_try": "Pick one audio stream",
+  "next_try": "Send one audio stream, not several",
   "sources": [
    {
     "title": "YouTube: live streaming errors",
@@ -328,8 +332,8 @@
   "url": "https://patch.cold.fyi/stream/#st-daily",
   "symptom": "YouTube will not start another stream today",
   "likely_cause": "There is a daily limit for each channel",
-  "first_try": "Go back to a stream that is already set up",
-  "next_try": "Wait, or ask YouTube for a higher limit",
+  "first_try": "Wait. The limit counts 24 hours",
+  "next_try": "YouTube's help has a page on raising the limit",
   "sources": [
    {
     "title": "YouTube: live streaming errors",
@@ -413,9 +417,9 @@
   "id": "st-window",
   "url": "https://patch.cold.fyi/stream/#st-window",
   "symptom": "OBS window capture went blank",
-  "likely_cause": "The window's title changed or it closed",
+  "likely_cause": "The window it was set to is gone, or its title changed",
   "first_try": "Pick the window again",
-  "next_try": "Set the match priority to \"same type\"",
+  "next_try": "Set the match priority to fall back to a window of the same type",
   "sources": [
    {
     "title": "OBS: Window capture sources",
@@ -445,9 +449,9 @@
   "id": "st-dynamic",
   "url": "https://patch.cold.fyi/stream/#st-dynamic",
   "symptom": "You cannot fix the network tonight",
-  "likely_cause": "-",
+  "likely_cause": "The line cannot keep up",
   "first_try": "Settings, Advanced, Network. Turn on \"Dynamically change bitrate\"",
-  "next_try": "Quality goes down when the line is bad. It should not drop",
+  "next_try": "Quality goes down instead of frames being dropped. OBS marks it as beta",
   "sources": [
    {
     "title": "OBS: Stream connection troubleshooting",

@@ -15,18 +15,18 @@
    }
   ],
   "why": [
-   "An open mic hears the room, the monitors and the fans, all the time, and the mixer makes it louder. With music on you miss it. In a break you hear it."
+   "An open mic picks up noise when nobody is using it. Allen & Heath's advice is to turn its level to minimum."
   ],
   "other_causes": [
    {
     "cause": "It is starting to feed back",
-    "how_to_tell": "One note that grows",
+    "how_to_tell": "One sustained tone or a screech",
     "what_to_do": "Pull the mic down now"
    },
    {
-    "cause": "Mic cable with a broken screen",
-    "how_to_tell": "It buzzes with the mic itself switched off",
-    "what_to_do": "Swap the cable"
+    "cause": "The mic cable is bad",
+    "how_to_tell": "Another cable is quiet",
+    "what_to_do": "Swap it"
    },
    {
     "cause": "Not the mic at all",
@@ -40,11 +40,11 @@
    "hb-hiss"
   ],
   "more_to_try": [
-   "Pull down everything you are not using. Each open channel adds its own noise."
+   "Turn down every input you are not using."
   ],
   "more_sources": [
    "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
-   "https://www.ranecommercial.com/legacy/note110.html",
+   "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
@@ -64,23 +64,23 @@
    }
   ],
   "why": [
-   "Every box joins the hum it makes to the hum it receives. Listening at the speaker tells you nothing about where it came in. Cutting the chain in half does."
+   "Hum gets in at a power connection or an audio cable, and you hear it at the far end. Yamaha's test starts with the amp alone and adds the rest back, so you hear which step brings it in."
   ],
   "other_causes": [
    {
-    "cause": "It was there with only the amp on",
+    "cause": "It is there with only the amp on",
     "how_to_tell": "Mixer unplugged and it still hums",
-    "what_to_do": "Look at the amp, its lead and the socket"
+    "what_to_do": "Look at the amp's plug and power cable"
    },
    {
     "cause": "It comes when the mixer is connected, faders down",
     "how_to_tell": "The amp alone was clean",
-    "what_to_do": "Ground loop between the two"
+    "what_to_do": "It may be a ground loop between the two"
    },
    {
     "cause": "It comes with one fader",
-    "how_to_tell": "Others are clean",
-    "what_to_do": "That source, its cable or its power supply"
+    "how_to_tell": "The others are clean",
+    "what_to_do": "Look at that source and its cable"
    }
   ],
   "see_rows": [
@@ -91,7 +91,7 @@
    "hb-tv"
   ],
   "more_to_try": [
-   "Pull cables from the source end one at a time with the amps down. When it stops, you have the pair of boxes."
+   "Start at the PA end and test back toward the sources, one connection at a time. Amps off each time you touch a cable."
   ],
   "more_sources": [
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
@@ -114,13 +114,13 @@
    }
   ],
   "why": [
-   "The charger chops mains into fast pulses. Some of that gets onto the ground wire in the USB cable and rides into the audio. It whines and pulses. It does not hum."
+   "The laptop's power supply can break through onto the USB ground and add noise to the audio. It is a whine, sometimes pulsing, and does not sound like hum or hiss."
   ],
   "other_causes": [
    {
     "cause": "Not the charger but the interface",
     "how_to_tell": "It still whines on battery",
-    "what_to_do": "Transformer DI on its outputs. Some interfaces are just worse"
+    "what_to_do": "A two-channel transformer DI on its outputs may help. Some interfaces are just worse"
    },
    {
     "cause": "A true ground loop",
@@ -128,9 +128,9 @@
     "what_to_do": "Same strip for the laptop and the mixer"
    },
    {
-    "cause": "A screen is plugged into the same laptop",
+    "cause": "A screen on the same laptop makes the loop",
     "how_to_tell": "It stops when the video cable comes out",
-    "what_to_do": "Isolate the video or the audio, not the earth"
+    "what_to_do": "A ground isolator in the audio or video line. Leave the earth alone"
    }
   ],
   "see_rows": [
@@ -139,11 +139,12 @@
    "hb-tv"
   ],
   "when_to_stop": [
-   "Do not use a plug with the earth pin removed. It can go quiet and leave the metal live."
+   "Never use a plug with the earth pin removed. A fault in one box can then put lethal voltage on the audio cables."
   ],
   "more_sources": [
    "https://www.soundonsound.com/sound-advice/q-my-stage-laptop-causing-pa-system-noise",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
    "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf"
   ]
  },
@@ -169,7 +170,7 @@
    }
   ],
   "why": [
-   "Two boxes are joined by the audio cable and joined again through the earth in their power plugs. That makes a circle, and a small current runs round it all the time. When it gets into the audio you hear hum."
+   "Two boxes are joined by the audio cable and joined again through the earth in their power plugs. That makes a circle, and a small current runs round it. When it gets into the audio ground you hear hum."
   ],
   "other_causes": [
    {
@@ -180,12 +181,12 @@
    {
     "cause": "The rack itself joins them",
     "how_to_tell": "It hums only when both are screwed in",
-    "what_to_do": "Isolate the audio line"
+    "what_to_do": "Transformer box in the audio line"
    },
    {
-    "cause": "Video or TV cable is the second path",
+    "cause": "A cable TV feed is the second path",
     "how_to_tell": "Unplug it and listen",
-    "what_to_do": "Isolator on that cable"
+    "what_to_do": "A cable TV isolator on that feed"
    }
   ],
   "see_rows": [
@@ -195,11 +196,11 @@
    "hb-long-rca"
   ],
   "more_to_try": [
-   "One strip for everything in the booth fixes many of these, if the outlet can carry the load.",
-   "Use balanced cable all the way where both ends have it. It was made to ignore this."
+   "Put everything on one strip, if the outlet can carry the load.",
+   "Use balanced cable all the way where both ends have it. It was made to reject this."
   ],
   "when_to_stop": [
-   "The earth pin stays. There is always another fix."
+   "The earth pin stays on every plug."
   ],
   "more_sources": [
    "https://www.ranecommercial.com/legacy/note110.html",
@@ -245,18 +246,18 @@
    }
   ],
   "why": [
-   "A dimmer cuts slices out of the mains many times a second. Each cut is a sharp edge, and edges make noise in cables and in shared power."
+   "A dimmer makes sudden changes in the current it draws. Each one puts high-frequency noise on the building's power wiring."
   ],
   "other_causes": [
    {
-    "cause": "Audio cable is lying next to lighting cable",
+    "cause": "Audio cable is lying next to power cable",
     "how_to_tell": "It changes when you move the audio cable",
-    "what_to_do": "Move it away. Cross, do not run beside"
+    "what_to_do": "Move them apart. Where they must meet, cross at a right angle"
    },
    {
-    "cause": "Sound and light share a circuit",
-    "how_to_tell": "Full on or full off is quieter than half",
-    "what_to_do": "Another circuit"
+    "cause": "A dimmer is part way up",
+    "how_to_tell": "It is quieter at full",
+    "what_to_do": "Leave it at full, or turn it off"
    }
   ],
   "see_rows": [
@@ -264,12 +265,12 @@
    "hb-neon"
   ],
   "when_to_stop": [
-   "New circuits and anything inside a panel are an electrician's."
+   "Checks on the mains wiring are for a qualified electrician."
   ],
   "more_sources": [
    "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
-   "https://www.hse.gov.uk/event-safety/electrical-safety.htm"
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -326,26 +327,23 @@
    }
   ],
   "why": [
-   "Everything with an amplifier in it hisses a little. If the mixer sends too little and the amps are wide open, the amps turn the hiss up with the music."
+   "A faint hiss from an amp is normal. Every system has a noise floor. If the mixer sends too little, the music sits closer to it."
   ],
   "other_causes": [
    {
     "cause": "A channel with nothing on it is up",
-    "how_to_tell": "It drops when you pull that fader",
+    "how_to_tell": "It drops when you turn that input down",
     "what_to_do": "Leave it down"
    },
    {
-    "cause": "An effects unit is on with no signal",
-    "how_to_tell": "It goes when you turn effects off",
-    "what_to_do": "Turn its output down"
+    "cause": "The effects loop is on with nothing connected",
+    "how_to_tell": "It goes when you turn the loop off",
+    "what_to_do": "Leave it off"
    }
   ],
   "see_rows": [
    "hb-mic-on",
    "hb-find"
-  ],
-  "when_to_stop": [
-   "The amp settings belong to whoever set up the PA. Ask first."
   ],
   "more_sources": [
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",

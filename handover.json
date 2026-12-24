@@ -1,0 +1,404 @@
+[
+ {
+  "id": "ho-pulled",
+  "url": "https://patch.cold.fyi/handover/#ho-pulled",
+  "symptom": "Music stopped while somebody was plugging in",
+  "likely_cause": "They pulled a cable from the deck that was playing",
+  "first_try": "Put it back",
+  "next_try": "Play from the other deck while you look",
+  "sources": [
+   {
+    "title": "Crossfader: Switching from a USB DJ to DVS",
+    "url": "https://wearecrossfader.co.uk/blog/switching-from-a-usb-dj-to-dvs-in-a-club-dj-changeover-tutorial/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Heavy Hits: The dos and don'ts of DJ changeovers",
+    "url": "https://heavyhits.com/?p=21490",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Everything on the back of a deck and a mixer is close together. The power lead and the LINK socket on a CDJ come loose easily when the deck is moved."
+  ],
+  "other_causes": [
+   {
+    "cause": "The deck was playing from a stick in another deck",
+    "how_to_tell": "It repeats a few beats and does not stop",
+    "what_to_do": "That is a link fault, not sound. Go to that row"
+   },
+   {
+    "cause": "The mixer lost power, not the deck",
+    "how_to_tell": "The mixer's lights are out",
+    "what_to_do": "Push the lead in"
+   }
+  ],
+  "see_rows": [
+   "ho-loop",
+   "ho-mixeroff",
+   "ho-stick"
+  ],
+  "more_to_try": [
+   "Take the next pair of cables from the deck nobody is using. Its other end is already in the mixer, so you never reach behind it.",
+   "Better still, plug in before the first set."
+  ],
+  "more_sources": [
+   "https://wearecrossfader.co.uk/blog/switching-from-a-usb-dj-to-dvs-in-a-club-dj-changeover-tutorial/",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://www.londonsoundacademy.com/blog/the-unwritten-rules-of-the-dj-booth",
+   "https://heavyhits.com/?p=21490"
+  ]
+ },
+ {
+  "id": "ho-mixeroff",
+  "url": "https://patch.cold.fyi/handover/#ho-mixeroff",
+  "symptom": "Mixer went dark during the change",
+  "likely_cause": "Its power lead came out. It takes a few seconds to start again",
+  "first_try": "Push the lead in. Master level down first",
+  "next_try": "Wait for it to start before you touch anything else",
+  "sources": [
+   {
+    "title": "Crossfader: Switching from a USB DJ to DVS",
+    "url": "https://wearecrossfader.co.uk/blog/switching-from-a-usb-dj-to-dvs-in-a-club-dj-changeover-tutorial/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ho-loop",
+  "url": "https://patch.cold.fyi/handover/#ho-loop",
+  "symptom": "A deck repeats a few beats after someone reached behind it",
+  "likely_cause": "The LINK cable or stick it was playing from is out. This is Emergency Loop",
+  "first_try": "Mix to the other deck",
+  "next_try": "Put the cable back, then load a new track",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Crossfader: Switching from a USB DJ to DVS",
+    "url": "https://wearecrossfader.co.uk/blog/switching-from-a-usb-dj-to-dvs-in-a-club-dj-changeover-tutorial/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ho-stick",
+  "url": "https://patch.cold.fyi/handover/#ho-stick",
+  "symptom": "The last DJ's track stopped when you pulled a stick",
+  "likely_cause": "A deck was playing from that stick, maybe over link",
+  "first_try": "Ask which stick is whose before you pull one",
+  "next_try": "Hold USB STOP until its light stops blinking, then pull",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With LINK, one stick can feed every deck in the booth. Pull it and any deck playing from it goes into Emergency Loop."
+  ],
+  "other_causes": [
+   {
+    "cause": "The deck was still writing to it",
+    "how_to_tell": "The USB light was blinking",
+    "what_to_do": "Wait for the light"
+   }
+  ],
+  "see_rows": [
+   "ho-loop",
+   "ln-pulled",
+   "us-cuegone"
+  ],
+  "more_to_try": [
+   "Put your own stick in a deck nobody is using, and leave theirs in until your second track."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
+  ]
+ },
+ {
+  "id": "ho-xf",
+  "url": "https://patch.cold.fyi/handover/#ho-xf",
+  "symptom": "You bring your fader up and nothing comes out",
+  "likely_cause": "The last DJ used the crossfader and it is on the far side",
+  "first_try": "Move the crossfader to the middle",
+  "next_try": "Set the channel to THRU",
+  "sources": [
+   {
+    "title": "Heavy Hits: The dos and don'ts of DJ changeovers",
+    "url": "https://heavyhits.com/?p=21490",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One DJ mixes on the crossfader and the next does not. The fader is left at one side and half the mixer is shut."
+  ],
+  "other_causes": [
+   {
+    "cause": "Input switch is on the wrong source",
+    "how_to_tell": "The channel meter does not move",
+    "what_to_do": "Turn it"
+   },
+   {
+    "cause": "Channel fader is up but trim is at zero",
+    "how_to_tell": "The meter hardly moves",
+    "what_to_do": "Raise the trim"
+   }
+  ],
+  "see_rows": [
+   "crossfader-side",
+   "mx-xfader",
+   "channel-input"
+  ],
+  "more_to_try": [
+   "Ask before the change if they use the crossfader."
+  ],
+  "more_sources": [
+   "https://heavyhits.com/?p=21490",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "ho-eq",
+  "url": "https://patch.cold.fyi/handover/#ho-eq",
+  "symptom": "Your first track sounds thin or dull",
+  "likely_cause": "EQ was left turned down",
+  "first_try": "EQ to the middle",
+  "next_try": "Filter and color knobs to the middle too",
+  "sources": [
+   {
+    "title": "Heavy Hits: The dos and don'ts of DJ changeovers",
+    "url": "https://heavyhits.com/?p=21490",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ho-fx",
+  "url": "https://patch.cold.fyi/handover/#ho-fx",
+  "symptom": "Echo or a sweep on your first track that you did not add",
+  "likely_cause": "An effect was left on",
+  "first_try": "Turn Beat FX off",
+  "next_try": "Color FX knob to the middle",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ho-gain",
+  "url": "https://patch.cold.fyi/handover/#ho-gain",
+  "symptom": "Your track is far louder or quieter than the last one",
+  "likely_cause": "Trim was set for the last person's tracks",
+  "first_try": "Set the trim on your channel while it is only in the headphones",
+  "next_try": "Peaks should sit near 0 dB on the channel meter",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Heavy Hits: The dos and don'ts of DJ changeovers",
+    "url": "https://heavyhits.com/?p=21490",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The trim is where the last DJ's track needed it. File quality and mastering differ from track to track."
+  ],
+  "other_causes": [
+   {
+    "cause": "EQ is cut",
+    "how_to_tell": "It is only the bass or only the top",
+    "what_to_do": "EQ to the middle"
+   }
+  ],
+  "see_rows": [
+   "channel-trim",
+   "ho-eq"
+  ],
+  "more_to_try": [
+   "Do not chase the last DJ's level. If the mixer is already red, more makes it worse, not louder."
+  ],
+  "more_sources": [
+   "https://djcoursesonline.com/dj-blog/2021/7/14/doing-a-smooth-dj-changeover",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "ho-cueghost",
+  "url": "https://patch.cold.fyi/handover/#ho-cueghost",
+  "symptom": "You hear a track in the headphones that is not yours",
+  "likely_cause": "Cue is still lit on another channel",
+  "first_try": "Turn off cue on the channels you are not using",
+  "next_try": "Check the cue/master knob",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ho-booth",
+  "url": "https://patch.cold.fyi/handover/#ho-booth",
+  "symptom": "Booth monitor is painfully loud",
+  "likely_cause": "The last DJ had it up",
+  "first_try": "Turn the booth level down",
+  "next_try": "The booth level knob does not touch the room",
+  "sources": [
+   {
+    "title": "Mixmag: The Secret DJ, shift change",
+    "url": "https://mixmag.net/feature/the-secret-dj-shift-change",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ho-settings",
+  "url": "https://patch.cold.fyi/handover/#ho-settings",
+  "symptom": "The deck behaves differently from yours",
+  "likely_cause": "It holds the last person's settings",
+  "first_try": "On a CDJ-3000, load your My Settings from your stick",
+  "next_try": "Check jog mode, quantize and tempo range by eye",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ho-dvs",
+  "url": "https://patch.cold.fyi/handover/#ho-dvs",
+  "symptom": "Laptop DJ takes over from a stick DJ",
+  "likely_cause": "One deck at a time",
+  "first_try": "Change the cables on the deck that is not playing. Mix in from it. Then do the other",
+  "next_try": "If the mixer has a sound card your app supports, one USB cable does it",
+  "sources": [
+   {
+    "title": "Crossfader: Switching from a USB DJ to DVS",
+    "url": "https://wearecrossfader.co.uk/blog/switching-from-a-usb-dj-to-dvs-in-a-club-dj-changeover-tutorial/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A sound card sits between the deck and the mixer, so two pairs of cables have to move for each deck while someone plays."
+  ],
+  "other_causes": [
+   {
+    "cause": "Phono and line switched wrongly on the sound card",
+    "how_to_tell": "Look at the switch on the card",
+    "what_to_do": "Line for CDJs, phono for turntables"
+   },
+   {
+    "cause": "The mixer's own sound card is not on your software's list",
+    "how_to_tell": "The app does not see it",
+    "what_to_do": "Use your own box"
+   }
+  ],
+  "see_rows": [
+   "lc-djm-input",
+   "ns-usb-mixer"
+  ],
+  "more_to_try": [
+   "Order: charger, laptop, sound card into USB, app open, spare cables in the card's inputs. Only then touch a deck."
+  ],
+  "more_sources": [
+   "https://wearecrossfader.co.uk/blog/switching-from-a-usb-dj-to-dvs-in-a-club-dj-changeover-tutorial/"
+  ]
+ },
+ {
+  "id": "ho-box",
+  "url": "https://patch.cold.fyi/handover/#ho-box",
+  "symptom": "A sound card or controller has no place to sit",
+  "likely_cause": "Somebody will knock it off",
+  "first_try": "Put it on something flat and out of the way before a cable goes in",
+  "next_try": "Do it at the start of the night, not at the change",
+  "sources": [
+   {
+    "title": "Heavy Hits: The dos and don'ts of DJ changeovers",
+    "url": "https://heavyhits.com/?p=21490",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "London Sound Academy: The unwritten rules of the DJ booth",
+    "url": "https://www.londonsoundacademy.com/blog/the-unwritten-rules-of-the-dj-booth",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ho-mic",
+  "url": "https://patch.cold.fyi/handover/#ho-mic",
+  "symptom": "A low hum after the change that was not there before",
+  "likely_cause": "A mic was left open",
+  "first_try": "Turn the mic off",
+  "next_try": "Pull the channels down one at a time",
+  "sources": [
+   {
+    "title": "DJ Courses Online: Doing a smooth DJ changeover",
+    "url": "https://djcoursesonline.com/dj-blog/2021/7/14/doing-a-smooth-dj-changeover",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

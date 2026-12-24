@@ -1,0 +1,113 @@
+@nw-all
+why: A switch passes some messages to every port. Give it a loop and those messages go round and grow, instead of stopping where they should. {ng-loop}
+also: Laptop on Wi-Fi and cable at once :: It stops when you turn Wi-Fi off :: Pick one {ng-loop}
+also: A switch that is off or set up wrong :: Only what is on that switch is down :: Check its power, then its settings {dc-trb}
+also: A flood from lighting data :: It started when the lighting desk was connected :: sACN goes to every port unless the network handles IGMP. Ask whoever runs it {ent-igmp}
+see: nw-two nw-storm nw-share
+fix: Pull cables from the switch one at a time. When the network comes back you have found it. {ng-loop}
+fix: Some switches can find a loop and shut it off. The feature is called spanning tree. Whoever runs the network turns it on. {ng-loop mer-stp}
+
+@nw-self
+why: A computer with no address and nobody to ask can pick one itself in 169.254. It checks that nobody else has it. Two boxes that both did this can talk, on the same network and no further. {rfc3927}
+also: Nothing on the network hands out addresses :: Everything else has 169.254 too :: Leave it if the boxes only need each other {rfc3927}
+also: Only this laptop's cable is bad :: Others have normal addresses :: Swap the cable {dc-trb}
+also: The lease ran out :: A restart fixes it :: Restart, or renew the address {app-wifi2 rfc3927}
+see: nw-dupe ln-node-ip nd-offline
+
+@nw-dupe
+why: Two boxes with one address on the same network cannot work reliably, whichever way the address was given. {rfc3927}
+also: Two nodes straight from the factory :: Same make, both new :: Connect and change them one at a time {ent-sacn}
+also: Two boxes are both handing out addresses :: A modem and a router both have DHCP on :: Leave it on in one only {app-wifi}
+see: ln-dupe nw-self
+
+@nw-crack
+why: Dante devices keep one shared clock. A bad cable loses samples and you hear a crack. A switch that saves power can upset the clock. {dc-trb dc-clock}
+also: 100 Mb link in a gigabit path :: One switch or port on the way is only 100 Mb :: Replace the old switch or cable {dc-clock}
+also: Switch settings from another job :: The switch came from somewhere else and nobody checked it :: Check its settings against its manual {dc-trb}
+also: Outside clock is bad :: An external word clock is the leader :: Take it out as leader {dc-clock}
+see: nw-mute nw-orange co-cable
+fix: Turn on Clock Status Monitoring in Dante Controller and leave it running. Amber means a clock is not stable. Red means one lost sync. {dc-clock}
+
+@wf-full
+why: Only one device on an access point can talk at a time. The rest wait. So a full room leaves short turns for you. {cis-poe}
+also: The internet line is full, not the Wi-Fi :: A cabled laptop is slow too :: Ask whoever runs the line {cis-poe}
+also: Too many network names :: More than three names from the same venue :: Tell the venue {cis-poe}
+also: 2.4 GHz only :: Your laptop does not do 5 GHz :: A cable {cis-poe obs-conn}
+see: wf-24 wf-wide wf-control st-drop
+fix: Ask for a cable to the booth. OBS says to use a wired connection for a stream. {obs-conn}
+
+@nw-managed
+why: A managed switch does what it was told. If VLANs, QoS or IGMP were set up for another job, your gear looks broken. {dc-trb ent-igmp}
+also: Ports are in different groups :: Some sockets work together and others do not :: Ask which ports are yours {dc-trb}
+also: No IGMP querier :: sACN lights stop a few minutes after they start :: See the row on lights that stop later {ent-igmp ent-sacn}
+see: ln-later nw-storm
+
+@po-trip-load
+why: A breaker trips on an overload or on a fault. Those need different answers, so somebody finds out which it was before it is reset. {lii-1910334}
+also: One strip is overloaded, not the circuit :: Only that strip is dead :: Move some of its gear {yam-live1}
+also: A fault, not a load :: It trips with little on it :: Leave it off. Someone competent checks it {lii-1910334 hse-inde}
+see: po-strip po-trip-now es-breaker es-breaker-again
+stop: Nobody changes a fuse or breaker to stop the tripping. US workplace rules do not allow it even for one night. {lii-1910334}
+fix: Volts times amps is watts. 2,300 watts is 10 amps at 230 V, and about 19 amps at 120 V. {hf-gen wiki-volt}
+
+@po-rcd
+why: An RCD watches for small amounts of current leaking to earth and cuts the power quickly. A trip is a sign of a fault that could be dangerous. {hse-inde}
+also: Too much on one RCD :: Each box alone is fine, together they trip it :: HSE says no more than six items on one RCD {hse-inde}
+also: Dimmers on the same RCD :: It trips when several dimmers are on it :: Lights and sound on different RCDs {hse-inde}
+also: Damp plug or cable :: Outdoors, or after a spill :: Out of service until it has been checked {lii-1910334 hse-inde}
+see: es-rcd po-rcd-wet po-tingle
+stop: Never go round the RCD to keep gear running. HSE says so, and the IET says RCDs on audio gear should not be bypassed or disabled. {hse-inde iet-temp}
+
+@po-tingle
+why: Metal on the outside can become live if something is connected wrong or an earth is missing. Even a very small current through the body can kill. {hse-inde}
+also: A plug with the earth pin gone :: Look at the plugs with the power off :: Replace the lead {yam-live1}
+also: Somebody took an earth off to stop a hum :: The hum went away and the tingle came :: Out of service. The earth goes back {hse-inde}
+see: hb-lift hb-bad-psu gn-earth
+stop: The act stops until someone competent has found it. If a mic or instrument is live you may not be able to let go. {hse-inde}
+
+@po-ext
+why: Voltage drops along a long lead. Several leads in a row also make the protection slower to cut off. {iet-temp}
+also: A lead still on its reel :: Part of it is still wound up :: Unwind all of it. A coiled one can overheat {hse-inde}
+also: A damaged lead or connector :: Loose parts, crushed or cut outer jacket, missing pins :: Out of service {lii-1910334}
+see: po-strip po-trip-load
+
+@up-short
+why: The battery is either not fully charged or worn out. The UPS shows its own guess of the run time on its screen. {cyb2}
+also: Too much is on it :: The load meter on its screen is high :: Keep it under 80 percent, says CyberPower {cyb2}
+also: It has not had time to charge :: It is new, or it ran down lately :: Leave it on mains for at least 8 hours {cyb2}
+see: up-over up-half
+fix: Put the laptop on the battery sockets. Things with heaters or motors do not belong there. CyberPower names space heaters and vacuum cleaners. {cyb2}
+
+@gn-start
+why: Some gear takes more to start than to run. A generator has two numbers for this, running watts and starting watts. {hf-gen}
+also: It is overloaded all the time :: Everything on it adds up to more than the running watts :: Take load off {hf-gen}
+also: It is low on oil :: The engine stops and the low oil light is on :: Operator fills it {hf-gen}
+see: gn-noout gn-stops
+fix: Connect the rig in an order, biggest load first. The overload light may come on for a few seconds as a big one starts. {hf-gen}
+
+@tc-none
+why: SMPTE is sound. The computer has to hear it on the input you picked, over a cable. {res-smpte}
+also: Wrong input picked :: The cable screeches and the panel does not move :: Audio tab of the Preferences, pick the input {res-smpte}
+also: It is on one side of a stereo track :: One channel is music, the other is timecode :: Send only the timecode channel to the computer {res-smpte}
+also: A microphone is listening to a speaker :: There is no cable :: Use a cable into the line input {res-smpte}
+see: tc-jump tc-ma-slot tc-pa
+fix: Play a timecode file from a phone or player into the same cable. That tells you which half is bad. {res-smpte}
+
+@tc-jump
+why: The signal counts frames. If the reader has the wrong number of frames in a second, the playhead jumps at a steady beat of one second. {res-smpte}
+also: Somebody jumped in the track :: It happens once, not every second :: Nothing to fix. The video follows the signal {res-smpte}
+see: tc-none tc-ma-run
+
+@sy-drift
+why: A small error is nothing at first. The longer the song goes on, the further out you are. {res-bpm}
+also: The DJ changed tempo :: It was good for one track :: Tap again {res-bpm}
+also: The clip has an odd number of steps :: It is only that clip :: Set it to its real number of beats, or trim it to 8 or 16 {res-bpm}
+see: sy-off sy-pio-none
+
+@sy-pio-none
+why: Resolume gets the decks through a helper app, Pro DJ Link Bridge or ShowKontrol. So there are two links to check, not one. {res-pio}
+also: Firewall :: It works with it off :: Allow the ports Resolume lists {res-pio}
+also: Two computers in different ranges :: The Bridge app is on another laptop :: The first two numbers of both addresses must match {res-pio}
+also: Not Arena :: It is Avenue :: This needs Arena {res-pio}
+also: Not plugged in with the decks :: Your cable goes somewhere else :: Into the same switch as the players and mixer {res-pio}
+see: sy-pio-wifi ln-junk ln-cable

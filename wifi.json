@@ -1,0 +1,193 @@
+[
+ {
+  "id": "wf-full",
+  "url": "https://patch.cold.fyi/network-and-wifi/#wf-full",
+  "symptom": "Wi-Fi was fine at soundcheck and is useless now",
+  "likely_cause": "The room filled with phones. Over 30 on one access point already counts as high density",
+  "first_try": "Use a cable for anything the show needs",
+  "next_try": "The venue plans for about 25 devices on each radio, says Meraki",
+  "sources": [
+   {
+    "title": "Cisco Meraki: high density Wi-Fi",
+    "url": "https://documentation.meraki.com/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/Best_Practice_Design_-_MR_Wireless/High_Density_Wi-Fi_Deployments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "OBS: Stream connection troubleshooting",
+    "url": "https://obsproject.com/kb/stream-connection-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Only one device on an access point can talk at a time. The rest wait. So a full room leaves short turns for you."
+  ],
+  "other_causes": [
+   {
+    "cause": "The internet line is full, not the Wi-Fi",
+    "how_to_tell": "A cabled laptop is slow too",
+    "what_to_do": "Ask whoever runs the line"
+   },
+   {
+    "cause": "Too many network names",
+    "how_to_tell": "More than three names from the same venue",
+    "what_to_do": "Tell the venue"
+   },
+   {
+    "cause": "2.4 GHz only",
+    "how_to_tell": "Your laptop does not do 5 GHz",
+    "what_to_do": "A cable"
+   }
+  ],
+  "see_rows": [
+   "wf-24",
+   "wf-wide",
+   "wf-control",
+   "st-drop"
+  ],
+  "more_to_try": [
+   "Ask for a cable to the booth. OBS says to use a wired connection for a stream."
+  ],
+  "more_sources": [
+   "https://documentation.meraki.com/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/Best_Practice_Design_-_MR_Wireless/High_Density_Wi-Fi_Deployments",
+   "https://obsproject.com/kb/stream-connection-troubleshooting"
+  ]
+ },
+ {
+  "id": "wf-24",
+  "url": "https://patch.cold.fyi/network-and-wifi/#wf-24",
+  "symptom": "Slow and patchy",
+  "likely_cause": "It is on 2.4 GHz, with Bluetooth and other networks",
+  "first_try": "Join the 5 GHz or 6 GHz band",
+  "next_try": "The venue sets 2.4 GHz to 20 MHz wide",
+  "sources": [
+   {
+    "title": "Apple: Recommended settings for Wi-Fi routers",
+    "url": "https://support.apple.com/en-us/102766",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cisco Meraki: high density Wi-Fi",
+    "url": "https://documentation.meraki.com/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/Best_Practice_Design_-_MR_Wireless/High_Density_Wi-Fi_Deployments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wf-many",
+  "url": "https://patch.cold.fyi/network-and-wifi/#wf-many",
+  "symptom": "Lots of network names from one venue, all slow",
+  "likely_cause": "Each name takes air time. Three is the most Meraki advises",
+  "first_try": "Tell the venue. Three names or fewer",
+  "next_try": "Names with the same kind of login can become one",
+  "sources": [
+   {
+    "title": "Cisco Meraki: high density Wi-Fi",
+    "url": "https://documentation.meraki.com/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/Best_Practice_Design_-_MR_Wireless/High_Density_Wi-Fi_Deployments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wf-wide",
+  "url": "https://patch.cold.fyi/network-and-wifi/#wf-wide",
+  "symptom": "Many access points and still slow",
+  "likely_cause": "Channels are too wide, so they step on each other",
+  "first_try": "Ask whoever runs it to set 20 MHz channels",
+  "next_try": "Access points near each other go on different channels",
+  "sources": [
+   {
+    "title": "Cisco Meraki: high density Wi-Fi",
+    "url": "https://documentation.meraki.com/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/Best_Practice_Design_-_MR_Wireless/High_Density_Wi-Fi_Deployments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Recommended settings for Wi-Fi routers",
+    "url": "https://support.apple.com/en-us/102766",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wf-nonet",
+  "url": "https://patch.cold.fyi/network-and-wifi/#wf-nonet",
+  "symptom": "Connected to Wi-Fi, no internet",
+  "likely_cause": "The laptop's address ran out, a VPN is in the way, or the line is down",
+  "first_try": "Restart the laptop. That renews its address",
+  "next_try": "Turn off the VPN. If another network works, ask whoever runs this one",
+  "sources": [
+   {
+    "title": "Apple: If your Mac doesn't connect to the internet over Wi-Fi",
+    "url": "https://support.apple.com/en-us/101588",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wf-name",
+  "url": "https://patch.cold.fyi/network-and-wifi/#wf-name",
+  "symptom": "It does not join or stay on reliably",
+  "likely_cause": "Each band has a different name",
+  "first_try": "Same name for every band",
+  "next_try": "Set the channel to automatic",
+  "sources": [
+   {
+    "title": "Apple: Recommended settings for Wi-Fi routers",
+    "url": "https://support.apple.com/en-us/102766",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wf-control",
+  "url": "https://patch.cold.fyi/network-and-wifi/#wf-control",
+  "symptom": "Tablet loses the desk or mixer during the set",
+  "likely_cause": "Everyone on one access point takes turns",
+  "first_try": "Run what the show depends on over a cable",
+  "next_try": "Ask the venue for fewer devices on each access point",
+  "sources": [
+   {
+    "title": "Cisco Meraki: high density Wi-Fi",
+    "url": "https://documentation.meraki.com/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/Best_Practice_Design_-_MR_Wireless/High_Density_Wi-Fi_Deployments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wf-art",
+  "url": "https://patch.cold.fyi/network-and-wifi/#wf-art",
+  "symptom": "Lights over Wi-Fi are choppy",
+  "likely_cause": "Art-Net works best on a cable",
+  "first_try": "Run a cable",
+  "next_try": "If you cannot, keep it off anything the show depends on",
+  "sources": [
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

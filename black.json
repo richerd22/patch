@@ -15,7 +15,7 @@
    }
   ],
   "why": [
-   "\"No Signal\" comes from the screen itself, so the screen works. It is listening on an input where nothing is arriving. Either it is listening in the wrong place or nothing is being sent."
+   "\"No Signal\" comes from the screen itself, so the screen works. Either it is on the wrong input or nothing is being sent."
   ],
   "other_causes": [
    {
@@ -26,7 +26,7 @@
    {
     "cause": "The two never agreed on a format",
     "how_to_tell": "It worked with another laptop",
-    "what_to_do": "Turn both off and on again, the screen first"
+    "what_to_do": "Turn both off and on again"
    },
    {
     "cause": "The cable is too long or bad",
@@ -44,7 +44,7 @@
   ],
   "more_to_try": [
    "On an Epson with HDMI, change the HDMI EQ setting in the Signal I/O menu. For a thumb-sized streaming stick, set it to 1.",
-   "Last of all, reset the projector's settings. You will lose the shape and color settings somebody made."
+   "Last of all, reset the projector's settings from its Reset menu. That resets all of them."
   ],
   "more_sources": [
    "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
@@ -67,12 +67,12 @@
    }
   ],
   "why": [
-   "Windows has four modes: PC only, Duplicate, Extend, Second screen only. It remembers the last one. In PC only it sees the projector and sends it nothing."
+   "Windows has four modes: PC screen only, Duplicate, Extend, Second screen only. In PC screen only, the picture stays on the laptop."
   ],
   "other_causes": [
    {
     "cause": "Windows has not noticed the screen",
-    "how_to_tell": "Only one box in the Display settings",
+    "how_to_tell": "It is not shown in the Display settings",
     "what_to_do": "Press Detect"
    },
    {
@@ -87,7 +87,7 @@
    "pw-swap"
   ],
   "more_to_try": [
-   "For Resolume and other video apps use Extend, not Duplicate. Set it before you open the app."
+   "For Resolume use Extend, not Duplicate. Set it before you open the app."
   ],
   "more_sources": [
    "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
@@ -110,12 +110,12 @@
    }
   ],
   "why": [
-   "A Mac reads the screen's details when it is plugged in. If that did not work, it acts as if nothing is there. Unplugging makes it ask again."
+   "If the Mac has not detected the screen, the screen stays dark. Unplugging it and plugging it in makes the Mac try again."
   ],
   "other_causes": [
    {
     "cause": "The adapter does not carry video",
-    "how_to_tell": "It charges and does nothing else",
+    "how_to_tell": "Another adapter works",
     "what_to_do": "It has to support DisplayPort Alt Mode or Thunderbolt"
    },
    {
@@ -124,8 +124,8 @@
     "what_to_do": "Go back to a lower one"
    },
    {
-    "cause": "The screen's own brightness is at zero",
-    "how_to_tell": "Very faint picture",
+    "cause": "The screen's own brightness is turned down",
+    "how_to_tell": "The Mac sees it and it looks dark",
     "what_to_do": "Its own buttons"
    }
   ],
@@ -137,12 +137,11 @@
    "bs-dock"
   ],
   "more_to_try": [
-   "Put the Mac to sleep and wake it. Closing the lid for a few seconds does it.",
-   "Restart the Mac with the screen plugged in and on."
+   "Put the Mac to sleep and wake it. On a laptop, close the lid for a few seconds and open it.",
+   "Restart the Mac."
   ],
   "more_sources": [
-   "https://support.apple.com/102501",
-   "https://media.extron.com/public/download/files/articles/understandingedid.pdf"
+   "https://support.apple.com/102501"
   ]
  },
  {
@@ -173,7 +172,7 @@
   "symptom": "Screen goes off when the Mac's lid is closed",
   "likely_cause": "Lid closed needs power, a keyboard and a mouse",
   "first_try": "Open the lid",
-  "next_try": "Plug the charger in",
+  "next_try": "Plug in power, a keyboard and a mouse",
   "sources": [
    {
     "title": "Apple: If your external display is not detected",
@@ -186,7 +185,7 @@
  {
   "id": "bs-mute",
   "url": "https://patch.cold.fyi/black-screen/#bs-mute",
-  "symptom": "Projector is on, no picture, no menu",
+  "symptom": "Projector is on, no picture",
   "likely_cause": "A/V Mute is on, or the lens cap",
   "first_try": "Press A/V Mute",
   "next_try": "Take the cap off",
@@ -231,7 +230,7 @@
    }
   ],
   "why": [
-   "DisplayLink sends compressed video over USB. Office work looks normal through it. Resolume says it does not suit live video."
+   "DisplayLink sends compressed video over USB. Resolume says it is great in an office and not ideal for live video."
   ],
   "other_causes": [
    {
@@ -246,7 +245,7 @@
    "bs-count"
   ],
   "more_to_try": [
-   "Look on the dock or in its driver list for the word DisplayLink before the night, not during it."
+   "Find out if the dock uses DisplayLink before the night, not during it."
   ],
   "more_sources": [
    "https://resolume.com/support/en/no-output-with-docking-station",
@@ -258,12 +257,18 @@
   "url": "https://patch.cold.fyi/black-screen/#bs-usbc",
   "symptom": "USB-C adapter, no picture",
   "likely_cause": "The adapter or cable does not carry video",
-  "first_try": "Try an adapter made for video, from a known maker",
-  "next_try": "Use the laptop's HDMI port",
+  "first_try": "Use an adapter with DisplayPort Alt Mode or Thunderbolt",
+  "next_try": "Use the laptop's HDMI port, if it has one",
   "sources": [
    {
     "title": "Apple: If your external display is not detected",
     "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Use HDMI with a Mac",
+    "url": "https://support.apple.com/en-us/108928",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -289,9 +294,9 @@
   "id": "bs-switch",
   "url": "https://patch.cold.fyi/black-screen/#bs-switch",
   "symptom": "Picture drops when somebody switches source",
-  "likely_cause": "Screen and laptop lose each other's details during the switch",
-  "first_try": "Switch back, wait, switch again",
-  "next_try": "Unplug and replug the laptop end",
+  "likely_cause": "Screen and laptop do not get each other's details after the switch",
+  "first_try": "Unplug and replug the laptop end",
+  "next_try": "Use a switcher that keeps the screen's details (EDID) for each input",
   "sources": [
    {
     "title": "Extron: Understanding EDID",
@@ -301,7 +306,7 @@
    }
   ],
   "why": [
-   "The laptop asks the screen what it can show, through the same cable. Pull that away with a switcher and some laptops stop sending. Makers do not all handle this the same way."
+   "The laptop asks the screen what it can show, through the same cable. If it cannot read the answer after a switch, some laptops send nothing. Makers do not all handle this the same way."
   ],
   "other_causes": [
    {
@@ -321,7 +326,7 @@
    "bs-input"
   ],
   "more_to_try": [
-   "Switch only between sources set to the same resolution and rate."
+   "Set every source to the screen's own resolution."
   ],
   "more_sources": [
    "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
@@ -334,7 +339,7 @@
   "symptom": "It works on a short cable and not on the long one",
   "likely_cause": "The signal does not make it",
   "first_try": "Use the short cable and move the laptop",
-  "next_try": "Ask for SDI, fiber or HDBaseT for the long run",
+  "next_try": "HDBaseT is made for runs of up to 100 m (328 ft)",
   "sources": [
    {
     "title": "Epson: No signal message",
@@ -366,23 +371,28 @@
    }
   ],
   "why": [
-   "The wall only shows what the sender box gives it. When all of it goes at once, look at what all of it shares: the sender, its power and its source."
+   "The wall shows what the sender box gives it. When all of it goes at once, look at what all of it shares: power, the sender and the source."
   ],
   "other_causes": [
    {
     "cause": "The source stopped",
-    "how_to_tell": "Plug a small monitor into the same cable. Black there too",
+    "how_to_tell": "Plug a monitor into the same cable. Black there too",
     "what_to_do": "Fix the laptop"
    },
    {
-    "cause": "Sender lost its settings",
+    "cause": "Sender is not set up right",
     "how_to_tell": "Its test pattern does not show on the wall",
-    "what_to_do": "Load the wall's settings again"
+    "what_to_do": "Check it is connected, then its settings"
    },
    {
     "cause": "The control computer lost the sender",
     "how_to_tell": "No green icon in the software",
-    "what_to_do": "Another USB port, then another cable. The picture may still run without it"
+    "what_to_do": "Another USB port, then another cable"
+   },
+   {
+    "cause": "Brightness is at zero",
+    "how_to_tell": "The Brightness tab says 0%",
+    "what_to_do": "Turn it up"
    }
   ],
   "see_rows": [
@@ -391,7 +401,7 @@
    "lw-test"
   ],
   "more_to_try": [
-   "Order that saves time: power lights, power cycle the sender and wait the full two or three minutes, test pattern, then the source."
+   "The order Daktronics gives: power, power cycle the sender and wait two to three minutes, test pattern, then the source."
   ],
   "more_sources": [
    "https://daktronics.com/en-us/support/kb/DD3794817"
@@ -402,8 +412,8 @@
   "url": "https://patch.cold.fyi/black-screen/#bs-ledpart",
   "symptom": "Part of the LED wall is black",
   "likely_cause": "Power or data stops at the first dark panel",
-  "first_try": "Find the first dark panel in the chain. Reseat its data and power plugs",
-  "next_try": "Swap the data cable going in",
+  "first_try": "Find the first dark panel in the chain. Swap the network cable into it",
+  "next_try": "The wall's technician checks its power supply and receiver card",
   "sources": [
    {
     "title": "Daktronics: knowledge base DD3794817",
@@ -419,17 +429,17 @@
    }
   ],
   "why": [
-   "Panels are fed in a chain. Power and data go in one and out to the next. The first dark one is where it broke. The ones after it are only waiting."
+   "Panels are wired in a chain. The first dark one in the chain is the place to look."
   ],
   "other_causes": [
    {
     "cause": "Power, not data",
-    "how_to_tell": "In NovaLCT's Monitor tab, hover over the red block. It says which",
-    "what_to_do": "Check the plug on that panel's supply"
+    "how_to_tell": "In NovaLCT's Monitor tab, hover over the red part. It says which",
+    "what_to_do": "The technician checks that panel's supply"
    },
    {
     "cause": "Receiver card is dead",
-    "how_to_tell": "Power is good and a new cable changes nothing",
+    "how_to_tell": "Reseating it changes nothing",
     "what_to_do": "A technician swaps it and loads the settings"
    },
    {
@@ -443,7 +453,7 @@
    "lw-section"
   ],
   "when_to_stop": [
-   "Panels carry mains. Opening one, or swapping a supply, is for the wall's technician with the power off at the breaker."
+   "Taking tiles off, reseating a card or swapping a supply is for the wall's technician, with the power off at the breaker."
   ],
   "more_sources": [
    "https://daktronics.com/en-us/support/kb/DD3794817",
@@ -467,7 +477,7 @@
    }
   ],
   "why": [
-   "Resolume only offers the screens the system had when it started. Plug a projector in later and it may not be on the list."
+   "Resolume needs the screens set up in the system before it starts. Plug a projector in later and it may not be on the list."
   ],
   "other_causes": [
    {
@@ -487,7 +497,7 @@
    "pw-swap"
   ],
   "more_to_try": [
-   "Leave Show Test Card on until you can see it on the wall. Then you know the whole path is good and only the content is left."
+   "Turn on Show Test Card. If it is on the wall, the path is good and only the content is left."
   ],
   "more_sources": [
    "https://resolume.com/support/en/output-setup"
@@ -567,9 +577,9 @@
   "id": "bs-prot",
   "url": "https://patch.cold.fyi/black-screen/#bs-prot",
   "symptom": "Everything works except one film or streaming site",
-  "likely_cause": "Copy protection. HDCP needs a compatible screen all the way along",
+  "likely_cause": "Copy protection. HDCP needs a compatible screen",
   "first_try": "Play a file that is not protected",
-  "next_try": "There is no setting that fixes this",
+  "next_try": "On a Mac that went to sleep, quit the app that plays it and open it again",
   "sources": [
    {
     "title": "Apple: Use HDMI with a Mac",
@@ -585,7 +595,7 @@
    }
   ],
   "why": [
-   "Films and streaming sites can demand a check at every device on the way to the screen. One box that does not pass the check and the picture is withheld."
+   "Some films and streaming sites are protected with HDCP. They only play on an outside screen that supports it."
   ],
   "other_causes": [
    {
@@ -597,9 +607,6 @@
   "see_rows": [
    "vi-hdcp",
    "bs-content"
-  ],
-  "when_to_stop": [
-   "Boxes sold to strip the protection are not covered here. Ask for a file you are allowed to show."
   ],
   "more_sources": [
    "https://support.apple.com/en-us/108928",

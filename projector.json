@@ -34,10 +34,10 @@
  {
   "id": "pj-blur-key",
   "url": "https://patch.cold.fyi/picture-wrong/#pj-blur-key",
-  "symptom": "Blurry on one side only",
+  "symptom": "Projector went blurry after keystone was changed",
   "likely_cause": "Too much keystone",
   "first_try": "Turn keystone down and move the projector",
-  "next_try": "Focus on the middle of the picture",
+  "next_try": "Focus it again",
   "sources": [
    {
     "title": "Epson: Solutions When the Image is Fuzzy or Blurry",
@@ -78,7 +78,7 @@
  {
   "id": "pj-tint",
   "url": "https://patch.cold.fyi/picture-wrong/#pj-tint",
-  "symptom": "Colors are wrong or yellow",
+  "symptom": "Colors are wrong",
   "likely_cause": "Loose cable, wrong signal format, or an old lamp",
   "first_try": "Push the cable in at both ends",
   "next_try": "Color mode, then lamp hours",
@@ -101,9 +101,9 @@
   "id": "pj-match",
   "url": "https://patch.cold.fyi/picture-wrong/#pj-match",
   "symptom": "Two projectors side by side do not match",
-  "likely_cause": "Different settings and different lamp age",
-  "first_try": "Set both to the same color mode",
-  "next_try": "Run the maker's calibration on both",
+  "likely_cause": "Different settings, or not calibrated lately",
+  "first_try": "Set Color Mode to Multi-Projection on both",
+  "next_try": "Run the light source calibration on both",
   "sources": [
    {
     "title": "Epson: Solutions When the Image Brightness or Colors are Incorrect",
@@ -118,8 +118,8 @@
   "url": "https://patch.cold.fyi/picture-wrong/#pj-ghost",
   "symptom": "An old picture is still faintly there",
   "likely_cause": "Afterimage",
-  "first_try": "Change to moving content",
-  "next_try": "Run Refresh Mode if it has one",
+  "first_try": "On an Epson: Management menu, Refresh Mode, Start",
+  "next_try": "-",
   "sources": [
    {
     "title": "Epson: Solutions When an Afterimage Remains On the Projected Image",

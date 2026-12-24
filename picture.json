@@ -5,7 +5,7 @@
   "symptom": "Laptop picture is soft or the text is fuzzy",
   "likely_cause": "Laptop is not at the screen's own resolution",
   "first_try": "Set the laptop to the screen's native resolution",
-  "next_try": "Turn off scaling",
+  "next_try": "On a Mac, use the screen's default size, not a scaled one",
   "sources": [
    {
     "title": "Extron: Understanding EDID",
@@ -18,10 +18,16 @@
     "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_blurry_no_auto_keystone.html",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: If your external display is not detected",
+    "url": "https://support.apple.com/102501",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ],
   "why": [
-   "A screen has a fixed number of pixels. Send any other number and it has to guess the ones between. Text shows it first."
+   "When the laptop's resolution does not match the screen's own, the picture is fuzzy or the wrong size."
   ],
   "other_causes": [
    {
@@ -30,9 +36,9 @@
     "what_to_do": "Focus it"
    },
    {
-    "cause": "The clip itself is small",
-    "how_to_tell": "The desktop is sharp and the clip is not",
-    "what_to_do": "A bigger file"
+    "cause": "The file was made for another resolution",
+    "how_to_tell": "The desktop is sharp and the file is not",
+    "what_to_do": "Use one made for this size"
    }
   ],
   "see_rows": [
@@ -58,6 +64,12 @@
     "url": "https://media.extron.com/public/download/files/articles/understandingedid.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ]
  },
@@ -77,13 +89,13 @@
    }
   ],
   "why": [
-   "A laptop reads one set of details per output. A splitter passes on one screen's and the other has to live with it."
+   "A laptop reads the details of only one screen per output. On a splitter, the other screen gets a picture that was not made for it."
   ],
   "other_causes": [
    {
-    "cause": "The splitter is weak",
+    "cause": "The splitter is the fault",
     "how_to_tell": "Straight into the laptop is fine",
-    "what_to_do": "Leave it out, or use a second output"
+    "what_to_do": "Leave it out"
    }
   ],
   "see_rows": [
@@ -192,19 +204,25 @@
   "id": "pw-spark",
   "url": "https://patch.cold.fyi/picture-wrong/#pw-spark",
   "symptom": "Sparkles, snow or lines on HDMI",
-  "likely_cause": "Cable is at its limit, or next to mains",
-  "first_try": "Move it away from power cable. Push both ends in",
-  "next_try": "Shorter cable. Take off any extension",
+  "likely_cause": "Cable is loose, extended, or next to a power cord",
+  "first_try": "Move it away from the power cord. Push both ends in",
+  "next_try": "Take off any extension. Try a shorter cable",
   "sources": [
    {
     "title": "Epson: Solutions When the Image Contains Noise or Static",
     "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_image_noise.html",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: No signal message",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd58409/source/troubleshooting/reference/problem_no_signal_message.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ],
   "why": [
-   "HDMI at high rates has little room to spare. A long cable, an extension or a mains cable next to it eats that room."
+   "Epson's list for noise is about the cable: loose at one end, on an extension, or lying next to a power cord."
   ],
   "other_causes": [
    {
@@ -220,7 +238,7 @@
    {
     "cause": "Loose plug",
     "how_to_tell": "It changes when you hold it",
-    "what_to_do": "Support the cable's weight"
+    "what_to_do": "Push it in at both ends"
    }
   ],
   "see_rows": [
@@ -239,23 +257,29 @@
   "symptom": "Video stutters",
   "likely_cause": "The computer cannot keep up",
   "first_try": "Turn on Show FPS in Resolume. Under 30 is too much work",
-  "next_try": "Fewer layers and effects. Check it is using the strong graphics card",
+  "next_try": "Fewer layers. Check it is using the strong graphics card",
   "sources": [
    {
     "title": "Resolume: Output setup",
     "url": "https://resolume.com/support/en/output-setup",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ],
   "why": [
-   "Every frame has to be drawn in time. When it is not, the last one stays up. Layers, effects, big clips and extra screens all cost time."
+   "How many layers a computer can play depends on their size, the codec and the computer itself. Past that it drops frames."
   ],
   "other_causes": [
    {
     "cause": "It is on the weak graphics card",
     "how_to_tell": "Output menu, Show Display Info. Look at Renderer",
-    "what_to_do": "Set the app to the strong card"
+    "what_to_do": "It should be the strongest card"
    },
    {
     "cause": "The codec is hard to play back",
@@ -263,9 +287,9 @@
     "what_to_do": "Convert it before the show"
    },
    {
-    "cause": "Network video",
-    "how_to_tell": "Only the NDI layer stutters",
-    "what_to_do": "See the NDI rows"
+    "cause": "The laptop is too hot",
+    "how_to_tell": "On a Mac, kernel_task is high in Activity Monitor",
+    "what_to_do": "Give its fans air and quit other programs"
    }
   ],
   "see_rows": [
@@ -274,18 +298,17 @@
    "st-encode"
   ],
   "more_sources": [
-   "https://resolume.com/support/en/output-setup",
    "https://docs.vidvox.net/vdmx_troubleshooting.html",
-   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+   "https://resolume.com/support/en/output-setup"
   ]
  },
  {
   "id": "pw-tear",
   "url": "https://patch.cold.fyi/picture-wrong/#pw-tear",
   "symptom": "Frame rate reads higher than the screen's refresh rate",
-  "likely_cause": "Output is not locked to the screen",
+  "likely_cause": "Output is not locked to the screen, so the computer does work nobody sees",
   "first_try": "Check the count against the screen's refresh rate",
-  "next_try": "Set the same refresh rate for all screens",
+  "next_try": "-",
   "sources": [
    {
     "title": "Resolume: Output setup",
@@ -298,9 +321,9 @@
  {
   "id": "pw-washed",
   "url": "https://patch.cold.fyi/picture-wrong/#pw-washed",
-  "symptom": "Blacks are gray, or dark parts are crushed",
-  "likely_cause": "Sender and receiver disagree on the color range",
-  "first_try": "Change the color range on the capture card or player",
+  "symptom": "Blacks do not look black",
+  "likely_cause": "Sender and receiver disagree on the HDMI black level",
+  "first_try": "Change the color space and range on the capture card's input",
   "next_try": "Match the signal format on the projector",
   "sources": [
    {

@@ -1,0 +1,147 @@
+[
+ {
+  "id": "gn-noout",
+  "url": "https://patch.cold.fyi/power/#gn-noout",
+  "symptom": "Generator runs, no power",
+  "likely_cause": "Overload, its breaker, or a loose cable",
+  "first_try": "Operator looks for loose cables and checks the overload light",
+  "next_try": "Operator stops it, lets it cool and follows its manual. Then the maker's service",
+  "sources": [
+   {
+    "title": "Cat: Generator runs but there is no power",
+    "url": "https://www.cat.com/en_US/by-industry/electric-power/product-support/port-generator-support/product-help-center/maintenance/my-engine-is-running--but-there-s-no-power.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Harbor Freight: inverter generator manual",
+    "url": "https://manuals.harborfreight.com/manuals/59000-59999/59137-193175458001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gn-start",
+  "url": "https://patch.cold.fyi/power/#gn-start",
+  "symptom": "Trips when one big thing starts",
+  "likely_cause": "Start-up surge is over its limit",
+  "first_try": "Connect the biggest load first, then the smaller ones",
+  "next_try": "Check the start-up surge against its limit. Stay under the running watts",
+  "sources": [
+   {
+    "title": "Harbor Freight: inverter generator manual",
+    "url": "https://manuals.harborfreight.com/manuals/59000-59999/59137-193175458001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some gear takes more to start than to run. A generator has two numbers for this, running watts and starting watts."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is overloaded all the time",
+    "how_to_tell": "Everything on it adds up to more than the running watts",
+    "what_to_do": "Take load off"
+   },
+   {
+    "cause": "It is low on oil",
+    "how_to_tell": "The engine stops and the low oil light is on",
+    "what_to_do": "Operator fills it"
+   }
+  ],
+  "see_rows": [
+   "gn-noout",
+   "gn-stops"
+  ],
+  "more_to_try": [
+   "Connect the rig in an order, biggest load first. The overload light may come on for a few seconds as a big one starts."
+  ],
+  "more_sources": [
+   "https://manuals.harborfreight.com/manuals/59000-59999/59137-193175458001.pdf"
+  ]
+ },
+ {
+  "id": "gn-stops",
+  "url": "https://patch.cold.fyi/power/#gn-stops",
+  "symptom": "Stops by itself, with a red light",
+  "likely_cause": "Low oil, or a carbon monoxide shutoff on some models",
+  "first_try": "If the red light is on the carbon monoxide sensor, everyone leaves the area until it has aired out",
+  "next_try": "Low oil: the operator fills it to the right level",
+  "sources": [
+   {
+    "title": "Harbor Freight: inverter generator manual",
+    "url": "https://manuals.harborfreight.com/manuals/59000-59999/59137-193175458001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gn-indoors",
+  "url": "https://patch.cold.fyi/power/#gn-indoors",
+  "symptom": "Someone wants it in a doorway or under the stage",
+  "likely_cause": "Exhaust has carbon monoxide. You cannot see it or smell it",
+  "first_try": "Outside only. This one's manual says at least 20 feet (about 6 m) from people and structures, exhaust pointed away",
+  "next_try": "It can kill in minutes, even with doors and windows open",
+  "sources": [
+   {
+    "title": "Harbor Freight: inverter generator manual",
+    "url": "https://manuals.harborfreight.com/manuals/59000-59999/59137-193175458001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gn-parallel",
+  "url": "https://patch.cold.fyi/power/#gn-parallel",
+  "symptom": "Someone wants to feed the building from it",
+  "likely_cause": "It can feed back into the street and electrocute people working on the lines",
+  "first_try": "Do not",
+  "next_try": "Only a qualified electrician, with the generator isolated from the mains",
+  "sources": [
+   {
+    "title": "Harbor Freight: inverter generator manual",
+    "url": "https://manuals.harborfreight.com/manuals/59000-59999/59137-193175458001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "IET: Temporary power for entertainment",
+    "url": "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gn-earth",
+  "url": "https://patch.cold.fyi/power/#gn-earth",
+  "symptom": "Tingle from metal on generator power",
+  "likely_cause": "It may not be earthed as it should be",
+  "first_try": "Stop using it",
+  "next_try": "A licensed electrician. What is needed depends on the set and the local rules",
+  "sources": [
+   {
+    "title": "Harbor Freight: inverter generator manual",
+    "url": "https://manuals.harborfreight.com/manuals/59000-59999/59137-193175458001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "IET: Temporary power for entertainment",
+    "url": "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

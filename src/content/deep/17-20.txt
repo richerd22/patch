@@ -1,215 +1,214 @@
 @ln-gm
-why: The grand master sits over everything. On many programs it only pulls down brightness, so movers still pan and change gobo in the dark. That is the giveaway: movement with no light means a master, not a cable. {ent-dmx}
+why: On some programs the grand master pulls down only the brightness, so movers still pan and change gobo in the dark. That is the giveaway: movement with no light points at a master, not a cable. {ent-dmx}
 also: A sub-master is down :: One group is dark and the rest are fine :: Push up the master for that group {ent-dmx}
-also: The playback master is down, not the grand master :: The output view shows color and position but intensity at zero :: Raise the playback master {cs-noout}
+also: The playback master is down, not the grand master :: MagicQ's Outputs Window shows the intensity too low :: Raise the playback master {cs-noout}
 also: The cue has no intensity recorded in it :: Other cues light up, this one does not :: Go to a cue that works, fix this one later {cs-noout}
 see: ln-blind ds-cs-enable
-fix: Look at the desk's output view before you touch the rig. If the numbers are right there, leave the desk alone and go to the cable. {cs-noout}
+fix: Look at the desk's output view before you touch the rig. If the values are right there, check that the outputs are set up and enabled, then go to the cable. {cs-noout}
 
 @ln-blind
-why: Blind lets you build a look without the room seeing it. The desk works as normal and sends none of it. {cs-noout}
-also: The desk is locked :: Nothing on the surface responds, not only the faders :: Unlock it. On MagicQ hold CTRL and press the top left soft button {cs-nr}
-also: You are on the wrong playback page :: The faders move but the names on them are not the ones you expect :: Go back to your page {cs-nr}
-also: Another desk has the rig :: The lights hold somebody else's look :: Find out who else is plugged in {ent-sacn}
+why: On MagicQ, blind is one of the checks when the levels in the Outputs Window are wrong. The others are the masters, the playback faders and what is recorded in the cue. {cs-noout}
+also: The desk is locked :: The clock runs and the desk ignores you :: Unlock it. On MagicQ hold CTRL and press the top left soft button {cs-nr}
+also: You are on the wrong playback page :: The faders move and your cues do not run :: Go back to your page {cs-nr}
+also: Another desk is sending too :: A light will not go below a level you did not set :: Find the other desk {ent-sacn}
 see: fl-prio fl-two
 
 @ln-cable1
-why: DMX runs from one fixture to the next. Everything after a break is cut off. When all of them are dead, the one thing they share is the first cable and the thing it is plugged into. {ent-dmx}
-also: The desk's output port is dead :: Your good cable and a good fixture straight on the port still give nothing :: Use another output and patch the universe to it {ent-dmx}
-also: Universe is patched to a different port :: Another socket on the desk has the data :: Move the cable to it {cs-noout}
-also: The first fixture is off and does not pass DMX on :: Its screen is dark :: Power it, or go round it {ent-dmx}
+why: DMX runs from one fixture to the next. When all of them are affected, the first one included, ENTTEC says to suspect the cable from the desk to the first fixture. {ent-dmx}
+also: The desk's output is the fault :: A good cable and a good fixture straight on the port still give nothing :: Use another output if you have one {ent-dmx etc-dmx}
+also: The output is not set up or not enabled :: MagicQ's Outputs Window shows the right values and nothing comes out :: Check the output in the DMX I/O view {cs-noout}
+also: The first fixture has a fault :: The rest work when you go round it :: Move it to the end of the line {ent-dmx}
 see: ln-gm ln-node-ip ln-splitter
-fix: Carry one fixture and one short cable you trust. Plug them into the desk. That tells you which half of the rig to look at. {etc-dmx}
-fix: Test a cable with no tester: swap it with one from between two fixtures that work. If the good pair goes bad, bin the cable. {ent-dmx}
+fix: Carry one fixture and one short cable you trust. Plug them into the desk. If that works, the desk is fine and the fault is down the line. {etc-dmx}
+fix: Test a cable with no tester: swap it with one from between two fixtures that work. If the good pair goes bad, it is likely the cable. {ent-dmx}
 
 @ln-half
-why: The last fixture that works is getting data. The next one is not. So the fault is one of three things: the output socket on the good one, the cable, or the input socket on the bad one. {ent-dmx}
-also: Output socket on the last good fixture has died :: Joining its in and out cables together brings the rest back :: Move that fixture to the end of the line {ent-dmx}
-also: Input on the first dead fixture has died :: The ones after it work when you skip it :: Leave it out of the line {etc-dmx}
-also: One of the two data wires is broken :: Some fixtures half work or act at random :: Swap the cable. DMX can limp along with half the pair gone {etc-dmx}
+why: The last fixture that works is getting data. The next one is not. So the fault is one of three things: the output on the good one, the cable, or the input on the bad one. {ent-dmx etc-dmx}
+also: Output on the last good fixture may have died :: Joining its in and out cables together brings the rest back :: Move that fixture to the end of the line {ent-dmx}
+also: Input on the first dead fixture has died :: It does nothing even straight on the desk with a good cable :: Leave it out of the line. It needs service {etc-dmx}
+also: One of the two data wires is broken :: Some fixtures half work or misbehave :: Swap the cable. DMX can limp along with half the pair gone {etc-dmx}
 also: The power run stops there too :: Screens after that point are dark :: Look at the power link, not the DMX {ent-dmx}
 see: fl-term fl-long
-fix: Work from the desk end outward and fix one fixture at a time. After each fix, look at the whole line again. {ent-dmx}
+fix: Start with the first fault after the desk and fix one fixture at a time. Then look at the whole line again. {ent-dmx}
 
 @ln-mode
-why: A fixture can use, say, 4 channels in one mode and 7 in another. The desk sends the right numbers to the wrong jobs. Dimmer lands on color, color lands on strobe. {ent-dmx}
-also: The start address is off by a few :: Everything is shifted by the same amount :: Check the address {ent-dmx}
+why: A fixture can use, say, 4 channels in one mode and 7 in another. If the desk and the fixture disagree, the numbers land on the wrong jobs and the fixture looks half working. {ent-dmx}
+also: The start address is wrong :: The mode matches and it still answers wrongly :: Match the address to the patch {ent-dmx}
 also: Two fixtures overlap :: One fader moves something on both :: Space the addresses out by the number of channels the mode uses {ent-dmx}
-also: Wrong profile in the desk :: The fixture's menu is right and it is still wrong :: Pick the profile with the same channel count {ent-dmx}
-fix: Find an identical fixture that works and copy its menu, line by line. {ent-dmx}
+also: Wrong mode in the desk, not the fixture :: The desk's patch shows a different channel count from the fixture's menu :: Change the patch to match {ent-dmx}
+fix: Find an identical fixture that works and copy its settings. {ent-dmx}
 fix: Make a new empty show, patch only that one fixture, and try it. If it works there, the fault is in your show file. {ent-dmx}
 
 @ln-addr
-why: Each fixture listens from its start address up. Two with the same address do the same thing. Two that overlap share some channels. {ent-dmx}
+why: A fixture listens to a block of channels that begins at its start address. Two with the same address do the same thing. Two that overlap share some channels. {ent-dmx}
 also: They were meant to match :: The patch shows both at one address :: Leave it {ent-dmx}
-also: It was reset :: The menu shows address 1 :: Set it again and write it on tape on the fixture {ent-dmx}
+also: It was set back to its defaults :: The address on its menu is not the one in the patch :: Set it again {ent-dmx}
 see: ln-mode ln-auto
 
 @ln-32
-why: The standard allows 32 receivers on one line. Each one loads the signal a little. Past that, it gets too weak to read. {ent-dmx etc-dmx}
-also: The line is not terminated :: Adding one more cable is what broke it, not one more fixture :: Put the terminator on. ETC says a small change like one more cable can tip a line that was only just working {etc-dmx}
+why: The standard allows 32 fixtures on one line, to keep the data intact. The signal gets weaker on a long chain. A splitter makes it fresh again for up to 32 more. {ent-dmx}
+also: The line is not terminated :: Adding one more cable is what broke it :: Put the terminator on. ETC says a small change like one more cable can stop a line that has none {etc-dmx}
 also: The new fixture has a bad input :: The line is fine with a different fixture in that place :: Leave that one out {etc-dmx}
 see: fl-mic fl-long
 
 @ln-node-ip
-why: Two devices talk only if their addresses are in the same range with the same mask. Your laptop may still list the node, because the search uses a broadcast that gets through when normal traffic does not. So finding it does not prove the settings are right. {ent-sacn}
-also: Node got its address from a router and the router is gone :: It worked yesterday on another network :: ENTTEC nodes drop back to 192.168.0.10, mask 255.255.255.0 {ent-sacn}
-also: Node uses the older Art-Net range :: Its label or screen says 2 dot something :: Set the laptop to 2.x.x.x with mask 255.0.0.0 {ent-sacn}
+why: Two devices talk only if their addresses are in the same range with the same mask. The search for nodes is a broadcast, and it can find a node when the settings are still wrong. So finding it proves little. {ent-sacn}
+also: Node got its address from a router and the router is gone :: It worked on another network and now it is on a direct cable :: ENTTEC's current nodes drop back to 192.168.0.10, mask 255.255.255.0 {ent-sacn}
+also: Node uses the Art-Net range :: Its address starts with 2 :: Set the laptop to 2.x.x.x with mask 255.0.0.0 {ent-sacn}
 also: Node changed address and the desk still sends to the old one :: The desk is set to unicast :: Type in the new address {ent-sacn}
-also: Something else has the laptop's address :: It works with everything else unplugged :: Give the laptop a different last number {cs-node madrix-net}
+also: Something else has the same address :: It works with everything else unplugged :: Give one of them a different last number {cs-node madrix-net}
 see: ln-dupe ln-fw ln-wifi ds-cs-net ds-mad-net
 fix: Strip it down. One computer, one node, one fixture, one cable, no switch, no Wi-Fi. If that works, add things back one at a time. The last thing you added is the fault. {ent-sacn}
-fix: Read the light on the node. Blinks when you move a fader and the fixture is dark: look after the node. No blink: look before it. {ent-sacn}
+fix: Read the light on the node. Most blink or change color when data arrives. Light but a dark fixture: look after the node. No light: look before it. {ent-sacn}
 
 @ln-node-uni
 why: Art-Net starts counting at universe 0. sACN and a lot of software start at 1. Universe 1 in the desk can be 0 on the wire. {ent-sacn cs-pcnet}
 also: Net or sub-net number differs :: The universe number matches on both ends and it still fails :: Compare all three numbers {ent-sacn}
-also: grandMA3 is set to send to a different Art-Net number on purpose :: Menu, DMX Protocols shows local 1 going out as 11 or similar :: Change the Art-Net Absolute number, or the node {ma-artnet}
+also: grandMA3 is set to send to a different Art-Net number :: In Menu, DMX Protocols, Art-Net, the Local Universe and Art-Net Absolute numbers differ :: Match Art-Net Absolute to what the node expects {ma-artnet}
 see: ln-node-ip ln-proto
-fix: Send a test pattern to every channel and look for any light that moves. On MagicQ that is the Ramp test in DMX I/O. {cs-noout}
+fix: Send a test pattern to every channel and look for any light that reacts. On MagicQ set the test field to Ramp in DMX I/O. {cs-noout}
 
 @ln-later
-why: On a managed switch, sACN goes only to the ports that asked for it. The switch has to keep asking who still wants it. If nothing does the asking, the list times out and the data stops, some minutes after everything looked fine. {ent-sacn ent-igmp}
-also: Nothing on the network does the asking :: Nodes never get anything at all :: The switch needs an IGMP querier turned on. That is a job for whoever runs the network {ent-igmp}
-also: Two devices both do the asking :: Lights twitch, lag or drop out :: Turn one off. Some ChamSys desks have one built in {cs-sacn}
-also: Storm control is throttling it :: The data rate is low and jerky, not zero :: Turn it off on those ports {ent-sacn ent-igmp}
+why: On a managed switch, sACN goes only to the ports that asked for it. The switch has to keep asking who still wants it. If that fails, the list times out and the data stops, minutes after everything looked fine. {ent-sacn ent-igmp}
+also: Nothing on the network does the asking :: Nodes never get anything at all :: The switch needs an IGMP querier. That is a job for whoever runs the network {ent-igmp ent-sacn}
+also: Two devices both do the asking :: Lights twitch, lag or drop out :: Turn one off. Many ChamSys desks have one built in, and on some it cannot be turned off {cs-sacn}
+also: Storm control is throttling it :: The data rate is low, not zero :: Turn it off or raise its limit on the lighting ports {ent-sacn ent-igmp}
 see: fl-storm fl-twitch-cs
-fix: Fall back to Art-Net for the night. ENTTEC's own advice is that it is easier to troubleshoot. {ent-igmp}
-fix: Or send sACN straight to each node's address instead of to everybody. {cs-sacn}
+fix: Fall back to Art-Net for the night. ENTTEC says it is often simpler to troubleshoot. {ent-igmp}
+fix: Or send sACN straight to each node's address instead of by multicast. {cs-sacn}
 
 @ln-usb
-why: The USB box is two things: a device the computer must find and an output the app must open. Either can fail with the other one fine. {ent-dmx}
-also: Another app has it open :: It works after a restart with only one app running :: Close EMU, ELM, Pro Utility or the other lighting app {ent-sacn}
-also: The app does not support that box :: The box works in other software :: Try QLC+, which ENTTEC suggests for testing {ent-dmx}
-also: Show file is broken :: A new empty show works :: Copy the patch across {ent-dmx}
-also: The computer's network ports are getting in the way :: Rare, but ENTTEC lists it :: Turn the network cards off and try {ent-dmx}
+why: Two things have to be right: the software sees the box, and its output is turned on. {ent-dmx}
+also: Another lighting app is open :: It works with only one app running :: Close EMU, ELM, Pro Utility or the other lighting app, then scan again {ent-sacn}
+also: The app and the box do not get on :: The box works in other software :: Try QLC+, which ENTTEC suggests for testing {ent-dmx}
+also: A setting in the show file :: A new empty show with one fixture works :: The fault is in your show file, not the box {ent-dmx}
+also: The computer's network ports are getting in the way :: Rare, but ENTTEC lists it :: Turn the network ports off and try {ent-dmx}
 see: lc-cable lc-hub sb-win-usb
 
 @ds-ma3-onpc
-why: The onPC software runs on any computer and its output is locked. It opens up when it finds grandMA3 hardware. This is true for Art-Net and sACN too, not only for the sockets. {ma-out}
-also: Hardware is there but not in the session :: The Network menu lists it outside the session :: Invite it in {ma-out}
-also: You are over the limit :: Some fixtures work and the last ones do not :: onPC stops at 4,096 parameters {ma-out}
+why: The onPC software sends nothing until grandMA3 hardware unlocks its parameters. This is true for Art-Net and sACN too, not only for the sockets. {ma-out}
+also: Hardware is there but not in the session :: The Network menu shows it and it has not joined :: Invite it in {ma-out}
+also: The show is too big for onPC :: The patch needs more than 4,096 parameters :: That is the limit with no console in the system {ma-out}
 see: ds-ma3-enable ds-ma3-port
 
 @ds-ma3-enable
-why: Two switches have to be on. One is on each line you add, called Enabled. The other is for the whole protocol, called Enable Output. {ma-artnet}
-also: This station is not the master :: Another console is in the session :: Only the Global Master sends Art-Net. Look at that one {ma-artnet}
-also: Unicast line has an old address in it :: One device is dead, the broadcast ones are fine :: Fix the Destination IP {ma-artnet}
+why: Two switches have to be on. One is on each line you add, called Enabled. The other is for sending Art-Net at all, called Enable Output. {ma-artnet}
+also: This station is not the master :: Another console is in the session :: The Global Master sends the Art-Net. Look at that one {ma-artnet}
+also: Unicast line has the wrong address in it :: One device is dead, the others are fine :: Fix the Destination IP {ma-artnet}
 also: Too few universes on the line :: Universe 1 works, 6 does not :: Raise Amount {ma-artnet}
 see: ds-ma3-idle ds-ma3-onpc ln-node-uni ln-node-ip
 
 @ds-cs-frozen
-why: A desk that looks frozen may only be ignoring you. The clock is the test. If it ticks, the program is alive and something is set to stop you. {cs-nr}
-also: Button test mode is on :: Buttons light up and do nothing else :: Press CTRL, ALT and SHIFT together. Older MQ100 desks use the two SHIFT buttons {cs-nr}
-also: Desk is locked :: Top left soft button with CTRL changes it :: Unlock {cs-nr}
-also: Front panel has lost the computer :: All ten S buttons flash blue :: Use a mouse and an outside screen {cs-s10}
+why: A desk that looks frozen may only be ignoring you. The clock is the test. If it changes, MagicQ is running and something is set to stop you. {cs-nr}
+also: Button test mode is on :: The clock runs and the buttons do nothing to the show :: Press CTRL, ALT and SHIFT together. On older MQ100 desks hold the top left SHIFT and press the top right one {cs-nr}
+also: Desk is locked :: The clock runs and the desk ignores you :: Hold CTRL and press the top left soft button {cs-nr}
+also: Front panel has lost the computer :: All ten S buttons flash blue :: Plug in a mouse and use it to click on the screen {cs-s10}
 see: ds-cs-slow ds-cs-blank
 
 @ds-avo-grey
-why: Titan starts a service in the background and talks to it over network ports. If anything else holds those ports, or a firewall blocks them, the start screen pulses for ever. {avo-ts}
+why: Titan runs a second program behind the screen and needs certain network ports. If something else holds those ports, or a firewall or antivirus gets in the way, the start screen keeps pulsing. {avo-ts}
 also: Intel Graphics Command Center has the ports :: Its service shows in Task Manager :: Disable the service and restart. The maker says it can come in with a Windows update {avo-ts}
-also: Wrong license file on the key :: It started happening with version 12 or later :: Import the right token {avo-ts}
+also: Wrong license file on the key :: You are on version 12 or later :: Import the right token file {avo-ts}
 also: The key does not match the app :: An Editor key with the Mobile app, for example :: Open the app that key is for. An Editor key runs Simulator or Titan Go {avo-ts}
-also: Files are missing :: Only one Titan icon on the taskbar :: Install it again {avo-ts}
+also: Titan.exe did not start :: Only one Titan icon on the taskbar. There should be two :: Check that antivirus is not blocking it and that the file is still in the Titan folder {avo-ts}
 also: Alienware laptop :: Alienware Command Center is installed :: Use a different computer. The maker has no fix listed {avo-ts}
 fix: The maker's advice is a Windows PC kept for this one job, off the internet, with antivirus and firewall off. {avo-ts}
 
 @ds-ss-serato
-why: SoundSwitch reaches Serato over the computer's own network, as a remote control. Anything that blocks local network traffic breaks it, even with no cable in. {ss-serato}
+why: SoundSwitch joins Serato as a remote control. Its maker's checklist includes the firewall, antivirus and local network access, because any of them can block the connection. {ss-serato}
 also: Input type is wrong :: SoundSwitch preferences do not say Serato :: Set it {ss-serato}
-also: Windows firewall :: It never connects, on any day :: Allow SoundSwitch on private and public networks {ss-serato}
+also: Windows firewall :: SoundSwitch is open and Serato does not list it under External Control :: Allow SoundSwitch on private and public networks {ss-serato}
 also: Bonjour is not running :: Windows only. Look in Services :: Start it, or install it {ss-serato}
-also: Antivirus :: It connects with the antivirus on silent :: Add an exception {ss-serato}
+also: Antivirus :: It connects with the antivirus on silent :: Stop it blocking SoundSwitch, then restart both programs {ss-serato}
 see: ds-ss-mac ds-ss-onedeck
 
 @fl-term
-why: DMX is a fast signal on a long wire. With nothing at the far end to soak it up, it bounces back and lands on top of the next bit. The fixtures read garbage now and then and twitch. A 120 ohm resistor across the two data pins at the end stops the bounce. {ent-dmx etc-dmx}
-also: Somebody added a cable :: It was fine until tonight :: Terminate it, then look at the new cable {etc-dmx}
-also: One half of the data pair is broken :: It gets worse when you move one cable :: Swap that cable {etc-dmx}
+why: With nothing at the far end to stop it, the DMX signal bounces back and interferes with itself. Lights flicker and stop obeying. A 120 ohm resistor across the two data wires at the end stops the bounce. {ent-dmx etc-dmx}
+also: Somebody added a cable :: It was fine until then :: Terminate it, then look at the new cable {etc-dmx}
+also: One half of the data pair is broken :: The fixture behaves on a short cable straight from the desk :: The fault is in the cabling. Swap it piece by piece {etc-dmx}
 also: The terminator is in the wrong place :: It is in the middle, not in the last DMX out :: Move it to the last fixture {ent-dmx}
 see: fl-mic fl-long fl-two fl-rdm
-fix: No terminator in the bag: shorten the line by taking fixtures off the end until it calms down. {ent-dmx}
-fix: Remote setup over RDM fails first when the end is not terminated. If the desk cannot find fixtures it could find before, look at the terminator. {etc-dmx}
+fix: No terminator in the bag: break the line into shorter groups and see if it stops. {ent-dmx}
+fix: Remote setup over RDM is extra sensitive to a missing terminator. If the desk cannot find fixtures over RDM, check the end of the line. {etc-dmx}
 
 @fl-two
-why: A node with two sources merges them or swaps between them. If merge is off, or there are three sources, it flips from one to the other many times a second. {ent-sacn ent-dmx}
-also: A media server or a show laptop is still sending :: The flicker is in a pattern, or a color you did not choose :: Close its output {ent-sacn}
-also: Your own desk is sending twice, on two protocols :: The node is set to merge Art-Net and sACN :: Turn one off {ent-sacn}
-also: Both sources have the same address :: Merge is on and it still flips :: Change one address. Merging needs two different ones {ent-sacn}
+why: A node with two sources on one universe can merge them. If merge is off, or there are more than two, the lights can flicker. ENTTEC says flicker on a healthy network is almost always two sources. {ent-sacn ent-dmx}
+also: A media server or a show laptop is still sending :: The flicker stops when its output is off :: Leave its output off {ent-sacn}
+also: Both sources have the same address :: Merge is on and it still flickers :: Change one address. Merging needs two different ones {ent-sacn}
 see: fl-stuck50 fl-prio
-fix: Unplug every source but one at the switch. Then add them back until it starts. {ent-sacn}
+fix: Unplug every source but one. Then add them back until it starts. {ent-sacn}
 
 @fl-stuck50
-why: With highest-takes-precedence merging, the loudest number wins on each channel. If a forgotten desk sends 50 per cent, you can go up but never below 50. {ent-sacn}
-also: A sub-master or a running cue in your own desk :: The output view shows the level :: Release it {cs-noout}
+why: With highest-takes-precedence merging, the highest number wins on each channel. If a forgotten desk sends 50 per cent, you can go up but never below 50. {ent-sacn}
+also: Something in your own desk is holding it :: The output view shows the level :: Find the playback that is up and take it down {cs-noout}
 see: fl-two fl-prio
 
 @fl-rdm
-why: RDM is a two-way message slipped in between normal DMX. Fixtures built before it was added to the standard may read it as light levels. {ent-dmx}
+why: Some fixtures follow the 1990 DMX standard, which has no RDM. They can behave erratically and flicker when RDM is mixed in with the DMX. {ent-dmx}
 also: Speed, not RDM :: Still flickers with RDM off :: Lower the output speed {etc-dmx}
 also: No terminator :: Several makes flicker, not only old ones :: Fit one {etc-dmx}
-fix: ENTTEC's DMX USB Pro has two firmwares, one with RDM and one without. The Pro Mk2 cannot turn it off. {ent-dmx}
+fix: ENTTEC's DMX USB Pro has two firmwares, one with RDM and one without. On the Pro Mk2 it cannot be turned off. {ent-dmx}
 
 @fl-speed
-why: The standard allows a wide range of timing. Some fixtures cannot follow all of it. They work on one desk and flicker on another, and neither is broken. {etc-dmx etc-dmxspeed}
-also: The USB adapter's timing wobbles :: Flicker follows how busy the laptop is :: Close programs, or use a better interface {ent-dmx}
+why: The standard allows a very wide range of timing. Some fixtures cannot follow all of it. {etc-dmx etc-dmxspeed}
+also: The USB adapter's timing wobbles :: It is an Open DMX USB, and its timing follows how busy the computer is :: Close programs, or use an interface that does the timing itself {ent-dmx}
 see: fl-rdm fl-term fl-direct
-fix: Put the fussy ones on their own universe and slow only that one down. {etc-dmxspeed}
+fix: Try slower first. ETC says that now and then a faster speed is the one that works. {etc-dmx}
 
 @fl-ground
-why: DMX reads the difference between two wires but still needs both ends to agree roughly on zero. If one end is tied to earth and the other floats, or two feeds sit at different levels, the reading goes wrong. {etc-dmx}
-also: Splitter in the middle has died :: Skip it and the flicker stops :: Replace it {etc-dmx}
-stop: Do not cut or tape over an earth pin to stop flicker. The earth is what keeps a faulty fixture from killing someone. An electrician looks at the feeds. {hse-inde}
+why: DMX uses its common wire as the reference for high and low. If one end is tied to earth and the other is isolated, that reference can float. The result can be flicker or no control. {etc-dmx}
+also: Splitter in the middle has died :: Skip it and the flicker stops :: Check it has power, then replace it {etc-dmx}
+stop: Never cut or tape over an earth pin to stop flicker. Removed earths are a common cause of shocks to entertainers, some of them fatal. {hse-inde}
 
 @fl-jerky
-why: In broadcast mode every node has to read every universe, wanted or not. Small nodes run out of time and drop frames. Fades turn into steps. {ent-sacn}
-also: A slow link in the path :: One old 100 Mbit switch or port :: Go round it {ent-sacn}
-also: Wi-Fi in the path :: Worse when the room fills :: Run a cable {ent-sacn}
-also: Switches chained one after another :: Only the far end is jerky :: Bring each back to one main switch {ent-sacn}
+why: In broadcast mode every node has to look at every universe, wanted or not. Small nodes run out of processor first. Fades turn into steps. {ent-sacn}
+also: A slow link in the path :: One 100 Mbit switch or port :: Go round it {ent-sacn}
+also: Wi-Fi in the path :: Any part of the route is wireless :: Run a cable {ent-sacn}
+also: The link between chained switches is full :: It shows up only when the whole rig is running :: Send to each node's own address to cut the traffic {ent-sacn}
 see: fl-frozen fl-storm
 
 @hz-alarm
-why: An optical detector looks for particles that scatter light. Haze is exactly that. The detector cannot tell the difference. {wall-haze ont-fog}
-also: It is a real fire :: You cannot tell from the booth :: Treat it as one until the person in charge says otherwise {ont-fog}
-also: Haze drifted into a corridor or another room :: The panel names a zone that is not yours :: Tell them which way the air was moving {ont-fog}
-also: Residue on the detector from months of haze :: It goes off with less haze than before :: The alarm company cleans it. Not you {ont-fog}
-stop: Only the building owner and the authority can change how the alarm treats haze, and only with a fire watch in place. Nobody covers, unplugs or isolates a detector to save a show. {ont-fog}
-fix: Before the next show, ask for a test with haze running and the alarm company told. Use as little as gives you the look. {ont-fog}
+why: Some smoke detectors, the photoelectric kind above all, read haze particles as smoke. {wall-haze}
+also: It is a real fire :: You cannot tell from the booth, and haze can get in the way of detecting one :: Treat it as real until the person in charge says otherwise {ont-fog}
+also: Haze drifted into another part of the building :: The detector that tripped is not in your room :: Tell the person in charge the haze has spread {ont-fog}
+also: Haze residue on the detector's optics :: Nobody can say when it was last cleaned :: Ask the building to put it on a cleaning schedule. Not a job for the booth {ont-fog}
+stop: Ontario's guide lets an alarm be interrupted for haze only when the building owner and the authority have both approved it and a fire watch is present. Nobody covers, unplugs or isolates a detector to save a show. {ont-fog}
+fix: Before the next show, settle the haze plan with the venue. Then use as little as gives you the look. {wall-haze ont-fog}
 
 @hz-pump
-why: Two parts do the work. A pump pushes fluid. A heater turns it into fog. "Ready" only tells you the heater is hot. It says nothing about the pump. {fq100}
-also: Heater is clogged :: You hear the pump and fluid does not get through :: Workshop job. On the FQ-100 the heater gets replaced {fq100}
-also: Tube is split :: Air bubbles in the tube, no fluid :: Replace the tube {hq100}
-also: Wrong fluid has gummed it up :: Somebody topped it up from an unmarked bottle :: Stop using it. Read the maker's fluid list {ont-fog}
+why: A pump moves the fluid and a heater turns it into fog. On the FQ-100 the ready message can show with a bad pump or a clogged heater. It does not prove either one is fine. {fq100}
+also: Heater is clogged :: The maker's test shows the pump moving plenty of fluid :: Workshop job. On the FQ-100 the heater gets replaced {fq100}
+also: Tube is split :: Cracks or damage on the line from the fluid bottle cap. It pulls air, not fluid :: Replace the tube {hq100}
+also: Wrong fluid :: Nobody can say what is in the tank :: Stop using it. Follow the machine maker's instructions on fluid {ont-fog}
 see: hz-warm hz-empty hz-air hz-dmx
-stop: Do not open a hot machine in the booth. The tests in the maker's guide are for a bench. {fq100 ont-fog}
+stop: Do not open the machine in the booth. The maker's test means taking the housing off, and some parts get very hot. {fq100 ont-fog}
 
 @hz-gone
-why: Haze goes where the air goes. The same machine at the same setting gives a different room when the weather, the crowd or the air handling changes. {ont-fog}
-also: Doors opened :: It thins out at the same time each night, when people arrive or leave :: Expect it. Change the output for that part of the night only {ont-fog}
-also: The machine is not putting out what it used to :: You have been turning it up week by week :: It needs cleaning. The Ontario guide lists rising use as a warning sign {ont-fog}
-fix: Write down the setting, the time and the result. Compare next time. {ont-fog}
+why: Haze goes where the air goes. The same machine at the same setting can look different from day to day with the weather, the humidity and the air handling. {ont-fog}
+also: The airflow in the room has changed :: Haze drifts a different way from last time :: Watch it and adjust to what the room is doing now {ont-fog}
+also: The machine is not putting out what it used to :: You need more than your notes say :: It may need cleaning. The Ontario guide lists rising use as a warning sign {ont-fog}
+fix: Write down the timing, the output and how long it ran. Compare next time. {ont-fog}
 
 @hz-thick
-why: Haze builds up. What looked right at doors is too much two hours later if the output never changed and the air is not moving. {ont-fog}
-stop: If you cannot see an exit sign or its light from the floor, turn the machine off. Exits have to stay visible. {ont-fog hse-smoke}
-fix: Ask the building to run its extraction, away from the crowd and the stage. {ont-fog}
+why: Haze collects in the air. How it behaves shifts with humidity and ventilation, so a setting that was right earlier can be too much now. {ont-fog}
+stop: If you cannot see an exit sign from the floor, turn the machine off. The effect must not hide exit routes or warning signs. {ont-fog hse-smoke}
+fix: Ask the building to run its extraction, away from the audience and nearby work areas. {ont-fog}
 
 @ls-dark
-why: A show laser has a loop of safety contacts: emergency stop, keys, door switches, the stop box cable. All must be closed. Open any one and the beam is cut, and it stays cut until a person presses start. {kvant-club}
-also: Emergency stop is pushed in :: The big red button sits low :: The operator finds out why, then releases it {kvant-club}
-also: A key is off or missing :: Kvant has one on the laser and one on the stop box :: The operator has the keys {kvant-club}
-also: The stop box cable came out :: Look at the cable from the box to the laser, with the power off :: The operator plugs it back {kvant-club}
-also: Power blinked :: Other gear restarted too :: The operator restarts it. Over two seconds is enough to trip it {kvant-club}
-also: The loop is closed and there is no signal :: Status light says ready, picture is blank :: Now it is a control fault. Look at the network or DMX {kvant-club}
-stop: Do not bridge the stop connector to see if it works. If you do not know which contact is open, the laser stays off. {kvant-club}
+why: On a Kvant the laser fires only when its interlock loop is closed: emergency stop released, both keys on, the stop box connected. Break any one and the beam is cut. It stays cut until the operator presses START. {kvant-club}
+also: Emergency stop is pushed in :: The big mushroom button is down :: The operator finds out why before anything else happens {kvant-club}
+also: A key is off or missing :: Kvant has one on the laser and one on the stop box :: Leave it to the operator {kvant-club}
+also: The stop box cable came out :: Look at the cable from the box to the laser :: Leave it to the operator {kvant-club}
+also: Power blinked :: Other gear restarted too :: Leave it to the operator. More than two seconds without power trips it {kvant-club}
+also: The loop is closed and there is no signal :: The READY light is on, picture is blank :: Now look at the control signal, network or DMX {kvant-club}
+stop: Nobody modifies or works round the emergency stop. It is there for the public and the operator. If you do not know why it tripped, the laser stays off. {kvant-club}
 
 @ls-crowd
-why: A beam sweeping over faces can be safe or not, and you cannot tell by looking. It depends on power, how fast it moves and what happens when it stops moving. Kvant's manual asks for three things together: training, a projector with a safety system for it, and levels that were measured. {kvant-club}
-also: The show file was made for another room :: The beams are aimed at where a wall used to be :: Stop it. Set the zones again {kvant-club}
-stop: In the United States beams that can reach the crowd have to stay under set levels, and the show needs its variance. No paper, no crowd beams. {fda-laser}
+why: You cannot tell by looking if a beam over faces is safe, and a moving beam is not safe because it moves. Kvant's manual asks for three things together: training, a projector with the proper safety systems, and light levels checked against the legal limit. {kvant-club unity-raw}
+also: The beams are set too low :: They pass less than 3 m above the floor where people stand :: Stop it. Without all three of those, Kvant says stay above that {kvant-club}
+stop: In the United States beams that can reach the crowd have to stay below hazardous levels, and a show with Class IIIb or IV lasers needs an FDA variance. No paper, no show. {fda-laser}
 
 @ls-still
-why: A moving beam spreads its power over a line or a shape. When the mirrors stop, all of it lands on one point. That is when it burns and blinds. {kvant-club unity-raw}
-also: The show has a still beam in it on purpose :: It is aimed high and the operator expected it :: Fine {kvant-club}
+why: A laser shape is one beam moved very fast by two mirrors. If the mirrors stop, all of it lands on one point. Kvant's manual warns that a laser can burn eyes and skin and start fires. {kvant-club}
+also: The show has a still beam in it on purpose :: It is aimed well above heads and the operator expected it :: Leave it to the operator {kvant-club}
 stop: Emergency stop first. Ask second. {kvant-club}

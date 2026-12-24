@@ -31,17 +31,17 @@
    }
   ],
   "why": [
-   "Each receiver card runs its own block, so a fault with straight edges points to one card or the cable into it."
+   "A whole block with the wrong color points to its receiver card or the cable into it."
   ],
   "other_causes": [
    {
     "cause": "Bad tile upsetting its neighbors",
-    "how_to_tell": "The block is smaller than a card's area, and new settings change nothing",
-    "what_to_do": "Swap tiles one by one"
+    "how_to_tell": "Moving the card changes nothing",
+    "what_to_do": "The technician swaps tiles one by one"
    },
    {
     "cause": "New card has not read its dimming yet",
-    "how_to_tell": "Very bright white block just after a swap",
+    "how_to_tell": "Blank or bright white just after a swap",
     "what_to_do": "Go to test pattern and back"
    },
    {
@@ -58,7 +58,7 @@
   ],
   "more_to_try": [
    "After you send settings, switch to a test pattern and back. The cards pick them up faster.",
-   "Send to the one card, not to all. A wrong file sent to all takes the whole wall down with it."
+   "If a new card stays blank, send the settings to that one card, not to all."
   ],
   "more_sources": [
    "https://www.daktronics.com/en-us/support/kb/DD3367619",
@@ -103,8 +103,8 @@
   "url": "https://patch.cold.fyi/picture-wrong/#lw-garble",
   "symptom": "Wall is checkered or scrambled after a part was swapped",
   "likely_cause": "The new card has the wrong settings",
-  "first_try": "Load the settings from a card that works",
-  "next_try": "Load the wall's own file",
+  "first_try": "Load the wall's own settings file",
+  "next_try": "For tonight only, import a settings file from another card",
   "sources": [
    {
     "title": "Daktronics: NovaStar, checkered or garbled display",
@@ -119,8 +119,8 @@
   "url": "https://patch.cold.fyi/picture-wrong/#lw-shift",
   "symptom": "Picture is in the wrong place or cut up",
   "likely_cause": "Network cables are in the wrong ports on the sender",
-  "first_try": "Check them against the wiring drawing",
-  "next_try": "Send the wall's layout again",
+  "first_try": "Check each one is in its proper port",
+  "next_try": "Set up the sender and receiver cards again for this wall",
   "sources": [
    {
     "title": "Daktronics: NovaStar display, wanted content not showing",
@@ -152,7 +152,7 @@
   "symptom": "Wall looks washed out",
   "likely_cause": "Gamma, brightness or color temperature",
   "first_try": "Check those three on the sender",
-  "next_try": "Send plain white, then plain gray, and look again",
+  "next_try": "The wall maker's support",
   "sources": [
    {
     "title": "Daktronics: NovaStar display, wanted content not showing",
@@ -168,7 +168,7 @@
   "symptom": "Wall dims by itself, now and then",
   "likely_cause": "The light sensor is not getting enough power",
   "first_try": "Ask who runs the wall if it has a light sensor",
-  "next_try": "They replace the supply for the sensor card",
+  "next_try": "They replace the power supply for the card the sensor is on",
   "sources": [
    {
     "title": "Daktronics: NovaStar display dims on and off",
@@ -183,7 +183,7 @@
   "url": "https://patch.cold.fyi/picture-wrong/#lw-one",
   "symptom": "One bad tile makes its neighbors look wrong",
   "likely_cause": "One module is upsetting the board they share",
-  "first_try": "Swap one tile with a tile from a good block",
+  "first_try": "The wall's technician swaps one tile with a tile from a good block, then turns the wall off for 20 seconds and on",
   "next_try": "Whichever tile takes the fault with it is the bad one",
   "sources": [
    {
@@ -210,7 +210,7 @@
    }
   ],
   "why": [
-   "Most artificial light goes on and off very fast. Your eye joins it up. A camera takes slices, and if each slice catches a different amount you see bands."
+   "Many lights go on and off very fast. Your eye joins it up. A camera takes slices, and if each slice catches a different amount you see flicker."
   ],
   "other_causes": [
    {
@@ -221,14 +221,14 @@
    {
     "cause": "LEDs with their own rate",
     "how_to_tell": "No mains shutter speed fixes it",
-    "what_to_do": "Try speeds one by one on the camera's screen"
+    "what_to_do": "Try a slower shutter. It can make the flicker weaker"
    }
   ],
   "see_rows": [
    "vi-flick"
   ],
   "more_to_try": [
-   "Always shoot a test and play it back before the show."
+   "Always shoot a test and look at it before the show."
   ],
   "more_sources": [
    "https://www.red.com/red-101/flicker-free-video-tutorial"

@@ -15,37 +15,37 @@
    }
   ],
   "why": [
-   "A show laser has a loop of safety contacts: emergency stop, keys, door switches, the stop box cable. All must be closed. Open any one and the beam is cut, and it stays cut until a person presses start."
+   "On a Kvant the laser fires only when its interlock loop is closed: emergency stop released, both keys on, the stop box connected. Break any one and the beam is cut. It stays cut until the operator presses START."
   ],
   "other_causes": [
    {
     "cause": "Emergency stop is pushed in",
-    "how_to_tell": "The big red button sits low",
-    "what_to_do": "The operator finds out why, then releases it"
+    "how_to_tell": "The big mushroom button is down",
+    "what_to_do": "The operator finds out why before anything else happens"
    },
    {
     "cause": "A key is off or missing",
     "how_to_tell": "Kvant has one on the laser and one on the stop box",
-    "what_to_do": "The operator has the keys"
+    "what_to_do": "Leave it to the operator"
    },
    {
     "cause": "The stop box cable came out",
-    "how_to_tell": "Look at the cable from the box to the laser, with the power off",
-    "what_to_do": "The operator plugs it back"
+    "how_to_tell": "Look at the cable from the box to the laser",
+    "what_to_do": "Leave it to the operator"
    },
    {
     "cause": "Power blinked",
     "how_to_tell": "Other gear restarted too",
-    "what_to_do": "The operator restarts it. Over two seconds is enough to trip it"
+    "what_to_do": "Leave it to the operator. More than two seconds without power trips it"
    },
    {
     "cause": "The loop is closed and there is no signal",
-    "how_to_tell": "Status light says ready, picture is blank",
-    "what_to_do": "Now it is a control fault. Look at the network or DMX"
+    "how_to_tell": "The READY light is on, picture is blank",
+    "what_to_do": "Now look at the control signal, network or DMX"
    }
   ],
   "when_to_stop": [
-   "Do not bridge the stop connector to see if it works. If you do not know which contact is open, the laser stays off."
+   "Nobody modifies or works round the emergency stop. It is there for the public and the operator. If you do not know why it tripped, the laser stays off."
   ],
   "more_sources": [
    "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf"
@@ -197,21 +197,20 @@
    }
   ],
   "why": [
-   "A moving beam spreads its power over a line or a shape. When the mirrors stop, all of it lands on one point. That is when it burns and blinds."
+   "A laser shape is one beam moved very fast by two mirrors. If the mirrors stop, all of it lands on one point. Kvant's manual warns that a laser can burn eyes and skin and start fires."
   ],
   "other_causes": [
    {
     "cause": "The show has a still beam in it on purpose",
-    "how_to_tell": "It is aimed high and the operator expected it",
-    "what_to_do": "Fine"
+    "how_to_tell": "It is aimed well above heads and the operator expected it",
+    "what_to_do": "Leave it to the operator"
    }
   ],
   "when_to_stop": [
    "Emergency stop first. Ask second."
   ],
   "more_sources": [
-   "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
-   "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf"
+   "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf"
   ]
  },
  {
@@ -236,20 +235,21 @@
    }
   ],
   "why": [
-   "A beam sweeping over faces can be safe or not, and you cannot tell by looking. It depends on power, how fast it moves and what happens when it stops moving. Kvant's manual asks for three things together: training, a projector with a safety system for it, and levels that were measured."
+   "You cannot tell by looking if a beam over faces is safe, and a moving beam is not safe because it moves. Kvant's manual asks for three things together: training, a projector with the proper safety systems, and light levels checked against the legal limit."
   ],
   "other_causes": [
    {
-    "cause": "The show file was made for another room",
-    "how_to_tell": "The beams are aimed at where a wall used to be",
-    "what_to_do": "Stop it. Set the zones again"
+    "cause": "The beams are set too low",
+    "how_to_tell": "They pass less than 3 m above the floor where people stand",
+    "what_to_do": "Stop it. Without all three of those, Kvant says stay above that"
    }
   ],
   "when_to_stop": [
-   "In the United States beams that can reach the crowd have to stay under set levels, and the show needs its variance. No paper, no crowd beams."
+   "In the United States beams that can reach the crowd have to stay below hazardous levels, and a show with Class IIIb or IV lasers needs an FDA variance. No paper, no show."
   ],
   "more_sources": [
    "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+   "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
    "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows"
   ]
  },

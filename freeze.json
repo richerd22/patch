@@ -1,0 +1,104 @@
+[
+ {
+  "id": "fz-mac",
+  "url": "https://patch.cold.fyi/before-doors/#fz-mac",
+  "device": "Mac",
+  "do_this_the_week_before_not_on_the_day": "Turn off automatic updates. Do not press Restart on a prompt",
+  "sources": [
+   {
+    "title": "Apple: Update macOS",
+    "url": "https://support.apple.com/guide/mac-help/get-macos-updates-mchlpx1065/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fz-win",
+  "url": "https://patch.cold.fyi/before-doors/#fz-win",
+  "device": "Windows laptop",
+  "do_this_the_week_before_not_on_the_day": "Pause updates. The date it starts again is shown on the same page",
+  "sources": [
+   {
+    "title": "Microsoft: Pause updates in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/pause-updates-in-windows-643e9ea7-3cf6-7da6-a25c-95d4f7f099fe",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fz-djapp",
+  "url": "https://patch.cold.fyi/before-doors/#fz-djapp",
+  "device": "DJ, lighting or video app",
+  "do_this_the_week_before_not_on_the_day": "Do not update the night before. Check the maker's page for your system version first",
+  "sources": [
+   {
+    "title": "rekordbox: macOS Tahoe 26 compatibility, June 2026",
+    "url": "https://rekordbox.com/en/2026/06/update-macos-tahoe-compatibility/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Serato: system requirements",
+    "url": "https://serato.com/dj/pro/downloads",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fz-decks",
+  "url": "https://patch.cold.fyi/before-doors/#fz-decks",
+  "device": "Decks and mixer",
+  "do_this_the_week_before_not_on_the_day": "Firmware on a quiet day, all decks the same night",
+  "sources": [
+   {
+    "title": "rekordbox: second update on the PRO DJ LINK vulnerability",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fz-sleep",
+  "url": "https://patch.cold.fyi/before-doors/#fz-sleep",
+  "device": "Every laptop",
+  "do_this_the_week_before_not_on_the_day": "Stop it sleeping while plugged in",
+  "sources": [
+   {
+    "title": "Apple: Sleep settings",
+    "url": "https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Change the power mode",
+    "url": "https://support.microsoft.com/en-us/windows/change-the-power-mode-for-your-windows-pc-c2aff038-22c9-f46d-5ca0-78696fdf2de8",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fz-dnd",
+  "url": "https://patch.cold.fyi/before-doors/#fz-dnd",
+  "device": "Every laptop",
+  "do_this_the_week_before_not_on_the_day": "Notifications off",
+  "sources": [
+   {
+    "title": "Apple: Turn on Focus",
+    "url": "https://support.apple.com/guide/mac-help/set-up-a-focus-to-stay-on-task-mchl613dc43f/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Notifications and do not disturb",
+    "url": "https://support.microsoft.com/en-us/windows/notifications-and-do-not-disturb-in-windows-feeca47f-0baf-5680-16f0-8801db1a8466",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

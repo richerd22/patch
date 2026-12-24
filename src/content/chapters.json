@@ -31,5 +31,11 @@
   {"n":28,"slug":"stream","part":"Under everything","buttons":["Screen"],"desc":"Live stream dropping frames, out of sync, silent or muted."},
   {"n":29,"slug":"handover","part":"People","buttons":["Before doors","No sound"],"desc":"DJ to DJ changeover without silence, and what to check when you step up."},
   {"n":30,"slug":"before-doors","part":"People","buttons":["Before doors"],"desc":"The walk-round before doors, the update freeze and the spare kit."}
- ]
+ ],
+ "back": {
+  "usual-suspects":"25 common faults in a club, with the first thing to try for each.",
+  "by-product":"Every fault in the guide, by the name on the box. Decks, mixers, software, desks and speakers.",
+  "other-sources":"The best maker page and the best forum for each area, for when this guide is not enough.",
+  "glossary":"The words used in the guide, in one line each."
+ }
 }

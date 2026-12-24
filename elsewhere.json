@@ -1,0 +1,212 @@
+[
+ {
+  "id": "el-rb",
+  "url": "https://patch.cold.fyi/other-sources/#el-rb",
+  "area": "rekordbox and Pioneer DJ decks",
+  "best_maker_page": "rekordbox FAQ",
+  "best_forum_we_could_open": "DJ TechTools forum",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJ TechTools forum",
+    "url": "https://forum.djtechtools.com/",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-serato",
+  "url": "https://patch.cold.fyi/other-sources/#el-serato",
+  "area": "Serato",
+  "best_maker_page": "Serato downloads and requirements",
+  "best_forum_we_could_open": "Serato forum",
+  "sources": [
+   {
+    "title": "Serato: system requirements",
+    "url": "https://serato.com/dj/pro/downloads",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Serato: community",
+    "url": "https://serato.com/forum",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-engine",
+  "url": "https://patch.cold.fyi/other-sources/#el-engine",
+  "area": "Denon DJ and Engine DJ",
+  "best_maker_page": "Engine DJ downloads",
+  "best_forum_we_could_open": "DJ TechTools forum",
+  "sources": [
+   {
+    "title": "Engine DJ: downloads",
+    "url": "https://enginedj.com/downloads",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJ TechTools forum",
+    "url": "https://forum.djtechtools.com/",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-vdj",
+  "url": "https://patch.cold.fyi/other-sources/#el-vdj",
+  "area": "VirtualDJ",
+  "best_maker_page": "VirtualDJ controller help",
+  "best_forum_we_could_open": "VirtualDJ forums",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: controller not working",
+    "url": "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: forums",
+    "url": "https://www.virtualdj.com/forums/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-sound",
+  "url": "https://patch.cold.fyi/other-sources/#el-sound",
+  "area": "Sound systems",
+  "best_maker_page": "Yamaha live sound troubleshooting",
+  "best_forum_we_could_open": "ControlBooth",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ControlBooth",
+    "url": "https://www.controlbooth.com/",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-ma",
+  "url": "https://patch.cold.fyi/other-sources/#el-ma",
+  "area": "grandMA3",
+  "best_maker_page": "grandMA3 manual, DMX ports",
+  "best_forum_we_could_open": "MA Lighting forum",
+  "sources": [
+   {
+    "title": "grandMA3 2.4 manual: DMX port configuration",
+    "url": "https://help.malighting.com/grandMA3/2.4/HTML/dmx_port_config.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MA Lighting: forum",
+    "url": "https://forum.malighting.com/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-avo",
+  "url": "https://patch.cold.fyi/other-sources/#el-avo",
+  "area": "Avolites",
+  "best_maker_page": "Avolites troubleshooting",
+  "best_forum_we_could_open": "Avolites forum",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites: forum",
+    "url": "https://forum.avolites.com/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-dmx",
+  "url": "https://patch.cold.fyi/other-sources/#el-dmx",
+  "area": "DMX, Art-Net and sACN, any make",
+  "best_maker_page": "ENTTEC troubleshooting",
+  "best_forum_we_could_open": "ControlBooth",
+  "sources": [
+   {
+    "title": "ENTTEC: support",
+    "url": "https://support.enttec.com/support/home",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ControlBooth",
+    "url": "https://www.controlbooth.com/",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-ndi",
+  "url": "https://patch.cold.fyi/other-sources/#el-ndi",
+  "area": "NDI",
+  "best_maker_page": "NDI network troubleshooting",
+  "best_forum_we_could_open": "Vizrt forums",
+  "sources": [
+   {
+    "title": "NDI: Networking troubleshooting",
+    "url": "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Vizrt: forums",
+    "url": "https://forums.newtek.com/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-obs",
+  "url": "https://patch.cold.fyi/other-sources/#el-obs",
+  "area": "OBS and streaming",
+  "best_maker_page": "YouTube: Troubleshoot your live stream",
+  "best_forum_we_could_open": "OBS forum",
+  "sources": [
+   {
+    "title": "YouTube: Troubleshoot your live stream",
+    "url": "https://support.google.com/youtube/answer/2853835",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "OBS: forum",
+    "url": "https://obsproject.com/forum/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

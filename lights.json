@@ -21,7 +21,7 @@
    }
   ],
   "why": [
-   "The grand master sits over everything. On many programs it only pulls down brightness, so movers still pan and change gobo in the dark. That is the giveaway: movement with no light means a master, not a cable."
+   "On some programs the grand master pulls down only the brightness, so movers still pan and change gobo in the dark. That is the giveaway: movement with no light points at a master, not a cable."
   ],
   "other_causes": [
    {
@@ -31,7 +31,7 @@
    },
    {
     "cause": "The playback master is down, not the grand master",
-    "how_to_tell": "The output view shows color and position but intensity at zero",
+    "how_to_tell": "MagicQ's Outputs Window shows the intensity too low",
     "what_to_do": "Raise the playback master"
    },
    {
@@ -45,7 +45,7 @@
    "ds-cs-enable"
   ],
   "more_to_try": [
-   "Look at the desk's output view before you touch the rig. If the numbers are right there, leave the desk alone and go to the cable."
+   "Look at the desk's output view before you touch the rig. If the values are right there, check that the outputs are set up and enabled, then go to the cable."
   ],
   "more_sources": [
    "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
@@ -74,23 +74,23 @@
    }
   ],
   "why": [
-   "Blind lets you build a look without the room seeing it. The desk works as normal and sends none of it."
+   "On MagicQ, blind is one of the checks when the levels in the Outputs Window are wrong. The others are the masters, the playback faders and what is recorded in the cue."
   ],
   "other_causes": [
    {
     "cause": "The desk is locked",
-    "how_to_tell": "Nothing on the surface responds, not only the faders",
+    "how_to_tell": "The clock runs and the desk ignores you",
     "what_to_do": "Unlock it. On MagicQ hold CTRL and press the top left soft button"
    },
    {
     "cause": "You are on the wrong playback page",
-    "how_to_tell": "The faders move but the names on them are not the ones you expect",
+    "how_to_tell": "The faders move and your cues do not run",
     "what_to_do": "Go back to your page"
    },
    {
-    "cause": "Another desk has the rig",
-    "how_to_tell": "The lights hold somebody else's look",
-    "what_to_do": "Find out who else is plugged in"
+    "cause": "Another desk is sending too",
+    "how_to_tell": "A light will not go below a level you did not set",
+    "what_to_do": "Find the other desk"
    }
   ],
   "see_rows": [
@@ -119,23 +119,23 @@
    }
   ],
   "why": [
-   "DMX runs from one fixture to the next. Everything after a break is cut off. When all of them are dead, the one thing they share is the first cable and the thing it is plugged into."
+   "DMX runs from one fixture to the next. When all of them are affected, the first one included, ENTTEC says to suspect the cable from the desk to the first fixture."
   ],
   "other_causes": [
    {
-    "cause": "The desk's output port is dead",
-    "how_to_tell": "Your good cable and a good fixture straight on the port still give nothing",
-    "what_to_do": "Use another output and patch the universe to it"
+    "cause": "The desk's output is the fault",
+    "how_to_tell": "A good cable and a good fixture straight on the port still give nothing",
+    "what_to_do": "Use another output if you have one"
    },
    {
-    "cause": "Universe is patched to a different port",
-    "how_to_tell": "Another socket on the desk has the data",
-    "what_to_do": "Move the cable to it"
+    "cause": "The output is not set up or not enabled",
+    "how_to_tell": "MagicQ's Outputs Window shows the right values and nothing comes out",
+    "what_to_do": "Check the output in the DMX I/O view"
    },
    {
-    "cause": "The first fixture is off and does not pass DMX on",
-    "how_to_tell": "Its screen is dark",
-    "what_to_do": "Power it, or go round it"
+    "cause": "The first fixture has a fault",
+    "how_to_tell": "The rest work when you go round it",
+    "what_to_do": "Move it to the end of the line"
    }
   ],
   "see_rows": [
@@ -144,13 +144,13 @@
    "ln-splitter"
   ],
   "more_to_try": [
-   "Carry one fixture and one short cable you trust. Plug them into the desk. That tells you which half of the rig to look at.",
-   "Test a cable with no tester: swap it with one from between two fixtures that work. If the good pair goes bad, bin the cable."
+   "Carry one fixture and one short cable you trust. Plug them into the desk. If that works, the desk is fine and the fault is down the line.",
+   "Test a cable with no tester: swap it with one from between two fixtures that work. If the good pair goes bad, it is likely the cable."
   ],
   "more_sources": [
    "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
-   "https://info.chamsyslighting.com/article/400-no-output",
-   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+   "https://info.chamsyslighting.com/article/400-no-output"
   ]
  },
  {
@@ -169,22 +169,22 @@
    }
   ],
   "why": [
-   "The last fixture that works is getting data. The next one is not. So the fault is one of three things: the output socket on the good one, the cable, or the input socket on the bad one."
+   "The last fixture that works is getting data. The next one is not. So the fault is one of three things: the output on the good one, the cable, or the input on the bad one."
   ],
   "other_causes": [
    {
-    "cause": "Output socket on the last good fixture has died",
+    "cause": "Output on the last good fixture may have died",
     "how_to_tell": "Joining its in and out cables together brings the rest back",
     "what_to_do": "Move that fixture to the end of the line"
    },
    {
     "cause": "Input on the first dead fixture has died",
-    "how_to_tell": "The ones after it work when you skip it",
-    "what_to_do": "Leave it out of the line"
+    "how_to_tell": "It does nothing even straight on the desk with a good cable",
+    "what_to_do": "Leave it out of the line. It needs service"
    },
    {
     "cause": "One of the two data wires is broken",
-    "how_to_tell": "Some fixtures half work or act at random",
+    "how_to_tell": "Some fixtures half work or misbehave",
     "what_to_do": "Swap the cable. DMX can limp along with half the pair gone"
    },
    {
@@ -198,7 +198,7 @@
    "fl-long"
   ],
   "more_to_try": [
-   "Work from the desk end outward and fix one fixture at a time. After each fix, look at the whole line again."
+   "Start with the first fault after the desk and fix one fixture at a time. Then look at the whole line again."
   ],
   "more_sources": [
    "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
@@ -221,13 +221,13 @@
    }
   ],
   "why": [
-   "A fixture can use, say, 4 channels in one mode and 7 in another. The desk sends the right numbers to the wrong jobs. Dimmer lands on color, color lands on strobe."
+   "A fixture can use, say, 4 channels in one mode and 7 in another. If the desk and the fixture disagree, the numbers land on the wrong jobs and the fixture looks half working."
   ],
   "other_causes": [
    {
-    "cause": "The start address is off by a few",
-    "how_to_tell": "Everything is shifted by the same amount",
-    "what_to_do": "Check the address"
+    "cause": "The start address is wrong",
+    "how_to_tell": "The mode matches and it still answers wrongly",
+    "what_to_do": "Match the address to the patch"
    },
    {
     "cause": "Two fixtures overlap",
@@ -235,13 +235,13 @@
     "what_to_do": "Space the addresses out by the number of channels the mode uses"
    },
    {
-    "cause": "Wrong profile in the desk",
-    "how_to_tell": "The fixture's menu is right and it is still wrong",
-    "what_to_do": "Pick the profile with the same channel count"
+    "cause": "Wrong mode in the desk, not the fixture",
+    "how_to_tell": "The desk's patch shows a different channel count from the fixture's menu",
+    "what_to_do": "Change the patch to match"
    }
   ],
   "more_to_try": [
-   "Find an identical fixture that works and copy its menu, line by line.",
+   "Find an identical fixture that works and copy its settings.",
    "Make a new empty show, patch only that one fixture, and try it. If it works there, the fault is in your show file."
   ],
   "more_sources": [
@@ -264,7 +264,7 @@
    }
   ],
   "why": [
-   "Each fixture listens from its start address up. Two with the same address do the same thing. Two that overlap share some channels."
+   "A fixture listens to a block of channels that begins at its start address. Two with the same address do the same thing. Two that overlap share some channels."
   ],
   "other_causes": [
    {
@@ -273,9 +273,9 @@
     "what_to_do": "Leave it"
    },
    {
-    "cause": "It was reset",
-    "how_to_tell": "The menu shows address 1",
-    "what_to_do": "Set it again and write it on tape on the fixture"
+    "cause": "It was set back to its defaults",
+    "how_to_tell": "The address on its menu is not the one in the patch",
+    "what_to_do": "Set it again"
    }
   ],
   "see_rows": [
@@ -324,13 +324,13 @@
    }
   ],
   "why": [
-   "The standard allows 32 receivers on one line. Each one loads the signal a little. Past that, it gets too weak to read."
+   "The standard allows 32 fixtures on one line, to keep the data intact. The signal gets weaker on a long chain. A splitter makes it fresh again for up to 32 more."
   ],
   "other_causes": [
    {
     "cause": "The line is not terminated",
-    "how_to_tell": "Adding one more cable is what broke it, not one more fixture",
-    "what_to_do": "Put the terminator on. ETC says a small change like one more cable can tip a line that was only just working"
+    "how_to_tell": "Adding one more cable is what broke it",
+    "what_to_do": "Put the terminator on. ETC says a small change like one more cable can stop a line that has none"
    },
    {
     "cause": "The new fixture has a bad input",
@@ -395,17 +395,17 @@
    }
   ],
   "why": [
-   "Two devices talk only if their addresses are in the same range with the same mask. Your laptop may still list the node, because the search uses a broadcast that gets through when normal traffic does not. So finding it does not prove the settings are right."
+   "Two devices talk only if their addresses are in the same range with the same mask. The search for nodes is a broadcast, and it can find a node when the settings are still wrong. So finding it proves little."
   ],
   "other_causes": [
    {
     "cause": "Node got its address from a router and the router is gone",
-    "how_to_tell": "It worked yesterday on another network",
-    "what_to_do": "ENTTEC nodes drop back to 192.168.0.10, mask 255.255.255.0"
+    "how_to_tell": "It worked on another network and now it is on a direct cable",
+    "what_to_do": "ENTTEC's current nodes drop back to 192.168.0.10, mask 255.255.255.0"
    },
    {
-    "cause": "Node uses the older Art-Net range",
-    "how_to_tell": "Its label or screen says 2 dot something",
+    "cause": "Node uses the Art-Net range",
+    "how_to_tell": "Its address starts with 2",
     "what_to_do": "Set the laptop to 2.x.x.x with mask 255.0.0.0"
    },
    {
@@ -414,9 +414,9 @@
     "what_to_do": "Type in the new address"
    },
    {
-    "cause": "Something else has the laptop's address",
+    "cause": "Something else has the same address",
     "how_to_tell": "It works with everything else unplugged",
-    "what_to_do": "Give the laptop a different last number"
+    "what_to_do": "Give one of them a different last number"
    }
   ],
   "see_rows": [
@@ -428,7 +428,7 @@
   ],
   "more_to_try": [
    "Strip it down. One computer, one node, one fixture, one cable, no switch, no Wi-Fi. If that works, add things back one at a time. The last thing you added is the fault.",
-   "Read the light on the node. Blinks when you move a fader and the fixture is dark: look after the node. No blink: look before it."
+   "Read the light on the node. Most blink or change color when data arrives. Light but a dark fixture: look after the node. No light: look before it."
   ],
   "more_sources": [
    "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
@@ -467,9 +467,9 @@
     "what_to_do": "Compare all three numbers"
    },
    {
-    "cause": "grandMA3 is set to send to a different Art-Net number on purpose",
-    "how_to_tell": "Menu, DMX Protocols shows local 1 going out as 11 or similar",
-    "what_to_do": "Change the Art-Net Absolute number, or the node"
+    "cause": "grandMA3 is set to send to a different Art-Net number",
+    "how_to_tell": "In Menu, DMX Protocols, Art-Net, the Local Universe and Art-Net Absolute numbers differ",
+    "what_to_do": "Match Art-Net Absolute to what the node expects"
    }
   ],
   "see_rows": [
@@ -477,7 +477,7 @@
    "ln-proto"
   ],
   "more_to_try": [
-   "Send a test pattern to every channel and look for any light that moves. On MagicQ that is the Ramp test in DMX I/O."
+   "Send a test pattern to every channel and look for any light that reacts. On MagicQ set the test field to Ramp in DMX I/O."
   ],
   "more_sources": [
    "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
@@ -584,23 +584,23 @@
    }
   ],
   "why": [
-   "On a managed switch, sACN goes only to the ports that asked for it. The switch has to keep asking who still wants it. If nothing does the asking, the list times out and the data stops, some minutes after everything looked fine."
+   "On a managed switch, sACN goes only to the ports that asked for it. The switch has to keep asking who still wants it. If that fails, the list times out and the data stops, minutes after everything looked fine."
   ],
   "other_causes": [
    {
     "cause": "Nothing on the network does the asking",
     "how_to_tell": "Nodes never get anything at all",
-    "what_to_do": "The switch needs an IGMP querier turned on. That is a job for whoever runs the network"
+    "what_to_do": "The switch needs an IGMP querier. That is a job for whoever runs the network"
    },
    {
     "cause": "Two devices both do the asking",
     "how_to_tell": "Lights twitch, lag or drop out",
-    "what_to_do": "Turn one off. Some ChamSys desks have one built in"
+    "what_to_do": "Turn one off. Many ChamSys desks have one built in, and on some it cannot be turned off"
    },
    {
     "cause": "Storm control is throttling it",
-    "how_to_tell": "The data rate is low and jerky, not zero",
-    "what_to_do": "Turn it off on those ports"
+    "how_to_tell": "The data rate is low, not zero",
+    "what_to_do": "Turn it off or raise its limit on the lighting ports"
    }
   ],
   "see_rows": [
@@ -608,8 +608,8 @@
    "fl-twitch-cs"
   ],
   "more_to_try": [
-   "Fall back to Art-Net for the night. ENTTEC's own advice is that it is easier to troubleshoot.",
-   "Or send sACN straight to each node's address instead of to everybody."
+   "Fall back to Art-Net for the night. ENTTEC says it is often simpler to troubleshoot.",
+   "Or send sACN straight to each node's address instead of by multicast."
   ],
   "more_sources": [
    "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
@@ -639,28 +639,28 @@
    }
   ],
   "why": [
-   "The USB box is two things: a device the computer must find and an output the app must open. Either can fail with the other one fine."
+   "Two things have to be right: the software sees the box, and its output is turned on."
   ],
   "other_causes": [
    {
-    "cause": "Another app has it open",
-    "how_to_tell": "It works after a restart with only one app running",
-    "what_to_do": "Close EMU, ELM, Pro Utility or the other lighting app"
+    "cause": "Another lighting app is open",
+    "how_to_tell": "It works with only one app running",
+    "what_to_do": "Close EMU, ELM, Pro Utility or the other lighting app, then scan again"
    },
    {
-    "cause": "The app does not support that box",
+    "cause": "The app and the box do not get on",
     "how_to_tell": "The box works in other software",
     "what_to_do": "Try QLC+, which ENTTEC suggests for testing"
    },
    {
-    "cause": "Show file is broken",
-    "how_to_tell": "A new empty show works",
-    "what_to_do": "Copy the patch across"
+    "cause": "A setting in the show file",
+    "how_to_tell": "A new empty show with one fixture works",
+    "what_to_do": "The fault is in your show file, not the box"
    },
    {
     "cause": "The computer's network ports are getting in the way",
     "how_to_tell": "Rare, but ENTTEC lists it",
-    "what_to_do": "Turn the network cards off and try"
+    "what_to_do": "Turn the network ports off and try"
    }
   ],
   "see_rows": [

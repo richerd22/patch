@@ -1,0 +1,301 @@
+[
+ {
+  "id": "bd-order",
+  "url": "https://patch.cold.fyi/before-doors/#bd-order",
+  "do": "Turn on from the source end. Decks and mixer first, amps last, faders down",
+  "you_are_looking_for": "No bang",
+  "if_it_fails": "Amps chapter",
+  "sources": [
+   {
+    "title": "Stage Supply: sound check",
+    "url": "https://stagesupply.co.uk/?p=183112",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Boxes make a thump as they start. With the amps off or not yet on, nobody hears it and no speaker has to take it."
+  ],
+  "more_to_try": [
+   "At the end it is the other way round. Amps and powered speakers off first, desk last."
+  ],
+  "more_sources": [
+   "https://stagesupply.co.uk/?p=183112"
+  ]
+ },
+ {
+  "id": "bd-left",
+  "url": "https://patch.cold.fyi/before-doors/#bd-left",
+  "do": "Play something and pan it, or pull one side",
+  "you_are_looking_for": "Left and right both there, and the right way round",
+  "if_it_fails": "One side missing",
+  "sources": [
+   {
+    "title": "ProSoundWeb: No cable left behind",
+    "url": "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-walk",
+  "url": "https://patch.cold.fyi/before-doors/#bd-walk",
+  "do": "Walk the room while it plays. Back, sides, under a balcony",
+  "you_are_looking_for": "Every speaker on, no rattle",
+  "if_it_fails": "Sounds wrong",
+  "sources": [
+   {
+    "title": "Stage Supply: sound check",
+    "url": "https://stagesupply.co.uk/?p=183112",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-decks",
+  "url": "https://patch.cold.fyi/before-doors/#bd-decks",
+  "do": "A stick in every deck, and a track loaded over LINK from another",
+  "you_are_looking_for": "All decks see each other",
+  "if_it_fails": "Ethernet not in a deck",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-numbers",
+  "url": "https://patch.cold.fyi/before-doors/#bd-numbers",
+  "do": "Read the player number on each deck",
+  "you_are_looking_for": "It matches the mixer channel",
+  "if_it_fails": "Wrong number",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-phones",
+  "url": "https://patch.cold.fyi/before-doors/#bd-phones",
+  "do": "Headphones in, cue each channel",
+  "you_are_looking_for": "Sound in both ears",
+  "if_it_fails": "Headphones",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-fx",
+  "url": "https://patch.cold.fyi/before-doors/#bd-fx",
+  "do": "Send and return on, turn an effect up",
+  "you_are_looking_for": "You can hear it",
+  "if_it_fails": "Effects unit does nothing",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-mic",
+  "url": "https://patch.cold.fyi/before-doors/#bd-mic",
+  "do": "Talk into every mic from where it will be used",
+  "you_are_looking_for": "Sound, and no howl",
+  "if_it_fails": "Mics",
+  "sources": [
+   {
+    "title": "Stage Supply: sound check",
+    "url": "https://stagesupply.co.uk/?p=183112",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: How to control feedback in a sound system",
+    "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-micoff",
+  "url": "https://patch.cold.fyi/before-doors/#bd-micoff",
+  "do": "Turn every mic off again",
+  "you_are_looking_for": "Silence with the faders up",
+  "if_it_fails": "Mic left on",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An open mic picks up the room all night. It can add a low hum, and every open mic is one more that can feed back."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mic is off and there is still a hum",
+    "how_to_tell": "It stays with every channel down",
+    "what_to_do": "Hum chapter"
+   }
+  ],
+  "see_rows": [
+   "mi-left-on",
+   "hb-mic-on",
+   "hb-find"
+  ],
+  "more_sources": [
+   "https://djcoursesonline.com/dj-blog/2021/7/14/doing-a-smooth-dj-changeover",
+   "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
+  ]
+ },
+ {
+  "id": "bd-batt",
+  "url": "https://patch.cold.fyi/before-doors/#bd-batt",
+  "do": "New batteries in wireless mics",
+  "you_are_looking_for": "Full on the receiver, right battery type set",
+  "if_it_fails": "Battery meter lies",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-lights",
+  "url": "https://patch.cold.fyi/before-doors/#bd-lights",
+  "do": "Bring up each fixture one at a time",
+  "you_are_looking_for": "Each answers to its own fader",
+  "if_it_fails": "Lights",
+  "sources": [
+   {
+    "title": "grandMA3 2.5 quick start: output DMX",
+    "url": "https://help.malighting.com/grandMA3/2.5/HTML/qsg_output_dmx.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-screen",
+  "url": "https://patch.cold.fyi/before-doors/#bd-screen",
+  "do": "Put a test picture on every screen",
+  "you_are_looking_for": "Right screen, right shape, no black edges",
+  "if_it_fails": "Picture wrong",
+  "sources": [
+   {
+    "title": "Apple: Use HDMI with a Mac",
+    "url": "https://support.apple.com/en-us/108928",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-haze",
+  "url": "https://patch.cold.fyi/before-doors/#bd-haze",
+  "do": "Ask who agreed the haze with the building",
+  "you_are_looking_for": "A name, and what was changed for tonight",
+  "if_it_fails": "Haze and fire alarms",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Kentucky fire marshal: smoke and haze use",
+    "url": "https://fire.uky.edu/smoke-and-haze-use",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-rcd",
+  "url": "https://patch.cold.fyi/before-doors/#bd-rcd",
+  "do": "Someone presses the test button on each RCD",
+  "you_are_looking_for": "It trips, and comes back when reset",
+  "if_it_fails": "The circuit is not used. Electrician",
+  "sources": [
+   {
+    "title": "IET: Temporary power for entertainment",
+    "url": "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-save",
+  "url": "https://patch.cold.fyi/before-doors/#bd-save",
+  "do": "Save the show file on every desk",
+  "you_are_looking_for": "A copy on a stick as well",
+  "if_it_fails": "-",
+  "sources": [
+   {
+    "title": "Stage Supply: sound check",
+    "url": "https://stagesupply.co.uk/?p=183112",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "bd-floor",
+  "url": "https://patch.cold.fyi/before-doors/#bd-floor",
+  "do": "Tape or mat any cable people will cross",
+  "you_are_looking_for": "Nothing to trip on",
+  "if_it_fails": "-",
+  "sources": [
+   {
+    "title": "Stage Supply: sound check",
+    "url": "https://stagesupply.co.uk/?p=183112",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: generators at events",
+    "url": "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

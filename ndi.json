@@ -21,7 +21,7 @@
    }
   ],
   "why": [
-   "NDI calls out on the local network and every sender answers. That call does not leave its own network, and Windows blocks it on a network marked Public. New networks start as Public."
+   "NDI calls out on the local network and senders answer. That call does not leave its own network, and a Windows network marked Public gets in its way. Windows sets new networks to Public."
   ],
   "other_causes": [
    {
@@ -42,7 +42,7 @@
    {
     "cause": "Work laptop on a company network",
     "how_to_tell": "The network type cannot be changed",
-    "what_to_do": "Its IT people have to allow it"
+    "what_to_do": "Its network administrator has to allow it"
    }
   ],
   "see_rows": [
@@ -52,13 +52,9 @@
    "nd-fw",
    "vi-mac-net"
   ],
-  "more_to_try": [
-   "Two laptops, one switch, no internet, Wi-Fi off. If NDI works there, the fault is in the house network."
-  ],
   "more_sources": [
    "https://docs.ndi.video/all/getting-started/white-paper/discovery-and-registration/mdns",
-   "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting",
-   "https://resolume.com/support/en/NDI_inputs_and_outputs"
+   "https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting"
   ]
  },
  {
@@ -77,7 +73,7 @@
    }
   ],
   "why": [
-   "Finding a source and sending pixels are two different jobs. The first works across a mismatch. The second needs both in the same range. Resolume puts this at 99 per cent of cases."
+   "Finding a source and sending pixels are two different jobs. The first works across a mismatch. The second needs both in the same range. Resolume puts this at 99 percent of cases."
   ],
   "other_causes": [
    {
@@ -86,14 +82,14 @@
     "what_to_do": "Turn Wi-Fi off"
    },
    {
-    "cause": "Firewall on the receiving side",
+    "cause": "Firewall",
     "how_to_tell": "Addresses match",
     "what_to_do": "Let the app through"
    },
    {
-    "cause": "The network chip does not get on with the mode",
+    "cause": "The network chip has trouble with the mode",
     "how_to_tell": "Same range, no firewall, still offline",
-    "what_to_do": "Access Manager, Advanced, another Receive mode"
+    "what_to_do": "Access Manager on the receiving computer, Advanced, another Receive mode"
    }
   ],
   "see_rows": [
@@ -143,7 +139,7 @@
    }
   ],
   "why": [
-   "A gigabit link carries several streams, not many. At about 150 Mbps each, six is near the end, and other traffic is on there too."
+   "A gigabit link carries several streams, not endless ones. At up to 150 Mbps each, six is 900."
   ],
   "other_causes": [
    {

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "pw-smell",
+  "url": "https://patch.cold.fyi/power/#pw-smell",
+  "ask": "Is there a burning smell, smoke, heat, or did anyone get a tingle from metal?",
+  "yes": "Hands off. Keep everyone off it. It is out of service at once. Tell the person responsible for the premises. Someone competent, such as an electrician, checks it before it is used again",
+  "no": "go to pw-one: Go on",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-one",
+  "url": "https://patch.cold.fyi/power/#pw-one",
+  "ask": "Is it only one box?",
+  "yes": "Push its power cable home. Check its switch. Check the socket works",
+  "no": "go to pw-strip: Go on",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-strip",
+  "url": "https://patch.cold.fyi/power/#pw-strip",
+  "ask": "Is it everything on one strip?",
+  "yes": "Look at the strip's switch and light. If its breaker is out, too much may be plugged into it. Move some of it to other power first",
+  "no": "go to pw-room: Go on",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pw-room",
+  "url": "https://patch.cold.fyi/power/#pw-room",
+  "ask": "Is it part of the room, with lights on in the rest?",
+  "yes": "A breaker or RCD may have tripped. It stays off until the cause is known. Tell the person responsible for the premises",
+  "no": "It is bigger than your gear. Tell the person responsible for the premises",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -21,23 +21,23 @@
    }
   ],
   "why": [
-   "The meters on a mixer read the signal inside it. They can bounce all night with nothing leaving the box. Moving meters mean the decks, cables and channels are fine, and the fault is from the master knob onward."
+   "If the channel meters move, the decks and the channels are doing their job. What is left is the master level, the master mute, the cable to the amps, and the amps."
   ],
   "other_causes": [
    {
     "cause": "The amps or powered speakers have no power",
-    "how_to_tell": "No lights on them",
+    "how_to_tell": "They are dark",
     "what_to_do": "Check their switches, plugs and the strip they share"
    },
    {
     "cause": "The amps are turned down",
-    "how_to_tell": "Lights on, volume knobs at zero",
-    "what_to_do": "Ask before raising them. Somebody may have set them"
+    "how_to_tell": "They have power and their volume controls are down",
+    "what_to_do": "Turn them up, with the mixer's master down first"
    },
    {
     "cause": "The amp is in protect",
-    "how_to_tell": "A protect light is on",
-    "what_to_do": "Turn it off and look for a shorted speaker cable"
+    "how_to_tell": "It has power and signal and stays silent. In protect it may mute its outputs",
+    "what_to_do": "Amp off, then look for a shorted speaker cable"
    }
   ],
   "see_rows": [
@@ -46,11 +46,10 @@
    "ns-everything"
   ],
   "more_to_try": [
-   "Before you raise anything, bring the master down first. If the missing link comes back with the master up, the room gets all of it at once.",
-   "Go down the chain in order and stop at the first box with no signal light: mixer, processor, amps, speakers."
+   "Bring the master down while you look, then raise it slowly.",
+   "Go in Yamaha's order: power, the cable from mixer to amps, the volume on the amps, the master fader, the master mute."
   ],
   "more_sources": [
-   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
@@ -82,13 +81,13 @@
    }
   ],
   "why": [
-   "The attenuator is a fixed cut after the meter, set in a menu. The mixer looks loud and sends less. Installers use it so a DJ at full does not overload what comes next."
+   "On the DJM-A9 the master attenuator is a cut set in the menu, anywhere from 3 to 12 dB. The factory setting is 0 dB, no cut. The manual suggests using it when the master distorts, so somebody may have set it for a reason."
   ],
   "other_causes": [
    {
-    "cause": "The amps were turned down",
+    "cause": "The amps are turned down",
     "how_to_tell": "The mixer's value reads 0 dB",
-    "what_to_do": "Look at the amps, or ask who runs the PA"
+    "what_to_do": "Look at the volume on the amps or powered speakers"
    },
    {
     "cause": "One of the two sides is missing",
@@ -101,11 +100,10 @@
    "ns-one-side"
   ],
   "when_to_stop": [
-   "If nobody can say why it is set, ask the person who looks after the PA before you raise it mid-show. The extra level goes straight to the speakers."
+   "The cut may be there to stop distortion. If nobody can say why it is set, ask the person who looks after the PA before you change it mid-show."
   ],
   "more_sources": [
    "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
-   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
@@ -125,18 +123,18 @@
    }
   ],
   "why": [
-   "Master, booth and monitor outputs often sit side by side with the same sockets. After a changeover it takes one hand in the dark to mix them up."
+   "Yamaha says the cables for the mixer's main outputs sometimes get swapped with the ones for the monitor outputs."
   ],
   "other_causes": [
    {
-    "cause": "The cable is right and dead",
-    "how_to_tell": "Swap left and right at the mixer. If silence moves, it is the cable",
+    "cause": "The cable is bad",
+    "how_to_tell": "Only one side is dead. Swap left and right at the mixer and the dead side moves",
     "what_to_do": "Change the cable"
    },
    {
-    "cause": "An XLR is in but not latched, or a jack is half way",
-    "how_to_tell": "It wiggles",
-    "what_to_do": "Push until it clicks"
+    "cause": "A plug is not all the way in",
+    "how_to_tell": "An XLR is not latched, a jack is not fully in, or a Speakon is not turned and locked",
+    "what_to_do": "Amps off, then push it home"
    }
   ],
   "see_rows": [
@@ -144,7 +142,7 @@
    "ns-booth-only"
   ],
   "when_to_stop": [
-   "Amps off before you pull or push any of these. Yamaha warns the pop can damage speakers."
+   "Amps and powered speakers off before you pull or push any of these. Yamaha warns the pop can damage speakers."
   ],
   "more_sources": [
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
@@ -172,23 +170,18 @@
    }
   ],
   "why": [
-   "Each channel can listen to several sockets but only one at a time. If the selector is on USB and the deck is on the line input, the channel is waiting for something else."
+   "Each channel plays only the input its selector is set to. If the selector is on USB and the deck is on the line input, the channel is waiting for something else."
   ],
   "other_causes": [
    {
-    "cause": "Trim is at zero",
-    "how_to_tell": "The selector is right and the meter is flat",
-    "what_to_do": "Turn the trim up slowly"
-   },
-   {
-    "cause": "The deck is not playing out loud",
-    "how_to_tell": "Its own output has nothing",
-    "what_to_do": "Put its cable on a channel you know works"
+    "cause": "Trim is down",
+    "how_to_tell": "The selector is right and the channel meter is flat",
+    "what_to_do": "Turn the trim up slowly until the meter shows music"
    },
    {
     "cause": "The channel's cable is bad",
     "how_to_tell": "The same deck works on another cable",
-    "what_to_do": "Swap it"
+    "what_to_do": "Label the bad one or bin it"
    }
   ],
   "see_rows": [
@@ -198,7 +191,7 @@
    "ns-usb-mixer"
   ],
   "more_to_try": [
-   "Yamaha calls this a local fault: one channel, not the whole system. So leave the master and the amps alone and work only on that strip."
+   "Yamaha calls this a local fault: one or two channels, not the whole system. Leave the master and the amps alone and work only on that strip."
   ],
   "more_sources": [
    "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
@@ -251,7 +244,7 @@
    }
   ],
   "why": [
-   "The crossfader sits between the channel and the master. A channel assigned to side A is silent when the fader is hard over to B, with its own meter still moving."
+   "With the crossfader hard over to B, a channel assigned to A is silent. Its own meter still moves, because on the DJM-A9 it reads the sound before the channel fader."
   ],
   "other_causes": [
    {
@@ -262,7 +255,7 @@
    {
     "cause": "The channel is assigned to a side and nobody uses the crossfader",
     "how_to_tell": "Assign switch is on A or B",
-    "what_to_do": "Set it to THRU"
+    "what_to_do": "Set it to THRU, which bypasses the crossfader"
    }
   ],
   "see_rows": [
@@ -270,7 +263,6 @@
    "eq-killed"
   ],
   "more_sources": [
-   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
    "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
@@ -296,18 +288,18 @@
    }
   ],
   "why": [
-   "On many DJ mixers the EQ knobs can take a band almost all the way out. Three knobs down is close to silence, and the last DJ may have mixed out exactly like that."
+   "Each EQ knob on the DJM-A9 can cut its band by 26 dB. On the DJM-250MK2 it goes down to nothing. All three down leaves little or no sound."
   ],
   "other_causes": [
    {
-    "cause": "A filter or color effect is left on",
-    "how_to_tell": "The knob is not at its middle click",
-    "what_to_do": "Center it"
+    "cause": "A color effect is left on",
+    "how_to_tell": "The COLOR knob is off center",
+    "what_to_do": "Center it, or press the effect's button again to turn it off"
    },
    {
-    "cause": "A phono source on a line input",
-    "how_to_tell": "Very faint and thin on a turntable",
-    "what_to_do": "Switch the input to phono"
+    "cause": "A turntable is in a line input",
+    "how_to_tell": "Very faint, and only on the turntable",
+    "what_to_do": "Move it to the phono input"
    }
   ],
   "see_rows": [
@@ -315,10 +307,11 @@
    "sw-no-highs"
   ],
   "more_to_try": [
-   "Reset the whole strip in one go: trim down, EQ to the middle, color to the middle, effects off, then bring the trim up."
+   "Reset the strip. EQ to the center, cue on, raise the input level until the meters show music. Then raise the channel fader, with the crossfader toward that channel."
   ],
   "more_sources": [
    "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://imagescdn.juno.co.uk/manual/642661-01U.pdf",
    "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },

@@ -5,7 +5,7 @@
   "cable_or_adapter": "HDMI, High Speed",
   "carries": "1080p, and 4K at 30 Hz. Up to 10.2 Gbps",
   "longest_run": "HDMI's page gives no length. Shorter is safer",
-  "how_it_usually_fails": "Black or sparkles at 4K 60",
+  "how_it_usually_fails": "Used for 4K at 60 Hz, which it is not made for",
   "sources": [
    {
     "title": "HDMI.org: HDMI cables",
@@ -27,7 +27,7 @@
   "cable_or_adapter": "HDMI, Premium High Speed",
   "carries": "4K at 60 Hz with HDR. Up to 18 Gbps",
   "longest_run": "HDMI's page gives no length",
-  "how_it_usually_fails": "No certification label. HDMI says to look for one on the pack",
+  "how_it_usually_fails": "Not a real one. HDMI says to look for the label on the pack",
   "sources": [
    {
     "title": "HDMI.org: HDMI cables",
@@ -59,7 +59,7 @@
   "cable_or_adapter": "HDBaseT over network cable",
   "carries": "Uncompressed video, control and power",
   "longest_run": "100 m (328 ft)",
-  "how_it_usually_fails": "A box needed at both ends. It is not a network",
+  "how_it_usually_fails": "Older cable shortens the run. Cat5e is the minimum",
   "sources": [
    {
     "title": "HDBaseT Alliance: technology",
@@ -75,7 +75,7 @@
   "cable_or_adapter": "USB-C to HDMI adapter",
   "carries": "Video, if the adapter and port support it",
   "longest_run": "-",
-  "how_it_usually_fails": "Looks the same as one that only charges",
+  "how_it_usually_fails": "No DisplayPort Alt Mode or Thunderbolt, so no picture",
   "sources": [
    {
     "title": "Apple: If your external display is not detected",
@@ -156,18 +156,12 @@
   "url": "https://patch.cold.fyi/black-screen/#cb-xlr",
   "cable_or_adapter": "XLR, balanced",
   "carries": "Mic and line sound",
-  "longest_run": "Much longer than RCA",
-  "how_it_usually_fails": "Not latched. One wire broken inside",
+  "longest_run": "-",
+  "how_it_usually_fails": "Not latched",
   "sources": [
    {
     "title": "Yamaha: Live sound troubleshooting tips, part 1",
     "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
-    "kind": "maker",
-    "opened": "2026-12-24"
-   },
-   {
-    "title": "Rane: Sound System Interconnection, RaneNote 110",
-    "url": "https://www.ranecommercial.com/legacy/note110.html",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -208,10 +202,10 @@
  {
   "id": "cb-minijack",
   "url": "https://patch.cold.fyi/black-screen/#cb-minijack",
-  "cable_or_adapter": "Mini-jack to two jacks",
-  "carries": "Phone or laptop to a mixer",
+  "cable_or_adapter": "Stereo mini-jack to one stereo jack",
+  "carries": "Left and right on one plug",
   "longest_run": "-",
-  "how_it_usually_fails": "A stereo plug into one balanced input cancels the vocal",
+  "how_it_usually_fails": "Into one balanced input, left and right mix wrongly and cancel, says JBL",
   "sources": [
    {
     "title": "JBL Professional: Phase cancellation, balanced vs stereo",

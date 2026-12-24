@@ -1,0 +1,232 @@
+[
+ {
+  "id": "tc-none",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-none",
+  "symptom": "Timecode is playing, the display does not move",
+  "likely_cause": "Wrong input or no signal",
+  "first_try": "Listen to the cable. It should sound like a screech",
+  "next_try": "Pick the right audio input and slot in the software",
+  "sources": [
+   {
+    "title": "Resolume: SMPTE",
+    "url": "https://resolume.com/support/en/smpte",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3: Timecode slots",
+    "url": "https://help.malighting.com/grandMA3/2.0/HTML/timecode_slots.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "SMPTE is sound. The computer has to hear it on the input you picked, over a cable."
+  ],
+  "other_causes": [
+   {
+    "cause": "Wrong input picked",
+    "how_to_tell": "The cable screeches and the panel does not move",
+    "what_to_do": "Audio tab of the Preferences, pick the input"
+   },
+   {
+    "cause": "It is on one side of a stereo track",
+    "how_to_tell": "One channel is music, the other is timecode",
+    "what_to_do": "Send only the timecode channel to the computer"
+   },
+   {
+    "cause": "A microphone is listening to a speaker",
+    "how_to_tell": "There is no cable",
+    "what_to_do": "Use a cable into the line input"
+   }
+  ],
+  "see_rows": [
+   "tc-jump",
+   "tc-ma-slot",
+   "tc-pa"
+  ],
+  "more_to_try": [
+   "Play a timecode file from a phone or player into the same cable. That tells you which half is bad."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/smpte"
+  ]
+ },
+ {
+  "id": "tc-jump",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-jump",
+  "symptom": "It runs but jumps once a second",
+  "likely_cause": "Frame rate is set wrong",
+  "first_try": "Match the frame rate to the incoming signal, not to your clip",
+  "next_try": "Try 25, then 29.97",
+  "sources": [
+   {
+    "title": "Resolume: SMPTE",
+    "url": "https://resolume.com/support/en/smpte",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The signal counts frames. If the reader has the wrong number of frames in a second, the playhead jumps at a steady beat of one second."
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody jumped in the track",
+    "how_to_tell": "It happens once, not every second",
+    "what_to_do": "Nothing to fix. The video follows the signal"
+   }
+  ],
+  "see_rows": [
+   "tc-none",
+   "tc-ma-run"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/smpte"
+  ]
+ },
+ {
+  "id": "tc-room",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-room",
+  "symptom": "A laptop mic is picking up timecode from a speaker",
+  "likely_cause": "That does not work",
+  "first_try": "Use a cable into the line input",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Resolume: SMPTE",
+    "url": "https://resolume.com/support/en/smpte",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tc-pa",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-pa",
+  "symptom": "The room can hear a screech",
+  "likely_cause": "Timecode channel is going to the PA",
+  "first_try": "Pull that channel down",
+  "next_try": "Send only the music channel to the speakers, and the timecode channel to the computer",
+  "sources": [
+   {
+    "title": "Resolume: SMPTE",
+    "url": "https://resolume.com/support/en/smpte",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tc-clip",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-clip",
+  "symptom": "Resolume: SMPTE is not offered on a clip",
+  "likely_cause": "The clip has a sound track",
+  "first_try": "Use a clip without sound",
+  "next_try": "SMPTE in is in Arena, not Avenue",
+  "sources": [
+   {
+    "title": "Resolume: SMPTE",
+    "url": "https://resolume.com/support/en/smpte",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tc-nothing",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-nothing",
+  "symptom": "Resolume: timecode runs and nothing shows",
+  "likely_cause": "The clip is not active in its layer. Timecode does not trigger it",
+  "first_try": "Trigger the clip",
+  "next_try": "Check its offset",
+  "sources": [
+   {
+    "title": "Resolume: SMPTE",
+    "url": "https://resolume.com/support/en/smpte",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tc-wrongshow",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-wrongshow",
+  "symptom": "The wrong show starts",
+  "likely_cause": "Two shows use the same start hour",
+  "first_try": "Give each show its own hour",
+  "next_try": "Check the clip's offset",
+  "sources": [
+   {
+    "title": "Resolume: SMPTE",
+    "url": "https://resolume.com/support/en/smpte",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tc-late",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-late",
+  "symptom": "Video is a little late the whole time",
+  "likely_cause": "Delay along the way",
+  "first_try": "Set a delay in frames, minus to go earlier",
+  "next_try": "On a very big stage the sound reaches most of the crowd after the picture. Allow for it",
+  "sources": [
+   {
+    "title": "Resolume: SMPTE",
+    "url": "https://resolume.com/support/en/smpte",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tc-ma-slot",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-ma-slot",
+  "symptom": "grandMA3 does not get timecode",
+  "likely_cause": "The socket is not joined to a slot, or is set to Out",
+  "first_try": "Menu, Connector Configuration. Set it to In and pick the slot",
+  "next_try": "Slot settings are not in the show file. Set them on every desk",
+  "sources": [
+   {
+    "title": "grandMA3: Timecode slots",
+    "url": "https://help.malighting.com/grandMA3/2.0/HTML/timecode_slots.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tc-ma-run",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-ma-run",
+  "symptom": "grandMA3 keeps running after timecode stops",
+  "likely_cause": "After Roll is set",
+  "first_try": "Look at After Roll in the slot",
+  "next_try": "Set it to how long the time should run on by itself",
+  "sources": [
+   {
+    "title": "grandMA3: Timecode slots",
+    "url": "https://help.malighting.com/grandMA3/2.0/HTML/timecode_slots.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tc-ma-bits",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#tc-ma-bits",
+  "symptom": "grandMA3: timecode stopped being received after a change",
+  "likely_cause": "User bits were changed",
+  "first_try": "Set them back",
+  "next_try": "Ask whoever sends the timecode",
+  "sources": [
+   {
+    "title": "grandMA3: Timecode slots",
+    "url": "https://help.malighting.com/grandMA3/2.0/HTML/timecode_slots.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

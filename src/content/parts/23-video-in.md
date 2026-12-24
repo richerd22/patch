@@ -7,19 +7,19 @@ Check the source on a plain screen first. If the camera shows nothing there, the
 | id | Symptom | Likely cause | First try | Next try | Source |
 |---|---|---|---|---|---|
 | vi-maker | Capture card shows nothing in your app | The card itself sees no signal it can use | Look in the card maker's own app | If it is not there, change the source's resolution and frame rate | res-cap |
-| vi-busy | Card works in one app and is black in the other | Only one program can hold it at a time | Quit the first app | Restart the one you need | res-cap vdmx |
-| vi-format | Blackmagic card ignores a laptop or camera | It wants an exact broadcast size and rate | Set the source to 1080p at a standard rate | Set the same size and rate by hand in the app | res-cap vdmx |
+| vi-busy | Card works in one app and is black in the other | Only one program can hold it at a time | Quit the first app | Then open the one you need | res-cap vdmx |
+| vi-format | Blackmagic card ignores a laptop or camera | It wants an exact broadcast size and rate | Set the source to a broadcast size and rate | Set the same size and rate by hand in the app | res-cap vdmx |
 | vi-dir | Blackmagic box does input or output, no input | The port is being used as an output | Turn off output to that device | Update its Desktop Video software | vdmx |
-| vi-hdcp | Black from a streaming stick, disc player or cable box | Copy protection | Use a source that is not protected | Ask for the content as a file | vdmx |
+| vi-hdcp | Blackmagic card is black from a disc player or cable box | Copy protection | Use a source that is not protected | - | vdmx |
 | vi-mac-perm | Mac: camera or capture is black | macOS has not given the app permission | Privacy & Security, Camera, turn the app on | In OBS: OBS Studio menu, Review App Permissions | obs-mac vdmx |
-| vi-mac-net | Mac: network video does not show up | Local Network is off for that app | Privacy & Security, Local Network, turn it on | Restart the app | res-ndi |
-| vi-obs-res | OBS: capture device added, nothing shown | A resolution or rate it does not support | Properties, Resolution/FPS Type, Device Default | Pick another video format | obs-vcd |
+| vi-mac-net | Mac: network video does not show up | Local Network is off for that app | Privacy & Security, Local Network, turn it on | Check the firewall lets it through | res-ndi |
+| vi-obs-res | OBS: capture device added, nothing shown | A resolution or rate it does not support | Properties, Resolution/FPS Type, Device Default | Set it to Custom and pick a size and rate the device supports | obs-vcd |
 | vi-obs-delay | OBS: camera lags or stutters | Buffering | Stutter: turn Buffering on | Lag: turn Buffering off | obs-vcd |
-| vi-obs-gone | OBS: camera takes a moment each time you switch scene | "Deactivate when not showing" is on | Turn it off in the source's properties | Keep the camera in a scene that stays live | obs-vcd |
+| vi-obs-gone | OBS: camera takes a moment each time you switch scene | "Deactivate when not showing" is on | Turn it off in the source's properties | - | obs-vcd |
 | vi-lag | Camera on the wall is behind the real thing | Every box adds a little time. Zero is not possible | Send the camera straight to the wall or switcher | A PCIe or Thunderbolt card is quicker than USB | res-cap |
 | vi-flick | Camera picture flickers under the room's lights | Shutter and lights do not line up. Mains is 50 Hz in Europe and most of Asia, 60 Hz in North America | Shutter at 1/50 or 1/100 on 50 Hz mains. 1/60 or 1/120 on 60 Hz | Change frame rate. Some LED lights pulse at their own speed | fl-red |
-| vi-jag | Camera has jagged edges on anything that moves | Interlaced signal | Turn on de-interlace in the app | Set the camera to a progressive mode | res-cap |
-| vi-sound | Camera picture is there, no sound in Resolume | Resolume does not take sound from live inputs | Take the sound from the mixer | Use another app for sound | res-cap |
+| vi-jag | Camera has jagged edges on anything that moves | Interlaced signal | Turn on de-interlace in the app | Set the camera to progressive | res-cap yt-lat |
+| vi-sound | Camera picture is there, no sound in Resolume | Resolume does not take sound from live inputs | Take the sound another way, such as straight to the mixer | - | res-cap |
 
 [[TABLE:ndi|NDI and video over the network]]
 

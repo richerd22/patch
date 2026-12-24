@@ -15,22 +15,17 @@
    }
   ],
   "why": [
-   "The app can only show what the card hands over. The maker's tool sits closest to the card. If it sees nothing, no setting in Resolume or OBS will help."
+   "Resolume says to look in the maker's own software first. If the input does not show there, the signal is most likely one the card does not support."
   ],
   "other_causes": [
    {
-    "cause": "Camera has its menu or nothing on its HDMI output",
-    "how_to_tell": "Plug it into a monitor",
-    "what_to_do": "Fix the camera first"
-   },
-   {
     "cause": "Card needs settings by hand",
-    "how_to_tell": "The app does not list the input's size",
+    "how_to_tell": "The card cannot detect the format by itself",
     "what_to_do": "Enter size, rate and color exactly"
    },
    {
     "cause": "Missing driver",
-    "how_to_tell": "The computer's own camera app does not see it",
+    "how_to_tell": "No other camera app sees it",
     "what_to_do": "Install the maker's software"
    }
   ],
@@ -52,7 +47,7 @@
   "symptom": "Card works in one app and is black in the other",
   "likely_cause": "Only one program can hold it at a time",
   "first_try": "Quit the first app",
-  "next_try": "Restart the one you need",
+  "next_try": "Then open the one you need",
   "sources": [
    {
     "title": "Resolume: Live inputs",
@@ -73,7 +68,7 @@
   "url": "https://patch.cold.fyi/video-in/#vi-format",
   "symptom": "Blackmagic card ignores a laptop or camera",
   "likely_cause": "It wants an exact broadcast size and rate",
-  "first_try": "Set the source to 1080p at a standard rate",
+  "first_try": "Set the source to a broadcast size and rate",
   "next_try": "Set the same size and rate by hand in the app",
   "sources": [
    {
@@ -109,10 +104,10 @@
  {
   "id": "vi-hdcp",
   "url": "https://patch.cold.fyi/video-in/#vi-hdcp",
-  "symptom": "Black from a streaming stick, disc player or cable box",
+  "symptom": "Blackmagic card is black from a disc player or cable box",
   "likely_cause": "Copy protection",
   "first_try": "Use a source that is not protected",
-  "next_try": "Ask for the content as a file",
+  "next_try": "-",
   "sources": [
    {
     "title": "VDMX: troubleshooting",
@@ -150,7 +145,7 @@
   "symptom": "Mac: network video does not show up",
   "likely_cause": "Local Network is off for that app",
   "first_try": "Privacy & Security, Local Network, turn it on",
-  "next_try": "Restart the app",
+  "next_try": "Check the firewall lets it through",
   "sources": [
    {
     "title": "Resolume: NDI inputs and outputs",
@@ -166,7 +161,7 @@
   "symptom": "OBS: capture device added, nothing shown",
   "likely_cause": "A resolution or rate it does not support",
   "first_try": "Properties, Resolution/FPS Type, Device Default",
-  "next_try": "Pick another video format",
+  "next_try": "Set it to Custom and pick a size and rate the device supports",
   "sources": [
    {
     "title": "OBS: video capture device sources",
@@ -198,7 +193,7 @@
   "symptom": "OBS: camera takes a moment each time you switch scene",
   "likely_cause": "\"Deactivate when not showing\" is on",
   "first_try": "Turn it off in the source's properties",
-  "next_try": "Keep the camera in a scene that stays live",
+  "next_try": "-",
   "sources": [
    {
     "title": "OBS: video capture device sources",
@@ -224,7 +219,7 @@
    }
   ],
   "why": [
-   "The camera, the card, the app and the wall each hold a frame or more. Resolume quotes 60 to 100 ms for a fast card and 80 to 120 ms for USB 3."
+   "Resolution, frame rate, the card and the computer all add time. Resolume quotes 60 to 100 ms for PCIe and Thunderbolt cards and 80 to 120 ms for USB 3, at 1080p 60."
   ],
   "other_causes": [
    {
@@ -234,7 +229,7 @@
    },
    {
     "cause": "NDI delay is set",
-    "how_to_tell": "Only in the NDI output settings",
+    "how_to_tell": "Only the NDI output is late",
     "what_to_do": "Set it to 0"
    }
   ],
@@ -269,11 +264,17 @@
   "symptom": "Camera has jagged edges on anything that moves",
   "likely_cause": "Interlaced signal",
   "first_try": "Turn on de-interlace in the app",
-  "next_try": "Set the camera to a progressive mode",
+  "next_try": "Set the camera to progressive",
   "sources": [
    {
     "title": "Resolume: Live inputs",
     "url": "https://resolume.com/support/en/live-inputs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "YouTube: live streaming errors",
+    "url": "https://support.google.com/youtube/answer/3006768",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -284,8 +285,8 @@
   "url": "https://patch.cold.fyi/video-in/#vi-sound",
   "symptom": "Camera picture is there, no sound in Resolume",
   "likely_cause": "Resolume does not take sound from live inputs",
-  "first_try": "Take the sound from the mixer",
-  "next_try": "Use another app for sound",
+  "first_try": "Take the sound another way, such as straight to the mixer",
+  "next_try": "-",
   "sources": [
    {
     "title": "Resolume: Live inputs",

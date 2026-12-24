@@ -667,6 +667,154 @@
   "url": "https://patch.cold.fyi/video-in/#ndi"
  },
  {
+  "id": "net-tree",
+  "title": "Two boxes cannot see each other",
+  "kind": "tree",
+  "chapter": "network-and-wifi",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/net-tree.json",
+  "url": "https://patch.cold.fyi/network-and-wifi/#net-tree"
+ },
+ {
+  "id": "network",
+  "title": "Network faults",
+  "kind": "table",
+  "chapter": "network-and-wifi",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/network.json",
+  "url": "https://patch.cold.fyi/network-and-wifi/#network"
+ },
+ {
+  "id": "wifi",
+  "title": "Wi-Fi",
+  "kind": "table",
+  "chapter": "network-and-wifi",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/wifi.json",
+  "url": "https://patch.cold.fyi/network-and-wifi/#wifi"
+ },
+ {
+  "id": "ports",
+  "title": "Ports and addresses",
+  "kind": "table",
+  "chapter": "network-and-wifi",
+  "columns": [
+   "Protocol",
+   "Port",
+   "Address range or group",
+   "How it travels"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/ports.json",
+  "url": "https://patch.cold.fyi/network-and-wifi/#ports"
+ },
+ {
+  "id": "power-tree",
+  "title": "Something has no power",
+  "kind": "tree",
+  "chapter": "power",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/power-tree.json",
+  "url": "https://patch.cold.fyi/power/#power-tree"
+ },
+ {
+  "id": "power",
+  "title": "Power faults",
+  "kind": "table",
+  "chapter": "power",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/power.json",
+  "url": "https://patch.cold.fyi/power/#power"
+ },
+ {
+  "id": "ups",
+  "title": "UPS",
+  "kind": "table",
+  "chapter": "power",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/ups.json",
+  "url": "https://patch.cold.fyi/power/#ups"
+ },
+ {
+  "id": "generator",
+  "title": "Generators",
+  "kind": "table",
+  "chapter": "power",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/generator.json",
+  "url": "https://patch.cold.fyi/power/#generator"
+ },
+ {
+  "id": "timecode",
+  "title": "Timecode",
+  "kind": "table",
+  "chapter": "sync-and-timecode",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/timecode.json",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#timecode"
+ },
+ {
+  "id": "sync",
+  "title": "Tempo sync",
+  "kind": "table",
+  "chapter": "sync-and-timecode",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/sync.json",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sync"
+ },
+ {
   "id": "crashed",
   "title": "Software crashes",
   "kind": "table",
@@ -695,5 +843,129 @@
   "rows": 20,
   "json": "https://patch.cold.fyi/stream.json",
   "url": "https://patch.cold.fyi/stream/#stream"
+ },
+ {
+  "id": "handover-tree",
+  "title": "You just took over and there is no sound",
+  "kind": "tree",
+  "chapter": "handover",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/handover-tree.json",
+  "url": "https://patch.cold.fyi/handover/#handover-tree"
+ },
+ {
+  "id": "handover",
+  "title": "Handover faults",
+  "kind": "table",
+  "chapter": "handover",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/handover.json",
+  "url": "https://patch.cold.fyi/handover/#handover"
+ },
+ {
+  "id": "step-up",
+  "title": "Before your first track, ten seconds",
+  "kind": "table",
+  "chapter": "handover",
+  "columns": [
+   "Look at",
+   "Where it should be"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/step-up.json",
+  "url": "https://patch.cold.fyi/handover/#step-up"
+ },
+ {
+  "id": "doors",
+  "title": "The walk-round, in order",
+  "kind": "table",
+  "chapter": "before-doors",
+  "columns": [
+   "Do",
+   "You are looking for",
+   "If it fails"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/doors.json",
+  "url": "https://patch.cold.fyi/before-doors/#doors"
+ },
+ {
+  "id": "freeze",
+  "title": "The update freeze",
+  "kind": "table",
+  "chapter": "before-doors",
+  "columns": [
+   "Device",
+   "Do this the week before, not on the day"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/freeze.json",
+  "url": "https://patch.cold.fyi/before-doors/#freeze"
+ },
+ {
+  "id": "kit",
+  "title": "Spare kit",
+  "kind": "table",
+  "chapter": "before-doors",
+  "columns": [
+   "Item",
+   "How many",
+   "What it saves"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/kit.json",
+  "url": "https://patch.cold.fyi/before-doors/#kit"
+ },
+ {
+  "id": "suspects",
+  "title": "25 things to check first",
+  "kind": "table",
+  "chapter": "usual-suspects",
+  "columns": [
+   "Fault",
+   "What to do",
+   "Pages that name it"
+  ],
+  "rows": 25,
+  "json": "https://patch.cold.fyi/suspects.json",
+  "url": "https://patch.cold.fyi/usual-suspects/#suspects"
+ },
+ {
+  "id": "elsewhere",
+  "title": "Where to go next",
+  "kind": "table",
+  "chapter": "other-sources",
+  "columns": [
+   "Area",
+   "Best maker page",
+   "Best forum we could open"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/elsewhere.json",
+  "url": "https://patch.cold.fyi/other-sources/#elsewhere"
+ },
+ {
+  "id": "glossary",
+  "title": "Words used here",
+  "kind": "table",
+  "chapter": "glossary",
+  "columns": [
+   "Word",
+   "What it means here"
+  ],
+  "rows": 27,
+  "json": "https://patch.cold.fyi/glossary.json",
+  "url": "https://patch.cold.fyi/glossary/#glossary"
  }
 ]

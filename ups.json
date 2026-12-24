@@ -1,0 +1,107 @@
+[
+ {
+  "id": "up-short",
+  "url": "https://patch.cold.fyi/power/#up-short",
+  "symptom": "It lasts less time than it should in a power cut",
+  "likely_cause": "Battery is not fully charged, or worn out",
+  "first_try": "Leave it plugged in to charge",
+  "next_try": "Ask the maker about a new battery",
+  "sources": [
+   {
+    "title": "CyberPower: CP1500AVRLCD user's manual",
+    "url": "https://dl4jz3rbrsfum.cloudfront.net/documents/CyberPower_UM_CP1500AVRLCD.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The battery is either not fully charged or worn out. The UPS shows its own guess of the run time on its screen."
+  ],
+  "other_causes": [
+   {
+    "cause": "Too much is on it",
+    "how_to_tell": "The load meter on its screen is high",
+    "what_to_do": "Keep it under 80 percent, says CyberPower"
+   },
+   {
+    "cause": "It has not had time to charge",
+    "how_to_tell": "It is new, or it ran down lately",
+    "what_to_do": "Leave it on mains for at least 8 hours"
+   }
+  ],
+  "see_rows": [
+   "up-over",
+   "up-half"
+  ],
+  "more_to_try": [
+   "Put the laptop on the battery sockets. Things with heaters or motors do not belong there. CyberPower names space heaters and vacuum cleaners."
+  ],
+  "more_sources": [
+   "https://dl4jz3rbrsfum.cloudfront.net/documents/CyberPower_UM_CP1500AVRLCD.pdf"
+  ]
+ },
+ {
+  "id": "up-over",
+  "url": "https://patch.cold.fyi/power/#up-over",
+  "symptom": "UPS went off and its breaker button is sticking out",
+  "likely_cause": "Too much on it",
+  "first_try": "Turn it off. Unplug at least one thing",
+  "next_try": "Wait ten seconds, press the button, turn it on, says CyberPower",
+  "sources": [
+   {
+    "title": "CyberPower: CP1500AVRLCD user's manual",
+    "url": "https://dl4jz3rbrsfum.cloudfront.net/documents/CyberPower_UM_CP1500AVRLCD.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "up-noon",
+  "url": "https://patch.cold.fyi/power/#up-noon",
+  "symptom": "UPS will not turn on",
+  "likely_cause": "It is not getting mains, or the battery is worn out",
+  "first_try": "Check it is plugged into a socket that works",
+  "next_try": "Wait ten seconds between off and on. The switch is built to stop fast switching",
+  "sources": [
+   {
+    "title": "CyberPower: CP1500AVRLCD user's manual",
+    "url": "https://dl4jz3rbrsfum.cloudfront.net/documents/CyberPower_UM_CP1500AVRLCD.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "up-half",
+  "url": "https://patch.cold.fyi/power/#up-half",
+  "symptom": "Half of what is on the UPS died",
+  "likely_cause": "Those plugs were in the surge-only sockets",
+  "first_try": "Look at the labels by the sockets",
+  "next_try": "Move what matters to the battery side",
+  "sources": [
+   {
+    "title": "CyberPower: CP1500AVRLCD user's manual",
+    "url": "https://dl4jz3rbrsfum.cloudfront.net/documents/CyberPower_UM_CP1500AVRLCD.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "up-beep",
+  "url": "https://patch.cold.fyi/power/#up-beep",
+  "symptom": "UPS beeps",
+  "likely_cause": "It is on battery, overloaded, or the battery is nearly empty",
+  "first_try": "Read its screen",
+  "next_try": "On battery, save your work and turn gear off. On overload, unplug something",
+  "sources": [
+   {
+    "title": "CyberPower: CP1500AVRLCD user's manual",
+    "url": "https://dl4jz3rbrsfum.cloudfront.net/documents/CyberPower_UM_CP1500AVRLCD.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

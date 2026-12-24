@@ -21,23 +21,23 @@
    }
   ],
   "why": [
-   "A changeover moves three things at once: the cable, the selector and the level. The last DJ's settings are still on the mixer when the new gear goes in."
+   "The input selector does not follow the cable. New gear can go into a different socket, and somebody has to turn the selector to it and set the trim again."
   ],
   "other_causes": [
    {
-    "cause": "The laptop picked its own speakers",
+    "cause": "The laptop is using its own speakers",
     "how_to_tell": "Music comes out of the laptop",
-    "what_to_do": "Pick the mixer in the software"
+    "what_to_do": "Pick the mixer in the software's audio settings"
    },
    {
-    "cause": "Their crossfader or fader habit is different",
-    "how_to_tell": "The channel meter moves, the master does not",
-    "what_to_do": "Center the crossfader"
+    "cause": "The crossfader is on the other side",
+    "how_to_tell": "The channel meter moves, the room is silent",
+    "what_to_do": "Move the crossfader toward that channel"
    },
    {
-    "cause": "The master was pulled down for the changeover",
-    "how_to_tell": "Both meters move, the room is silent",
-    "what_to_do": "Bring it back slowly"
+    "cause": "The master is down",
+    "how_to_tell": "The channel meter moves and no other channel plays either",
+    "what_to_do": "Bring it up slowly"
    }
   ],
   "see_rows": [
@@ -46,7 +46,7 @@
    "channel-input"
   ],
   "more_to_try": [
-   "Listen on the headphones first. If you hear it there, the source and the selector are right and only the level is left."
+   "Press cue and listen on the headphones. If you hear it there, the source and the selector are right. Look at the faders and the master next."
   ],
   "more_sources": [
    "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
@@ -72,18 +72,18 @@
    }
   ],
   "why": [
-   "When every channel goes at once, look for the one thing they share. That is the master section, the cable out of the mixer, the amps or the power. Four channels do not fail together."
+   "Yamaha calls this a global fault: the whole system, not one or two channels. So look at what every channel shares. That is the master, the cables out of the mixer, the amps and the power."
   ],
   "other_causes": [
    {
-    "cause": "Power strip tripped",
-    "how_to_tell": "The strip's light is off",
-    "what_to_do": "Press its reset once after you take something off it. If it goes again, it is overloaded"
+    "cause": "The power strip's breaker has tripped",
+    "how_to_tell": "The strip's light is off. Most have one",
+    "what_to_do": "The gear on it may be drawing too much. Move some of it to another supply"
    },
    {
     "cause": "A loose power cable at the back of one box",
     "how_to_tell": "That box is dark and its neighbors are lit",
-    "what_to_do": "Push it home"
+    "what_to_do": "Push it home. They work loose in transport and from vibration"
    },
    {
     "cause": "Monitor and main outputs were swapped",
@@ -97,7 +97,7 @@
    "power-loose"
   ],
   "when_to_stop": [
-   "A fuse gets replaced once, with the type the maker lists, by someone who knows how. If the new one goes too, the box is broken."
+   "A fuse gets replaced only with the one the maker recommends."
   ],
   "more_sources": [
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
@@ -119,23 +119,23 @@
    }
   ],
   "why": [
-   "Left and right travel on separate cables from the mixer on. One side dead means one of those cables, one amp channel or one speaker. Swapping sides tells you which half of the chain to look at."
+   "Yamaha says cables are always the first suspect when one side is dead. Swapping left and right at the mixer tells you if it is the cable to the amp."
   ],
   "other_causes": [
    {
-    "cause": "Balance or pan is hard over",
-    "how_to_tell": "Nothing is broken. A knob is off center",
-    "what_to_do": "Center it"
+    "cause": "The output balance is off center",
+    "how_to_tell": "Some mixers set it in a menu. On the DJM-A9 it is BALANCE under MASTER OUT",
+    "what_to_do": "Set it to 0"
    },
    {
     "cause": "The source is one-sided",
     "how_to_tell": "It is only one channel, and the others play on both sides",
-    "what_to_do": "Look at that deck's own two cables"
+    "what_to_do": "Look at that source and its cables"
    },
    {
-    "cause": "Protect mode on one amp",
-    "how_to_tell": "A light on that amp",
-    "what_to_do": "Turn it off, look for a shorted speaker cable"
+    "cause": "One amp is in protect",
+    "how_to_tell": "It has power and its side is silent",
+    "what_to_do": "Amp off, look for a shorted speaker cable"
    }
   ],
   "see_rows": [
@@ -143,13 +143,14 @@
    "ns-speakon"
   ],
   "more_to_try": [
-   "Swap at one place at a time. First at the mixer output. If the fault stays on the same side, move on to the speaker end."
+   "Swap at one place at a time. First at the mixer output. If the dead side stays put, check the volume on that amp or speaker, then move on to the speaker cables."
   ],
   "when_to_stop": [
-   "Bring the master down and turn amps off before each swap."
+   "Turn the amps or powered speakers off before each swap."
   ],
   "more_sources": [
-   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -168,12 +169,12 @@
    }
   ],
   "why": [
-   "The dead side did not follow the cable, so everything up to that cable works. What is left is the amp channel, the speaker cable or the speaker."
+   "The dead side did not follow the swap, so the cable from the mixer is probably fine. What is left is the amp, the speaker cable or the speaker."
   ],
   "other_causes": [
    {
     "cause": "A shorted speaker cable has put the amp in protect",
-    "how_to_tell": "Protect light on",
+    "how_to_tell": "The amp has power and stays silent",
     "what_to_do": "Amp off, take that cable out"
    },
    {
@@ -183,7 +184,7 @@
    }
   ],
   "more_to_try": [
-   "Passive speakers: with the amp off, swap the speaker cables at the amp. If the dead side moves now, the cable or the speaker is bad."
+   "Passive speakers: with the amp off, swap the speaker cables at the amp. If the dead side moves now, replace the speaker cable."
   ],
   "more_sources": [
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
@@ -233,18 +234,18 @@
    }
   ],
   "why": [
-   "A computer sends sound to one place, and that choice does not always follow the cable you plug in. DJ software has its own setting on top of the system's."
+   "A computer can play through its own speakers, a screen or whatever is plugged in, and you choose which. DJ software has its own audio device setting as well."
   ],
   "other_causes": [
    {
-    "cause": "The mixer is not in the list at all",
-    "how_to_tell": "Look in the system's sound settings, not only the software's",
-    "what_to_do": "Now it is a driver, cable or port fault"
+    "cause": "The mixer is not in the software's list",
+    "how_to_tell": "Look in the system's sound settings too",
+    "what_to_do": "If it is missing there as well, try another USB port, then the driver"
    },
    {
-    "cause": "The device changed when a screen or headset was connected",
-    "how_to_tell": "It worked ten minutes ago",
-    "what_to_do": "Choose it again"
+    "cause": "A screen or a headset is now the chosen output",
+    "how_to_tell": "It worked until something else was plugged in",
+    "what_to_do": "Choose the mixer again"
    }
   ],
   "see_rows": [
@@ -274,13 +275,13 @@
    }
   ],
   "why": [
-   "An HDMI cable carries sound as well as picture, so the computer sees the screen as one more speaker and may switch to it."
+   "A screen can be the computer's sound output. If the screen has no speakers and is set as the default, you hear nothing."
   ],
   "other_causes": [
    {
-    "cause": "The software lost its device and did not pick it up again",
-    "how_to_tell": "System setting is right, software setting is empty",
-    "what_to_do": "Reselect it"
+    "cause": "The software has the wrong device",
+    "how_to_tell": "The system setting is right and it is still silent",
+    "what_to_do": "Pick another device in the software, then pick yours again"
    }
   ],
   "see_rows": [
@@ -292,6 +293,7 @@
   ],
   "more_sources": [
    "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+   "https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac",
    "https://rekordbox.com/en/support/faq/trouble-shooting-5"
   ]
  },
@@ -333,23 +335,23 @@
    }
   ],
   "why": [
-   "Sound over USB needs three things to agree: the software sends to the mixer, the channel is set to USB, and it is the right USB port. Many mixers have two."
+   "Three things have to agree: the software sends to the mixer, the channel is set to USB, and it is the right USB position. The DJM-A9 has two, A and B."
   ],
   "other_causes": [
    {
-    "cause": "The laptop is in port B and the channel is set to port A",
+    "cause": "The laptop is in port B and the channel is set to A",
     "how_to_tell": "The other USB position lights the meter",
     "what_to_do": "Change the selector"
    },
    {
     "cause": "A hub in between",
     "how_to_tell": "It works plugged in direct",
-    "what_to_do": "Leave the hub out"
+    "what_to_do": "Leave the hub out. The maker does not guarantee every hub"
    },
    {
-    "cause": "The mixer is missing from the software's list",
-    "how_to_tell": "No device by that name",
-    "what_to_do": "Go to the laptop chapter"
+    "cause": "The computer does not recognize the mixer",
+    "how_to_tell": "On the DJM-A9 the USB connection indicator blinks slowly",
+    "what_to_do": "Install the mixer's software on the computer, or install it again"
    }
   ],
   "see_rows": [
@@ -358,10 +360,7 @@
    "channel-input"
   ],
   "more_sources": [
-   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
-   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
-   "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
-   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -428,7 +427,7 @@
    }
   ],
   "why": [
-   "The booth output has its own level, separate from the master. Nothing you do to the master will bring it back."
+   "The booth output has its own level knob. The master knob is a different one."
   ],
   "other_causes": [
    {
@@ -438,13 +437,13 @@
    },
    {
     "cause": "Booth and main were swapped at the mixer",
-    "how_to_tell": "The booth plays when the master is raised",
+    "how_to_tell": "The booth follows the master knob",
     "what_to_do": "Swap back, amps off"
    },
    {
     "cause": "Aux master is down, if the booth is fed from a desk",
-    "how_to_tell": "Other monitors on that desk work",
-    "what_to_do": "Raise that aux slowly"
+    "how_to_tell": "Other monitor mixes on that desk work",
+    "what_to_do": "Raise that aux master slowly"
    }
   ],
   "see_rows": [
@@ -453,6 +452,7 @@
   ],
   "more_sources": [
    "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
@@ -478,28 +478,30 @@
    }
   ],
   "why": [
-   "An RCA socket grips the plug by its outer ring. With use the ring spreads and the ground comes and goes. Yamaha says they fail often under heavy use."
+   "Yamaha says RCA plugs are prone to fail under heavy use. The outer ground connection wears and comes loose."
   ],
   "other_causes": [
    {
-    "cause": "The cable breaks inside, near the plug",
-    "how_to_tell": "It cuts out when you bend the cable and not when you turn the plug",
-    "what_to_do": "Change the cable"
+    "cause": "The cable is the fault",
+    "how_to_tell": "Another cable in the same socket is clean",
+    "what_to_do": "Label the bad one or bin it"
    },
    {
-    "cause": "The socket itself is loose",
-    "how_to_tell": "A new cable does the same",
-    "what_to_do": "Use another input and label this one"
+    "cause": "The contact in the socket is poor",
+    "how_to_tell": "Another cable does the same",
+    "what_to_do": "Use another input tonight. Contact cleaner later"
    }
   ],
   "see_rows": [
    "co-plug-wiggle"
   ],
   "more_to_try": [
-   "Lay the cable so nothing pulls on the plug."
+   "Leave a loop of slack in the cable so nothing pulls on the plug."
   ],
   "more_sources": [
-   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {

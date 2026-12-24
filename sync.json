@@ -1,0 +1,283 @@
+[
+ {
+  "id": "sy-drift",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-drift",
+  "symptom": "Visuals start in time and drift",
+  "likely_cause": "Tapped tempo is a little off",
+  "first_try": "Late: raise it a touch. Early: lower it",
+  "next_try": "Press Resync on the first beat of the phrase",
+  "sources": [
+   {
+    "title": "Resolume: BPM",
+    "url": "https://resolume.com/support/en/bpm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A small error is nothing at first. The longer the song goes on, the further out you are."
+  ],
+  "other_causes": [
+   {
+    "cause": "The DJ changed tempo",
+    "how_to_tell": "It was good for one track",
+    "what_to_do": "Tap again"
+   },
+   {
+    "cause": "The clip has an odd number of steps",
+    "how_to_tell": "It is only that clip",
+    "what_to_do": "Set it to its real number of beats, or trim it to 8 or 16"
+   }
+  ],
+  "see_rows": [
+   "sy-off",
+   "sy-pio-none"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/bpm"
+  ]
+ },
+ {
+  "id": "sy-off",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-off",
+  "symptom": "Tempo is right, the beat is in the wrong place",
+  "likely_cause": "Phase",
+  "first_try": "Press Resync on the one",
+  "next_try": "Use Nudge to slide it with no jump",
+  "sources": [
+   {
+    "title": "Resolume: BPM",
+    "url": "https://resolume.com/support/en/bpm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-midi",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-midi",
+  "symptom": "MIDI clock is on and nothing follows",
+  "likely_cause": "It is waiting for a start signal",
+  "first_try": "Press stop and play on the sender",
+  "next_try": "Check clock output is on in the sender",
+  "sources": [
+   {
+    "title": "Resolume: MIDI shortcuts",
+    "url": "https://resolume.com/support/en/midi-shortcuts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-link-none",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-link-none",
+  "symptom": "Link apps do not find each other",
+  "likely_cause": "They are not on the same network",
+  "first_try": "Same Wi-Fi or same switch",
+  "next_try": "On a Mac, check the app's network permission",
+  "sources": [
+   {
+    "title": "Ableton Link: documentation",
+    "url": "https://ableton.github.io/link/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-link-tempo",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-link-tempo",
+  "symptom": "Tempo changes and nobody touched it",
+  "likely_cause": "In Link anyone can change it for everyone",
+  "first_try": "Ask who else has Link on",
+  "next_try": "Turn Link off in the app that should not be in charge",
+  "sources": [
+   {
+    "title": "Ableton Link: documentation",
+    "url": "https://ableton.github.io/link/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-link-bar",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-link-bar",
+  "symptom": "Link: beats match, bars do not",
+  "likely_cause": "Apps use different loop lengths",
+  "first_try": "Set the same length in both",
+  "next_try": "Stop and start one. Most Link apps wait for the next bar or loop",
+  "sources": [
+   {
+    "title": "Ableton Link: documentation",
+    "url": "https://ableton.github.io/link/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-pio-none",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-pio-none",
+  "symptom": "Resolume shows no Pioneer players",
+  "likely_cause": "Pioneer DJ TCNet is off in the View menu, or the wrong network card",
+  "first_try": "View menu, turn it on. Then Preferences, General, pick the interface",
+  "next_try": "In the Bridge app pick the same card on both tabs",
+  "sources": [
+   {
+    "title": "Resolume: Sync to Pioneer DJ players",
+    "url": "https://resolume.com/support/en/sync-to-pioneer-dj-players",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Resolume gets the decks through a helper app, Pro DJ Link Bridge or ShowKontrol. So there are two links to check, not one."
+  ],
+  "other_causes": [
+   {
+    "cause": "Firewall",
+    "how_to_tell": "It works with it off",
+    "what_to_do": "Allow the ports Resolume lists"
+   },
+   {
+    "cause": "Two computers in different ranges",
+    "how_to_tell": "The Bridge app is on another laptop",
+    "what_to_do": "The first two numbers of both addresses must match"
+   },
+   {
+    "cause": "Not Arena",
+    "how_to_tell": "It is Avenue",
+    "what_to_do": "This needs Arena"
+   },
+   {
+    "cause": "Not plugged in with the decks",
+    "how_to_tell": "Your cable goes somewhere else",
+    "what_to_do": "Into the same switch as the players and mixer"
+   }
+  ],
+  "see_rows": [
+   "sy-pio-wifi",
+   "ln-junk",
+   "ln-cable"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/sync-to-pioneer-dj-players"
+  ]
+ },
+ {
+  "id": "sy-pio-wifi",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-pio-wifi",
+  "symptom": "Resolume finds no players, and Wi-Fi is on as well",
+  "likely_cause": "Laptop has more than one network running",
+  "first_try": "Turn Wi-Fi off. One cable only",
+  "next_try": "Allow it through the firewall",
+  "sources": [
+   {
+    "title": "Resolume: Sync to Pioneer DJ players",
+    "url": "https://resolume.com/support/en/sync-to-pioneer-dj-players",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-pio-clip",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-pio-clip",
+  "symptom": "Player is linked, video does not follow",
+  "likely_cause": "Clip has sound, or the title does not match",
+  "first_try": "Use a clip with no sound track",
+  "next_try": "Check the title on the player against the clip",
+  "sources": [
+   {
+    "title": "Resolume: Sync to Pioneer DJ players",
+    "url": "https://resolume.com/support/en/sync-to-pioneer-dj-players",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-pio-lock",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-pio-lock",
+  "symptom": "You cannot start another clip on that layer",
+  "likely_cause": "It is locked to the DJ's track until that ends",
+  "first_try": "Use another layer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Resolume: Sync to Pioneer DJ players",
+    "url": "https://resolume.com/support/en/sync-to-pioneer-dj-players",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-beat",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-beat",
+  "symptom": "A light or video system gets no beat from the decks",
+  "likely_cause": "Decks only send beats while playing a track analyzed in rekordbox",
+  "first_try": "Play an analyzed track",
+  "next_try": "Tap it in",
+  "sources": [
+   {
+    "title": "Deep Symmetry: DJ Link beat packets",
+    "url": "https://djl-analysis.deepsymmetry.org/djl-analysis/beats.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: BPM",
+    "url": "https://resolume.com/support/en/bpm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-osc",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-osc",
+  "symptom": "OSC does nothing in Resolume",
+  "likely_cause": "Wrong port or address",
+  "first_try": "Resolume listens on 7000 unless someone changed it",
+  "next_try": "Set the sender to the computer's address and that port",
+  "sources": [
+   {
+    "title": "Resolume: OSC",
+    "url": "https://resolume.com/support/en/osc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sy-osc-local",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#sy-osc-local",
+  "symptom": "OSC works on one computer and not from another",
+  "likely_cause": "Wrong address, or not on the same network",
+  "first_try": "Put both on the same network",
+  "next_try": "Type the address and port by hand",
+  "sources": [
+   {
+    "title": "Resolume: OSC",
+    "url": "https://resolume.com/support/en/osc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

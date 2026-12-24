@@ -1,176 +1,171 @@
 @bs-input
-why: "No Signal" comes from the screen itself, so the screen works. It is listening on an input where nothing is arriving. Either it is listening in the wrong place or nothing is being sent. {eps-nosig}
+why: "No Signal" comes from the screen itself, so the screen works. Either it is on the wrong input or nothing is being sent. {eps-nosig}
 also: The source is off or paused :: Its own lights or screen are dark :: Turn it on and press play {eps-nosig}
-also: The two never agreed on a format :: It worked with another laptop :: Turn both off and on again, the screen first {eps-nosig ext-edid}
+also: The two never agreed on a format :: It worked with another laptop :: Turn both off and on again {eps-nosig ext-edid}
 also: The cable is too long or bad :: A short one works :: Use the short one {eps-nosig}
 see: bs-pconly bs-mac bs-dock bs-usbc bs-count bs-long
 fix: On an Epson with HDMI, change the HDMI EQ setting in the Signal I/O menu. For a thumb-sized streaming stick, set it to 1. {eps-nosig}
-fix: Last of all, reset the projector's settings. You will lose the shape and color settings somebody made. {eps-nosig}
+fix: Last of all, reset the projector's settings from its Reset menu. That resets all of them. {eps-nosig}
 
 @bs-pconly
-why: Windows has four modes: PC only, Duplicate, Extend, Second screen only. It remembers the last one. In PC only it sees the projector and sends it nothing. {ms-disp2}
-also: Windows has not noticed the screen :: Only one box in the Display settings :: Press Detect {ms-disp2}
+why: Windows has four modes: PC screen only, Duplicate, Extend, Second screen only. In PC screen only, the picture stays on the laptop. {ms-disp2}
+also: Windows has not noticed the screen :: It is not shown in the Display settings :: Press Detect {ms-disp2}
 also: Second screen only was picked by mistake :: The laptop is dark and the wall has your desktop :: Windows key and P again {ms-disp2}
 see: bs-input bs-dock pw-swap
-fix: For Resolume and other video apps use Extend, not Duplicate. Set it before you open the app. {res-out}
+fix: For Resolume use Extend, not Duplicate. Set it before you open the app. {res-out}
 
 @bs-mac
-why: A Mac reads the screen's details when it is plugged in. If that did not work, it acts as if nothing is there. Unplugging makes it ask again. {apple-disp ext-edid}
-also: The adapter does not carry video :: It charges and does nothing else :: It has to support DisplayPort Alt Mode or Thunderbolt {apple-disp}
+why: If the Mac has not detected the screen, the screen stays dark. Unplugging it and plugging it in makes the Mac try again. {apple-disp}
+also: The adapter does not carry video :: Another adapter works :: It has to support DisplayPort Alt Mode or Thunderbolt {apple-disp}
 also: It is set to a mode the screen cannot show :: It went dark right after you changed a setting :: Go back to a lower one {apple-disp}
-also: The screen's own brightness is at zero :: Very faint picture :: Its own buttons {apple-disp}
+also: The screen's own brightness is turned down :: The Mac sees it and it looks dark :: Its own buttons {apple-disp}
 see: bs-allow bs-lid bs-count bs-usbc bs-dock
-fix: Put the Mac to sleep and wake it. Closing the lid for a few seconds does it. {apple-disp}
-fix: Restart the Mac with the screen plugged in and on. {apple-disp}
+fix: Put the Mac to sleep and wake it. On a laptop, close the lid for a few seconds and open it. {apple-disp}
+fix: Restart the Mac. {apple-disp}
 
 @bs-dock
-why: DisplayLink sends compressed video over USB. Office work looks normal through it. Resolume says it does not suit live video. {res-dock}
+why: DisplayLink sends compressed video over USB. Resolume says it is great in an office and not ideal for live video. {res-dock}
 also: The dock is fine and the output is off :: Another app shows on that screen and Resolume says Disabled :: Turn the output on {res-out}
 see: bs-res-full bs-usbc bs-count
-fix: Look on the dock or in its driver list for the word DisplayLink before the night, not during it. {res-dock}
+fix: Find out if the dock uses DisplayLink before the night, not during it. {res-dock}
 
 @bs-switch
-why: The laptop asks the screen what it can show, through the same cable. Pull that away with a switcher and some laptops stop sending. Makers do not all handle this the same way. {ext-edid}
+why: The laptop asks the screen what it can show, through the same cable. If it cannot read the answer after a switch, some laptops send nothing. Makers do not all handle this the same way. {ext-edid}
 also: The new source has a size the screen cannot take :: The screen says Not Supported :: Lower it {eps-notsup}
 also: VGA has no way to notice a screen coming back :: It is a VGA cable :: Unplug and replug it {ext-edid}
 see: pw-640 pw-split bs-input
-fix: Switch only between sources set to the same resolution and rate. {ext-edid}
+fix: Set every source to the screen's own resolution. {ext-edid}
 
 @bs-ledall
-why: The wall only shows what the sender box gives it. When all of it goes at once, look at what all of it shares: the sender, its power and its source. {dak-led}
-also: The source stopped :: Plug a small monitor into the same cable. Black there too :: Fix the laptop {dak-led}
-also: Sender lost its settings :: Its test pattern does not show on the wall :: Load the wall's settings again {dak-led}
-also: The control computer lost the sender :: No green icon in the software :: Another USB port, then another cable. The picture may still run without it {dak-led}
+why: The wall shows what the sender box gives it. When all of it goes at once, look at what all of it shares: power, the sender and the source. {dak-led}
+also: The source stopped :: Plug a monitor into the same cable. Black there too :: Fix the laptop {dak-led}
+also: Sender is not set up right :: Its test pattern does not show on the wall :: Check it is connected, then its settings {dak-led}
+also: The control computer lost the sender :: No green icon in the software :: Another USB port, then another cable {dak-led}
+also: Brightness is at zero :: The Brightness tab says 0% :: Turn it up {dak-led}
 see: bs-content bs-ledpart lw-test
-fix: Order that saves time: power lights, power cycle the sender and wait the full two or three minutes, test pattern, then the source. {dak-led}
+fix: The order Daktronics gives: power, power cycle the sender and wait two to three minutes, test pattern, then the source. {dak-led}
 
 @bs-ledpart
-why: Panels are fed in a chain. Power and data go in one and out to the next. The first dark one is where it broke. The ones after it are only waiting. {dak-led}
-also: Power, not data :: In NovaLCT's Monitor tab, hover over the red block. It says which :: Check the plug on that panel's supply {dak-led}
-also: Receiver card is dead :: Power is good and a new cable changes nothing :: A technician swaps it and loads the settings {dak-led}
+why: Panels are wired in a chain. The first dark one in the chain is the place to look. {dak-led}
+also: Power, not data :: In NovaLCT's Monitor tab, hover over the red part. It says which :: The technician checks that panel's supply {dak-led}
+also: Receiver card is dead :: Reseating it changes nothing :: A technician swaps it and loads the settings {dak-led}
 also: Cable worn out from being rigged many times :: A new one fixes it :: Bin it {vs-led}
 see: lw-tile lw-section
-stop: Panels carry mains. Opening one, or swapping a supply, is for the wall's technician with the power off at the breaker. {dak-red}
+stop: Taking tiles off, reseating a card or swapping a supply is for the wall's technician, with the power off at the breaker. {dak-red}
 
 @bs-res-full
-why: Resolume only offers the screens the system had when it started. Plug a projector in later and it may not be on the list. {res-out}
+why: Resolume needs the screens set up in the system before it starts. Plug a projector in later and it may not be on the list. {res-out}
 also: Numbers do not match the order on the desk :: Identify Displays puts a number on each :: Pick by that number {res-out}
 also: Displays are mirrored :: Both show the same desktop :: Set them to Extend {res-out}
 see: bs-res-ui bs-dock pw-swap
-fix: Leave Show Test Card on until you can see it on the wall. Then you know the whole path is good and only the content is left. {res-out}
+fix: Turn on Show Test Card. If it is on the wall, the path is good and only the content is left. {res-out}
 
 @bs-prot
-why: Films and streaming sites can demand a check at every device on the way to the screen. One box that does not pass the check and the picture is withheld. {apple-hdmi}
+why: Some films and streaming sites are protected with HDCP. They only play on an outside screen that supports it. {apple-hdmi}
 also: It is not protection :: Your own files are black too :: Go back to the top of this table {eps-noimg}
 see: vi-hdcp bs-content
-stop: Boxes sold to strip the protection are not covered here. Ask for a file you are allowed to show. {apple-hdmi}
 
 @pw-soft
-why: A screen has a fixed number of pixels. Send any other number and it has to guess the ones between. Text shows it first. {ext-edid eps-blur}
+why: When the laptop's resolution does not match the screen's own, the picture is fuzzy or the wrong size. {ext-edid eps-blur}
 also: It is a projector and out of focus :: Its own menu is soft too :: Focus it {eps-blur}
-also: The clip itself is small :: The desktop is sharp and the clip is not :: A bigger file {eps-part}
+also: The file was made for another resolution :: The desktop is sharp and the file is not :: Use one made for this size {eps-part}
 see: pw-640 pj-blur
 
 @pw-split
-why: A laptop reads one set of details per output. A splitter passes on one screen's and the other has to live with it. {ext-edid}
-also: The splitter is weak :: Straight into the laptop is fine :: Leave it out, or use a second output {eps-nosig}
+why: A laptop reads the details of only one screen per output. On a splitter, the other screen gets a picture that was not made for it. {ext-edid}
+also: The splitter is the fault :: Straight into the laptop is fine :: Leave it out {eps-nosig}
 see: pw-soft pw-640 bs-switch
 
 @pw-spark
-why: HDMI at high rates has little room to spare. A long cable, an extension or a mains cable next to it eats that room. {eps-noise hdmi2}
+why: Epson's list for noise is about the cable: loose at one end, on an extension, or lying next to a power cord. {eps-noise}
 also: The cable is not rated for the mode :: Clean at 1080p, sparkles at 4K :: Run 1080p, or get a Premium one {hdmi2}
 also: Projector's power extension :: It stops with the projector on a wall outlet :: Leave the extension off {eps-noise}
-also: Loose plug :: It changes when you hold it :: Support the cable's weight {eps-noise}
+also: Loose plug :: It changes when you hold it :: Push it in at both ends {eps-noise}
 see: bs-long cb-hdmi-hs cb-hdmi-prem
 
 @pw-fps
-why: Every frame has to be drawn in time. When it is not, the last one stays up. Layers, effects, big clips and extra screens all cost time. {res-out}
-also: It is on the weak graphics card :: Output menu, Show Display Info. Look at Renderer :: Set the app to the strong card {res-out}
+why: How many layers a computer can play depends on their size, the codec and the computer itself. Past that it drops frames. {vdmx}
+also: It is on the weak graphics card :: Output menu, Show Display Info. Look at Renderer :: It should be the strongest card {res-out}
 also: The codec is hard to play back :: One clip stutters and others do not :: Convert it before the show {vdmx}
-also: Network video :: Only the NDI layer stutters :: See the NDI rows {res-ndi}
+also: The laptop is too hot :: On a Mac, kernel_task is high in Activity Monitor :: Give its fans air and quit other programs {vdmx}
 see: pw-tear nd-wifi st-encode
 
 @lw-section
-why: Each receiver card runs its own block, so a fault with straight edges points to one card or the cable into it. {dak-sect}
-also: Bad tile upsetting its neighbors :: The block is smaller than a card's area, and new settings change nothing :: Swap tiles one by one {dak-badmod}
-also: New card has not read its dimming yet :: Very bright white block just after a swap :: Go to test pattern and back {dak-sect}
+why: A whole block with the wrong color points to its receiver card or the cable into it. {dak-sect}
+also: Bad tile upsetting its neighbors :: Moving the card changes nothing :: The technician swaps tiles one by one {dak-badmod}
+also: New card has not read its dimming yet :: Blank or bright white just after a swap :: Go to test pattern and back {dak-sect}
 also: The content is that color :: The block moves with the content :: Look at the laptop {dak-hub2}
 see: lw-line lw-red lw-one lw-garble
 fix: After you send settings, switch to a test pattern and back. The cards pick them up faster. {dak-sect}
-fix: Send to the one card, not to all. A wrong file sent to all takes the whole wall down with it. {dak-sect}
+fix: If a new card stays blank, send the settings to that one card, not to all. {dak-sect}
 
 @lw-cam
-why: Most artificial light goes on and off very fast. Your eye joins it up. A camera takes slices, and if each slice catches a different amount you see bands. {fl-red}
+why: Many lights go on and off very fast. Your eye joins it up. A camera takes slices, and if each slice catches a different amount you see flicker. {fl-red}
 also: Mains lamps near the wall :: Only the parts they light flicker :: Shutter to match 50 or 60 Hz {fl-red}
-also: LEDs with their own rate :: No mains shutter speed fixes it :: Try speeds one by one on the camera's screen {fl-red}
+also: LEDs with their own rate :: No mains shutter speed fixes it :: Try a slower shutter. It can make the flicker weaker {fl-red}
 see: vi-flick
-fix: Always shoot a test and play it back before the show. {fl-red}
+fix: Always shoot a test and look at it before the show. {fl-red}
 
 @vi-maker
-why: The app can only show what the card hands over. The maker's tool sits closest to the card. If it sees nothing, no setting in Resolume or OBS will help. {res-cap}
-also: Camera has its menu or nothing on its HDMI output :: Plug it into a monitor :: Fix the camera first {res-cap}
-also: Card needs settings by hand :: The app does not list the input's size :: Enter size, rate and color exactly {res-cap}
-also: Missing driver :: The computer's own camera app does not see it :: Install the maker's software {vdmx}
+why: Resolume says to look in the maker's own software first. If the input does not show there, the signal is most likely one the card does not support. {res-cap}
+also: Card needs settings by hand :: The card cannot detect the format by itself :: Enter size, rate and color exactly {res-cap}
+also: Missing driver :: No other camera app sees it :: Install the maker's software {vdmx}
 see: vi-busy vi-format vi-hdcp vi-dir vi-mac-perm
 
 @vi-lag
-why: The camera, the card, the app and the wall each hold a frame or more. Resolume quotes 60 to 100 ms for a fast card and 80 to 120 ms for USB 3. {res-cap}
+why: Resolution, frame rate, the card and the computer all add time. Resolume quotes 60 to 100 ms for PCIe and Thunderbolt cards and 80 to 120 ms for USB 3, at 1080p 60. {res-cap}
 also: Buffering in OBS :: It is only OBS :: Turn it off {obs-vcd}
-also: NDI delay is set :: Only in the NDI output settings :: Set it to 0 {res-ndi}
+also: NDI delay is set :: Only the NDI output is late :: Set it to 0 {res-ndi}
 see: vi-obs-delay
 
 @nd-missing
-why: NDI calls out on the local network and every sender answers. That call does not leave its own network, and Windows blocks it on a network marked Public. New networks start as Public. {ndi-mdns}
+why: NDI calls out on the local network and senders answer. That call does not leave its own network, and a Windows network marked Public gets in its way. Windows sets new networks to Public. {ndi-mdns}
 also: The two cannot reach each other at all :: Ping the other one's address. No reply :: Fix the network first, NDI later {ndi-net}
 also: Groups do not match :: You see some sources and not others :: Public on both {ndi-net}
 also: Security software :: It appears when that is off :: Add an exception {ndi-net}
-also: Work laptop on a company network :: The network type cannot be changed :: Its IT people have to allow it {ndi-mdns}
+also: Work laptop on a company network :: The network type cannot be changed :: Its network administrator has to allow it {ndi-mdns}
 see: nd-offline nd-group nd-server nd-fw vi-mac-net
-fix: Two laptops, one switch, no internet, Wi-Fi off. If NDI works there, the fault is in the house network. {res-ndi}
 
 @nd-offline
-why: Finding a source and sending pixels are two different jobs. The first works across a mismatch. The second needs both in the same range. Resolume puts this at 99 per cent of cases. {res-ndi}
+why: Finding a source and sending pixels are two different jobs. The first works across a mismatch. The second needs both in the same range. Resolume puts this at 99 percent of cases. {res-ndi}
 also: It went out on the wrong adapter :: Wi-Fi and cable are both on. A Mac picks Wi-Fi :: Turn Wi-Fi off {res-ndi}
-also: Firewall on the receiving side :: Addresses match :: Let the app through {res-ndi}
-also: The network chip does not get on with the mode :: Same range, no firewall, still offline :: Access Manager, Advanced, another Receive mode {res-ndi}
+also: Firewall :: Addresses match :: Let the app through {res-ndi}
+also: The network chip has trouble with the mode :: Same range, no firewall, still offline :: Access Manager on the receiving computer, Advanced, another Receive mode {res-ndi}
 see: nd-missing nd-fw nd-wifi
 
 @nd-full
-why: A gigabit link carries several streams, not many. At about 150 Mbps each, six is near the end, and other traffic is on there too. {ndi-bw}
+why: A gigabit link carries several streams, not endless ones. At up to 150 Mbps each, six is 900. {ndi-bw}
 also: One old 100 Mbps switch in the path :: Even one stream breaks :: Go round it {ndi-bw}
 also: 16-bit or alpha turned on :: The format says YUVA or 16-bit :: 8-bit YUV is lightest {res-ndi}
 see: nd-wifi
 
 @st-drop
-why: OBS makes a steady stream of data. If the line cannot take it, OBS throws frames away to catch up. Enough of that and the platform hangs up. OBS itself is almost never the cause. {obs-conn}
-also: Wi-Fi :: It gets worse as the room fills :: Cable {obs-conn}
-also: Someone else is using the line :: Fine in the afternoon, bad at night :: A line of its own, or a lower bitrate {obs-conn}
+why: If the line is not steady or cannot keep up with the bitrate, OBS drops frames to make up for it. Drop too many and the server may cut you off. OBS itself is very unlikely to be the cause. {obs-conn}
+also: Wi-Fi :: It is better on a cable :: Stay on the cable {obs-conn}
 also: Modem or router is in a bad state :: Everything on that network is slow :: Restart both, if they are yours to restart {obs-conn}
 also: One bad cable or switch :: It is fine from another socket :: Replace one thing at a time {obs-conn}
 see: st-server st-vpn st-antivirus st-dynamic st-encode
-fix: Test the upload in the room, on the socket you will use. {obs-conn yt-ts}
+fix: Run a speed test on the connection you will use. {yt-ts}
 fix: Settings, Advanced, Network: set Bind to IP to Default, and try IPv4 only. {obs-conn}
-fix: Still dropping: call the internet provider with times and numbers. {obs-conn}
+fix: Still dropping: call the internet provider and be exact about what happens. {obs-conn}
 
 @st-encode
-why: OBS needs the graphics card to build the picture before it can send it. If a game, a video app or a second program has the card busy, OBS waits and misses frames. {obs-enc}
-also: Software encoder on a busy processor :: Output says x264 :: Use the hardware encoder {obs-multi}
+why: OBS needs the graphics card to build the picture. If a game or a second program has the card busy, OBS cannot keep up. {obs-enc}
+also: Software encoder on a busy processor :: The encoder is set to x264 :: Use the hardware encoder {obs-multi}
 also: OBS is on the weak graphics card :: A laptop with two :: Set it to High Performance in Windows {obs-laptop}
-also: Browser sources, filters and hidden scenes :: A plain empty scene runs clean :: Build simpler scenes {obs-enc}
+also: Browser sources, filters and big scenes :: A simple scene runs clean :: Build simpler scenes {obs-enc}
 see: st-drop pw-fps st-blackdc
 fix: Windows: close OBS, right-click it, Run as administrator. OBS lists this as the quick fix. {obs-enc}
 fix: Go from 60 to 30 frames. OBS lists it as a way to cut the load. {obs-enc}
 
 @st-many
-why: One complaint is one viewer. Several from one place is that place's network. Several from different places is you. {yt-ts}
-also: The source is bad :: It looks wrong inside the encoder :: Camera, capture card or mixer feed {yt-ts}
-also: The encoder is out of date :: The platform shows an error by the health light :: Update it before the next show {yt-ts}
+why: One complaint is likely that viewer. Several on one connection is likely that network. Several on different connections may be your encoder. {yt-ts}
+also: The source is bad :: It looks or sounds wrong inside the encoder :: Check the audio and video going into it {yt-ts}
+also: The encoder is out of date :: It is not on the latest version :: Update it before the next show {yt-ts}
 see: st-drop st-one st-encode st-bitrate
 
 @st-quiet
-why: Picture and sound go into OBS as separate sources. One can be perfect with the other missing. Nobody in the room can tell. {obs-aud}
-also: The mixer's record output is not connected :: No meter movement in OBS :: Follow the cable {obs-aud}
-also: Mac has not allowed the microphone :: Every audio device is flat :: OBS Studio menu, Review App Permissions {obs-mac}
-also: Sound reaches OBS and not the platform :: OBS meter moves, the live page is silent :: Check the encoder has audio on {yt-lat}
+why: In OBS you pick the audio device yourself. The picture can be perfect with the wrong one picked. {obs-aud}
+also: Mac has not allowed the microphone :: No audio device works :: OBS Studio menu, Review App Permissions {obs-mac}
+also: Encoder is sending no audio :: YouTube says there is no audio stream :: Turn audio on in the encoder {yt-lat}
 see: st-noaudio vi-sound
-fix: Have a phone with headphones on the live page all night, off the venue's network. {yt-ts}

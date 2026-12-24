@@ -15,18 +15,18 @@
    }
   ],
   "why": [
-   "The onPC software runs on any computer and its output is locked. It opens up when it finds grandMA3 hardware. This is true for Art-Net and sACN too, not only for the sockets."
+   "The onPC software sends nothing until grandMA3 hardware unlocks its parameters. This is true for Art-Net and sACN too, not only for the sockets."
   ],
   "other_causes": [
    {
     "cause": "Hardware is there but not in the session",
-    "how_to_tell": "The Network menu lists it outside the session",
+    "how_to_tell": "The Network menu shows it and it has not joined",
     "what_to_do": "Invite it in"
    },
    {
-    "cause": "You are over the limit",
-    "how_to_tell": "Some fixtures work and the last ones do not",
-    "what_to_do": "onPC stops at 4,096 parameters"
+    "cause": "The show is too big for onPC",
+    "how_to_tell": "The patch needs more than 4,096 parameters",
+    "what_to_do": "That is the limit with no console in the system"
    }
   ],
   "see_rows": [
@@ -53,17 +53,17 @@
    }
   ],
   "why": [
-   "Two switches have to be on. One is on each line you add, called Enabled. The other is for the whole protocol, called Enable Output."
+   "Two switches have to be on. One is on each line you add, called Enabled. The other is for sending Art-Net at all, called Enable Output."
   ],
   "other_causes": [
    {
     "cause": "This station is not the master",
     "how_to_tell": "Another console is in the session",
-    "what_to_do": "Only the Global Master sends Art-Net. Look at that one"
+    "what_to_do": "The Global Master sends the Art-Net. Look at that one"
    },
    {
-    "cause": "Unicast line has an old address in it",
-    "how_to_tell": "One device is dead, the broadcast ones are fine",
+    "cause": "Unicast line has the wrong address in it",
+    "how_to_tell": "One device is dead, the others are fine",
     "what_to_do": "Fix the Destination IP"
    },
    {
@@ -190,23 +190,23 @@
    }
   ],
   "why": [
-   "A desk that looks frozen may only be ignoring you. The clock is the test. If it ticks, the program is alive and something is set to stop you."
+   "A desk that looks frozen may only be ignoring you. The clock is the test. If it changes, MagicQ is running and something is set to stop you."
   ],
   "other_causes": [
    {
     "cause": "Button test mode is on",
-    "how_to_tell": "Buttons light up and do nothing else",
-    "what_to_do": "Press CTRL, ALT and SHIFT together. Older MQ100 desks use the two SHIFT buttons"
+    "how_to_tell": "The clock runs and the buttons do nothing to the show",
+    "what_to_do": "Press CTRL, ALT and SHIFT together. On older MQ100 desks hold the top left SHIFT and press the top right one"
    },
    {
     "cause": "Desk is locked",
-    "how_to_tell": "Top left soft button with CTRL changes it",
-    "what_to_do": "Unlock"
+    "how_to_tell": "The clock runs and the desk ignores you",
+    "what_to_do": "Hold CTRL and press the top left soft button"
    },
    {
     "cause": "Front panel has lost the computer",
     "how_to_tell": "All ten S buttons flash blue",
-    "what_to_do": "Use a mouse and an outside screen"
+    "what_to_do": "Plug in a mouse and use it to click on the screen"
    }
   ],
   "see_rows": [
@@ -282,7 +282,7 @@
    }
   ],
   "why": [
-   "Titan starts a service in the background and talks to it over network ports. If anything else holds those ports, or a firewall blocks them, the start screen pulses for ever."
+   "Titan runs a second program behind the screen and needs certain network ports. If something else holds those ports, or a firewall or antivirus gets in the way, the start screen keeps pulsing."
   ],
   "other_causes": [
    {
@@ -292,8 +292,8 @@
    },
    {
     "cause": "Wrong license file on the key",
-    "how_to_tell": "It started happening with version 12 or later",
-    "what_to_do": "Import the right token"
+    "how_to_tell": "You are on version 12 or later",
+    "what_to_do": "Import the right token file"
    },
    {
     "cause": "The key does not match the app",
@@ -301,9 +301,9 @@
     "what_to_do": "Open the app that key is for. An Editor key runs Simulator or Titan Go"
    },
    {
-    "cause": "Files are missing",
-    "how_to_tell": "Only one Titan icon on the taskbar",
-    "what_to_do": "Install it again"
+    "cause": "Titan.exe did not start",
+    "how_to_tell": "Only one Titan icon on the taskbar. There should be two",
+    "what_to_do": "Check that antivirus is not blocking it and that the file is still in the Titan folder"
    },
    {
     "cause": "Alienware laptop",
@@ -414,7 +414,7 @@
    }
   ],
   "why": [
-   "SoundSwitch reaches Serato over the computer's own network, as a remote control. Anything that blocks local network traffic breaks it, even with no cable in."
+   "SoundSwitch joins Serato as a remote control. Its maker's checklist includes the firewall, antivirus and local network access, because any of them can block the connection."
   ],
   "other_causes": [
    {
@@ -424,7 +424,7 @@
    },
    {
     "cause": "Windows firewall",
-    "how_to_tell": "It never connects, on any day",
+    "how_to_tell": "SoundSwitch is open and Serato does not list it under External Control",
     "what_to_do": "Allow SoundSwitch on private and public networks"
    },
    {
@@ -435,7 +435,7 @@
    {
     "cause": "Antivirus",
     "how_to_tell": "It connects with the antivirus on silent",
-    "what_to_do": "Add an exception"
+    "what_to_do": "Stop it blocking SoundSwitch, then restart both programs"
    }
   ],
   "see_rows": [
