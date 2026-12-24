@@ -20,6 +20,10 @@
     });
   });
 
+  /* a link to a row opens the part under it */
+  function openRow() { var r = location.hash.length > 1 && $(location.hash.slice(1)), n = r && r.nextElementSibling; if (n && n.className === "deep") n.querySelector("details").open = true; }
+  openRow(); window.addEventListener("hashchange", openRow);
+
   /* decision trees: one step at a time, with the flat table underneath */
   all("table.tree").forEach(function (t) {
     var box = document.createElement("div"), trail = [];
@@ -56,7 +60,7 @@
   var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has ";
   var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
     lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl" };
-  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.i.replace(/-/g, " "), (ch[r.c] || {}).t].join(" ")); });
+  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " "), (ch[r.c] || {}).t].join(" ")); });
   function hits(t) {
     var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
     if (!words.length) return null;

@@ -419,6 +419,135 @@
   "url": "https://patch.cold.fyi/turntables-dvs/#dvs"
  },
  {
+  "id": "lights-tree",
+  "title": "No light, or lights that ignore the desk",
+  "kind": "tree",
+  "chapter": "lights-not-responding",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/lights-tree.json",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lights-tree"
+ },
+ {
+  "id": "lights",
+  "title": "Lights not responding",
+  "kind": "table",
+  "chapter": "lights-not-responding",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 19,
+  "json": "https://patch.cold.fyi/lights.json",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lights"
+ },
+ {
+  "id": "desks",
+  "title": "Desk and software faults",
+  "kind": "table",
+  "chapter": "lights-not-responding",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 21,
+  "json": "https://patch.cold.fyi/desks.json",
+  "url": "https://patch.cold.fyi/lights-not-responding/#desks"
+ },
+ {
+  "id": "flicker",
+  "title": "Flicker and ghosts",
+  "kind": "table",
+  "chapter": "lights-flickering",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/flicker.json",
+  "url": "https://patch.cold.fyi/lights-flickering/#flicker"
+ },
+ {
+  "id": "haze",
+  "title": "Haze and fog faults",
+  "kind": "table",
+  "chapter": "haze-and-fog",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/haze.json",
+  "url": "https://patch.cold.fyi/haze-and-fog/#haze"
+ },
+ {
+  "id": "haze-who",
+  "title": "Haze and the fire alarm: who does what",
+  "kind": "table",
+  "chapter": "haze-and-fog",
+  "columns": [
+   "Question",
+   "Answer",
+   "Who"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/haze-who.json",
+  "url": "https://patch.cold.fyi/haze-and-fog/#haze-who"
+ },
+ {
+  "id": "lasers",
+  "title": "Laser faults",
+  "kind": "table",
+  "chapter": "lasers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/lasers.json",
+  "url": "https://patch.cold.fyi/lasers/#lasers"
+ },
+ {
+  "id": "laser-class",
+  "title": "Laser classes",
+  "kind": "table",
+  "chapter": "lasers",
+  "columns": [
+   "Class",
+   "What it means"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/laser-class.json",
+  "url": "https://patch.cold.fyi/lasers/#laser-class"
+ },
+ {
+  "id": "laser-who",
+  "title": "Laser rules by place",
+  "kind": "table",
+  "chapter": "lasers",
+  "columns": [
+   "Place",
+   "Rule"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/laser-who.json",
+  "url": "https://patch.cold.fyi/lasers/#laser-who"
+ },
+ {
   "id": "crashed",
   "title": "Software crashes",
   "kind": "table",

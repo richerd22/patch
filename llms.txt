@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-499 rows, 29 tables, 128 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
+614 rows, 38 tables, 164 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -21,6 +21,10 @@
 - [The laptop will not connect](https://patch.cold.fyi/laptop-wont-connect/): DJ software not seeing the mixer, controller or decks: cable, port, driver, permission, mode.
 - [New laptop, or it updated last night](https://patch.cold.fyi/new-or-updated-laptop/): The laptop is new or was just updated and the DJ gear stopped working: permissions, drivers, Windows on Arm, macOS.
 - [Turntables and timecode](https://patch.cold.fyi/turntables-dvs/): Turntable hum, one dead channel, skipping, and timecode that will not track.
+- [The lights are not responding](https://patch.cold.fyi/lights-not-responding/): Stage lights not responding to the desk: grand master, blackout, patch, output, universe, IP, node.
+- [Lights flickering or doing their own thing](https://patch.cold.fyi/lights-flickering/): DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers.
+- [Haze, fog and the smoke detector](https://patch.cold.fyi/haze-and-fog/): Hazer or fogger not working, and what haze does to smoke detectors. Who to talk to before switching it on.
+- [Lasers](https://patch.cold.fyi/lasers/): Show laser will not fire, or needs stopping. What the interlock, key and e-stop do, and who may touch them.
 - [Crashed, froze, or will not open](https://patch.cold.fyi/crashed/): DJ, lighting or video software crashed, froze or will not open. What to do mid-show and what to save for later.
 
 ## Data
@@ -52,6 +56,15 @@
 - Settings that bite: https://patch.cold.fyi/bites.json
 - Turntable faults: https://patch.cold.fyi/turntables.json
 - Timecode faults: https://patch.cold.fyi/dvs.json
+- No light, or lights that ignore the desk: https://patch.cold.fyi/lights-tree.json
+- Lights not responding: https://patch.cold.fyi/lights.json
+- Desk and software faults: https://patch.cold.fyi/desks.json
+- Flicker and ghosts: https://patch.cold.fyi/flicker.json
+- Haze and fog faults: https://patch.cold.fyi/haze.json
+- Haze and the fire alarm: who does what: https://patch.cold.fyi/haze-who.json
+- Laser faults: https://patch.cold.fyi/lasers.json
+- Laser classes: https://patch.cold.fyi/laser-class.json
+- Laser rules by place: https://patch.cold.fyi/laser-who.json
 - Software crashes: https://patch.cold.fyi/crashed.json
 - Every row: https://patch.cold.fyi/rows.json
 - Table index: https://patch.cold.fyi/tables.json

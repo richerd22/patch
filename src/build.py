@@ -7,6 +7,15 @@
 Structure copied from richerd22/merch/src. The difference is the table engine:
 [[TABLE:id|Title]] and [[TREE:id|Title]] in a chapter become HTML with a link per row,
 a JSON file at the root, and entries in the front-page finder.
+
+content/deep/*.txt puts a tap-to-open section under a fault row. One block per row id:
+    @row-id
+    why: what is going on {key key}
+    also: another cause :: how to tell :: what to do {key}
+    fix: another thing to try {key}
+    stop: when to stop and who takes over {key}
+    see: other-row other-row          (cause and first try are pulled from those rows)
+{=} means the same sources as the row. A line with no {} fails the strict build.
 """
 import datetime, glob, html, json, os, re, sys
 import markdown
@@ -106,6 +115,85 @@ tables, allrows, seen = [], [], {}
 FAULT = ["Symptom", "Likely cause", "First try", "Next try"]
 
 
+deep, deep_used = {}, set()
+for f in sorted(glob.glob(f"{R}/deep/*.txt")):
+    cur = None
+    for i, ln in enumerate(open(f, encoding="utf-8"), 1):
+        ln = ln.strip()
+        if not ln or ln.startswith("#"):
+            continue
+        at = f"{os.path.basename(f)}:{i}"
+        if ln.startswith("@"):
+            cur = ln[1:].strip()
+            if cur in deep:
+                problems.append(f"{at} deep block {cur} repeated")
+            deep[cur] = {"why": [], "also": [], "fix": [], "stop": [], "see": []}
+            continue
+        m = re.match(r"^(why|also|fix|stop|see):\s*(.+)$", ln)
+        if not m or cur is None:
+            problems.append(f"{at} cannot read: {ln[:60]}")
+            continue
+        k, v = m.groups()
+        if k == "see":
+            deep[cur]["see"] += v.split()
+            continue
+        g = re.match(r"^(.*?)\s*\{([^}]+)\}$", v)
+        if not g:
+            problems.append(f"{at} no source: {v[:60]}")
+            continue
+        parts = [x.strip() for x in g.group(1).split("::")] if k == "also" else [g.group(1)]
+        if k == "also" and len(parts) != 3:
+            problems.append(f"{at} also: needs cause :: how to tell :: what to do")
+            continue
+        deep[cur][k].append((parts, g.group(2).split()))
+DEEPH = {"why": "Why it happens", "fix": "More to try", "stop": "When to stop"}
+
+
+def deep_html(rid, rowkeys, refs):
+    """The tap-to-open part of a row, and the same thing as plain data for the JSON."""
+    d = deep.get(rid)
+    if not d:
+        return "", {}
+    deep_used.add(rid)
+    ks = lambda ky: rowkeys if ky == ["="] else ky
+    cite = lambda ky: "".join(fn(k, refs) for k in ks(ky))
+    h, o = "", {}
+    if d["why"]:
+        h += f"<h4>{DEEPH['why']}</h4>" + "".join(f"<p>{inline(p[0], refs)}{cite(ky)}</p>" for p, ky in d["why"])
+        o["why"] = [plain(p[0]) for p, _ in d["why"]]
+    if d["also"] or d["see"]:
+        h += "<h4>What else it could be</h4><ul>" + "".join(f"<li><b>{inline(p[0], refs)}</b> <i>How to tell:</i> {inline(p[1], refs)} <i>Then:</i> {inline(p[2], refs)}{cite(ky)}</li>" for p, ky in d["also"])
+        h += "".join(f"%%SEE:{x}%%" for x in d["see"]) + "</ul>"
+        if d["also"]:
+            o["other_causes"] = [{"cause": plain(p[0]), "how_to_tell": plain(p[1]), "what_to_do": plain(p[2])} for p, _ in d["also"]]
+        if d["see"]:
+            o["see_rows"] = d["see"]
+    for k in ("fix", "stop"):
+        if d[k]:
+            h += f"<h4>{DEEPH[k]}</h4><ul>" + "".join(f"<li>{inline(p[0], refs)}{cite(ky)}</li>" for p, ky in d[k]) + "</ul>"
+            o["more_to_try" if k == "fix" else "when_to_stop"] = [plain(p[0]) for p, _ in d[k]]
+    for _, ky in d["why"] + d["also"] + d["fix"] + d["stop"]:
+        for k in ks(ky):
+            if k in src:
+                o.setdefault("more_sources", [])
+                if src[k]["url"] not in o["more_sources"]:
+                    o["more_sources"].append(src[k]["url"])
+    return f'<tr class="deep"><td colspan="6"><details><summary>Why, what else it could be, more to try</summary><div class="dd">{h}</div></details></td></tr>', o
+
+
+def fill_see(h):
+    """Second pass: every row exists now, so pull the other rows' cause and first try in."""
+    at = {r["i"]: r for r in allrows}
+
+    def one(m):
+        r = at.get(m.group(1))
+        if not r:
+            problems.append(f"see: no row {m.group(1)}")
+            return ""
+        return f'<li><b>{E(r["w"])}.</b> {E(r["f"])}. <a href="/{r["c"]}/#{r["i"]}">{E(r["s"])}</a></li>'.replace("..", ".")
+    return re.sub(r"%%SEE:([a-z0-9-]+)%%", one, h)
+
+
 def cells(line):
     return [c.strip().replace("\0", "|") for c in line.strip().replace("\\|", "\0").strip("|").split("|")]
 
@@ -145,16 +233,18 @@ def table(kind, tid, title, lines, slug, refs):
                 inner = f'<span class="sym">{inner}</span><a class="rl" href="/{slug}/#{rid}" aria-label="Link to this row">link</a>'
             tds += f'<td data-h="{E(h)}"{" class=nm" if i == 0 else ""}>{inner}</td>'
         tds += f'<td data-h="Source" class="sc">{"".join(fn(k, refs) for k in good)}{note}</td>'
-        body += f'<tr id="{rid}">{tds}</tr>'
+        dh, do = deep_html(rid, keys, refs)
+        body += f'<tr id="{rid}"{' class="hasdeep"' if dh else ""}>{tds}</tr>{dh}'
         o = {"id": rid, "url": f"{SITE}/{slug}/#{rid}"}
         o.update({snake(h): plain(re.sub(r"^>\s*([a-z0-9-]+)\s*", r"go to \1: ", v) if kind == "TREE" else v) for h, v in zip(cols, vals)})
         o["sources"] = [{"title": src[k]["title"], "url": src[k]["url"], "kind": src[k]["kind"], "opened": src[k]["opened"]} for k in good]
+        o.update(do)
         out.append(o)
         pv = [plain(v) for v in vals]
         fault = cols[:4] == FAULT
         if kind != "TREE":
             allrows.append({"i": rid, "c": slug, "s": pv[0], "w": pv[1] if len(pv) > 1 else "", "f": pv[2] if len(pv) > 2 else "", "n": " - ".join(pv[3:]), "k": 0 if fault else 1,
-                            "h": [] if fault else cols})
+                            "h": [] if fault else cols, **({"d": " ".join(x["cause"] for x in do["other_causes"])} if "other_causes" in do else {})})
     tables.append({"id": tid, "title": title, "slug": slug, "kind": kind.lower(), "rows": out, "columns": cols})
     cls = "tree" if kind == "TREE" else "rows"
     return (f'<section class="mod" id="{tid}"><div class="mod-head"><h2>{E(title)}</h2><p class="meta">{len(rows)} {"steps" if kind == "TREE" else "rows"} · <a href="/{tid}.json">JSON</a></p></div>'
@@ -213,6 +303,11 @@ for p in sorted(glob.glob(f"{R}/parts/*.md")):
     refs = set()
     h = heading_ids(render(md[m.end():].strip(), slug, refs))
     sections.append({**c, "title": m.group(1).strip(), "html": h, "refs": sorted(refs), "words": words(h)})
+for s in sections:
+    s["html"] = fill_see(s["html"])
+    s["words"] = words(s["html"])
+for x in sorted(set(deep) - deep_used):
+    problems.append(f"deep block for a row that does not exist: {x}")
 sections.sort(key=lambda s: s["n"] or 99)
 SL = {s["slug"]: s for s in sections}
 if missing:
@@ -416,11 +511,11 @@ def main():
     sp = os.path.join(R, "STATE.md")
     if os.path.exists(sp):
         st = open(sp, encoding="utf-8").read()
-        auto = (f"<!-- auto -->\nWritten by build.py.\n\n- {len(sections)} pages, {NROWS} rows, {len(tables)} tables, {len(nsrc)} sources used, {WORDS:,} words\n"
+        auto = (f"<!-- auto -->\nWritten by build.py.\n\n- {len(sections)} pages, {NROWS} rows, {len(tables)} tables, {len(nsrc)} sources used, {WORDS:,} words, {len(deep)} rows with a why section\n"
                 + "- Rows per chapter: " + ", ".join(f"{s['slug']} {sum(len(t['rows']) for t in tables if t['slug'] == s['slug'])}" for s in sections)
                 + "\n- Source keys: " + ", ".join(sorted(k for k in src if k not in unused)) + (f"\n- Keys not cited: {', '.join(unused)}" if unused else "") + "\n<!-- /auto -->")
         open(sp, "w", encoding="utf-8").write(re.sub(r"<!-- auto -->.*<!-- /auto -->", lambda m: auto, st, flags=re.S))
-    print(f"built: {len(sections)} pages, {NROWS} rows, {len(tables)} tables, {len(nsrc)} sources, {WORDS:,} words" + (f"; uncited keys: {', '.join(unused)}" if unused else ""))
+    print(f"built: {len(sections)} pages, {NROWS} rows, {len(tables)} tables, {len(nsrc)} sources, {WORDS:,} words, {len(deep)} deep" + (f"; uncited keys: {', '.join(unused)}" if unused else ""))
 
 
 main()

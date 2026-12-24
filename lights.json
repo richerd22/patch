@@ -1,0 +1,692 @@
+[
+ {
+  "id": "ln-gm",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-gm",
+  "symptom": "Nothing lights up, movers still move",
+  "likely_cause": "Grand master is down or blackout is on",
+  "first_try": "Push the grand master up. Turn blackout off",
+  "next_try": "Check sub-masters too",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The grand master sits over everything. On many programs it only pulls down brightness, so movers still pan and change gobo in the dark. That is the giveaway: movement with no light means a master, not a cable."
+  ],
+  "other_causes": [
+   {
+    "cause": "A sub-master is down",
+    "how_to_tell": "One group is dark and the rest are fine",
+    "what_to_do": "Push up the master for that group"
+   },
+   {
+    "cause": "The playback master is down, not the grand master",
+    "how_to_tell": "The output view shows color and position but intensity at zero",
+    "what_to_do": "Raise the playback master"
+   },
+   {
+    "cause": "The cue has no intensity recorded in it",
+    "how_to_tell": "Other cues light up, this one does not",
+    "what_to_do": "Go to a cue that works, fix this one later"
+   }
+  ],
+  "see_rows": [
+   "ln-blind",
+   "ds-cs-enable"
+  ],
+  "more_to_try": [
+   "Look at the desk's output view before you touch the rig. If the numbers are right there, leave the desk alone and go to the cable."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://info.chamsyslighting.com/article/400-no-output"
+  ]
+ },
+ {
+  "id": "ln-blind",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-blind",
+  "symptom": "You change things and nothing happens on the rig",
+  "likely_cause": "Desk is in blind",
+  "first_try": "Turn BLIND off",
+  "next_try": "Check the playback has a cue on it",
+  "sources": [
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: MagicQ not responding",
+    "url": "https://info.chamsyslighting.com/article/401-51-2-magicq-not-responding",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Blind lets you build a look without the room seeing it. The desk works as normal and sends none of it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk is locked",
+    "how_to_tell": "Nothing on the surface responds, not only the faders",
+    "what_to_do": "Unlock it. On MagicQ hold CTRL and press the top left soft button"
+   },
+   {
+    "cause": "You are on the wrong playback page",
+    "how_to_tell": "The faders move but the names on them are not the ones you expect",
+    "what_to_do": "Go back to your page"
+   },
+   {
+    "cause": "Another desk has the rig",
+    "how_to_tell": "The lights hold somebody else's look",
+    "what_to_do": "Find out who else is plugged in"
+   }
+  ],
+  "see_rows": [
+   "fl-prio",
+   "fl-two"
+  ],
+  "more_sources": [
+   "https://info.chamsyslighting.com/article/400-no-output",
+   "https://info.chamsyslighting.com/article/401-51-2-magicq-not-responding",
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting"
+  ]
+ },
+ {
+  "id": "ln-cable1",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-cable1",
+  "symptom": "Every fixture on one line is dead",
+  "likely_cause": "The first cable, from the desk to the first fixture",
+  "first_try": "Swap it",
+  "next_try": "Plug the desk into the second fixture",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DMX runs from one fixture to the next. Everything after a break is cut off. When all of them are dead, the one thing they share is the first cable and the thing it is plugged into."
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk's output port is dead",
+    "how_to_tell": "Your good cable and a good fixture straight on the port still give nothing",
+    "what_to_do": "Use another output and patch the universe to it"
+   },
+   {
+    "cause": "Universe is patched to a different port",
+    "how_to_tell": "Another socket on the desk has the data",
+    "what_to_do": "Move the cable to it"
+   },
+   {
+    "cause": "The first fixture is off and does not pass DMX on",
+    "how_to_tell": "Its screen is dark",
+    "what_to_do": "Power it, or go round it"
+   }
+  ],
+  "see_rows": [
+   "ln-gm",
+   "ln-node-ip",
+   "ln-splitter"
+  ],
+  "more_to_try": [
+   "Carry one fixture and one short cable you trust. Plug them into the desk. That tells you which half of the rig to look at.",
+   "Test a cable with no tester: swap it with one from between two fixtures that work. If the good pair goes bad, bin the cable."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://info.chamsyslighting.com/article/400-no-output",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "id": "ln-half",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-half",
+  "symptom": "Lights work up to a point, then nothing",
+  "likely_cause": "The cable at that point, or the output of the last one that works",
+  "first_try": "Swap that cable",
+  "next_try": "Go round the last working fixture. Join its in and out cables together",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The last fixture that works is getting data. The next one is not. So the fault is one of three things: the output socket on the good one, the cable, or the input socket on the bad one."
+  ],
+  "other_causes": [
+   {
+    "cause": "Output socket on the last good fixture has died",
+    "how_to_tell": "Joining its in and out cables together brings the rest back",
+    "what_to_do": "Move that fixture to the end of the line"
+   },
+   {
+    "cause": "Input on the first dead fixture has died",
+    "how_to_tell": "The ones after it work when you skip it",
+    "what_to_do": "Leave it out of the line"
+   },
+   {
+    "cause": "One of the two data wires is broken",
+    "how_to_tell": "Some fixtures half work or act at random",
+    "what_to_do": "Swap the cable. DMX can limp along with half the pair gone"
+   },
+   {
+    "cause": "The power run stops there too",
+    "how_to_tell": "Screens after that point are dark",
+    "what_to_do": "Look at the power link, not the DMX"
+   }
+  ],
+  "see_rows": [
+   "fl-term",
+   "fl-long"
+  ],
+  "more_to_try": [
+   "Work from the desk end outward and fix one fixture at a time. After each fix, look at the whole line again."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "id": "ln-mode",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-mode",
+  "symptom": "A light half works, or does the wrong thing",
+  "likely_cause": "It is in a different mode from the patch",
+  "first_try": "Set the fixture to the mode in the patch",
+  "next_try": "Copy the menu settings from one that works",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A fixture can use, say, 4 channels in one mode and 7 in another. The desk sends the right numbers to the wrong jobs. Dimmer lands on color, color lands on strobe."
+  ],
+  "other_causes": [
+   {
+    "cause": "The start address is off by a few",
+    "how_to_tell": "Everything is shifted by the same amount",
+    "what_to_do": "Check the address"
+   },
+   {
+    "cause": "Two fixtures overlap",
+    "how_to_tell": "One fader moves something on both",
+    "what_to_do": "Space the addresses out by the number of channels the mode uses"
+   },
+   {
+    "cause": "Wrong profile in the desk",
+    "how_to_tell": "The fixture's menu is right and it is still wrong",
+    "what_to_do": "Pick the profile with the same channel count"
+   }
+  ],
+  "more_to_try": [
+   "Find an identical fixture that works and copy its menu, line by line.",
+   "Make a new empty show, patch only that one fixture, and try it. If it works there, the fault is in your show file."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting"
+  ]
+ },
+ {
+  "id": "ln-addr",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-addr",
+  "symptom": "One light copies another, or answers to the wrong fader",
+  "likely_cause": "Its start address is wrong",
+  "first_try": "Set the address on its menu",
+  "next_try": "Check the next fixture does not overlap it",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each fixture listens from its start address up. Two with the same address do the same thing. Two that overlap share some channels."
+  ],
+  "other_causes": [
+   {
+    "cause": "They were meant to match",
+    "how_to_tell": "The patch shows both at one address",
+    "what_to_do": "Leave it"
+   },
+   {
+    "cause": "It was reset",
+    "how_to_tell": "The menu shows address 1",
+    "what_to_do": "Set it again and write it on tape on the fixture"
+   }
+  ],
+  "see_rows": [
+   "ln-mode",
+   "ln-auto"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting"
+  ]
+ },
+ {
+  "id": "ln-auto",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-auto",
+  "symptom": "A light runs its own show",
+  "likely_cause": "It is on auto, sound or master/slave",
+  "first_try": "Set its menu to DMX",
+  "next_try": "Factory reset it, then set the address again",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-32",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-32",
+  "symptom": "Everything is fine until you add one more fixture",
+  "likely_cause": "Too many on one line. 32 is the limit",
+  "first_try": "Take some off the end",
+  "next_try": "Split the line with a DMX splitter",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The standard allows 32 receivers on one line. Each one loads the signal a little. Past that, it gets too weak to read."
+  ],
+  "other_causes": [
+   {
+    "cause": "The line is not terminated",
+    "how_to_tell": "Adding one more cable is what broke it, not one more fixture",
+    "what_to_do": "Put the terminator on. ETC says a small change like one more cable can tip a line that was only just working"
+   },
+   {
+    "cause": "The new fixture has a bad input",
+    "how_to_tell": "The line is fine with a different fixture in that place",
+    "what_to_do": "Leave that one out"
+   }
+  ],
+  "see_rows": [
+   "fl-mic",
+   "fl-long"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "id": "ln-split",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-split",
+  "symptom": "Lights died after somebody used a Y cable",
+  "likely_cause": "DMX must run from one to the next. A Y split is not allowed",
+  "first_try": "Take the Y out. Chain them",
+  "next_try": "Use a DMX splitter",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-splitter",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-splitter",
+  "symptom": "Everything after the splitter is dead",
+  "likely_cause": "Splitter has no power, or a dead output",
+  "first_try": "Check its power light",
+  "next_try": "Go round it",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-node-ip",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-node-ip",
+  "symptom": "Node is on the network, no output",
+  "likely_cause": "Computer and node are not in the same address range",
+  "first_try": "Set the computer to the node's range with the same mask",
+  "next_try": "ENTTEC nodes fall back to 192.168.0.10. Many others use 2.x.x.x",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two devices talk only if their addresses are in the same range with the same mask. Your laptop may still list the node, because the search uses a broadcast that gets through when normal traffic does not. So finding it does not prove the settings are right."
+  ],
+  "other_causes": [
+   {
+    "cause": "Node got its address from a router and the router is gone",
+    "how_to_tell": "It worked yesterday on another network",
+    "what_to_do": "ENTTEC nodes drop back to 192.168.0.10, mask 255.255.255.0"
+   },
+   {
+    "cause": "Node uses the older Art-Net range",
+    "how_to_tell": "Its label or screen says 2 dot something",
+    "what_to_do": "Set the laptop to 2.x.x.x with mask 255.0.0.0"
+   },
+   {
+    "cause": "Node changed address and the desk still sends to the old one",
+    "how_to_tell": "The desk is set to unicast",
+    "what_to_do": "Type in the new address"
+   },
+   {
+    "cause": "Something else has the laptop's address",
+    "how_to_tell": "It works with everything else unplugged",
+    "what_to_do": "Give the laptop a different last number"
+   }
+  ],
+  "see_rows": [
+   "ln-dupe",
+   "ln-fw",
+   "ln-wifi",
+   "ds-cs-net",
+   "ds-mad-net"
+  ],
+  "more_to_try": [
+   "Strip it down. One computer, one node, one fixture, one cable, no switch, no Wi-Fi. If that works, add things back one at a time. The last thing you added is the fault.",
+   "Read the light on the node. Blinks when you move a fader and the fixture is dark: look after the node. No blink: look before it."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://info.chamsyslighting.com/article/823-setting-up-3rd-party-art-net-nodes-with-magicq-pc",
+   "https://help.madrix.com/m5/html/madrix/hidd_device_page_net.html"
+  ]
+ },
+ {
+  "id": "ln-node-uni",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-node-uni",
+  "symptom": "Output goes to the wrong lights, or nowhere, over Art-Net",
+  "likely_cause": "Art-Net counts from 0. Much software counts from 1",
+  "first_try": "Try the universe one below or one above",
+  "next_try": "Compare net, sub-net and universe on both ends",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: MagicQ PC to output Art-Net or sACN",
+    "url": "https://info.chamsyslighting.com/article/375-setting-up-magicq-pc-to-output-artnet-sacn-pathport-or-shownet",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Art-Net starts counting at universe 0. sACN and a lot of software start at 1. Universe 1 in the desk can be 0 on the wire."
+  ],
+  "other_causes": [
+   {
+    "cause": "Net or sub-net number differs",
+    "how_to_tell": "The universe number matches on both ends and it still fails",
+    "what_to_do": "Compare all three numbers"
+   },
+   {
+    "cause": "grandMA3 is set to send to a different Art-Net number on purpose",
+    "how_to_tell": "Menu, DMX Protocols shows local 1 going out as 11 or similar",
+    "what_to_do": "Change the Art-Net Absolute number, or the node"
+   }
+  ],
+  "see_rows": [
+   "ln-node-ip",
+   "ln-proto"
+  ],
+  "more_to_try": [
+   "Send a test pattern to every channel and look for any light that moves. On MagicQ that is the Ramp test in DMX I/O."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://info.chamsyslighting.com/article/375-setting-up-magicq-pc-to-output-artnet-sacn-pathport-or-shownet",
+   "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html",
+   "https://info.chamsyslighting.com/article/400-no-output"
+  ]
+ },
+ {
+  "id": "ln-fw",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-fw",
+  "symptom": "Laptop sends nothing to the node",
+  "likely_cause": "Firewall",
+  "first_try": "Let the lighting app through on UDP 6454 for Art-Net or 5568 for sACN",
+  "next_try": "Turn the firewall off for a minute to check, then back on",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-wifi",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-wifi",
+  "symptom": "Laptop has Wi-Fi and a cable in, no output",
+  "likely_cause": "It is sending out of the wrong one",
+  "first_try": "Turn Wi-Fi off",
+  "next_try": "Pick the right network card in the app",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: MagicQ PC to output Art-Net or sACN",
+    "url": "https://info.chamsyslighting.com/article/375-setting-up-magicq-pc-to-output-artnet-sacn-pathport-or-shownet",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-proto",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-proto",
+  "symptom": "Node's light blinks but the port gives nothing",
+  "likely_cause": "Port is set to input, or to the other protocol",
+  "first_try": "Set the port to output",
+  "next_try": "Match Art-Net or sACN to the desk",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-dupe",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-dupe",
+  "symptom": "Two new nodes, neither works right",
+  "likely_cause": "They share the address they left the factory with",
+  "first_try": "Unplug one",
+  "next_try": "Give them different addresses, one at a time",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-later",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-later",
+  "symptom": "sACN works, then stops a few minutes in",
+  "likely_cause": "Network switch lost track of who wants the data",
+  "first_try": "Restart the switch, or use a plain one",
+  "next_try": "Switch to Art-Net, or type in the nodes' addresses",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: sACN multicasting and IGMP",
+    "url": "https://support.enttec.com/networking/networking/sacn-multicasting-igmp",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: sACN troubleshooting",
+    "url": "https://info.chamsyslighting.com/article/529-sacn-trouble-shooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On a managed switch, sACN goes only to the ports that asked for it. The switch has to keep asking who still wants it. If nothing does the asking, the list times out and the data stops, some minutes after everything looked fine."
+  ],
+  "other_causes": [
+   {
+    "cause": "Nothing on the network does the asking",
+    "how_to_tell": "Nodes never get anything at all",
+    "what_to_do": "The switch needs an IGMP querier turned on. That is a job for whoever runs the network"
+   },
+   {
+    "cause": "Two devices both do the asking",
+    "how_to_tell": "Lights twitch, lag or drop out",
+    "what_to_do": "Turn one off. Some ChamSys desks have one built in"
+   },
+   {
+    "cause": "Storm control is throttling it",
+    "how_to_tell": "The data rate is low and jerky, not zero",
+    "what_to_do": "Turn it off on those ports"
+   }
+  ],
+  "see_rows": [
+   "fl-storm",
+   "fl-twitch-cs"
+  ],
+  "more_to_try": [
+   "Fall back to Art-Net for the night. ENTTEC's own advice is that it is easier to troubleshoot.",
+   "Or send sACN straight to each node's address instead of to everybody."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://support.enttec.com/networking/networking/sacn-multicasting-igmp",
+   "https://info.chamsyslighting.com/article/529-sacn-trouble-shooting"
+  ]
+ },
+ {
+  "id": "ln-usb",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-usb",
+  "symptom": "USB DMX box does nothing",
+  "likely_cause": "App has not found it, or the output is off",
+  "first_try": "Plug it in again, then turn the output on in the app",
+  "next_try": "Close any other lighting app. Two cannot share it",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The USB box is two things: a device the computer must find and an output the app must open. Either can fail with the other one fine."
+  ],
+  "other_causes": [
+   {
+    "cause": "Another app has it open",
+    "how_to_tell": "It works after a restart with only one app running",
+    "what_to_do": "Close EMU, ELM, Pro Utility or the other lighting app"
+   },
+   {
+    "cause": "The app does not support that box",
+    "how_to_tell": "The box works in other software",
+    "what_to_do": "Try QLC+, which ENTTEC suggests for testing"
+   },
+   {
+    "cause": "Show file is broken",
+    "how_to_tell": "A new empty show works",
+    "what_to_do": "Copy the patch across"
+   },
+   {
+    "cause": "The computer's network ports are getting in the way",
+    "how_to_tell": "Rare, but ENTTEC lists it",
+    "what_to_do": "Turn the network cards off and try"
+   }
+  ],
+  "see_rows": [
+   "lc-cable",
+   "lc-hub",
+   "sb-win-usb"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting"
+  ]
+ },
+ {
+  "id": "ln-one-app",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-one-app",
+  "symptom": "Lights stopped when you opened a second lighting app",
+  "likely_cause": "They are fighting for the port",
+  "first_try": "Close all but one",
+  "next_try": "Rescan in the one you keep",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

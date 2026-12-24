@@ -9624,6 +9624,3049 @@
   ]
  },
  {
+  "table": "lights-tree",
+  "chapter": "lights-not-responding",
+  "id": "lt-gm",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-gm",
+  "ask": "Are the grand master and the playback faders up, and blackout off?",
+  "yes": "go to lt-all: Go on",
+  "no": "Push them up. Turn blackout off",
+  "sources": [
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights-tree",
+  "chapter": "lights-not-responding",
+  "id": "lt-all",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-all",
+  "ask": "Is every fixture dead, not just some?",
+  "yes": "go to lt-power: Go on",
+  "no": "go to lt-first: Some work",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights-tree",
+  "chapter": "lights-not-responding",
+  "id": "lt-power",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-power",
+  "ask": "Do the fixtures have power? Are their screens lit?",
+  "yes": "go to lt-out: Go on",
+  "no": "Find the breaker or fuse. See everything stopped",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights-tree",
+  "chapter": "lights-not-responding",
+  "id": "lt-out",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-out",
+  "ask": "Does the desk's own output view show levels moving?",
+  "yes": "go to lt-node: Go on",
+  "no": "The fault is in the desk: cue, page, blind, patch",
+  "sources": [
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights-tree",
+  "chapter": "lights-not-responding",
+  "id": "lt-node",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-node",
+  "ask": "If there is a network node, does its port light blink when you move a fader?",
+  "yes": "The fault is after the node. Swap the first DMX cable",
+  "no": "The fault is on the network: address, universe, firewall, cable",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights-tree",
+  "chapter": "lights-not-responding",
+  "id": "lt-first",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-first",
+  "ask": "Are the dead ones all after one point in the chain?",
+  "yes": "Swap the cable going into the first dead one. Then go round the fixture before it",
+  "no": "go to lt-mode: Go on",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights-tree",
+  "chapter": "lights-not-responding",
+  "id": "lt-mode",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-mode",
+  "ask": "Is the dead one's address and mode the same as in the desk?",
+  "yes": "Plug it straight into the desk's output with a good cable. If it is still dead, it is the fixture",
+  "no": "Set them to match",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-gm",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-gm",
+  "symptom": "Nothing lights up, movers still move",
+  "likely_cause": "Grand master is down or blackout is on",
+  "first_try": "Push the grand master up. Turn blackout off",
+  "next_try": "Check sub-masters too",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The grand master sits over everything. On many programs it only pulls down brightness, so movers still pan and change gobo in the dark. That is the giveaway: movement with no light means a master, not a cable."
+  ],
+  "other_causes": [
+   {
+    "cause": "A sub-master is down",
+    "how_to_tell": "One group is dark and the rest are fine",
+    "what_to_do": "Push up the master for that group"
+   },
+   {
+    "cause": "The playback master is down, not the grand master",
+    "how_to_tell": "The output view shows color and position but intensity at zero",
+    "what_to_do": "Raise the playback master"
+   },
+   {
+    "cause": "The cue has no intensity recorded in it",
+    "how_to_tell": "Other cues light up, this one does not",
+    "what_to_do": "Go to a cue that works, fix this one later"
+   }
+  ],
+  "see_rows": [
+   "ln-blind",
+   "ds-cs-enable"
+  ],
+  "more_to_try": [
+   "Look at the desk's output view before you touch the rig. If the numbers are right there, leave the desk alone and go to the cable."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://info.chamsyslighting.com/article/400-no-output"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-blind",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-blind",
+  "symptom": "You change things and nothing happens on the rig",
+  "likely_cause": "Desk is in blind",
+  "first_try": "Turn BLIND off",
+  "next_try": "Check the playback has a cue on it",
+  "sources": [
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: MagicQ not responding",
+    "url": "https://info.chamsyslighting.com/article/401-51-2-magicq-not-responding",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Blind lets you build a look without the room seeing it. The desk works as normal and sends none of it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk is locked",
+    "how_to_tell": "Nothing on the surface responds, not only the faders",
+    "what_to_do": "Unlock it. On MagicQ hold CTRL and press the top left soft button"
+   },
+   {
+    "cause": "You are on the wrong playback page",
+    "how_to_tell": "The faders move but the names on them are not the ones you expect",
+    "what_to_do": "Go back to your page"
+   },
+   {
+    "cause": "Another desk has the rig",
+    "how_to_tell": "The lights hold somebody else's look",
+    "what_to_do": "Find out who else is plugged in"
+   }
+  ],
+  "see_rows": [
+   "fl-prio",
+   "fl-two"
+  ],
+  "more_sources": [
+   "https://info.chamsyslighting.com/article/400-no-output",
+   "https://info.chamsyslighting.com/article/401-51-2-magicq-not-responding",
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-cable1",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-cable1",
+  "symptom": "Every fixture on one line is dead",
+  "likely_cause": "The first cable, from the desk to the first fixture",
+  "first_try": "Swap it",
+  "next_try": "Plug the desk into the second fixture",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DMX runs from one fixture to the next. Everything after a break is cut off. When all of them are dead, the one thing they share is the first cable and the thing it is plugged into."
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk's output port is dead",
+    "how_to_tell": "Your good cable and a good fixture straight on the port still give nothing",
+    "what_to_do": "Use another output and patch the universe to it"
+   },
+   {
+    "cause": "Universe is patched to a different port",
+    "how_to_tell": "Another socket on the desk has the data",
+    "what_to_do": "Move the cable to it"
+   },
+   {
+    "cause": "The first fixture is off and does not pass DMX on",
+    "how_to_tell": "Its screen is dark",
+    "what_to_do": "Power it, or go round it"
+   }
+  ],
+  "see_rows": [
+   "ln-gm",
+   "ln-node-ip",
+   "ln-splitter"
+  ],
+  "more_to_try": [
+   "Carry one fixture and one short cable you trust. Plug them into the desk. That tells you which half of the rig to look at.",
+   "Test a cable with no tester: swap it with one from between two fixtures that work. If the good pair goes bad, bin the cable."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://info.chamsyslighting.com/article/400-no-output",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-half",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-half",
+  "symptom": "Lights work up to a point, then nothing",
+  "likely_cause": "The cable at that point, or the output of the last one that works",
+  "first_try": "Swap that cable",
+  "next_try": "Go round the last working fixture. Join its in and out cables together",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The last fixture that works is getting data. The next one is not. So the fault is one of three things: the output socket on the good one, the cable, or the input socket on the bad one."
+  ],
+  "other_causes": [
+   {
+    "cause": "Output socket on the last good fixture has died",
+    "how_to_tell": "Joining its in and out cables together brings the rest back",
+    "what_to_do": "Move that fixture to the end of the line"
+   },
+   {
+    "cause": "Input on the first dead fixture has died",
+    "how_to_tell": "The ones after it work when you skip it",
+    "what_to_do": "Leave it out of the line"
+   },
+   {
+    "cause": "One of the two data wires is broken",
+    "how_to_tell": "Some fixtures half work or act at random",
+    "what_to_do": "Swap the cable. DMX can limp along with half the pair gone"
+   },
+   {
+    "cause": "The power run stops there too",
+    "how_to_tell": "Screens after that point are dark",
+    "what_to_do": "Look at the power link, not the DMX"
+   }
+  ],
+  "see_rows": [
+   "fl-term",
+   "fl-long"
+  ],
+  "more_to_try": [
+   "Work from the desk end outward and fix one fixture at a time. After each fix, look at the whole line again."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-mode",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-mode",
+  "symptom": "A light half works, or does the wrong thing",
+  "likely_cause": "It is in a different mode from the patch",
+  "first_try": "Set the fixture to the mode in the patch",
+  "next_try": "Copy the menu settings from one that works",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A fixture can use, say, 4 channels in one mode and 7 in another. The desk sends the right numbers to the wrong jobs. Dimmer lands on color, color lands on strobe."
+  ],
+  "other_causes": [
+   {
+    "cause": "The start address is off by a few",
+    "how_to_tell": "Everything is shifted by the same amount",
+    "what_to_do": "Check the address"
+   },
+   {
+    "cause": "Two fixtures overlap",
+    "how_to_tell": "One fader moves something on both",
+    "what_to_do": "Space the addresses out by the number of channels the mode uses"
+   },
+   {
+    "cause": "Wrong profile in the desk",
+    "how_to_tell": "The fixture's menu is right and it is still wrong",
+    "what_to_do": "Pick the profile with the same channel count"
+   }
+  ],
+  "more_to_try": [
+   "Find an identical fixture that works and copy its menu, line by line.",
+   "Make a new empty show, patch only that one fixture, and try it. If it works there, the fault is in your show file."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-addr",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-addr",
+  "symptom": "One light copies another, or answers to the wrong fader",
+  "likely_cause": "Its start address is wrong",
+  "first_try": "Set the address on its menu",
+  "next_try": "Check the next fixture does not overlap it",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each fixture listens from its start address up. Two with the same address do the same thing. Two that overlap share some channels."
+  ],
+  "other_causes": [
+   {
+    "cause": "They were meant to match",
+    "how_to_tell": "The patch shows both at one address",
+    "what_to_do": "Leave it"
+   },
+   {
+    "cause": "It was reset",
+    "how_to_tell": "The menu shows address 1",
+    "what_to_do": "Set it again and write it on tape on the fixture"
+   }
+  ],
+  "see_rows": [
+   "ln-mode",
+   "ln-auto"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-auto",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-auto",
+  "symptom": "A light runs its own show",
+  "likely_cause": "It is on auto, sound or master/slave",
+  "first_try": "Set its menu to DMX",
+  "next_try": "Factory reset it, then set the address again",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-32",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-32",
+  "symptom": "Everything is fine until you add one more fixture",
+  "likely_cause": "Too many on one line. 32 is the limit",
+  "first_try": "Take some off the end",
+  "next_try": "Split the line with a DMX splitter",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The standard allows 32 receivers on one line. Each one loads the signal a little. Past that, it gets too weak to read."
+  ],
+  "other_causes": [
+   {
+    "cause": "The line is not terminated",
+    "how_to_tell": "Adding one more cable is what broke it, not one more fixture",
+    "what_to_do": "Put the terminator on. ETC says a small change like one more cable can tip a line that was only just working"
+   },
+   {
+    "cause": "The new fixture has a bad input",
+    "how_to_tell": "The line is fine with a different fixture in that place",
+    "what_to_do": "Leave that one out"
+   }
+  ],
+  "see_rows": [
+   "fl-mic",
+   "fl-long"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-split",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-split",
+  "symptom": "Lights died after somebody used a Y cable",
+  "likely_cause": "DMX must run from one to the next. A Y split is not allowed",
+  "first_try": "Take the Y out. Chain them",
+  "next_try": "Use a DMX splitter",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-splitter",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-splitter",
+  "symptom": "Everything after the splitter is dead",
+  "likely_cause": "Splitter has no power, or a dead output",
+  "first_try": "Check its power light",
+  "next_try": "Go round it",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-node-ip",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-node-ip",
+  "symptom": "Node is on the network, no output",
+  "likely_cause": "Computer and node are not in the same address range",
+  "first_try": "Set the computer to the node's range with the same mask",
+  "next_try": "ENTTEC nodes fall back to 192.168.0.10. Many others use 2.x.x.x",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two devices talk only if their addresses are in the same range with the same mask. Your laptop may still list the node, because the search uses a broadcast that gets through when normal traffic does not. So finding it does not prove the settings are right."
+  ],
+  "other_causes": [
+   {
+    "cause": "Node got its address from a router and the router is gone",
+    "how_to_tell": "It worked yesterday on another network",
+    "what_to_do": "ENTTEC nodes drop back to 192.168.0.10, mask 255.255.255.0"
+   },
+   {
+    "cause": "Node uses the older Art-Net range",
+    "how_to_tell": "Its label or screen says 2 dot something",
+    "what_to_do": "Set the laptop to 2.x.x.x with mask 255.0.0.0"
+   },
+   {
+    "cause": "Node changed address and the desk still sends to the old one",
+    "how_to_tell": "The desk is set to unicast",
+    "what_to_do": "Type in the new address"
+   },
+   {
+    "cause": "Something else has the laptop's address",
+    "how_to_tell": "It works with everything else unplugged",
+    "what_to_do": "Give the laptop a different last number"
+   }
+  ],
+  "see_rows": [
+   "ln-dupe",
+   "ln-fw",
+   "ln-wifi",
+   "ds-cs-net",
+   "ds-mad-net"
+  ],
+  "more_to_try": [
+   "Strip it down. One computer, one node, one fixture, one cable, no switch, no Wi-Fi. If that works, add things back one at a time. The last thing you added is the fault.",
+   "Read the light on the node. Blinks when you move a fader and the fixture is dark: look after the node. No blink: look before it."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://info.chamsyslighting.com/article/823-setting-up-3rd-party-art-net-nodes-with-magicq-pc",
+   "https://help.madrix.com/m5/html/madrix/hidd_device_page_net.html"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-node-uni",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-node-uni",
+  "symptom": "Output goes to the wrong lights, or nowhere, over Art-Net",
+  "likely_cause": "Art-Net counts from 0. Much software counts from 1",
+  "first_try": "Try the universe one below or one above",
+  "next_try": "Compare net, sub-net and universe on both ends",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: MagicQ PC to output Art-Net or sACN",
+    "url": "https://info.chamsyslighting.com/article/375-setting-up-magicq-pc-to-output-artnet-sacn-pathport-or-shownet",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Art-Net starts counting at universe 0. sACN and a lot of software start at 1. Universe 1 in the desk can be 0 on the wire."
+  ],
+  "other_causes": [
+   {
+    "cause": "Net or sub-net number differs",
+    "how_to_tell": "The universe number matches on both ends and it still fails",
+    "what_to_do": "Compare all three numbers"
+   },
+   {
+    "cause": "grandMA3 is set to send to a different Art-Net number on purpose",
+    "how_to_tell": "Menu, DMX Protocols shows local 1 going out as 11 or similar",
+    "what_to_do": "Change the Art-Net Absolute number, or the node"
+   }
+  ],
+  "see_rows": [
+   "ln-node-ip",
+   "ln-proto"
+  ],
+  "more_to_try": [
+   "Send a test pattern to every channel and look for any light that moves. On MagicQ that is the Ramp test in DMX I/O."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://info.chamsyslighting.com/article/375-setting-up-magicq-pc-to-output-artnet-sacn-pathport-or-shownet",
+   "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html",
+   "https://info.chamsyslighting.com/article/400-no-output"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-fw",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-fw",
+  "symptom": "Laptop sends nothing to the node",
+  "likely_cause": "Firewall",
+  "first_try": "Let the lighting app through on UDP 6454 for Art-Net or 5568 for sACN",
+  "next_try": "Turn the firewall off for a minute to check, then back on",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-wifi",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-wifi",
+  "symptom": "Laptop has Wi-Fi and a cable in, no output",
+  "likely_cause": "It is sending out of the wrong one",
+  "first_try": "Turn Wi-Fi off",
+  "next_try": "Pick the right network card in the app",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: MagicQ PC to output Art-Net or sACN",
+    "url": "https://info.chamsyslighting.com/article/375-setting-up-magicq-pc-to-output-artnet-sacn-pathport-or-shownet",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-proto",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-proto",
+  "symptom": "Node's light blinks but the port gives nothing",
+  "likely_cause": "Port is set to input, or to the other protocol",
+  "first_try": "Set the port to output",
+  "next_try": "Match Art-Net or sACN to the desk",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-dupe",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-dupe",
+  "symptom": "Two new nodes, neither works right",
+  "likely_cause": "They share the address they left the factory with",
+  "first_try": "Unplug one",
+  "next_try": "Give them different addresses, one at a time",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-later",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-later",
+  "symptom": "sACN works, then stops a few minutes in",
+  "likely_cause": "Network switch lost track of who wants the data",
+  "first_try": "Restart the switch, or use a plain one",
+  "next_try": "Switch to Art-Net, or type in the nodes' addresses",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: sACN multicasting and IGMP",
+    "url": "https://support.enttec.com/networking/networking/sacn-multicasting-igmp",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: sACN troubleshooting",
+    "url": "https://info.chamsyslighting.com/article/529-sacn-trouble-shooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On a managed switch, sACN goes only to the ports that asked for it. The switch has to keep asking who still wants it. If nothing does the asking, the list times out and the data stops, some minutes after everything looked fine."
+  ],
+  "other_causes": [
+   {
+    "cause": "Nothing on the network does the asking",
+    "how_to_tell": "Nodes never get anything at all",
+    "what_to_do": "The switch needs an IGMP querier turned on. That is a job for whoever runs the network"
+   },
+   {
+    "cause": "Two devices both do the asking",
+    "how_to_tell": "Lights twitch, lag or drop out",
+    "what_to_do": "Turn one off. Some ChamSys desks have one built in"
+   },
+   {
+    "cause": "Storm control is throttling it",
+    "how_to_tell": "The data rate is low and jerky, not zero",
+    "what_to_do": "Turn it off on those ports"
+   }
+  ],
+  "see_rows": [
+   "fl-storm",
+   "fl-twitch-cs"
+  ],
+  "more_to_try": [
+   "Fall back to Art-Net for the night. ENTTEC's own advice is that it is easier to troubleshoot.",
+   "Or send sACN straight to each node's address instead of to everybody."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://support.enttec.com/networking/networking/sacn-multicasting-igmp",
+   "https://info.chamsyslighting.com/article/529-sacn-trouble-shooting"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-usb",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-usb",
+  "symptom": "USB DMX box does nothing",
+  "likely_cause": "App has not found it, or the output is off",
+  "first_try": "Plug it in again, then turn the output on in the app",
+  "next_try": "Close any other lighting app. Two cannot share it",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The USB box is two things: a device the computer must find and an output the app must open. Either can fail with the other one fine."
+  ],
+  "other_causes": [
+   {
+    "cause": "Another app has it open",
+    "how_to_tell": "It works after a restart with only one app running",
+    "what_to_do": "Close EMU, ELM, Pro Utility or the other lighting app"
+   },
+   {
+    "cause": "The app does not support that box",
+    "how_to_tell": "The box works in other software",
+    "what_to_do": "Try QLC+, which ENTTEC suggests for testing"
+   },
+   {
+    "cause": "Show file is broken",
+    "how_to_tell": "A new empty show works",
+    "what_to_do": "Copy the patch across"
+   },
+   {
+    "cause": "The computer's network ports are getting in the way",
+    "how_to_tell": "Rare, but ENTTEC lists it",
+    "what_to_do": "Turn the network cards off and try"
+   }
+  ],
+  "see_rows": [
+   "lc-cable",
+   "lc-hub",
+   "sb-win-usb"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting"
+  ]
+ },
+ {
+  "table": "lights",
+  "chapter": "lights-not-responding",
+  "id": "ln-one-app",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ln-one-app",
+  "symptom": "Lights stopped when you opened a second lighting app",
+  "likely_cause": "They are fighting for the port",
+  "first_try": "Close all but one",
+  "next_try": "Rescan in the one you keep",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-ma3-onpc",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ma3-onpc",
+  "symptom": "grandMA3 onPC runs but no DMX comes out",
+  "likely_cause": "onPC gives no output without grandMA3 hardware to unlock it",
+  "first_try": "Plug in the wing, node or key",
+  "next_try": "No hardware, no output. Use another desk",
+  "sources": [
+   {
+    "title": "grandMA3 2.5 quick start: output DMX",
+    "url": "https://help.malighting.com/grandMA3/2.5/HTML/qsg_output_dmx.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The onPC software runs on any computer and its output is locked. It opens up when it finds grandMA3 hardware. This is true for Art-Net and sACN too, not only for the sockets."
+  ],
+  "other_causes": [
+   {
+    "cause": "Hardware is there but not in the session",
+    "how_to_tell": "The Network menu lists it outside the session",
+    "what_to_do": "Invite it in"
+   },
+   {
+    "cause": "You are over the limit",
+    "how_to_tell": "Some fixtures work and the last ones do not",
+    "what_to_do": "onPC stops at 4,096 parameters"
+   }
+  ],
+  "see_rows": [
+   "ds-ma3-enable",
+   "ds-ma3-port"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.5/HTML/qsg_output_dmx.html"
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-ma3-enable",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ma3-enable",
+  "symptom": "grandMA3: Art-Net or sACN is set up, nothing arrives",
+  "likely_cause": "Enable Output is off",
+  "first_try": "Menu, DMX Protocols. Turn Enable Output on",
+  "next_try": "Check the line is Enabled, and the local universe and amount are right",
+  "sources": [
+   {
+    "title": "grandMA3 2.3 manual: Transmit DMX using Art-Net",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two switches have to be on. One is on each line you add, called Enabled. The other is for the whole protocol, called Enable Output."
+  ],
+  "other_causes": [
+   {
+    "cause": "This station is not the master",
+    "how_to_tell": "Another console is in the session",
+    "what_to_do": "Only the Global Master sends Art-Net. Look at that one"
+   },
+   {
+    "cause": "Unicast line has an old address in it",
+    "how_to_tell": "One device is dead, the broadcast ones are fine",
+    "what_to_do": "Fix the Destination IP"
+   },
+   {
+    "cause": "Too few universes on the line",
+    "how_to_tell": "Universe 1 works, 6 does not",
+    "what_to_do": "Raise Amount"
+   }
+  ],
+  "see_rows": [
+   "ds-ma3-idle",
+   "ds-ma3-onpc",
+   "ln-node-uni",
+   "ln-node-ip"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html"
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-ma3-idle",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ma3-idle",
+  "symptom": "grandMA3 on its own, not in a session, no Art-Net",
+  "likely_cause": "It is Idle Master, and that is set not to send",
+  "first_try": "Turn on \"Send Art-Net if Idle Master\"",
+  "next_try": "Or start a session",
+  "sources": [
+   {
+    "title": "grandMA3 2.3 manual: Transmit DMX using Art-Net",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-ma3-port",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ma3-port",
+  "symptom": "grandMA3: a DMX socket does nothing",
+  "likely_cause": "The port has the wrong universe, or is an input",
+  "first_try": "Menu, Connector Configuration",
+  "next_try": "Try another socket",
+  "sources": [
+   {
+    "title": "grandMA3 2.4 manual: DMX port configuration",
+    "url": "https://help.malighting.com/grandMA3/2.4/HTML/dmx_port_config.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3 2.5 quick start: output DMX",
+    "url": "https://help.malighting.com/grandMA3/2.5/HTML/qsg_output_dmx.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-cs-net",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-net",
+  "symptom": "MagicQ on a PC flashes \"invalid net\"",
+  "likely_cause": "The address in MagicQ is not the computer's",
+  "first_try": "Setup, View Settings, Network. Double-click the IP address and pick the right card",
+  "next_try": "Check the mask is 255.0.0.0",
+  "sources": [
+   {
+    "title": "ChamSys: Invalid net",
+    "url": "https://info.chamsyslighting.com/article/63-invalid-net",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-cs-enable",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-enable",
+  "symptom": "MagicQ: Outputs Window looks right, no light",
+  "likely_cause": "Universe is not enabled",
+  "first_try": "Setup, View DMX I/O. Set the type, set it to Enabled",
+  "next_try": "Set the test field to Ramp and watch the rig",
+  "sources": [
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: setting up other makers' Art-Net nodes",
+    "url": "https://info.chamsyslighting.com/article/823-setting-up-3rd-party-art-net-nodes-with-magicq-pc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-cs-mac",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-mac",
+  "symptom": "MagicQ on a Mac sends nothing, though Local Network is switched on",
+  "likely_cause": "Versions 1.9.8.3 and earlier are not signed, so macOS ignores the switch",
+  "first_try": "Update to a stable 1.9.9 or later",
+  "next_try": "Use a Windows laptop",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ on Mac, no network devices",
+    "url": "https://info.chamsyslighting.com/article/855-magicq-on-mac-no-network-devices-and-check-local-network-warning-1983-and-earlier",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-cs-frozen",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-frozen",
+  "symptom": "MagicQ desk ignores you",
+  "likely_cause": "Look at the clock on the status display. If it moves, the desk is fine",
+  "first_try": "Masters up, right page, desk not locked",
+  "next_try": "If the clock has stopped, restart it",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ not responding",
+    "url": "https://info.chamsyslighting.com/article/401-51-2-magicq-not-responding",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A desk that looks frozen may only be ignoring you. The clock is the test. If it ticks, the program is alive and something is set to stop you."
+  ],
+  "other_causes": [
+   {
+    "cause": "Button test mode is on",
+    "how_to_tell": "Buttons light up and do nothing else",
+    "what_to_do": "Press CTRL, ALT and SHIFT together. Older MQ100 desks use the two SHIFT buttons"
+   },
+   {
+    "cause": "Desk is locked",
+    "how_to_tell": "Top left soft button with CTRL changes it",
+    "what_to_do": "Unlock"
+   },
+   {
+    "cause": "Front panel has lost the computer",
+    "how_to_tell": "All ten S buttons flash blue",
+    "what_to_do": "Use a mouse and an outside screen"
+   }
+  ],
+  "see_rows": [
+   "ds-cs-slow",
+   "ds-cs-blank"
+  ],
+  "more_sources": [
+   "https://info.chamsyslighting.com/article/401-51-2-magicq-not-responding",
+   "https://info.chamsyslighting.com/article/412-51-10-all-10-s-buttons-flashing-blue"
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-cs-slow",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-slow",
+  "symptom": "MagicQ is slow",
+  "likely_cause": "Too much open, or it is saving to a stick",
+  "first_try": "SHIFT and CLOSE. Take USB sticks out",
+  "next_try": "Turn off the link to media servers",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ responding slowly",
+    "url": "https://info.chamsyslighting.com/article/402-51-3-magicq-responding-slowly",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-cs-blank",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-blank",
+  "symptom": "MagicQ screen is blank",
+  "likely_cause": "Screen is asleep, off or locked",
+  "first_try": "Press SHIFT",
+  "next_try": "Hold CTRL and press the X soft button. CTRL and A locks and unlocks",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ console blank screen",
+    "url": "https://info.chamsyslighting.com/article/408-51-6-magicq-console-blank-screen",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-cs-blue",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-blue",
+  "symptom": "MagicQ: all ten S buttons flash blue",
+  "likely_cause": "The front panel has lost the computer inside",
+  "first_try": "Plug in a mouse and a screen and run it from those",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "ChamSys: all 10 S buttons flashing blue",
+    "url": "https://info.chamsyslighting.com/article/412-51-10-all-10-s-buttons-flashing-blue",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-avo-grey",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-avo-grey",
+  "symptom": "Avolites Titan on a PC stays on the pulsing grey screen",
+  "likely_cause": "Antivirus, firewall, the wrong key for the app, or another program using its ports",
+  "first_try": "Close other programs and try again",
+  "next_try": "Turn off the Intel Graphics Command Center service and restart",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Titan starts a service in the background and talks to it over network ports. If anything else holds those ports, or a firewall blocks them, the start screen pulses for ever."
+  ],
+  "other_causes": [
+   {
+    "cause": "Intel Graphics Command Center has the ports",
+    "how_to_tell": "Its service shows in Task Manager",
+    "what_to_do": "Disable the service and restart. The maker says it can come in with a Windows update"
+   },
+   {
+    "cause": "Wrong license file on the key",
+    "how_to_tell": "It started happening with version 12 or later",
+    "what_to_do": "Import the right token"
+   },
+   {
+    "cause": "The key does not match the app",
+    "how_to_tell": "An Editor key with the Mobile app, for example",
+    "what_to_do": "Open the app that key is for. An Editor key runs Simulator or Titan Go"
+   },
+   {
+    "cause": "Files are missing",
+    "how_to_tell": "Only one Titan icon on the taskbar",
+    "what_to_do": "Install it again"
+   },
+   {
+    "cause": "Alienware laptop",
+    "how_to_tell": "Alienware Command Center is installed",
+    "what_to_do": "Use a different computer. The maker has no fix listed"
+   }
+  ],
+  "more_to_try": [
+   "The maker's advice is a Windows PC kept for this one job, off the internet, with antivirus and firewall off."
+  ],
+  "more_sources": [
+   "https://www.avolites.com/support/troubleshooting/"
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-avo-touch",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-avo-touch",
+  "symptom": "Avolites touch screen jumps about",
+  "likely_cause": "Dirt in the edges of the screen",
+  "first_try": "Clean the edges with a brush or a business card",
+  "next_try": "Calibrate",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-avo-dongle",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-avo-dongle",
+  "symptom": "Titan One or Mobile cannot find its dongle after an update",
+  "likely_cause": "Not enough power from that USB port, or the update itself",
+  "first_try": "Use a USB port on the back of the computer, with a short cable",
+  "next_try": "The maker has a document for the update case. It is on their page",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-mad-net",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-mad-net",
+  "symptom": "MADRIX 5 sends no Art-Net",
+  "likely_cause": "It only reads the network settings when it starts",
+  "first_try": "Restart MADRIX after any change to the network",
+  "next_try": "Check the Windows firewall, then Preferences, Device Manager, Art-Net",
+  "sources": [
+   {
+    "title": "MADRIX 5: network device page",
+    "url": "https://help.madrix.com/m5/html/madrix/hidd_device_page_net.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-mad-add",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-mad-add",
+  "symptom": "MADRIX 5 does not list a node",
+  "likely_cause": "Not every node answers its search",
+  "first_try": "Add the node by hand",
+  "next_try": "Check the two addresses are different and in the same range",
+  "sources": [
+   {
+    "title": "MADRIX 5: network device page",
+    "url": "https://help.madrix.com/m5/html/madrix/hidd_device_page_net.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-hog",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-hog",
+  "symptom": "Hog: no Art-Net from the console",
+  "likely_cause": "Patch, or its processor is not running",
+  "first_try": "Setup, Network. It should say Outputs Active",
+  "next_try": "Log off. In the start window settings, turn \"run processor\" on",
+  "sources": [
+   {
+    "title": "ETC Hog: No Art-Net output from the Fixture Net port",
+    "url": "https://etcconnect.com/webdocs/Controls/HOG/HTML/en/sect_no_artnet_output.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-ss-serato",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ss-serato",
+  "symptom": "SoundSwitch says Not Connected with Serato open",
+  "likely_cause": "Serato has not accepted it as a remote",
+  "first_try": "Open SoundSwitch first. In Serato, Expansion Packs, External Control, turn SoundSwitch on",
+  "next_try": "Switch from Performance Mode to Edit Mode and back",
+  "sources": [
+   {
+    "title": "SoundSwitch: Serato performance mode troubleshooting",
+    "url": "https://support.soundswitch.com/en/support/solutions/articles/69000843899-soundswitch-serato-dj-pro-performance-mode-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "SoundSwitch reaches Serato over the computer's own network, as a remote control. Anything that blocks local network traffic breaks it, even with no cable in."
+  ],
+  "other_causes": [
+   {
+    "cause": "Input type is wrong",
+    "how_to_tell": "SoundSwitch preferences do not say Serato",
+    "what_to_do": "Set it"
+   },
+   {
+    "cause": "Windows firewall",
+    "how_to_tell": "It never connects, on any day",
+    "what_to_do": "Allow SoundSwitch on private and public networks"
+   },
+   {
+    "cause": "Bonjour is not running",
+    "how_to_tell": "Windows only. Look in Services",
+    "what_to_do": "Start it, or install it"
+   },
+   {
+    "cause": "Antivirus",
+    "how_to_tell": "It connects with the antivirus on silent",
+    "what_to_do": "Add an exception"
+   }
+  ],
+  "see_rows": [
+   "ds-ss-mac",
+   "ds-ss-onedeck"
+  ],
+  "more_sources": [
+   "https://support.soundswitch.com/en/support/solutions/articles/69000843899-soundswitch-serato-dj-pro-performance-mode-troubleshooting"
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-ss-mac",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ss-mac",
+  "symptom": "SoundSwitch will not connect on a Mac",
+  "likely_cause": "macOS is blocking it",
+  "first_try": "Privacy & Security, Local Network. Turn on SoundSwitch and Serato",
+  "next_try": "Restart both",
+  "sources": [
+   {
+    "title": "SoundSwitch: Serato performance mode troubleshooting",
+    "url": "https://support.soundswitch.com/en/support/solutions/articles/69000843899-soundswitch-serato-dj-pro-performance-mode-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-ss-onedeck",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ss-onedeck",
+  "symptom": "SoundSwitch follows only one deck",
+  "likely_cause": "Fader setting",
+  "first_try": "In its preferences, choose Upfader Only. External Mixer off for Deck 1-2 mode",
+  "next_try": "Open all the upfaders",
+  "sources": [
+   {
+    "title": "SoundSwitch: Serato performance mode troubleshooting",
+    "url": "https://support.soundswitch.com/en/support/solutions/articles/69000843899-soundswitch-serato-dj-pro-performance-mode-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "desks",
+  "chapter": "lights-not-responding",
+  "id": "ds-ss-engine",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ss-engine",
+  "symptom": "Engine Lighting does nothing",
+  "likely_cause": "Wrong project picked",
+  "first_try": "Pick the drive, then the project and venue you exported",
+  "next_try": "Export again",
+  "sources": [
+   {
+    "title": "SoundSwitch: Engine Lighting troubleshooting",
+    "url": "https://support.soundswitch.com/en/support/solutions/articles/69000844853-soundswitch-engine-lighting-performance-mode-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-term",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-term",
+  "symptom": "Lights twitch at random, worse at the end of the line",
+  "likely_cause": "No terminator on the last fixture",
+  "first_try": "Put a 120 ohm terminator in the last DMX out",
+  "next_try": "Shorten the line",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DMX is a fast signal on a long wire. With nothing at the far end to soak it up, it bounces back and lands on top of the next bit. The fixtures read garbage now and then and twitch. A 120 ohm resistor across the two data pins at the end stops the bounce."
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody added a cable",
+    "how_to_tell": "It was fine until tonight",
+    "what_to_do": "Terminate it, then look at the new cable"
+   },
+   {
+    "cause": "One half of the data pair is broken",
+    "how_to_tell": "It gets worse when you move one cable",
+    "what_to_do": "Swap that cable"
+   },
+   {
+    "cause": "The terminator is in the wrong place",
+    "how_to_tell": "It is in the middle, not in the last DMX out",
+    "what_to_do": "Move it to the last fixture"
+   }
+  ],
+  "see_rows": [
+   "fl-mic",
+   "fl-long",
+   "fl-two",
+   "fl-rdm"
+  ],
+  "more_to_try": [
+   "No terminator in the bag: shorten the line by taking fixtures off the end until it calms down.",
+   "Remote setup over RDM fails first when the end is not terminated. If the desk cannot find fixtures it could find before, look at the terminator."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-mic",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-mic",
+  "symptom": "Flicker on a line made of microphone cable",
+  "likely_cause": "Wrong cable. DMX needs 120 ohm cable",
+  "first_try": "Swap in DMX cable",
+  "next_try": "Label it so it does not come back",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-cable",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-cable",
+  "symptom": "One line flickers when somebody walks past or the bass hits",
+  "likely_cause": "Loose pin or a damaged cable",
+  "first_try": "Swap the cable before the first bad fixture",
+  "next_try": "Swap a suspect with a cable from between two good fixtures. If the fault moves, it is the cable",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-long",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-long",
+  "symptom": "Flicker starts when you add fixtures",
+  "likely_cause": "Line is too long, or has over 32 on it",
+  "first_try": "Take some off",
+  "next_try": "Add a splitter",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-two",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-two",
+  "symptom": "Lights flicker or jump between two looks",
+  "likely_cause": "Two desks are sending to the same universe",
+  "first_try": "Turn one off",
+  "next_try": "On the node, turn merge on. ENTTEC nodes take two sources, no more",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A node with two sources merges them or swaps between them. If merge is off, or there are three sources, it flips from one to the other many times a second."
+  ],
+  "other_causes": [
+   {
+    "cause": "A media server or a show laptop is still sending",
+    "how_to_tell": "The flicker is in a pattern, or a color you did not choose",
+    "what_to_do": "Close its output"
+   },
+   {
+    "cause": "Your own desk is sending twice, on two protocols",
+    "how_to_tell": "The node is set to merge Art-Net and sACN",
+    "what_to_do": "Turn one off"
+   },
+   {
+    "cause": "Both sources have the same address",
+    "how_to_tell": "Merge is on and it still flips",
+    "what_to_do": "Change one address. Merging needs two different ones"
+   }
+  ],
+  "see_rows": [
+   "fl-stuck50",
+   "fl-prio"
+  ],
+  "more_to_try": [
+   "Unplug every source but one at the switch. Then add them back until it starts."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting"
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-stuck50",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-stuck50",
+  "symptom": "A light will not go below a level, whatever you do",
+  "likely_cause": "Another source is holding it up. The highest one wins",
+  "first_try": "Find the other source and take it to zero",
+  "next_try": "On sACN, give your desk the higher priority",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With highest-takes-precedence merging, the loudest number wins on each channel. If a forgotten desk sends 50 per cent, you can go up but never below 50."
+  ],
+  "other_causes": [
+   {
+    "cause": "A sub-master or a running cue in your own desk",
+    "how_to_tell": "The output view shows the level",
+    "what_to_do": "Release it"
+   }
+  ],
+  "see_rows": [
+   "fl-two",
+   "fl-prio"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://info.chamsyslighting.com/article/400-no-output"
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-prio",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-prio",
+  "symptom": "Somebody else's desk has the rig and yours does nothing, on sACN",
+  "likely_cause": "Their priority is higher. The range is 1 to 200 and the usual is 100",
+  "first_try": "Ask them to release it",
+  "next_try": "Set yours higher, once you both agree",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-rdm",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-rdm",
+  "symptom": "Old fixtures flicker on a new node",
+  "likely_cause": "The node sends RDM. Old fixtures cannot make sense of it",
+  "first_try": "Turn RDM off on that port",
+  "next_try": "Put old fixtures on their own line",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "RDM is a two-way message slipped in between normal DMX. Fixtures built before it was added to the standard may read it as light levels."
+  ],
+  "other_causes": [
+   {
+    "cause": "Speed, not RDM",
+    "how_to_tell": "Still flickers with RDM off",
+    "what_to_do": "Lower the output speed"
+   },
+   {
+    "cause": "No terminator",
+    "how_to_tell": "Several makes flicker, not only old ones",
+    "what_to_do": "Fit one"
+   }
+  ],
+  "more_to_try": [
+   "ENTTEC's DMX USB Pro has two firmwares, one with RDM and one without. The Pro Mk2 cannot turn it off."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-speed",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-speed",
+  "symptom": "One make of fixture flickers, the rest do not",
+  "likely_cause": "It cannot keep up with the DMX speed",
+  "first_try": "Turn the output speed or frame rate down",
+  "next_try": "ETC gear has Max, Fast, Medium and Slow. Go down one at a time",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: DMX speed",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX_Speed",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The standard allows a wide range of timing. Some fixtures cannot follow all of it. They work on one desk and flicker on another, and neither is broken."
+  ],
+  "other_causes": [
+   {
+    "cause": "The USB adapter's timing wobbles",
+    "how_to_tell": "Flicker follows how busy the laptop is",
+    "what_to_do": "Close programs, or use a better interface"
+   }
+  ],
+  "see_rows": [
+   "fl-rdm",
+   "fl-term",
+   "fl-direct"
+  ],
+  "more_to_try": [
+   "Put the fussy ones on their own universe and slow only that one down."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+   "https://support.etcconnect.com/ETC/FAQ/DMX_Speed",
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting"
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-opendmx",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-opendmx",
+  "symptom": "Flicker only from a cheap USB DMX adapter",
+  "likely_cause": "The computer makes the timing itself and it wobbles",
+  "first_try": "Close other programs",
+  "next_try": "Use an interface that makes its own timing",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-splitter",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-splitter",
+  "symptom": "Everything behind one splitter flickers",
+  "likely_cause": "Splitter",
+  "first_try": "Go round it for a minute",
+  "next_try": "Replace it",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-direct",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-direct",
+  "symptom": "One fixture still acts up on its own with a good cable",
+  "likely_cause": "The fixture's own DMX input is damaged",
+  "first_try": "Take it out of the chain. Join the cables across",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-ground",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-ground",
+  "symptom": "Flicker between gear on two different power feeds",
+  "likely_cause": "The two ends do not agree on ground",
+  "first_try": "Put an isolated splitter between them",
+  "next_try": "Ask the electrician about the two feeds. Never lift the earth",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DMX reads the difference between two wires but still needs both ends to agree roughly on zero. If one end is tied to earth and the other floats, or two feeds sit at different levels, the reading goes wrong."
+  ],
+  "other_causes": [
+   {
+    "cause": "Splitter in the middle has died",
+    "how_to_tell": "Skip it and the flicker stops",
+    "what_to_do": "Replace it"
+   }
+  ],
+  "when_to_stop": [
+   "Do not cut or tape over an earth pin to stop flicker. The earth is what keeps a faulty fixture from killing someone. An electrician looks at the feeds."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-jerky",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-jerky",
+  "symptom": "Fades step instead of gliding",
+  "likely_cause": "Network is too busy",
+  "first_try": "Send to each node's own address, not to everybody",
+  "next_try": "Get Wi-Fi out of the path",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In broadcast mode every node has to read every universe, wanted or not. Small nodes run out of time and drop frames. Fades turn into steps."
+  ],
+  "other_causes": [
+   {
+    "cause": "A slow link in the path",
+    "how_to_tell": "One old 100 Mbit switch or port",
+    "what_to_do": "Go round it"
+   },
+   {
+    "cause": "Wi-Fi in the path",
+    "how_to_tell": "Worse when the room fills",
+    "what_to_do": "Run a cable"
+   },
+   {
+    "cause": "Switches chained one after another",
+    "how_to_tell": "Only the far end is jerky",
+    "what_to_do": "Bring each back to one main switch"
+   }
+  ],
+  "see_rows": [
+   "fl-frozen",
+   "fl-storm"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting"
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-frozen",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-frozen",
+  "symptom": "Lights freeze on the last look when the whole rig runs",
+  "likely_cause": "Network or node is overloaded",
+  "first_try": "Fewer universes to each node",
+  "next_try": "Look for a slow 100 Mbit link in the middle",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-storm",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-storm",
+  "symptom": "Nodes drop out on a managed switch",
+  "likely_cause": "Storm control is throwing the lighting data away",
+  "first_try": "Use a plain switch",
+  "next_try": "Turn storm control off on the lighting ports",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-twitch-cs",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-twitch-cs",
+  "symptom": "Lights twitch or lag on sACN with a ChamSys desk on a managed network",
+  "likely_cause": "Two devices are both trying to run the multicast",
+  "first_try": "Turn IGMP snooping off in the desk, where it can be",
+  "next_try": "Type the nodes' addresses into Setup, DMX I/O",
+  "sources": [
+   {
+    "title": "ChamSys: sACN troubleshooting",
+    "url": "https://info.chamsyslighting.com/article/529-sacn-trouble-shooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "flicker",
+  "chapter": "lights-flickering",
+  "id": "fl-wrongdim",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-wrongdim",
+  "symptom": "An LED lamp flickers on a wall dimmer",
+  "likely_cause": "That lamp and dimmer do not match",
+  "first_try": "Full or off",
+  "next_try": "Swap the lamp for one made to dim",
+  "sources": [
+   {
+    "title": "Epilepsy Society: Photosensitive epilepsy",
+    "url": "https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-alarm",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-alarm",
+  "symptom": "Fire alarm went off with haze in the room",
+  "likely_cause": "Some detectors, mostly the optical kind, read haze as smoke",
+  "first_try": "Follow the fire plan. Stop the machine",
+  "next_try": "Tell the person in charge of fire safety what was running and since when",
+  "sources": [
+   {
+    "title": "4Wall: Will haze set off fire alarms or smoke detectors",
+    "url": "https://www.4wall.com/help/will-haze-set-off-fire-alarms-or-smoke-detectors--n-185",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An optical detector looks for particles that scatter light. Haze is exactly that. The detector cannot tell the difference."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a real fire",
+    "how_to_tell": "You cannot tell from the booth",
+    "what_to_do": "Treat it as one until the person in charge says otherwise"
+   },
+   {
+    "cause": "Haze drifted into a corridor or another room",
+    "how_to_tell": "The panel names a zone that is not yours",
+    "what_to_do": "Tell them which way the air was moving"
+   },
+   {
+    "cause": "Residue on the detector from months of haze",
+    "how_to_tell": "It goes off with less haze than before",
+    "what_to_do": "The alarm company cleans it. Not you"
+   }
+  ],
+  "more_to_try": [
+   "Before the next show, ask for a test with haze running and the alarm company told. Use as little as gives you the look."
+  ],
+  "when_to_stop": [
+   "Only the building owner and the authority can change how the alarm treats haze, and only with a fire watch in place. Nobody covers, unplugs or isolates a detector to save a show."
+  ],
+  "more_sources": [
+   "https://www.4wall.com/help/will-haze-set-off-fire-alarms-or-smoke-detectors--n-185",
+   "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-warm",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-warm",
+  "symptom": "Machine does nothing and it has just been turned on",
+  "likely_cause": "It is still heating up",
+  "first_try": "Wait for the ready light",
+  "next_try": "If it never gets ready, service",
+  "sources": [
+   {
+    "title": "High End Systems: FQ-100, no output but heats up",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/FQ-100/No_output%2C_but_heats_up",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-empty",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-empty",
+  "symptom": "Machine is ready, no fog",
+  "likely_cause": "No fluid, or the pickup tube is out of it",
+  "first_try": "Fill it with the fluid the maker names",
+  "next_try": "Check the tube reaches the bottom",
+  "sources": [
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-air",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-air",
+  "symptom": "Bottle is full and nothing is drawn up",
+  "likely_cause": "Cracked tube, so it pulls air",
+  "first_try": "Look along the tube from the cap to the machine",
+  "next_try": "Replace the tube",
+  "sources": [
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-pump",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-pump",
+  "symptom": "Machine says ready, you press go, no fog and no fluid moves",
+  "likely_cause": "The pump has failed, or the heater is blocked",
+  "first_try": "Turn it off. Use another machine",
+  "next_try": "Service. The maker tests the pump first, then replaces the heater",
+  "sources": [
+   {
+    "title": "High End Systems: FQ-100, no output but heats up",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/FQ-100/No_output%2C_but_heats_up",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two parts do the work. A pump pushes fluid. A heater turns it into fog. \"Ready\" only tells you the heater is hot. It says nothing about the pump."
+  ],
+  "other_causes": [
+   {
+    "cause": "Heater is clogged",
+    "how_to_tell": "You hear the pump and fluid does not get through",
+    "what_to_do": "Workshop job. On the FQ-100 the heater gets replaced"
+   },
+   {
+    "cause": "Tube is split",
+    "how_to_tell": "Air bubbles in the tube, no fluid",
+    "what_to_do": "Replace the tube"
+   },
+   {
+    "cause": "Wrong fluid has gummed it up",
+    "how_to_tell": "Somebody topped it up from an unmarked bottle",
+    "what_to_do": "Stop using it. Read the maker's fluid list"
+   }
+  ],
+  "see_rows": [
+   "hz-warm",
+   "hz-empty",
+   "hz-air",
+   "hz-dmx"
+  ],
+  "when_to_stop": [
+   "Do not open a hot machine in the booth. The tests in the maker's guide are for a bench."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/HES/Atmospherics/FQ-100/No_output%2C_but_heats_up",
+   "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+   "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-silent",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-silent",
+  "symptom": "High End Systems HQ-100 makes no noise at all when on",
+  "likely_cause": "Its air pump should be running",
+  "first_try": "Check the power",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-spit",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-spit",
+  "symptom": "Hazer spits fluid",
+  "likely_cause": "The heat exchanger is not working",
+  "first_try": "Turn it off. Dry the floor",
+  "next_try": "Service. There is nothing inside for a user to fix",
+  "sources": [
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-dmx",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-dmx",
+  "symptom": "Machine works from its own button, not from the desk",
+  "likely_cause": "DMX address or mode",
+  "first_try": "Set both on its menu",
+  "next_try": "See lights not responding",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-thick",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-thick",
+  "symptom": "Room is too thick to see across",
+  "likely_cause": "Too much for too long",
+  "first_try": "Turn it down. Give it time to clear",
+  "next_try": "If you cannot see an exit sign, stop and tell the person in charge",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Haze builds up. What looked right at doors is too much two hours later if the output never changed and the air is not moving."
+  ],
+  "more_to_try": [
+   "Ask the building to run its extraction, away from the crowd and the stage."
+  ],
+  "when_to_stop": [
+   "If you cannot see an exit sign or its light from the floor, turn the machine off. Exits have to stay visible."
+  ],
+  "more_sources": [
+   "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+   "https://www.hse.gov.uk/pubns/etis3.pdf"
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-gone",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-gone",
+  "symptom": "Haze will not hang",
+  "likely_cause": "Air conditioning, an open door, or the weather",
+  "first_try": "Move the machine so the air carries it where you want",
+  "next_try": "More haze is the last thing to try",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Haze goes where the air goes. The same machine at the same setting gives a different room when the weather, the crowd or the air handling changes."
+  ],
+  "other_causes": [
+   {
+    "cause": "Doors opened",
+    "how_to_tell": "It thins out at the same time each night, when people arrive or leave",
+    "what_to_do": "Expect it. Change the output for that part of the night only"
+   },
+   {
+    "cause": "The machine is not putting out what it used to",
+    "how_to_tell": "You have been turning it up week by week",
+    "what_to_do": "It needs cleaning. The Ontario guide lists rising use as a warning sign"
+   }
+  ],
+  "more_to_try": [
+   "Write down the setting, the time and the result. Compare next time."
+  ],
+  "more_sources": [
+   "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-floor",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-floor",
+  "symptom": "Floor is slippery near the machine",
+  "likely_cause": "Fluid fallout or condensation",
+  "first_try": "Dry it now",
+  "next_try": "Move the machine. Check it for leaks after the show",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-ill",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-ill",
+  "symptom": "Somebody is coughing or feels ill",
+  "likely_cause": "A reaction to the haze",
+  "first_try": "Get them to fresh air. Get the first aider",
+  "next_try": "Follow the first aid part of the fluid's safety data sheet",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-fluid",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-fluid",
+  "symptom": "New fluid smells wrong, or the machine smokes",
+  "likely_cause": "Wrong fluid for that machine",
+  "first_try": "Turn it off",
+  "next_try": "Only the fluid the maker lists. The wrong one can catch fire or give off something toxic",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-ice",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-ice",
+  "symptom": "Dry ice or CO2 in a low or closed space",
+  "likely_cause": "The gas pushes the air out. People can pass out",
+  "first_try": "Get everybody out of it. Get air in",
+  "next_try": "Do not run it there again. A trained person sets the limits",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-cryo-burn",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-cryo-burn",
+  "symptom": "Burn from dry ice or a cold jet",
+  "likely_cause": "Frostbite",
+  "first_try": "First aider, now",
+  "next_try": "Trained people and gloves only",
+  "sources": [
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze",
+  "chapter": "haze-and-fog",
+  "id": "hz-lens",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-lens",
+  "symptom": "Lights and projectors get dim over some weeks",
+  "likely_cause": "Residue on the glass",
+  "first_try": "Clean the lenses",
+  "next_try": "Clean on a schedule. It lands on fire sensors too, so tell whoever looks after them",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze-who",
+  "chapter": "haze-and-fog",
+  "id": "hw-detector",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hw-detector",
+  "question": "Can we cover or switch off a detector for the night?",
+  "answer": "No. Ontario's guide says plainly that disabling detection devices is prohibited",
+  "who": "Nobody on the show",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze-who",
+  "chapter": "haze-and-fog",
+  "id": "hw-interrupt",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hw-interrupt",
+  "question": "Can the alarm be set so haze does not trip it?",
+  "answer": "Sometimes, for a limited time, and only through the owner and the authority. Ontario asks for both to approve, with a fire watch in the room the whole time",
+  "who": "The building owner, the fire authority and the alarm company",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze-who",
+  "chapter": "haze-and-fog",
+  "id": "hw-watch",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hw-watch",
+  "question": "What is a fire watch?",
+  "answer": "Trained people who stand in for the detectors, know the building's systems and can call the fire service",
+  "who": "People the owner or authority names",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "4Wall: Will haze set off fire alarms or smoke detectors",
+    "url": "https://www.4wall.com/help/will-haze-set-off-fire-alarms-or-smoke-detectors--n-185",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze-who",
+  "chapter": "haze-and-fog",
+  "id": "hw-restore",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hw-restore",
+  "question": "Who puts it back?",
+  "answer": "The same people who changed it, as the authority tells them. Before the room is left empty is the time to ask",
+  "who": "Not the DJ and not the lighting op",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze-who",
+  "chapter": "haze-and-fog",
+  "id": "hw-zone",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hw-zone",
+  "question": "We are one room in a big building",
+  "answer": "The detectors may not be split by room. Then haze may not be possible",
+  "who": "Ask before the day of the show",
+  "sources": [
+   {
+    "title": "4Wall: Will haze set off fire alarms or smoke detectors",
+    "url": "https://www.4wall.com/help/will-haze-set-off-fire-alarms-or-smoke-detectors--n-185",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze-who",
+  "chapter": "haze-and-fog",
+  "id": "hw-ask",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hw-ask",
+  "question": "How early do we ask?",
+  "answer": "One university fire marshal wants two weeks",
+  "who": "The person who runs the building",
+  "sources": [
+   {
+    "title": "University of Kentucky fire marshal: smoke and haze use",
+    "url": "https://fire.uky.edu/smoke-and-haze-use",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "haze-who",
+  "chapter": "haze-and-fog",
+  "id": "hw-law",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hw-law",
+  "question": "Is it the same everywhere?",
+  "answer": "No. Who signs it off changes by country and by city",
+  "who": "Your fire authority",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-dark",
+  "url": "https://patch.cold.fyi/lasers/#ls-dark",
+  "symptom": "Laser has power and gives no light",
+  "likely_cause": "A safety stop is active. This is the usual reason and it is doing its job",
+  "first_try": "Tell the laser operator",
+  "next_try": "They find out what tripped it before it runs again",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A show laser has a loop of safety contacts: emergency stop, keys, door switches, the stop box cable. All must be closed. Open any one and the beam is cut, and it stays cut until a person presses start."
+  ],
+  "other_causes": [
+   {
+    "cause": "Emergency stop is pushed in",
+    "how_to_tell": "The big red button sits low",
+    "what_to_do": "The operator finds out why, then releases it"
+   },
+   {
+    "cause": "A key is off or missing",
+    "how_to_tell": "Kvant has one on the laser and one on the stop box",
+    "what_to_do": "The operator has the keys"
+   },
+   {
+    "cause": "The stop box cable came out",
+    "how_to_tell": "Look at the cable from the box to the laser, with the power off",
+    "what_to_do": "The operator plugs it back"
+   },
+   {
+    "cause": "Power blinked",
+    "how_to_tell": "Other gear restarted too",
+    "what_to_do": "The operator restarts it. Over two seconds is enough to trip it"
+   },
+   {
+    "cause": "The loop is closed and there is no signal",
+    "how_to_tell": "Status light says ready, picture is blank",
+    "what_to_do": "Now it is a control fault. Look at the network or DMX"
+   }
+  ],
+  "when_to_stop": [
+   "Do not bridge the stop connector to see if it works. If you do not know which contact is open, the laser stays off."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf"
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-estop",
+  "url": "https://patch.cold.fyi/lasers/#ls-estop",
+  "symptom": "Went dark in the middle of the show",
+  "likely_cause": "Somebody pressed the emergency stop, or its cable came out",
+  "first_try": "Ask who pressed it and why",
+  "next_try": "Only the operator restarts it, after the reason is gone",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-blip",
+  "url": "https://patch.cold.fyi/lasers/#ls-blip",
+  "symptom": "Laser stayed off after the power blinked",
+  "likely_cause": "On Kvant units a power loss of over two seconds stops it on purpose",
+  "first_try": "Tell the operator",
+  "next_try": "It needs a person to start it again. That is the design",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-delay",
+  "url": "https://patch.cold.fyi/lasers/#ls-delay",
+  "symptom": "Operator started it and nothing came out right away",
+  "likely_cause": "There is an emission delay",
+  "first_try": "Wait",
+  "next_try": "Stay out of the beam path while you do",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-chain",
+  "url": "https://patch.cold.fyi/lasers/#ls-chain",
+  "symptom": "Every laser in the rig went off together",
+  "likely_cause": "They share one emergency stop. One fault stops them all",
+  "first_try": "Tell the operator",
+  "next_try": "The operator checks each one",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-door",
+  "url": "https://patch.cold.fyi/lasers/#ls-door",
+  "symptom": "Laser stops when a door opens or somebody steps on a platform",
+  "likely_cause": "A door switch or pad is wired into the safety loop",
+  "first_try": "Shut the door. Clear the pad",
+  "next_try": "Leave the switch alone. It is there for that door",
+  "sources": [
+   {
+    "title": "Unity Lasers: RAW DMX and ILDA manual",
+    "url": "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-low",
+  "url": "https://patch.cold.fyi/lasers/#ls-low",
+  "symptom": "Beam is at head height",
+  "likely_cause": "Aim has moved, or somebody loaded the wrong show",
+  "first_try": "Emergency stop",
+  "next_try": "The operator sets it again. Kvant and Unity both say 3 meters above the floor or more",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Unity Lasers: RAW DMX and ILDA manual",
+    "url": "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-mirror",
+  "url": "https://patch.cold.fyi/lasers/#ls-mirror",
+  "symptom": "Beam bounces off a mirror, glass or a bottle shelf",
+  "likely_cause": "A reflective surface in the path",
+  "first_try": "Emergency stop",
+  "next_try": "Cover or move the surface, or mask the beam. Operator only",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-still",
+  "url": "https://patch.cold.fyi/lasers/#ls-still",
+  "symptom": "One bright dot is not moving",
+  "likely_cause": "The scanner may have failed. The power is all in one place",
+  "first_try": "Emergency stop",
+  "next_try": "Service. Do not run it again tonight",
+  "sources": [
+   {
+    "title": "Unity Lasers: RAW DMX and ILDA manual",
+    "url": "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A moving beam spreads its power over a line or a shape. When the mirrors stop, all of it lands on one point. That is when it burns and blinds."
+  ],
+  "other_causes": [
+   {
+    "cause": "The show has a still beam in it on purpose",
+    "how_to_tell": "It is aimed high and the operator expected it",
+    "what_to_do": "Fine"
+   }
+  ],
+  "when_to_stop": [
+   "Emergency stop first. Ask second."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+   "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf"
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-crowd",
+  "url": "https://patch.cold.fyi/lasers/#ls-crowd",
+  "symptom": "Beams go into the crowd",
+  "likely_cause": "Audience scanning. It needs training, the right projector and measured levels",
+  "first_try": "Stop it unless the operator can show you all three",
+  "next_try": "Your country may not allow it at all",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "FDA: Laser light shows",
+    "url": "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A beam sweeping over faces can be safe or not, and you cannot tell by looking. It depends on power, how fast it moves and what happens when it stops moving. Kvant's manual asks for three things together: training, a projector with a safety system for it, and levels that were measured."
+  ],
+  "other_causes": [
+   {
+    "cause": "The show file was made for another room",
+    "how_to_tell": "The beams are aimed at where a wall used to be",
+    "what_to_do": "Stop it. Set the zones again"
+   }
+  ],
+  "when_to_stop": [
+   "In the United States beams that can reach the crowd have to stay under set levels, and the show needs its variance. No paper, no crowd beams."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+   "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows"
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-hot",
+  "url": "https://patch.cold.fyi/lasers/#ls-hot",
+  "symptom": "Laser shuts off after a while",
+  "likely_cause": "It may be too hot. The fans need clear air",
+  "first_try": "Tell the operator. Look for drapes or lights close to it",
+  "next_try": "The maker asks for at least 20 cm of space all round",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-camera",
+  "url": "https://patch.cold.fyi/lasers/#ls-camera",
+  "symptom": "Camera or phone shows a line or dead spots after a laser show",
+  "likely_cause": "Beam hit the sensor",
+  "first_try": "Keep cameras out of the beam",
+  "next_try": "Get the camera looked at",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-eye",
+  "url": "https://patch.cold.fyi/lasers/#ls-eye",
+  "symptom": "Somebody took a beam in the eye",
+  "likely_cause": "Possible eye injury",
+  "first_try": "Stop the show laser. First aider",
+  "next_try": "The UK advice is to see a doctor if the spot lasts for hours or reading is hard. Note the time and which laser",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-outside",
+  "url": "https://patch.cold.fyi/lasers/#ls-outside",
+  "symptom": "Laser is going out of a window or into the sky",
+  "likely_cause": "Pilots and drivers",
+  "first_try": "Emergency stop",
+  "next_try": "Outdoor use needs the aviation authority in many countries",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "FDA: Laser light shows",
+    "url": "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "lasers",
+  "chapter": "lasers",
+  "id": "ls-control",
+  "url": "https://patch.cold.fyi/lasers/#ls-control",
+  "symptom": "Laser is armed and safe, but does not follow the desk",
+  "likely_cause": "Control cable, address or mode",
+  "first_try": "Check the network or DMX cable with the laser stopped",
+  "next_try": "See lights not responding",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-class",
+  "chapter": "lasers",
+  "id": "lcl-1",
+  "url": "https://patch.cold.fyi/lasers/#lcl-1",
+  "class": "1",
+  "what_it_means": "Safe in normal use",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-class",
+  "chapter": "lasers",
+  "id": "lcl-1m",
+  "url": "https://patch.cold.fyi/lasers/#lcl-1m",
+  "class": "1M",
+  "what_it_means": "Safe for the bare eye. Not through binoculars or a lens",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-class",
+  "chapter": "lasers",
+  "id": "lcl-2",
+  "url": "https://patch.cold.fyi/lasers/#lcl-2",
+  "class": "2",
+  "what_it_means": "Visible. Safe for a short look, because you blink. Do not stare",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-class",
+  "chapter": "lasers",
+  "id": "lcl-2m",
+  "url": "https://patch.cold.fyi/lasers/#lcl-2m",
+  "class": "2M",
+  "what_it_means": "As 2, but not through a lens",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-class",
+  "chapter": "lasers",
+  "id": "lcl-3r",
+  "url": "https://patch.cold.fyi/lasers/#lcl-3r",
+  "class": "3R",
+  "what_it_means": "Up to 5 mW visible. Low risk, but it can hurt an eye",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-class",
+  "chapter": "lasers",
+  "id": "lcl-3b",
+  "url": "https://patch.cold.fyi/lasers/#lcl-3b",
+  "class": "3B",
+  "what_it_means": "Up to 500 mW. The beam is a hazard to eyes even for an instant",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-class",
+  "chapter": "lasers",
+  "id": "lcl-4",
+  "url": "https://patch.cold.fyi/lasers/#lcl-4",
+  "class": "4",
+  "what_it_means": "Over 500 mW. Hazard to eyes and skin, and a fire risk. Even the scattered spot can be a hazard",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-who",
+  "chapter": "lasers",
+  "id": "lw-us",
+  "url": "https://patch.cold.fyi/lasers/#lw-us",
+  "place": "United States",
+  "rule": "A show projector over 5 mW visible, class IIIb or IV, needs an FDA variance. So does the show itself. The show cannot start until the letter comes",
+  "sources": [
+   {
+    "title": "FDA: Laser light shows",
+    "url": "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "FDA: Responsibilities of laser light show projector manufacturers, dealers and distributors",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/responsibilities-laser-light-show-projector-manufacturers-dealers-and-distributors-laser-notice-51",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-who",
+  "chapter": "lasers",
+  "id": "lw-us-sell",
+  "url": "https://patch.cold.fyi/lasers/#lw-us-sell",
+  "place": "United States, buying one",
+  "rule": "Dealers and buyers need the variance before the projector is delivered",
+  "sources": [
+   {
+    "title": "FDA: Responsibilities of laser light show projector manufacturers, dealers and distributors",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/responsibilities-laser-light-show-projector-manufacturers-dealers-and-distributors-laser-notice-51",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-who",
+  "chapter": "lasers",
+  "id": "lw-uk",
+  "url": "https://patch.cold.fyi/lasers/#lw-uk",
+  "place": "United Kingdom",
+  "rule": "Employer must assess the risk, put controls in place and train people for class 3B and 4",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-who",
+  "chapter": "lasers",
+  "id": "lw-label",
+  "url": "https://patch.cold.fyi/lasers/#lw-label",
+  "place": "Anywhere",
+  "rule": "The label may be wrong. The UK government has found units marked class 2 that were 3B or 4",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "laser-who",
+  "chapter": "lasers",
+  "id": "lw-else",
+  "url": "https://patch.cold.fyi/lasers/#lw-else",
+  "place": "Anywhere else",
+  "rule": "Not checked here. Ask your radiation or workplace safety authority before you book the laser",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
   "table": "crashed",
   "chapter": "crashed",
   "id": "cr-mac-hang",

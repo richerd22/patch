@@ -1,0 +1,392 @@
+[
+ {
+  "id": "hz-alarm",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-alarm",
+  "symptom": "Fire alarm went off with haze in the room",
+  "likely_cause": "Some detectors, mostly the optical kind, read haze as smoke",
+  "first_try": "Follow the fire plan. Stop the machine",
+  "next_try": "Tell the person in charge of fire safety what was running and since when",
+  "sources": [
+   {
+    "title": "4Wall: Will haze set off fire alarms or smoke detectors",
+    "url": "https://www.4wall.com/help/will-haze-set-off-fire-alarms-or-smoke-detectors--n-185",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An optical detector looks for particles that scatter light. Haze is exactly that. The detector cannot tell the difference."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a real fire",
+    "how_to_tell": "You cannot tell from the booth",
+    "what_to_do": "Treat it as one until the person in charge says otherwise"
+   },
+   {
+    "cause": "Haze drifted into a corridor or another room",
+    "how_to_tell": "The panel names a zone that is not yours",
+    "what_to_do": "Tell them which way the air was moving"
+   },
+   {
+    "cause": "Residue on the detector from months of haze",
+    "how_to_tell": "It goes off with less haze than before",
+    "what_to_do": "The alarm company cleans it. Not you"
+   }
+  ],
+  "more_to_try": [
+   "Before the next show, ask for a test with haze running and the alarm company told. Use as little as gives you the look."
+  ],
+  "when_to_stop": [
+   "Only the building owner and the authority can change how the alarm treats haze, and only with a fire watch in place. Nobody covers, unplugs or isolates a detector to save a show."
+  ],
+  "more_sources": [
+   "https://www.4wall.com/help/will-haze-set-off-fire-alarms-or-smoke-detectors--n-185",
+   "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+  ]
+ },
+ {
+  "id": "hz-warm",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-warm",
+  "symptom": "Machine does nothing and it has just been turned on",
+  "likely_cause": "It is still heating up",
+  "first_try": "Wait for the ready light",
+  "next_try": "If it never gets ready, service",
+  "sources": [
+   {
+    "title": "High End Systems: FQ-100, no output but heats up",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/FQ-100/No_output%2C_but_heats_up",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-empty",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-empty",
+  "symptom": "Machine is ready, no fog",
+  "likely_cause": "No fluid, or the pickup tube is out of it",
+  "first_try": "Fill it with the fluid the maker names",
+  "next_try": "Check the tube reaches the bottom",
+  "sources": [
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-air",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-air",
+  "symptom": "Bottle is full and nothing is drawn up",
+  "likely_cause": "Cracked tube, so it pulls air",
+  "first_try": "Look along the tube from the cap to the machine",
+  "next_try": "Replace the tube",
+  "sources": [
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-pump",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-pump",
+  "symptom": "Machine says ready, you press go, no fog and no fluid moves",
+  "likely_cause": "The pump has failed, or the heater is blocked",
+  "first_try": "Turn it off. Use another machine",
+  "next_try": "Service. The maker tests the pump first, then replaces the heater",
+  "sources": [
+   {
+    "title": "High End Systems: FQ-100, no output but heats up",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/FQ-100/No_output%2C_but_heats_up",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two parts do the work. A pump pushes fluid. A heater turns it into fog. \"Ready\" only tells you the heater is hot. It says nothing about the pump."
+  ],
+  "other_causes": [
+   {
+    "cause": "Heater is clogged",
+    "how_to_tell": "You hear the pump and fluid does not get through",
+    "what_to_do": "Workshop job. On the FQ-100 the heater gets replaced"
+   },
+   {
+    "cause": "Tube is split",
+    "how_to_tell": "Air bubbles in the tube, no fluid",
+    "what_to_do": "Replace the tube"
+   },
+   {
+    "cause": "Wrong fluid has gummed it up",
+    "how_to_tell": "Somebody topped it up from an unmarked bottle",
+    "what_to_do": "Stop using it. Read the maker's fluid list"
+   }
+  ],
+  "see_rows": [
+   "hz-warm",
+   "hz-empty",
+   "hz-air",
+   "hz-dmx"
+  ],
+  "when_to_stop": [
+   "Do not open a hot machine in the booth. The tests in the maker's guide are for a bench."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/HES/Atmospherics/FQ-100/No_output%2C_but_heats_up",
+   "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+   "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+  ]
+ },
+ {
+  "id": "hz-silent",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-silent",
+  "symptom": "High End Systems HQ-100 makes no noise at all when on",
+  "likely_cause": "Its air pump should be running",
+  "first_try": "Check the power",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-spit",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-spit",
+  "symptom": "Hazer spits fluid",
+  "likely_cause": "The heat exchanger is not working",
+  "first_try": "Turn it off. Dry the floor",
+  "next_try": "Service. There is nothing inside for a user to fix",
+  "sources": [
+   {
+    "title": "High End Systems: common issues with the HQ-100 hazer",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/HQ-100/Common_Issues_with_the_HQ-100",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-dmx",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-dmx",
+  "symptom": "Machine works from its own button, not from the desk",
+  "likely_cause": "DMX address or mode",
+  "first_try": "Set both on its menu",
+  "next_try": "See lights not responding",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-thick",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-thick",
+  "symptom": "Room is too thick to see across",
+  "likely_cause": "Too much for too long",
+  "first_try": "Turn it down. Give it time to clear",
+  "next_try": "If you cannot see an exit sign, stop and tell the person in charge",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Haze builds up. What looked right at doors is too much two hours later if the output never changed and the air is not moving."
+  ],
+  "more_to_try": [
+   "Ask the building to run its extraction, away from the crowd and the stage."
+  ],
+  "when_to_stop": [
+   "If you cannot see an exit sign or its light from the floor, turn the machine off. Exits have to stay visible."
+  ],
+  "more_sources": [
+   "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+   "https://www.hse.gov.uk/pubns/etis3.pdf"
+  ]
+ },
+ {
+  "id": "hz-gone",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-gone",
+  "symptom": "Haze will not hang",
+  "likely_cause": "Air conditioning, an open door, or the weather",
+  "first_try": "Move the machine so the air carries it where you want",
+  "next_try": "More haze is the last thing to try",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Haze goes where the air goes. The same machine at the same setting gives a different room when the weather, the crowd or the air handling changes."
+  ],
+  "other_causes": [
+   {
+    "cause": "Doors opened",
+    "how_to_tell": "It thins out at the same time each night, when people arrive or leave",
+    "what_to_do": "Expect it. Change the output for that part of the night only"
+   },
+   {
+    "cause": "The machine is not putting out what it used to",
+    "how_to_tell": "You have been turning it up week by week",
+    "what_to_do": "It needs cleaning. The Ontario guide lists rising use as a warning sign"
+   }
+  ],
+  "more_to_try": [
+   "Write down the setting, the time and the result. Compare next time."
+  ],
+  "more_sources": [
+   "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+  ]
+ },
+ {
+  "id": "hz-floor",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-floor",
+  "symptom": "Floor is slippery near the machine",
+  "likely_cause": "Fluid fallout or condensation",
+  "first_try": "Dry it now",
+  "next_try": "Move the machine. Check it for leaks after the show",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-ill",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-ill",
+  "symptom": "Somebody is coughing or feels ill",
+  "likely_cause": "A reaction to the haze",
+  "first_try": "Get them to fresh air. Get the first aider",
+  "next_try": "Follow the first aid part of the fluid's safety data sheet",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-fluid",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-fluid",
+  "symptom": "New fluid smells wrong, or the machine smokes",
+  "likely_cause": "Wrong fluid for that machine",
+  "first_try": "Turn it off",
+  "next_try": "Only the fluid the maker lists. The wrong one can catch fire or give off something toxic",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-ice",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-ice",
+  "symptom": "Dry ice or CO2 in a low or closed space",
+  "likely_cause": "The gas pushes the air out. People can pass out",
+  "first_try": "Get everybody out of it. Get air in",
+  "next_try": "Do not run it there again. A trained person sets the limits",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-cryo-burn",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-cryo-burn",
+  "symptom": "Burn from dry ice or a cold jet",
+  "likely_cause": "Frostbite",
+  "first_try": "First aider, now",
+  "next_try": "Trained people and gloves only",
+  "sources": [
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "hz-lens",
+  "url": "https://patch.cold.fyi/haze-and-fog/#hz-lens",
+  "symptom": "Lights and projectors get dim over some weeks",
+  "likely_cause": "Residue on the glass",
+  "first_try": "Clean the lenses",
+  "next_try": "Clean on a schedule. It lands on fire sensors too, so tell whoever looks after them",
+  "sources": [
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

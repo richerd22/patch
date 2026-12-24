@@ -1,0 +1,113 @@
+[
+ {
+  "id": "lt-gm",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-gm",
+  "ask": "Are the grand master and the playback faders up, and blackout off?",
+  "yes": "go to lt-all: Go on",
+  "no": "Push them up. Turn blackout off",
+  "sources": [
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lt-all",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-all",
+  "ask": "Is every fixture dead, not just some?",
+  "yes": "go to lt-power: Go on",
+  "no": "go to lt-first: Some work",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lt-power",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-power",
+  "ask": "Do the fixtures have power? Are their screens lit?",
+  "yes": "go to lt-out: Go on",
+  "no": "Find the breaker or fuse. See everything stopped",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lt-out",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-out",
+  "ask": "Does the desk's own output view show levels moving?",
+  "yes": "go to lt-node: Go on",
+  "no": "The fault is in the desk: cue, page, blind, patch",
+  "sources": [
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lt-node",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-node",
+  "ask": "If there is a network node, does its port light blink when you move a fader?",
+  "yes": "The fault is after the node. Swap the first DMX cable",
+  "no": "The fault is on the network: address, universe, firewall, cable",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lt-first",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-first",
+  "ask": "Are the dead ones all after one point in the chain?",
+  "yes": "Swap the cable going into the first dead one. Then go round the fixture before it",
+  "no": "go to lt-mode: Go on",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lt-mode",
+  "url": "https://patch.cold.fyi/lights-not-responding/#lt-mode",
+  "ask": "Is the dead one's address and mode the same as in the desk?",
+  "yes": "Plug it straight into the desk's output with a good cable. If it is still dead, it is the fixture",
+  "no": "Set them to match",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "id": "lw-us",
+  "url": "https://patch.cold.fyi/lasers/#lw-us",
+  "place": "United States",
+  "rule": "A show projector over 5 mW visible, class IIIb or IV, needs an FDA variance. So does the show itself. The show cannot start until the letter comes",
+  "sources": [
+   {
+    "title": "FDA: Laser light shows",
+    "url": "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "FDA: Responsibilities of laser light show projector manufacturers, dealers and distributors",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/responsibilities-laser-light-show-projector-manufacturers-dealers-and-distributors-laser-notice-51",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-us-sell",
+  "url": "https://patch.cold.fyi/lasers/#lw-us-sell",
+  "place": "United States, buying one",
+  "rule": "Dealers and buyers need the variance before the projector is delivered",
+  "sources": [
+   {
+    "title": "FDA: Responsibilities of laser light show projector manufacturers, dealers and distributors",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/responsibilities-laser-light-show-projector-manufacturers-dealers-and-distributors-laser-notice-51",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-uk",
+  "url": "https://patch.cold.fyi/lasers/#lw-uk",
+  "place": "United Kingdom",
+  "rule": "Employer must assess the risk, put controls in place and train people for class 3B and 4",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-label",
+  "url": "https://patch.cold.fyi/lasers/#lw-label",
+  "place": "Anywhere",
+  "rule": "The label may be wrong. The UK government has found units marked class 2 that were 3B or 4",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw-else",
+  "url": "https://patch.cold.fyi/lasers/#lw-else",
+  "place": "Anywhere else",
+  "rule": "Not checked here. Ask your radiation or workplace safety authority before you book the laser",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

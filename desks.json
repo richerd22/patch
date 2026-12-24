@@ -1,0 +1,497 @@
+[
+ {
+  "id": "ds-ma3-onpc",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ma3-onpc",
+  "symptom": "grandMA3 onPC runs but no DMX comes out",
+  "likely_cause": "onPC gives no output without grandMA3 hardware to unlock it",
+  "first_try": "Plug in the wing, node or key",
+  "next_try": "No hardware, no output. Use another desk",
+  "sources": [
+   {
+    "title": "grandMA3 2.5 quick start: output DMX",
+    "url": "https://help.malighting.com/grandMA3/2.5/HTML/qsg_output_dmx.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The onPC software runs on any computer and its output is locked. It opens up when it finds grandMA3 hardware. This is true for Art-Net and sACN too, not only for the sockets."
+  ],
+  "other_causes": [
+   {
+    "cause": "Hardware is there but not in the session",
+    "how_to_tell": "The Network menu lists it outside the session",
+    "what_to_do": "Invite it in"
+   },
+   {
+    "cause": "You are over the limit",
+    "how_to_tell": "Some fixtures work and the last ones do not",
+    "what_to_do": "onPC stops at 4,096 parameters"
+   }
+  ],
+  "see_rows": [
+   "ds-ma3-enable",
+   "ds-ma3-port"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.5/HTML/qsg_output_dmx.html"
+  ]
+ },
+ {
+  "id": "ds-ma3-enable",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ma3-enable",
+  "symptom": "grandMA3: Art-Net or sACN is set up, nothing arrives",
+  "likely_cause": "Enable Output is off",
+  "first_try": "Menu, DMX Protocols. Turn Enable Output on",
+  "next_try": "Check the line is Enabled, and the local universe and amount are right",
+  "sources": [
+   {
+    "title": "grandMA3 2.3 manual: Transmit DMX using Art-Net",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two switches have to be on. One is on each line you add, called Enabled. The other is for the whole protocol, called Enable Output."
+  ],
+  "other_causes": [
+   {
+    "cause": "This station is not the master",
+    "how_to_tell": "Another console is in the session",
+    "what_to_do": "Only the Global Master sends Art-Net. Look at that one"
+   },
+   {
+    "cause": "Unicast line has an old address in it",
+    "how_to_tell": "One device is dead, the broadcast ones are fine",
+    "what_to_do": "Fix the Destination IP"
+   },
+   {
+    "cause": "Too few universes on the line",
+    "how_to_tell": "Universe 1 works, 6 does not",
+    "what_to_do": "Raise Amount"
+   }
+  ],
+  "see_rows": [
+   "ds-ma3-idle",
+   "ds-ma3-onpc",
+   "ln-node-uni",
+   "ln-node-ip"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html"
+  ]
+ },
+ {
+  "id": "ds-ma3-idle",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ma3-idle",
+  "symptom": "grandMA3 on its own, not in a session, no Art-Net",
+  "likely_cause": "It is Idle Master, and that is set not to send",
+  "first_try": "Turn on \"Send Art-Net if Idle Master\"",
+  "next_try": "Or start a session",
+  "sources": [
+   {
+    "title": "grandMA3 2.3 manual: Transmit DMX using Art-Net",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-ma3-port",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ma3-port",
+  "symptom": "grandMA3: a DMX socket does nothing",
+  "likely_cause": "The port has the wrong universe, or is an input",
+  "first_try": "Menu, Connector Configuration",
+  "next_try": "Try another socket",
+  "sources": [
+   {
+    "title": "grandMA3 2.4 manual: DMX port configuration",
+    "url": "https://help.malighting.com/grandMA3/2.4/HTML/dmx_port_config.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3 2.5 quick start: output DMX",
+    "url": "https://help.malighting.com/grandMA3/2.5/HTML/qsg_output_dmx.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-cs-net",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-net",
+  "symptom": "MagicQ on a PC flashes \"invalid net\"",
+  "likely_cause": "The address in MagicQ is not the computer's",
+  "first_try": "Setup, View Settings, Network. Double-click the IP address and pick the right card",
+  "next_try": "Check the mask is 255.0.0.0",
+  "sources": [
+   {
+    "title": "ChamSys: Invalid net",
+    "url": "https://info.chamsyslighting.com/article/63-invalid-net",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-cs-enable",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-enable",
+  "symptom": "MagicQ: Outputs Window looks right, no light",
+  "likely_cause": "Universe is not enabled",
+  "first_try": "Setup, View DMX I/O. Set the type, set it to Enabled",
+  "next_try": "Set the test field to Ramp and watch the rig",
+  "sources": [
+   {
+    "title": "ChamSys: No output",
+    "url": "https://info.chamsyslighting.com/article/400-no-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys: setting up other makers' Art-Net nodes",
+    "url": "https://info.chamsyslighting.com/article/823-setting-up-3rd-party-art-net-nodes-with-magicq-pc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-cs-mac",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-mac",
+  "symptom": "MagicQ on a Mac sends nothing, though Local Network is switched on",
+  "likely_cause": "Versions 1.9.8.3 and earlier are not signed, so macOS ignores the switch",
+  "first_try": "Update to a stable 1.9.9 or later",
+  "next_try": "Use a Windows laptop",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ on Mac, no network devices",
+    "url": "https://info.chamsyslighting.com/article/855-magicq-on-mac-no-network-devices-and-check-local-network-warning-1983-and-earlier",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-cs-frozen",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-frozen",
+  "symptom": "MagicQ desk ignores you",
+  "likely_cause": "Look at the clock on the status display. If it moves, the desk is fine",
+  "first_try": "Masters up, right page, desk not locked",
+  "next_try": "If the clock has stopped, restart it",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ not responding",
+    "url": "https://info.chamsyslighting.com/article/401-51-2-magicq-not-responding",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A desk that looks frozen may only be ignoring you. The clock is the test. If it ticks, the program is alive and something is set to stop you."
+  ],
+  "other_causes": [
+   {
+    "cause": "Button test mode is on",
+    "how_to_tell": "Buttons light up and do nothing else",
+    "what_to_do": "Press CTRL, ALT and SHIFT together. Older MQ100 desks use the two SHIFT buttons"
+   },
+   {
+    "cause": "Desk is locked",
+    "how_to_tell": "Top left soft button with CTRL changes it",
+    "what_to_do": "Unlock"
+   },
+   {
+    "cause": "Front panel has lost the computer",
+    "how_to_tell": "All ten S buttons flash blue",
+    "what_to_do": "Use a mouse and an outside screen"
+   }
+  ],
+  "see_rows": [
+   "ds-cs-slow",
+   "ds-cs-blank"
+  ],
+  "more_sources": [
+   "https://info.chamsyslighting.com/article/401-51-2-magicq-not-responding",
+   "https://info.chamsyslighting.com/article/412-51-10-all-10-s-buttons-flashing-blue"
+  ]
+ },
+ {
+  "id": "ds-cs-slow",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-slow",
+  "symptom": "MagicQ is slow",
+  "likely_cause": "Too much open, or it is saving to a stick",
+  "first_try": "SHIFT and CLOSE. Take USB sticks out",
+  "next_try": "Turn off the link to media servers",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ responding slowly",
+    "url": "https://info.chamsyslighting.com/article/402-51-3-magicq-responding-slowly",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-cs-blank",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-blank",
+  "symptom": "MagicQ screen is blank",
+  "likely_cause": "Screen is asleep, off or locked",
+  "first_try": "Press SHIFT",
+  "next_try": "Hold CTRL and press the X soft button. CTRL and A locks and unlocks",
+  "sources": [
+   {
+    "title": "ChamSys: MagicQ console blank screen",
+    "url": "https://info.chamsyslighting.com/article/408-51-6-magicq-console-blank-screen",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-cs-blue",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-blue",
+  "symptom": "MagicQ: all ten S buttons flash blue",
+  "likely_cause": "The front panel has lost the computer inside",
+  "first_try": "Plug in a mouse and a screen and run it from those",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "ChamSys: all 10 S buttons flashing blue",
+    "url": "https://info.chamsyslighting.com/article/412-51-10-all-10-s-buttons-flashing-blue",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-avo-grey",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-avo-grey",
+  "symptom": "Avolites Titan on a PC stays on the pulsing grey screen",
+  "likely_cause": "Antivirus, firewall, the wrong key for the app, or another program using its ports",
+  "first_try": "Close other programs and try again",
+  "next_try": "Turn off the Intel Graphics Command Center service and restart",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Titan starts a service in the background and talks to it over network ports. If anything else holds those ports, or a firewall blocks them, the start screen pulses for ever."
+  ],
+  "other_causes": [
+   {
+    "cause": "Intel Graphics Command Center has the ports",
+    "how_to_tell": "Its service shows in Task Manager",
+    "what_to_do": "Disable the service and restart. The maker says it can come in with a Windows update"
+   },
+   {
+    "cause": "Wrong license file on the key",
+    "how_to_tell": "It started happening with version 12 or later",
+    "what_to_do": "Import the right token"
+   },
+   {
+    "cause": "The key does not match the app",
+    "how_to_tell": "An Editor key with the Mobile app, for example",
+    "what_to_do": "Open the app that key is for. An Editor key runs Simulator or Titan Go"
+   },
+   {
+    "cause": "Files are missing",
+    "how_to_tell": "Only one Titan icon on the taskbar",
+    "what_to_do": "Install it again"
+   },
+   {
+    "cause": "Alienware laptop",
+    "how_to_tell": "Alienware Command Center is installed",
+    "what_to_do": "Use a different computer. The maker has no fix listed"
+   }
+  ],
+  "more_to_try": [
+   "The maker's advice is a Windows PC kept for this one job, off the internet, with antivirus and firewall off."
+  ],
+  "more_sources": [
+   "https://www.avolites.com/support/troubleshooting/"
+  ]
+ },
+ {
+  "id": "ds-avo-touch",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-avo-touch",
+  "symptom": "Avolites touch screen jumps about",
+  "likely_cause": "Dirt in the edges of the screen",
+  "first_try": "Clean the edges with a brush or a business card",
+  "next_try": "Calibrate",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-avo-dongle",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-avo-dongle",
+  "symptom": "Titan One or Mobile cannot find its dongle after an update",
+  "likely_cause": "Not enough power from that USB port, or the update itself",
+  "first_try": "Use a USB port on the back of the computer, with a short cable",
+  "next_try": "The maker has a document for the update case. It is on their page",
+  "sources": [
+   {
+    "title": "Avolites: Troubleshooting",
+    "url": "https://www.avolites.com/support/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-mad-net",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-mad-net",
+  "symptom": "MADRIX 5 sends no Art-Net",
+  "likely_cause": "It only reads the network settings when it starts",
+  "first_try": "Restart MADRIX after any change to the network",
+  "next_try": "Check the Windows firewall, then Preferences, Device Manager, Art-Net",
+  "sources": [
+   {
+    "title": "MADRIX 5: network device page",
+    "url": "https://help.madrix.com/m5/html/madrix/hidd_device_page_net.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-mad-add",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-mad-add",
+  "symptom": "MADRIX 5 does not list a node",
+  "likely_cause": "Not every node answers its search",
+  "first_try": "Add the node by hand",
+  "next_try": "Check the two addresses are different and in the same range",
+  "sources": [
+   {
+    "title": "MADRIX 5: network device page",
+    "url": "https://help.madrix.com/m5/html/madrix/hidd_device_page_net.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-hog",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-hog",
+  "symptom": "Hog: no Art-Net from the console",
+  "likely_cause": "Patch, or its processor is not running",
+  "first_try": "Setup, Network. It should say Outputs Active",
+  "next_try": "Log off. In the start window settings, turn \"run processor\" on",
+  "sources": [
+   {
+    "title": "ETC Hog: No Art-Net output from the Fixture Net port",
+    "url": "https://etcconnect.com/webdocs/Controls/HOG/HTML/en/sect_no_artnet_output.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-ss-serato",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ss-serato",
+  "symptom": "SoundSwitch says Not Connected with Serato open",
+  "likely_cause": "Serato has not accepted it as a remote",
+  "first_try": "Open SoundSwitch first. In Serato, Expansion Packs, External Control, turn SoundSwitch on",
+  "next_try": "Switch from Performance Mode to Edit Mode and back",
+  "sources": [
+   {
+    "title": "SoundSwitch: Serato performance mode troubleshooting",
+    "url": "https://support.soundswitch.com/en/support/solutions/articles/69000843899-soundswitch-serato-dj-pro-performance-mode-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "SoundSwitch reaches Serato over the computer's own network, as a remote control. Anything that blocks local network traffic breaks it, even with no cable in."
+  ],
+  "other_causes": [
+   {
+    "cause": "Input type is wrong",
+    "how_to_tell": "SoundSwitch preferences do not say Serato",
+    "what_to_do": "Set it"
+   },
+   {
+    "cause": "Windows firewall",
+    "how_to_tell": "It never connects, on any day",
+    "what_to_do": "Allow SoundSwitch on private and public networks"
+   },
+   {
+    "cause": "Bonjour is not running",
+    "how_to_tell": "Windows only. Look in Services",
+    "what_to_do": "Start it, or install it"
+   },
+   {
+    "cause": "Antivirus",
+    "how_to_tell": "It connects with the antivirus on silent",
+    "what_to_do": "Add an exception"
+   }
+  ],
+  "see_rows": [
+   "ds-ss-mac",
+   "ds-ss-onedeck"
+  ],
+  "more_sources": [
+   "https://support.soundswitch.com/en/support/solutions/articles/69000843899-soundswitch-serato-dj-pro-performance-mode-troubleshooting"
+  ]
+ },
+ {
+  "id": "ds-ss-mac",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ss-mac",
+  "symptom": "SoundSwitch will not connect on a Mac",
+  "likely_cause": "macOS is blocking it",
+  "first_try": "Privacy & Security, Local Network. Turn on SoundSwitch and Serato",
+  "next_try": "Restart both",
+  "sources": [
+   {
+    "title": "SoundSwitch: Serato performance mode troubleshooting",
+    "url": "https://support.soundswitch.com/en/support/solutions/articles/69000843899-soundswitch-serato-dj-pro-performance-mode-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-ss-onedeck",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ss-onedeck",
+  "symptom": "SoundSwitch follows only one deck",
+  "likely_cause": "Fader setting",
+  "first_try": "In its preferences, choose Upfader Only. External Mixer off for Deck 1-2 mode",
+  "next_try": "Open all the upfaders",
+  "sources": [
+   {
+    "title": "SoundSwitch: Serato performance mode troubleshooting",
+    "url": "https://support.soundswitch.com/en/support/solutions/articles/69000843899-soundswitch-serato-dj-pro-performance-mode-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ds-ss-engine",
+  "url": "https://patch.cold.fyi/lights-not-responding/#ds-ss-engine",
+  "symptom": "Engine Lighting does nothing",
+  "likely_cause": "Wrong project picked",
+  "first_try": "Pick the drive, then the project and venue you exported",
+  "next_try": "Export again",
+  "sources": [
+   {
+    "title": "SoundSwitch: Engine Lighting troubleshooting",
+    "url": "https://support.soundswitch.com/en/support/solutions/articles/69000844853-soundswitch-engine-lighting-performance-mode-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

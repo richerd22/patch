@@ -1,0 +1,348 @@
+[
+ {
+  "id": "ls-dark",
+  "url": "https://patch.cold.fyi/lasers/#ls-dark",
+  "symptom": "Laser has power and gives no light",
+  "likely_cause": "A safety stop is active. This is the usual reason and it is doing its job",
+  "first_try": "Tell the laser operator",
+  "next_try": "They find out what tripped it before it runs again",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A show laser has a loop of safety contacts: emergency stop, keys, door switches, the stop box cable. All must be closed. Open any one and the beam is cut, and it stays cut until a person presses start."
+  ],
+  "other_causes": [
+   {
+    "cause": "Emergency stop is pushed in",
+    "how_to_tell": "The big red button sits low",
+    "what_to_do": "The operator finds out why, then releases it"
+   },
+   {
+    "cause": "A key is off or missing",
+    "how_to_tell": "Kvant has one on the laser and one on the stop box",
+    "what_to_do": "The operator has the keys"
+   },
+   {
+    "cause": "The stop box cable came out",
+    "how_to_tell": "Look at the cable from the box to the laser, with the power off",
+    "what_to_do": "The operator plugs it back"
+   },
+   {
+    "cause": "Power blinked",
+    "how_to_tell": "Other gear restarted too",
+    "what_to_do": "The operator restarts it. Over two seconds is enough to trip it"
+   },
+   {
+    "cause": "The loop is closed and there is no signal",
+    "how_to_tell": "Status light says ready, picture is blank",
+    "what_to_do": "Now it is a control fault. Look at the network or DMX"
+   }
+  ],
+  "when_to_stop": [
+   "Do not bridge the stop connector to see if it works. If you do not know which contact is open, the laser stays off."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf"
+  ]
+ },
+ {
+  "id": "ls-estop",
+  "url": "https://patch.cold.fyi/lasers/#ls-estop",
+  "symptom": "Went dark in the middle of the show",
+  "likely_cause": "Somebody pressed the emergency stop, or its cable came out",
+  "first_try": "Ask who pressed it and why",
+  "next_try": "Only the operator restarts it, after the reason is gone",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-blip",
+  "url": "https://patch.cold.fyi/lasers/#ls-blip",
+  "symptom": "Laser stayed off after the power blinked",
+  "likely_cause": "On Kvant units a power loss of over two seconds stops it on purpose",
+  "first_try": "Tell the operator",
+  "next_try": "It needs a person to start it again. That is the design",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-delay",
+  "url": "https://patch.cold.fyi/lasers/#ls-delay",
+  "symptom": "Operator started it and nothing came out right away",
+  "likely_cause": "There is an emission delay",
+  "first_try": "Wait",
+  "next_try": "Stay out of the beam path while you do",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-chain",
+  "url": "https://patch.cold.fyi/lasers/#ls-chain",
+  "symptom": "Every laser in the rig went off together",
+  "likely_cause": "They share one emergency stop. One fault stops them all",
+  "first_try": "Tell the operator",
+  "next_try": "The operator checks each one",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-door",
+  "url": "https://patch.cold.fyi/lasers/#ls-door",
+  "symptom": "Laser stops when a door opens or somebody steps on a platform",
+  "likely_cause": "A door switch or pad is wired into the safety loop",
+  "first_try": "Shut the door. Clear the pad",
+  "next_try": "Leave the switch alone. It is there for that door",
+  "sources": [
+   {
+    "title": "Unity Lasers: RAW DMX and ILDA manual",
+    "url": "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-low",
+  "url": "https://patch.cold.fyi/lasers/#ls-low",
+  "symptom": "Beam is at head height",
+  "likely_cause": "Aim has moved, or somebody loaded the wrong show",
+  "first_try": "Emergency stop",
+  "next_try": "The operator sets it again. Kvant and Unity both say 3 meters above the floor or more",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Unity Lasers: RAW DMX and ILDA manual",
+    "url": "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-mirror",
+  "url": "https://patch.cold.fyi/lasers/#ls-mirror",
+  "symptom": "Beam bounces off a mirror, glass or a bottle shelf",
+  "likely_cause": "A reflective surface in the path",
+  "first_try": "Emergency stop",
+  "next_try": "Cover or move the surface, or mask the beam. Operator only",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-still",
+  "url": "https://patch.cold.fyi/lasers/#ls-still",
+  "symptom": "One bright dot is not moving",
+  "likely_cause": "The scanner may have failed. The power is all in one place",
+  "first_try": "Emergency stop",
+  "next_try": "Service. Do not run it again tonight",
+  "sources": [
+   {
+    "title": "Unity Lasers: RAW DMX and ILDA manual",
+    "url": "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A moving beam spreads its power over a line or a shape. When the mirrors stop, all of it lands on one point. That is when it burns and blinds."
+  ],
+  "other_causes": [
+   {
+    "cause": "The show has a still beam in it on purpose",
+    "how_to_tell": "It is aimed high and the operator expected it",
+    "what_to_do": "Fine"
+   }
+  ],
+  "when_to_stop": [
+   "Emergency stop first. Ask second."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+   "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf"
+  ]
+ },
+ {
+  "id": "ls-crowd",
+  "url": "https://patch.cold.fyi/lasers/#ls-crowd",
+  "symptom": "Beams go into the crowd",
+  "likely_cause": "Audience scanning. It needs training, the right projector and measured levels",
+  "first_try": "Stop it unless the operator can show you all three",
+  "next_try": "Your country may not allow it at all",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "FDA: Laser light shows",
+    "url": "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A beam sweeping over faces can be safe or not, and you cannot tell by looking. It depends on power, how fast it moves and what happens when it stops moving. Kvant's manual asks for three things together: training, a projector with a safety system for it, and levels that were measured."
+  ],
+  "other_causes": [
+   {
+    "cause": "The show file was made for another room",
+    "how_to_tell": "The beams are aimed at where a wall used to be",
+    "what_to_do": "Stop it. Set the zones again"
+   }
+  ],
+  "when_to_stop": [
+   "In the United States beams that can reach the crowd have to stay under set levels, and the show needs its variance. No paper, no crowd beams."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+   "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows"
+  ]
+ },
+ {
+  "id": "ls-hot",
+  "url": "https://patch.cold.fyi/lasers/#ls-hot",
+  "symptom": "Laser shuts off after a while",
+  "likely_cause": "It may be too hot. The fans need clear air",
+  "first_try": "Tell the operator. Look for drapes or lights close to it",
+  "next_try": "The maker asks for at least 20 cm of space all round",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-camera",
+  "url": "https://patch.cold.fyi/lasers/#ls-camera",
+  "symptom": "Camera or phone shows a line or dead spots after a laser show",
+  "likely_cause": "Beam hit the sensor",
+  "first_try": "Keep cameras out of the beam",
+  "next_try": "Get the camera looked at",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-eye",
+  "url": "https://patch.cold.fyi/lasers/#ls-eye",
+  "symptom": "Somebody took a beam in the eye",
+  "likely_cause": "Possible eye injury",
+  "first_try": "Stop the show laser. First aider",
+  "next_try": "The UK advice is to see a doctor if the spot lasts for hours or reading is hard. Note the time and which laser",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-outside",
+  "url": "https://patch.cold.fyi/lasers/#ls-outside",
+  "symptom": "Laser is going out of a window or into the sky",
+  "likely_cause": "Pilots and drivers",
+  "first_try": "Emergency stop",
+  "next_try": "Outdoor use needs the aviation authority in many countries",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "FDA: Laser light shows",
+    "url": "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ls-control",
+  "url": "https://patch.cold.fyi/lasers/#ls-control",
+  "symptom": "Laser is armed and safe, but does not follow the desk",
+  "likely_cause": "Control cable, address or mode",
+  "first_try": "Check the network or DMX cable with the laser stopped",
+  "next_try": "See lights not responding",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

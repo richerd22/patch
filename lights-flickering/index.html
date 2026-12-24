@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lights flickering or doing their own thing | The Patch</title><meta name="description" content="DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers."><link rel="canonical" href="https://patch.cold.fyi/lights-flickering/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101010"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Lights flickering or doing their own thing | The Patch"><meta property="og:description" content="DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers."><meta property="og:url" content="https://patch.cold.fyi/lights-flickering/">
+<meta property="og:image" content="https://patch.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('patch-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Lights flickering or doing their own thing","description":"DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers.","url":"https://patch.cold.fyi/lights-flickering/","inLanguage":"en","datePublished":"2026-12-24","dateModified":"2026-12-24","image":"https://patch.cold.fyi/og.png","author":{"@type":"Organization","name":"Third Polar Arch","url":"https://thirdpolararch.com"},"publisher":{"@type":"Organization","name":"Third Polar Arch","url":"https://thirdpolararch.com"},"isPartOf":{"@type":"CreativeWork","name":"The Patch","url":"https://patch.cold.fyi/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Patch","item":"https://patch.cold.fyi/"},{"@type":"ListItem","position":2,"name":"Lights flickering or doing their own thing","item":"https://patch.cold.fyi/lights-flickering/"}]}</script><style>@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Patch: read in the dark, one thumb. Amber on black. */
+:root{
+  color-scheme:dark;
+  --bg:#101010; --paper:#181818; --paper2:#232323; --ink:#f2f2ee; --muted:#a3a39b; --line:rgba(242,242,238,.13); --beam:#ffb000; --beam-ink:#101010; --red:#ffb000; --blue:#58a6ff; --link:#ffc64d; --hl:#3a2a00; --case:#0a0a0a; --case2:#141414; --etch:#b0b0a8; --glow:rgba(255,176,0,.2);
+  --f-display:"Anton","Oswald",Impact,"Arial Narrow",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#efede6; --paper:#f8f7f2; --paper2:#e0ddd2; --ink:#121212; --muted:#5e5c55; --line:rgba(18,18,18,.16); --beam:#8a5200; --beam-ink:#ffffff; --red:#c0391b; --blue:#1d4fd8; --link:#7a4700; --hl:#ffe3a3; --glow:rgba(214,51,26,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* front page: the finder comes first */
+.hero{max-width:54rem;margin:0 auto;padding:1.2rem max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px))}
+.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(2.4rem,9vw,4.4rem)/1 var(--f-display);text-transform:uppercase;margin:0 0 .5rem}
+.title span{color:var(--beam)}
+.dek{font:400 1.12rem/1.4 var(--f-body);margin:0 0 .9rem;color:var(--muted)}
+.finder input{width:100%;font:400 1.15rem/1.2 var(--f-body);padding:.95rem 1rem;border:2px solid var(--beam);border-radius:8px;background:var(--paper);color:var(--ink)}
+.btns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem;margin:.6rem 0}
+.btns button{font:600 1rem/1.15 var(--f-body);min-height:3.4rem;padding:.5rem;border-radius:8px;border:1px solid var(--line);background:var(--paper2);color:var(--ink);cursor:pointer}
+.btns button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+@media (max-width:620px){.btns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hit{display:block;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--beam);border-radius:6px;padding:.75rem .95rem;margin:.5rem 0;color:var(--ink);text-decoration:none}
+.hit b{display:block;font:600 1.1rem/1.3 var(--f-body)}
+.hit span{display:block;font-size:1rem;line-height:1.45;margin-top:.2rem}
+.hit i{font:600 .7rem/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:.35rem}
+.hit .in{font:400 .76rem/1.4 var(--f-mono);color:var(--muted)}
+.more{font:600 .9rem/1 var(--f-body);padding:.8rem 1rem;border:1px solid var(--line);border-radius:6px;background:var(--paper2);color:var(--ink);cursor:pointer}
+.start a{font-weight:600}
+.stats{font:400 .8rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.1em/.82 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.35rem/1.1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1rem/1.25 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th,article td{overflow-wrap:normal}.dc th,.dc td{overflow-wrap:break-word}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ffb000;--paper:#161412;--beam:#ffb000;--beam-ink:#101010}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.15rem/1.25 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.mast .mr{display:flex;gap:.6rem;align-items:center}.mast .find{border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;font-size:.68rem}
+.mod{background:var(--paper);color:var(--ink);border-color:var(--line);--ink:inherit;padding:1rem clamp(.8rem,2vw,1.2rem)}
+:root .mod{--ink:#f2f2ee;--muted:#a3a39b;--line:rgba(242,242,238,.15);--link:#ffc64d;--paper:#181818;--beam:#ffb000;background:#181818;color:#f2f2ee}
+:root[data-theme="light"] .mod{--ink:#121212;--muted:#5e5c55;--line:rgba(18,18,18,.18);--link:#7a4700;--beam:#8a5200;background:#f8f7f2;color:#121212}
+.mod-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.mod-head h2{font:400 1.25rem/1.2 var(--f-display);text-transform:uppercase;margin:.2rem 0 .5rem}.mod-head p.meta{font:400 .74rem/1.4 var(--f-mono);color:var(--muted);margin:0}
+.mod-head p.meta a{color:inherit}
+article table.dc{display:table;margin:0;font-size:1rem;line-height:1.45;min-width:0;table-layout:auto}
+.dc th{color:var(--muted)}.dc td.nm{color:var(--ink);min-width:9rem}
+.dc tr{scroll-margin-top:1rem}.dc tr:target{background:var(--hl);outline:2px solid var(--beam)}
+.dc td.sc{white-space:normal;min-width:3.2rem}
+.rl{display:block;width:max-content;font:400 .72rem/1 var(--f-mono);color:var(--muted);padding:.45rem .5rem .3rem 0}
+.soft{display:block;font:400 .7rem/1.3 var(--f-mono);color:var(--muted);margin-top:.3rem}
+.sk{font:400 .74rem/1.4 var(--f-mono);color:var(--muted)}
+.jump{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .6rem}.jump a{font:600 .85rem/1.2 var(--f-body);text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:.55rem .7rem;background:var(--paper)}
+article p,article ul,article ol{max-width:var(--measure)}
+article h3{margin-top:2rem}
+.go{font-weight:600}
+.step{border:2px solid var(--beam);border-radius:8px;padding:1rem;margin:.4rem 0 1.2rem}
+.step p{font:600 1.25rem/1.35 var(--f-body);margin:0 0 .8rem}.step .yn{display:flex;gap:.6rem;flex-wrap:wrap}
+.step button{font:600 1.1rem/1.2 var(--f-body);min-height:3.2rem;flex:1 1 7rem;border-radius:8px;border:1px solid var(--line);background:var(--beam);color:#101010;cursor:pointer;padding:.5rem 1rem}
+.step button.back{background:transparent;color:var(--ink);flex:0 0 auto}
+:root[data-theme="light"] .step button:not(.back){color:#fff}
+@media (max-width:820px){
+  .dc,.dc tbody,.dc tr,.dc td{display:block;width:100%}.dc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  article table.dc{display:block}
+  .dc tr{padding:.8rem 0;border-bottom:2px solid var(--line)}.dc td{border:0;padding:.25rem .2rem}
+  .dc td::before{content:attr(data-h);display:block;font:600 .68rem/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .dc td.nm::before{display:none}.dc td.nm .sym{font-size:1.18rem}.dc td:empty{display:none}
+  .rl{margin:0}
+}
+.mast,.mast *{white-space:nowrap}.mast .sep{margin:0 .3rem}@media (max-width:420px){.mast{letter-spacing:.03em;gap:.4rem}.theme-btn,.mast .find{letter-spacing:.02em;padding:.5rem}}
+
+.dc tr.hasdeep td{border-bottom:0}.dc tr.deep td{padding:0 .6rem .7rem}
+.deep summary{font:600 .92rem/1.3 var(--f-body);color:var(--link);cursor:pointer;padding:.7rem 0;min-height:2.6rem}
+.deep .dd{border-left:3px solid var(--beam);padding:.1rem 0 .4rem .9rem;max-width:var(--measure)}
+.deep h4{font:600 .74rem/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:.9rem 0 .3rem}
+.deep p{margin:.2rem 0 .5rem}.deep ul{margin:.2rem 0 .5rem;padding-left:1.1rem}.deep li{margin:.35rem 0}.deep i{color:var(--muted)}
+@media (max-width:820px){.dc tr.hasdeep{border-bottom:0;padding-bottom:0}.dc tr.deep{padding:0 0 .6rem}.dc tr.deep td{padding:.1rem .2rem}.dc tr.deep td::before{display:none}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Patch</a></span><span class="mr"><a href="/#q" class="find">Find</a><button class="theme-btn" id="theme-btn" type="button">House lights</button></span></header>
+<div class="layout"><nav class="tracks" aria-label="Chapters"><p class="sl">Chapters</p><ol><li class="part"><span>Start</span></li><li><a href="/master-knob/"><span class="tn">01</span><span class="tt">Start at the master knob</span></a></li><li class="part"><span>Sound</span></li><li><a href="/no-sound/"><span class="tn">02</span><span class="tt">No sound</span></a></li><li><a href="/headphones/"><span class="tn">03</span><span class="tt">Nothing in the headphones</span></a></li><li><a href="/sounds-wrong/"><span class="tn">04</span><span class="tt">It sounds wrong</span></a></li><li><a href="/cutting-out/"><span class="tn">05</span><span class="tt">It keeps cutting in and out</span></a></li><li><a href="/hum-and-buzz/"><span class="tn">06</span><span class="tt">Hum, buzz and hiss</span></a></li><li><a href="/mics/"><span class="tn">07</span><span class="tt">Microphones, wired and wireless</span></a></li><li><a href="/pa-and-amps/"><span class="tn">08</span><span class="tt">The PA, the amps and the booth</span></a></li><li><a href="/everything-stopped/"><span class="tn">09</span><span class="tt">Everything stopped at once</span></a></li><li class="part"><span>Decks and laptops</span></li><li><a href="/usb-not-reading/"><span class="tn">10</span><span class="tt">The deck will not read the USB</span></a></li><li><a href="/decks-not-linked/"><span class="tn">11</span><span class="tt">The decks are not linked</span></a></li><li><a href="/deck-acting-up/"><span class="tn">12</span><span class="tt">The deck is acting up</span></a></li><li><a href="/mixer-button/"><span class="tn">13</span><span class="tt">A mixer button does nothing</span></a></li><li><a href="/laptop-wont-connect/"><span class="tn">14</span><span class="tt">The laptop will not connect</span></a></li><li><a href="/new-or-updated-laptop/"><span class="tn">15</span><span class="tt">New laptop, or it updated last night</span></a></li><li><a href="/turntables-dvs/"><span class="tn">16</span><span class="tt">Turntables and timecode</span></a></li><li class="part"><span>Lights</span></li><li><a href="/lights-not-responding/"><span class="tn">17</span><span class="tt">The lights are not responding</span></a></li><li><a href="/lights-flickering/" aria-current=page class=on><span class="tn">18</span><span class="tt">Lights flickering or doing their own thing</span></a></li><li><a href="/haze-and-fog/"><span class="tn">19</span><span class="tt">Haze, fog and the smoke detector</span></a></li><li><a href="/lasers/"><span class="tn">20</span><span class="tt">Lasers</span></a></li><li class="part"><span>Under everything</span></li><li><a href="/crashed/"><span class="tn">27</span><span class="tt">Crashed, froze, or will not open</span></a></li><li class="part"><span>Back matter</span></li><li><a href="/tables/"><span class="tn">-</span><span class="tt">Every table</span></a></li><li><a href="/gaps/"><span class="tn">-</span><span class="tt">Open questions and known gaps</span></a></li><li><a href="/sources/"><span class="tn">-</span><span class="tt">Every source</span></a></li><li><a href="/corrections/"><span class="tn">-</span><span class="tt">Corrections</span></a></li></ol></nav><main class="col wide" id="main">
+<p class="readmeta"><span class="tn">18</span> · Lights · as of December 2026</p>
+<h1>Lights flickering or doing their own thing</h1>
+<article><section class="mod" id="flicker"><div class="mod-head"><h2>Flicker and ghosts</h2><p class="meta">18 rows · <a href="/flicker.json">JSON</a></p></div><div class="tbl"><table class="dc rows"><thead><tr><th>Symptom</th><th>Likely cause</th><th>First try</th><th>Next try</th><th>Source</th></tr></thead><tbody><tr id="fl-term" class="hasdeep"><td data-h="Symptom" class=nm><span class="sym">Lights twitch at random, worse at the end of the line</span><a class="rl" href="/lights-flickering/#fl-term" aria-label="Link to this row">link</a></td><td data-h="Likely cause">No terminator on the last fixture</td><td data-h="First try">Put a 120 ohm terminator in the last DMX out</td><td data-h="Next try">Shorten the line</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-121" data-n="121">121</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-124" data-n="124">124</a></sup></td></tr><tr class="deep"><td colspan="6"><details><summary>Why, what else it could be, more to try</summary><div class="dd"><h4 id="why-it-happens">Why it happens<a class="anchor" href="#why-it-happens" aria-label="Link to this">#</a></h4><p>DMX is a fast signal on a long wire. With nothing at the far end to soak it up, it bounces back and lands on top of the next bit. The fixtures read garbage now and then and twitch. A 120 ohm resistor across the two data pins at the end stops the bounce.<sup class="fn"><a href="#src-121" data-n="121">121</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-124" data-n="124">124</a></sup></p><h4 id="what-else-it-could-be">What else it could be<a class="anchor" href="#what-else-it-could-be" aria-label="Link to this">#</a></h4><ul><li><b>Somebody added a cable</b> <i>How to tell:</i> It was fine until tonight <i>Then:</i> Terminate it, then look at the new cable<sup class="fn"><a href="#src-124" data-n="124">124</a></sup></li><li><b>One half of the data pair is broken</b> <i>How to tell:</i> It gets worse when you move one cable <i>Then:</i> Swap that cable<sup class="fn"><a href="#src-124" data-n="124">124</a></sup></li><li><b>The terminator is in the wrong place</b> <i>How to tell:</i> It is in the middle, not in the last DMX out <i>Then:</i> Move it to the last fixture<sup class="fn"><a href="#src-121" data-n="121">121</a></sup></li><li><b>Wrong cable. DMX needs 120 ohm cable.</b> Swap in DMX cable. <a href="/lights-flickering/#fl-mic">Flicker on a line made of microphone cable</a></li><li><b>Line is too long, or has over 32 on it.</b> Take some off. <a href="/lights-flickering/#fl-long">Flicker starts when you add fixtures</a></li><li><b>Two desks are sending to the same universe.</b> Turn one off. <a href="/lights-flickering/#fl-two">Lights flicker or jump between two looks</a></li><li><b>The node sends RDM. Old fixtures cannot make sense of it.</b> Turn RDM off on that port. <a href="/lights-flickering/#fl-rdm">Old fixtures flicker on a new node</a></li></ul><h4 id="more-to-try">More to try<a class="anchor" href="#more-to-try" aria-label="Link to this">#</a></h4><ul><li>No terminator in the bag: shorten the line by taking fixtures off the end until it calms down.<sup class="fn"><a href="#src-121" data-n="121">121</a></sup></li><li>Remote setup over RDM fails first when the end is not terminated. If the desk cannot find fixtures it could find before, look at the terminator.<sup class="fn"><a href="#src-124" data-n="124">124</a></sup></li></ul></div></details></td></tr><tr id="fl-mic"><td data-h="Symptom" class=nm><span class="sym">Flicker on a line made of microphone cable</span><a class="rl" href="/lights-flickering/#fl-mic" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Wrong cable. DMX needs 120 ohm cable</td><td data-h="First try">Swap in DMX cable</td><td data-h="Next try">Label it so it does not come back</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-121" data-n="121">121</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-124" data-n="124">124</a></sup></td></tr><tr id="fl-cable"><td data-h="Symptom" class=nm><span class="sym">One line flickers when somebody walks past or the bass hits</span><a class="rl" href="/lights-flickering/#fl-cable" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Loose pin or a damaged cable</td><td data-h="First try">Swap the cable before the first bad fixture</td><td data-h="Next try">Swap a suspect with a cable from between two good fixtures. If the fault moves, it is the cable</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-121" data-n="121">121</a></sup></td></tr><tr id="fl-long"><td data-h="Symptom" class=nm><span class="sym">Flicker starts when you add fixtures</span><a class="rl" href="/lights-flickering/#fl-long" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Line is too long, or has over 32 on it</td><td data-h="First try">Take some off</td><td data-h="Next try">Add a splitter</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-121" data-n="121">121</a></sup></td></tr><tr id="fl-two" class="hasdeep"><td data-h="Symptom" class=nm><span class="sym">Lights flicker or jump between two looks</span><a class="rl" href="/lights-flickering/#fl-two" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Two desks are sending to the same universe</td><td data-h="First try">Turn one off</td><td data-h="Next try">On the node, turn merge on. ENTTEC nodes take two sources, no more</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-122" data-n="122">122</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-121" data-n="121">121</a></sup></td></tr><tr class="deep"><td colspan="6"><details><summary>Why, what else it could be, more to try</summary><div class="dd"><h4 id="why-it-happens-2">Why it happens<a class="anchor" href="#why-it-happens-2" aria-label="Link to this">#</a></h4><p>A node with two sources merges them or swaps between them. If merge is off, or there are three sources, it flips from one to the other many times a second.<sup class="fn"><a href="#src-122" data-n="122">122</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-121" data-n="121">121</a></sup></p><h4 id="what-else-it-could-be-2">What else it could be<a class="anchor" href="#what-else-it-could-be-2" aria-label="Link to this">#</a></h4><ul><li><b>A media server or a show laptop is still sending</b> <i>How to tell:</i> The flicker is in a pattern, or a color you did not choose <i>Then:</i> Close its output<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></li><li><b>Your own desk is sending twice, on two protocols</b> <i>How to tell:</i> The node is set to merge Art-Net and sACN <i>Then:</i> Turn one off<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></li><li><b>Both sources have the same address</b> <i>How to tell:</i> Merge is on and it still flips <i>Then:</i> Change one address. Merging needs two different ones<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></li><li><b>Another source is holding it up. The highest one wins.</b> Find the other source and take it to zero. <a href="/lights-flickering/#fl-stuck50">A light will not go below a level, whatever you do</a></li><li><b>Their priority is higher. The range is 1 to 200 and the usual is 100.</b> Ask them to release it. <a href="/lights-flickering/#fl-prio">Somebody else&#x27;s desk has the rig and yours does nothing, on sACN</a></li></ul><h4 id="more-to-try-2">More to try<a class="anchor" href="#more-to-try-2" aria-label="Link to this">#</a></h4><ul><li>Unplug every source but one at the switch. Then add them back until it starts.<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></li></ul></div></details></td></tr><tr id="fl-stuck50" class="hasdeep"><td data-h="Symptom" class=nm><span class="sym">A light will not go below a level, whatever you do</span><a class="rl" href="/lights-flickering/#fl-stuck50" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Another source is holding it up. The highest one wins</td><td data-h="First try">Find the other source and take it to zero</td><td data-h="Next try">On sACN, give your desk the higher priority</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-122" data-n="122">122</a></sup></td></tr><tr class="deep"><td colspan="6"><details><summary>Why, what else it could be, more to try</summary><div class="dd"><h4 id="why-it-happens-3">Why it happens<a class="anchor" href="#why-it-happens-3" aria-label="Link to this">#</a></h4><p>With highest-takes-precedence merging, the loudest number wins on each channel. If a forgotten desk sends 50 per cent, you can go up but never below 50.<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></p><h4 id="what-else-it-could-be-3">What else it could be<a class="anchor" href="#what-else-it-could-be-3" aria-label="Link to this">#</a></h4><ul><li><b>A sub-master or a running cue in your own desk</b> <i>How to tell:</i> The output view shows the level <i>Then:</i> Release it<sup class="fn"><a href="#src-120" data-n="120">120</a></sup></li><li><b>Two desks are sending to the same universe.</b> Turn one off. <a href="/lights-flickering/#fl-two">Lights flicker or jump between two looks</a></li><li><b>Their priority is higher. The range is 1 to 200 and the usual is 100.</b> Ask them to release it. <a href="/lights-flickering/#fl-prio">Somebody else&#x27;s desk has the rig and yours does nothing, on sACN</a></li></ul></div></details></td></tr><tr id="fl-prio"><td data-h="Symptom" class=nm><span class="sym">Somebody else's desk has the rig and yours does nothing, on sACN</span><a class="rl" href="/lights-flickering/#fl-prio" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Their priority is higher. The range is 1 to 200 and the usual is 100</td><td data-h="First try">Ask them to release it</td><td data-h="Next try">Set yours higher, once you both agree</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-122" data-n="122">122</a></sup></td></tr><tr id="fl-rdm" class="hasdeep"><td data-h="Symptom" class=nm><span class="sym">Old fixtures flicker on a new node</span><a class="rl" href="/lights-flickering/#fl-rdm" aria-label="Link to this row">link</a></td><td data-h="Likely cause">The node sends RDM. Old fixtures cannot make sense of it</td><td data-h="First try">Turn RDM off on that port</td><td data-h="Next try">Put old fixtures on their own line</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-121" data-n="121">121</a></sup></td></tr><tr class="deep"><td colspan="6"><details><summary>Why, what else it could be, more to try</summary><div class="dd"><h4 id="why-it-happens-4">Why it happens<a class="anchor" href="#why-it-happens-4" aria-label="Link to this">#</a></h4><p>RDM is a two-way message slipped in between normal DMX. Fixtures built before it was added to the standard may read it as light levels.<sup class="fn"><a href="#src-121" data-n="121">121</a></sup></p><h4 id="what-else-it-could-be-4">What else it could be<a class="anchor" href="#what-else-it-could-be-4" aria-label="Link to this">#</a></h4><ul><li><b>Speed, not RDM</b> <i>How to tell:</i> Still flickers with RDM off <i>Then:</i> Lower the output speed<sup class="fn"><a href="#src-124" data-n="124">124</a></sup></li><li><b>No terminator</b> <i>How to tell:</i> Several makes flicker, not only old ones <i>Then:</i> Fit one<sup class="fn"><a href="#src-124" data-n="124">124</a></sup></li></ul><h4 id="more-to-try-3">More to try<a class="anchor" href="#more-to-try-3" aria-label="Link to this">#</a></h4><ul><li>ENTTEC's DMX USB Pro has two firmwares, one with RDM and one without. The Pro Mk2 cannot turn it off.<sup class="fn"><a href="#src-121" data-n="121">121</a></sup></li></ul></div></details></td></tr><tr id="fl-speed" class="hasdeep"><td data-h="Symptom" class=nm><span class="sym">One make of fixture flickers, the rest do not</span><a class="rl" href="/lights-flickering/#fl-speed" aria-label="Link to this row">link</a></td><td data-h="Likely cause">It cannot keep up with the DMX speed</td><td data-h="First try">Turn the output speed or frame rate down</td><td data-h="Next try">ETC gear has Max, Fast, Medium and Slow. Go down one at a time</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-124" data-n="124">124</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-142" data-n="142">142</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-121" data-n="121">121</a></sup></td></tr><tr class="deep"><td colspan="6"><details><summary>Why, what else it could be, more to try</summary><div class="dd"><h4 id="why-it-happens-5">Why it happens<a class="anchor" href="#why-it-happens-5" aria-label="Link to this">#</a></h4><p>The standard allows a wide range of timing. Some fixtures cannot follow all of it. They work on one desk and flicker on another, and neither is broken.<sup class="fn"><a href="#src-124" data-n="124">124</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-142" data-n="142">142</a></sup></p><h4 id="what-else-it-could-be-5">What else it could be<a class="anchor" href="#what-else-it-could-be-5" aria-label="Link to this">#</a></h4><ul><li><b>The USB adapter's timing wobbles</b> <i>How to tell:</i> Flicker follows how busy the laptop is <i>Then:</i> Close programs, or use a better interface<sup class="fn"><a href="#src-121" data-n="121">121</a></sup></li><li><b>The node sends RDM. Old fixtures cannot make sense of it.</b> Turn RDM off on that port. <a href="/lights-flickering/#fl-rdm">Old fixtures flicker on a new node</a></li><li><b>No terminator on the last fixture.</b> Put a 120 ohm terminator in the last DMX out. <a href="/lights-flickering/#fl-term">Lights twitch at random, worse at the end of the line</a></li><li><b>The fixture&#x27;s own DMX input is damaged.</b> Take it out of the chain. Join the cables across. <a href="/lights-flickering/#fl-direct">One fixture still acts up on its own with a good cable</a></li></ul><h4 id="more-to-try-4">More to try<a class="anchor" href="#more-to-try-4" aria-label="Link to this">#</a></h4><ul><li>Put the fussy ones on their own universe and slow only that one down.<sup class="fn"><a href="#src-142" data-n="142">142</a></sup></li></ul></div></details></td></tr><tr id="fl-opendmx"><td data-h="Symptom" class=nm><span class="sym">Flicker only from a cheap USB DMX adapter</span><a class="rl" href="/lights-flickering/#fl-opendmx" aria-label="Link to this row">link</a></td><td data-h="Likely cause">The computer makes the timing itself and it wobbles</td><td data-h="First try">Close other programs</td><td data-h="Next try">Use an interface that makes its own timing</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-121" data-n="121">121</a></sup></td></tr><tr id="fl-splitter"><td data-h="Symptom" class=nm><span class="sym">Everything behind one splitter flickers</span><a class="rl" href="/lights-flickering/#fl-splitter" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Splitter</td><td data-h="First try">Go round it for a minute</td><td data-h="Next try">Replace it</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-124" data-n="124">124</a></sup></td></tr><tr id="fl-direct"><td data-h="Symptom" class=nm><span class="sym">One fixture still acts up on its own with a good cable</span><a class="rl" href="/lights-flickering/#fl-direct" aria-label="Link to this row">link</a></td><td data-h="Likely cause">The fixture's own DMX input is damaged</td><td data-h="First try">Take it out of the chain. Join the cables across</td><td data-h="Next try">Service</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-124" data-n="124">124</a></sup></td></tr><tr id="fl-ground" class="hasdeep"><td data-h="Symptom" class=nm><span class="sym">Flicker between gear on two different power feeds</span><a class="rl" href="/lights-flickering/#fl-ground" aria-label="Link to this row">link</a></td><td data-h="Likely cause">The two ends do not agree on ground</td><td data-h="First try">Put an isolated splitter between them</td><td data-h="Next try">Ask the electrician about the two feeds. Never lift the earth</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-124" data-n="124">124</a></sup></td></tr><tr class="deep"><td colspan="6"><details><summary>Why, what else it could be, more to try</summary><div class="dd"><h4 id="why-it-happens-6">Why it happens<a class="anchor" href="#why-it-happens-6" aria-label="Link to this">#</a></h4><p>DMX reads the difference between two wires but still needs both ends to agree roughly on zero. If one end is tied to earth and the other floats, or two feeds sit at different levels, the reading goes wrong.<sup class="fn"><a href="#src-124" data-n="124">124</a></sup></p><h4 id="what-else-it-could-be-6">What else it could be<a class="anchor" href="#what-else-it-could-be-6" aria-label="Link to this">#</a></h4><ul><li><b>Splitter in the middle has died</b> <i>How to tell:</i> Skip it and the flicker stops <i>Then:</i> Replace it<sup class="fn"><a href="#src-124" data-n="124">124</a></sup></li></ul><h4 id="when-to-stop">When to stop<a class="anchor" href="#when-to-stop" aria-label="Link to this">#</a></h4><ul><li>Do not cut or tape over an earth pin to stop flicker. The earth is what keeps a faulty fixture from killing someone. An electrician looks at the feeds.<sup class="fn"><a href="#src-57" data-n="57">57</a></sup></li></ul></div></details></td></tr><tr id="fl-jerky" class="hasdeep"><td data-h="Symptom" class=nm><span class="sym">Fades step instead of gliding</span><a class="rl" href="/lights-flickering/#fl-jerky" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Network is too busy</td><td data-h="First try">Send to each node's own address, not to everybody</td><td data-h="Next try">Get Wi-Fi out of the path</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-122" data-n="122">122</a></sup></td></tr><tr class="deep"><td colspan="6"><details><summary>Why, what else it could be, more to try</summary><div class="dd"><h4 id="why-it-happens-7">Why it happens<a class="anchor" href="#why-it-happens-7" aria-label="Link to this">#</a></h4><p>In broadcast mode every node has to read every universe, wanted or not. Small nodes run out of time and drop frames. Fades turn into steps.<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></p><h4 id="what-else-it-could-be-7">What else it could be<a class="anchor" href="#what-else-it-could-be-7" aria-label="Link to this">#</a></h4><ul><li><b>A slow link in the path</b> <i>How to tell:</i> One old 100 Mbit switch or port <i>Then:</i> Go round it<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></li><li><b>Wi-Fi in the path</b> <i>How to tell:</i> Worse when the room fills <i>Then:</i> Run a cable<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></li><li><b>Switches chained one after another</b> <i>How to tell:</i> Only the far end is jerky <i>Then:</i> Bring each back to one main switch<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></li><li><b>Network or node is overloaded.</b> Fewer universes to each node. <a href="/lights-flickering/#fl-frozen">Lights freeze on the last look when the whole rig runs</a></li><li><b>Storm control is throwing the lighting data away.</b> Use a plain switch. <a href="/lights-flickering/#fl-storm">Nodes drop out on a managed switch</a></li></ul></div></details></td></tr><tr id="fl-frozen"><td data-h="Symptom" class=nm><span class="sym">Lights freeze on the last look when the whole rig runs</span><a class="rl" href="/lights-flickering/#fl-frozen" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Network or node is overloaded</td><td data-h="First try">Fewer universes to each node</td><td data-h="Next try">Look for a slow 100 Mbit link in the middle</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-122" data-n="122">122</a></sup></td></tr><tr id="fl-storm"><td data-h="Symptom" class=nm><span class="sym">Nodes drop out on a managed switch</span><a class="rl" href="/lights-flickering/#fl-storm" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Storm control is throwing the lighting data away</td><td data-h="First try">Use a plain switch</td><td data-h="Next try">Turn storm control off on the lighting ports</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-122" data-n="122">122</a></sup></td></tr><tr id="fl-twitch-cs"><td data-h="Symptom" class=nm><span class="sym">Lights twitch or lag on sACN with a ChamSys desk on a managed network</span><a class="rl" href="/lights-flickering/#fl-twitch-cs" aria-label="Link to this row">link</a></td><td data-h="Likely cause">Two devices are both trying to run the multicast</td><td data-h="First try">Turn IGMP snooping off in the desk, where it can be</td><td data-h="Next try">Type the nodes' addresses into Setup, DMX I/O</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-130" data-n="130">130</a></sup></td></tr><tr id="fl-wrongdim"><td data-h="Symptom" class=nm><span class="sym">An LED lamp flickers on a wall dimmer</span><a class="rl" href="/lights-flickering/#fl-wrongdim" aria-label="Link to this row">link</a></td><td data-h="Likely cause">That lamp and dimmer do not match</td><td data-h="First try">Full or off</td><td data-h="Next try">Swap the lamp for one made to dim</td><td data-h="Source" class="sc"><sup class="fn"><a href="#src-143" data-n="143">143</a></sup><span class="soft">Third party, no maker source</span></td></tr></tbody></table></div></section>
+<h2>Strobes and people</h2>
+<p>Photosensitive epilepsy affects about 3 in every 100 people who have epilepsy.<sup class="fn"><a href="#src-143" data-n="143">143</a></sup> The Epilepsy Society says 3 to 30 flashes a second is the common range for a trigger.<sup class="fn"><a href="#src-143" data-n="143">143</a></sup> Epilepsy Action says 10 to 25 a second is the most likely, and that some people react from 3 up to 60.<sup class="fn"><a href="#src-144" data-n="144">144</a></sup></p>
+<p>A flickering fault can land in that range by accident. If a light is flickering and you cannot fix it, turn it off.</p>
+<p>If somebody says a light is making them feel ill, tell them to cover one eye with a palm and turn away.<sup class="fn"><a href="#src-144" data-n="144">144</a></sup> The same page says not to close your eyes. Then stop the strobe. If somebody is having a seizure, get your first aider.</p>
+<p>Rules on strobes and warning signs differ by country and by license. Look at yours.</p></article>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20correction%20-%20lights-flickering">Something here wrong? Report it.</a> · <a href="/corrections/">Corrections</a></p>
+<nav class="pn"><a href="/lights-not-responding/"><span>Previous</span>The lights are not responding</a><a class="nx" href="/haze-and-fog/"><span>Next</span>Haze, fog and the smoke detector</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-57" value="57"><a href="https://www.hse.gov.uk/pubns/indg247.pdf" rel="noopener" target="_blank">HSE INDG247: Electrical safety for entertainers</a> <span class="sk">Regulator or public body. Opened 2026-12-24.</span></li><li id="src-120" value="120"><a href="https://info.chamsyslighting.com/article/400-no-output" rel="noopener" target="_blank">ChamSys: No output</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-121" value="121"><a href="https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting" rel="noopener" target="_blank">ENTTEC: DMX basics, troubleshooting</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-122" value="122"><a href="https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting" rel="noopener" target="_blank">ENTTEC: Art-Net and sACN troubleshooting</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-124" value="124"><a href="https://support.etcconnect.com/ETC/FAQ/DMX-512-Info" rel="noopener" target="_blank">ETC: DMX512 information</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-130" value="130"><a href="https://info.chamsyslighting.com/article/529-sacn-trouble-shooting" rel="noopener" target="_blank">ChamSys: sACN troubleshooting</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-142" value="142"><a href="https://support.etcconnect.com/ETC/FAQ/DMX_Speed" rel="noopener" target="_blank">ETC: DMX speed</a> <span class="sk">Maker. Opened 2026-12-24.</span></li><li id="src-143" value="143"><a href="https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy" rel="noopener" target="_blank">Epilepsy Society: Photosensitive epilepsy</a> <span class="sk">Third party. Opened 2026-12-24.</span></li><li id="src-144" value="144"><a href="https://www.epilepsy.org.uk/info/seizure-triggers/photosensitive-epilepsy" rel="noopener" target="_blank">Epilepsy Action: Photosensitive epilepsy</a> <span class="sk">Third party. Opened 2026-12-24.</span></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">Why it works, not how to fix it</p><ul class="sis"><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://club.cold.fyi/">Club</a> <span>- the club guide</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li></ul>
+<p><a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker named here. Product names belong to their owners. General information, not electrical, fire or legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/gaps/">Open questions and known gaps</a> · <a href="/tables/">All 38 tables</a> · <a href="/sources/">All 164 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20lights-flickering">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+  var esc = function (s) { return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); };
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: dark unless the reader asks for light */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function label() { if (tb) tb.textContent = root.dataset.theme === "light" ? "Lights down" : "House lights"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = root.dataset.theme === "light" ? "dark" : "light"; root.dataset.theme = n; store("patch-theme", n); label(); }); }
+
+  all("sup.fn a").forEach(function (a) { var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim(); });
+
+  /* row links copy their address, so one tech can text a fix to another */
+  all(".rl").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(a.href).then(function () { a.textContent = "link copied"; setTimeout(function () { a.textContent = "link"; }, 1600); }, function () {});
+    });
+  });
+
+  /* a link to a row opens the part under it */
+  function openRow() { var r = location.hash.length > 1 && $(location.hash.slice(1)), n = r && r.nextElementSibling; if (n && n.className === "deep") n.querySelector("details").open = true; }
+  openRow(); window.addEventListener("hashchange", openRow);
+
+  /* decision trees: one step at a time, with the flat table underneath */
+  all("table.tree").forEach(function (t) {
+    var box = document.createElement("div"), trail = [];
+    box.className = "step"; box.setAttribute("aria-live", "polite");
+    t.parentNode.parentNode.insertBefore(box, t.parentNode);
+    function show(tr) {
+      var td = tr.children, q = td[0].querySelector(".sym").textContent;
+      box.innerHTML = "<p>" + esc(q) + '</p><div class="yn"></div>';
+      var yn = box.lastChild;
+      ["Yes", "No"].forEach(function (w, i) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = w;
+        b.addEventListener("click", function () {
+          trail.push(tr);
+          var go = td[i + 1].querySelector("a.go");
+          if (go) return show($(go.getAttribute("href").slice(1)));
+          box.innerHTML = "<p>" + td[i + 1].innerHTML + '</p><div class="yn"></div>'; back(box.lastChild);
+        });
+        yn.appendChild(b);
+      });
+      back(yn);
+    }
+    function back(yn) {
+      if (!trail.length) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "back"; b.textContent = "Back";
+      b.addEventListener("click", function () { show(trail.pop()); }); yn.appendChild(b);
+    }
+    show(t.tBodies[0].rows[0]);
+  });
+
+  /* the finder */
+  var q = $("q"), rd = $("rows-data");
+  if (!q || !rd) return;
+  var data = JSON.parse(rd.textContent), rows = data.r, ch = data.c, btn = "", shown = 25;
+  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has ";
+  var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
+    lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl" };
+  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " "), (ch[r.c] || {}).t].join(" ")); });
+  function hits(t) {
+    var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
+    if (!words.length) return null;
+    var need = Math.max(1, Math.floor(words.length * 0.6)), out = [];
+    rows.forEach(function (r) {
+      if (btn && ch[r.c].b.indexOf(btn) < 0) return;
+      var sc = 0, n = 0;
+      words.forEach(function (w) {
+        var alt = SAME[w], s = r.S.indexOf(w) > -1 || (alt && r.S.indexOf(alt) > -1), a = r.A.indexOf(w) > -1 || (alt && r.A.indexOf(alt) > -1);
+        if (s) { sc += 5; n++; } else if (a) { sc += 1; n++; }
+      });
+      if (n >= need) out.push([sc + (n === words.length ? 4 : 0) - r.k, r]);
+    });
+    return out.sort(function (a, b) { return b[0] - a[0]; }).map(function (x) { return x[1]; });
+  }
+  function draw() {
+    var t = q.value.trim(), list = t ? hits(t) : null;
+    if (!list) list = btn ? rows.filter(function (r) { return ch[r.c].b.indexOf(btn) > -1; }).sort(function (a, b) { return a.k - b.k; }) : null;
+    if (!list) { $("res").innerHTML = ""; $("cnt").textContent = ""; return; }
+    $("cnt").textContent = list.length ? list.length + (list.length === 1 ? " match" : " matches") : "Nothing matches. Try fewer words, or start at the master knob.";
+    $("res").innerHTML = list.slice(0, shown).map(function (r) {
+      var b = r.k ? "<span>" + [r.w, r.f, r.n].map(function (v, i) { return v && r.h[i + 1] ? "<i>" + esc(r.h[i + 1]) + "</i>" + esc(v) + " " : ""; }).join("") + "</span>"
+        : "<span><i>First</i>" + esc(r.f) + "</span><span><i>Then</i>" + esc(r.n) + "</span>";
+      return '<a class="hit" href="/' + r.c + "/#" + r.i + '"><b>' + esc(r.s) + "</b>" + b + '<span class="in">' + esc(ch[r.c].t) + "</span></a>";
+    }).join("") + (list.length > shown ? '<button type="button" class="more" id="more">Show more</button>' : "");
+    var m = $("more"); if (m) m.addEventListener("click", function () { shown += 50; draw(); });
+  }
+  q.addEventListener("input", function () { shown = 25; draw(); });
+  all(".btns button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      btn = btn === b.dataset.b ? "" : b.dataset.b; shown = 25;
+      all(".btns button").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.b === btn ? "true" : "false"); });
+      draw();
+    });
+  });
+  if (location.hash === "#q") q.focus();
+  draw();
+})();
+</script></body></html>

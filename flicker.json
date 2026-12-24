@@ -1,0 +1,492 @@
+[
+ {
+  "id": "fl-term",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-term",
+  "symptom": "Lights twitch at random, worse at the end of the line",
+  "likely_cause": "No terminator on the last fixture",
+  "first_try": "Put a 120 ohm terminator in the last DMX out",
+  "next_try": "Shorten the line",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DMX is a fast signal on a long wire. With nothing at the far end to soak it up, it bounces back and lands on top of the next bit. The fixtures read garbage now and then and twitch. A 120 ohm resistor across the two data pins at the end stops the bounce."
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody added a cable",
+    "how_to_tell": "It was fine until tonight",
+    "what_to_do": "Terminate it, then look at the new cable"
+   },
+   {
+    "cause": "One half of the data pair is broken",
+    "how_to_tell": "It gets worse when you move one cable",
+    "what_to_do": "Swap that cable"
+   },
+   {
+    "cause": "The terminator is in the wrong place",
+    "how_to_tell": "It is in the middle, not in the last DMX out",
+    "what_to_do": "Move it to the last fixture"
+   }
+  ],
+  "see_rows": [
+   "fl-mic",
+   "fl-long",
+   "fl-two",
+   "fl-rdm"
+  ],
+  "more_to_try": [
+   "No terminator in the bag: shorten the line by taking fixtures off the end until it calms down.",
+   "Remote setup over RDM fails first when the end is not terminated. If the desk cannot find fixtures it could find before, look at the terminator."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "id": "fl-mic",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-mic",
+  "symptom": "Flicker on a line made of microphone cable",
+  "likely_cause": "Wrong cable. DMX needs 120 ohm cable",
+  "first_try": "Swap in DMX cable",
+  "next_try": "Label it so it does not come back",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-cable",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-cable",
+  "symptom": "One line flickers when somebody walks past or the bass hits",
+  "likely_cause": "Loose pin or a damaged cable",
+  "first_try": "Swap the cable before the first bad fixture",
+  "next_try": "Swap a suspect with a cable from between two good fixtures. If the fault moves, it is the cable",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-long",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-long",
+  "symptom": "Flicker starts when you add fixtures",
+  "likely_cause": "Line is too long, or has over 32 on it",
+  "first_try": "Take some off",
+  "next_try": "Add a splitter",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-two",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-two",
+  "symptom": "Lights flicker or jump between two looks",
+  "likely_cause": "Two desks are sending to the same universe",
+  "first_try": "Turn one off",
+  "next_try": "On the node, turn merge on. ENTTEC nodes take two sources, no more",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A node with two sources merges them or swaps between them. If merge is off, or there are three sources, it flips from one to the other many times a second."
+  ],
+  "other_causes": [
+   {
+    "cause": "A media server or a show laptop is still sending",
+    "how_to_tell": "The flicker is in a pattern, or a color you did not choose",
+    "what_to_do": "Close its output"
+   },
+   {
+    "cause": "Your own desk is sending twice, on two protocols",
+    "how_to_tell": "The node is set to merge Art-Net and sACN",
+    "what_to_do": "Turn one off"
+   },
+   {
+    "cause": "Both sources have the same address",
+    "how_to_tell": "Merge is on and it still flips",
+    "what_to_do": "Change one address. Merging needs two different ones"
+   }
+  ],
+  "see_rows": [
+   "fl-stuck50",
+   "fl-prio"
+  ],
+  "more_to_try": [
+   "Unplug every source but one at the switch. Then add them back until it starts."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting"
+  ]
+ },
+ {
+  "id": "fl-stuck50",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-stuck50",
+  "symptom": "A light will not go below a level, whatever you do",
+  "likely_cause": "Another source is holding it up. The highest one wins",
+  "first_try": "Find the other source and take it to zero",
+  "next_try": "On sACN, give your desk the higher priority",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With highest-takes-precedence merging, the loudest number wins on each channel. If a forgotten desk sends 50 per cent, you can go up but never below 50."
+  ],
+  "other_causes": [
+   {
+    "cause": "A sub-master or a running cue in your own desk",
+    "how_to_tell": "The output view shows the level",
+    "what_to_do": "Release it"
+   }
+  ],
+  "see_rows": [
+   "fl-two",
+   "fl-prio"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+   "https://info.chamsyslighting.com/article/400-no-output"
+  ]
+ },
+ {
+  "id": "fl-prio",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-prio",
+  "symptom": "Somebody else's desk has the rig and yours does nothing, on sACN",
+  "likely_cause": "Their priority is higher. The range is 1 to 200 and the usual is 100",
+  "first_try": "Ask them to release it",
+  "next_try": "Set yours higher, once you both agree",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-rdm",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-rdm",
+  "symptom": "Old fixtures flicker on a new node",
+  "likely_cause": "The node sends RDM. Old fixtures cannot make sense of it",
+  "first_try": "Turn RDM off on that port",
+  "next_try": "Put old fixtures on their own line",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "RDM is a two-way message slipped in between normal DMX. Fixtures built before it was added to the standard may read it as light levels."
+  ],
+  "other_causes": [
+   {
+    "cause": "Speed, not RDM",
+    "how_to_tell": "Still flickers with RDM off",
+    "what_to_do": "Lower the output speed"
+   },
+   {
+    "cause": "No terminator",
+    "how_to_tell": "Several makes flicker, not only old ones",
+    "what_to_do": "Fit one"
+   }
+  ],
+  "more_to_try": [
+   "ENTTEC's DMX USB Pro has two firmwares, one with RDM and one without. The Pro Mk2 cannot turn it off."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info"
+  ]
+ },
+ {
+  "id": "fl-speed",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-speed",
+  "symptom": "One make of fixture flickers, the rest do not",
+  "likely_cause": "It cannot keep up with the DMX speed",
+  "first_try": "Turn the output speed or frame rate down",
+  "next_try": "ETC gear has Max, Fast, Medium and Slow. Go down one at a time",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: DMX speed",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX_Speed",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The standard allows a wide range of timing. Some fixtures cannot follow all of it. They work on one desk and flicker on another, and neither is broken."
+  ],
+  "other_causes": [
+   {
+    "cause": "The USB adapter's timing wobbles",
+    "how_to_tell": "Flicker follows how busy the laptop is",
+    "what_to_do": "Close programs, or use a better interface"
+   }
+  ],
+  "see_rows": [
+   "fl-rdm",
+   "fl-term",
+   "fl-direct"
+  ],
+  "more_to_try": [
+   "Put the fussy ones on their own universe and slow only that one down."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+   "https://support.etcconnect.com/ETC/FAQ/DMX_Speed",
+   "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting"
+  ]
+ },
+ {
+  "id": "fl-opendmx",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-opendmx",
+  "symptom": "Flicker only from a cheap USB DMX adapter",
+  "likely_cause": "The computer makes the timing itself and it wobbles",
+  "first_try": "Close other programs",
+  "next_try": "Use an interface that makes its own timing",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-splitter",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-splitter",
+  "symptom": "Everything behind one splitter flickers",
+  "likely_cause": "Splitter",
+  "first_try": "Go round it for a minute",
+  "next_try": "Replace it",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-direct",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-direct",
+  "symptom": "One fixture still acts up on its own with a good cable",
+  "likely_cause": "The fixture's own DMX input is damaged",
+  "first_try": "Take it out of the chain. Join the cables across",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-ground",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-ground",
+  "symptom": "Flicker between gear on two different power feeds",
+  "likely_cause": "The two ends do not agree on ground",
+  "first_try": "Put an isolated splitter between them",
+  "next_try": "Ask the electrician about the two feeds. Never lift the earth",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DMX reads the difference between two wires but still needs both ends to agree roughly on zero. If one end is tied to earth and the other floats, or two feeds sit at different levels, the reading goes wrong."
+  ],
+  "other_causes": [
+   {
+    "cause": "Splitter in the middle has died",
+    "how_to_tell": "Skip it and the flicker stops",
+    "what_to_do": "Replace it"
+   }
+  ],
+  "when_to_stop": [
+   "Do not cut or tape over an earth pin to stop flicker. The earth is what keeps a faulty fixture from killing someone. An electrician looks at the feeds."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
+  ]
+ },
+ {
+  "id": "fl-jerky",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-jerky",
+  "symptom": "Fades step instead of gliding",
+  "likely_cause": "Network is too busy",
+  "first_try": "Send to each node's own address, not to everybody",
+  "next_try": "Get Wi-Fi out of the path",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In broadcast mode every node has to read every universe, wanted or not. Small nodes run out of time and drop frames. Fades turn into steps."
+  ],
+  "other_causes": [
+   {
+    "cause": "A slow link in the path",
+    "how_to_tell": "One old 100 Mbit switch or port",
+    "what_to_do": "Go round it"
+   },
+   {
+    "cause": "Wi-Fi in the path",
+    "how_to_tell": "Worse when the room fills",
+    "what_to_do": "Run a cable"
+   },
+   {
+    "cause": "Switches chained one after another",
+    "how_to_tell": "Only the far end is jerky",
+    "what_to_do": "Bring each back to one main switch"
+   }
+  ],
+  "see_rows": [
+   "fl-frozen",
+   "fl-storm"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting"
+  ]
+ },
+ {
+  "id": "fl-frozen",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-frozen",
+  "symptom": "Lights freeze on the last look when the whole rig runs",
+  "likely_cause": "Network or node is overloaded",
+  "first_try": "Fewer universes to each node",
+  "next_try": "Look for a slow 100 Mbit link in the middle",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-storm",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-storm",
+  "symptom": "Nodes drop out on a managed switch",
+  "likely_cause": "Storm control is throwing the lighting data away",
+  "first_try": "Use a plain switch",
+  "next_try": "Turn storm control off on the lighting ports",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-twitch-cs",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-twitch-cs",
+  "symptom": "Lights twitch or lag on sACN with a ChamSys desk on a managed network",
+  "likely_cause": "Two devices are both trying to run the multicast",
+  "first_try": "Turn IGMP snooping off in the desk, where it can be",
+  "next_try": "Type the nodes' addresses into Setup, DMX I/O",
+  "sources": [
+   {
+    "title": "ChamSys: sACN troubleshooting",
+    "url": "https://info.chamsyslighting.com/article/529-sacn-trouble-shooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fl-wrongdim",
+  "url": "https://patch.cold.fyi/lights-flickering/#fl-wrongdim",
+  "symptom": "An LED lamp flickers on a wall dimmer",
+  "likely_cause": "That lamp and dimmer do not match",
+  "first_try": "Full or off",
+  "next_try": "Swap the lamp for one made to dim",
+  "sources": [
+   {
+    "title": "Epilepsy Society: Photosensitive epilepsy",
+    "url": "https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "lcl-1",
+  "url": "https://patch.cold.fyi/lasers/#lcl-1",
+  "class": "1",
+  "what_it_means": "Safe in normal use",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lcl-1m",
+  "url": "https://patch.cold.fyi/lasers/#lcl-1m",
+  "class": "1M",
+  "what_it_means": "Safe for the bare eye. Not through binoculars or a lens",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lcl-2",
+  "url": "https://patch.cold.fyi/lasers/#lcl-2",
+  "class": "2",
+  "what_it_means": "Visible. Safe for a short look, because you blink. Do not stare",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lcl-2m",
+  "url": "https://patch.cold.fyi/lasers/#lcl-2m",
+  "class": "2M",
+  "what_it_means": "As 2, but not through a lens",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lcl-3r",
+  "url": "https://patch.cold.fyi/lasers/#lcl-3r",
+  "class": "3R",
+  "what_it_means": "Up to 5 mW visible. Low risk, but it can hurt an eye",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lcl-3b",
+  "url": "https://patch.cold.fyi/lasers/#lcl-3b",
+  "class": "3B",
+  "what_it_means": "Up to 500 mW. The beam is a hazard to eyes even for an instant",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lcl-4",
+  "url": "https://patch.cold.fyi/lasers/#lcl-4",
+  "class": "4",
+  "what_it_means": "Over 500 mW. Hazard to eyes and skin, and a fire risk. Even the scattered spot can be a hazard",
+  "sources": [
+   {
+    "title": "UK government: Laser radiation, safety advice",
+    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

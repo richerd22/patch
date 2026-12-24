@@ -365,6 +365,90 @@
   ]
  },
  {
+  "n": 17,
+  "slug": "lights-not-responding",
+  "title": "The lights are not responding",
+  "part": "Lights",
+  "description": "Stage lights not responding to the desk: grand master, blackout, patch, output, universe, IP, node.",
+  "url": "https://patch.cold.fyi/lights-not-responding/",
+  "sources": [
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141
+  ]
+ },
+ {
+  "n": 18,
+  "slug": "lights-flickering",
+  "title": "Lights flickering or doing their own thing",
+  "part": "Lights",
+  "description": "DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers.",
+  "url": "https://patch.cold.fyi/lights-flickering/",
+  "sources": [
+   57,
+   120,
+   121,
+   122,
+   124,
+   130,
+   142,
+   143,
+   144
+  ]
+ },
+ {
+  "n": 19,
+  "slug": "haze-and-fog",
+  "title": "Haze, fog and the smoke detector",
+  "part": "Lights",
+  "description": "Hazer or fogger not working, and what haze does to smoke detectors. Who to talk to before switching it on.",
+  "url": "https://patch.cold.fyi/haze-and-fog/",
+  "sources": [
+   121,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150
+  ]
+ },
+ {
+  "n": 20,
+  "slug": "lasers",
+  "title": "Lasers",
+  "part": "Lights",
+  "description": "Show laser will not fire, or needs stopping. What the interlock, key and e-stop do, and who may touch them.",
+  "url": "https://patch.cold.fyi/lasers/",
+  "sources": [
+   121,
+   151,
+   152,
+   153,
+   154,
+   155
+  ]
+ },
+ {
   "n": 27,
   "slug": "crashed",
   "title": "Crashed, froze, or will not open",
@@ -379,15 +463,15 @@
    92,
    94,
    107,
-   120,
-   121,
-   122,
-   123,
-   124,
-   125,
-   126,
-   127,
-   128
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164
   ]
  }
 ]
