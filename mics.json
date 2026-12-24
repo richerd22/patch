@@ -1,0 +1,472 @@
+[
+ {
+  "id": "mi-dead-wired",
+  "url": "https://patch.cold.fyi/mics/#mi-dead-wired",
+  "symptom": "Wired mic is dead",
+  "likely_cause": "The mic's own switch, a mute, or the gain at zero",
+  "first_try": "Check the switch on the handle, then the channel's mute",
+  "next_try": "Turn the gain to about half and watch the channel meter",
+  "sources": [
+   {
+    "title": "iFixit: Shure SM58 troubleshooting",
+    "url": "https://www.ifixit.com/Wiki/Troubleshooting_Shure_SM58",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-mic-button",
+  "url": "https://patch.cold.fyi/mics/#mi-mic-button",
+  "symptom": "Mic is plugged into the DJ mixer and nothing comes out",
+  "likely_cause": "The mic section is off, or its level is down",
+  "first_try": "Press MIC so it lights, then raise the level knob for that input",
+  "next_try": "Check which input it is in. MIC 1 and MIC 2 have separate knobs",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-cable",
+  "url": "https://patch.cold.fyi/mics/#mi-cable",
+  "symptom": "Mic cuts out when the cable moves",
+  "likely_cause": "Broken cable",
+  "first_try": "Swap the XLR cable",
+  "next_try": "If a new cable does it too, swap the mic. A wire inside it has gone",
+  "sources": [
+   {
+    "title": "iFixit: Shure SM58 troubleshooting",
+    "url": "https://www.ifixit.com/Wiki/Troubleshooting_Shure_SM58",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-phantom-needed",
+  "url": "https://patch.cold.fyi/mics/#mi-phantom-needed",
+  "symptom": "Condenser mic is silent, ordinary mic works on the same lead",
+  "likely_cause": "No phantom power",
+  "first_try": "Mic off or level at minimum, then turn phantom on",
+  "next_try": "On a DJM-A9 a phantom button that will not light is locked in the Utility settings. Only MIC 1 has it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-phantom-pop",
+  "url": "https://patch.cold.fyi/mics/#mi-phantom-pop",
+  "symptom": "Loud bang when phantom power is switched",
+  "likely_cause": "It was switched with the channel open",
+  "first_try": "Turn the mic off or its level to minimum first. Every time",
+  "next_try": "Turn phantom off before plugging or unplugging a mic",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-line-speaker",
+  "url": "https://patch.cold.fyi/mics/#mi-line-speaker",
+  "symptom": "Mic straight into a powered speaker is very faint",
+  "likely_cause": "The input is set to line level",
+  "first_try": "Set that input to MIC on the speaker's menu or switch",
+  "next_try": "QSC K.2 and KW inputs do not give phantom power. Use a dynamic mic",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-eon-gain",
+  "url": "https://patch.cold.fyi/mics/#mi-eon-gain",
+  "symptom": "Mic into a JBL EON700 is very faint",
+  "likely_cause": "The channel is at line level by default",
+  "first_try": "Main menu, GAIN, pick the channel, turn it up",
+  "next_try": "Check the channel is not muted. The light under its knob flashes slowly in red",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-feedback",
+  "url": "https://patch.cold.fyi/mics/#mi-feedback",
+  "symptom": "Howl or screech",
+  "likely_cause": "The mic is hearing the speaker",
+  "first_try": "Turn the mic down",
+  "next_try": "Move the mic away from the speaker and closer to the mouth. Turn off mics nobody is using",
+  "sources": [
+   {
+    "title": "Shure: How to control feedback in a sound system",
+    "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-cup",
+  "url": "https://patch.cold.fyi/mics/#mi-cup",
+  "symptom": "Howls only when one person has it",
+  "likely_cause": "Their hand is around the grille",
+  "first_try": "Ask them to hold the handle",
+  "next_try": "Cut 800 Hz to 2 kHz on that channel if they will not",
+  "sources": [
+   {
+    "title": "Shure: How to control feedback in a sound system",
+    "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-monitor",
+  "url": "https://patch.cold.fyi/mics/#mi-monitor",
+  "symptom": "Howls when they turn round",
+  "likely_cause": "The mic is pointing into a monitor",
+  "first_try": "Keep the tail of the mic toward the monitor",
+  "next_try": "Turn the monitor down, or move it",
+  "sources": [
+   {
+    "title": "Shure: How to control feedback in a sound system",
+    "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-distort",
+  "url": "https://patch.cold.fyi/mics/#mi-distort",
+  "symptom": "Voice is distorted",
+  "likely_cause": "Too much gain on the first stage",
+  "first_try": "Turn the gain down and the fader up",
+  "next_try": "On a wireless mic, lower the gain on the transmitter",
+  "sources": [
+   {
+    "title": "iFixit: Shure SM58 troubleshooting",
+    "url": "https://www.ifixit.com/Wiki/Troubleshooting_Shure_SM58",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-duck",
+  "url": "https://patch.cold.fyi/mics/#mi-duck",
+  "symptom": "Music drops every time the mic picks something up",
+  "likely_cause": "Talkover is on",
+  "first_try": "Press TALKOVER so it goes off",
+  "next_try": "On a powered speaker, look for ducking in its menu",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-booth-gone",
+  "url": "https://patch.cold.fyi/mics/#mi-booth-gone",
+  "symptom": "Booth monitor goes quiet when the mic is on",
+  "likely_cause": "The mixer is set to mute the booth with the mic open",
+  "first_try": "It is a setting. Utility, MUTE WHEN MIC ON",
+  "next_try": "Leave it on if the booth feeds back without it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-fx",
+  "url": "https://patch.cold.fyi/mics/#mi-fx",
+  "symptom": "Voice sounds like a robot or a megaphone",
+  "likely_cause": "A mic effect is on",
+  "first_try": "Press the lit MIC FX button to turn it off",
+  "next_try": "Check MIC REVERB, and that Beat FX is not assigned to the mic",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-left-on",
+  "url": "https://patch.cold.fyi/mics/#mi-left-on",
+  "symptom": "Low buzz or room noise under the music",
+  "likely_cause": "Mic left on",
+  "first_try": "Turn the mic channel off",
+  "next_try": "Turn its level to minimum as well",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-nolink",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-nolink",
+  "symptom": "Wireless mic is on, receiver shows no signal",
+  "likely_cause": "The two are not on the same frequency",
+  "first_try": "Sync them again with the receiver's own sync button",
+  "next_try": "Read the band on both labels. A G50 transmitter cannot talk to a J50 receiver",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-batt",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-batt",
+  "symptom": "Wireless mic dead, or its light flashes red",
+  "likely_cause": "Battery",
+  "first_try": "Put new batteries in, the right way round",
+  "next_try": "Try the other transmitter on the same receiver",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-batt-lies",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-batt-lies",
+  "symptom": "Battery meter said full and it died",
+  "likely_cause": "The battery type setting does not match what is in it",
+  "first_try": "Set the type to match. Alkaline, lithium and NiMH read differently",
+  "next_try": "New batteries before the show, whatever it says",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-drop",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-drop",
+  "symptom": "Wireless mic drops out in one part of the room",
+  "likely_cause": "Something is between the antenna and the mic, or the antenna is behind the rack",
+  "first_try": "Get the antennas where they can see the mic",
+  "next_try": "Move them away from metal, people and other gear",
+  "sources": [
+   {
+    "title": "Shure: Troubleshooting wireless dropouts, 10 steps",
+    "url": "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-noise",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-noise",
+  "symptom": "Bursts of noise with the mic off",
+  "likely_cause": "Something else is on that frequency",
+  "first_try": "Turn the transmitter off and look at the receiver's RF meter. If it still shows signal, that is interference",
+  "next_try": "Scan for a clear channel, then sync",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: Troubleshooting wireless dropouts, 10 steps",
+    "url": "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-two",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-two",
+  "symptom": "Two wireless mics fight each other",
+  "likely_cause": "Both transmitters are on one channel",
+  "first_try": "Give each receiver its own channel in the same group",
+  "next_try": "Turn one system off and see if the other clears",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: Troubleshooting wireless dropouts, 10 steps",
+    "url": "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-overload",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-overload",
+  "symptom": "Red RF light on the receiver",
+  "likely_cause": "The transmitter is too close, or several systems are packed together",
+  "first_try": "Move the transmitter away from the receiver",
+  "next_try": "Spread the systems out",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-audio-rf",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-audio-rf",
+  "symptom": "Wireless sound drops but the RF meter stays up",
+  "likely_cause": "It is not a radio fault",
+  "first_try": "Swap the mic head, headset or its cable",
+  "next_try": "Swap the cable from receiver to mixer",
+  "sources": [
+   {
+    "title": "Shure: Troubleshooting wireless dropouts, 10 steps",
+    "url": "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-locked",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-locked",
+  "symptom": "Transmitter will not switch off or change channel",
+  "likely_cause": "Controls are locked",
+  "first_try": "Look for a padlock on the screen, or lights that flash quickly",
+  "next_try": "Unlock it as that model's guide says",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-fail",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-fail",
+  "symptom": "Shure QLX-D receiver shows FAIL",
+  "likely_cause": "Encryption keys do not match",
+  "first_try": "Do an IR sync",
+  "next_try": "Sync again after any change to the encryption setting",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mi-wl-level",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-level",
+  "symptom": "Wireless mic is far too loud or too quiet at the mixer",
+  "likely_cause": "The receiver's mic/line switch does not match the input",
+  "first_try": "Set the switch on the back to match the mixer input",
+  "next_try": "Then set gain on the receiver",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

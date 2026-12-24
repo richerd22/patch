@@ -1,0 +1,356 @@
+[
+ {
+  "id": "pa-nolight",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-nolight",
+  "symptom": "Amp has no lights at all",
+  "likely_cause": "No power reaching it",
+  "first_try": "Check the plug and the switch, then plug something else into that outlet",
+  "next_try": "Too many amps on one outlet can trip the building's breaker. Ask who looks after the power",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-powered-nosignal",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-powered-nosignal",
+  "symptom": "Amp is on, signal light is dark",
+  "likely_cause": "Nothing is arriving",
+  "first_try": "Check the source is playing, then swap the input cable",
+  "next_try": "Plug the source into another channel or amp",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-signal-nosound",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-signal-nosound",
+  "symptom": "Amp's signal lights move, no sound",
+  "likely_cause": "The fault is between the amp and the speaker",
+  "first_try": "Turn the amp off. Check the speaker cable at both ends",
+  "next_try": "Try another speaker and cable",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-clip-steady",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-clip-steady",
+  "symptom": "Clip lights on, bright and steady, no sound",
+  "likely_cause": "The amp has muted itself. Usually heat",
+  "first_try": "Feel the chassis and listen to the fan. Hot and full speed means it is cooling down",
+  "next_try": "Clear the vents. If the fan is not running, the amp needs service",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-clip-flash",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-clip-flash",
+  "symptom": "Clip light flashes when music plays, and it sounds wrong",
+  "likely_cause": "On this amp, a shorted output",
+  "first_try": "Turn it off. Look for loose strands in the speaker wiring",
+  "next_try": "Swap the speaker cable",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-clip-always",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-clip-always",
+  "symptom": "Clip or limit light is on all the time",
+  "likely_cause": "Too much level going in",
+  "first_try": "Turn the mixer master down",
+  "next_try": "Set the amp or speaker input lower. It should only flicker on peaks",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Crown XTi Series manual, troubleshooting, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/290495/crown-audio-xti-series.html?page=31",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-limit-idle",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-limit-idle",
+  "symptom": "Limit light is on with the gain at zero",
+  "likely_cause": "Too hot, or broken",
+  "first_try": "Leave the gain at zero for 10 minutes somewhere cooler",
+  "next_try": "Still lit means service. That is QSC's rule for the KW series",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-standby",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-standby",
+  "symptom": "Powered speaker was fine, now silent, green STBY light",
+  "likely_cause": "It went to sleep after five minutes with no signal",
+  "first_try": "Send it signal",
+  "next_try": "Switch it off and on",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-restart",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-restart",
+  "symptom": "Amp clicks off for a few seconds and comes back",
+  "likely_cause": "Overload, often in bridge mode",
+  "first_try": "Turn the level down",
+  "next_try": "Too many speakers on it. Bridged, the load must be 4 ohms or more on this amp",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-shuts",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-shuts",
+  "symptom": "Amp keeps shutting off",
+  "likely_cause": "It may have a serious fault inside",
+  "first_try": "Turn it off and unplug it",
+  "next_try": "Technician. Do not keep restarting it",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-thermal",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-thermal",
+  "symptom": "Speaker got quieter and shows THERMAL",
+  "likely_cause": "It is hot and has pulled its own level down",
+  "first_try": "Turn it down and get air to the back panel",
+  "next_try": "Get it out of the sun",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-thermal-mute",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-thermal-mute",
+  "symptom": "Speaker cut out and shows THERMAL",
+  "likely_cause": "Hotter still. It has muted itself",
+  "first_try": "Turn it down and wait. It comes back when it cools",
+  "next_try": "Fan the back panel. Clear anything stacked on it",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-blown",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-blown",
+  "symptom": "Speaker's own meter moves, not muted, no sound",
+  "likely_cause": "The driver may be blown",
+  "first_try": "Swap the speaker",
+  "next_try": "Dealer or repair shop",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-quickswitch",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-quickswitch",
+  "symptom": "Powered speaker will not switch on again",
+  "likely_cause": "It was turned off and on too fast",
+  "first_try": "Wait six seconds with it off",
+  "next_try": "Check the power lead",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-screen",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-screen",
+  "symptom": "Speaker's screen has gone dark but it plays",
+  "likely_cause": "Screen dimmer",
+  "first_try": "Press the main knob",
+  "next_try": "Set AUTO DIMMER to NEVER in the panel setup",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-bt",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-bt",
+  "symptom": "Bluetooth will not reach the speaker",
+  "likely_cause": "Another phone is already connected, or the pairing is lost",
+  "first_try": "Disconnect the other phone",
+  "next_try": "Pair again. For a show, use a cable",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-one-mute",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-one-mute",
+  "symptom": "One powered speaker or one input is silent",
+  "likely_cause": "It is muted on the speaker itself",
+  "first_try": "On a JBL EON700, hold the main knob two seconds. Hold a channel knob for a channel",
+  "next_try": "A muted channel's light flashes",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-k2-service",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-k2-service",
+  "symptom": "Speaker is lit, its signal light flashes, no sound",
+  "likely_cause": "The speaker has failed",
+  "first_try": "Try that cable in another speaker first",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "QSC: K.2 loudspeaker does not pass audio",
+    "url": "https://support.qsc.com/en_US/troubleshooting/troubleshooting-%7C-k2-loudspeaker-does-not-pass-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-gain-hunt",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-gain-hunt",
+  "symptom": "Sound is weak and everything is turned up",
+  "likely_cause": "A processor in between is holding it down",
+  "first_try": "Look for a limiter or a preset on the speaker controller or DSP",
+  "next_try": "Leave it if it is locked. Ask whoever set it",
+  "sources": [
+   {
+    "title": "Drawmer SL22 sound level limiter, product page",
+    "url": "https://r2.gear4music.com/media/18/182766/download_182766.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Drawmer SP2120 speaker protector, product page",
+    "url": "https://r2.gear4music.com/media/18/182659/download_182659.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-quiet-cap",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-quiet-cap",
+  "symptom": "It will not go past a certain level however far you push",
+  "likely_cause": "A sound level limiter or speaker protector is in the chain",
+  "first_try": "Stop pushing. More level only makes it sound worse",
+  "next_try": "Ask the venue manager what the level is",
+  "sources": [
+   {
+    "title": "Drawmer SL22 sound level limiter, product page",
+    "url": "https://r2.gear4music.com/media/18/182766/download_182766.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Drawmer SP2120 speaker protector, product page",
+    "url": "https://r2.gear4music.com/media/18/182659/download_182659.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pa-booth-only",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-booth-only",
+  "symptom": "Room is fine, booth monitor is silent",
+  "likely_cause": "Booth has its own level and its own speakers",
+  "first_try": "Turn up BOOTH MONITOR. Check the power light on the booth speaker",
+  "next_try": "Check the mixer is not set to mute the booth when a mic is on",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

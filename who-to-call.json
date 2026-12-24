@@ -1,0 +1,200 @@
+[
+ {
+  "id": "wc-breaker",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-breaker",
+  "fault": "Breaker tripped",
+  "who_may_touch_it": "The person the venue names, once the cause is known",
+  "what_you_can_do": "Unplug the last thing. Say what happened",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-breaker2",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-breaker2",
+  "fault": "Breaker trips again, burning smell, hot plug, scorch marks",
+  "who_may_touch_it": "Electrician",
+  "what_you_can_do": "Unplug if it is safe. Keep people away",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-rcd",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-rcd",
+  "fault": "RCD or GFCI trips",
+  "who_may_touch_it": "A competent electrician or repairer checks the box that set it off",
+  "what_you_can_do": "Leave that box out",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-shock",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-shock",
+  "fault": "Tingle or shock off a mic, mixer or rack",
+  "who_may_touch_it": "Electrician, at once. It is an emergency",
+  "what_you_can_do": "Do not touch it again. Turn that supply off at its normal switch if you can reach it safely",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-damaged",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-damaged",
+  "fault": "Damaged power lead or plug",
+  "who_may_touch_it": "Nobody uses it until it is repaired and tested",
+  "what_you_can_do": "Take it out and label it",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-alarm",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-alarm",
+  "fault": "Fire alarm sounding",
+  "who_may_touch_it": "The venue's responsible person and the fire service",
+  "what_you_can_do": "Stop the show. Leave",
+  "sources": [
+   {
+    "title": "London Fire Brigade: Nightclubs, bars and pubs",
+    "url": "https://www.london-fire.gov.uk/safety/the-workplace/pubs-bars-and-clubs",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-interlock",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-interlock",
+  "fault": "Sound still cut after the alarm is cleared",
+  "who_may_touch_it": "Venue manager, then the fire alarm contractor or electrician",
+  "what_you_can_do": "Wait",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-limiter",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-limiter",
+  "fault": "Noise limiter tripped",
+  "who_may_touch_it": "The person the venue names",
+  "what_you_can_do": "Amps off, master down",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-limiter-level",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-limiter-level",
+  "fault": "Noise limiter is set too low",
+  "who_may_touch_it": "The installer, with the venue and whoever set the condition",
+  "what_you_can_do": "Ask. It is not a tonight job",
+  "sources": [
+   {
+    "title": "Dateq: SPL-D3 manual, hosted by Thomann",
+    "url": "https://img.static-thomann.de/pics/atg/atgdata/document/manual/496038_spl_d3_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Drawmer SL22 sound level limiter, product page",
+    "url": "https://r2.gear4music.com/media/18/182766/download_182766.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-amp",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-amp",
+  "fault": "Amp keeps shutting off",
+  "who_may_touch_it": "Service technician",
+  "what_you_can_do": "Unplug it",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-estop",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-estop",
+  "fault": "Sound shut-off button pressed",
+  "who_may_touch_it": "Venue manager, or whoever they name",
+  "what_you_can_do": "Find out why",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wc-panel",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-panel",
+  "fault": "Anything behind a panel cover",
+  "who_may_touch_it": "Electrician",
+  "what_you_can_do": "Nothing",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

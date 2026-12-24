@@ -1,0 +1,218 @@
+[
+ {
+  "id": "es-alarm",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-alarm",
+  "symptom": "Sound and effect lights cut, alarm sounding",
+  "likely_cause": "The fire alarm is wired to cut the sound so people can hear it",
+  "first_try": "Evacuate as the plan says",
+  "next_try": "The sound comes back when the venue says so. Never before",
+  "sources": [
+   {
+    "title": "London Fire Brigade: Nightclubs, bars and pubs",
+    "url": "https://www.london-fire.gov.uk/safety/the-workplace/pubs-bars-and-clubs",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "New York City Buildings rule 1 RCNY 15-02",
+    "url": "https://www.nyc.gov/assets/buildings/rules/1_RCNY_15-02.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-alarm-stays",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-alarm-stays",
+  "symptom": "Alarm was a false one, it is silent now, sound is still dead",
+  "likely_cause": "Some systems need a person to reset the breaker by hand after the alarm is cleared",
+  "first_try": "Find the venue manager",
+  "next_try": "They may need the alarm contractor or an electrician",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-limiter",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-limiter",
+  "symptom": "Decks, mixer and amps all died in the loudest part",
+  "likely_cause": "A noise limiter took the power away",
+  "first_try": "Turn the amps off and the master down before power comes back",
+  "next_try": "The venue's named person resets it, after checking it is safe",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-limiter-wait",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-limiter-wait",
+  "symptom": "Limiter's reset button does nothing",
+  "likely_cause": "It has a waiting time. The further over the limit, the longer",
+  "first_try": "Wait. Then the venue's named person tries again",
+  "next_try": "Check nothing is still making noise near it",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-limiter-again",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-limiter-again",
+  "symptom": "Limiter trips again and again",
+  "likely_cause": "You are still over. Short peaks add up too",
+  "first_try": "Turn down and watch the meter. Stay in the green",
+  "next_try": "It hears the whole room, not only the PA. Ask where the limit is set",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-limiter-tamper",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-limiter-tamper",
+  "symptom": "Limiter shows MIC TAMPER and there is no power",
+  "likely_cause": "Something is over its microphone, or it is disconnected",
+  "first_try": "Tell the venue manager",
+  "next_try": "Their installer deals with it. Leave it alone",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-breaker",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-breaker",
+  "symptom": "One rack or one side of the booth went dark",
+  "likely_cause": "A breaker tripped. Overload or a fault",
+  "first_try": "Unplug what was added last. Tell the venue",
+  "next_try": "Reset by the person the venue names, once, after finding out why",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-breaker-again",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-breaker-again",
+  "symptom": "Breaker trips again when it is reset",
+  "likely_cause": "It is a fault, or too much on one circuit",
+  "first_try": "Leave it off",
+  "next_try": "Electrician. Resetting it over and over is banned in US workplaces",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-rcd",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-rcd",
+  "symptom": "Power goes the moment one box is plugged in",
+  "likely_cause": "That box is leaking current to earth. The RCD or GFCI caught it",
+  "first_try": "Leave that box unplugged and mark it",
+  "next_try": "It goes to a repairer. The RCD stays in the circuit",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-estop",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-estop",
+  "symptom": "Sound cut, no alarm, no overload",
+  "likely_cause": "Someone pressed a sound shut-off button",
+  "first_try": "Ask the bar and the door",
+  "next_try": "The venue manager gets it reset at the panel",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-amps",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-amps",
+  "symptom": "Mixer is lit, room is silent",
+  "likely_cause": "Amp rack lost power, or was turned off",
+  "first_try": "Look at the amp lights",
+  "next_try": "Switch amps on last, with the master down",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "es-amps-hot",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-amps-hot",
+  "symptom": "Sound stops, comes back, stops",
+  "likely_cause": "Amps overheating",
+  "first_try": "Turn down. Clear the vents",
+  "next_try": "Get a fan on the rack. Service it if its own fan is not turning",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

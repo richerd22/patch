@@ -1,0 +1,140 @@
+[
+ {
+  "id": "st-alarm",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-alarm",
+  "ask": "Is a fire alarm sounding or flashing?",
+  "yes": "Stop. This is the system doing its job. Get people out as the venue's plan says. The sound stays off until the person in charge says the alarm is dealt with.",
+  "no": "go to st-lights: No alarm.",
+  "sources": [
+   {
+    "title": "London Fire Brigade: Nightclubs, bars and pubs",
+    "url": "https://www.london-fire.gov.uk/safety/the-workplace/pubs-bars-and-clubs",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-lights",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-lights",
+  "ask": "Are the room lights and the bar still on?",
+  "yes": "go to st-sound: The building has power.",
+  "no": "The whole building or a whole phase has lost power. That is for the venue manager. See the power chapter.",
+  "sources": [
+   {
+    "title": "HSE: Electrical safety at events",
+    "url": "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-sound",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-sound",
+  "ask": "Is it only the sound that stopped, with the mixer or decks dark too?",
+  "yes": "go to st-limiter: Something has cut the sound supply.",
+  "no": "go to st-booth: The mixer still has lights.",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-limiter",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-limiter",
+  "ask": "Is there a meter on the wall with red lights or a reset light on it?",
+  "yes": "Noise limiter. It cut the power because it was too loud for too long. Turn the amps off and the master down. The person the venue names resets it. It may refuse for a while.",
+  "no": "go to st-breaker: No meter.",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-breaker",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-breaker",
+  "ask": "Did it go off when something was plugged in or switched on?",
+  "yes": "A breaker or RCD has tripped. Unplug the last thing. The venue's electrician or named person resets it, once. If it goes again, it stays off.",
+  "no": "go to st-estop: Not obviously.",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-estop",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-estop",
+  "ask": "Has somebody pressed a red button behind the bar or in the booth?",
+  "yes": "A sound shut-off. Find out who pressed it and why. The venue manager has it reset.",
+  "no": "Ask the venue manager. Do not go looking inside panels.",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-booth",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-booth",
+  "ask": "Are the amps lit?",
+  "yes": "go to st-meter: The amps have power.",
+  "no": "The amp rack has lost power or been switched off. Check its power switch, then the venue's named person for the breaker.",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "st-meter",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-meter",
+  "ask": "Is the mixer's master meter moving?",
+  "yes": "Look at the clip lights on the amps. Steady means they have muted themselves, usually for heat. Turn down and get air to them.",
+  "no": "Nothing is reaching the master. Go to chapter 1.",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

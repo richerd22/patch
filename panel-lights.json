@@ -1,0 +1,562 @@
+[
+ {
+  "id": "pl-kw-power",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-power",
+  "device": "QSC KW speaker",
+  "light": "POWER, rear",
+  "color_or_pattern": "Blue",
+  "meaning": "Has mains, switched on, awake",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-kw-stby",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-stby",
+  "device": "QSC KW speaker",
+  "light": "STBY",
+  "color_or_pattern": "Green",
+  "meaning": "Asleep. No signal for five minutes",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-kw-sig",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-sig",
+  "device": "QSC KW speaker",
+  "light": "SIGNAL",
+  "color_or_pattern": "Green",
+  "meaning": "Signal is arriving, whatever the gain knob says",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-kw-limit",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-limit",
+  "device": "QSC KW speaker",
+  "light": "LIMIT",
+  "color_or_pattern": "Red",
+  "meaning": "Limiting, or too hot",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-kw-mic",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-mic",
+  "device": "QSC KW speaker",
+  "light": "MIC",
+  "color_or_pattern": "Yellow",
+  "meaning": "Input is set for a microphone. Wrong for a mixer",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-kw-front",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-front",
+  "device": "QSC KW speaker",
+  "light": "Front",
+  "color_or_pattern": "Off, bright or follows the limiter",
+  "meaning": "Set by the FRONT LED switch on the back. Off does not mean dead",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-k2-power",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-power",
+  "device": "QSC K.2 speaker",
+  "light": "Power",
+  "color_or_pattern": "Blue",
+  "meaning": "On",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-k2-sig",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-sig",
+  "device": "QSC K.2 speaker",
+  "light": "Input A, B or C SIG",
+  "color_or_pattern": "Green",
+  "meaning": "Signal is arriving on that input",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-k2-mic",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-mic",
+  "device": "QSC K.2 speaker",
+  "light": "MIC, input A",
+  "color_or_pattern": "Yellow",
+  "meaning": "Input is set for a microphone",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-k2-hiz",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-hiz",
+  "device": "QSC K.2 speaker",
+  "light": "HI-Z, input B",
+  "color_or_pattern": "Yellow",
+  "meaning": "Input is set for an instrument",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-k2-lim",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-lim",
+  "device": "QSC K.2 speaker",
+  "light": "Limiter",
+  "color_or_pattern": "Red",
+  "meaning": "Limiting, or too hot",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-pl-half",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-pl-half",
+  "device": "QSC PL amp",
+  "light": "POWER",
+  "color_or_pattern": "Half bright",
+  "meaning": "Overloaded. It restarts in about three seconds",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-pl-clip-on",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-pl-clip-on",
+  "device": "QSC PL amp",
+  "light": "CLIP",
+  "color_or_pattern": "Red, steady",
+  "meaning": "Muted to protect itself. One second at switch-on is normal",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-pl-clip-fl",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-pl-clip-fl",
+  "device": "QSC PL amp",
+  "light": "CLIP",
+  "color_or_pattern": "Red, flashing with signal",
+  "meaning": "Output may be shorted",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-eon-green",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-green",
+  "device": "JBL EON700",
+  "light": "Under channel knob",
+  "color_or_pattern": "Green",
+  "meaning": "Normal signal",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-eon-yellow",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-yellow",
+  "device": "JBL EON700",
+  "light": "Under channel knob",
+  "color_or_pattern": "Yellow",
+  "meaning": "Strong signal",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-eon-red",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-red",
+  "device": "JBL EON700",
+  "light": "Under channel knob",
+  "color_or_pattern": "Bright red, steady",
+  "meaning": "Clipping",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-eon-mute",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-mute",
+  "device": "JBL EON700",
+  "light": "Under channel knob",
+  "color_or_pattern": "Slow flash",
+  "meaning": "Channel muted",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-eon-limit",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-limit",
+  "device": "JBL EON700",
+  "light": "Limit",
+  "color_or_pattern": "On",
+  "meaning": "Amplifier is reaching clip",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-dxr-limit",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-dxr-limit",
+  "device": "Yamaha DXR mk3",
+  "light": "LIMIT",
+  "color_or_pattern": "On often or always",
+  "meaning": "Input too high",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-dxr-therm",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-dxr-therm",
+  "device": "Yamaha DXR mk3",
+  "light": "THERMAL on the screen",
+  "color_or_pattern": "Shown",
+  "meaning": "Too hot. Level cut, or muted",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-blx-ready",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-ready",
+  "device": "Shure BLX receiver",
+  "light": "Ready",
+  "color_or_pattern": "On",
+  "meaning": "Linked to the transmitter",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-blx-ready-fl",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-ready-fl",
+  "device": "Shure BLX receiver",
+  "light": "Ready",
+  "color_or_pattern": "Flickering",
+  "meaning": "Losing the signal. Change group or channel",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-blx-batt",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-batt",
+  "device": "Shure BLX transmitter",
+  "light": "Status",
+  "color_or_pattern": "Flashing red",
+  "meaning": "Replace the batteries",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-blx-audio",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-audio",
+  "device": "Shure BLX receiver",
+  "light": "Audio",
+  "color_or_pattern": "Red, often",
+  "meaning": "Too much transmitter gain",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-qlx-rf",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-qlx-rf",
+  "device": "Shure QLX-D receiver",
+  "light": "RF",
+  "color_or_pattern": "Blue",
+  "meaning": "A linked transmitter is in range",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-qlx-rfred",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-qlx-rfred",
+  "device": "Shure QLX-D receiver",
+  "light": "RF",
+  "color_or_pattern": "Red",
+  "meaning": "Radio overload",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-slx-green",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-slx-green",
+  "device": "Shure SLX-D portable receiver",
+  "light": "Power",
+  "color_or_pattern": "Green",
+  "meaning": "Ready",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-slx-red",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-slx-red",
+  "device": "Shure SLX-D portable receiver",
+  "light": "Power",
+  "color_or_pattern": "Red",
+  "meaning": "Low battery",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-slx-yel",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-slx-yel",
+  "device": "Shure SLX-D portable receiver",
+  "light": "Power",
+  "color_or_pattern": "Yellow, flashing",
+  "meaning": "Charging. Steady yellow is an error, or it is on external power",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-slxt-red",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-slxt-red",
+  "device": "Shure SLX-D transmitter",
+  "light": "Power",
+  "color_or_pattern": "Red",
+  "meaning": "Low battery",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-sentry-warn",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-sentry-warn",
+  "device": "Formula Sound Sentry noise limiter",
+  "light": "WARNING",
+  "color_or_pattern": "Two red sections lit",
+  "meaning": "Close to the limit",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-sentry-over",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-sentry-over",
+  "device": "Formula Sound Sentry noise limiter",
+  "light": "OVER LIMIT",
+  "color_or_pattern": "Third red section lit",
+  "meaning": "Over. A timer is running, 20 seconds from the factory",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-sentry-reset",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-sentry-reset",
+  "device": "Formula Sound Sentry noise limiter",
+  "light": "RESET",
+  "color_or_pattern": "On",
+  "meaning": "It has tripped, or it has just been powered up",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "pl-dateq",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-dateq",
+  "device": "Dateq SPL-D3 display",
+  "light": "Level",
+  "color_or_pattern": "Green, orange, red",
+  "meaning": "Under, near, over the set level",
+  "sources": [
+   {
+    "title": "Dateq: SPL-D3 manual, hosted by Thomann",
+    "url": "https://img.static-thomann.de/pics/atg/atgdata/document/manual/496038_spl_d3_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

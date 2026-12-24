@@ -102,5 +102,108 @@
   "rows": 15,
   "json": "https://patch.cold.fyi/hum.json",
   "url": "https://patch.cold.fyi/hum-and-buzz/#hum"
+ },
+ {
+  "id": "mics",
+  "title": "Microphone faults",
+  "kind": "table",
+  "chapter": "mics",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 26,
+  "json": "https://patch.cold.fyi/mics.json",
+  "url": "https://patch.cold.fyi/mics/#mics"
+ },
+ {
+  "id": "mic-frequencies",
+  "title": "Wireless mic frequencies, as of December 2026",
+  "kind": "table",
+  "chapter": "mics",
+  "columns": [
+   "Region",
+   "Band",
+   "Licence",
+   "What shares it"
+  ],
+  "rows": 21,
+  "json": "https://patch.cold.fyi/mic-frequencies.json",
+  "url": "https://patch.cold.fyi/mics/#mic-frequencies"
+ },
+ {
+  "id": "pa",
+  "title": "PA, amps and booth monitor faults",
+  "kind": "table",
+  "chapter": "pa-and-amps",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 21,
+  "json": "https://patch.cold.fyi/pa.json",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa"
+ },
+ {
+  "id": "panel-lights",
+  "title": "Front-panel lights",
+  "kind": "table",
+  "chapter": "pa-and-amps",
+  "columns": [
+   "Device",
+   "Light",
+   "Color or pattern",
+   "Meaning"
+  ],
+  "rows": 35,
+  "json": "https://patch.cold.fyi/panel-lights.json",
+  "url": "https://patch.cold.fyi/pa-and-amps/#panel-lights"
+ },
+ {
+  "id": "all-stopped",
+  "title": "Everything stopped. Which kind is it?",
+  "kind": "tree",
+  "chapter": "everything-stopped",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/all-stopped.json",
+  "url": "https://patch.cold.fyi/everything-stopped/#all-stopped"
+ },
+ {
+  "id": "stopped",
+  "title": "Everything stopped at once",
+  "kind": "table",
+  "chapter": "everything-stopped",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/stopped.json",
+  "url": "https://patch.cold.fyi/everything-stopped/#stopped"
+ },
+ {
+  "id": "who-to-call",
+  "title": "Who to call",
+  "kind": "table",
+  "chapter": "everything-stopped",
+  "columns": [
+   "Fault",
+   "Who may touch it",
+   "What you can do"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/who-to-call.json",
+  "url": "https://patch.cold.fyi/everything-stopped/#who-to-call"
  }
 ]

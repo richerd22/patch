@@ -2125,5 +2125,2565 @@
     "opened": "2026-12-24"
    }
   ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-dead-wired",
+  "url": "https://patch.cold.fyi/mics/#mi-dead-wired",
+  "symptom": "Wired mic is dead",
+  "likely_cause": "The mic's own switch, a mute, or the gain at zero",
+  "first_try": "Check the switch on the handle, then the channel's mute",
+  "next_try": "Turn the gain to about half and watch the channel meter",
+  "sources": [
+   {
+    "title": "iFixit: Shure SM58 troubleshooting",
+    "url": "https://www.ifixit.com/Wiki/Troubleshooting_Shure_SM58",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-mic-button",
+  "url": "https://patch.cold.fyi/mics/#mi-mic-button",
+  "symptom": "Mic is plugged into the DJ mixer and nothing comes out",
+  "likely_cause": "The mic section is off, or its level is down",
+  "first_try": "Press MIC so it lights, then raise the level knob for that input",
+  "next_try": "Check which input it is in. MIC 1 and MIC 2 have separate knobs",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-cable",
+  "url": "https://patch.cold.fyi/mics/#mi-cable",
+  "symptom": "Mic cuts out when the cable moves",
+  "likely_cause": "Broken cable",
+  "first_try": "Swap the XLR cable",
+  "next_try": "If a new cable does it too, swap the mic. A wire inside it has gone",
+  "sources": [
+   {
+    "title": "iFixit: Shure SM58 troubleshooting",
+    "url": "https://www.ifixit.com/Wiki/Troubleshooting_Shure_SM58",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-phantom-needed",
+  "url": "https://patch.cold.fyi/mics/#mi-phantom-needed",
+  "symptom": "Condenser mic is silent, ordinary mic works on the same lead",
+  "likely_cause": "No phantom power",
+  "first_try": "Mic off or level at minimum, then turn phantom on",
+  "next_try": "On a DJM-A9 a phantom button that will not light is locked in the Utility settings. Only MIC 1 has it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-phantom-pop",
+  "url": "https://patch.cold.fyi/mics/#mi-phantom-pop",
+  "symptom": "Loud bang when phantom power is switched",
+  "likely_cause": "It was switched with the channel open",
+  "first_try": "Turn the mic off or its level to minimum first. Every time",
+  "next_try": "Turn phantom off before plugging or unplugging a mic",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-line-speaker",
+  "url": "https://patch.cold.fyi/mics/#mi-line-speaker",
+  "symptom": "Mic straight into a powered speaker is very faint",
+  "likely_cause": "The input is set to line level",
+  "first_try": "Set that input to MIC on the speaker's menu or switch",
+  "next_try": "QSC K.2 and KW inputs do not give phantom power. Use a dynamic mic",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-eon-gain",
+  "url": "https://patch.cold.fyi/mics/#mi-eon-gain",
+  "symptom": "Mic into a JBL EON700 is very faint",
+  "likely_cause": "The channel is at line level by default",
+  "first_try": "Main menu, GAIN, pick the channel, turn it up",
+  "next_try": "Check the channel is not muted. The light under its knob flashes slowly in red",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-feedback",
+  "url": "https://patch.cold.fyi/mics/#mi-feedback",
+  "symptom": "Howl or screech",
+  "likely_cause": "The mic is hearing the speaker",
+  "first_try": "Turn the mic down",
+  "next_try": "Move the mic away from the speaker and closer to the mouth. Turn off mics nobody is using",
+  "sources": [
+   {
+    "title": "Shure: How to control feedback in a sound system",
+    "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-cup",
+  "url": "https://patch.cold.fyi/mics/#mi-cup",
+  "symptom": "Howls only when one person has it",
+  "likely_cause": "Their hand is around the grille",
+  "first_try": "Ask them to hold the handle",
+  "next_try": "Cut 800 Hz to 2 kHz on that channel if they will not",
+  "sources": [
+   {
+    "title": "Shure: How to control feedback in a sound system",
+    "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-monitor",
+  "url": "https://patch.cold.fyi/mics/#mi-monitor",
+  "symptom": "Howls when they turn round",
+  "likely_cause": "The mic is pointing into a monitor",
+  "first_try": "Keep the tail of the mic toward the monitor",
+  "next_try": "Turn the monitor down, or move it",
+  "sources": [
+   {
+    "title": "Shure: How to control feedback in a sound system",
+    "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-distort",
+  "url": "https://patch.cold.fyi/mics/#mi-distort",
+  "symptom": "Voice is distorted",
+  "likely_cause": "Too much gain on the first stage",
+  "first_try": "Turn the gain down and the fader up",
+  "next_try": "On a wireless mic, lower the gain on the transmitter",
+  "sources": [
+   {
+    "title": "iFixit: Shure SM58 troubleshooting",
+    "url": "https://www.ifixit.com/Wiki/Troubleshooting_Shure_SM58",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-duck",
+  "url": "https://patch.cold.fyi/mics/#mi-duck",
+  "symptom": "Music drops every time the mic picks something up",
+  "likely_cause": "Talkover is on",
+  "first_try": "Press TALKOVER so it goes off",
+  "next_try": "On a powered speaker, look for ducking in its menu",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-booth-gone",
+  "url": "https://patch.cold.fyi/mics/#mi-booth-gone",
+  "symptom": "Booth monitor goes quiet when the mic is on",
+  "likely_cause": "The mixer is set to mute the booth with the mic open",
+  "first_try": "It is a setting. Utility, MUTE WHEN MIC ON",
+  "next_try": "Leave it on if the booth feeds back without it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-fx",
+  "url": "https://patch.cold.fyi/mics/#mi-fx",
+  "symptom": "Voice sounds like a robot or a megaphone",
+  "likely_cause": "A mic effect is on",
+  "first_try": "Press the lit MIC FX button to turn it off",
+  "next_try": "Check MIC REVERB, and that Beat FX is not assigned to the mic",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-left-on",
+  "url": "https://patch.cold.fyi/mics/#mi-left-on",
+  "symptom": "Low buzz or room noise under the music",
+  "likely_cause": "Mic left on",
+  "first_try": "Turn the mic channel off",
+  "next_try": "Turn its level to minimum as well",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-nolink",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-nolink",
+  "symptom": "Wireless mic is on, receiver shows no signal",
+  "likely_cause": "The two are not on the same frequency",
+  "first_try": "Sync them again with the receiver's own sync button",
+  "next_try": "Read the band on both labels. A G50 transmitter cannot talk to a J50 receiver",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-batt",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-batt",
+  "symptom": "Wireless mic dead, or its light flashes red",
+  "likely_cause": "Battery",
+  "first_try": "Put new batteries in, the right way round",
+  "next_try": "Try the other transmitter on the same receiver",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-batt-lies",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-batt-lies",
+  "symptom": "Battery meter said full and it died",
+  "likely_cause": "The battery type setting does not match what is in it",
+  "first_try": "Set the type to match. Alkaline, lithium and NiMH read differently",
+  "next_try": "New batteries before the show, whatever it says",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-drop",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-drop",
+  "symptom": "Wireless mic drops out in one part of the room",
+  "likely_cause": "Something is between the antenna and the mic, or the antenna is behind the rack",
+  "first_try": "Get the antennas where they can see the mic",
+  "next_try": "Move them away from metal, people and other gear",
+  "sources": [
+   {
+    "title": "Shure: Troubleshooting wireless dropouts, 10 steps",
+    "url": "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-noise",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-noise",
+  "symptom": "Bursts of noise with the mic off",
+  "likely_cause": "Something else is on that frequency",
+  "first_try": "Turn the transmitter off and look at the receiver's RF meter. If it still shows signal, that is interference",
+  "next_try": "Scan for a clear channel, then sync",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: Troubleshooting wireless dropouts, 10 steps",
+    "url": "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-two",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-two",
+  "symptom": "Two wireless mics fight each other",
+  "likely_cause": "Both transmitters are on one channel",
+  "first_try": "Give each receiver its own channel in the same group",
+  "next_try": "Turn one system off and see if the other clears",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: Troubleshooting wireless dropouts, 10 steps",
+    "url": "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-overload",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-overload",
+  "symptom": "Red RF light on the receiver",
+  "likely_cause": "The transmitter is too close, or several systems are packed together",
+  "first_try": "Move the transmitter away from the receiver",
+  "next_try": "Spread the systems out",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-audio-rf",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-audio-rf",
+  "symptom": "Wireless sound drops but the RF meter stays up",
+  "likely_cause": "It is not a radio fault",
+  "first_try": "Swap the mic head, headset or its cable",
+  "next_try": "Swap the cable from receiver to mixer",
+  "sources": [
+   {
+    "title": "Shure: Troubleshooting wireless dropouts, 10 steps",
+    "url": "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-locked",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-locked",
+  "symptom": "Transmitter will not switch off or change channel",
+  "likely_cause": "Controls are locked",
+  "first_try": "Look for a padlock on the screen, or lights that flash quickly",
+  "next_try": "Unlock it as that model's guide says",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-fail",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-fail",
+  "symptom": "Shure QLX-D receiver shows FAIL",
+  "likely_cause": "Encryption keys do not match",
+  "first_try": "Do an IR sync",
+  "next_try": "Sync again after any change to the encryption setting",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mics",
+  "chapter": "mics",
+  "id": "mi-wl-level",
+  "url": "https://patch.cold.fyi/mics/#mi-wl-level",
+  "symptom": "Wireless mic is far too loud or too quiet at the mixer",
+  "likely_cause": "The receiver's mic/line switch does not match the input",
+  "first_try": "Set the switch on the back to match the mixer input",
+  "next_try": "Then set gain on the receiver",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-us-uhf",
+  "url": "https://patch.cold.fyi/mics/#mf-us-uhf",
+  "region": "USA",
+  "band": "470-608 MHz",
+  "licence": "No licence up to 50 mW. Higher power needs a Part 74 licence",
+  "what_shares_it": "TV stations",
+  "sources": [
+   {
+    "title": "US CFR 47 section 15.236, wireless microphones, at Cornell LII",
+    "url": "https://www.law.cornell.edu/cfr/text/47/15.236",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "US CFR 47 section 74.802, frequency assignment for low power auxiliary stations",
+    "url": "https://www.law.cornell.edu/cfr/text/47/74.802",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-us-vhf",
+  "url": "https://patch.cold.fyi/mics/#mf-us-vhf",
+  "region": "USA",
+  "band": "54-72, 76-88 and 174-216 MHz",
+  "licence": "No licence up to 50 mW",
+  "what_shares_it": "TV stations",
+  "sources": [
+   {
+    "title": "US CFR 47 section 15.236, wireless microphones, at Cornell LII",
+    "url": "https://www.law.cornell.edu/cfr/text/47/15.236",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-us-614",
+  "url": "https://patch.cold.fyi/mics/#mf-us-614",
+  "region": "USA",
+  "band": "614-616 MHz",
+  "licence": "No licence, 20 mW",
+  "what_shares_it": "Guard band next to mobile phones",
+  "sources": [
+   {
+    "title": "US CFR 47 section 15.236, wireless microphones, at Cornell LII",
+    "url": "https://www.law.cornell.edu/cfr/text/47/15.236",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-us-657",
+  "url": "https://patch.cold.fyi/mics/#mf-us-657",
+  "region": "USA",
+  "band": "657-663 MHz",
+  "licence": "No licence, 20 mW",
+  "what_shares_it": "Gap between two mobile phone bands",
+  "sources": [
+   {
+    "title": "US CFR 47 section 15.236, wireless microphones, at Cornell LII",
+    "url": "https://www.law.cornell.edu/cfr/text/47/15.236",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-us-653",
+  "url": "https://patch.cold.fyi/mics/#mf-us-653",
+  "region": "USA",
+  "band": "653-657 MHz",
+  "licence": "Part 74 licence only",
+  "what_shares_it": "Gap between two mobile phone bands",
+  "sources": [
+   {
+    "title": "US CFR 47 section 74.802, frequency assignment for low power auxiliary stations",
+    "url": "https://www.law.cornell.edu/cfr/text/47/74.802",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-us-900",
+  "url": "https://patch.cold.fyi/mics/#mf-us-900",
+  "region": "USA",
+  "band": "941.5-944, 944-952, 952.85-956.25 and 956.45-959.85 MHz",
+  "licence": "Part 74 licence only",
+  "what_shares_it": "Broadcast and fixed links",
+  "sources": [
+   {
+    "title": "US CFR 47 section 74.802, frequency assignment for low power auxiliary stations",
+    "url": "https://www.law.cornell.edu/cfr/text/47/74.802",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-us-1435",
+  "url": "https://patch.cold.fyi/mics/#mf-us-1435",
+  "region": "USA",
+  "band": "1435-1525 MHz",
+  "licence": "Part 74 licence only",
+  "what_shares_it": "Other licensed users",
+  "sources": [
+   {
+    "title": "US CFR 47 section 74.802, frequency assignment for low power auxiliary stations",
+    "url": "https://www.law.cornell.edu/cfr/text/47/74.802",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-us-600",
+  "url": "https://patch.cold.fyi/mics/#mf-us-600",
+  "region": "USA",
+  "band": "617-652 and 663-698 MHz",
+  "licence": "Not allowed since July 2020",
+  "what_shares_it": "Mobile phone service",
+  "sources": [
+   {
+    "title": "Wikipedia: Wireless microphone licensing",
+    "url": "https://en.wikipedia.org/wiki/Wireless_microphone_licensing",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-us-24",
+  "url": "https://patch.cold.fyi/mics/#mf-us-24",
+  "region": "USA",
+  "band": "2400-2483.5 MHz",
+  "licence": "No licence",
+  "what_shares_it": "Wi-Fi, Bluetooth and everything else",
+  "sources": [
+   {
+    "title": "US CFR 47 section 15.247",
+    "url": "https://www.law.cornell.edu/cfr/text/47/15.247",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-ca-tv",
+  "url": "https://patch.cold.fyi/mics/#mf-ca-tv",
+  "region": "Canada",
+  "band": "54-72, 76-88, 174-216 and 470-608 MHz",
+  "licence": "No licence. 50 mW in the lower three, 250 mW in 470-608",
+  "what_shares_it": "TV stations",
+  "sources": [
+   {
+    "title": "Canada ISED RSS-210, licence-exempt radio apparatus",
+    "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/radio-equipment-standards/radio-standards-specifications-rss/rss-210-licence-exempt-radio-apparatus-category-i-equipment",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-ca-gap",
+  "url": "https://patch.cold.fyi/mics/#mf-ca-gap",
+  "region": "Canada",
+  "band": "614-616 and 653-663 MHz",
+  "licence": "No licence, 20 mW",
+  "what_shares_it": "Gaps around mobile phone bands",
+  "sources": [
+   {
+    "title": "Canada ISED RSS-210, licence-exempt radio apparatus",
+    "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/radio-equipment-standards/radio-standards-specifications-rss/rss-210-licence-exempt-radio-apparatus-category-i-equipment",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-eu-823",
+  "url": "https://patch.cold.fyi/mics/#mf-eu-823",
+  "region": "European Union",
+  "band": "823-832 MHz",
+  "licence": "Set aside for audio gear in every member state. Each state sets its own licence rule",
+  "what_shares_it": "Mobile phones on both sides",
+  "sources": [
+   {
+    "title": "EU Implementing Decision 2014/641/EU, PMSE audio equipment",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014D0641",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-eu-1785",
+  "url": "https://patch.cold.fyi/mics/#mf-eu-1785",
+  "region": "European Union",
+  "band": "1785-1805 MHz",
+  "licence": "Same as above",
+  "what_shares_it": "Mobile phones on both sides",
+  "sources": [
+   {
+    "title": "EU Implementing Decision 2014/641/EU, PMSE audio equipment",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014D0641",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-eu-more",
+  "url": "https://patch.cold.fyi/mics/#mf-eu-more",
+  "region": "European Union",
+  "band": "At least 30 MHz more, chosen by each state",
+  "licence": "Differs by country. Ask the national regulator",
+  "what_shares_it": "Mostly TV",
+  "sources": [
+   {
+    "title": "EU Implementing Decision 2014/641/EU, PMSE audio equipment",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014D0641",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-uk-ch38",
+  "url": "https://patch.cold.fyi/mics/#mf-uk-ch38",
+  "region": "UK",
+  "band": "606-614 MHz, channel 38",
+  "licence": "Yearly shared licence",
+  "what_shares_it": "Other mic users. Nobody coordinates it for you",
+  "sources": [
+   {
+    "title": "Shure UK: Do wireless microphones need a licence?",
+    "url": "https://www.shure.com/en-GB/insights/wireless-microphones-need-licence",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Wikipedia: Wireless microphone licensing",
+    "url": "https://en.wikipedia.org/wiki/Wireless_microphone_licensing",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-uk-uhf",
+  "url": "https://patch.cold.fyi/mics/#mf-uk-uhf",
+  "region": "UK",
+  "band": "470-694 MHz, between TV channels",
+  "licence": "Licence per frequency, per place, per day",
+  "what_shares_it": "TV stations",
+  "sources": [
+   {
+    "title": "Shure UK: Do wireless microphones need a licence?",
+    "url": "https://www.shure.com/en-GB/insights/wireless-microphones-need-licence",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Wikipedia: Wireless microphone licensing",
+    "url": "https://en.wikipedia.org/wiki/Wireless_microphone_licensing",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-uk-863",
+  "url": "https://patch.cold.fyi/mics/#mf-uk-863",
+  "region": "UK",
+  "band": "863-865 MHz",
+  "licence": "No licence. Room for 3 or 4 mics",
+  "what_shares_it": "Any other licence-free audio",
+  "sources": [
+   {
+    "title": "Shure UK: Do wireless microphones need a licence?",
+    "url": "https://www.shure.com/en-GB/insights/wireless-microphones-need-licence",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-uk-173",
+  "url": "https://patch.cold.fyi/mics/#mf-uk-173",
+  "region": "UK",
+  "band": "173.7-175.1 MHz",
+  "licence": "No licence",
+  "what_shares_it": "Other licence-free mics",
+  "sources": [
+   {
+    "title": "Wikipedia: Wireless microphone licensing",
+    "url": "https://en.wikipedia.org/wiki/Wireless_microphone_licensing",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-uk-823",
+  "url": "https://patch.cold.fyi/mics/#mf-uk-823",
+  "region": "UK",
+  "band": "823-832 and 1785-1805 MHz",
+  "licence": "No licence since May 2026, per Wikipedia. Not checked with the regulator",
+  "what_shares_it": "Mobile phones on both sides",
+  "sources": [
+   {
+    "title": "Wikipedia: Wireless microphone licensing",
+    "url": "https://en.wikipedia.org/wiki/Wireless_microphone_licensing",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-au",
+  "url": "https://patch.cold.fyi/mics/#mf-au",
+  "region": "Australia",
+  "band": "520-694 MHz on unused TV channels",
+  "licence": "Class licence, up to 100 mW, per Wikipedia. The class licence it cites was replaced in 2025",
+  "what_shares_it": "TV stations",
+  "sources": [
+   {
+    "title": "Wikipedia: Wireless microphone licensing",
+    "url": "https://en.wikipedia.org/wiki/Wireless_microphone_licensing",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mic-frequencies",
+  "chapter": "mics",
+  "id": "mf-24-all",
+  "url": "https://patch.cold.fyi/mics/#mf-24-all",
+  "region": "Most of the world",
+  "band": "2.4 GHz",
+  "licence": "No licence, says Shure",
+  "what_shares_it": "Wi-Fi. About eight systems at most",
+  "sources": [
+   {
+    "title": "Shure UK: Do wireless microphones need a licence?",
+    "url": "https://www.shure.com/en-GB/insights/wireless-microphones-need-licence",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-nolight",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-nolight",
+  "symptom": "Amp has no lights at all",
+  "likely_cause": "No power reaching it",
+  "first_try": "Check the plug and the switch, then plug something else into that outlet",
+  "next_try": "Too many amps on one outlet can trip the building's breaker. Ask who looks after the power",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-powered-nosignal",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-powered-nosignal",
+  "symptom": "Amp is on, signal light is dark",
+  "likely_cause": "Nothing is arriving",
+  "first_try": "Check the source is playing, then swap the input cable",
+  "next_try": "Plug the source into another channel or amp",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-signal-nosound",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-signal-nosound",
+  "symptom": "Amp's signal lights move, no sound",
+  "likely_cause": "The fault is between the amp and the speaker",
+  "first_try": "Turn the amp off. Check the speaker cable at both ends",
+  "next_try": "Try another speaker and cable",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-clip-steady",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-clip-steady",
+  "symptom": "Clip lights on, bright and steady, no sound",
+  "likely_cause": "The amp has muted itself. Usually heat",
+  "first_try": "Feel the chassis and listen to the fan. Hot and full speed means it is cooling down",
+  "next_try": "Clear the vents. If the fan is not running, the amp needs service",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-clip-flash",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-clip-flash",
+  "symptom": "Clip light flashes when music plays, and it sounds wrong",
+  "likely_cause": "On this amp, a shorted output",
+  "first_try": "Turn it off. Look for loose strands in the speaker wiring",
+  "next_try": "Swap the speaker cable",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-clip-always",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-clip-always",
+  "symptom": "Clip or limit light is on all the time",
+  "likely_cause": "Too much level going in",
+  "first_try": "Turn the mixer master down",
+  "next_try": "Set the amp or speaker input lower. It should only flicker on peaks",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Crown XTi Series manual, troubleshooting, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/290495/crown-audio-xti-series.html?page=31",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-limit-idle",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-limit-idle",
+  "symptom": "Limit light is on with the gain at zero",
+  "likely_cause": "Too hot, or broken",
+  "first_try": "Leave the gain at zero for 10 minutes somewhere cooler",
+  "next_try": "Still lit means service. That is QSC's rule for the KW series",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-standby",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-standby",
+  "symptom": "Powered speaker was fine, now silent, green STBY light",
+  "likely_cause": "It went to sleep after five minutes with no signal",
+  "first_try": "Send it signal",
+  "next_try": "Switch it off and on",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-restart",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-restart",
+  "symptom": "Amp clicks off for a few seconds and comes back",
+  "likely_cause": "Overload, often in bridge mode",
+  "first_try": "Turn the level down",
+  "next_try": "Too many speakers on it. Bridged, the load must be 4 ohms or more on this amp",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-shuts",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-shuts",
+  "symptom": "Amp keeps shutting off",
+  "likely_cause": "It may have a serious fault inside",
+  "first_try": "Turn it off and unplug it",
+  "next_try": "Technician. Do not keep restarting it",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-thermal",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-thermal",
+  "symptom": "Speaker got quieter and shows THERMAL",
+  "likely_cause": "It is hot and has pulled its own level down",
+  "first_try": "Turn it down and get air to the back panel",
+  "next_try": "Get it out of the sun",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-thermal-mute",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-thermal-mute",
+  "symptom": "Speaker cut out and shows THERMAL",
+  "likely_cause": "Hotter still. It has muted itself",
+  "first_try": "Turn it down and wait. It comes back when it cools",
+  "next_try": "Fan the back panel. Clear anything stacked on it",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-blown",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-blown",
+  "symptom": "Speaker's own meter moves, not muted, no sound",
+  "likely_cause": "The driver may be blown",
+  "first_try": "Swap the speaker",
+  "next_try": "Dealer or repair shop",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-quickswitch",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-quickswitch",
+  "symptom": "Powered speaker will not switch on again",
+  "likely_cause": "It was turned off and on too fast",
+  "first_try": "Wait six seconds with it off",
+  "next_try": "Check the power lead",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-screen",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-screen",
+  "symptom": "Speaker's screen has gone dark but it plays",
+  "likely_cause": "Screen dimmer",
+  "first_try": "Press the main knob",
+  "next_try": "Set AUTO DIMMER to NEVER in the panel setup",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-bt",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-bt",
+  "symptom": "Bluetooth will not reach the speaker",
+  "likely_cause": "Another phone is already connected, or the pairing is lost",
+  "first_try": "Disconnect the other phone",
+  "next_try": "Pair again. For a show, use a cable",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-one-mute",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-one-mute",
+  "symptom": "One powered speaker or one input is silent",
+  "likely_cause": "It is muted on the speaker itself",
+  "first_try": "On a JBL EON700, hold the main knob two seconds. Hold a channel knob for a channel",
+  "next_try": "A muted channel's light flashes",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-k2-service",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-k2-service",
+  "symptom": "Speaker is lit, its signal light flashes, no sound",
+  "likely_cause": "The speaker has failed",
+  "first_try": "Try that cable in another speaker first",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "QSC: K.2 loudspeaker does not pass audio",
+    "url": "https://support.qsc.com/en_US/troubleshooting/troubleshooting-%7C-k2-loudspeaker-does-not-pass-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-gain-hunt",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-gain-hunt",
+  "symptom": "Sound is weak and everything is turned up",
+  "likely_cause": "A processor in between is holding it down",
+  "first_try": "Look for a limiter or a preset on the speaker controller or DSP",
+  "next_try": "Leave it if it is locked. Ask whoever set it",
+  "sources": [
+   {
+    "title": "Drawmer SL22 sound level limiter, product page",
+    "url": "https://r2.gear4music.com/media/18/182766/download_182766.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Drawmer SP2120 speaker protector, product page",
+    "url": "https://r2.gear4music.com/media/18/182659/download_182659.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-quiet-cap",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-quiet-cap",
+  "symptom": "It will not go past a certain level however far you push",
+  "likely_cause": "A sound level limiter or speaker protector is in the chain",
+  "first_try": "Stop pushing. More level only makes it sound worse",
+  "next_try": "Ask the venue manager what the level is",
+  "sources": [
+   {
+    "title": "Drawmer SL22 sound level limiter, product page",
+    "url": "https://r2.gear4music.com/media/18/182766/download_182766.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Drawmer SP2120 speaker protector, product page",
+    "url": "https://r2.gear4music.com/media/18/182659/download_182659.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "pa",
+  "chapter": "pa-and-amps",
+  "id": "pa-booth-only",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pa-booth-only",
+  "symptom": "Room is fine, booth monitor is silent",
+  "likely_cause": "Booth has its own level and its own speakers",
+  "first_try": "Turn up BOOTH MONITOR. Check the power light on the booth speaker",
+  "next_try": "Check the mixer is not set to mute the booth when a mic is on",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-kw-power",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-power",
+  "device": "QSC KW speaker",
+  "light": "POWER, rear",
+  "color_or_pattern": "Blue",
+  "meaning": "Has mains, switched on, awake",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-kw-stby",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-stby",
+  "device": "QSC KW speaker",
+  "light": "STBY",
+  "color_or_pattern": "Green",
+  "meaning": "Asleep. No signal for five minutes",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-kw-sig",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-sig",
+  "device": "QSC KW speaker",
+  "light": "SIGNAL",
+  "color_or_pattern": "Green",
+  "meaning": "Signal is arriving, whatever the gain knob says",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-kw-limit",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-limit",
+  "device": "QSC KW speaker",
+  "light": "LIMIT",
+  "color_or_pattern": "Red",
+  "meaning": "Limiting, or too hot",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-kw-mic",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-mic",
+  "device": "QSC KW speaker",
+  "light": "MIC",
+  "color_or_pattern": "Yellow",
+  "meaning": "Input is set for a microphone. Wrong for a mixer",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-kw-front",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-kw-front",
+  "device": "QSC KW speaker",
+  "light": "Front",
+  "color_or_pattern": "Off, bright or follows the limiter",
+  "meaning": "Set by the FRONT LED switch on the back. Off does not mean dead",
+  "sources": [
+   {
+    "title": "QSC: KW Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-k2-power",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-power",
+  "device": "QSC K.2 speaker",
+  "light": "Power",
+  "color_or_pattern": "Blue",
+  "meaning": "On",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-k2-sig",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-sig",
+  "device": "QSC K.2 speaker",
+  "light": "Input A, B or C SIG",
+  "color_or_pattern": "Green",
+  "meaning": "Signal is arriving on that input",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-k2-mic",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-mic",
+  "device": "QSC K.2 speaker",
+  "light": "MIC, input A",
+  "color_or_pattern": "Yellow",
+  "meaning": "Input is set for a microphone",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-k2-hiz",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-hiz",
+  "device": "QSC K.2 speaker",
+  "light": "HI-Z, input B",
+  "color_or_pattern": "Yellow",
+  "meaning": "Input is set for an instrument",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-k2-lim",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-k2-lim",
+  "device": "QSC K.2 speaker",
+  "light": "Limiter",
+  "color_or_pattern": "Red",
+  "meaning": "Limiting, or too hot",
+  "sources": [
+   {
+    "title": "QSC: K.2 Series LED indicator definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-pl-half",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-pl-half",
+  "device": "QSC PL amp",
+  "light": "POWER",
+  "color_or_pattern": "Half bright",
+  "meaning": "Overloaded. It restarts in about three seconds",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-pl-clip-on",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-pl-clip-on",
+  "device": "QSC PL amp",
+  "light": "CLIP",
+  "color_or_pattern": "Red, steady",
+  "meaning": "Muted to protect itself. One second at switch-on is normal",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-pl-clip-fl",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-pl-clip-fl",
+  "device": "QSC PL amp",
+  "light": "CLIP",
+  "color_or_pattern": "Red, flashing with signal",
+  "meaning": "Output may be shorted",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-eon-green",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-green",
+  "device": "JBL EON700",
+  "light": "Under channel knob",
+  "color_or_pattern": "Green",
+  "meaning": "Normal signal",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-eon-yellow",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-yellow",
+  "device": "JBL EON700",
+  "light": "Under channel knob",
+  "color_or_pattern": "Yellow",
+  "meaning": "Strong signal",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-eon-red",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-red",
+  "device": "JBL EON700",
+  "light": "Under channel knob",
+  "color_or_pattern": "Bright red, steady",
+  "meaning": "Clipping",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-eon-mute",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-mute",
+  "device": "JBL EON700",
+  "light": "Under channel knob",
+  "color_or_pattern": "Slow flash",
+  "meaning": "Channel muted",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-eon-limit",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-limit",
+  "device": "JBL EON700",
+  "light": "Limit",
+  "color_or_pattern": "On",
+  "meaning": "Amplifier is reaching clip",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-dxr-limit",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-dxr-limit",
+  "device": "Yamaha DXR mk3",
+  "light": "LIMIT",
+  "color_or_pattern": "On often or always",
+  "meaning": "Input too high",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-dxr-therm",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-dxr-therm",
+  "device": "Yamaha DXR mk3",
+  "light": "THERMAL on the screen",
+  "color_or_pattern": "Shown",
+  "meaning": "Too hot. Level cut, or muted",
+  "sources": [
+   {
+    "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
+    "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-blx-ready",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-ready",
+  "device": "Shure BLX receiver",
+  "light": "Ready",
+  "color_or_pattern": "On",
+  "meaning": "Linked to the transmitter",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-blx-ready-fl",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-ready-fl",
+  "device": "Shure BLX receiver",
+  "light": "Ready",
+  "color_or_pattern": "Flickering",
+  "meaning": "Losing the signal. Change group or channel",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-blx-batt",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-batt",
+  "device": "Shure BLX transmitter",
+  "light": "Status",
+  "color_or_pattern": "Flashing red",
+  "meaning": "Replace the batteries",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-blx-audio",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-audio",
+  "device": "Shure BLX receiver",
+  "light": "Audio",
+  "color_or_pattern": "Red, often",
+  "meaning": "Too much transmitter gain",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-qlx-rf",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-qlx-rf",
+  "device": "Shure QLX-D receiver",
+  "light": "RF",
+  "color_or_pattern": "Blue",
+  "meaning": "A linked transmitter is in range",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-qlx-rfred",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-qlx-rfred",
+  "device": "Shure QLX-D receiver",
+  "light": "RF",
+  "color_or_pattern": "Red",
+  "meaning": "Radio overload",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-slx-green",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-slx-green",
+  "device": "Shure SLX-D portable receiver",
+  "light": "Power",
+  "color_or_pattern": "Green",
+  "meaning": "Ready",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-slx-red",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-slx-red",
+  "device": "Shure SLX-D portable receiver",
+  "light": "Power",
+  "color_or_pattern": "Red",
+  "meaning": "Low battery",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-slx-yel",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-slx-yel",
+  "device": "Shure SLX-D portable receiver",
+  "light": "Power",
+  "color_or_pattern": "Yellow, flashing",
+  "meaning": "Charging. Steady yellow is an error, or it is on external power",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-slxt-red",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-slxt-red",
+  "device": "Shure SLX-D transmitter",
+  "light": "Power",
+  "color_or_pattern": "Red",
+  "meaning": "Low battery",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-sentry-warn",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-sentry-warn",
+  "device": "Formula Sound Sentry noise limiter",
+  "light": "WARNING",
+  "color_or_pattern": "Two red sections lit",
+  "meaning": "Close to the limit",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-sentry-over",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-sentry-over",
+  "device": "Formula Sound Sentry noise limiter",
+  "light": "OVER LIMIT",
+  "color_or_pattern": "Third red section lit",
+  "meaning": "Over. A timer is running, 20 seconds from the factory",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-sentry-reset",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-sentry-reset",
+  "device": "Formula Sound Sentry noise limiter",
+  "light": "RESET",
+  "color_or_pattern": "On",
+  "meaning": "It has tripped, or it has just been powered up",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "panel-lights",
+  "chapter": "pa-and-amps",
+  "id": "pl-dateq",
+  "url": "https://patch.cold.fyi/pa-and-amps/#pl-dateq",
+  "device": "Dateq SPL-D3 display",
+  "light": "Level",
+  "color_or_pattern": "Green, orange, red",
+  "meaning": "Under, near, over the set level",
+  "sources": [
+   {
+    "title": "Dateq: SPL-D3 manual, hosted by Thomann",
+    "url": "https://img.static-thomann.de/pics/atg/atgdata/document/manual/496038_spl_d3_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "all-stopped",
+  "chapter": "everything-stopped",
+  "id": "st-alarm",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-alarm",
+  "ask": "Is a fire alarm sounding or flashing?",
+  "yes": "Stop. This is the system doing its job. Get people out as the venue's plan says. The sound stays off until the person in charge says the alarm is dealt with.",
+  "no": "go to st-lights: No alarm.",
+  "sources": [
+   {
+    "title": "London Fire Brigade: Nightclubs, bars and pubs",
+    "url": "https://www.london-fire.gov.uk/safety/the-workplace/pubs-bars-and-clubs",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "all-stopped",
+  "chapter": "everything-stopped",
+  "id": "st-lights",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-lights",
+  "ask": "Are the room lights and the bar still on?",
+  "yes": "go to st-sound: The building has power.",
+  "no": "The whole building or a whole phase has lost power. That is for the venue manager. See the power chapter.",
+  "sources": [
+   {
+    "title": "HSE: Electrical safety at events",
+    "url": "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "all-stopped",
+  "chapter": "everything-stopped",
+  "id": "st-sound",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-sound",
+  "ask": "Is it only the sound that stopped, with the mixer or decks dark too?",
+  "yes": "go to st-limiter: Something has cut the sound supply.",
+  "no": "go to st-booth: The mixer still has lights.",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "all-stopped",
+  "chapter": "everything-stopped",
+  "id": "st-limiter",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-limiter",
+  "ask": "Is there a meter on the wall with red lights or a reset light on it?",
+  "yes": "Noise limiter. It cut the power because it was too loud for too long. Turn the amps off and the master down. The person the venue names resets it. It may refuse for a while.",
+  "no": "go to st-breaker: No meter.",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "all-stopped",
+  "chapter": "everything-stopped",
+  "id": "st-breaker",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-breaker",
+  "ask": "Did it go off when something was plugged in or switched on?",
+  "yes": "A breaker or RCD has tripped. Unplug the last thing. The venue's electrician or named person resets it, once. If it goes again, it stays off.",
+  "no": "go to st-estop: Not obviously.",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "all-stopped",
+  "chapter": "everything-stopped",
+  "id": "st-estop",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-estop",
+  "ask": "Has somebody pressed a red button behind the bar or in the booth?",
+  "yes": "A sound shut-off. Find out who pressed it and why. The venue manager has it reset.",
+  "no": "Ask the venue manager. Do not go looking inside panels.",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "all-stopped",
+  "chapter": "everything-stopped",
+  "id": "st-booth",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-booth",
+  "ask": "Are the amps lit?",
+  "yes": "go to st-meter: The amps have power.",
+  "no": "The amp rack has lost power or been switched off. Check its power switch, then the venue's named person for the breaker.",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "all-stopped",
+  "chapter": "everything-stopped",
+  "id": "st-meter",
+  "url": "https://patch.cold.fyi/everything-stopped/#st-meter",
+  "ask": "Is the mixer's master meter moving?",
+  "yes": "Look at the clip lights on the amps. Steady means they have muted themselves, usually for heat. Turn down and get air to them.",
+  "no": "Nothing is reaching the master. Go to chapter 1.",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-alarm",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-alarm",
+  "symptom": "Sound and effect lights cut, alarm sounding",
+  "likely_cause": "The fire alarm is wired to cut the sound so people can hear it",
+  "first_try": "Evacuate as the plan says",
+  "next_try": "The sound comes back when the venue says so. Never before",
+  "sources": [
+   {
+    "title": "London Fire Brigade: Nightclubs, bars and pubs",
+    "url": "https://www.london-fire.gov.uk/safety/the-workplace/pubs-bars-and-clubs",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "New York City Buildings rule 1 RCNY 15-02",
+    "url": "https://www.nyc.gov/assets/buildings/rules/1_RCNY_15-02.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-alarm-stays",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-alarm-stays",
+  "symptom": "Alarm was a false one, it is silent now, sound is still dead",
+  "likely_cause": "Some systems need a person to reset the breaker by hand after the alarm is cleared",
+  "first_try": "Find the venue manager",
+  "next_try": "They may need the alarm contractor or an electrician",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-limiter",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-limiter",
+  "symptom": "Decks, mixer and amps all died in the loudest part",
+  "likely_cause": "A noise limiter took the power away",
+  "first_try": "Turn the amps off and the master down before power comes back",
+  "next_try": "The venue's named person resets it, after checking it is safe",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-limiter-wait",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-limiter-wait",
+  "symptom": "Limiter's reset button does nothing",
+  "likely_cause": "It has a waiting time. The further over the limit, the longer",
+  "first_try": "Wait. Then the venue's named person tries again",
+  "next_try": "Check nothing is still making noise near it",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-limiter-again",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-limiter-again",
+  "symptom": "Limiter trips again and again",
+  "likely_cause": "You are still over. Short peaks add up too",
+  "first_try": "Turn down and watch the meter. Stay in the green",
+  "next_try": "It hears the whole room, not only the PA. Ask where the limit is set",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-limiter-tamper",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-limiter-tamper",
+  "symptom": "Limiter shows MIC TAMPER and there is no power",
+  "likely_cause": "Something is over its microphone, or it is disconnected",
+  "first_try": "Tell the venue manager",
+  "next_try": "Their installer deals with it. Leave it alone",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-breaker",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-breaker",
+  "symptom": "One rack or one side of the booth went dark",
+  "likely_cause": "A breaker tripped. Overload or a fault",
+  "first_try": "Unplug what was added last. Tell the venue",
+  "next_try": "Reset by the person the venue names, once, after finding out why",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-breaker-again",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-breaker-again",
+  "symptom": "Breaker trips again when it is reset",
+  "likely_cause": "It is a fault, or too much on one circuit",
+  "first_try": "Leave it off",
+  "next_try": "Electrician. Resetting it over and over is banned in US workplaces",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-rcd",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-rcd",
+  "symptom": "Power goes the moment one box is plugged in",
+  "likely_cause": "That box is leaking current to earth. The RCD or GFCI caught it",
+  "first_try": "Leave that box unplugged and mark it",
+  "next_try": "It goes to a repairer. The RCD stays in the circuit",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-estop",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-estop",
+  "symptom": "Sound cut, no alarm, no overload",
+  "likely_cause": "Someone pressed a sound shut-off button",
+  "first_try": "Ask the bar and the door",
+  "next_try": "The venue manager gets it reset at the panel",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-amps",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-amps",
+  "symptom": "Mixer is lit, room is silent",
+  "likely_cause": "Amp rack lost power, or was turned off",
+  "first_try": "Look at the amp lights",
+  "next_try": "Switch amps on last, with the master down",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "stopped",
+  "chapter": "everything-stopped",
+  "id": "es-amps-hot",
+  "url": "https://patch.cold.fyi/everything-stopped/#es-amps-hot",
+  "symptom": "Sound stops, comes back, stops",
+  "likely_cause": "Amps overheating",
+  "first_try": "Turn down. Clear the vents",
+  "next_try": "Get a fan on the rack. Service it if its own fan is not turning",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-breaker",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-breaker",
+  "fault": "Breaker tripped",
+  "who_may_touch_it": "The person the venue names, once the cause is known",
+  "what_you_can_do": "Unplug the last thing. Say what happened",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-breaker2",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-breaker2",
+  "fault": "Breaker trips again, burning smell, hot plug, scorch marks",
+  "who_may_touch_it": "Electrician",
+  "what_you_can_do": "Unplug if it is safe. Keep people away",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-rcd",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-rcd",
+  "fault": "RCD or GFCI trips",
+  "who_may_touch_it": "A competent electrician or repairer checks the box that set it off",
+  "what_you_can_do": "Leave that box out",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-shock",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-shock",
+  "fault": "Tingle or shock off a mic, mixer or rack",
+  "who_may_touch_it": "Electrician, at once. It is an emergency",
+  "what_you_can_do": "Do not touch it again. Turn that supply off at its normal switch if you can reach it safely",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-damaged",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-damaged",
+  "fault": "Damaged power lead or plug",
+  "who_may_touch_it": "Nobody uses it until it is repaired and tested",
+  "what_you_can_do": "Take it out and label it",
+  "sources": [
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-alarm",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-alarm",
+  "fault": "Fire alarm sounding",
+  "who_may_touch_it": "The venue's responsible person and the fire service",
+  "what_you_can_do": "Stop the show. Leave",
+  "sources": [
+   {
+    "title": "London Fire Brigade: Nightclubs, bars and pubs",
+    "url": "https://www.london-fire.gov.uk/safety/the-workplace/pubs-bars-and-clubs",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-interlock",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-interlock",
+  "fault": "Sound still cut after the alarm is cleared",
+  "who_may_touch_it": "Venue manager, then the fire alarm contractor or electrician",
+  "what_you_can_do": "Wait",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-limiter",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-limiter",
+  "fault": "Noise limiter tripped",
+  "who_may_touch_it": "The person the venue names",
+  "what_you_can_do": "Amps off, master down",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-limiter-level",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-limiter-level",
+  "fault": "Noise limiter is set too low",
+  "who_may_touch_it": "The installer, with the venue and whoever set the condition",
+  "what_you_can_do": "Ask. It is not a tonight job",
+  "sources": [
+   {
+    "title": "Dateq: SPL-D3 manual, hosted by Thomann",
+    "url": "https://img.static-thomann.de/pics/atg/atgdata/document/manual/496038_spl_d3_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Drawmer SL22 sound level limiter, product page",
+    "url": "https://r2.gear4music.com/media/18/182766/download_182766.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-amp",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-amp",
+  "fault": "Amp keeps shutting off",
+  "who_may_touch_it": "Service technician",
+  "what_you_can_do": "Unplug it",
+  "sources": [
+   {
+    "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-estop",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-estop",
+  "fault": "Sound shut-off button pressed",
+  "who_may_touch_it": "Venue manager, or whoever they name",
+  "what_you_can_do": "Find out why",
+  "sources": [
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "who-to-call",
+  "chapter": "everything-stopped",
+  "id": "wc-panel",
+  "url": "https://patch.cold.fyi/everything-stopped/#wc-panel",
+  "fault": "Anything behind a panel cover",
+  "who_may_touch_it": "Electrician",
+  "what_you_can_do": "Nothing",
+  "sources": [
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
  }
 ]

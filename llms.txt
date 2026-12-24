@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-102 rows, 7 tables, 28 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
+237 rows, 14 tables, 59 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -11,6 +11,9 @@
 - [It sounds wrong](https://patch.cold.fyi/sounds-wrong/): Distorted, thin, quiet or lopsided sound from a DJ setup, by symptom, with the first thing to try.
 - [It keeps cutting in and out](https://patch.cold.fyi/cutting-out/): Audio that drops out, crackles or stutters: cable, USB, buffer size, Wi-Fi, Bluetooth and power settings.
 - [Hum, buzz and hiss](https://patch.cold.fyi/hum-and-buzz/): Hum, buzz and hiss in a PA: open mics, ground loops, laptop chargers, turntable earths, dimmers.
+- [Microphones, wired and wireless](https://patch.cold.fyi/mics/): Mic not working, feedback, wireless mic cutting out, flat batteries, frequencies by country.
+- [The PA, the amps and the booth](https://patch.cold.fyi/pa-and-amps/): Amp in protect, clip lights, limiters, a dead sub or a dead booth monitor, and what the front-panel lights mean.
+- [Everything stopped at once](https://patch.cold.fyi/everything-stopped/): The whole PA went silent at once. How to tell a noise limiter from a fire alarm from a breaker, and who resets it.
 
 ## Data
 - Walk it back, one stage at a time: https://patch.cold.fyi/walk-back.json
@@ -20,6 +23,13 @@
 - It sounds wrong: https://patch.cold.fyi/sounds-wrong.json
 - It keeps cutting in and out: https://patch.cold.fyi/cutting-out.json
 - Hum, buzz and hiss: https://patch.cold.fyi/hum.json
+- Microphone faults: https://patch.cold.fyi/mics.json
+- Wireless mic frequencies, as of December 2026: https://patch.cold.fyi/mic-frequencies.json
+- PA, amps and booth monitor faults: https://patch.cold.fyi/pa.json
+- Front-panel lights: https://patch.cold.fyi/panel-lights.json
+- Everything stopped. Which kind is it?: https://patch.cold.fyi/all-stopped.json
+- Everything stopped at once: https://patch.cold.fyi/stopped.json
+- Who to call: https://patch.cold.fyi/who-to-call.json
 - Every row: https://patch.cold.fyi/rows.json
 - Table index: https://patch.cold.fyi/tables.json
 - Sources: https://patch.cold.fyi/sources.json
