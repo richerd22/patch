@@ -1,0 +1,481 @@
+@mi-dead-wired
+why: The signal passes the mic's switch, the cable, the channel's gain, mute and fader, then the speakers. Any one of them can stop it. Most handheld SM58s have no switch, but some do. {ifix-sm58}
+also: The cable is bad :: It is plugged in at both ends and still silent :: Try another cable {ifix-sm58}
+also: The XLR is not home :: You did not feel it click into the mic :: Push until it clicks, then check the mixer end {ifix-sm58}
+also: A wire inside the mic is loose :: It may work now and then. It often happens after a drop :: Use another mic {ifix-sm58}
+also: The mute button is labeled ON :: On some desks the mute reads ON instead of MUTE :: Look at the button above the fader {ifix-sm58}
+fix: On a sound desk, press PFL on that channel. You hear the mic alone in the headphones and the room hears no change. If it is there, the mic and cable are fine. {ifix-sm58}
+stop: A dead capsule is a job for a repairer. It is most of the price of the mic, so a new mic is often cheaper. {ifix-sm58}
+see: mi-mic-button mi-cable mi-phantom-needed
+
+@mi-mic-button
+why: On the DJM-A9 the MIC button turns the mics on and off and lights when they are on. Each input has its own level knob after that. {djma9-man}
+also: Somebody used push-to-talk :: The mic works only while a finger holds the button :: Press it once and let go. Holding it is the push-to-talk mode {djma9-man}
+also: It is a condenser mic :: An ordinary mic works on the same input :: It needs phantom power, and only MIC 1 has that {djma9-man}
+also: The cable is bad :: MIC is lit, the level is up, silence :: Swap the cable {ifix-sm58}
+fix: Raise the level knob slowly. The manual warns that too far round gets very loud. {djma9-man}
+see: mi-dead-wired mi-phantom-needed mi-duck
+
+@mi-cable
+why: A broken wire touches and parts as the cable moves. It can be in the cable, or in the mic between its connector and the parts inside. {ifix-sm58}
+also: Loose wire at the mic's own connector :: A new cable does the same. Often it was carried by its cable :: Use another mic, repair that one later {ifix-sm58}
+also: The mic was dropped :: It cuts out when you move the mic and not the cable :: Use another mic {ifix-sm58}
+also: The screw at the base of the mic is loose :: The connector moves inside the handle :: Tighten that screw after the show {ifix-sm58}
+fix: Label the bad cable for repair or bin it tonight, so it does not come back at the next show. {yam-live1}
+see: mi-dead-wired mi-wl-audio-rf
+
+@mi-phantom-needed
+why: A condenser mic needs 48 V from the mixer. On the DJM-A9 it goes only to the XLR of MIC 1, and the button is locked from the factory. {djma9-man}
+also: The button was tapped, not held :: It did not light :: Press and hold it {djma9-man}
+also: It is plugged into a powered speaker :: The mic setting is on and it is still silent :: QSC K.2 and KW inputs give no phantom power. Use a dynamic mic {qsc-k2led qsc-kwled}
+fix: Turn the MIC button off or MIC 1's level to minimum before you switch phantom. {djma9-man}
+stop: Phantom goes off again before that mic is unplugged, and before anything else goes into MIC 1. Used wrongly, it can damage the mixer. {djma9-man}
+see: mi-phantom-pop mi-line-speaker mi-dead-wired
+
+@mi-phantom-pop
+why: Switching phantom power with the mic open sends a large burst of noise to the speakers. The DJM-A9 manual says it can break them or damage hearing. {djma9-man}
+also: Something was plugged in with the amps on :: The bang came with a cable, not a button :: Amps or powered speakers off before connecting {yam-live1}
+fix: If nobody is using a condenser mic, leave phantom off. The manual says to turn it on for nothing else. {djma9-man}
+fix: Listen to the mic channel after a bang. Phantom left on with a mic that does not need it can add noise. {ifix-sm58}
+see: mi-phantom-needed pa-blown
+
+@mi-line-speaker
+why: A mic gives far less signal than a mixer. The speaker's MIC setting switches on an extra preamp for it. {qsc-k2led qsc-kwled}
+also: The mic is a condenser :: Silent, not faint :: These inputs give no phantom power. Swap to a dynamic mic {qsc-k2led qsc-kwled}
+also: The input really is on MIC :: Its yellow light is on :: Then look at the gain knob and the cable {qsc-k2led qsc-kwled}
+fix: Set it back to line when a mixer goes into that input. MIC is only for a microphone plugged straight in. {qsc-k2led qsc-kwled}
+see: mi-eon-gain mi-phantom-needed
+
+@mi-eon-gain
+why: The channel fader on this speaker works at line level. The GAIN menu adds the preamp gain that a mic needs. {jbl-eon}
+also: The channel is muted :: Its light flashes slowly in red :: Hold that channel's knob for two seconds {jbl-eon}
+also: No signal at all :: The light under the channel knob stays off :: Look at the mic and the cable {jbl-eon ifix-sm58}
+fix: Watch the light under the channel knob while someone talks. Green is normal, yellow is strong, bright red is clipping. {jbl-eon}
+see: mi-line-speaker pa-one-mute
+
+@mi-feedback
+why: The mic hears the speaker, the PA makes it louder, and the mic hears it again. Round and round, until it rings. {shure-fb}
+also: The mic is held too far away :: It rings when the voice is quiet and the gain is high :: Mic closer to the mouth, gain down {shure-fb}
+also: Too many mics are open :: It stops when you mute one that nobody is using :: Keep unused mics off {shure-fb}
+also: An EQ knob is boosted :: It began after somebody turned one up :: Bring it back to the middle {shure-fb}
+also: The speakers are behind the mics :: The mic points at the front of a speaker :: Stand behind the speakers, or turn them away {jbl-eon}
+fix: Use the pitch to find the knob. A hoot or howl is about 250 to 500 Hz. A singing tone is near 1 kHz. A screech is above 2 kHz. Cut that band a little, about 3 dB. {shure-fb}
+fix: Double the distance between speaker and mic and you gain about 6 dB before it rings. {shure-fb}
+fix: A JBL EON700 has automatic feedback suppression in its menu. It buys up to 3 dB. {jbl-eon}
+see: mi-cup mi-monitor mi-booth-gone
+
+@mi-cup
+why: The grille lets the mic ignore sound from the sides and back. A hand around it takes that away, and the mic starts to hear the speakers and monitors. {shure-fb}
+also: The mic is pointing at a monitor :: It howls when they turn, not when they grip :: Keep the tail of the mic toward the monitor {shure-fb}
+also: The mic is simply too loud :: It rings with a hand on the handle too :: Turn it down {shure-fb}
+fix: Turn the whole channel down first. The engineer Shure quotes says that is still the best cure. {shure-fb}
+fix: Tell them it makes their voice sound worse. {shure-fb}
+see: mi-feedback mi-monitor
+
+@mi-monitor
+why: A vocal mic rejects sound best from its tail end. Turn round and the front of it faces the monitor. {shure-fb}
+also: They walked close to a main speaker :: It rings in one part of the floor only :: Keep wireless mics away from the speakers. People wander {shure-fb}
+also: Their hand is on the grille :: It rings wherever they stand :: Hand on the handle {shure-fb}
+fix: Mark the bad spots at soundcheck and ask people to stay out of them. {shure-blx}
+fix: Cut the band that rings instead of turning the whole mic down. {shure-fb}
+fix: On a DJM-A9 the mic can be sent to the booth at a lower level. It is MIC TO BOOTH ATT. in the Utility settings. {djma9-man}
+see: mi-feedback mi-cup mi-booth-gone
+
+@mi-distort
+why: Too much signal at the first stage clips there. Pulling the fader down after that only makes the clipped sound quieter. {ifix-sm58}
+also: The transmitter is overloading :: On a QLX-D the receiver shows TxOL. On a BLX the audio light is red :: Lower the gain at the transmitter {shure-qlxd shure-blx}
+also: The receiver is set to LINE into a mic input :: Too loud at the mixer even with the gain low :: Set the switch on the back to MIC {shure-qlxd}
+also: It is somebody louder than the last person :: The light was fine a minute ago :: Turn that mic down a little {shure-blx}
+fix: BLX handheld: hold the channel button for five seconds. A dot at the lower right of the display means the gain is now 10 dB lower. {shure-blx}
+fix: Set it with the person at full voice. The red light should come on now and then, no more. {shure-blx}
+see: mi-wl-level mi-line-speaker
+
+@mi-duck
+why: Talkover turns the music down when the mic picks up sound. It does not know a voice from the crowd. {djma9-man}
+also: A JBL EON700 is ducking :: Only the music on Bluetooth drops :: Turn DUCKING off in the main menu {jbl-eon}
+also: The mic is open and nobody is using it :: It ducks with no one talking :: Press MIC so it goes off {djma9-man}
+fix: DJM-A9: how far the music drops is TALKOVER LEVEL in MY SETTINGS. The factory setting is -18 dB. {djma9-man}
+fix: ADVANCED mode lowers only the middle of the music. NORMAL lowers all of it. {djma9-man}
+see: mi-booth-gone mi-left-on
+
+@mi-booth-gone
+why: MUTE WHEN MIC ON is off from the factory. So somebody turned it on here. {djma9-man}
+also: The booth level is down :: Turn the mic off. The booth stays silent :: Turn up BOOTH LEVEL {djma9-man}
+also: It is talkover :: The booth gets quieter and does not go silent :: Press TALKOVER so it goes off {djma9-man}
+fix: A middle way: leave the booth on and lower only the mic in it. That is MIC TO BOOTH ATT. {djma9-man}
+see: mi-duck pa-booth-only mi-monitor
+
+@mi-fx
+why: The DJM-A9 has ECHO, PITCH and MEGAPHONE for the mic. PITCH changes the voice's pitch, MEGAPHONE makes it sound like one. The button that is lit is the one that is on. {djma9-man}
+also: Beat FX is on the mic :: The BEAT FX light in the mic section is lit, and blinks when the effect is being applied :: Turn CH SELECT away from MIC {djma9-man}
+also: Reverb is on :: The voice trails off :: Press MIC REVERB so it goes out {djma9-man}
+also: Too much gain :: It is distorted and no effect button is lit :: Turn the gain down {ifix-sm58}
+see: mi-distort mi-mic-button
+
+@mi-left-on
+why: An open mic picks up the room all night. The Xone:23 manual says to turn an unused mic to minimum for that reason. {xone23-man}
+also: Phantom power is on with nothing that needs it :: The noise stops when you turn phantom off, with the level down first :: Leave it off {ifix-sm58 djma9-man}
+also: The EQ on the mic channel is boosted :: The noise is one tone, high or low :: Set the knobs straight up {ifix-sm58}
+also: It is a ground problem :: Still there with every mic down :: Go to the hum chapter {yam-live1}
+see: hb-mic-on hb-find mi-feedback
+
+@mi-wl-nolink
+why: Each half has its own frequency setting. If one was scanned or changed and the other was not, they no longer meet. {shure-qlxd}
+also: The transmitter is off or its batteries are in backward :: No light on it :: Fix that first {shure-blx}
+also: The receiver has no power :: Its screen is dark :: Check its power supply and the outlet {shure-blx}
+also: They are from different bands :: Sync works, the label says otherwise, or a QLX-D shows Err.004 or Err.005 :: That pair cannot work together. Find its partner {shure-qlxd}
+fix: QLX-D: hold the two infrared windows within 15 cm of each other and keep still until it says success. If it says sync fail, do it again. {shure-qlxd}
+fix: BLX has no sync. Set the same group letter and channel number on the transmitter by hand. The ready light comes on when they match. {shure-blx}
+see: mi-wl-batt mi-wl-fail mi-wl-locked
+
+@mi-wl-batt
+why: On a BLX, steady red means about an hour left on alkaline batteries. With rechargeables, red means they are dead already. {shure-blx}
+also: The mic is locked :: The red light flashes fast when you press something, and the batteries are new :: Unlock it as the guide says {shure-blx}
+also: The batteries are not making contact :: They are new and the door is not shut right :: Push them fully in and close it {shure-qlxd}
+also: The battery got too hot :: A QLX-D receiver shows Err.010 or Err.011 :: Take it away from the heat, let it cool, swap the battery {shure-qlxd}
+fix: AA alkalines last up to 14 hours in a BLX. That varies with the brand. {shure-blx}
+see: mi-wl-batt-lies mi-wl-locked mi-wl-nolink
+
+@mi-wl-batt-lies
+why: The transmitter works out the time left from the battery type you told it. On an SLX-D the factory setting is alkaline, so NiMH cells in there read wrong. {shure-slxd}
+also: It is a BLX with rechargeables :: Its red light came on and the sound died right away :: The hour's warning is for alkaline only {shure-blx}
+also: Warnings are off at the receiver :: A QLX-D can flash its screen at 30 minutes left, if that is turned on :: Turn the low battery alert on {shure-qlxd}
+fix: On a QLX-D the types are AL for alkaline, nH for NiMH and Li for lithium. Shure's own rechargeable needs no setting. {shure-qlxd}
+fix: In an SLX-D use only AA cells of 1.5 V or Shure's own SB903. Shure says others can damage it. {shure-slxd}
+see: mi-wl-batt mi-wl-drop
+
+@mi-wl-drop
+why: The receiver needs to see the transmitter. Metal bounces the signal, and people soak up or reflect it, because they are mostly water. A room that worked empty can fail full. {shure-drop shure-blx}
+also: The battery is low :: It drops everywhere, not in one spot :: New batteries {shure-blx}
+also: Another signal is on the frequency :: The RF meter shows bars with the transmitter off :: Scan and sync to a new channel {shure-qlxd}
+also: An antenna cable is bad :: It clears with the receiver's own antennas on it, out of the rack :: Swap that cable, or leave it like that tonight {shure-drop}
+also: It is not radio at all :: The RF light stays up when the sound goes :: Look at the mic and the cables {shure-drop}
+fix: Move the receiver to the top of the rack. Keep the mic at least 5 meters from it, and mics 2 meters from each other. {shure-blx}
+fix: Mark the dead spots at soundcheck and tell whoever holds the mic. {shure-blx}
+fix: Put the antennas in the same room as the mic. {shure-drop}
+stop: If it still drops on a clean channel in another building, the mic or the receiver is faulty. Send both for service. {shure-drop}
+see: mi-wl-noise mi-wl-audio-rf mi-wl-two
+
+@mi-wl-noise
+why: The RF meter shows any radio power on that frequency, not only your mic. It can be a TV station. {shure-qlxd}
+also: Another wireless system in the building :: It clears when the others are off :: Set them up again so each has its own channel {shure-drop}
+also: Gear near the antenna :: Computers, digital effects and network switches do it :: Move the antennas away from them {shure-qlxd}
+also: Phones, two-way radios or Wi-Fi close to the receiver :: Better when they move away :: Keep them off the rack {shure-blx}
+fix: Before a scan, turn this system's transmitters off and everything else on: other wireless, computers, LED walls. Then the scan avoids them. {shure-qlxd}
+fix: After the scan, sync. The transmitter does not know about the new channel until you do. {shure-qlxd}
+see: mi-wl-two mi-wl-drop mi-wl-overload
+
+@mi-wl-two
+why: Two transmitters on one channel interfere with each other. Channels in the same group are chosen to work together. Channels from different groups are not. {shure-qlxd shure-slxd}
+also: The systems were scanned with the other mics off :: Each scan chose the same clear channel :: Set them up one at a time and leave each mic on while you do the next {shure-blx}
+also: Two mics are held side by side :: It is fine when they part :: Keep them 2 meters apart {shure-blx}
+fix: BLX: put all the receivers on the first one's group. Each scans for its own channel when you change the group. {shure-blx}
+fix: If one group has too few clear channels on a BLX, pick group d for a larger setup. {shure-blx}
+see: mi-wl-noise mi-wl-overload
+
+@mi-wl-overload
+why: A red RF light on a QLX-D means overload. The signal reaching the receiver is too strong. {shure-qlxd}
+also: The transmitter is set to high power :: It is red at close range only :: Set its RF power from Hi to Lo {shure-qlxd}
+also: Active antennas are adding gain :: There is an antenna amplifier in the rack :: Whoever set it up turns that gain down {shure-qlxd}
+fix: Keep the mic 6 meters or more from the receiver. {shure-qlxd}
+see: mi-wl-two mi-wl-drop
+
+@mi-wl-audio-rf
+why: The radio link is one part and the sound is another. If the RF meter holds when the sound goes, the link is fine and the fault is in the mic or a cable. {shure-drop}
+also: A headset or lapel mic's cable is failing :: It crackles or cuts when the wire is moved :: Swap the headset {shure-drop}
+also: The receiver's output cable is failing :: The receiver's own audio meter keeps moving :: Swap that cable {shure-drop shure-qlxd}
+also: Clothing or jewelry is hitting the mic :: Bumps and scrapes, not gaps :: Move the mic {shure-blx}
+fix: Put a different transmitter on the same receiver, or this one on another receiver. The fault goes with one of them. {shure-drop}
+see: mi-cable mi-wl-drop mi-wl-level
+
+@mi-wl-locked
+why: Locks are there so nobody switches the mic off by accident. On a QLX-D the lock stays through a power off and on. {shure-qlxd}
+also: It locks itself :: An SLX-D has an auto lock. It locks whenever you go back to the home screen :: Turn auto lock off in its menu {shure-slxd}
+fix: BLX transmitter: with it on, hold the group button, then press channel for about two seconds. {shure-blx}
+fix: BLX receiver: hold group and channel together. {shure-blx}
+fix: QLX-D transmitter: hold the menu button until OFF and the open padlock appear. {shure-qlxd}
+fix: SLX-D transmitter: press enter, then menu. {shure-slxd}
+see: mi-wl-batt mi-wl-nolink
+
+@mi-wl-fail
+why: With encryption on, the two share a key. Change the setting at the receiver and the transmitter still holds the old one, or none. {shure-qlxd}
+also: The two are from different product lines :: The receiver shows Err.002. A QLX-D and a ULX-D do it :: Turn encryption off on both {shure-qlxd}
+also: The message is sync fail, not FAIL :: It came up during the sync :: Line the infrared windows up again, closer {shure-qlxd}
+fix: Several transmitters can share one receiver's key. Sync every one of them, the spares too. {shure-qlxd}
+see: mi-wl-nolink
+
+@mi-wl-level
+why: On a QLX-D the switch changes the XLR output by 30 dB. In the wrong place it is far too loud or far too quiet. {shure-qlxd}
+also: You are on the 1/4-inch output :: The switch does nothing there. It is for the XLR only :: Set the level at the receiver's gain {shure-qlxd}
+also: Pad pressed in on the mixer channel :: Faint with the gain well up :: Let the pad button out. On many desks that is 20 dB {ifix-sm58}
+also: The transmitter's gain is low :: The audio meter at the receiver barely moves :: Raise it until at least three bars show, still green {shure-qlxd}
+see: mi-distort mi-wl-audio-rf
+
+@pa-nolight
+why: Amps draw a lot. Several on one outlet can trip the breaker, and then the outlet is dead with everything on it. {qsc-pl}
+also: The cord has worked loose at the amp :: The other boxes on that strip are lit :: Push it home. They shake loose in transport and from vibration {yam-live1}
+also: The strip's own breaker has gone :: The strip's light is off :: The gear on it may be drawing too much. Spread it out before it goes back on {yam-live1}
+also: It is restarting after an overload :: The power light is at half brightness for about three seconds :: Wait, then turn down {qsc-pl}
+stop: If the breaker in the wall goes, it is for the person the venue names. Nobody resets it until it is known to be safe. {lii-1910334 hse-inde}
+see: pa-restart pa-shuts es-breaker
+
+@pa-powered-nosignal
+why: The amp is ready and nothing is coming in. The signal light looks at the input, so the fault is before the amp. {qsc-pl}
+also: The input switch is in the wrong place :: On a QSC PL the DATAPORT switch must be off when you use the XLR or terminal inputs :: Whoever looks after the rack sets it {qsc-pl}
+also: Main and monitor outputs were swapped at the mixer :: The booth plays when it should be the room :: Swap back with the amps off {yam-live1}
+also: The master is muted or down :: The channel meters move and the master's does not :: Unmute, raise it slowly {yam-live1}
+fix: Swap left and right at the mixer. If the dead side moves, it is the cable to the amp. {yam-live1}
+stop: Amps off before you pull or push any of these cables. {yam-live1}
+see: wrong-output master-down pa-signal-nosound
+
+@pa-signal-nosound
+why: The amp hears the mixer and is not muted. What is left is the speaker cable and the speaker. {qsc-pl}
+also: Speakon not locked :: It is in and turns freely :: Amp off, turn it until it locks {yam-live1}
+also: The amp is in protect :: It has power and signal and stays quiet. Shorted speaker cables cause it :: Amp off, take that cable out {yam-live1}
+also: The speaker has blown :: Another speaker on the same cable plays :: Leave it off {mnm-blow}
+fix: With the amp off, swap the two speaker cables at the amp. If the dead side moves, change the cable. {yam-live1}
+stop: Amp terminals and speaker wiring can carry dangerous voltages. Amp off first, every time. {hse-inde}
+see: pa-clip-steady pa-clip-flash pa-blown
+
+@pa-clip-steady
+why: The amp has cut its own output to save itself. One second of that at switch-on or off is normal. Longer usually means heat. {qsc-pl}
+also: The fan has failed :: Hot, and you cannot hear the fan :: Service. Do not run it {qsc-pl}
+also: Gear is stacked on it :: Vents covered, no air around it :: Clear the space. A blocked amp can start a fire {hse-inde}
+fix: Leave it to cool. Sound should be back within about a minute. {qsc-pl}
+fix: Yamaha's advice for any hot amp of theirs fits here: lower the level and get air to the back. {yam-dxr}
+stop: If it cuts out again with clear vents and the level down, take it out of use and send it for service. {qsc-pl}
+see: pa-clip-flash pa-shuts es-amps-hot
+
+@pa-clip-flash
+why: A short means the amp's output wires are touching. Every time music comes, the amp hits that short and the clip light flashes with it. {qsc-pl}
+also: Too much level :: The sound is there and rough, and the light goes when you turn down :: Turn the mixer down {crown-xti}
+also: Cut or worn insulation on the speaker cable :: The light stops with that cable out :: Bin the cable {qsc-pl}
+fix: With the amp off, take the speaker cables out one at a time and try again. The one that ends the flashing is the bad one. {qsc-pl}
+stop: Speaker wiring can carry dangerous voltages. If the bad cable runs through the building, it is for somebody competent to repair it. {hse-inde}
+see: pa-clip-always pa-signal-nosound
+
+@pa-clip-always
+why: The input is too hot. Yamaha says to bring it down until the light only comes on now and then. Crown says never to run an amp with the clip light always on. {yam-dxr crown-xti}
+also: It is hot, not loud :: On a QSC speaker the light is still on with the gains at minimum :: Cool it down {qsc-kwled}
+also: The input is set for a microphone :: A yellow MIC light on a QSC speaker with a mixer plugged in :: Set it to line {qsc-k2led qsc-kwled}
+also: The channel, not the amp :: On a JBL EON700 the light under the channel knob is bright red :: Turn that channel down {jbl-eon}
+fix: If it is not loud enough with the light barely flickering, that is all this speaker has. More level only adds heat and distortion. {crown-xti mnm-blow}
+stop: Too much signal for too long is how speakers blow. {mnm-blow}
+see: pa-quiet-cap pa-thermal sw-master-red
+
+@pa-limit-idle
+why: With the gain at zero there is no level to limit. The light is then about heat, or a fault. {qsc-kwled}
+also: The room is hot :: Several speakers do it :: Move them somewhere cooler {qsc-kwled}
+also: It has been run hard for hours :: It goes out after a rest :: Run it lower {qsc-kwled}
+stop: Still lit after 10 minutes at zero in a cool place: qualified service. {qsc-kwled}
+see: pa-thermal pa-clip-always
+
+@pa-standby
+why: These QSC speakers sleep after five minutes with nothing coming in, or with the gain knob at off. The blue POWER light on the back goes out and the green STBY light comes on. {qsc-kwled}
+also: The gain knob is turned off :: Music is arriving, the SIGNAL light is green, and it sleeps :: Turn the gain up slowly {qsc-kwled}
+also: No signal is reaching it :: STBY stays on while the mixer plays :: Check the cable and the mixer output {qsc-kwled}
+also: It has no power :: No light at all on the back :: Check the lead and the outlet {qsc-kwled}
+fix: Do not judge it by the front light. A switch on the back can turn that off. {qsc-kwled}
+see: pa-powered-nosignal pa-one-mute
+
+@pa-restart
+why: It protects itself, clicks off for three seconds and starts again. The power light at half brightness is the sign. {qsc-pl}
+also: Overheating :: Clip lights steady, fan at full speed, no click :: Let it cool and clear the vents {qsc-pl}
+also: It stays off :: No restart after the click :: Look at the plug and the breaker {qsc-pl}
+fix: Turn the level down first. If it stops, get through the night at that level. {qsc-pl}
+stop: How many speakers hang on a bridged amp is for whoever wired the rack. Ask them before anyone adds one. {qsc-pl}
+see: pa-shuts pa-clip-steady
+
+@pa-shuts
+why: An amp that keeps shutting down may have a fault inside. QSC says to turn it off, unplug it and have a technician look. {qsc-pl}
+also: Bridge mode overload :: The power light goes to half and it restarts every time :: Turn down {qsc-pl}
+also: Heat :: It goes after a while and works again when cool :: Clear the vents and check the fan {qsc-pl}
+also: The outlet is losing power :: Other gear on the same outlet dies too :: Fewer amps on that outlet. Tell the venue {qsc-pl}
+stop: Smoke, a burning smell or a hot plug: off at the wall if it is safe, and nobody turns it on again. An overheating amp can start a fire. {hse-inde}
+see: pa-restart pa-nolight es-amps-hot
+
+@pa-thermal
+why: The amp inside is too hot, so it holds the level down to get cooler. It is the first of two steps. The second is silence. {yam-dxr}
+also: It is in the sun :: The back panel is warm to the hand :: Shade it {yam-dxr}
+also: The speaker is failing :: Quiet and distorted, with no THERMAL on the screen :: Swap it {mnm-blow}
+fix: Turn the output level down now, before it reaches the second step. {yam-dxr}
+fix: Pull it away from the wall so air can move behind it. {yam-dxr}
+see: pa-thermal-mute pa-limit-idle
+
+@pa-thermal-mute
+why: It was already holding the level down, and it still got hotter. So it switched its own output off. It comes back by itself when it is cool. {yam-dxr}
+also: It is muted by hand :: The screen says MUTED, not THERMAL :: Unmute it {yam-dxr}
+also: The driver has gone :: No MUTED on the screen, the main meter moves, no sound :: Swap the speaker {yam-dxr}
+fix: Bring its level down before it comes back. Otherwise it will heat up and go again. {yam-dxr}
+see: pa-thermal pa-blown
+
+@pa-blown
+why: Drivers mostly fail from too much signal for too long. The coil inside overheats and can melt. {mnm-blow}
+also: It is muted :: The screen says MUTED :: Unmute it {yam-dxr}
+also: A loose wire inside :: It crackles and pops, or comes and goes :: Repair shop {mnm-blow}
+also: One driver of several has gone :: Dull with no top, or no bass, and the rest plays :: Swap the box {mnm-blow}
+fix: A blown one often distorts even when it is quiet. Listen at low level to be sure. {mnm-blow}
+stop: Send it no more signal. Parts inside a powered speaker are for the dealer. {yam-dxr}
+see: pa-k2-service sw-low-rattle
+
+@pa-quickswitch
+why: This speaker does not start if it is switched off and on quickly. It needs about six seconds off. {yam-dxr}
+also: The power lead has worked loose :: Nothing lights after a proper wait :: Push it home at both ends {yam-live1}
+also: The outlet is dead :: Another device on that outlet does nothing either :: Try another outlet {qsc-pl}
+also: The fuse on the back has gone :: Everything else on the strip runs :: Only with the fuse type the maker gives, and by someone who knows {yam-live1}
+see: pa-nolight po-loose
+
+@pa-screen
+why: A setting called AUTO DIMMER turns the display off. It has nothing to do with the sound. {yam-dxr}
+also: The screen is lit but does nothing :: It asks for a PIN :: Somebody locked it. Ask them {yam-dxr}
+fix: Press the back key instead, if you do not want to touch the main knob. {yam-dxr}
+see: pa-one-mute pa-quickswitch
+
+@pa-bt
+why: The speaker talks to one Bluetooth phone at a time. The phone that was there last may still be holding it. {yam-dxr}
+also: It cuts out after it connects :: A wireless mic, a Wi-Fi box or a microwave is near :: Move the speaker away from them {yam-dxr}
+also: The phone's own Wi-Fi is in the way :: The sound breaks up :: Turn Wi-Fi off on the phone {yam-dxr}
+also: A JBL EON700 is not in pairing mode :: The setting switches itself off after 30 seconds :: Turn on BT AUDIO PAIRING and pair at once {jbl-eon}
+fix: If the speaker was reset, its pairings went too. Forget it on the phone and pair again. {yam-dxr jbl-eon}
+see: co-bluetooth pa-one-mute
+
+@pa-one-mute
+why: On a JBL EON700, holding a knob for two seconds mutes. The main knob mutes the whole speaker, a channel knob only its own channel. {jbl-eon}
+also: No signal on that channel :: Its light is off, not flashing :: Swap the cable {jbl-eon}
+also: Level lowered in the app or on the unit :: A Yamaha DXR has an input level inside its menu :: Raise it there {yam-dxr}
+also: The cable is not all the way in :: It moves when pressed :: Push it home {yam-dxr}
+fix: Green under the knob is normal signal. A slow red flash is mute. {jbl-eon}
+see: mi-eon-gain pa-powered-nosignal
+
+@pa-k2-service
+why: Power is on and signal is arriving, and nothing comes out. QSC's own answer at that point is service. {qsc-k2no}
+also: The signal light is off :: Nothing is reaching it :: Prove the cable on another speaker {qsc-k2no}
+also: It is not really on :: The power light or the screen is dark :: Look at the power lead and the outlet {qsc-k2no}
+also: It is a QSC KW, and its gain is down :: On that series the signal light shows whatever arrives, even with the gain at zero :: Turn the gain up slowly {qsc-kwled}
+stop: Send it to an authorized repairer. Nothing inside is yours to fix tonight. {qsc-k2no}
+see: pa-blown pa-powered-nosignal
+
+@pa-gain-hunt
+why: A protector sits between the mixer and the amps and holds the level at a set point. Raise the mixer and it only works harder. {fs-gear fs-gear2}
+also: Its lights show it :: One model lights SIGNAL, then ALERT within 6 dB of the limit, then PROTECT :: If PROTECT is lit, turn the mixer down {fs-gear}
+also: It has been told to dim :: A switch or the fire alarm can lower it by 20 dB, or mute it by 70 dB :: Ask the venue whether something is active {fs-gear}
+also: Nothing is arriving at it :: No light at all on the unit apart from power :: Look at the cables before it {fs-gear}
+stop: Behind the locked plate is the installer's job, and so is the amp after it. Venues put them there to keep their license. {fs-gear fs-gear2}
+see: pa-quiet-cap sw-crush
+
+@pa-quiet-cap
+why: The most the system will do was set once, with a meter, to a level the venue agreed. Above it the unit holds the sound there. {fs-gear fs-gear2}
+also: The PA has reached its own limit :: Limit lights on the speakers :: Turn down until they only flicker {yam-dxr}
+also: The speakers are hot and have cut their level :: It got quieter as the night went on. A Yamaha shows THERMAL :: Air and less level {yam-dxr}
+stop: The setting belongs to the venue and its installer. Local noise rules may depend on it. {fs-gear fs-gear2}
+see: pa-gain-hunt es-limiter
+
+@pa-booth-only
+why: BOOTH LEVEL on the mixer sets that output by itself. The master does not. {djma9-man}
+also: The booth is set lower in the menu :: Sound is there and weak :: BOOTH OUT, ATT. in the Utility settings. The factory value is 0 dB {djma9-man}
+also: The mic is muting it :: It comes back when you press MIC off :: That is MUTE WHEN MIC ON {djma9-man}
+also: The booth speaker is asleep or muted :: It has a green standby light, or its channel light flashes :: See the powered speaker rows {qsc-kwled jbl-eon}
+also: Somebody swapped booth and main at the mixer :: The booth follows the master knob :: Swap back, with the amps off {yam-live1}
+see: ns-booth-only mi-booth-gone pa-standby
+
+@es-alarm
+why: Loud rooms drown out alarms, so many venues wire the sound to stop when the alarm starts. Some cut the lights that go with it too. {lfb-clubs raleigh-shunt}
+also: The alarm went off and the music kept playing :: Not every system is linked. At a live show it may not be possible :: Someone has to stop the show and tell people. That should be in the venue's plan {lfb-clubs notts-lic}
+also: The sound got quieter and did not stop :: Some limiters lower the music by 20 or 70 dB for the alarm :: Stop playing and leave {fs-gear}
+fix: Point people to the exits calmly. Staff are trained to walk customers out, so follow them. {lfb-clubs notts-lic}
+stop: Nobody in the booth decides it is a false alarm. The responsible person and the fire service do. {lfb-clubs}
+see: es-alarm-stays es-estop hz-alarm
+
+@es-alarm-stays
+why: Some fire rules want the sound's breaker reset by hand at the panel after an alarm. So a quiet alarm does not bring the sound back. {raleigh-shunt}
+also: A sound shut-off button is still in play :: A red button behind the bar or by the booth was pressed :: Tell the manager. Pulling it out again does not restore power on such a system {raleigh-shunt}
+also: Not everything lost power :: The mixer is lit and the amps are dark :: Say exactly which boxes are dead. It helps whoever goes to the panel {raleigh-shunt}
+fix: Use the wait. Amps off, master down, so nothing bangs when the power returns. {fs-sentry}
+stop: The reset is at the breaker panel. That is for the venue's named person or an electrician. {raleigh-shunt hse-inde}
+see: es-alarm es-estop es-amps
+
+@es-limiter
+why: It has a microphone and a timer. Stay over the limit longer than the timer allows and it switches off the outlets it controls. On one model the timer is 10 to 70 seconds, about 20 from the factory. {fs-sentry}
+also: A breaker tripped :: No meter on the wall, or the meter has no reset light :: See the breaker row {fs-sentry}
+also: A door or window was opened :: Some have a security loop on doors, with its own light, and switch off for it :: Shut the door and tell the manager {fs-sentry}
+also: The crowd set it off :: The meter stays high when the music drops :: It hears the whole room. Bring the music down further {fs-sentry}
+fix: Watch it before it trips. Two red sections are a warning. The third means the clock is running. {fs-sentry}
+fix: Speakers can be damaged if the power comes back with the amps on. Amps go off first and on last. {fs-sentry}
+stop: The named person checks it is safe, then resets it. Leave its settings and its wiring to the installer. {fs-sentry}
+see: es-limiter-wait es-limiter-again es-limiter-tamper
+
+@es-limiter-wait
+why: How long it refuses depends on how far over you went. Just over is a few seconds. A long way over takes longer. {fs-sentry}
+also: It has only just been powered up :: The reset light is on and nothing was loud :: That is normal. It wants a few seconds and one press {fs-sentry}
+also: MIC TAMPER or the security light is on :: Another light is lit beside reset :: Waiting will not clear it. Tell the manager {fs-sentry}
+also: The reset is somewhere else :: Some venues have a second button or a key switch in the office :: Ask the manager {fs-sentry}
+fix: While you wait, turn the amps off and pull the master down. {fs-sentry}
+see: es-limiter es-limiter-tamper
+
+@es-limiter-again
+why: The timer adds up short overs as well as long ones. Many small peaks can trip it like one long one. {fs-sentry}
+also: It is the bass :: The meter jumps on the kick :: One maker recommends a setting that hears bass well, because most noise trouble is there. Take the low end down {fs-sentry}
+also: It is set lower at this hour :: It was fine at the same level earlier :: Some have a second level on a time switch, with a light that says level 2 {fs-sentry}
+also: It is close to one speaker :: One side of the room trips it :: Turn that side down. Moving the unit is for the installer {fs-sentry}
+fix: Play with the meter in the green. A peak into the red now and then is fine. {fs-sentry}
+stop: If the limit is too low for the room, ask the venue after the show. It is set with a sound meter, often with the local authority. {fs-sentry}
+see: es-limiter pa-quiet-cap
+
+@es-limiter-tamper
+why: The unit looks for something covering its microphone, or for an outside microphone that has been unplugged. While that light is on, it keeps the sound off. {fs-sentry}
+also: Something is stuck over it :: There is tape or the like on the case :: Tell the manager. They deal with it {fs-sentry}
+also: Its outside microphone is disconnected :: This one uses a separate microphone somewhere in the room :: The installer {fs-sentry}
+also: It is the security loop light instead :: Next to it, a different label :: A door or window with a switch on it is open {fs-sentry}
+stop: Do not open the case. There are security labels on it that show if anyone has. {fs-sentry}
+see: es-limiter es-limiter-wait
+
+@es-breaker
+why: A breaker cuts a circuit when it carries too much, or when something on it is faulty. Until someone knows which, it stays off. {lii-1910334}
+also: The strip's own breaker went :: The strip's light is out and the wall outlet still works :: The strip was drawing too much. Move some gear to another circuit {yam-live1}
+also: An extension lead still coiled on its drum :: It overheats that way, and can start a fire :: Unroll it fully. Only then can it carry its full load {hse-inde}
+also: Too many amps on one outlet :: It went when the music got loud :: Spread them out {qsc-pl}
+fix: Look at what was plugged in for a cut or crushed lead, a cracked plug or a bent pin. Any of those comes out of use. {lii-1910334 hse-inde}
+stop: Tell the venue what tripped, when, and what was added. The named person decides on the reset. {lii-1910334}
+see: es-breaker-again es-rcd po-trip-load
+
+@es-breaker-again
+why: The cause is still there. A circuit goes back on only once somebody knows it is safe. In US workplaces, resetting it over and over is not allowed. {lii-1910334}
+also: One box is the fault :: It went the moment that box was plugged in :: Leave it out and label it {hse-inde lii-1910334}
+also: Plain overload :: It holds until it gets loud :: Fewer things on that circuit {qsc-pl}
+fix: Run the night on another circuit with less gear, if the venue can give you one. {yam-live1}
+stop: Electrician. Do not swap in a bigger fuse or breaker. {lii-1910334 hse-inde}
+see: es-breaker es-rcd po-trip-now
+
+@es-rcd
+why: The RCD looks for current leaking to earth. A very small leak trips it in a fraction of a second. It is there because a small current through a person can kill. {hse-inde}
+also: Lighting dimmers :: It trips with the lights, not the sound. Some dimmers leak enough to do it :: Put lighting and sound on separate RCDs {hse-inde}
+also: Too many boxes on one RCD :: It trips with any one of them :: HSE says no more than six items on one {hse-inde}
+fix: Unplug the box and look at its lead and plug. Cuts, cracks, taped joints or loose parts all mean it stays out. {hse-inde}
+stop: Never bypass it. The box that set it off goes to somebody competent to test it. {hse-inde}
+see: es-breaker po-rcd po-tingle
+
+@es-estop
+why: Some venues must have a red button at the booth, the desk or the bar that cuts the sound and the lights that go with it. The sign beside it reads SOUND SHUT OFF. {raleigh-shunt}
+also: The fire alarm did it :: The alarm is sounding, or was a moment ago :: Treat it as an alarm {raleigh-shunt}
+fix: Ask why before anyone resets it. Somebody may have seen something you did not. {raleigh-shunt}
+stop: Pulling the button out does not bring the power back on these systems. The breaker panel does, and the venue's named person goes there. {raleigh-shunt}
+see: es-alarm es-alarm-stays
+
+@es-amps
+why: A lit mixer means its own supply is fine. Either the amps have lost theirs, or they have power and have muted themselves. {yam-live1 qsc-pl}
+also: The rack's strip is off :: Every amp is dark :: Check its switch and its light {yam-live1}
+also: The amps are muted, not off :: Steady clip lights :: Usually heat. See the amp rows {qsc-pl}
+also: A noise limiter cut the speakers and left the booth on :: A meter on the wall has a reset light on :: See the limiter row {fs-sentry}
+fix: Pull the master down before you switch anything back on. {fs-sentry}
+stop: If the rack's circuit is off at the panel, the named person resets it, not you. {lii-1910334}
+see: pa-nolight pa-clip-steady es-limiter
+
+@es-amps-hot
+why: The amp shuts its own output off when it is too hot, and brings it back when it cools. HSE warns that this can happen in the middle of a show. {qsc-pl hse-inde}
+also: Overload, not heat :: It clicks off for three seconds and restarts :: Turn down {qsc-pl}
+also: The fan is dead :: Hot and quiet, no fan :: Service {qsc-pl}
+also: A powered speaker is hot :: One box, and a Yamaha shows THERMAL :: Turn it down, air to the back panel {yam-dxr}
+fix: Take away anything stacked on or against the amps. That alone may be the cause. {hse-inde}
+fix: Bring the level down and leave it down. {yam-dxr qsc-pl}
+stop: If it smells or smokes, switch it off and keep it off. {hse-inde}
+see: pa-clip-steady pa-thermal-mute pa-shuts

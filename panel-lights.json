@@ -276,7 +276,7 @@
   "url": "https://patch.cold.fyi/pa-and-amps/#pl-eon-mute",
   "device": "JBL EON700",
   "light": "Under channel knob",
-  "color_or_pattern": "Slow flash",
+  "color_or_pattern": "Slow red flash",
   "meaning": "Channel muted",
   "sources": [
    {
@@ -372,8 +372,8 @@
   "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-batt",
   "device": "Shure BLX transmitter",
   "light": "Status",
-  "color_or_pattern": "Flashing red",
-  "meaning": "Replace the batteries",
+  "color_or_pattern": "Red",
+  "meaning": "Steady: under an hour left on alkalines, or rechargeables that are dead. Flashes and goes off: batteries dead. Fast flashing: locked, not a battery fault",
   "sources": [
    {
     "title": "Shure: BLX wireless user guide",

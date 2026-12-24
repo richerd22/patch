@@ -4,7 +4,7 @@
   "url": "https://patch.cold.fyi/decks-not-linked/#ln-cable",
   "symptom": "One deck cannot see the others",
   "likely_cause": "The ethernet cable is not in that deck, or not all the way in",
-  "first_try": "Push the cable into LINK until it clicks",
+  "first_try": "Push the cable all the way into LINK",
   "next_try": "Swap the cable",
   "sources": [
    {
@@ -19,6 +19,36 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Pioneer DJ's list for link faults is short: player number, cable, switch power, and anything extra on the switch. One deck missing points at that deck's cable or number."
+  ],
+  "other_causes": [
+   {
+    "cause": "Two decks have the same number",
+    "how_to_tell": "Look at the number in the bottom corner of each screen",
+    "what_to_do": "Set one to AUTO"
+   },
+   {
+    "cause": "Too many decks",
+    "how_to_tell": "It is the fifth one, and one of them is from before 2020",
+    "what_to_do": "Take one off"
+   }
+  ],
+  "see_rows": [
+   "ln-number",
+   "ln-hub-off",
+   "ln-toomany"
+  ],
+  "more_to_try": [
+   "If the mixer has a LAN port for every deck, skip the switch and go straight in. That is how the maker wants it."
+  ],
+  "when_to_stop": [
+   "Do not pull a cable while a deck is playing a track from another deck's stick."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
   ]
  },
  {
@@ -26,8 +56,8 @@
   "url": "https://patch.cold.fyi/decks-not-linked/#ln-hub-off",
   "symptom": "No deck can see any other",
   "likely_cause": "The network switch has no power",
-  "first_try": "Look for lights on the switch. Plug it in",
-  "next_try": "Wait for the decks to find each other again",
+  "first_try": "Turn the switch on, or plug it in",
+  "next_try": "If the mixer has enough LAN ports, plug the decks straight into it",
   "sources": [
    {
     "title": "Pioneer DJ: CDJ-3000 instruction manual",
@@ -41,6 +71,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The switch joins the decks. When it has no power, every deck is alone."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something else is plugged into it",
+    "how_to_tell": "There are cables in the switch that do not go to a deck or the mixer",
+    "what_to_do": "Take them out"
+   },
+   {
+    "cause": "The switch does not suit the decks",
+    "how_to_tell": "It has power and the decks still do not link",
+    "what_to_do": "The maker does not promise that every switch works. Try another"
+   }
+  ],
+  "see_rows": [
+   "ln-cable",
+   "ln-junk",
+   "po-strip"
+  ],
+  "more_to_try": [
+   "With no spare switch, plug the decks into the mixer's own LAN ports if it has enough.",
+   "Each deck still plays from its own stick."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
   ]
  },
  {
@@ -57,13 +115,42 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The number tells the decks apart. It should be the same as the mixer channel that the deck's audio cable goes to."
+  ],
+  "other_causes": [
+   {
+    "cause": "The number will not change",
+    "how_to_tell": "A stick or card is in the deck",
+    "what_to_do": "Take it out first. The setting is locked while one is in"
+   },
+   {
+    "cause": "It is still gray on an XDJ-1000MK2",
+    "how_to_tell": "The deck is still linked",
+    "what_to_do": "Pull the LAN cable as well, change the number, then plug it back in"
+   }
+  ],
+  "see_rows": [
+   "ln-wrongdeck",
+   "ln-cable"
+  ],
+  "more_to_try": [
+   "Hold MENU/UTILITY. PLAYER No. is under PRO DJ LINK."
+  ],
+  "when_to_stop": [
+   "Change it between sets. You need the stick out, so nothing can be playing from it."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
   ]
  },
  {
   "id": "ln-wrongdeck",
   "url": "https://patch.cold.fyi/decks-not-linked/#ln-wrongdeck",
-  "symptom": "Mixer shows the wrong deck's waveform or cue on a channel",
-  "likely_cause": "Player number does not match the mixer channel",
+  "symptom": "A deck's number is not the mixer channel it plays on",
+  "likely_cause": "The player number was not set to match the audio cable",
   "first_try": "Change the player number to match the channel",
   "next_try": "Or swap the audio cables",
   "sources": [
@@ -73,12 +160,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The player number and the audio cable are two separate things. The manual says to make the number match the channel. Nothing does it for you."
+  ],
+  "other_causes": [
+   {
+    "cause": "The number will not change",
+    "how_to_tell": "A stick is in the deck",
+    "what_to_do": "Take it out, then change it"
+   }
+  ],
+  "see_rows": [
+   "ln-number",
+   "mx-input"
+  ],
+  "more_to_try": [
+   "Player 1 goes to channel 1, and so on. The number is in the bottom left corner of the screen."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
   "id": "ln-junk",
   "url": "https://patch.cold.fyi/decks-not-linked/#ln-junk",
-  "symptom": "Link comes and goes",
+  "symptom": "Link does not work well",
   "likely_cause": "Something else is on the switch",
   "first_try": "Unplug everything that is not a deck, the mixer or the DJ's laptop",
   "next_try": "Use a separate switch for the decks only",
@@ -95,6 +202,41 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Link shares files and timing over that switch. Pioneer DJ's advice is to unplug whatever does not need to be there."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop is on two networks",
+    "how_to_tell": "Its Wi-Fi is on while the cable is in",
+    "what_to_do": "Turn off the one the decks do not use"
+   },
+   {
+    "cause": "Several booths share one network",
+    "how_to_tell": "It is a large venue with more than one set of linked decks",
+    "what_to_do": "Each set needs its own router to keep them apart"
+   },
+   {
+    "cause": "The switch or cable is not up to it",
+    "how_to_tell": "It is old, or unshielded",
+    "what_to_do": "A 1 Gbps switch and shielded CAT5e"
+   }
+  ],
+  "see_rows": [
+   "ln-slowswitch",
+   "ln-nonsecure",
+   "ln-router"
+  ],
+  "when_to_stop": [
+   "Keep the booth off the venue's Wi-Fi and off any public network. That is also the maker's advice about the 2026 security hole."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+   "https://rekordbox.com/en/2026/12/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/"
   ]
  },
  {
@@ -111,13 +253,40 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The limit comes from the oldest deck. One model from before 2020 brings everybody down to four."
+  ],
+  "other_causes": [
+   {
+    "cause": "Two decks share a number",
+    "how_to_tell": "You count four or fewer",
+    "what_to_do": "Set them to AUTO"
+   },
+   {
+    "cause": "It is an XDJ-AZ",
+    "how_to_tell": "That one links to two players at most",
+    "what_to_do": "See its row"
+   }
+  ],
+  "see_rows": [
+   "ln-number",
+   "ln-az",
+   "ln-denon4"
+  ],
+  "more_to_try": [
+   "The number of LAN ports on the mixer counts too. Six decks need a switch and a mixer with enough inputs."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf"
   ]
  },
  {
   "id": "ln-slowswitch",
   "url": "https://patch.cold.fyi/decks-not-linked/#ln-slowswitch",
-  "symptom": "Link is flaky with many decks",
-  "likely_cause": "An old slow switch, or poor cable",
+  "symptom": "Link does not work well, and nothing extra is plugged in",
+  "likely_cause": "The switch or the cables are below what the maker asks for",
   "first_try": "Use a 1 Gbps switch or faster",
   "next_try": "Use shielded CAT5e cable, or the ones that came with the decks",
   "sources": [
@@ -127,13 +296,39 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The CDJ-3000 manual asks for a switch of 1 Gbps or more. The older XDJ-1000MK2 manual asked for 100 Mbps. A switch bought for older decks may be too slow for the new ones."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something else is using the switch",
+    "how_to_tell": "More cables than decks",
+    "what_to_do": "Take them out"
+   },
+   {
+    "cause": "The Wi-Fi router is old",
+    "how_to_tell": "The laptop links over Wi-Fi",
+    "what_to_do": "It has to be 802.11n or 802.11ac"
+   }
+  ],
+  "see_rows": [
+   "ln-junk",
+   "ln-cable"
+  ],
+  "more_to_try": [
+   "Leave the switch out if the mixer has a port for each deck."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
   ]
  },
  {
   "id": "ln-pulled",
   "url": "https://patch.cold.fyi/decks-not-linked/#ln-pulled",
   "symptom": "Deck plays the same few beats over and over",
-  "likely_cause": "Emergency Loop. The deck lost the stick or the cable the track came from",
+  "likely_cause": "Emergency Loop. The track cannot go on, or the next one cannot start",
   "first_try": "Play from another deck",
   "next_try": "Put the cable or stick back, then load a new track to clear it",
   "sources": [
@@ -148,7 +343,43 @@
     "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The deck has run out of track and cannot start the next one. It loops a few beats so that the room does not go quiet."
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody pressed a loop button",
+    "how_to_tell": "LOOP RELOOP/EXIT ends it",
+    "what_to_do": "That was an ordinary loop"
+   },
+   {
+    "cause": "The track has an Active Loop in it",
+    "how_to_tell": "It starts by itself at the same spot each time",
+    "what_to_do": "Press RELOOP/EXIT. It was set in rekordbox"
+   }
+  ],
+  "see_rows": [
+   "dk-loop",
+   "ln-cable"
+  ],
+  "more_to_try": [
+   "A CDJ-3000X may not loop at all. If the track is already in its memory it plays on, with limits, after the stick is gone."
+  ],
+  "when_to_stop": [
+   "Do not try to mix out on the looping deck itself. Its controls are restricted until you load a track."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
   ]
  },
  {
@@ -165,12 +396,40 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Link works in EXPORT mode only. In PERFORMANCE mode there is no link."
+  ],
+  "other_causes": [
+   {
+    "cause": "Security software is in the way",
+    "how_to_tell": "You are in EXPORT mode and there is still no button",
+    "what_to_do": "Allow the four rekordbox programs"
+   },
+   {
+    "cause": "Another program holds the port",
+    "how_to_tell": "Something like a file server runs on the laptop",
+    "what_to_do": "Close it and try again"
+   },
+   {
+    "cause": "There is a router in the chain",
+    "how_to_tell": "It was turned on after the rest",
+    "what_to_do": "Router first, then the others. Or take it out"
+   }
+  ],
+  "see_rows": [
+   "ln-firewall",
+   "ln-router",
+   "lc-rb-mode"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-6/"
   ]
  },
  {
   "id": "ln-firewall",
   "url": "https://patch.cold.fyi/decks-not-linked/#ln-firewall",
-  "symptom": "LINK button is there, decks are not",
+  "symptom": "rekordbox is in EXPORT mode and still does not link",
   "likely_cause": "A firewall or security program is blocking it",
   "first_try": "Allow rekordbox, ProDJ Link System Manager, ProDJ Link NFS Server and edb_streamd",
   "next_try": "Turn off Internet Sharing",
@@ -181,6 +440,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Link needs four programs to get through: rekordbox and three helpers. Block one and the decks may not appear."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop is on two networks",
+    "how_to_tell": "Cable and Wi-Fi are both on",
+    "what_to_do": "Turn off the one you do not need"
+   },
+   {
+    "cause": "Another program uses the same port",
+    "how_to_tell": "A file server is running on the laptop",
+    "what_to_do": "Quit it, then try again"
+   }
+  ],
+  "see_rows": [
+   "ln-laptop",
+   "ln-usbdriver"
+  ],
+  "more_to_try": [
+   "No time for settings. Export to a stick and play from that."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -203,6 +488,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "USB from the laptop to the deck needs its own driver, called LINK Export. The audio driver is a different one."
+  ],
+  "other_causes": [
+   {
+    "cause": "The install was stopped halfway",
+    "how_to_tell": "You closed it before the end",
+    "what_to_do": "Start it again from the beginning"
+   },
+   {
+    "cause": "Two laptops are on already",
+    "how_to_tell": "You are the third, on cable or USB",
+    "what_to_do": "Two is the limit by cable or USB. Wi-Fi takes four"
+   }
+  ],
+  "see_rows": [
+   "ln-laptop",
+   "ln-firewall"
+  ],
+  "more_to_try": [
+   "Before you install, turn the deck off, pull its USB cable and close all programs. You need an administrator login."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
   ]
  },
  {
@@ -219,6 +530,33 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The router has to be up before the others look for the network. rekordbox's help page says link may fail if the order is wrong."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop is on two networks",
+    "how_to_tell": "Wi-Fi and cable at once",
+    "what_to_do": "Turn one off"
+   },
+   {
+    "cause": "Internet Sharing is on",
+    "how_to_tell": "It is a setting on the laptop",
+    "what_to_do": "Turn it off and try again"
+   }
+  ],
+  "see_rows": [
+   "ln-junk",
+   "ln-laptop"
+  ],
+  "more_to_try": [
+   "The decks do not need a router to link to each other. The maker's diagrams use a plain switch. You need a router for Wi-Fi or for streaming."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
   ]
  },
  {
@@ -234,7 +572,43 @@
     "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: second update on the PRO DJ LINK vulnerability",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A security hole in link was announced in August 2026. New versions encrypt the connection. When one end is not updated, you get this screen."
+  ],
+  "other_causes": [
+   {
+    "cause": "The deck will never get the fix",
+    "how_to_tell": "It is a CDJ-2000NXS2, CDJ-900NXS, XDJ-1000MK2 or XDJ-700",
+    "what_to_do": "That link stays unprotected. Check the names, then OK"
+   },
+   {
+    "cause": "A device you do not know is on the network",
+    "how_to_tell": "The model name is not one in your booth",
+    "what_to_do": "Cancel. Follow the cables"
+   }
+  ],
+  "see_rows": [
+   "ln-junk",
+   "nu-unenc",
+   "nu-cdj364"
+  ],
+  "more_to_try": [
+   "Cancel does not only hide the screen. It turns file sharing off, and rekordbox cannot send tracks to the decks."
+  ],
+  "when_to_stop": [
+   "Do not answer it by updating a CDJ-3000 to 3.64. The maker took that version down."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+   "https://rekordbox.com/en/2026/12/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/"
   ]
  },
  {
@@ -243,7 +617,7 @@
   "symptom": "XDJ-AZ will not link to a player",
   "likely_cause": "PRO DJ LINK has to be switched on in its settings. It takes two players at most",
   "first_try": "Turn it on in the Utility settings",
-  "next_try": "Use the CAT5e cable straight to the LINK port",
+  "next_try": "Turn its Wi-Fi off. Connect through a switch with shielded CAT5e cable",
   "sources": [
    {
     "title": "AlphaTheta: XDJ-AZ manual",
@@ -251,6 +625,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "PRO DJ LINK Mode is off from the factory. Until you turn it on, the XDJ-AZ does not connect to other players."
+  ],
+  "other_causes": [
+   {
+    "cause": "Its Wi-Fi is in use",
+    "how_to_tell": "It cannot link to a player while Wi-Fi is on",
+    "what_to_do": "Turn Wi-Fi off"
+   },
+   {
+    "cause": "Decks 3 and 4 are gone",
+    "how_to_tell": "You turned link on",
+    "what_to_do": "That is normal. Link takes them away"
+   }
+  ],
+  "see_rows": [
+   "ln-toomany",
+   "ln-cable"
+  ],
+  "more_to_try": [
+   "Two players need a switch between them and the XDJ-AZ. Use shielded cable, CAT5e or better."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf"
   ]
  },
  {
@@ -266,7 +665,38 @@
     "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The stick can be in any deck. What counts is what is on it. A CDJ-3000X opens the new library only."
+  ],
+  "other_causes": [
+   {
+    "cause": "The link itself is down",
+    "how_to_tell": "The CDJ-3000X does not show the other deck as a source",
+    "what_to_do": "Start with the cable and the number"
+   }
+  ],
+  "see_rows": [
+   "us-onelib",
+   "ln-cable"
+  ],
+  "more_to_try": [
+   "rekordbox 7.3.0 or later syncs both libraries when you plug the stick in. After that it works on both kinds of deck."
+  ],
+  "when_to_stop": [
+   "Converting overwrites a OneLibrary that is already on the stick."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+   "https://rekordbox.com/en/2026/12/important-notice-rekordbox-ver-7-3-0-automatically-sync-the-libraries-on-your-usb-storage-devices/",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-7/"
   ]
  },
  {
@@ -283,6 +713,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The players share drives, tempo and other data through the Link port. The Link light is on when that player has a network."
+  ],
+  "other_causes": [
+   {
+    "cause": "There are too many",
+    "how_to_tell": "It is the fifth",
+    "what_to_do": "Four is the limit"
+   },
+   {
+    "cause": "Sync is off",
+    "how_to_tell": "The players see each other's drives and the tempo does not follow",
+    "what_to_do": "Press Sync on the player that leads, then on the others"
+   }
+  ],
+  "see_rows": [
+   "ln-denon4",
+   "us-denon-fs"
+  ],
+  "more_to_try": [
+   "The mixer has Link ports 1 to 4. If it is another make of mixer, use an Ethernet hub or a router."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
   ]
  },
  {
@@ -337,6 +792,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "SYNC follows whichever deck is master in the link network. It needs the link, a master, and a track that rekordbox has analyzed."
+  ],
+  "other_causes": [
+   {
+    "cause": "The deck is not linked",
+    "how_to_tell": "It does not see the others as sources",
+    "what_to_do": "Fix the link first"
+   },
+   {
+    "cause": "You nudged the wheel",
+    "how_to_tell": "The tempo follows and the beats do not line up",
+    "what_to_do": "Bending the pitch leaves only the tempo in sync. Press BEAT SYNC off and on"
+   },
+   {
+    "cause": "The master stopped",
+    "how_to_tell": "Pausing the master, or changing its track, can move the master to another deck",
+    "what_to_do": "Press MASTER on the one you want"
+   }
+  ],
+  "see_rows": [
+   "dk-tempo-dead",
+   "dk-noquant",
+   "ln-cable"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  }
 ]

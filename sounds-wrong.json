@@ -5,7 +5,7 @@
   "symptom": "Distorted in the whole room, mixer in the red",
   "likely_cause": "Master output too hot",
   "first_try": "Turn the master down until the peaks sit around 0 dB",
-  "next_try": "Then turn the PA up at the amps or processor, by whoever runs it",
+  "next_try": "If the room is now too quiet, talk to whoever runs the PA. The amps and speakers set the top volume, not the mixer",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
@@ -16,6 +16,12 @@
    {
     "title": "AlphaTheta: DJM-V5 instruction manual",
     "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -63,7 +69,7 @@
   "symptom": "One channel distorted, others clean",
   "likely_cause": "Trim too high on that channel",
   "first_try": "Turn the trim down until peaks sit around 0 dB",
-  "next_try": "Lower the output of the source if the trim is already low",
+  "next_try": "If the EQ is turned up, bring it back to the middle",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
@@ -108,11 +114,11 @@
   "symptom": "Meters look fine, still distorted",
   "likely_cause": "Distorted before it reached the mixer, or after it",
   "first_try": "Listen in the headphones. Dirty there means the source or the file",
-  "next_try": "Clean there means the amps, the processor or a speaker",
+  "next_try": "Clean there points to the amps, the processor or a speaker",
   "sources": [
    {
-    "title": "Pioneer DJ: CDJ-3000 instruction manual",
-    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
    },
@@ -161,10 +167,10 @@
  {
   "id": "sw-line-phono",
   "url": "https://patch.cold.fyi/sounds-wrong/#sw-line-phono",
-  "symptom": "Loud, harsh and bassy from a CD player or laptop",
+  "symptom": "Loud and distorted from a CD player or laptop",
   "likely_cause": "A line-level source in a phono input",
   "first_try": "Set the input switch to line, or move the plug to the line input",
-  "next_try": "Trim down first. It will be loud",
+  "next_try": "Set the trim again afterwards, by the meter",
   "sources": [
    {
     "title": "Allen & Heath: Xone:23 user guide",
@@ -219,7 +225,7 @@
   "url": "https://patch.cold.fyi/sounds-wrong/#sw-vocals-gone",
   "symptom": "Music plays but the vocals are missing or far away",
   "likely_cause": "A stereo signal went into one mono balanced input, so left and right cancel",
-  "first_try": "Unplug one side. If the vocal comes back, that is it",
+  "first_try": "Look for one stereo cable going into one balanced input. That is the wrong cable",
   "next_try": "Split left and right to two inputs, or two speakers",
   "sources": [
    {
@@ -242,10 +248,10 @@
  {
   "id": "sw-aux-cable",
   "url": "https://patch.cold.fyi/sounds-wrong/#sw-aux-cable",
-  "symptom": "A phone on a mini-jack cable into a powered speaker sounds hollow",
+  "symptom": "A phone on a mini-jack cable into a powered speaker, and the voices are gone",
   "likely_cause": "Same thing. A stereo plug fits a balanced socket and is wired differently",
-  "first_try": "Use a cable that splits to two mono plugs",
-  "next_try": "Go through a mixer channel instead",
+  "first_try": "Use a cable that splits left and right to two plugs, one for each input",
+  "next_try": "Or send left to one speaker and right to another",
   "sources": [
    {
     "title": "JBL Professional: Phase cancellation, balanced vs stereo",
@@ -259,7 +265,7 @@
   "id": "sw-no-highs",
   "url": "https://patch.cold.fyi/sounds-wrong/#sw-no-highs",
   "symptom": "One speaker is dull, no cymbals",
-  "likely_cause": "Dead tweeter or horn in that box",
+  "likely_cause": "The tweeter in that box may be blown",
   "first_try": "Listen close to that box and then to its twin",
   "next_try": "Swap the feed between the two. If the dullness stays with the box, it needs service",
   "sources": [
@@ -281,7 +287,7 @@
   "id": "sw-low-rattle",
   "url": "https://patch.cold.fyi/sounds-wrong/#sw-low-rattle",
   "symptom": "Rattle or scraping on bass notes",
-  "likely_cause": "A damaged woofer or a loose coil",
+  "likely_cause": "A torn cone, a burned coil, or something loose such as the grille",
   "first_try": "Turn that box down and listen at low level",
   "next_try": "If it is dirty at low level too, stop using the box",
   "sources": [
@@ -318,9 +324,9 @@
  {
   "id": "sw-crush",
   "url": "https://patch.cold.fyi/sounds-wrong/#sw-crush",
-  "symptom": "Gets louder, then stops getting louder and pumps",
-  "likely_cause": "A limiter is holding it",
-  "first_try": "Turn the mixer down until the pumping stops",
+  "symptom": "You push the level and it stops getting louder",
+  "likely_cause": "A limiter may be holding it",
+  "first_try": "Turn the mixer down",
   "next_try": "Do not change the limiter. Find who set it",
   "sources": [
    {
@@ -416,10 +422,10 @@
  {
   "id": "sw-enhance",
   "url": "https://patch.cold.fyi/sounds-wrong/#sw-enhance",
-  "symptom": "Windows laptop sounds processed or pumps",
-  "likely_cause": "Audio enhancements are on",
+  "symptom": "Windows laptop sounds odd whatever you play",
+  "likely_cause": "Audio enhancements may be on",
   "first_try": "Settings > Sound, pick the device, set Audio enhancements to Off",
-  "next_try": "Restart the DJ software",
+  "next_try": "Run the audio troubleshooter in the Get Help app",
   "sources": [
    {
     "title": "Microsoft: Fix sound or audio problems in Windows",
@@ -495,10 +501,10 @@
  {
   "id": "sw-late-night",
   "url": "https://patch.cold.fyi/sounds-wrong/#sw-late-night",
-  "symptom": "It sounds duller and quieter than at doors, meters unchanged",
+  "symptom": "It sounds quieter than at doors, meters unchanged",
   "likely_cause": "Your ears. They compress when it is loud for long",
-  "first_try": "Step out for a few minutes and listen again",
-  "next_try": "Do not chase it with the master. The cones are hot too",
+  "first_try": "Believe the meters, not your ears",
+  "next_try": "Do not chase it with the master. The cones may be hot too, and that adds distortion",
   "sources": [
    {
     "title": "Allen & Heath: Xone:23 user guide",

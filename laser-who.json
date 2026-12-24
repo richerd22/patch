@@ -51,7 +51,7 @@
   "id": "lw-label",
   "url": "https://patch.cold.fyi/lasers/#lw-label",
   "place": "Anywhere",
-  "rule": "The label may be wrong. The UK government has found units marked class 2 that were 3B or 4",
+  "rule": "The label may be wrong. The UK government warns of laser pointers marked class 2 that measured 3B or even 4",
   "sources": [
    {
     "title": "UK government: Laser radiation, safety advice",
@@ -65,12 +65,12 @@
   "id": "lw-else",
   "url": "https://patch.cold.fyi/lasers/#lw-else",
   "place": "Anywhere else",
-  "rule": "Not checked here. Ask your radiation or workplace safety authority before you book the laser",
+  "rule": "Not checked here. The rules differ by country. Ask your radiation or workplace safety authority before you book the laser",
   "sources": [
    {
-    "title": "UK government: Laser radiation, safety advice",
-    "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
-    "kind": "regulator",
+    "title": "Unity Lasers: RAW DMX and ILDA manual",
+    "url": "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
+    "kind": "maker",
     "opened": "2026-12-24"
    }
   ]

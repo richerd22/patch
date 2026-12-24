@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | walk-meter | Is the mixer's master meter moving? | > walk-master The sound reaches the master. Look after it. | > walk-channel The sound stops before the master. Look before it. | djma9-man djmv5-man |
 | walk-master | Is the master level knob up and the output not muted? | > walk-amps Past the mixer, then. | Turn the master up slowly. Release any mute. | yam-live1 xone23-man |
-| walk-amps | Do the amps or powered speakers have power lights? | > walk-cable They have power. Check what feeds them. | Check the plug, the power strip and its switch, then the breaker. If a breaker has tripped, find out who looks after the power. | yam-live1 |
+| walk-amps | Do the amps or powered speakers have power lights? | > walk-cable They have power. Check what feeds them. | Check the plug, the power strip and its switch, then the strip's own breaker. If that has gone, too much may be plugged into the strip. Find out who looks after the power. | yam-live1 |
 | walk-cable | Is the cable from the mixer output seated at both ends, in the master output and not the booth or record output? | Swap that cable for one you know works. If there is still nothing, look at the amps. | Turn the amps or powered speakers off, seat the cable, turn them back on. | yam-live1 |
 | walk-channel | Is the channel meter moving? | > walk-fader The source is fine. It stops inside the mixer. | > walk-source Nothing is coming into the channel. | xone23-man djma9-man |
 | walk-fader | Is the channel fader up, and the crossfader on that channel's side or set to THRU? | Turn the EQ knobs to the middle and the master up slowly. | Raise the fader. Move the crossfader, or set its assign switch to THRU. | xone23-man djma9-man |
@@ -19,15 +19,15 @@
 | id | Symptom | Likely cause | First try | Next try | Source |
 |---|---|---|---|---|---|
 | master-down | Meters are moving on the mixer, nothing from the PA | Master knob or fader is down, or the master is muted | Bring the master up slowly | Check for a master mute, then the volume on the amps or powered speakers | yam-live1 xone23-man |
-| master-att | The PA is much quieter than the meters suggest | An output attenuator is set in the mixer's menu. On a DJM it is [ATT.] under [MASTER OUT] | Open the Utility settings and read the [ATT.] value | Set it back if nobody can say why it is there | djma9-man djmv5-man djm250-man |
-| wrong-output | Master is up, meters are up, the PA is silent | The PA cable is in the monitor or booth output, or the two were swapped | Follow the cable from the mixer's master output by hand | Swap it back with the amps off | yam-live1 |
-| channel-input | One channel dead, the rest fine | The input selector on that channel is on the wrong input | Set the selector to the source in use | Clean and reseat the plugs, then try the source on another channel | djma9-man djm250-man |
+| master-att | The PA is much quieter than the meters suggest | An output attenuator may be set in the mixer's menu. On a DJM-A9 it is [ATT.] under [MASTER OUT] | Open the Utility settings and read the [ATT.] value | Ask whoever looks after the PA before you change it. It may be there to stop distortion | djma9-man djmv5-man djm250-man |
+| wrong-output | Master is up, meters are up, the PA is silent | The PA cable may be in the monitor or booth output, or the two were swapped | Follow the cable from the mixer's master output by hand | Swap it back with the amps off | yam-live1 |
+| channel-input | One channel dead, the rest fine | The input selector on that channel is on the wrong input | Set the selector to the source in use | Wipe and reseat the plugs, then try the source on another channel | djma9-man djm250-man |
 | channel-trim | Channel meter barely moves | Input level or trim is down | Turn the trim up until the peaks sit around 0 dB | If the trim changes nothing, check the source is on the right input type, line or phono | xone23-man djma9-man |
 | crossfader-side | Channel meter moves, the master meter does not | Crossfader is over on the other side | Move the crossfader to the centre | Set the crossfader assign switch for the channel to THRU | xone23-man djma9-man |
 | eq-killed | Channel plays, very faint or missing a whole band | EQ knobs left all the way down | Put the EQ knobs in the centre | Check the filter or color knob is centred too | xone23-man djma9-man |
 | source-stopped | No channel meter at all, the deck looks like it is playing | The cable between the deck and the mixer | Reseat both ends | Swap the cable with the deck next to it | cdj3k-man yam-live1 |
 | power-loose | A box has no lights at all | A detachable power cable has worked loose | Push the power cable home at the back of the unit | Check the strip's switch and its own small breaker | yam-live1 |
-| turn-off-on | A deck or mixer is doing something that makes no sense | The unit is in a bad state | If nothing is playing through it, turn it off and on again | If it comes back, stop using it and get it serviced | cdj3k-man djma9-man |
+| turn-off-on | A deck or mixer is doing something that makes no sense | You cannot tell from outside. The maker says a restart may bring it back | If nothing is playing through it, turn it off and on again. For a mixer, amps off first | If it comes back, stop using it and get it serviced | cdj3k-man djma9-man bd-stage |
 
 ### How to use it
 
@@ -45,6 +45,6 @@ Change one thing at a time and put it back if it did nothing.
 
 ### Then ask what changed
 
-If it worked an hour ago, something moved. A cable, an input switch, a DJ, an update. Look at the last thing touched before you look at the oldest box in the rack.
+If it worked an hour ago, ask what has moved since. A cable, an input switch, a DJ, an update. Look at the last thing touched before you look at the oldest box in the rack.
 
 For how a booth is wired in the first place, see [The Show File](https://showfile.cold.fyi/).

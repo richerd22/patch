@@ -1,0 +1,500 @@
+@lc-cable
+why: A bad cable looks the same as a dead controller. VirtualDJ, Native Instruments and djay all tell you to change the cable and the port before the settings. {vdj-cnw ni-ctrl djay-drop}
+also: The controller is not one the app supports :: It is missing from the app maker's list :: Use an app that lists it {vdj-cnw}
+also: The driver or firmware is missing or old :: On Native Instruments gear the lights blink when you plug it in :: Install the latest from the maker {ni-hw}
+also: The laptop is the problem :: The controller works on a second computer that has the driver :: Use that computer tonight {ni-hw}
+fix: Look for it in the computer itself. On a Mac, open System Information and click USB. On Windows, open Device Manager and look under Sound, video and game controllers. If it is there, the cable is carrying data and the fault is in the software. {ni-hw}
+fix: On Windows an exclamation mark next to it in Device Manager means the driver needs installing. {ni-hw}
+stop: If it does not light up on a second computer either, the hardware may be dead. Take it out and send it to the maker's support. {ni-hw}
+see: lc-hub lc-allow lc-usb3 ns-controller-master
+
+@lc-hub
+why: A controller with no power supply of its own runs on what the USB port gives it. A hub with no supply may not give enough. {vdj-cnw}
+also: Too many things share the hub :: It connects when the other things are unplugged :: Take them off, or give the controller its own port on the laptop {motu-win ni-win}
+also: The mixer does not take a hub at all :: The DJM-750MK2 manual says USB hubs cannot be used :: Go straight into the laptop {djm750-man}
+fix: If the controller came with a power supply, plug it in. {ni-hw}
+see: co-hub lc-ni-psu lc-djm-hub
+
+@lc-usb3
+why: Some gear made for USB 2 does not work right on a USB 3 port, because of the chips behind the port. {vdj-asio}
+also: The driver belongs to another port :: It worked in a different port on the same laptop :: Go back to that port {vdj-asio}
+also: The cable is bad :: It fails in every port :: Change it {vdj-cnw}
+fix: If every port on the laptop is USB 3, a powered USB 2 hub is the way round. VirtualDJ says that solves it for most people. {vdj-asio}
+see: lc-portdriver co-usb3
+
+@lc-allow
+why: Mac laptops with Apple silicon ask before a new accessory can connect. If somebody clicked Don't Allow, the Mac will not recognize it, but the two can still charge each other. That is why the lights are on. {apple-usbacc}
+also: The Mac was locked when you plugged in :: You never saw the question :: Unlock it. It cannot be allowed while locked {apple-usbacc}
+also: The setting is on Always ask :: The question comes every time, even for gear you allowed :: Click Allow, and change the setting later {apple-usbacc}
+fix: In System Settings, Privacy & Security, Accessories, pick Automatically allow when unlocked. New gear then connects without asking while the Mac is unlocked. {apple-usbacc}
+stop: If the Mac is managed by a company, its administrator can control this setting. You may not be able to change it. {apple-usbacc}
+see: lc-locked3 lc-lid lc-cable
+
+@lc-firstapp
+why: VirtualDJ says to connect a sound card or controller before you start the app. For Windows 11 with the new MIDI system, the maker of Engine DJ says the same. {vdj-asio engine-winupd}
+also: Windows took the controller as its own speaker :: VirtualDJ shows a Connection Error :: Make the laptop's speakers the default {vdj-winerr}
+also: The app is older than the controller :: Traktor never lists it, in any order :: Update the app. Not during a set {ni-ctrl}
+fix: Close everything first, then plug in and switch on, then open the DJ app. {vdj-winerr vdj-asio}
+see: lc-vdj-winerr lc-midi11 lc-rb-audio
+
+@lc-vdj-winerr
+why: Windows can make a newly connected controller the default for playing and recording. Then VirtualDJ may not get at its sound card, and it will not connect. {vdj-winerr}
+also: The sound setup in VirtualDJ is wrong :: The message names the ASIO or WDM sound driver :: Open Config, Sound Setup {vdj-asio}
+fix: Look at the Communications tab in the same Sound window too. Some versions of Windows let you set a device there and some do not. {vdj-winerr}
+fix: The Playback tab is the one that matters most. Do that one first. {vdj-winerr}
+see: lc-vdj-asio lc-firstapp
+
+@lc-vdj-asio
+why: It is usually the sound settings. If Windows is using the same card as its default, the card can be forced into WDM mode, and then VirtualDJ cannot use it as an ASIO card. {vdj-asio}
+also: The card was plugged in after VirtualDJ started :: Quit, plug in, open it again and the message is gone :: Plug in first from now on {vdj-asio}
+also: The cable moved to another USB port :: It worked in the old one :: Move it back. Some drivers belong to one port {vdj-asio}
+also: The driver is old :: Nothing else helps :: Install the latest driver and firmware from the maker {vdj-asio}
+fix: Press Apply after you change anything in Sound Setup. {vdj-asio}
+see: ns-vdj-asio lc-vdj-winerr lc-portdriver
+
+@lc-portdriver
+why: Some external sound card drivers are tied to the USB port they were installed on. Move the cable and the driver has to be installed again. {vdj-asio}
+also: The new port is USB 3 and the gear does not like it :: The port is blue inside :: Use a USB 2 port {vdj-cnw}
+fix: Use the same port for that sound card every time. {vdj-asio}
+see: lc-usb3 lc-vdj-asio
+
+@lc-midi11
+why: The new Windows MIDI service can fail to pass messages from the controller to the app. The controller still shows in Device Manager and in the app, so it looks connected. {engine-winupd}
+also: It is a controller with no driver of its own :: Class-compliant gear is not expected to be hit by this :: Look for a different fault, such as the cable or the MIDI channel {engine-winupd vdj-cnw}
+also: The app was opened before the controller was on :: One DDJ-1000 owner found it worked when the controller went on first :: Quit the app, switch the controller on, open the app {ms-midiissues}
+also: Leftover copies of the controller in Windows :: Device Manager, View, Show hidden devices. Look for faded entries :: Uninstall the faded ones, then plug in again {engine-winupd}
+fix: The makers of Engine DJ also suggest removing their driver and using the controller as a plain class-compliant device. Try that at home, not in the booth. {engine-winupd}
+fix: Microsoft has a small checker that says if the new MIDI service is on this laptop. Engine DJ's page explains how to run it. {engine-winupd}
+stop: Do not remove Windows updates in the booth. It needs a restart, and Microsoft says it can leave MIDI worse or broken. Play from decks and a stick. {engine-winupd ms-midiissues}
+see: lc-firstapp lc-midi-twins lc-midi-old-herc
+
+@lc-midi-old-herc
+why: These controllers use an old kind of driver, DirectMusic. Microsoft dropped it from support in the time of Windows Vista, and the new MIDI service does not work with it. {ms-midiissues}
+also: Your model is not on the list :: Microsoft names the DJ Console Mk2, Mk4, Rmx and 4-Mx, the 4Set, and the DJ Control Steel, MP3, MP3 e2, MP3 LE and Glow :: If yours is not there, look at the other Windows 11 faults {ms-midiissues}
+fix: Microsoft said it would ship a way back to the old MIDI from the end of June 2026, and that it cannot promise to keep it for ever. {ms-midiissues}
+stop: Microsoft says it will not write support for these itself. Use other gear tonight. {ms-midiissues}
+see: lc-midi11
+
+@lc-midi-resolume
+why: Resolume puts most of its new Windows 11 MIDI trouble down to the new Windows MIDI system. {resolume-midi}
+also: The laptop does not have the new MIDI system :: Microsoft's checker says so :: The driver change here is not your fix. Look at the cable and port {resolume-midi vdj-cnw}
+fix: The path is Device Manager, Sound, video and game controllers, right-click the controller, Update Driver, Browse my computer, Let me pick from a list. {resolume-midi}
+fix: Unplug the controller, plug it in, then start Resolume. {resolume-midi}
+see: lc-midi11 sy-midi
+
+@lc-midich
+why: Some controllers let you change the MIDI channel for use with other software. If it was changed, the DJ app is listening on the wrong one. {vdj-cnw}
+also: The app does not support this controller :: It is not on the maker's list :: Use another app {vdj-cnw}
+also: The Windows 11 MIDI fault :: Everything is dead, not just some buttons :: See that row {engine-winupd}
+fix: VirtualDJ points to a free tool called MIDItrace. Close the DJ app, pick the controller, press buttons. If messages show, the controller works and the settings are wrong. {vdj-cnw}
+stop: If that tool shows nothing at all, the controller is faulty or something on the laptop is blocking it. {vdj-cnw}
+see: lc-midi11 lc-ni-default
+
+@lc-ni-default
+why: Traktor keeps settings for each controller. Restore Default throws them out, and Traktor loads the factory mapping when you plug the controller in again. {ni-ctrl}
+also: Traktor is older than the controller :: The controller came out after your version :: Update Traktor {ni-ctrl}
+also: The cable, the port or a hub :: The controller works in another port :: Go direct, and change the cable {ni-ctrl}
+fix: The X1 MK2 is different. Go to Preferences, Controller Manager, Device, pick its Default entry, then Edit, Delete. Plug it in again. {ni-ctrl}
+stop: Restoring the default wipes that controller's own setup. Ask whose laptop it is first. {ni-ctrl}
+see: lc-ni-agent lc-ni-psu
+
+@lc-ni-agent
+why: Traktor talks to its own controllers through a program called NIHardwareAgent that runs in the background. If it is not running, Traktor does not get the controller. {ni-hw}
+also: The Mac has not given the app Full Disk Access :: It is missing from that list in the privacy settings :: Add it {ni-hw}
+also: Old firmware or driver :: The lights blink when you plug it in :: Update them from the maker {ni-hw}
+fix: On Windows, open Task Manager, Services, and look for NIHardwareService. If it is not Running, right-click it and choose Start. Then restart the laptop. {ni-hw}
+fix: On a Mac, NIHardwareAgent has to be in the login items. Add it if it is missing, then restart. {ni-hw}
+see: lc-ni-default lc-cable
+
+@lc-ni-psu
+why: Some Native Instruments gear needs its own power supply and will not run right on USB alone. {ni-hw}
+also: The controller is dead :: It does not light up on another computer either :: Contact the maker {ni-hw}
+fix: If yours has no supply and runs on USB alone, try a powered hub or a port on the laptop itself. {ni-hw}
+stop: Do not grab any adaptor that fits. The wattage and the current have to match the original, or you risk the warranty. {ni-hw}
+see: lc-hub lc-cable
+
+@lc-rb-audio
+why: rekordbox has its own audio device setting. If your gear is not picked there, the sound goes somewhere else or nowhere. {rb-faq5}
+also: Mixer mode or output channels are wrong :: The device is right and there is still no sound, in PERFORMANCE mode :: Look at Mixer Mode and Output channels on the same page {rb-faq5}
+also: The mixer has no driver on this laptop :: The mixer's USB light blinks slowly :: Install the maker's software {djma9-man}
+also: The mixer channel is on the wrong input :: The waveform runs and the channel meter is flat :: Turn the input switch to the right USB position {djma9-man}
+see: ns-rekordbox lc-rb-fast lc-djm-input
+
+@lc-rb-mode
+why: Decks on the network can only use rekordbox in EXPORT mode. In PERFORMANCE mode the button is not there. {rb-ts6}
+also: The firewall or antivirus is blocking it :: You are in EXPORT mode and it still will not link :: Allow rekordbox and its three ProDJ Link helpers through the firewall {rb-ts6}
+also: The laptop is on two networks :: Wi-Fi is on and the cable is in :: Turn off the one the decks do not use {rb-ts6}
+also: Internet Sharing is on :: It is switched on in the system settings :: Turn it off {rb-ts6}
+see: ln-laptop ln-firewall ln-router nw-two
+
+@lc-djm-usb
+why: On the DJM-A9 a normal blink means a computer is connected. A slow blink means a computer without the maker's software. {djma9-man}
+also: The software is there and broken :: It was installed and the light still blinks slowly :: Install it again {djma9-man}
+fix: To install it, turn the mixer off, pull the USB cable, close every app, then run the installer. Do that between sets. {djma9-man}
+stop: Installing means turning the mixer off. If music is running through it, play from a deck instead. {djma9-man}
+see: lc-djm-input lc-djm-hub
+
+@lc-djm-input
+why: The mixer channel only listens to the input its switch is set to. On the DJM-A9 the USB positions are A and B, and they are different ports. {djma9-man}
+also: The app is sending to another device :: The laptop's own speakers play :: Pick the mixer in the app's audio output settings {djma9-man djm750-man}
+also: The other socket of the same letter was used first :: The USB light for yours is off :: Pull the other cable, or move to the other letter {djma9-man}
+also: The driver is missing :: The USB light blinks slowly :: Install it {djma9-man}
+see: channel-input ns-usb-mixer lc-djm-usb
+
+@lc-wrongport
+why: USB-C is a shape, not a job. The port, the cable and the gear each have to support the same thing. {ms-usbc apple-usbc}
+also: Dirt in the port :: The plug does not go all the way in :: Microsoft says to clean it with compressed air {ms-usbc}
+also: It is going through a dock :: It works straight into the laptop :: Leave the dock out {ms-usbc}
+also: Windows says the USB device is not recognized :: There is an error code in Device Manager :: Note the code and look it up on Microsoft's page {ms-usbc}
+see: lc-allow lc-cable us-hub
+
+@lc-djay-out
+why: In external mode djay sends each deck out on its own, for a real mixer to put together. In internal mode djay does the mixing. The wrong one puts decks on one side, or out of the wrong outputs. {djay-audio}
+also: Split Output is on :: The room hears one side and the headphone cue comes out of the other :: Turn it off unless you use a split cable {djay-audio}
+fix: If it is still wrong after Reset to Defaults, pick the main output again. {djay-audio}
+see: ns-djay-route ns-one-side
+
+@nu-perm-doc
+why: DJUCED keeps its settings, playlists and database in your Documents folder. Its maker has seen macOS updates take that permission away, or leave it broken. {djuced-perm}
+also: Somebody clicked no the first time :: The app never had access :: Turn its folders on in the same place {djuced-perm}
+also: The music is on an external drive :: Only the tracks on that drive fail :: Allow the external drive too {djuced-perm}
+fix: Use the minus button to take the app off the list. The next time it opens it asks again, and you click Allow. {djuced-perm}
+see: cr-dj-db nu-mic
+
+@nu-mic
+why: On a Mac every app has to be allowed to use a microphone input, and that covers the mic input on a controller. If it was refused, the app gets nothing. {djuced-perm apple-mic}
+also: The mic itself is off or its level is down :: The Recording Indicator light in Control Center shows the app is using the mic :: Look at the mic and its knob {apple-mic}
+see: nu-perm-doc
+
+@nu-gate
+why: The warning means the app was not registered with Apple by a known developer, and macOS cannot tell if it was changed after release. {apple-privsec}
+also: You tried and the Open Anyway button is not there :: Apple shows it for about an hour after you try to open the app :: Try to open the app, then look again {apple-privsec}
+stop: Apple says overriding this warning is the most common way a Mac gets malware. On a club laptop, ask the owner. {apple-privsec}
+see: ec-smartscreen
+
+@nu-routing
+why: Traktor 4.4.2 handles audio devices in a new way and cannot read the old settings. So it puts sample rate, buffer, mixing mode, outputs and inputs back to default. {ni-routing}
+also: Something else changed too :: Layout, effects or loading settings are different :: The update is not to blame. It carries those over {ni-routing}
+fix: To see the old settings, close Traktor and open the version in the Backup folder, inside the Traktor Pro 4 folder. Connect the gear, write the settings down, close it, and type them into the new one. {ni-routing}
+see: nu-phones ns-controller-master
+
+@nu-driver
+why: Windows needs a driver for a lot of DJ gear. Native Instruments says most of its devices need an ASIO driver there. {ni-hw}
+also: The gear needs no driver and Windows is behind :: It is a newer class-compliant model :: Run the Windows updates, before the night and not during it {ni-hw}
+also: The driver is there and did not load :: An exclamation mark next to it in Device Manager :: Right-click it, Update Driver, and point it at the maker's folder {ni-hw}
+also: The app is not sending to it :: It shows in Windows and there is no sound in the app :: Pick it in the app's audio settings {rb-faq5}
+see: lc-cable lc-portdriver ec-smartscreen
+
+@nu-ndriver
+why: Most DJ controllers work on a Mac with what is already in macOS. {djay-drop}
+also: It is old gear that does need one :: Native Instruments lists the Audio 2, 4 and 8 DJ, and the first X1 and S4 :: Check the maker still has a driver for your macOS {ni-hw}
+also: It is an older Hercules :: DJUCED lists the Glow, MP3 LE, RMX and 4-MX as needing one on macOS 26, version 6.44 or later :: Get it from Hercules {djuced-mac}
+also: The Mac is blocking it :: It charges or lights up only :: Allow the accessory {apple-usbacc}
+see: lc-allow lc-ni-old
+
+@nu-avx
+why: AVX is built into the processor. DJUCED version 5 and up needs it, and some cheap laptops with a Pentium, Celeron or Athlon do not have it. {djuced-avx}
+fix: DJUCED points to a free program called CPU-Z. AVX shows under Instructions on its first tab if you have it. {djuced-avx}
+stop: No update, driver or setting adds AVX. Stop trying and use another laptop. {djuced-avx}
+see: nu-avx-rb
+
+@nu-avx-rb
+why: The rekordbox 7 page asks for a processor with AVX2 and at least 8 GB of memory, as of December 2026. {rb-sysreq}
+also: The system is too old :: macOS is below 13, or Windows is below 10 :: Those are the oldest on the maker's list {rb-sysreq}
+also: It opens and the stems do not work :: On Windows, stems need an 8th generation Intel or an AMD Zen+ :: Play without stems {rb-sysreq}
+see: nu-avx cr-rb-close
+
+@nu-spot
+why: macOS reads through a new drive to make it searchable. The drive is busy the whole time, and the audio can glitch. {djay-drop}
+also: Another app is copying or syncing :: Dropbox, OneDrive or iCloud Drive is busy :: Pause it {djay-drop}
+also: The app is analyzing tracks :: It is a new laptop with an unanalyzed library :: Stop the analysis {djuced-slow}
+see: nu-analyze co-background
+
+@nu-analyze
+why: Analyzing music works the processor hard and makes the laptop warm. DJUCED does each track once, so it ends. {djuced-slow}
+also: Tracks are being analyzed as you load them :: The processor jumps each time you load a track :: Analyze the ones for tonight before you start {vdj-cpu}
+also: The graphics driver is old, on Windows :: It is slow with the analysis finished too :: Update it, at home {djuced-slow}
+see: cr-hot cr-cpu cr-tr-load
+
+@nu-lib
+why: Windows gives each drive a letter, and rekordbox remembers it. If the drive comes back as another letter, rekordbox looks in the old place. {rb-faq5}
+also: iTunes moved the files :: Its Keep iTunes Media folder organized setting is on :: Turn that off, or it happens again {rb-faq5}
+also: The files are gone :: They are not on the drive either :: Remove them in the Missing File Manager {rb-ts6}
+fix: rekordbox 6 can look for them itself. File, Display All Missing Files, then Auto Relocate. {rb-ts6}
+see: ec-copying nu-vdjerr
+
+@nu-vdjerr
+why: VirtualDJ keeps a list of where each song is. The song was moved, renamed or deleted from outside the app, so the list points at nothing. {vdj-errdeck}
+fix: After you add the folder again, use Remove missing files from search DB in the database options to clear the dead entries. {vdj-errdeck}
+fix: Move and rename songs inside VirtualDJ's own browser and this does not happen. {vdj-errdeck}
+see: nu-lib
+
+@nu-license
+why: The rekordbox 5 license is tied to the startup disk. Partitions, a new disk or a restore from Time Machine can break it. {rb-faq5}
+also: You are on rekordbox 6 or later :: An old key that came with DJ gear is not needed there :: Connect the gear and PERFORMANCE mode opens {rb-ts6}
+also: It is already on two computers :: You have used it on two others :: Deactivate one of them {rb-faq5}
+see: lc-rb-mode
+
+@nu-stick73
+why: A stick can hold two libraries, and different decks read different ones. Until 7.3.0 they could differ, so the same stick showed different playlists. {rb-730sync}
+also: The stick was never plugged into rekordbox 7.3.0 :: Some decks still show the old list :: Plug it in once after the update {rb-730sync}
+see: us-onelib us-old-nolib ln-mixeds
+
+@nu-cdj364
+why: The maker had reports of version 3.64 not loading tracks in some setups. It came out on 10 December 2026 and was pulled eight days later. {rb-vuln2}
+stop: Do not try another firmware on it tonight. The maker asks people with this fault to contact its support. {rb-vuln2}
+see: us-nothing nu-unenc
+
+@nu-unenc
+why: Updated players encrypt the link. When one finds a device that does not have the update, it asks you to confirm. {rb-vuln2}
+also: An older deck that will never get the update :: The maker names the CDJ-2000NXS2, CDJ-900NXS, XDJ-1000MK2 and XDJ-700 :: Expect the message whenever one of these is linked {rb-vuln2}
+also: The link network is joined to the venue's :: The decks share a switch with the house Wi-Fi :: Pull that cable. The maker wants only booth gear and the DJ's own devices on it {rb-vuln2}
+stop: If the name or number on the screen does not match anything in the booth, do not accept. Find out what is on the network. {rb-vuln2}
+see: ln-nonsecure ec-nonsecure nw-share
+
+@tt-hum
+why: Both manuals say to connect the ground wire or you will hear power hum. {plx-man plxcrss}
+also: A lamp or another power cord is close to the audio cable :: One is lying next to it :: Get them as far apart as you can {plx-man}
+also: The turntable has no ground wire :: The PLX-500 manual does not mention one. Its hum advice is only about nearby lamps and cords :: Move the power cords {plx500}
+see: hb-turntable hb-neon
+
+@tt-nosound
+why: The signal goes through the headshell and the audio plugs. The manuals point at both, loose or dirty. {plx-man plxcrss}
+also: The audio cable is loose :: Push the plugs home at both ends :: Wipe the plugs before you put them back {plx-man}
+also: The mixer channel is on the wrong input :: Another turntable works on that channel :: Match the switch to PHONO or LINE {plx500}
+stop: The manual wants the amplifier off when you take a headshell off or put one on. At volume it can damage a speaker. If you cannot do that, take the channel down all the way first. {plx-man}
+see: channel-input tt-quiet tt-one
+
+@tt-quiet
+why: With the turntable's switch on PHONO, the mixer needs a phono input. Without one you do not get enough volume or quality. {plx500}
+also: The mixer has no phono input :: There is no PHONO socket on it :: Set the turntable's switch to LINE and use the line input {plx500}
+also: Dirty or loose plugs :: It comes up when you push the plug :: Clean and reseat them {plx-man}
+see: tt-loud tt-nosound channel-trim
+
+@tt-loud
+why: Some turntables have a phono preamp inside. If it is on and the mixer adds its own, the signal is far too strong. On the DJM-A9 the trim then does nothing. {djma9-man}
+also: The laptop's sound box is line level :: It sits between the turntable and the mixer :: Plug it into LINE {djma9-man}
+fix: If the turntable has no switch and a preamp inside, use the mixer's LINE sockets. {djma9-man}
+stop: The PLX-500 manual warns against a phono input while its switch is on LINE. Bring the channel down before you touch the switch. {plx500}
+see: sw-phono-line sw-line-phono tt-quiet
+
+@tt-skip
+why: The manuals put the wrong stylus pressure first. The right number belongs to the cartridge, not to the turntable. {plx-man plxcrss}
+also: The record is warped or scratched :: It jumps on that record only :: Play another record {plx-man}
+also: Dust on the needle :: You can see it on the tip :: Brush it off softly {plx-man}
+also: The arm is at the wrong height :: It is not level with the needle on the record :: Set the height, then lock it {plxcrss}
+fix: The cartridge that comes with the PLX-500 wants 3 to 4 grams. For any other, go by its own maker. {plx500}
+see: tt-dust tt-stuck dv-skip co-vibration
+
+@tt-dust
+why: The manuals list a dirty tip as a reason for the needle jumping. {plx-man plxcrss}
+also: The weight is wrong :: The tip is clean and it still slides :: Set the balance weight again {plx-man}
+fix: Do it with the headshell off. Use a soft brush, such as a writing brush, and clean the record too. {plx-man}
+stop: Channel down before you touch the needle or the headshell. The manual says the amplifier should be off for the headshell. {plx-man}
+see: tt-skip
+
+@tt-notouch
+why: The manuals give two reasons. The arm is not balanced level, or the pressure is not set for this cartridge. {plx-man plxcrss}
+also: The arm lifter is up :: The small lever is raised :: Lower it {plxcrss}
+fix: To balance it, lower the lifter, set anti-skating to 0, and turn the weight until the arm sits level by itself. Then set the pressure for the cartridge. {plxcrss}
+stop: Do not let the needle tip hit the platter while you do this. {plxcrss}
+see: tt-skip
+
+@tt-one
+why: One side has lost its contact, at the cartridge, the headshell or the cable. In Traktor the scope says the same thing, with one channel missing. {techtools-tc}
+also: It is the PA and not the turntable :: Every source plays on one side :: Go to the one-side row {yam-live1}
+also: Dirty plugs :: They look dull or dirty :: Clean them before you plug in again {plx-man}
+stop: The manual wants the amplifier off when a headshell comes off or goes on. At the least, take the channel down. {plx-man}
+see: ns-one-side tt-nosound dv-onechan
+
+@tt-nopower
+why: The makers list two things here, the cord and the switch. {plx-man plxcrss}
+also: The switch is somewhere you did not look :: On the PLX-CRSS12 the power button is on the back :: Press it {plxcrss}
+also: The strip is off :: Other things on it are dark :: Look at its breaker {yam-live1}
+stop: If the cord and the switch are good and it is still dead, it goes to a service center. {plx-man}
+see: power-loose
+
+@tt-cold
+why: Bring it from the cold into a warm room and water drops form inside. It will not work right until they dry. {plxcrss}
+also: The air conditioning is blowing on it :: It is summer and the unit sits under a vent :: Move it {plxcrss}
+stop: Do not switch it on to hurry it up. The manual says to leave the power off for the whole wait. {plxcrss}
+see: tt-static tt-nopower
+
+@dv-circle
+why: Traktor is getting the timecode, but the weight on the arm is off, so the shape is not round. With anti-skating at 0 as well, it looks worse in its own way. {techtools-tc}
+also: Only one side is arriving :: Traktor names the record and one channel is missing :: Check the cable and the cartridge {techtools-tc}
+fix: Check that the zero mark on the balance weight was set right. Then set the weight. Then anti-skating, to the same number. {techtools-tc}
+see: dv-onechan tt-skip tt-notouch
+
+@dv-onechan
+why: Traktor has found the record but one of the two channels is missing. The author points at the cables and the cartridge connections. {techtools-tc}
+also: Both cables are out :: The scope shows noise and nothing else :: Plug them in {techtools-tc}
+fix: Calibrate again after you touch any cable. {techtools-tc}
+stop: The amplifier should be off when you reseat a headshell. At the least, take the channel down. {plx-man}
+see: tt-one tt-nosound
+
+@dv-tiny
+why: Traktor is getting the signal from a timecode record while its input is set for a CD. {techtools-tc}
+also: The cartridge has a high output :: The dot is bigger than you would expect :: The fix is the same {techtools-tc}
+fix: On the Audio 8 DJ the setting is called Timecode Vinyl. On the Audio 4 DJ it is Vinyl Control. {techtools-tc}
+see: dv-huge tt-quiet
+
+@dv-skip
+why: Traktor has found the timecode record and sees it skipping. The first thing to check is a dirty needle. {techtools-tc}
+also: The needle is jumping, not just dirty :: You can see it move across the record :: Set the weight {plx-man}
+also: The record is warped or scratched :: The same spot each time :: Use the other record {plx-man}
+see: tt-skip tt-dust
+
+@dv-wait
+why: With no signal coming in, Traktor waits. A lifted needle is the normal reason. {techtools-tc}
+also: Both audio cables are out :: The needle is down, and the scope shows only interference :: Plug them in {techtools-tc}
+also: The headshell is loose :: The needle is down and the cable is good :: Reseat it, channel down {plx-man}
+see: dv-tiny tt-nosound
+
+@dv-back
+why: This can happen after someone changes the cables. Traktor has to be calibrated again each time that is done. {techtools-tc}
+also: The deck was used for a normal record or CD in between :: It was right earlier in the night :: Calibrate. The same rule covers that {techtools-tc}
+see: dv-start tt-swap dk-reverse
+
+@dv-start
+why: Each deck has to be calibrated every time Traktor starts. The author of the guide allows no exception. {techtools-tc}
+also: Someone changed the input mode or a cable :: It worked earlier in the same session :: Calibrate again. The rule is the same {techtools-tc}
+fix: Open the scratch panel, click it to get the scope, needle down on the timecode, press the reset button. It takes a few seconds. {techtools-tc}
+fix: Without calibrating you cannot switch to absolute mode. {techtools-tc}
+see: dv-music dv-back
+
+@dv-rb-enable
+why: With DVS off, rekordbox does not listen to the record at all. When it is on, the deck shows INT, REL or ABS. {rb-faq5}
+also: The audio device is wrong :: There is no sound from rekordbox either :: Pick it under Preferences, Audio {rb-faq5}
+see: lc-rb-audio dv-crss
+
+@dv-djay-win
+why: On Windows djay can talk to sound cards in two ways, WASAPI and ASIO. Turntable control works only with ASIO. {djay-drop}
+also: The maker's ASIO driver is not installed or is old :: There is nothing to pick under ASIO :: Get it from the maker {djay-drop}
+see: nu-driver dv-djay-buf
+
+@dv-djay-buf
+why: A small buffer gives the laptop very little time. If it is late, the audio breaks up. {motu-win}
+also: The USB cable is loose :: Tap the plugs while it plays and it drops out :: Change the cable or port {djay-drop}
+also: The laptop is busy :: Cloud sync, a big copy or a browser is running :: Quit it {djay-drop}
+fix: MOTU suggests 256 or 512 as a starting point for its own gear. {motu-win}
+see: co-tap co-crackle nu-spot
+
+@dv-crss
+why: Without the arm, the turntable sends the record's movement to the app by itself. It only does that in Digital Vinyl mode, with the clamp holding the record. {plxcrss}
+also: Metal bits on the magnet :: Look at the back of the clamp and in its center hole :: Clean them off {plxcrss}
+also: The app is in the wrong mode :: The app is not on REL :: Set it to REL {plxcrss}
+fix: Press DECK to pick the right deck, and APPLICATION to pick the software you use. {plxcrss}
+stop: The clamp has a magnet in it. Keep it away from anyone with a medical device. {plxcrss}
+see: dv-crss-feel dv-rb-enable
+
+@dv-rumble
+why: The CDJ-3000 jog wheel is sensitive enough to feel very heavy bass. Traktor has had a filter for this since version 3.10.0. At 100%, the default, it does nothing. {ni-crash}
+fix: In the middle of a set, pull the slider to 0% and live with a stiff wheel for the night. Native Instruments suggests that itself. Set it properly later. {ni-crash}
+fix: To find your setting, use the lowest one where a nudge still does what you want. {ni-crash}
+see: co-vibration dk-stops
+
+@cr-mac-hang
+why: The app has stopped answering. Force quit closes it without the usual tidying up, so changes you did not save can be lost. {apple-force}
+also: The whole Mac is stuck :: Force quit does nothing :: Restart from the Apple menu, then the power button if that fails {apple-force}
+fix: If the app is in front, Option-Shift-Command-Esc closes it at once. Or hold Control and Option, click its Dock icon, and choose Force Quit. {apple-force}
+fix: Try Command-Q first. If it works, the app gets to save. {apple-force}
+see: cr-mac-dead cr-slow
+
+@cr-vdj
+why: VirtualDJ calls a crash rare and lists what is behind most of them. Old versions, old drivers, add-ons, heat. {vdj-freeze}
+also: An add-on made for an older version :: You have a custom skin, effect or video plugin :: Take it out {vdj-freeze}
+also: A pirated copy :: You know if it is :: VirtualDJ says that is the most likely reason. Remove it and install the free version {vdj-freeze}
+also: The laptop is too hot :: The fans are not turning or the vents are covered :: Give it air {vdj-freeze}
+fix: Leave the internet on when you can. It sends the crash report by itself. {vdj-freeze}
+see: cr-vdj-reset cr-hot cr-cpu
+
+@cr-vdj-reset
+why: VirtualDJ reads its settings file as it opens. Without the file it starts with factory settings. {vdj-freeze}
+also: A skin or a plugin is doing it :: You added one lately :: Go back to the default skin {vdj-freeze}
+fix: Move the file somewhere safe instead of deleting it. Then you can put it back. {vdj-freeze}
+stop: Factory settings means setting up the sound again. Have another source playing first. {vdj-freeze vdj-asio}
+see: cr-vdj lc-vdj-asio
+
+@cr-rb-close
+why: rekordbox puts this down to the display driver on Windows. {rb-faq5}
+also: The processor is too old :: It is rekordbox 7 on a laptop without AVX2 :: Use another laptop {rb-sysreq}
+also: Files are missing from Windows :: A message names MFReadWrite.dll :: See that row {rb-faq5}
+see: cr-rb-dll nu-avx-rb
+
+@cr-rb-cloud
+why: A big library sync takes a lot from the laptop and the network. {rb-ts6}
+also: Memory is short :: A message says there is not enough memory to analyze :: Close the browser and other apps {rb-ts6}
+fix: Changes you make while it is paused do not reach your other devices until you start it again. Start it after the set. {rb-ts6}
+see: ec-memory cr-rb-spin co-background
+
+@cr-tr-start
+why: Traktor keeps a folder for Beatport and one for Beatsource. If the permissions on the __guest folder inside are wrong, it can crash as it opens. {ni-stream}
+also: The network blocks Beatport or Beatsource :: It opens on another connection :: Use that one {ni-stream}
+fix: On Windows, type %localappdata% in the Start menu, then Native Instruments, Traktor, Streaming. {ni-stream}
+fix: On a Mac, hold Option and open the Go menu in the Finder, choose Library, then Application Support, Native Instruments, Traktor, Streaming. {ni-stream}
+fix: Delete __guest in both folders. Traktor makes new ones when it opens. {ni-stream}
+see: cr-tr-wave us-stream
+
+@cr-tr-load
+why: Certain tracks crash Traktor 3.9 on an Apple silicon Mac if it has to analyze them as they load. Native Instruments saw it happen itself. {ni-dvs2}
+fix: In Preferences, File Management, turn on Analyze new imported tracks. Then import the new music and wait for it to finish before you load anything. {ni-dvs2}
+stop: If someone hands you a track mid-set, do not drag it straight to a deck. Import it, or play it from a stick in a player. {ni-dvs2}
+see: nu-analyze cr-tr-wave
+
+@cr-tr-wave
+why: Some laptops have two graphics chips and switch between them. Native Instruments links the blur and the crash to that switch. {ni-gpu}
+also: The screen changes its refresh rate by itself :: The Mac has ProMotion, or a variable rate :: Set a fixed rate, such as 60 Hz {ni-gpu}
+fix: On a Mac that has it, turn off Automatic Graphics Switching in the Battery settings. {ni-gpu apple-batt}
+fix: Blurry waveforms are your warning. Get another source ready before you change settings. {ni-gpu}
+see: cr-hot cr-tr-start
+
+@cr-dj-audioeng
+why: DJUCED goes through every sound card on the laptop as it starts. If one will not answer, it stops there. {djuced-splash}
+also: The laptop's own sound card is set too high :: Its sample rate is above 48000 Hz in Windows :: Bring it down to 48000 or less {djuced-splash}
+fix: Unplug any other sound card and open it again. That leaves DJUCED fewer to check. {djuced-splash}
+see: cr-dj-db
+
+@cr-dj-db
+why: At this point DJUCED checks its library. If it cannot read or write its files, it waits. {djuced-splash}
+also: The music is on a network drive, or one you cannot write to :: It opens with that drive out :: Do not use that drive for the library {djuced-splash}
+also: macOS took the permission away in an update :: DJUCED is missing under Files and Folders :: Give it back {djuced-perm}
+stop: Before you delete DJUCED.db, copy it somewhere. The playlists are in it. {djuced-splash}
+see: nu-perm-doc cr-dj-audioeng
+
+@cr-hot
+why: Apple wants a Mac laptop used between 10 and 35 C, on a hard surface with air around it. {apple-hot}
+also: One program is running wild :: The laptop is hot and you are hardly doing anything :: Open Activity Monitor, find it and quit it {apple-hot}
+also: The app is analyzing music :: You just added tracks :: Stop it until after the set {djuced-slow}
+also: The fan is dead :: The laptop is hot and silent :: Get another laptop playing {vdj-freeze}
+fix: Take everything off the keyboard, records and phones included. {apple-hot}
+stop: If a Mac keeps running hot with nothing open, it needs Apple or an authorized repair shop. {apple-hot}
+see: nu-analyze cr-cpu cr-ipad-hot
+
+@cr-ipad-hot
+why: When the iPad gets hot, iPadOS can slow down the audio. {djay-drop}
+also: Low Power Mode is on :: It is on in Settings, Battery :: Turn it off {djay-drop}
+also: The adapter or hub is poor :: It stutters when it is cool too :: Use an Apple-certified adapter, and no hub without power {djay-drop}
+fix: Close other apps, and turn off Bluetooth things you do not need. {djay-drop}
+see: co-phone cr-hot
+
+@cr-slow
+why: Apple's list is short. A full startup disk, an app that needs more memory than there is, and too many apps open. {apple-slow}
+also: Spotlight is reading a new drive :: You plugged one in tonight :: Wait, or play from somewhere else {djay-drop}
+also: Low Power Mode is on :: Click the battery icon in the menu bar. It says so there :: Turn it off in the Battery settings {apple-lpm}
+fix: Activity Monitor shows which app is using the memory. {apple-slow}
+see: cr-hot nu-spot co-background
+
+@cr-cpu
+why: VirtualDJ has to do everything on time. A slow laptop, other programs and power saving all take from the same pot. {vdj-cpu}
+also: The music drive goes to sleep :: The music is on an external hard drive :: Keep it awake in the power settings {vdj-cpu}
+also: Tracks are being analyzed as they load :: The meter jumps on every load :: Analyze them before the set {vdj-cpu}
+see: nu-analyze co-power-plan cr-stems
+
+@cr-stems
+why: Splitting a track into stems is heavy work. If the laptop does not finish in time, you hear it as crackle. {djuced-lat2}
+also: The buffer is too small :: It crackles with stems off too, when the laptop is busy :: Make it bigger {djuced-lat2}
+also: The laptop is below the line for stems :: rekordbox asks for 16 GB of memory, and on Windows an 8th generation Intel or AMD Zen+ :: Play without them {rb-sysreq}
+also: The sample rate is too high :: It is set to 96 or 192 kHz :: DJUCED says to use 44.1 {djuced-lat2}
+fix: On Windows, the maker's ASIO driver gives the app a direct line to the controller. Install it before the night. {djuced-lat2}
+see: co-crackle cr-cpu nu-avx-rb

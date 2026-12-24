@@ -4,11 +4,11 @@
   "url": "https://patch.cold.fyi/before-doors/#kt-laptop",
   "item": "Laptop charger",
   "how_many": "3",
-  "what_it_saves": "Laptop slows or drops audio on battery",
+  "what_it_saves": "The laptop, when the battery runs down. See also power plan",
   "sources": [
    {
-    "title": "Native Instruments: Windows tuning tips for audio",
-    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "title": "Microsoft: Change the power mode",
+    "url": "https://support.microsoft.com/en-us/windows/change-the-power-mode-for-your-windows-pc-c2aff038-22c9-f46d-5ca0-78696fdf2de8",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -36,6 +36,18 @@
   "how_many": "3",
   "what_it_saves": "Laptop does not see the controller",
   "sources": [
+   {
+    "title": "Numark: Mixtrack Pro troubleshooting guide",
+    "url": "https://www.numark.com/images/product_downloads/Mixtrack_Pro_Troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor controller not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879399-traktor-controller-not-recognized-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
    {
     "title": "MOTU: Troubleshooting Windows audio",
     "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
@@ -160,8 +172,8 @@
   "what_it_saves": "One dead ear",
   "sources": [
    {
-    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
-    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -175,8 +187,8 @@
   "what_it_saves": "Finding out if it is the headphones or the mixer",
   "sources": [
    {
-    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
-    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -303,6 +315,12 @@
   "how_many": "1",
   "what_it_saves": "Bad cables marked before they go back in the box",
   "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
    {
     "title": "ProSoundWeb: No cable left behind",
     "url": "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",

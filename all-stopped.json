@@ -25,11 +25,17 @@
   "url": "https://patch.cold.fyi/everything-stopped/#st-lights",
   "ask": "Are the room lights and the bar still on?",
   "yes": "go to st-sound: The building has power.",
-  "no": "The whole building or a whole phase has lost power. That is for the venue manager. See the power chapter.",
+  "no": "The building has lost power, or part of it has. That is for the person responsible for the premises. See the power chapter.",
   "sources": [
    {
     "title": "HSE: Electrical safety at events",
     "url": "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
     "kind": "regulator",
     "opened": "2026-12-24"
    }
@@ -54,7 +60,7 @@
   "id": "st-limiter",
   "url": "https://patch.cold.fyi/everything-stopped/#st-limiter",
   "ask": "Is there a meter on the wall with red lights or a reset light on it?",
-  "yes": "Noise limiter. It cut the power because it was too loud for too long. Turn the amps off and the master down. The person the venue names resets it. It may refuse for a while.",
+  "yes": "Noise limiter. It cut the power because it was too loud for too long. Turn the amps off and the master down. The person the venue names checks that it is safe, then resets it. It may refuse for a while.",
   "no": "go to st-breaker: No meter.",
   "sources": [
    {
@@ -69,7 +75,7 @@
   "id": "st-breaker",
   "url": "https://patch.cold.fyi/everything-stopped/#st-breaker",
   "ask": "Did it go off when something was plugged in or switched on?",
-  "yes": "A breaker or RCD has tripped. Unplug the last thing. The venue's electrician or named person resets it, once. If it goes again, it stays off.",
+  "yes": "A breaker or RCD has probably tripped. Unplug the last thing. Tell the venue. It stays off until somebody competent knows that the circuit and the gear are safe.",
   "no": "go to st-estop: Not obviously.",
   "sources": [
    {
@@ -90,7 +96,7 @@
   "id": "st-estop",
   "url": "https://patch.cold.fyi/everything-stopped/#st-estop",
   "ask": "Has somebody pressed a red button behind the bar or in the booth?",
-  "yes": "A sound shut-off. Find out who pressed it and why. The venue manager has it reset.",
+  "yes": "A sound shut-off. Find out who pressed it and why. The venue manager has it reset at the breaker panel.",
   "no": "Ask the venue manager. Do not go looking inside panels.",
   "sources": [
    {
@@ -106,12 +112,18 @@
   "url": "https://patch.cold.fyi/everything-stopped/#st-booth",
   "ask": "Are the amps lit?",
   "yes": "go to st-meter: The amps have power.",
-  "no": "The amp rack has lost power or been switched off. Check its power switch, then the venue's named person for the breaker.",
+  "no": "The amp rack has lost power or been switched off. Check its power switch and plug. A tripped breaker is for the venue.",
   "sources": [
    {
     "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
     "url": "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
     "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "US CFR 29 section 1910.334, use of electrical equipment",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
+    "kind": "regulator",
     "opened": "2026-12-24"
    }
   ]

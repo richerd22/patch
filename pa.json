@@ -13,6 +13,40 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Amps draw a lot. Several on one outlet can trip the breaker, and then the outlet is dead with everything on it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The cord has worked loose at the amp",
+    "how_to_tell": "The other boxes on that strip are lit",
+    "what_to_do": "Push it home. They shake loose in transport and from vibration"
+   },
+   {
+    "cause": "The strip's own breaker has gone",
+    "how_to_tell": "The strip's light is off",
+    "what_to_do": "The gear on it may be drawing too much. Spread it out before it goes back on"
+   },
+   {
+    "cause": "It is restarting after an overload",
+    "how_to_tell": "The power light is at half brightness for about three seconds",
+    "what_to_do": "Wait, then turn down"
+   }
+  ],
+  "see_rows": [
+   "pa-restart",
+   "pa-shuts",
+   "es-breaker"
+  ],
+  "when_to_stop": [
+   "If the breaker in the wall goes, it is for the person the venue names. Nobody resets it until it is known to be safe."
+  ],
+  "more_sources": [
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.law.cornell.edu/cfr/text/29/1910.334",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
   ]
  },
  {
@@ -29,6 +63,41 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The amp is ready and nothing is coming in. The signal light looks at the input, so the fault is before the amp."
+  ],
+  "other_causes": [
+   {
+    "cause": "The input switch is in the wrong place",
+    "how_to_tell": "On a QSC PL the DATAPORT switch must be off when you use the XLR or terminal inputs",
+    "what_to_do": "Whoever looks after the rack sets it"
+   },
+   {
+    "cause": "Main and monitor outputs were swapped at the mixer",
+    "how_to_tell": "The booth plays when it should be the room",
+    "what_to_do": "Swap back with the amps off"
+   },
+   {
+    "cause": "The master is muted or down",
+    "how_to_tell": "The channel meters move and the master's does not",
+    "what_to_do": "Unmute, raise it slowly"
+   }
+  ],
+  "see_rows": [
+   "wrong-output",
+   "master-down",
+   "pa-signal-nosound"
+  ],
+  "more_to_try": [
+   "Swap left and right at the mixer. If the dead side moves, it is the cable to the amp."
+  ],
+  "when_to_stop": [
+   "Amps off before you pull or push any of these cables."
+  ],
+  "more_sources": [
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -45,6 +114,43 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The amp hears the mixer and is not muted. What is left is the speaker cable and the speaker."
+  ],
+  "other_causes": [
+   {
+    "cause": "Speakon not locked",
+    "how_to_tell": "It is in and turns freely",
+    "what_to_do": "Amp off, turn it until it locks"
+   },
+   {
+    "cause": "The amp is in protect",
+    "how_to_tell": "It has power and signal and stays quiet. Shorted speaker cables cause it",
+    "what_to_do": "Amp off, take that cable out"
+   },
+   {
+    "cause": "The speaker has blown",
+    "how_to_tell": "Another speaker on the same cable plays",
+    "what_to_do": "Leave it off"
+   }
+  ],
+  "see_rows": [
+   "pa-clip-steady",
+   "pa-clip-flash",
+   "pa-blown"
+  ],
+  "more_to_try": [
+   "With the amp off, swap the two speaker cables at the amp. If the dead side moves, change the cable."
+  ],
+  "when_to_stop": [
+   "Amp terminals and speaker wiring can carry dangerous voltages. Amp off first, every time."
+  ],
+  "more_sources": [
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
   ]
  },
  {
@@ -61,6 +167,38 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The amp has cut its own output to save itself. One second of that at switch-on or off is normal. Longer usually means heat."
+  ],
+  "other_causes": [
+   {
+    "cause": "The fan has failed",
+    "how_to_tell": "Hot, and you cannot hear the fan",
+    "what_to_do": "Service. Do not run it"
+   },
+   {
+    "cause": "Gear is stacked on it",
+    "how_to_tell": "Vents covered, no air around it",
+    "what_to_do": "Clear the space. A blocked amp can start a fire"
+   }
+  ],
+  "see_rows": [
+   "pa-clip-flash",
+   "pa-shuts",
+   "es-amps-hot"
+  ],
+  "more_to_try": [
+   "Leave it to cool. Sound should be back within about a minute.",
+   "Yamaha's advice for any hot amp of theirs fits here: lower the level and get air to the back."
+  ],
+  "when_to_stop": [
+   "If it cuts out again with clear vents and the level down, take it out of use and send it for service."
+  ],
+  "more_sources": [
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+   "https://www.hse.gov.uk/pubns/indg247.pdf",
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html"
   ]
  },
  {
@@ -77,6 +215,36 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A short means the amp's output wires are touching. Every time music comes, the amp hits that short and the clip light flashes with it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Too much level",
+    "how_to_tell": "The sound is there and rough, and the light goes when you turn down",
+    "what_to_do": "Turn the mixer down"
+   },
+   {
+    "cause": "Cut or worn insulation on the speaker cable",
+    "how_to_tell": "The light stops with that cable out",
+    "what_to_do": "Bin the cable"
+   }
+  ],
+  "see_rows": [
+   "pa-clip-always",
+   "pa-signal-nosound"
+  ],
+  "more_to_try": [
+   "With the amp off, take the speaker cables out one at a time and try again. The one that ends the flashing is the bad one."
+  ],
+  "when_to_stop": [
+   "Speaker wiring can carry dangerous voltages. If the bad cable runs through the building, it is for somebody competent to repair it."
+  ],
+  "more_sources": [
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+   "https://www.manualsdir.com/manuals/290495/crown-audio-xti-series.html?page=31",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
   ]
  },
  {
@@ -99,6 +267,45 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The input is too hot. Yamaha says to bring it down until the light only comes on now and then. Crown says never to run an amp with the clip light always on."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is hot, not loud",
+    "how_to_tell": "On a QSC speaker the light is still on with the gains at minimum",
+    "what_to_do": "Cool it down"
+   },
+   {
+    "cause": "The input is set for a microphone",
+    "how_to_tell": "A yellow MIC light on a QSC speaker with a mixer plugged in",
+    "what_to_do": "Set it to line"
+   },
+   {
+    "cause": "The channel, not the amp",
+    "how_to_tell": "On a JBL EON700 the light under the channel knob is bright red",
+    "what_to_do": "Turn that channel down"
+   }
+  ],
+  "see_rows": [
+   "pa-quiet-cap",
+   "pa-thermal",
+   "sw-master-red"
+  ],
+  "more_to_try": [
+   "If it is not loud enough with the light barely flickering, that is all this speaker has. More level only adds heat and distortion."
+  ],
+  "when_to_stop": [
+   "Too much signal for too long is how speakers blow."
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+   "https://www.manualsdir.com/manuals/290495/crown-audio-xti-series.html?page=31",
+   "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+   "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-k2-series-led-indicator-definitions",
+   "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/"
   ]
  },
  {
@@ -115,6 +322,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "With the gain at zero there is no level to limit. The light is then about heat, or a fault."
+  ],
+  "other_causes": [
+   {
+    "cause": "The room is hot",
+    "how_to_tell": "Several speakers do it",
+    "what_to_do": "Move them somewhere cooler"
+   },
+   {
+    "cause": "It has been run hard for hours",
+    "how_to_tell": "It goes out after a rest",
+    "what_to_do": "Run it lower"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal",
+   "pa-clip-always"
+  ],
+  "when_to_stop": [
+   "Still lit after 10 minutes at zero in a cool place: qualified service."
+  ],
+  "more_sources": [
+   "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions"
   ]
  },
  {
@@ -131,15 +363,45 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "These QSC speakers sleep after five minutes with nothing coming in, or with the gain knob at off. The blue POWER light on the back goes out and the green STBY light comes on."
+  ],
+  "other_causes": [
+   {
+    "cause": "The gain knob is turned off",
+    "how_to_tell": "Music is arriving, the SIGNAL light is green, and it sleeps",
+    "what_to_do": "Turn the gain up slowly"
+   },
+   {
+    "cause": "No signal is reaching it",
+    "how_to_tell": "STBY stays on while the mixer plays",
+    "what_to_do": "Check the cable and the mixer output"
+   },
+   {
+    "cause": "It has no power",
+    "how_to_tell": "No light at all on the back",
+    "what_to_do": "Check the lead and the outlet"
+   }
+  ],
+  "see_rows": [
+   "pa-powered-nosignal",
+   "pa-one-mute"
+  ],
+  "more_to_try": [
+   "Do not judge it by the front light. A switch on the back can turn that off."
+  ],
+  "more_sources": [
+   "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions"
   ]
  },
  {
   "id": "pa-restart",
   "url": "https://patch.cold.fyi/pa-and-amps/#pa-restart",
   "symptom": "Amp clicks off for a few seconds and comes back",
-  "likely_cause": "Overload, often in bridge mode",
+  "likely_cause": "Overload in bridge mode",
   "first_try": "Turn the level down",
-  "next_try": "Too many speakers on it. Bridged, the load must be 4 ohms or more on this amp",
+  "next_try": "Bridged, the speakers must add up to 4 ohms or more on this amp. Ask whoever wired the rack",
   "sources": [
    {
     "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
@@ -147,6 +409,34 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "It protects itself, clicks off for three seconds and starts again. The power light at half brightness is the sign."
+  ],
+  "other_causes": [
+   {
+    "cause": "Overheating",
+    "how_to_tell": "Clip lights steady, fan at full speed, no click",
+    "what_to_do": "Let it cool and clear the vents"
+   },
+   {
+    "cause": "It stays off",
+    "how_to_tell": "No restart after the click",
+    "what_to_do": "Look at the plug and the breaker"
+   }
+  ],
+  "see_rows": [
+   "pa-shuts",
+   "pa-clip-steady"
+  ],
+  "more_to_try": [
+   "Turn the level down first. If it stops, get through the night at that level."
+  ],
+  "when_to_stop": [
+   "How many speakers hang on a bridged amp is for whoever wired the rack. Ask them before anyone adds one."
+  ],
+  "more_sources": [
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26"
   ]
  },
  {
@@ -163,6 +453,38 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "An amp that keeps shutting down may have a fault inside. QSC says to turn it off, unplug it and have a technician look."
+  ],
+  "other_causes": [
+   {
+    "cause": "Bridge mode overload",
+    "how_to_tell": "The power light goes to half and it restarts every time",
+    "what_to_do": "Turn down"
+   },
+   {
+    "cause": "Heat",
+    "how_to_tell": "It goes after a while and works again when cool",
+    "what_to_do": "Clear the vents and check the fan"
+   },
+   {
+    "cause": "The outlet is losing power",
+    "how_to_tell": "Other gear on the same outlet dies too",
+    "what_to_do": "Fewer amps on that outlet. Tell the venue"
+   }
+  ],
+  "see_rows": [
+   "pa-restart",
+   "pa-nolight",
+   "es-amps-hot"
+  ],
+  "when_to_stop": [
+   "Smoke, a burning smell or a hot plug: off at the wall if it is safe, and nobody turns it on again. An overheating amp can start a fire."
+  ],
+  "more_sources": [
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
   ]
  },
  {
@@ -171,7 +493,7 @@
   "symptom": "Speaker got quieter and shows THERMAL",
   "likely_cause": "It is hot and has pulled its own level down",
   "first_try": "Turn it down and get air to the back panel",
-  "next_try": "Get it out of the sun",
+  "next_try": "Keep the sun off the back panel",
   "sources": [
    {
     "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
@@ -179,6 +501,33 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The amp inside is too hot, so it holds the level down to get cooler. It is the first of two steps. The second is silence."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is in the sun",
+    "how_to_tell": "The back panel is warm to the hand",
+    "what_to_do": "Shade it"
+   },
+   {
+    "cause": "The speaker is failing",
+    "how_to_tell": "Quiet and distorted, with no THERMAL on the screen",
+    "what_to_do": "Swap it"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal-mute",
+   "pa-limit-idle"
+  ],
+  "more_to_try": [
+   "Turn the output level down now, before it reaches the second step.",
+   "Pull it away from the wall so air can move behind it."
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/"
   ]
  },
  {
@@ -187,14 +536,45 @@
   "symptom": "Speaker cut out and shows THERMAL",
   "likely_cause": "Hotter still. It has muted itself",
   "first_try": "Turn it down and wait. It comes back when it cools",
-  "next_try": "Fan the back panel. Clear anything stacked on it",
+  "next_try": "Get air to the back panel. Clear anything stacked on it",
   "sources": [
    {
     "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
     "url": "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "It was already holding the level down, and it still got hotter. So it switched its own output off. It comes back by itself when it is cool."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is muted by hand",
+    "how_to_tell": "The screen says MUTED, not THERMAL",
+    "what_to_do": "Unmute it"
+   },
+   {
+    "cause": "The driver has gone",
+    "how_to_tell": "No MUTED on the screen, the main meter moves, no sound",
+    "what_to_do": "Swap the speaker"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal",
+   "pa-blown"
+  ],
+  "more_to_try": [
+   "Bring its level down before it comes back. Otherwise it will heat up and go again."
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html"
   ]
  },
  {
@@ -211,6 +591,40 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Drivers mostly fail from too much signal for too long. The coil inside overheats and can melt."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is muted",
+    "how_to_tell": "The screen says MUTED",
+    "what_to_do": "Unmute it"
+   },
+   {
+    "cause": "A loose wire inside",
+    "how_to_tell": "It crackles and pops, or comes and goes",
+    "what_to_do": "Repair shop"
+   },
+   {
+    "cause": "One driver of several has gone",
+    "how_to_tell": "Dull with no top, or no bass, and the rest plays",
+    "what_to_do": "Swap the box"
+   }
+  ],
+  "see_rows": [
+   "pa-k2-service",
+   "sw-low-rattle"
+  ],
+  "more_to_try": [
+   "A blown one often distorts even when it is quiet. Listen at low level to be sure."
+  ],
+  "when_to_stop": [
+   "Send it no more signal. Parts inside a powered speaker are for the dealer."
+  ],
+  "more_sources": [
+   "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html"
   ]
  },
  {
@@ -227,6 +641,35 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "This speaker does not start if it is switched off and on quickly. It needs about six seconds off."
+  ],
+  "other_causes": [
+   {
+    "cause": "The power lead has worked loose",
+    "how_to_tell": "Nothing lights after a proper wait",
+    "what_to_do": "Push it home at both ends"
+   },
+   {
+    "cause": "The outlet is dead",
+    "how_to_tell": "Another device on that outlet does nothing either",
+    "what_to_do": "Try another outlet"
+   },
+   {
+    "cause": "The fuse on the back has gone",
+    "how_to_tell": "Everything else on the strip runs",
+    "what_to_do": "Only with the fuse type the maker gives, and by someone who knows"
+   }
+  ],
+  "see_rows": [
+   "pa-nolight",
+   "po-loose"
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26"
   ]
  },
  {
@@ -243,6 +686,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A setting called AUTO DIMMER turns the display off. It has nothing to do with the sound."
+  ],
+  "other_causes": [
+   {
+    "cause": "The screen is lit but does nothing",
+    "how_to_tell": "It asks for a PIN",
+    "what_to_do": "Somebody locked it. Ask them"
+   }
+  ],
+  "see_rows": [
+   "pa-one-mute",
+   "pa-quickswitch"
+  ],
+  "more_to_try": [
+   "Press the back key instead, if you do not want to touch the main knob."
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html"
   ]
  },
  {
@@ -251,7 +714,7 @@
   "symptom": "Bluetooth will not reach the speaker",
   "likely_cause": "Another phone is already connected, or the pairing is lost",
   "first_try": "Disconnect the other phone",
-  "next_try": "Pair again. For a show, use a cable",
+  "next_try": "Pair again. If it connects and then cuts out, move it away from wireless mics and Wi-Fi gear",
   "sources": [
    {
     "title": "Yamaha: DXR mk3 and DXS mk3 manual, troubleshooting",
@@ -259,6 +722,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The speaker talks to one Bluetooth phone at a time. The phone that was there last may still be holding it."
+  ],
+  "other_causes": [
+   {
+    "cause": "It cuts out after it connects",
+    "how_to_tell": "A wireless mic, a Wi-Fi box or a microwave is near",
+    "what_to_do": "Move the speaker away from them"
+   },
+   {
+    "cause": "The phone's own Wi-Fi is in the way",
+    "how_to_tell": "The sound breaks up",
+    "what_to_do": "Turn Wi-Fi off on the phone"
+   },
+   {
+    "cause": "A JBL EON700 is not in pairing mode",
+    "how_to_tell": "The setting switches itself off after 30 seconds",
+    "what_to_do": "Turn on BT AUDIO PAIRING and pair at once"
+   }
+  ],
+  "see_rows": [
+   "co-bluetooth",
+   "pa-one-mute"
+  ],
+  "more_to_try": [
+   "If the speaker was reset, its pairings went too. Forget it on the phone and pair again."
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html",
+   "https://jblpro.com/en/site_elements/eon700-series-user-guide"
   ]
  },
  {
@@ -275,6 +769,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "On a JBL EON700, holding a knob for two seconds mutes. The main knob mutes the whole speaker, a channel knob only its own channel."
+  ],
+  "other_causes": [
+   {
+    "cause": "No signal on that channel",
+    "how_to_tell": "Its light is off, not flashing",
+    "what_to_do": "Swap the cable"
+   },
+   {
+    "cause": "Level lowered in the app or on the unit",
+    "how_to_tell": "A Yamaha DXR has an input level inside its menu",
+    "what_to_do": "Raise it there"
+   },
+   {
+    "cause": "The cable is not all the way in",
+    "how_to_tell": "It moves when pressed",
+    "what_to_do": "Push it home"
+   }
+  ],
+  "see_rows": [
+   "mi-eon-gain",
+   "pa-powered-nosignal"
+  ],
+  "more_to_try": [
+   "Green under the knob is normal signal. A slow red flash is mute."
+  ],
+  "more_sources": [
+   "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html"
   ]
  },
  {
@@ -291,6 +816,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Power is on and signal is arriving, and nothing comes out. QSC's own answer at that point is service."
+  ],
+  "other_causes": [
+   {
+    "cause": "The signal light is off",
+    "how_to_tell": "Nothing is reaching it",
+    "what_to_do": "Prove the cable on another speaker"
+   },
+   {
+    "cause": "It is not really on",
+    "how_to_tell": "The power light or the screen is dark",
+    "what_to_do": "Look at the power lead and the outlet"
+   },
+   {
+    "cause": "It is a QSC KW, and its gain is down",
+    "how_to_tell": "On that series the signal light shows whatever arrives, even with the gain at zero",
+    "what_to_do": "Turn the gain up slowly"
+   }
+  ],
+  "see_rows": [
+   "pa-blown",
+   "pa-powered-nosignal"
+  ],
+  "when_to_stop": [
+   "Send it to an authorized repairer. Nothing inside is yours to fix tonight."
+  ],
+  "more_sources": [
+   "https://support.qsc.com/en_US/troubleshooting/troubleshooting-%7C-k2-loudspeaker-does-not-pass-audio",
+   "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions"
   ]
  },
  {
@@ -298,7 +854,7 @@
   "url": "https://patch.cold.fyi/pa-and-amps/#pa-gain-hunt",
   "symptom": "Sound is weak and everything is turned up",
   "likely_cause": "A processor in between is holding it down",
-  "first_try": "Look for a limiter or a preset on the speaker controller or DSP",
+  "first_try": "Look for a limiter or a speaker protector between the mixer and the amps",
   "next_try": "Leave it if it is locked. Ask whoever set it",
   "sources": [
    {
@@ -313,6 +869,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A protector sits between the mixer and the amps and holds the level at a set point. Raise the mixer and it only works harder."
+  ],
+  "other_causes": [
+   {
+    "cause": "Its lights show it",
+    "how_to_tell": "One model lights SIGNAL, then ALERT within 6 dB of the limit, then PROTECT",
+    "what_to_do": "If PROTECT is lit, turn the mixer down"
+   },
+   {
+    "cause": "It has been told to dim",
+    "how_to_tell": "A switch or the fire alarm can lower it by 20 dB, or mute it by 70 dB",
+    "what_to_do": "Ask the venue whether something is active"
+   },
+   {
+    "cause": "Nothing is arriving at it",
+    "how_to_tell": "No light at all on the unit apart from power",
+    "what_to_do": "Look at the cables before it"
+   }
+  ],
+  "see_rows": [
+   "pa-quiet-cap",
+   "sw-crush"
+  ],
+  "when_to_stop": [
+   "Behind the locked plate is the installer's job, and so is the amp after it. Venues put them there to keep their license."
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/18/182766/download_182766.pdf",
+   "https://r2.gear4music.com/media/18/182659/download_182659.pdf"
   ]
  },
  {
@@ -320,7 +907,7 @@
   "url": "https://patch.cold.fyi/pa-and-amps/#pa-quiet-cap",
   "symptom": "It will not go past a certain level however far you push",
   "likely_cause": "A sound level limiter or speaker protector is in the chain",
-  "first_try": "Stop pushing. More level only makes it sound worse",
+  "first_try": "Stop pushing. The unit holds the level where it was set, whatever you send it",
   "next_try": "Ask the venue manager what the level is",
   "sources": [
    {
@@ -335,6 +922,33 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The most the system will do was set once, with a meter, to a level the venue agreed. Above it the unit holds the sound there."
+  ],
+  "other_causes": [
+   {
+    "cause": "The PA has reached its own limit",
+    "how_to_tell": "Limit lights on the speakers",
+    "what_to_do": "Turn down until they only flicker"
+   },
+   {
+    "cause": "The speakers are hot and have cut their level",
+    "how_to_tell": "It got quieter as the night went on. A Yamaha shows THERMAL",
+    "what_to_do": "Air and less level"
+   }
+  ],
+  "see_rows": [
+   "pa-gain-hunt",
+   "es-limiter"
+  ],
+  "when_to_stop": [
+   "The setting belongs to the venue and its installer. Local noise rules may depend on it."
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/18/182766/download_182766.pdf",
+   "https://r2.gear4music.com/media/18/182659/download_182659.pdf",
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html"
   ]
  },
  {
@@ -342,7 +956,7 @@
   "url": "https://patch.cold.fyi/pa-and-amps/#pa-booth-only",
   "symptom": "Room is fine, booth monitor is silent",
   "likely_cause": "Booth has its own level and its own speakers",
-  "first_try": "Turn up BOOTH MONITOR. Check the power light on the booth speaker",
+  "first_try": "Turn up BOOTH LEVEL. Check the power light on the booth speaker",
   "next_try": "Check the mixer is not set to mute the booth when a mic is on",
   "sources": [
    {
@@ -350,7 +964,49 @@
     "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "BOOTH LEVEL on the mixer sets that output by itself. The master does not."
+  ],
+  "other_causes": [
+   {
+    "cause": "The booth is set lower in the menu",
+    "how_to_tell": "Sound is there and weak",
+    "what_to_do": "BOOTH OUT, ATT. in the Utility settings. The factory value is 0 dB"
+   },
+   {
+    "cause": "The mic is muting it",
+    "how_to_tell": "It comes back when you press MIC off",
+    "what_to_do": "That is MUTE WHEN MIC ON"
+   },
+   {
+    "cause": "The booth speaker is asleep or muted",
+    "how_to_tell": "It has a green standby light, or its channel light flashes",
+    "what_to_do": "See the powered speaker rows"
+   },
+   {
+    "cause": "Somebody swapped booth and main at the mixer",
+    "how_to_tell": "The booth follows the master knob",
+    "what_to_do": "Swap back, with the amps off"
+   }
+  ],
+  "see_rows": [
+   "ns-booth-only",
+   "mi-booth-gone",
+   "pa-standby"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-kw-series-led-indicator-definitions",
+   "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  }
 ]

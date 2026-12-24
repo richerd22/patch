@@ -248,13 +248,19 @@
   "id": "hz-gone",
   "url": "https://patch.cold.fyi/haze-and-fog/#hz-gone",
   "symptom": "Haze will not hang",
-  "likely_cause": "Air conditioning, an open door, or the weather",
+  "likely_cause": "Ventilation, air moving through the room, or the weather",
   "first_try": "Move the machine so the air carries it where you want",
   "next_try": "More haze is the last thing to try",
   "sources": [
    {
     "title": "Ontario: Safety guidelines for live performance, fog and haze",
     "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Smoke and vapour effects used in entertainment",
+    "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
     "kind": "regulator",
     "opened": "2026-12-24"
    }
@@ -322,8 +328,8 @@
  {
   "id": "hz-fluid",
   "url": "https://patch.cold.fyi/haze-and-fog/#hz-fluid",
-  "symptom": "New fluid smells wrong, or the machine smokes",
-  "likely_cause": "Wrong fluid for that machine",
+  "symptom": "Somebody filled the machine with a different fluid",
+  "likely_cause": "Not every fluid suits every machine",
   "first_try": "Turn it off",
   "next_try": "Only the fluid the maker lists. The wrong one can catch fire or give off something toxic",
   "sources": [
@@ -339,9 +345,9 @@
   "id": "hz-ice",
   "url": "https://patch.cold.fyi/haze-and-fog/#hz-ice",
   "symptom": "Dry ice or CO2 in a low or closed space",
-  "likely_cause": "The gas pushes the air out. People can pass out",
+  "likely_cause": "The gas pushes the air out. People can suffocate",
   "first_try": "Get everybody out of it. Get air in",
-  "next_try": "Do not run it there again. A trained person sets the limits",
+  "next_try": "Do not run it there again. Ontario's guide says never to use dry ice in an enclosed space",
   "sources": [
    {
     "title": "Ontario: Safety guidelines for live performance, fog and haze",
@@ -360,14 +366,20 @@
  {
   "id": "hz-cryo-burn",
   "url": "https://patch.cold.fyi/haze-and-fog/#hz-cryo-burn",
-  "symptom": "Burn from dry ice or a cold jet",
+  "symptom": "Burn from dry ice or liquid nitrogen",
   "likely_cause": "Frostbite",
   "first_try": "First aider, now",
-  "next_try": "Trained people and gloves only",
+  "next_try": "Only trained people handle it, with gloves, long sleeves and eye protection",
   "sources": [
    {
     "title": "HSE: Smoke and vapour effects used in entertainment",
     "url": "https://www.hse.gov.uk/pubns/etis3.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ontario: Safety guidelines for live performance, fog and haze",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects",
     "kind": "regulator",
     "opened": "2026-12-24"
    }
@@ -376,7 +388,7 @@
  {
   "id": "hz-lens",
   "url": "https://patch.cold.fyi/haze-and-fog/#hz-lens",
-  "symptom": "Lights and projectors get dim over some weeks",
+  "symptom": "Lights and projectors get dim over time",
   "likely_cause": "Residue on the glass",
   "first_try": "Clean the lenses",
   "next_try": "Clean on a schedule. It lands on fire sensors too, so tell whoever looks after them",

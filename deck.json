@@ -3,7 +3,7 @@
   "id": "dk-loop",
   "url": "https://patch.cold.fyi/deck-acting-up/#dk-loop",
   "symptom": "Deck repeats a few beats and will not respond",
-  "likely_cause": "Emergency Loop. It lost its source",
+  "likely_cause": "Emergency Loop. The track cannot go on, or the next one cannot start",
   "first_try": "Bring in another deck",
   "next_try": "Load any track to clear it",
   "sources": [
@@ -12,7 +12,38 @@
     "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "It is a safety net. The deck got to the end of what it could play and had nothing to go to. It repeats a few beats to avoid silence."
+  ],
+  "other_causes": [
+   {
+    "cause": "An ordinary loop",
+    "how_to_tell": "RELOOP/EXIT ends it",
+    "what_to_do": "Carry on"
+   },
+   {
+    "cause": "An Active Loop saved in the track",
+    "how_to_tell": "It starts on its own at one spot",
+    "what_to_do": "RELOOP/EXIT"
+   }
+  ],
+  "see_rows": [
+   "ln-pulled",
+   "us-blink"
+  ],
+  "more_to_try": [
+   "If it happened as somebody pulled a stick or a cable, put it back before you load. The track you want may be on it."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -35,6 +66,39 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Load lock stops you from replacing the track people are hearing. The factory setting is off, so somebody chose it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The setting came from a DJ's stick",
+    "how_to_tell": "It changed after somebody loaded MY SETTINGS",
+    "what_to_do": "Set it back in Utility"
+   },
+   {
+    "cause": "The file is the problem",
+    "how_to_tell": "The deck shows a code",
+    "what_to_do": "Look the code up"
+   },
+   {
+    "cause": "A CDJ-3000 on firmware 3.64",
+    "how_to_tell": "The lock is off and some tracks still do not load",
+    "what_to_do": "See the firmware row"
+   }
+  ],
+  "see_rows": [
+   "us-cannotplay",
+   "nu-cdj364",
+   "dk-settings"
+  ],
+  "when_to_stop": [
+   "Look at which deck is in the room before you pause anything to get around the lock. Pausing stops the music."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+   "https://rekordbox.com/en/2026/12/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/"
   ]
  },
  {
@@ -83,6 +147,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "With slip on, the track runs on in silence while you loop, scratch or pause. When you stop, you hear it from where it has got to."
+  ],
+  "other_causes": [
+   {
+    "cause": "Slip Reverse",
+    "how_to_tell": "You used the lever at SLIP REV. That works with the SLIP button off",
+    "what_to_do": "Use REV instead"
+   },
+   {
+    "cause": "Beat jump",
+    "how_to_tell": "You pressed BEAT JUMP. It moves by a set number of beats, 16 from the factory",
+    "what_to_do": "Press the other direction"
+   }
+  ],
+  "see_rows": [
+   "dk-reverse",
+   "dk-pitch"
+  ],
+  "more_to_try": [
+   "The SLIP button is lit when it is on and blinks while it is working. On the overall waveform, a white line shows the hidden position."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -105,6 +194,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "In CDJ mode the top of the wheel only bends the speed. Stopping and scratching are for Vinyl mode."
+  ],
+  "other_causes": [
+   {
+    "cause": "The deck changed with the last DJ",
+    "how_to_tell": "Jog mode is one of the settings that load from a stick or copy from another deck",
+    "what_to_do": "Press JOG MODE"
+   },
+   {
+    "cause": "It stops slowly, not at all at first",
+    "how_to_tell": "The Vinyl light is on",
+    "what_to_do": "Look at the TOUCH/BRAKE speed"
+   }
+  ],
+  "see_rows": [
+   "dk-stops",
+   "dk-brake"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -127,22 +238,76 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "In Vinyl mode the top of the wheel is a brake. Any press on it stops the track, by hand or by sleeve."
+  ],
+  "other_causes": [
+   {
+    "cause": "Load of the wheel feels wrong",
+    "how_to_tell": "It turns too easily or too heavily",
+    "what_to_do": "JOG ADJUST sets the weight"
+   },
+   {
+    "cause": "The tempo is at the end of WIDE",
+    "how_to_tell": "Nobody touched the wheel",
+    "what_to_do": "Move the slider back"
+   }
+  ],
+  "see_rows": [
+   "dk-touch",
+   "dk-tempo-stop"
+  ],
+  "more_to_try": [
+   "CDJ mode is the safe one for a DJ who does not scratch. You can still nudge from the top."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
   "id": "dk-brake",
   "url": "https://patch.cold.fyi/deck-acting-up/#dk-brake",
   "symptom": "Track winds down slowly after pause",
-  "likely_cause": "VINYL SPEED ADJ. is turned up",
-  "first_try": "Turn the TOUCH/BRAKE knob down",
-  "next_try": "",
+  "likely_cause": "VINYL SPEED ADJ. is set to slow",
+  "first_try": "Turn the TOUCH/BRAKE knob clockwise. That is faster",
+  "next_try": "On Denon DJ, the knob is Stop Time",
   "sources": [
    {
     "title": "Pioneer DJ: CDJ-3000 instruction manual",
     "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "In Vinyl mode the deck slows to a stop like a record. The knob sets how fast. The CDJ-3000 manual says clockwise is faster and counterclockwise is slower."
+  ],
+  "other_causes": [
+   {
+    "cause": "The knob is set to do something else",
+    "how_to_tell": "Turning it changes how the track starts, not how it stops",
+    "what_to_do": "VINYL SPEED ADJUST in Utility is on RELEASE. Set it to TOUCH"
+   },
+   {
+    "cause": "It is a Denon DJ player",
+    "how_to_tell": "The knob is called Stop Time",
+    "what_to_do": "Turn that one"
+   }
+  ],
+  "see_rows": [
+   "dk-touch",
+   "dk-stops"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
   ]
  },
  {
@@ -159,6 +324,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Tempo Reset plays the track at its own speed, wherever the slider is. Beat Sync takes the tempo from the master deck. Both leave the slider with nothing to do."
+  ],
+  "other_causes": [
+   {
+    "cause": "Sync has just been turned off",
+    "how_to_tell": "The slider is not at the speed the track is playing",
+    "what_to_do": "Move it slowly until the two match. Then it takes over"
+   },
+   {
+    "cause": "It is a Denon DJ player on Sync",
+    "how_to_tell": "Only the lead player's fader does anything",
+    "what_to_do": "Turn Sync off on this one, or use the lead"
+   }
+  ],
+  "see_rows": [
+   "ln-sync",
+   "dk-tempo-wild"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
   ]
  },
  {
@@ -175,6 +363,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "On WIDE the slider covers plus and minus 100 per cent, in steps of 0.5. On 6 the steps are 0.02. The same movement does far more."
+  ],
+  "other_causes": [
+   {
+    "cause": "The range came with somebody's settings",
+    "how_to_tell": "It changed after a DJ loaded MY SETTINGS, or copied settings between decks",
+    "what_to_do": "Press the range button"
+   }
+  ],
+  "see_rows": [
+   "dk-tempo-stop",
+   "dk-pitch"
+  ],
+  "more_to_try": [
+   "Each press goes to the next range: 6, 10, 16, WIDE. The range is on the screen."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -207,6 +415,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Speed up a track and the pitch goes up with it, like a record. Master Tempo holds the pitch still."
+  ],
+  "other_causes": [
+   {
+    "cause": "Key Sync or Key Shift is on",
+    "how_to_tell": "The pitch is wrong even with the slider at zero",
+    "what_to_do": "Press KEY SYNC off, or RESET on the Key Shift screen"
+   }
+  ],
+  "see_rows": [
+   "dk-key",
+   "dk-tempo-wild"
+  ],
+  "more_to_try": [
+   "MT on the screen means Master Tempo is on."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -215,7 +443,7 @@
   "symptom": "Song plays in the wrong key",
   "likely_cause": "Key Sync or Key Shift is on",
   "first_try": "Press KEY SYNC so it goes off",
-  "next_try": "Load the track again",
+  "next_try": "Touch KEY SHIFT on the screen, then RESET",
   "sources": [
    {
     "title": "Pioneer DJ: CDJ-3000 instruction manual",
@@ -223,6 +451,27 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Key Sync moves the track to a key that fits the master deck. Key Shift moves it by semitones, by hand."
+  ],
+  "other_causes": [
+   {
+    "cause": "Master Tempo is off",
+    "how_to_tell": "The key moves when you move the slider",
+    "what_to_do": "Turn it on"
+   }
+  ],
+  "see_rows": [
+   "dk-pitch",
+   "ln-sync"
+  ],
+  "more_to_try": [
+   "Key Shift has its own reset. Touch KEY SHIFT on the waveform screen, then RESET.",
+   "MASTER TEMPO also puts a Key Sync track back to its own key."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -239,6 +488,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Quantize holds your press until the nearest beat position. It does the same to reloop and to the reverse lever."
+  ],
+  "other_causes": [
+   {
+    "cause": "The quantize step is big",
+    "how_to_tell": "It waits a whole beat. That is the factory setting",
+    "what_to_do": "Set QUANTIZE BEAT VALUE to 1/2, 1/4 or 1/8"
+   },
+   {
+    "cause": "The cue itself was saved off the beat",
+    "how_to_tell": "It is wrong with Quantize off too",
+    "what_to_do": "Delete it and set it again"
+   }
+  ],
+  "see_rows": [
+   "dk-noquant",
+   "dk-reverse"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
   ]
  },
  {
@@ -255,6 +527,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "These functions work from the beat grid. rekordbox makes the grid when it analyzes the track. A file dragged onto the stick has none."
+  ],
+  "other_causes": [
+   {
+    "cause": "Quantize is off",
+    "how_to_tell": "The word QUANTIZE is not on the screen",
+    "what_to_do": "Press the button"
+   },
+   {
+    "cause": "The grid is wrong",
+    "how_to_tell": "They work and land in the wrong place",
+    "what_to_do": "Hold the rotary selector for Grid Adjust and turn it"
+   }
+  ],
+  "see_rows": [
+   "us-noplaylist",
+   "ln-sync"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -271,6 +565,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "CUE goes to the last point you set. If there is none, there is nowhere to go. A new cue wipes the one before."
+  ],
+  "other_causes": [
+   {
+    "cause": "Auto Cue is off",
+    "how_to_tell": "Tracks used to load with a cue at the first sound",
+    "what_to_do": "Hold TIME MODE/AUTO CUE until its light comes on"
+   },
+   {
+    "cause": "The saved cue was not called up",
+    "how_to_tell": "It was stored with MEMORY",
+    "what_to_do": "Press CUE/LOOP CALL"
+   }
+  ],
+  "see_rows": [
+   "us-cuegone",
+   "us-readonly"
+  ],
+  "more_to_try": [
+   "While the track plays, LOOP IN/CUE sets a cue without stopping."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -287,6 +606,38 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The deck sleeps only when it has been left alone: no stick, no laptop, no link, for four hours."
+  ],
+  "other_causes": [
+   {
+    "cause": "Screen saver",
+    "how_to_tell": "A stick is in, or it is linked. It comes on after 5 minutes with no track, or 100 minutes on pause",
+    "what_to_do": "Use any control"
+   },
+   {
+    "cause": "It is a CDJ-3000X",
+    "how_to_tell": "The QUANTIZE button is lit. This model turns itself off after 20 minutes alone",
+    "what_to_do": "Use any control. Then set Power Management to Never"
+   },
+   {
+    "cause": "The deck is cold",
+    "how_to_tell": "It has just come in from outside and been turned on",
+    "what_to_do": "Give it time. The brightness comes back"
+   },
+   {
+    "cause": "Brightness is turned down",
+    "how_to_tell": "There is a faint picture",
+    "what_to_do": "LCD BRIGHTNESS on the SHORTCUT screen"
+   }
+  ],
+  "see_rows": [
+   "dk-weird"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
   ]
  },
  {
@@ -303,6 +654,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The screen has lost its sense of where your finger is. Calibration shows it again."
+  ],
+  "other_causes": [
+   {
+    "cause": "You are using a pen, a nail or a lot of force",
+    "how_to_tell": "A fingertip works",
+    "what_to_do": "Fingertip only, light touch"
+   }
+  ],
+  "see_rows": [
+   "dk-touch-start",
+   "dk-weird"
+  ],
+  "more_to_try": [
+   "Touch each plus sign as it appears. If it does not move, hold your finger there a little longer.",
+   "You can do without the screen. Turn the rotary selector to move, press it to choose, BACK to go up."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
   ]
  },
  {
@@ -319,6 +692,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The menu for calibration is on the touch screen, so the XDJ-1000MK2 has a way in from power on."
+  ],
+  "other_causes": [
+   {
+    "cause": "You can still use the knob",
+    "how_to_tell": "The rotary selector moves through the Utility menu",
+    "what_to_do": "Pick TOUCH DISPLAY CALIBRATION with it"
+   }
+  ],
+  "see_rows": [
+   "dk-touchscreen"
+  ],
+  "more_to_try": [
+   "There are 16 points to touch. Press the rotary selector at the end or it is not saved."
+  ],
+  "when_to_stop": [
+   "Do not use a ballpoint pen on it."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
   ]
  },
  {
@@ -335,6 +730,33 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The deck needs time to store what you changed. Turn it off at once and it may be lost."
+  ],
+  "other_causes": [
+   {
+    "cause": "A DJ loaded their own",
+    "how_to_tell": "The settings changed in the middle of the night. A stick can carry MY SETTINGS",
+    "what_to_do": "Set them back, or load yours"
+   },
+   {
+    "cause": "Another deck copied its settings over",
+    "how_to_tell": "DUPLICATION sends them to all linked players",
+    "what_to_do": "Set one deck right and use the same function"
+   }
+  ],
+  "see_rows": [
+   "dk-noload",
+   "dk-touch",
+   "dk-tempo-wild"
+  ],
+  "more_to_try": [
+   "Save the house settings on a stick. Pick the stick in SOURCE, press SHORTCUT, then SAVE under MY SETTINGS. Load them at the start of each night."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf"
   ]
  },
  {
@@ -343,7 +765,7 @@
   "symptom": "Deck is stuck or doing something odd",
   "likely_cause": "It needs a restart. The maker says this first",
   "first_try": "Take the stick out properly. Power off. Power on",
-  "next_try": "Load from another stick. Then service",
+  "next_try": "If it goes on, service",
   "sources": [
    {
     "title": "Pioneer DJ: CDJ-3000 instruction manual",
@@ -357,6 +779,45 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The makers put two things first for almost any fault: look at what is connected, then turn the unit off and on."
+  ],
+  "other_causes": [
+   {
+    "cause": "Static",
+    "how_to_tell": "It froze after a shock",
+    "what_to_do": "On an XDJ-1000MK2, leave it off for a full minute"
+   },
+   {
+    "cause": "It is in Emergency Loop",
+    "how_to_tell": "It repeats a few beats and ignores you",
+    "what_to_do": "Load a track"
+   },
+   {
+    "cause": "It is in control mode",
+    "how_to_tell": "It was last used with a laptop's DJ software",
+    "what_to_do": "Press SOURCE and pick a stick, then load from it"
+   },
+   {
+    "cause": "A Denon DJ player is stuck",
+    "how_to_tell": "It does not turn off normally",
+    "what_to_do": "Hold the power button for 10 seconds. That resets it"
+   }
+  ],
+  "see_rows": [
+   "dk-loop",
+   "dk-static",
+   "us-nothing"
+  ],
+  "when_to_stop": [
+   "If a restart does not cure it, the manual sends you to an authorized service company or the dealer."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
   ]
  },
  {
@@ -365,7 +826,7 @@
   "symptom": "Deck or mixer froze after a static shock",
   "likely_cause": "Static",
   "first_try": "Unplug the power lead and plug it in again",
-  "next_try": "",
+  "next_try": "On an XDJ-1000MK2, wait a minute before you turn it on",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-750MK2 operating instructions",
@@ -378,15 +839,48 @@
     "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
     "kind": "mirror",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A static shock can upset the electronics. Taking the power away and giving it back can clear it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something it is connected to is at fault",
+    "how_to_tell": "It comes back with the same cable or unit plugged in",
+    "what_to_do": "Check the other gear"
+   }
+  ],
+  "see_rows": [
+   "dk-weird",
+   "tt-static"
+  ],
+  "more_to_try": [
+   "On the XDJ-1000MK2, the manual says one minute off before you turn it on."
+  ],
+  "when_to_stop": [
+   "Turn the amps or powered speakers off first. Denon DJ gives that order for its own players."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+   "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
   ]
  },
  {
   "id": "dk-noise",
   "url": "https://patch.cold.fyi/deck-acting-up/#dk-noise",
   "symptom": "Noise or distortion from one deck",
-  "likely_cause": "Bad cable, or a TV too close",
-  "first_try": "Swap its audio cable",
+  "likely_cause": "Not connected properly to the mixer, or a TV too close",
+  "first_try": "Push its audio cables in at both ends",
   "next_try": "Move the TV or turn it off",
   "sources": [
    {
@@ -395,6 +889,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The manual gives two things to check: the connection between the deck and the mixer, and a TV nearby."
+  ],
+  "other_causes": [
+   {
+    "cause": "The channel is too hot",
+    "how_to_tell": "That channel's meter goes well past 0 dB",
+    "what_to_do": "Turn its TRIM down"
+   },
+   {
+    "cause": "The deck is in a phono input",
+    "how_to_tell": "It is loud and distorted",
+    "what_to_do": "Use the line input"
+   }
+  ],
+  "see_rows": [
+   "sw-channel-red",
+   "sw-line-phono",
+   "co-plug-wiggle"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -427,6 +947,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Auto Cue looks for the first sound in each track. A long silence at the start takes it a while."
+  ],
+  "other_causes": [
+   {
+    "cause": "The deck takes some quiet intros for silence",
+    "how_to_tell": "AUTO CUE LEVEL is set high",
+    "what_to_do": "Pick a lower level in Utility, or MEMORY to use the first saved cue"
+   }
+  ],
+  "see_rows": [
+   "us-slow",
+   "dk-cue"
+  ],
+  "more_to_try": [
+   "Hold TIME MODE/AUTO CUE to turn it off. The deck remembers that after you turn it off."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -455,9 +995,9 @@
   "id": "dk-disc-stuck",
   "url": "https://patch.cold.fyi/deck-acting-up/#dk-disc-stuck",
   "symptom": "Disc will not load or come out, E-9101",
-  "likely_cause": "Mechanical fault",
-  "first_try": "Turn the deck off and on",
-  "next_try": "Service. Play from USB meanwhile",
+  "likely_cause": "The disc drive did not finish loading or ejecting in time",
+  "first_try": "Play from USB",
+  "next_try": "Service, if the code comes back",
   "sources": [
    {
     "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
@@ -503,6 +1043,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Bluetooth and the 2.4 GHz kind of Wi-Fi use the same part of the air. Use both at once and they can get in each other's way."
+  ],
+  "other_causes": [
+   {
+    "cause": "A second phone took over",
+    "how_to_tell": "The first phone is no longer paired. The XDJ-AZ keeps one device at a time",
+    "what_to_do": "Pair the first one again"
+   },
+   {
+    "cause": "It will not connect at all",
+    "how_to_tell": "Pairing fails",
+    "what_to_do": "Turn both the phone and the unit off and on, then pair again. An XDJ-AZ looks for two minutes"
+   }
+  ],
+  "see_rows": [
+   "co-bluetooth",
+   "co-bt-wifi"
+  ],
+  "more_to_try": [
+   "On the XDJ-AZ too, set Wi-Fi Frequency to 5GHz, or turn Wi-Fi off."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf"
   ]
  }
 ]

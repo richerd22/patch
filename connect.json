@@ -19,6 +19,45 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A bad cable looks the same as a dead controller. VirtualDJ, Native Instruments and djay all tell you to change the cable and the port before the settings."
+  ],
+  "other_causes": [
+   {
+    "cause": "The controller is not one the app supports",
+    "how_to_tell": "It is missing from the app maker's list",
+    "what_to_do": "Use an app that lists it"
+   },
+   {
+    "cause": "The driver or firmware is missing or old",
+    "how_to_tell": "On Native Instruments gear the lights blink when you plug it in",
+    "what_to_do": "Install the latest from the maker"
+   },
+   {
+    "cause": "The laptop is the problem",
+    "how_to_tell": "The controller works on a second computer that has the driver",
+    "what_to_do": "Use that computer tonight"
+   }
+  ],
+  "see_rows": [
+   "lc-hub",
+   "lc-allow",
+   "lc-usb3",
+   "ns-controller-master"
+  ],
+  "more_to_try": [
+   "Look for it in the computer itself. On a Mac, open System Information and click USB. On Windows, open Device Manager and look under Sound, video and game controllers. If it is there, the cable is carrying data and the fault is in the software.",
+   "On Windows an exclamation mark next to it in Device Manager means the driver needs installing."
+  ],
+  "when_to_stop": [
+   "If it does not light up on a second computer either, the hardware may be dead. Take it out and send it to the maker's support."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+   "https://support.native-instruments.com/support/solutions/articles/69000879399-traktor-controller-not-recognized-in-traktor",
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+   "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized"
   ]
  },
  {
@@ -41,6 +80,36 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A controller with no power supply of its own runs on what the USB port gives it. A hub with no supply may not give enough."
+  ],
+  "other_causes": [
+   {
+    "cause": "Too many things share the hub",
+    "how_to_tell": "It connects when the other things are unplugged",
+    "what_to_do": "Take them off, or give the controller its own port on the laptop"
+   },
+   {
+    "cause": "The mixer does not take a hub at all",
+    "how_to_tell": "The DJM-750MK2 manual says USB hubs cannot be used",
+    "what_to_do": "Go straight into the laptop"
+   }
+  ],
+  "see_rows": [
+   "co-hub",
+   "lc-ni-psu",
+   "lc-djm-hub"
+  ],
+  "more_to_try": [
+   "If the controller came with a power supply, plug it in."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+   "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+   "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+   "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized"
   ]
  },
  {
@@ -63,6 +132,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Some gear made for USB 2 does not work right on a USB 3 port, because of the chips behind the port."
+  ],
+  "other_causes": [
+   {
+    "cause": "The driver belongs to another port",
+    "how_to_tell": "It worked in a different port on the same laptop",
+    "what_to_do": "Go back to that port"
+   },
+   {
+    "cause": "The cable is bad",
+    "how_to_tell": "It fails in every port",
+    "what_to_do": "Change it"
+   }
+  ],
+  "see_rows": [
+   "lc-portdriver",
+   "co-usb3"
+  ],
+  "more_to_try": [
+   "If every port on the laptop is USB 3, a powered USB 2 hub is the way round. VirtualDJ says that solves it for most people."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+   "https://virtualdj.com/wiki/Controller%20Not%20Working.html"
   ]
  },
  {
@@ -79,13 +174,42 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Mac laptops with Apple silicon ask before a new accessory can connect. If somebody clicked Don't Allow, the Mac will not recognize it, but the two can still charge each other. That is why the lights are on."
+  ],
+  "other_causes": [
+   {
+    "cause": "The Mac was locked when you plugged in",
+    "how_to_tell": "You never saw the question",
+    "what_to_do": "Unlock it. It cannot be allowed while locked"
+   },
+   {
+    "cause": "The setting is on Always ask",
+    "how_to_tell": "The question comes every time, even for gear you allowed",
+    "what_to_do": "Click Allow, and change the setting later"
+   }
+  ],
+  "see_rows": [
+   "lc-locked3",
+   "lc-lid",
+   "lc-cable"
+  ],
+  "more_to_try": [
+   "In System Settings, Privacy & Security, Accessories, pick Automatically allow when unlocked. New gear then connects without asking while the Mac is unlocked."
+  ],
+  "when_to_stop": [
+   "If the Mac is managed by a company, its administrator can control this setting. You may not be able to change it."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102282"
   ]
  },
  {
   "id": "lc-locked3",
   "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-locked3",
-  "symptom": "A controller that always worked needs approving again",
-  "likely_cause": "A Mac laptop locked for three days or more can ask again",
+  "symptom": "A controller that always worked does not connect to a Mac laptop",
+  "likely_cause": "The Mac was locked for three days or more. It may need unlocking before it takes gear you already allowed",
   "first_try": "Unlock the Mac",
   "next_try": "Plug it in again",
   "sources": [
@@ -117,9 +241,9 @@
   "id": "lc-firstapp",
   "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-firstapp",
   "symptom": "App was open before the controller was plugged in",
-  "likely_cause": "The app looks for gear when it starts",
+  "likely_cause": "VirtualDJ wants the gear connected before it starts",
   "first_try": "Quit the app, plug in, start it again",
-  "next_try": "Restart the laptop",
+  "next_try": "Check the app's sound settings",
   "sources": [
    {
     "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
@@ -127,6 +251,35 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "VirtualDJ says to connect a sound card or controller before you start the app. For Windows 11 with the new MIDI system, the maker of Engine DJ says the same."
+  ],
+  "other_causes": [
+   {
+    "cause": "Windows took the controller as its own speaker",
+    "how_to_tell": "VirtualDJ shows a Connection Error",
+    "what_to_do": "Make the laptop's speakers the default"
+   },
+   {
+    "cause": "The app is older than the controller",
+    "how_to_tell": "Traktor never lists it, in any order",
+    "what_to_do": "Update the app. Not during a set"
+   }
+  ],
+  "see_rows": [
+   "lc-vdj-winerr",
+   "lc-midi11",
+   "lc-rb-audio"
+  ],
+  "more_to_try": [
+   "Close everything first, then plug in and switch on, then open the DJ app."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+   "https://support.enginedj.com/support/solutions/articles/69000876838",
+   "https://virtualdj.com/wiki/Windows%20Connection%20Error.html",
+   "https://support.native-instruments.com/support/solutions/articles/69000879399-traktor-controller-not-recognized-in-traktor"
   ]
  },
  {
@@ -143,6 +296,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Windows can make a newly connected controller the default for playing and recording. Then VirtualDJ may not get at its sound card, and it will not connect."
+  ],
+  "other_causes": [
+   {
+    "cause": "The sound setup in VirtualDJ is wrong",
+    "how_to_tell": "The message names the ASIO or WDM sound driver",
+    "what_to_do": "Open Config, Sound Setup"
+   }
+  ],
+  "see_rows": [
+   "lc-vdj-asio",
+   "lc-firstapp"
+  ],
+  "more_to_try": [
+   "Look at the Communications tab in the same Sound window too. Some versions of Windows let you set a device there and some do not.",
+   "The Playback tab is the one that matters most. Do that one first."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/Windows%20Connection%20Error.html",
+   "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html"
   ]
  },
  {
@@ -159,6 +334,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "It is usually the sound settings. If Windows is using the same card as its default, the card can be forced into WDM mode, and then VirtualDJ cannot use it as an ASIO card."
+  ],
+  "other_causes": [
+   {
+    "cause": "The card was plugged in after VirtualDJ started",
+    "how_to_tell": "Quit, plug in, open it again and the message is gone",
+    "what_to_do": "Plug in first from now on"
+   },
+   {
+    "cause": "The cable moved to another USB port",
+    "how_to_tell": "It worked in the old one",
+    "what_to_do": "Move it back. Some drivers belong to one port"
+   },
+   {
+    "cause": "The driver is old",
+    "how_to_tell": "Nothing else helps",
+    "what_to_do": "Install the latest driver and firmware from the maker"
+   }
+  ],
+  "see_rows": [
+   "ns-vdj-asio",
+   "lc-vdj-winerr",
+   "lc-portdriver"
+  ],
+  "more_to_try": [
+   "Press Apply after you change anything in Sound Setup."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html"
   ]
  },
  {
@@ -191,6 +397,27 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Some external sound card drivers are tied to the USB port they were installed on. Move the cable and the driver has to be installed again."
+  ],
+  "other_causes": [
+   {
+    "cause": "The new port is USB 3 and the gear does not like it",
+    "how_to_tell": "The port is blue inside",
+    "what_to_do": "Use a USB 2 port"
+   }
+  ],
+  "see_rows": [
+   "lc-usb3",
+   "lc-vdj-asio"
+  ],
+  "more_to_try": [
+   "Use the same port for that sound card every time."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+   "https://virtualdj.com/wiki/Controller%20Not%20Working.html"
   ]
  },
  {
@@ -213,6 +440,43 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The new Windows MIDI service can fail to pass messages from the controller to the app. The controller still shows in Device Manager and in the app, so it looks connected."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a controller with no driver of its own",
+    "how_to_tell": "Class-compliant gear is not expected to be hit by this",
+    "what_to_do": "Look for a different fault, such as the cable or the MIDI channel"
+   },
+   {
+    "cause": "The app was opened before the controller was on",
+    "how_to_tell": "One DDJ-1000 owner found it worked when the controller went on first",
+    "what_to_do": "Quit the app, switch the controller on, open the app"
+   },
+   {
+    "cause": "Leftover copies of the controller in Windows",
+    "how_to_tell": "Device Manager, View, Show hidden devices. Look for faded entries",
+    "what_to_do": "Uninstall the faded ones, then plug in again"
+   }
+  ],
+  "see_rows": [
+   "lc-firstapp",
+   "lc-midi-twins",
+   "lc-midi-old-herc"
+  ],
+  "more_to_try": [
+   "The makers of Engine DJ also suggest removing their driver and using the controller as a plain class-compliant device. Try that at home, not in the booth.",
+   "Microsoft has a small checker that says if the new MIDI service is on this laptop. Engine DJ's page explains how to run it."
+  ],
+  "when_to_stop": [
+   "Do not remove Windows updates in the booth. It needs a restart, and Microsoft says it can leave MIDI worse or broken. Play from decks and a stick."
+  ],
+  "more_sources": [
+   "https://support.enginedj.com/support/solutions/articles/69000876838",
+   "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+   "https://devblogs.microsoft.com/windows-music-dev/windows-midi-services-rollout-known-issues-and-workarounds/"
   ]
  },
  {
@@ -229,6 +493,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "These controllers use an old kind of driver, DirectMusic. Microsoft dropped it from support in the time of Windows Vista, and the new MIDI service does not work with it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Your model is not on the list",
+    "how_to_tell": "Microsoft names the DJ Console Mk2, Mk4, Rmx and 4-Mx, the 4Set, and the DJ Control Steel, MP3, MP3 e2, MP3 LE and Glow",
+    "what_to_do": "If yours is not there, look at the other Windows 11 faults"
+   }
+  ],
+  "see_rows": [
+   "lc-midi11"
+  ],
+  "more_to_try": [
+   "Microsoft said it would ship a way back to the old MIDI from the end of June 2026, and that it cannot promise to keep it for ever."
+  ],
+  "when_to_stop": [
+   "Microsoft says it will not write support for these itself. Use other gear tonight."
+  ],
+  "more_sources": [
+   "https://devblogs.microsoft.com/windows-music-dev/windows-midi-services-rollout-known-issues-and-workarounds/"
   ]
  },
  {
@@ -237,14 +523,42 @@
   "symptom": "Resolume does not get MIDI on Windows 11",
   "likely_cause": "Same Windows change",
   "first_try": "In Device Manager, choose the USBMidi2-ACX driver for the controller. Plug it in again",
-  "next_try": "Update Windows",
+  "next_try": "Bring Windows up to date, before the night",
   "sources": [
    {
     "title": "Resolume: MIDI troubles on Windows with MIDI 2.0 update",
     "url": "https://resolume.com/support/en/midi-troubles-on-windows-with-midi-2-0-update",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Windows MIDI Services 2026 release, known issues and workarounds",
+    "url": "https://devblogs.microsoft.com/windows-music-dev/windows-midi-services-rollout-known-issues-and-workarounds/",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Resolume puts most of its new Windows 11 MIDI trouble down to the new Windows MIDI system."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop does not have the new MIDI system",
+    "how_to_tell": "Microsoft's checker says so",
+    "what_to_do": "The driver change here is not your fix. Look at the cable and port"
+   }
+  ],
+  "see_rows": [
+   "lc-midi11",
+   "sy-midi"
+  ],
+  "more_to_try": [
+   "The path is Device Manager, Sound, video and game controllers, right-click the controller, Update Driver, Browse my computer, Let me pick from a list.",
+   "Unplug the controller, plug it in, then start Resolume."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/midi-troubles-on-windows-with-midi-2-0-update",
+   "https://virtualdj.com/wiki/Controller%20Not%20Working.html"
   ]
  },
  {
@@ -269,7 +583,7 @@
   "symptom": "Controller lights up, some buttons do the wrong thing or nothing",
   "likely_cause": "Its MIDI channel was changed",
   "first_try": "Set the MIDI channel back to the default",
-  "next_try": "Load the default mapping again",
+  "next_try": "The controller's own manual says how to change it",
   "sources": [
    {
     "title": "VirtualDJ wiki: controller not working",
@@ -277,15 +591,44 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Some controllers let you change the MIDI channel for use with other software. If it was changed, the DJ app is listening on the wrong one."
+  ],
+  "other_causes": [
+   {
+    "cause": "The app does not support this controller",
+    "how_to_tell": "It is not on the maker's list",
+    "what_to_do": "Use another app"
+   },
+   {
+    "cause": "The Windows 11 MIDI fault",
+    "how_to_tell": "Everything is dead, not just some buttons",
+    "what_to_do": "See that row"
+   }
+  ],
+  "see_rows": [
+   "lc-midi11",
+   "lc-ni-default"
+  ],
+  "more_to_try": [
+   "VirtualDJ points to a free tool called MIDItrace. Close the DJ app, pick the controller, press buttons. If messages show, the controller works and the settings are wrong."
+  ],
+  "when_to_stop": [
+   "If that tool shows nothing at all, the controller is faulty or something on the laptop is blocking it."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+   "https://support.enginedj.com/support/solutions/articles/69000876838"
   ]
  },
  {
   "id": "lc-ni-default",
   "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-ni-default",
   "symptom": "Traktor sees the controller but it does nothing",
-  "likely_cause": "Its settings are broken",
+  "likely_cause": "Its settings in Traktor need a reset",
   "first_try": "Unplug it. In Preferences pick the controller and choose Restore Default. Plug it in",
-  "next_try": "Update Traktor. A version older than the controller will not know it",
+  "next_try": "Update Traktor. A version older than the controller may not know it",
   "sources": [
    {
     "title": "Native Instruments: Traktor controller not recognized",
@@ -293,6 +636,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Traktor keeps settings for each controller. Restore Default throws them out, and Traktor loads the factory mapping when you plug the controller in again."
+  ],
+  "other_causes": [
+   {
+    "cause": "Traktor is older than the controller",
+    "how_to_tell": "The controller came out after your version",
+    "what_to_do": "Update Traktor"
+   },
+   {
+    "cause": "The cable, the port or a hub",
+    "how_to_tell": "The controller works in another port",
+    "what_to_do": "Go direct, and change the cable"
+   }
+  ],
+  "see_rows": [
+   "lc-ni-agent",
+   "lc-ni-psu"
+  ],
+  "more_to_try": [
+   "The X1 MK2 is different. Go to Preferences, Controller Manager, Device, pick its Default entry, then Edit, Delete. Plug it in again."
+  ],
+  "when_to_stop": [
+   "Restoring the default wipes that controller's own setup. Ask whose laptop it is first."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879399-traktor-controller-not-recognized-in-traktor"
   ]
  },
  {
@@ -315,13 +686,39 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Traktor talks to its own controllers through a program called NIHardwareAgent that runs in the background. If it is not running, Traktor does not get the controller."
+  ],
+  "other_causes": [
+   {
+    "cause": "The Mac has not given the app Full Disk Access",
+    "how_to_tell": "It is missing from that list in the privacy settings",
+    "what_to_do": "Add it"
+   },
+   {
+    "cause": "Old firmware or driver",
+    "how_to_tell": "The lights blink when you plug it in",
+    "what_to_do": "Update them from the maker"
+   }
+  ],
+  "see_rows": [
+   "lc-ni-default",
+   "lc-cable"
+  ],
+  "more_to_try": [
+   "On Windows, open Task Manager, Services, and look for NIHardwareService. If it is not Running, right-click it and choose Start. Then restart the laptop.",
+   "On a Mac, NIHardwareAgent has to be in the login items. Add it if it is missing, then restart."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized"
   ]
  },
  {
   "id": "lc-ni-old",
   "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-ni-old",
   "symptom": "Old Traktor sound card or controller is dead on a newer Mac",
-  "likely_cause": "The maker dropped it",
+  "likely_cause": "macOS 10.15, 11 and 12 each ended some of the old hardware",
   "first_try": "Use the mixer's own sound card, or another laptop",
   "next_try": "Look it up in the maker's list",
   "sources": [
@@ -342,7 +739,7 @@
  {
   "id": "lc-ni-psu",
   "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-ni-psu",
-  "symptom": "Traktor controller is dim, or does not start",
+  "symptom": "Traktor controller does not light up, or does not start",
   "likely_cause": "It needs its power supply, or the supply is dead",
   "first_try": "Plug the supply in",
   "next_try": "Try another official one",
@@ -353,6 +750,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Some Native Instruments gear needs its own power supply and will not run right on USB alone."
+  ],
+  "other_causes": [
+   {
+    "cause": "The controller is dead",
+    "how_to_tell": "It does not light up on another computer either",
+    "what_to_do": "Contact the maker"
+   }
+  ],
+  "see_rows": [
+   "lc-hub",
+   "lc-cable"
+  ],
+  "more_to_try": [
+   "If yours has no supply and runs on USB alone, try a powered hub or a port on the laptop itself."
+  ],
+  "when_to_stop": [
+   "Do not grab any adaptor that fits. The wattage and the current have to match the original, or you risk the warranty."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized"
   ]
  },
  {
@@ -369,6 +789,35 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "rekordbox has its own audio device setting. If your gear is not picked there, the sound goes somewhere else or nowhere."
+  ],
+  "other_causes": [
+   {
+    "cause": "Mixer mode or output channels are wrong",
+    "how_to_tell": "The device is right and there is still no sound, in PERFORMANCE mode",
+    "what_to_do": "Look at Mixer Mode and Output channels on the same page"
+   },
+   {
+    "cause": "The mixer has no driver on this laptop",
+    "how_to_tell": "The mixer's USB light blinks slowly",
+    "what_to_do": "Install the maker's software"
+   },
+   {
+    "cause": "The mixer channel is on the wrong input",
+    "how_to_tell": "The waveform runs and the channel meter is flat",
+    "what_to_do": "Turn the input switch to the right USB position"
+   }
+  ],
+  "see_rows": [
+   "ns-rekordbox",
+   "lc-rb-fast",
+   "lc-djm-input"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -401,6 +850,35 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Decks on the network can only use rekordbox in EXPORT mode. In PERFORMANCE mode the button is not there."
+  ],
+  "other_causes": [
+   {
+    "cause": "The firewall or antivirus is blocking it",
+    "how_to_tell": "You are in EXPORT mode and it still will not link",
+    "what_to_do": "Allow rekordbox and its three ProDJ Link helpers through the firewall"
+   },
+   {
+    "cause": "The laptop is on two networks",
+    "how_to_tell": "Wi-Fi is on and the cable is in",
+    "what_to_do": "Turn off the one the decks do not use"
+   },
+   {
+    "cause": "Internet Sharing is on",
+    "how_to_tell": "It is switched on in the system settings",
+    "what_to_do": "Turn it off"
+   }
+  ],
+  "see_rows": [
+   "ln-laptop",
+   "ln-firewall",
+   "ln-router",
+   "nw-two"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-6/"
   ]
  },
  {
@@ -433,6 +911,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "On the DJM-A9 a normal blink means a computer is connected. A slow blink means a computer without the maker's software."
+  ],
+  "other_causes": [
+   {
+    "cause": "The software is there and broken",
+    "how_to_tell": "It was installed and the light still blinks slowly",
+    "what_to_do": "Install it again"
+   }
+  ],
+  "see_rows": [
+   "lc-djm-input",
+   "lc-djm-hub"
+  ],
+  "more_to_try": [
+   "To install it, turn the mixer off, pull the USB cable, close every app, then run the installer. Do that between sets."
+  ],
+  "when_to_stop": [
+   "Installing means turning the mixer off. If music is running through it, play from a deck instead."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
  {
@@ -456,8 +957,8 @@
   "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-djm-input",
   "symptom": "Laptop plays, meters on the app move, nothing on the mixer channel",
   "likely_cause": "The channel's input switch is not on USB",
-  "first_try": "Turn it to the right USB letter",
-  "next_try": "Try the other USB port on the mixer",
+  "first_try": "Turn it to the right USB position. On the DJM-A9 that is A or B",
+  "next_try": "Pick the mixer in the app's audio output settings",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-750MK2 operating instructions",
@@ -471,6 +972,35 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The mixer channel only listens to the input its switch is set to. On the DJM-A9 the USB positions are A and B, and they are different ports."
+  ],
+  "other_causes": [
+   {
+    "cause": "The app is sending to another device",
+    "how_to_tell": "The laptop's own speakers play",
+    "what_to_do": "Pick the mixer in the app's audio output settings"
+   },
+   {
+    "cause": "The other socket of the same letter was used first",
+    "how_to_tell": "The USB light for yours is off",
+    "what_to_do": "Pull the other cable, or move to the other letter"
+   },
+   {
+    "cause": "The driver is missing",
+    "how_to_tell": "The USB light blinks slowly",
+    "what_to_do": "Install it"
+   }
+  ],
+  "see_rows": [
+   "channel-input",
+   "ns-usb-mixer",
+   "lc-djm-usb"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf"
   ]
  },
  {
@@ -495,7 +1025,7 @@
   "symptom": "USB-C plug fits and nothing happens",
   "likely_cause": "Not every USB-C cable or port does the same job",
   "first_try": "Try another USB-C port, then another cable",
-  "next_try": "Use a USB-A to USB-B cable with an adapter you know works",
+  "next_try": "Take out any dock and plug straight in",
   "sources": [
    {
     "title": "Apple: Identify the ports on your Mac",
@@ -509,6 +1039,35 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "USB-C is a shape, not a job. The port, the cable and the gear each have to support the same thing."
+  ],
+  "other_causes": [
+   {
+    "cause": "Dirt in the port",
+    "how_to_tell": "The plug does not go all the way in",
+    "what_to_do": "Microsoft says to clean it with compressed air"
+   },
+   {
+    "cause": "It is going through a dock",
+    "how_to_tell": "It works straight into the laptop",
+    "what_to_do": "Leave the dock out"
+   },
+   {
+    "cause": "Windows says the USB device is not recognized",
+    "how_to_tell": "There is an error code in Device Manager",
+    "what_to_do": "Note the code and look it up on Microsoft's page"
+   }
+  ],
+  "see_rows": [
+   "lc-allow",
+   "lc-cable",
+   "us-hub"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/fix-usb-c-problems-in-windows-f4e0e529-74f5-cdae-3194-43743f30eed2",
+   "https://support.apple.com/en-us/109523"
   ]
  },
  {
@@ -516,8 +1075,8 @@
   "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-djay-out",
   "symptom": "djay plays one deck on the left and one on the right",
   "likely_cause": "Mixer mode is wrong",
-  "first_try": "Settings, Audio Devices. Change the mixer mode back",
-  "next_try": "Match it to the gear. Internal for most controllers, external for a mixer",
+  "first_try": "Settings, Audio Devices. Press Reset to Defaults",
+  "next_try": "Match the mixer mode to the gear. Internal for most controllers, external for a mixer",
   "sources": [
    {
     "title": "Algoriddim: How to set up audio and pre-cueing in djay",
@@ -525,6 +1084,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "In external mode djay sends each deck out on its own, for a real mixer to put together. In internal mode djay does the mixing. The wrong one puts decks on one side, or out of the wrong outputs."
+  ],
+  "other_causes": [
+   {
+    "cause": "Split Output is on",
+    "how_to_tell": "The room hears one side and the headphone cue comes out of the other",
+    "what_to_do": "Turn it off unless you use a split cable"
+   }
+  ],
+  "see_rows": [
+   "ns-djay-route",
+   "ns-one-side"
+  ],
+  "more_to_try": [
+   "If it is still wrong after Reset to Defaults, pick the main output again."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/first-steps/audio-setup"
   ]
  }
 ]

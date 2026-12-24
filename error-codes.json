@@ -225,7 +225,7 @@
   "exact_text": "E-8301, E-8302 or E-8303 PLAYER ERROR",
   "product": "CDJ-2000",
   "what_it_means": "A disc that cannot be played",
-  "what_to_do": "Clean or change the disc",
+  "what_to_do": "Change the disc",
   "sources": [
    {
     "title": "Pioneer CDJ-2000 manual, error messages, on ManualsDir",
@@ -272,7 +272,7 @@
   "url": "https://patch.cold.fyi/deck-acting-up/#ec-8306-2000",
   "exact_text": "E-8306 NO FILE",
   "product": "CDJ-2000",
-  "what_it_means": "The track is in the playlist and not on the stick",
+  "what_it_means": "The track is in the playlist and has been deleted from the stick or card",
   "what_to_do": "Load another. Export the stick again later",
   "sources": [
    {
@@ -288,8 +288,8 @@
   "url": "https://patch.cold.fyi/deck-acting-up/#ec-9101",
   "exact_text": "E-9101 MECHANICAL TIMEOUT",
   "product": "CDJ-2000NXS",
-  "what_it_means": "The disc drive did not finish loading or ejecting",
-  "what_to_do": "Power off and on. Then service",
+  "what_it_means": "The disc drive did not finish loading or ejecting in time",
+  "what_to_do": "Service, if it comes back",
   "sources": [
    {
     "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",

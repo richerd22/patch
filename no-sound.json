@@ -263,7 +263,7 @@
   "id": "ns-hdmi",
   "url": "https://patch.cold.fyi/no-sound/#ns-hdmi",
   "symptom": "Laptop sound vanished when the projector or screen was plugged in",
-  "likely_cause": "The computer picked the display as its sound output",
+  "likely_cause": "The computer may be using the display as its sound output, and the display may have no speakers",
   "first_try": "Pick the audio interface again as the output",
   "next_try": "Set it as the default device in the system sound settings",
   "sources": [

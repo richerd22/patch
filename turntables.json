@@ -3,8 +3,8 @@
   "id": "tt-hum",
   "url": "https://patch.cold.fyi/turntables-dvs/#tt-hum",
   "symptom": "Turntable hums",
-  "likely_cause": "The ground wire is off, or on the wrong post",
-  "first_try": "Screw the ground wire to the mixer's ground post",
+  "likely_cause": "The ground wire is off",
+  "first_try": "Connect the ground wire to the mixer",
   "next_try": "Move power leads and lights away from the audio cable. See hum and buzz",
   "sources": [
    {
@@ -19,15 +19,39 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Both manuals say to connect the ground wire or you will hear power hum."
+  ],
+  "other_causes": [
+   {
+    "cause": "A lamp or another power cord is close to the audio cable",
+    "how_to_tell": "One is lying next to it",
+    "what_to_do": "Get them as far apart as you can"
+   },
+   {
+    "cause": "The turntable has no ground wire",
+    "how_to_tell": "The PLX-500 manual does not mention one. Its hum advice is only about nearby lamps and cords",
+    "what_to_do": "Move the power cords"
+   }
+  ],
+  "see_rows": [
+   "hb-turntable",
+   "hb-neon"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-500_User_Manual.pdf"
   ]
  },
  {
   "id": "tt-nosound",
   "url": "https://patch.cold.fyi/turntables-dvs/#tt-nosound",
   "symptom": "No sound from one turntable",
-  "likely_cause": "Headshell is loose, or its contacts are dirty",
-  "first_try": "Stop the platter. Take the headshell off, wipe the contacts, screw it back tight",
-  "next_try": "Swap headshells between the two decks. If the fault moves, it is the headshell or needle",
+  "likely_cause": "Headshell is loose, or a plug is loose or dirty",
+  "first_try": "Channel down. Take the headshell off, wipe the contacts, screw it back tight",
+  "next_try": "Push the audio plugs home, and wipe them first",
   "sources": [
    {
     "title": "Pioneer DJ: PLX-1000 manual",
@@ -41,6 +65,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The signal goes through the headshell and the audio plugs. The manuals point at both, loose or dirty."
+  ],
+  "other_causes": [
+   {
+    "cause": "The audio cable is loose",
+    "how_to_tell": "Push the plugs home at both ends",
+    "what_to_do": "Wipe the plugs before you put them back"
+   },
+   {
+    "cause": "The mixer channel is on the wrong input",
+    "how_to_tell": "Another turntable works on that channel",
+    "what_to_do": "Match the switch to PHONO or LINE"
+   }
+  ],
+  "see_rows": [
+   "channel-input",
+   "tt-quiet",
+   "tt-one"
+  ],
+  "when_to_stop": [
+   "The manual wants the amplifier off when you take a headshell off or put one on. At volume it can damage a speaker. If you cannot do that, take the channel down all the way first."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-500_User_Manual.pdf"
   ]
  },
  {
@@ -63,6 +115,30 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "With the turntable's switch on PHONO, the mixer needs a phono input. Without one you do not get enough volume or quality."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mixer has no phono input",
+    "how_to_tell": "There is no PHONO socket on it",
+    "what_to_do": "Set the turntable's switch to LINE and use the line input"
+   },
+   {
+    "cause": "Dirty or loose plugs",
+    "how_to_tell": "It comes up when you push the plug",
+    "what_to_do": "Clean and reseat them"
+   }
+  ],
+  "see_rows": [
+   "tt-loud",
+   "tt-nosound",
+   "channel-trim"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-500_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf"
   ]
  },
  {
@@ -85,6 +161,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Some turntables have a phono preamp inside. If it is on and the mixer adds its own, the signal is far too strong. On the DJM-A9 the trim then does nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop's sound box is line level",
+    "how_to_tell": "It sits between the turntable and the mixer",
+    "what_to_do": "Plug it into LINE"
+   }
+  ],
+  "see_rows": [
+   "sw-phono-line",
+   "sw-line-phono",
+   "tt-quiet"
+  ],
+  "more_to_try": [
+   "If the turntable has no switch and a preamp inside, use the mixer's LINE sockets."
+  ],
+  "when_to_stop": [
+   "The PLX-500 manual warns against a phono input while its switch is on LINE. Bring the channel down before you touch the switch."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-500_User_Manual.pdf"
   ]
  },
  {
@@ -107,15 +208,49 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The manuals put the wrong stylus pressure first. The right number belongs to the cartridge, not to the turntable."
+  ],
+  "other_causes": [
+   {
+    "cause": "The record is warped or scratched",
+    "how_to_tell": "It jumps on that record only",
+    "what_to_do": "Play another record"
+   },
+   {
+    "cause": "Dust on the needle",
+    "how_to_tell": "You can see it on the tip",
+    "what_to_do": "Brush it off softly"
+   },
+   {
+    "cause": "The arm is at the wrong height",
+    "how_to_tell": "It is not level with the needle on the record",
+    "what_to_do": "Set the height, then lock it"
+   }
+  ],
+  "see_rows": [
+   "tt-dust",
+   "tt-stuck",
+   "dv-skip",
+   "co-vibration"
+  ],
+  "more_to_try": [
+   "The cartridge that comes with the PLX-500 wants 3 to 4 grams. For any other, go by its own maker."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-500_User_Manual.pdf"
   ]
  },
  {
   "id": "tt-dust",
   "url": "https://patch.cold.fyi/turntables-dvs/#tt-dust",
-  "symptom": "Needle slides, or sounds fuzzy",
+  "symptom": "Needle jumps and there is dust on the tip",
   "likely_cause": "Dust on the stylus",
   "first_try": "Lift the arm. Brush the tip softly",
-  "next_try": "Swap the stylus",
+  "next_try": "Clean the record too",
   "sources": [
    {
     "title": "Pioneer DJ: PLX-1000 manual",
@@ -129,6 +264,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The manuals list a dirty tip as a reason for the needle jumping."
+  ],
+  "other_causes": [
+   {
+    "cause": "The weight is wrong",
+    "how_to_tell": "The tip is clean and it still slides",
+    "what_to_do": "Set the balance weight again"
+   }
+  ],
+  "see_rows": [
+   "tt-skip"
+  ],
+  "more_to_try": [
+   "Do it with the headshell off. Use a soft brush, such as a writing brush, and clean the record too."
+  ],
+  "when_to_stop": [
+   "Channel down before you touch the needle or the headshell. The manual says the amplifier should be off for the headshell."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf"
   ]
  },
  {
@@ -173,6 +331,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The manuals give two reasons. The arm is not balanced level, or the pressure is not set for this cartridge."
+  ],
+  "other_causes": [
+   {
+    "cause": "The arm lifter is up",
+    "how_to_tell": "The small lever is raised",
+    "what_to_do": "Lower it"
+   }
+  ],
+  "see_rows": [
+   "tt-skip"
+  ],
+  "more_to_try": [
+   "To balance it, lower the lifter, set anti-skating to 0, and turn the weight until the arm sits level by itself. Then set the pressure for the cartridge."
+  ],
+  "when_to_stop": [
+   "Do not let the needle tip hit the platter while you do this."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf"
   ]
  },
  {
@@ -201,9 +382,9 @@
   "id": "tt-one",
   "url": "https://patch.cold.fyi/turntables-dvs/#tt-one",
   "symptom": "One side only",
-  "likely_cause": "A bad contact in the headshell, the wires or the RCA plug",
-  "first_try": "Turn the headshell collar off and on",
-  "next_try": "Swap headshells. Then swap RCA plugs left to right at the mixer",
+  "likely_cause": "A bad connection at the cartridge or in the cable",
+  "first_try": "Channel down. Take the headshell off and put it back",
+  "next_try": "Check the audio plugs, then try another headshell",
   "sources": [
    {
     "title": "Pioneer DJ: PLX-1000 manual",
@@ -217,6 +398,34 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "One side has lost its contact, at the cartridge, the headshell or the cable. In Traktor the scope says the same thing, with one channel missing."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is the PA and not the turntable",
+    "how_to_tell": "Every source plays on one side",
+    "what_to_do": "Go to the one-side row"
+   },
+   {
+    "cause": "Dirty plugs",
+    "how_to_tell": "They look dull or dirty",
+    "what_to_do": "Clean them before you plug in again"
+   }
+  ],
+  "see_rows": [
+   "ns-one-side",
+   "tt-nosound",
+   "dv-onechan"
+  ],
+  "when_to_stop": [
+   "The manual wants the amplifier off when a headshell comes off or goes on. At the least, take the channel down."
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf"
   ]
  },
  {
@@ -224,8 +433,8 @@
   "url": "https://patch.cold.fyi/turntables-dvs/#tt-nopower",
   "symptom": "Turntable is dead",
   "likely_cause": "Power lead or switch",
-  "first_try": "Push the lead in at both ends. Check the switch",
-  "next_try": "Try another socket",
+  "first_try": "Push the lead in at both ends",
+  "next_try": "Check the switch. On the PLX-CRSS12 it is on the back",
   "sources": [
    {
     "title": "Pioneer DJ: PLX-1000 manual",
@@ -239,13 +448,39 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The makers list two things here, the cord and the switch."
+  ],
+  "other_causes": [
+   {
+    "cause": "The switch is somewhere you did not look",
+    "how_to_tell": "On the PLX-CRSS12 the power button is on the back",
+    "what_to_do": "Press it"
+   },
+   {
+    "cause": "The strip is off",
+    "how_to_tell": "Other things on it are dark",
+    "what_to_do": "Look at its breaker"
+   }
+  ],
+  "see_rows": [
+   "power-loose"
+  ],
+  "when_to_stop": [
+   "If the cord and the switch are good and it is still dead, it goes to a service center."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
   "id": "tt-static",
   "url": "https://patch.cold.fyi/turntables-dvs/#tt-static",
-  "symptom": "Turntable acts oddly after a shock",
-  "likely_cause": "Static",
+  "symptom": "Turntable acts oddly for no reason",
+  "likely_cause": "Static, or some other outside influence",
   "first_try": "Turn it off, wait a minute, turn it on",
   "next_try": "",
   "sources": [
@@ -271,6 +506,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Bring it from the cold into a warm room and water drops form inside. It will not work right until they dry."
+  ],
+  "other_causes": [
+   {
+    "cause": "The air conditioning is blowing on it",
+    "how_to_tell": "It is summer and the unit sits under a vent",
+    "what_to_do": "Move it"
+   }
+  ],
+  "see_rows": [
+   "tt-static",
+   "tt-nopower"
+  ],
+  "when_to_stop": [
+   "Do not switch it on to hurry it up. The manual says to leave the power off for the whole wait."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf"
   ]
  }
 ]

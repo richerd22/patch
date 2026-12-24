@@ -3,7 +3,7 @@
   "id": "sb-mac-acc",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-acc",
   "setting": "Mac: Allow accessories to connect",
-  "what_it_does_to_a_set": "Asks before a controller or stick can connect. Does it with the lid open and the Mac unlocked",
+  "what_it_does_to_a_set": "Asks before new gear can connect. The Mac has to be unlocked to allow it",
   "where_to_change_it": "System Settings, Privacy & Security, Accessories. \"Automatically allow when unlocked\" is the easy one for a gig",
   "sources": [
    {
@@ -18,8 +18,8 @@
   "id": "sb-mac-lpm",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-lpm",
   "setting": "Mac: Low Power Mode",
-  "what_it_does_to_a_set": "Slows the machine to save power",
-  "where_to_change_it": "System Settings, Battery",
+  "what_it_does_to_a_set": "Cuts the energy the Mac uses to make the battery last",
+  "where_to_change_it": "System Settings, Battery. Pick Automatic, or High Power if the Mac has it",
   "sources": [
    {
     "title": "Apple: Use Low Power Mode",
@@ -69,7 +69,7 @@
   "id": "sb-mac-gpu",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-gpu",
   "setting": "Mac: Automatic graphics switching, on models that have it",
-  "what_it_does_to_a_set": "Blurry waveforms, then a crash or a dropout, in Traktor Pro 4",
+  "what_it_does_to_a_set": "Native Instruments links chip switching to blurry waveforms, then a crash or a dropout, in Traktor Pro 4",
   "where_to_change_it": "System Settings, Battery, Options. Turn it off",
   "sources": [
    {
@@ -90,7 +90,7 @@
   "id": "sb-mac-upd",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-upd",
   "setting": "Mac: automatic updates",
-  "what_it_does_to_a_set": "Downloads and installs on its own when the power is in",
+  "what_it_does_to_a_set": "Can download and install on its own. On a laptop it downloads when the power is in",
   "where_to_change_it": "System Settings, General, Software Update. The button next to Automatic Updates",
   "sources": [
    {
@@ -105,7 +105,7 @@
   "id": "sb-mac-focus",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-focus",
   "setting": "Mac: notifications",
-  "what_it_does_to_a_set": "Pings go out of the PA if the Mac's own sound does",
+  "what_it_does_to_a_set": "They come up during the set",
   "where_to_change_it": "System Settings, Focus. Set one that turns on when the DJ app opens",
   "sources": [
    {
@@ -120,8 +120,8 @@
   "id": "sb-mac-corner",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-corner",
   "setting": "Mac: hot corners",
-  "what_it_does_to_a_set": "A quick move into a corner opens something over the app. The bottom right one opens a Quick Note unless you change it",
-  "where_to_change_it": "System Settings, Desktop & Dock, Hot Corners. Set them to nothing",
+  "what_it_does_to_a_set": "Moving the pointer into a corner starts something. The bottom right one opens a Quick Note unless you change it",
+  "where_to_change_it": "System Settings, Desktop & Dock, Hot Corners",
   "sources": [
    {
     "title": "Apple: Hot corners",
@@ -135,12 +135,18 @@
   "id": "sb-win-usb",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-usb",
   "setting": "Windows: USB selective suspend",
-  "what_it_does_to_a_set": "Turns a USB port off to save power. The controller drops out",
+  "what_it_does_to_a_set": "Suspends a USB port to save power. MOTU and Native Instruments say to turn it off for USB audio. Microsoft recommends leaving it on",
   "where_to_change_it": "Edit power plan, Advanced, USB settings. Disable",
   "sources": [
    {
     "title": "MOTU: Troubleshooting Windows audio",
     "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
     "kind": "maker",
     "opened": "2026-12-24"
    },
@@ -156,12 +162,18 @@
   "id": "sb-win-hub",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-hub",
   "setting": "Windows: USB Root Hub power saving",
-  "what_it_does_to_a_set": "Same",
+  "what_it_does_to_a_set": "Lets Windows turn a USB hub off to save power",
   "where_to_change_it": "Device Manager, each USB Root Hub, Power Management. Untick \"Allow the computer to turn off this device\"",
   "sources": [
    {
     "title": "MOTU: Troubleshooting Windows audio",
     "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -186,18 +198,12 @@
   "id": "sb-win-power",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-power",
   "setting": "Windows: power mode",
-  "what_it_does_to_a_set": "On Best power efficiency it runs slower",
+  "what_it_does_to_a_set": "Best power efficiency saves battery. Best performance gives the most speed",
   "where_to_change_it": "Settings, System, Power & battery. Best performance",
   "sources": [
    {
     "title": "Microsoft: Change the power mode",
     "url": "https://support.microsoft.com/en-us/windows/change-the-power-mode-for-your-windows-pc-c2aff038-22c9-f46d-5ca0-78696fdf2de8",
-    "kind": "maker",
-    "opened": "2026-12-24"
-   },
-   {
-    "title": "Native Instruments: Windows tuning tips for audio",
-    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -207,8 +213,8 @@
   "id": "sb-win-upd",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-upd",
   "setting": "Windows: updates",
-  "what_it_does_to_a_set": "Restarts by itself to finish one",
-  "where_to_change_it": "Settings, Windows Update, Pause updates. Pick a date after the gig",
+  "what_it_does_to_a_set": "Can restart the laptop to finish one",
+  "where_to_change_it": "Settings, Windows Update, Pause updates. Pick a date after the gig. 35 days is the most",
   "sources": [
    {
     "title": "Microsoft: Pause updates in Windows",
@@ -222,8 +228,8 @@
   "id": "sb-win-dnd",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-dnd",
   "setting": "Windows: notifications",
-  "what_it_does_to_a_set": "Pop-ups and pings",
-  "where_to_change_it": "Settings, System, Notifications. Turn on Do not disturb",
+  "what_it_does_to_a_set": "Banners on the screen",
+  "where_to_change_it": "Open the notification center and click the bell. Do not disturb stays on until you turn it off",
   "sources": [
    {
     "title": "Microsoft: Notifications and do not disturb",
@@ -237,7 +243,7 @@
   "id": "sb-win-default",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-default",
   "setting": "Windows: default speaker",
-  "what_it_does_to_a_set": "Windows grabs the controller for system sounds and the DJ app cannot have it",
+  "what_it_does_to_a_set": "Windows can take the controller as its default sound card, and VirtualDJ may then not connect to it",
   "where_to_change_it": "Control Panel, Sound. Make the laptop's own speakers the default",
   "sources": [
    {
@@ -252,7 +258,7 @@
   "id": "sb-win-excl",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-excl",
   "setting": "Windows: exclusive mode",
-  "what_it_does_to_a_set": "One app takes the sound card and others go quiet. It helps on some machines and hurts on others",
+  "what_it_does_to_a_set": "Lets one app take full control of the sound card. It helps on some machines and causes dropouts on others",
   "where_to_change_it": "Control Panel, Sound, the device, Properties, Advanced. Try it both ways",
   "sources": [
    {
@@ -273,7 +279,7 @@
   "id": "sb-ios-lpm",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-ios-lpm",
   "setting": "iPhone and iPad: Low Power Mode",
-  "what_it_does_to_a_set": "Slows djay down",
+  "what_it_does_to_a_set": "Can slow djay down",
   "where_to_change_it": "Settings, Battery",
   "sources": [
    {
@@ -288,7 +294,7 @@
   "id": "sb-sync",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-sync",
   "setting": "Dropbox, OneDrive, iCloud Drive",
-  "what_it_does_to_a_set": "Upload in the middle of a set and break up the audio",
+  "what_it_does_to_a_set": "Syncing can interrupt the audio",
   "where_to_change_it": "Pause each one before you play",
   "sources": [
    {

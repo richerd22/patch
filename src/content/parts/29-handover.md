@@ -1,6 +1,6 @@
 ## The handover
 
-Two DJs, one mixer, music still playing. Two things go wrong. A cable gets pulled, or a knob is where the last person needed it.
+Two DJs, one mixer, music still playing. Two things to watch for. A cable gets pulled, or a knob is where the last person needed it.
 
 [[TREE:handover-tree|You just took over and there is no sound]]
 
@@ -17,7 +17,7 @@ Two DJs, one mixer, music still playing. Two things go wrong. A cable gets pulle
 | id | Symptom | Likely cause | First try | Next try | Source |
 |---|---|---|---|---|---|
 | ho-pulled | Music stopped while somebody was plugging in | They pulled a cable from the deck that was playing | Put it back | Play from the other deck while you look | ho-cf ho-hh |
-| ho-mixeroff | Mixer went dark during the change | Its power lead came out. It takes a few seconds to start again | Push the lead in. Master level down first | Wait for it to start before you touch anything else | ho-cf yam-live1 |
+| ho-mixeroff | Mixer went dark during the change | Its power lead may have come out. It takes a few seconds to start again | Master level down, then push the lead in | Wait for it to start before you touch anything else | ho-cf bd-stage |
 | ho-loop | A deck repeats a few beats after someone reached behind it | The LINK cable or stick it was playing from is out. This is Emergency Loop | Mix to the other deck | Put the cable back, then load a new track | cdj3k-man ho-cf |
 | ho-stick | The last DJ's track stopped when you pulled a stick | A deck was playing from that stick, maybe over link | Ask which stick is whose before you pull one | Hold USB STOP until its light stops blinking, then pull | cdj3k-man |
 | ho-xf | You bring your fader up and nothing comes out | The last DJ used the crossfader and it is on the far side | Move the crossfader to the middle | Set the channel to THRU | ho-hh djma9-man |

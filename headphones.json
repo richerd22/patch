@@ -205,6 +205,12 @@
     "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: headphone and output setup",
+    "url": "https://www.djuced.com/?p=7464",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ],
   "why": [
@@ -243,7 +249,7 @@
   "symptom": "Nothing at all, every setting looks right",
   "likely_cause": "Dead headphones or adapter",
   "first_try": "Try another pair in the same socket",
-  "next_try": "Try the headphones on a phone. If they work, the mixer's socket is the fault",
+  "next_try": "Try the headphones on a phone. If they work, the mixer's socket may be the fault",
   "sources": [
    {
     "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
@@ -327,7 +333,7 @@
   "id": "hp-in-master",
   "url": "https://patch.cold.fyi/headphones/#hp-in-master",
   "symptom": "The room hears your cue",
-  "likely_cause": "Speakers are plugged into the wrong output pair, or the software sends both to one pair",
+  "likely_cause": "Speakers are plugged into the wrong output pair, or surround sound software on Windows is mixing the outputs up",
   "first_try": "Check the speakers are on the master output",
   "next_try": "On Windows with a Hercules controller, install its ASIO driver and pick ASIO, not WASAPI",
   "sources": [
@@ -348,8 +354,8 @@
  {
   "id": "hp-fx",
   "url": "https://patch.cold.fyi/headphones/#hp-fx",
-  "symptom": "Echo or reverb is in the room but not in your headphones",
-  "likely_cause": "The effect is applied after the fader. Cue is taken before it",
+  "symptom": "DJUCED: echo or reverb is in the room but not in your headphones",
+  "likely_cause": "DJUCED adds those effects after the fader. Cue is taken before it",
   "first_try": "Turn on the master cue and bring the cue/master knob toward master",
   "next_try": "Leave it. The effect is working",
   "sources": [

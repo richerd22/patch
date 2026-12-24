@@ -1,0 +1,529 @@
+@us-nothing
+why: The deck reads plain USB storage and not much else. It has to be a drive, in a format the deck knows, pushed all the way in, with nothing in between. {cdj3k-man xdj1000}
+also: The stick is on an extension cable :: It is not plugged into the deck itself :: Take the extension out. The CDJ-3000X manual says it can break the connection {cdj3x}
+also: The stick is in a format the deck does not read :: It is NTFS, or exFAT on an older deck :: Play it in another deck, or from the laptop {xdj1000 rb-c-trouble-shooting-7}
+also: The stick is split into partitions :: Somebody divided it up on a computer. The deck uses one part only :: Use another stick {xdj1000 xdjan-man}
+also: It is a card reader with a card in it :: It is not an ordinary stick :: Some decks do not work with those. Use a plain stick {xdj1000 xdjan-man}
+see: us-exfat us-ntfs us-blink us-hub
+fix: Press SOURCE and see if the stick is in the list. If it is there, the deck has found it and you only have to pick it. {cdj3k-man}
+stop: Pioneer DJ says some sticks may not work with a deck even when the format is right. If a second stick works, leave the first one alone tonight. {cdj3k-man cdj3x}
+
+@us-exfat
+why: exFAT works only on a list of newer Pioneer DJ equipment. The rest cannot open the stick, so no tracks appear. {rb-c-trouble-shooting-7 rb-faqlist}
+also: It was exported for a different library :: The older deck sees the stick and shows folders and no playlists :: That is the library, not the format {cdj3k-man rb-730sync}
+also: The stick is loose or on a hub :: It fails in the newer deck too :: Plug it straight in {cdj3k-man}
+see: us-old-nolib us-nothing us-ntfs
+fix: FAT32 is on the list for the CDJ-3000, CDJ-3000X, XDJ-1000MK2 and XDJ-AZ. It is the safe choice for a deck you have not met. {cdj3k-man cdj3x xdj1000 xdjaz}
+
+@us-ntfs
+why: The manuals name NTFS as the one the decks do not support. What they do read is FAT16, FAT32 and HFS+, and exFAT on newer models. {cdj3x xdj1000}
+also: The stick is split into partitions :: It was divided up on a computer :: The XDJ-1000MK2 uses the first part, or the part with the rekordbox library {xdj1000}
+see: us-exfat us-nothing
+fix: The laptop can stay in use. Over a network cable, rekordbox in EXPORT mode can hand tracks to the decks. {cdj3x rb-ts6}
+
+@us-denon-fs
+why: Denon DJ recommends exFAT. HFS+, a Mac format, is supported on the SC6000 and SC6000M only. {engine54}
+also: The file type is not supported :: The drive opens and one track fails :: The players take MP3, AAC, WAV, AIFF, FLAC, ALAC, MP4 and Ogg Vorbis {engine54}
+see: ln-denon us-engine-eject
+fix: If the drive opens in one networked player, the other players can load its tracks from there. {engine54}
+fix: Engine DJ on a computer on the same network can also share its library with the players. Look for it under Source. The computer has to confirm. {engine54}
+
+@us-onelib
+why: rekordbox has kept two libraries on a stick, an old and a new. These decks look only for the new one. OneLibrary and Device Library Plus are two names for it. {rb-730sync rb-c-trouble-shooting-7}
+also: The stick was filled by hand :: No deck shows playlists, new or old :: There is no library on it to convert. Export from rekordbox {cdj3k-man}
+also: rekordbox is an old version :: You cannot find OneLibrary under the stick's name :: In version 6 it is called Device Library Plus. Update from the Help menu {rb-ts6}
+see: us-noplaylist ln-mixeds us-old-nolib
+fix: rekordbox 7.3.0 and later does it for you. Plug the stick in and it syncs both libraries. {rb-730sync}
+stop: Converting overwrites any OneLibrary already on the stick. Playlists and history that were only in there are lost. If the stick has been used on one of these decks, ask its owner first. {rb-c-trouble-shooting-7}
+
+@us-noplaylist
+why: Playlists live in the library that rekordbox writes on export. A stick without that library still plays. The deck shows it as folders and files. {cdj3k-man}
+also: The library is the wrong kind for this deck :: The same stick shows playlists on another model :: Convert or sync it in rekordbox {rb-730sync rb-c-trouble-shooting-7}
+also: Files are buried too deep :: Some folders seem to stop short :: The deck reads eight levels down. Deeper files will not play {cdj3k-man}
+see: us-onelib us-old-nolib
+fix: Quantize, Beat Sync and Key Sync need a track that rekordbox has analyzed. Plan to mix by hand. {cdj3k-man}
+fix: Up to 100 tracks go on the Tag List. Highlight one and press TAG TRACK. That gives you a short list for the set. {cdj3k-man}
+
+@us-old-nolib
+why: The CDJ-3000, the CDJ-2000NXS2 and the XDJ-1000MK2 read Device Library. A stick made only for OneLibrary has nothing they recognize. {rb-730sync}
+also: The stick is exFAT :: The older deck does not see the stick at all :: It is the format, not the library {rb-c-trouble-shooting-7}
+also: The stick was never exported :: Newer decks show no playlists either :: Browse by folder {cdj3k-man}
+see: us-exfat us-noplaylist us-onelib
+fix: After the update to 7.3.0 or later, plug the stick in once. The sync is automatic and the update is free. {rb-730sync}
+
+@us-cannotplay
+why: The deck found the file and could not read it. The maker's first guess is a damaged file. {cdj3x xdj1000}
+also: The file type is wrong for this deck :: The code is E-8304 or E-8305 :: Load something else {cdj3x xdj1000}
+also: Copy protection :: Other files play and this one never does :: It will not play on any of these decks {cdj3k-man xdj1000}
+also: The deck had a firmware update in December 2026 :: It is a CDJ-3000 and several good tracks fail :: See the firmware row {rb-vuln2}
+see: us-unsupported us-drm nu-cdj364
+stop: If the same code comes back after you have tried another file, the manual sends you to the shop you bought the deck from. {xdj1000}
+
+@us-unsupported
+why: What a deck plays depends on the model. FLAC and Apple Lossless play on some and not on others. 88.2 and 96 kHz files play on fewer still. {rb-faqlist}
+also: The file is damaged :: The code is E-8302 :: Try another copy {cdj3x xdj1000}
+also: It is a high sample rate file :: Other files of the same type play :: It needs a CDJ-3000, CDJ-3000X, CDJ-2000NXS2, CDJ-TOUR1, OPUS-QUAD or XDJ-AZ {rb-faqlist}
+see: us-cannotplay ec-8304-new
+fix: MP3, AAC, WAV and AIFF at 44.1 or 48 kHz play on everything on Pioneer DJ's list. Keep copies like that for older booths. {rb-faqlist}
+stop: Do not rename the file to a different type. rekordbox treats it as a new file and the old cue points and waveform no longer fit. {rb-faqlist}
+
+@us-slow
+why: The deck goes through what is on the stick. Many folders and files take time. Files that are not music take time too. {cdj3k-man xdj1000}
+also: It is a USB hard disk :: The manual mentions slow reading for these and for flash sticks :: Same cure. Clear it out {cdj3k-man}
+see: us-nothing us-cuegone
+fix: Split up very big folders. The deck shows only the first 10,000 files or folders in any one folder. {cdj3k-man}
+stop: While the light blinks the deck is talking to the stick. Pulling it then can wipe the library data or make the stick unreadable. {cdj3k-man cdj3x}
+
+@us-blink
+why: The stick pulled too much current. The deck cut its power and stopped talking to it. {cdj3x xdjaz}
+also: The deck is just reading :: The light also blinks when all is well and the stick shows up on the screen :: Wait for it {cdj3x}
+see: us-slow us-nothing
+fix: If the deck ignores the next stick too, turn it off and on. {cdj3x xdj1000}
+stop: Do not try the same stick in the next deck. The maker says not to use it again. {cdj3x xdjaz}
+
+@us-readonly
+why: Cue points and loops are written on the card or stick. It needs to be unlocked, have free space, and have a slot left for that track. {cdj3k-man}
+also: The stick is full :: An XDJ-1000MK2 says USB FULL. It says the same for a locked stick :: Free some space {xdj1000}
+also: The track has ten points already :: An XDJ-1000MK2 says CUE/LOOP POINT FULL :: Delete some {xdj1000}
+also: The point was never saved :: You set the cue and did not press MEMORY :: Set it, then press MEMORY {cdj3k-man}
+see: us-cuegone dk-cue
+fix: To delete one, call it up with CUE/LOOP CALL and press DELETE. {cdj3k-man}
+
+@us-cuegone
+why: The deck writes to the stick while the light blinks. Cut it off in the middle and the cues may not show the next time. {cdj3k-man xdj1000}
+also: The cues are there and not called up :: HOT CUE AUTO LOAD is OFF :: Press CALL/DELETE. The buttons with a cue on them blink. Press the ones you want {cdj3k-man}
+also: They were set and not saved :: You did not press MEMORY after setting them :: Set it again and press MEMORY {cdj3k-man}
+also: The card is locked or full :: Nothing new saves either :: See the row on cues that will not save {cdj3k-man}
+see: us-readonly us-slow
+fix: On a CDJ-3000, hold USB STOP until the light stops blinking. A tap is not enough. For an SD card, open the cover and wait for its light. {cdj3k-man}
+
+@us-engine-eject
+why: Networked players share drives. The track may be on another deck than the one you are standing at. {engine54}
+also: The other layer has it :: The SC6000 can hold two tracks, one per layer :: Look at both {engine54}
+see: ln-denon us-denon-fs
+stop: OK in that box ejects the drive and stops the music. Press Cancel unless you are sure that track is not in the room. {engine54}
+
+@us-cloud
+why: The deck shows only tracks that have been uploaded to Dropbox or Google Drive, and only once rekordbox has finished syncing. {cdj3x xdjaz}
+also: The deck is offline :: A CDJ-3000X shows a gray icon for it :: Check the network cable or Wi-Fi {cdj3x}
+also: The cloud service is down :: Dropbox or Google Drive has a fault or maintenance :: Nothing to fix in the booth. Wait, or use a stick {cdj3x xdjaz}
+also: No room on the stick :: A message about space :: See the next row {cdj3x}
+see: us-cloud-space us-stream
+fix: Uploads happen in rekordbox on the laptop or phone, not on the deck. Open it and let it finish. {cdj3x xdjaz}
+
+@us-cloud-space
+why: Every track you load from the cloud is saved for a while on the stick in the deck. A full stick has no room for it. {cdj3x xdjaz}
+also: Your files are big :: A six-minute WAV is about 66 MB, and an MP3 at 320 kbps about 12 MB :: MP3s need less room {xdjaz}
+see: us-cloud us-readonly
+
+@us-stream
+why: Streaming on the deck needs two things, a working internet connection and a subscription that covers it. {cdj3x}
+also: Wi-Fi details are wrong :: The deck cannot join the network :: Check the name, the password and the encryption type {cdj3x}
+also: The router is too far away :: The deck cannot find the network :: Move it closer, or clear what is in the way {cdj3x}
+see: us-cloud co-stream wf-full
+fix: A network cable to a router works as well as Wi-Fi. {cdj3x}
+stop: Do not plug the deck straight into the internet line. It has to sit behind a router. {cdj3x}
+
+@us-wholelib
+why: Moving to version 6 resets the sync settings for the stick. Playlists that were kept in sync can vanish from it. {rb-ts6}
+also: The stick has two libraries that differ :: Different decks show different playlists :: rekordbox 7.3.0 syncs the two {rb-730sync}
+see: us-onelib nu-stick73
+stop: If rekordbox 6 shows "Converting your library" at a time you did not expect, choose Exit. Convert or Empty Library can lose the library for good. {rb-ts6}
+
+@ln-cable
+why: Pioneer DJ's list for link faults is short: player number, cable, switch power, and anything extra on the switch. One deck missing points at that deck's cable or number. {cdj3k-man xdj1000}
+also: Two decks have the same number :: Look at the number in the bottom corner of each screen :: Set one to AUTO {cdj3k-man}
+also: Too many decks :: It is the fifth one, and one of them is from before 2020 :: Take one off {cdj3k-man}
+see: ln-number ln-hub-off ln-toomany
+fix: If the mixer has a LAN port for every deck, skip the switch and go straight in. That is how the maker wants it. {cdj3k-man xdj1000}
+stop: Do not pull a cable while a deck is playing a track from another deck's stick. {cdj3k-man}
+
+@ln-hub-off
+why: The switch joins the decks. When it has no power, every deck is alone. {cdj3k-man xdj1000}
+also: Something else is plugged into it :: There are cables in the switch that do not go to a deck or the mixer :: Take them out {cdj3k-man xdj1000}
+also: The switch does not suit the decks :: It has power and the decks still do not link :: The maker does not promise that every switch works. Try another {xdj1000 cdj3k-man}
+see: ln-cable ln-junk po-strip
+fix: With no spare switch, plug the decks into the mixer's own LAN ports if it has enough. {cdj3k-man}
+fix: Each deck still plays from its own stick. {cdj3k-man}
+
+@ln-number
+why: The number tells the decks apart. It should be the same as the mixer channel that the deck's audio cable goes to. {cdj3k-man}
+also: The number will not change :: A stick or card is in the deck :: Take it out first. The setting is locked while one is in {cdj3k-man}
+also: It is still gray on an XDJ-1000MK2 :: The deck is still linked :: Pull the LAN cable as well, change the number, then plug it back in {xdj1000}
+see: ln-wrongdeck ln-cable
+fix: Hold MENU/UTILITY. PLAYER No. is under PRO DJ LINK. {cdj3k-man}
+stop: Change it between sets. You need the stick out, so nothing can be playing from it. {cdj3k-man}
+
+@ln-wrongdeck
+why: The player number and the audio cable are two separate things. The manual says to make the number match the channel. Nothing does it for you. {cdj3k-man}
+also: The number will not change :: A stick is in the deck :: Take it out, then change it {cdj3k-man}
+see: ln-number mx-input
+fix: Player 1 goes to channel 1, and so on. The number is in the bottom left corner of the screen. {cdj3k-man}
+
+@ln-junk
+why: Link shares files and timing over that switch. Pioneer DJ's advice is to unplug whatever does not need to be there. {cdj3k-man}
+also: The laptop is on two networks :: Its Wi-Fi is on while the cable is in :: Turn off the one the decks do not use {rb-ts6}
+also: Several booths share one network :: It is a large venue with more than one set of linked decks :: Each set needs its own router to keep them apart {cdj3x}
+also: The switch or cable is not up to it :: It is old, or unshielded :: A 1 Gbps switch and shielded CAT5e {cdj3k-man}
+see: ln-slowswitch ln-nonsecure ln-router
+stop: Keep the booth off the venue's Wi-Fi and off any public network. That is also the maker's advice about the 2026 security hole. {rb-c-trouble-shooting-7 rb-vuln2}
+
+@ln-toomany
+why: The limit comes from the oldest deck. One model from before 2020 brings everybody down to four. {cdj3k-man}
+also: Two decks share a number :: You count four or fewer :: Set them to AUTO {cdj3k-man}
+also: It is an XDJ-AZ :: That one links to two players at most :: See its row {xdjaz}
+see: ln-number ln-az ln-denon4
+fix: The number of LAN ports on the mixer counts too. Six decks need a switch and a mixer with enough inputs. {cdj3k-man}
+
+@ln-slowswitch
+why: The CDJ-3000 manual asks for a switch of 1 Gbps or more. The older XDJ-1000MK2 manual asked for 100 Mbps. A switch bought for older decks may be too slow for the new ones. {cdj3k-man xdj1000}
+also: Something else is using the switch :: More cables than decks :: Take them out {cdj3k-man}
+also: The Wi-Fi router is old :: The laptop links over Wi-Fi :: It has to be 802.11n or 802.11ac {cdj3k-man}
+see: ln-junk ln-cable
+fix: Leave the switch out if the mixer has a port for each deck. {cdj3k-man}
+
+@ln-pulled
+why: The deck has run out of track and cannot start the next one. It loops a few beats so that the room does not go quiet. {cdj3k-man xdj1000}
+also: Somebody pressed a loop button :: LOOP RELOOP/EXIT ends it :: That was an ordinary loop {cdj3k-man}
+also: The track has an Active Loop in it :: It starts by itself at the same spot each time :: Press RELOOP/EXIT. It was set in rekordbox {cdj3k-man}
+see: dk-loop ln-cable
+fix: A CDJ-3000X may not loop at all. If the track is already in its memory it plays on, with limits, after the stick is gone. {cdj3x}
+stop: Do not try to mix out on the looping deck itself. Its controls are restricted until you load a track. {cdj3k-man xdj1000}
+
+@ln-laptop
+why: Link works in EXPORT mode only. In PERFORMANCE mode there is no link. {rb-ts6}
+also: Security software is in the way :: You are in EXPORT mode and there is still no button :: Allow the four rekordbox programs {rb-ts6}
+also: Another program holds the port :: Something like a file server runs on the laptop :: Close it and try again {rb-ts6}
+also: There is a router in the chain :: It was turned on after the rest :: Router first, then the others. Or take it out {rb-ts6}
+see: ln-firewall ln-router lc-rb-mode
+
+@ln-firewall
+why: Link needs four programs to get through: rekordbox and three helpers. Block one and the decks may not appear. {rb-ts6}
+also: The laptop is on two networks :: Cable and Wi-Fi are both on :: Turn off the one you do not need {rb-ts6}
+also: Another program uses the same port :: A file server is running on the laptop :: Quit it, then try again {rb-ts6}
+see: ln-laptop ln-usbdriver
+fix: No time for settings. Export to a stick and play from that. {cdj3k-man}
+
+@ln-usbdriver
+why: USB from the laptop to the deck needs its own driver, called LINK Export. The audio driver is a different one. {cdj3k-man xdj1000}
+also: The install was stopped halfway :: You closed it before the end :: Start it again from the beginning {cdj3k-man}
+also: Two laptops are on already :: You are the third, on cable or USB :: Two is the limit by cable or USB. Wi-Fi takes four {cdj3k-man}
+see: ln-laptop ln-firewall
+fix: Before you install, turn the deck off, pull its USB cable and close all programs. You need an administrator login. {cdj3k-man}
+
+@ln-router
+why: The router has to be up before the others look for the network. rekordbox's help page says link may fail if the order is wrong. {rb-ts6}
+also: The laptop is on two networks :: Wi-Fi and cable at once :: Turn one off {rb-ts6}
+also: Internet Sharing is on :: It is a setting on the laptop :: Turn it off and try again {rb-ts6}
+see: ln-junk ln-laptop
+fix: The decks do not need a router to link to each other. The maker's diagrams use a plain switch. You need a router for Wi-Fi or for streaming. {cdj3k-man cdj3x}
+
+@ln-nonsecure
+why: A security hole in link was announced in August 2026. New versions encrypt the connection. When one end is not updated, you get this screen. {rb-c-trouble-shooting-7 rb-vuln2}
+also: The deck will never get the fix :: It is a CDJ-2000NXS2, CDJ-900NXS, XDJ-1000MK2 or XDJ-700 :: That link stays unprotected. Check the names, then OK {rb-vuln2}
+also: A device you do not know is on the network :: The model name is not one in your booth :: Cancel. Follow the cables {rb-c-trouble-shooting-7}
+see: ln-junk nu-unenc nu-cdj364
+fix: Cancel does not only hide the screen. It turns file sharing off, and rekordbox cannot send tracks to the decks. {rb-c-trouble-shooting-7}
+stop: Do not answer it by updating a CDJ-3000 to 3.64. The maker took that version down. {rb-vuln2}
+
+@ln-az
+why: PRO DJ LINK Mode is off from the factory. Until you turn it on, the XDJ-AZ does not connect to other players. {xdjaz}
+also: Its Wi-Fi is in use :: It cannot link to a player while Wi-Fi is on :: Turn Wi-Fi off {xdjaz}
+also: Decks 3 and 4 are gone :: You turned link on :: That is normal. Link takes them away {xdjaz}
+see: ln-toomany ln-cable
+fix: Two players need a switch between them and the XDJ-AZ. Use shielded cable, CAT5e or better. {xdjaz}
+
+@ln-mixeds
+why: The stick can be in any deck. What counts is what is on it. A CDJ-3000X opens the new library only. {cdj3x}
+also: The link itself is down :: The CDJ-3000X does not show the other deck as a source :: Start with the cable and the number {cdj3x}
+see: us-onelib ln-cable
+fix: rekordbox 7.3.0 or later syncs both libraries when you plug the stick in. After that it works on both kinds of deck. {rb-730sync}
+stop: Converting overwrites a OneLibrary that is already on the stick. {rb-c-trouble-shooting-7}
+
+@ln-denon
+why: The players share drives, tempo and other data through the Link port. The Link light is on when that player has a network. {engine54}
+also: There are too many :: It is the fifth :: Four is the limit {engine54}
+also: Sync is off :: The players see each other's drives and the tempo does not follow :: Press Sync on the player that leads, then on the others {engine54}
+see: ln-denon4 us-denon-fs
+fix: The mixer has Link ports 1 to 4. If it is another make of mixer, use an Ethernet hub or a router. {engine54}
+
+@ln-sync
+why: SYNC follows whichever deck is master in the link network. It needs the link, a master, and a track that rekordbox has analyzed. {cdj3k-man}
+also: The deck is not linked :: It does not see the others as sources :: Fix the link first {cdj3k-man}
+also: You nudged the wheel :: The tempo follows and the beats do not line up :: Bending the pitch leaves only the tempo in sync. Press BEAT SYNC off and on {cdj3k-man}
+also: The master stopped :: Pausing the master, or changing its track, can move the master to another deck :: Press MASTER on the one you want {cdj3k-man}
+see: dk-tempo-dead dk-noquant ln-cable
+
+@dk-loop
+why: It is a safety net. The deck got to the end of what it could play and had nothing to go to. It repeats a few beats to avoid silence. {cdj3k-man}
+also: An ordinary loop :: RELOOP/EXIT ends it :: Carry on {cdj3k-man}
+also: An Active Loop saved in the track :: It starts on its own at one spot :: RELOOP/EXIT {cdj3k-man}
+see: ln-pulled us-blink
+fix: If it happened as somebody pulled a stick or a cable, put it back before you load. The track you want may be on it. {cdj3k-man}
+
+@dk-noload
+why: Load lock stops you from replacing the track people are hearing. The factory setting is off, so somebody chose it. {cdj3k-man}
+also: The setting came from a DJ's stick :: It changed after somebody loaded MY SETTINGS :: Set it back in Utility {cdj3k-man}
+also: The file is the problem :: The deck shows a code :: Look the code up {cdj3x}
+also: A CDJ-3000 on firmware 3.64 :: The lock is off and some tracks still do not load :: See the firmware row {rb-vuln2}
+see: us-cannotplay nu-cdj364 dk-settings
+stop: Look at which deck is in the room before you pause anything to get around the lock. Pausing stops the music. {cdj3k-man}
+
+@dk-slip
+why: With slip on, the track runs on in silence while you loop, scratch or pause. When you stop, you hear it from where it has got to. {cdj3k-man}
+also: Slip Reverse :: You used the lever at SLIP REV. That works with the SLIP button off :: Use REV instead {cdj3k-man}
+also: Beat jump :: You pressed BEAT JUMP. It moves by a set number of beats, 16 from the factory :: Press the other direction {cdj3k-man}
+see: dk-reverse dk-pitch
+fix: The SLIP button is lit when it is on and blinks while it is working. On the overall waveform, a white line shows the hidden position. {cdj3k-man}
+
+@dk-touch
+why: In CDJ mode the top of the wheel only bends the speed. Stopping and scratching are for Vinyl mode. {cdj3k-man}
+also: The deck changed with the last DJ :: Jog mode is one of the settings that load from a stick or copy from another deck :: Press JOG MODE {cdj3k-man}
+also: It stops slowly, not at all at first :: The Vinyl light is on :: Look at the TOUCH/BRAKE speed {cdj3k-man}
+see: dk-stops dk-brake
+
+@dk-stops
+why: In Vinyl mode the top of the wheel is a brake. Any press on it stops the track, by hand or by sleeve. {cdj3k-man}
+also: Load of the wheel feels wrong :: It turns too easily or too heavily :: JOG ADJUST sets the weight {cdj3k-man}
+also: The tempo is at the end of WIDE :: Nobody touched the wheel :: Move the slider back {cdj3k-man}
+see: dk-touch dk-tempo-stop
+fix: CDJ mode is the safe one for a DJ who does not scratch. You can still nudge from the top. {cdj3k-man}
+
+@dk-brake
+why: In Vinyl mode the deck slows to a stop like a record. The knob sets how fast. The CDJ-3000 manual says clockwise is faster and counterclockwise is slower. {cdj3k-man}
+also: The knob is set to do something else :: Turning it changes how the track starts, not how it stops :: VINYL SPEED ADJUST in Utility is on RELEASE. Set it to TOUCH {cdj3k-man}
+also: It is a Denon DJ player :: The knob is called Stop Time :: Turn that one {engine54}
+see: dk-touch dk-stops
+
+@dk-tempo-dead
+why: Tempo Reset plays the track at its own speed, wherever the slider is. Beat Sync takes the tempo from the master deck. Both leave the slider with nothing to do. {cdj3k-man}
+also: Sync has just been turned off :: The slider is not at the speed the track is playing :: Move it slowly until the two match. Then it takes over {cdj3k-man}
+also: It is a Denon DJ player on Sync :: Only the lead player's fader does anything :: Turn Sync off on this one, or use the lead {engine54}
+see: ln-sync dk-tempo-wild
+
+@dk-tempo-wild
+why: On WIDE the slider covers plus and minus 100 per cent, in steps of 0.5. On 6 the steps are 0.02. The same movement does far more. {cdj3k-man}
+also: The range came with somebody's settings :: It changed after a DJ loaded MY SETTINGS, or copied settings between decks :: Press the range button {cdj3k-man}
+see: dk-tempo-stop dk-pitch
+fix: Each press goes to the next range: 6, 10, 16, WIDE. The range is on the screen. {cdj3k-man}
+
+@dk-pitch
+why: Speed up a track and the pitch goes up with it, like a record. Master Tempo holds the pitch still. {cdj3k-man}
+also: Key Sync or Key Shift is on :: The pitch is wrong even with the slider at zero :: Press KEY SYNC off, or RESET on the Key Shift screen {cdj3k-man}
+see: dk-key dk-tempo-wild
+fix: MT on the screen means Master Tempo is on. {cdj3k-man}
+
+@dk-key
+why: Key Sync moves the track to a key that fits the master deck. Key Shift moves it by semitones, by hand. {cdj3k-man}
+also: Master Tempo is off :: The key moves when you move the slider :: Turn it on {cdj3k-man}
+see: dk-pitch ln-sync
+fix: Key Shift has its own reset. Touch KEY SHIFT on the waveform screen, then RESET. {cdj3k-man}
+fix: MASTER TEMPO also puts a Key Sync track back to its own key. {cdj3k-man}
+
+@dk-latecue
+why: Quantize holds your press until the nearest beat position. It does the same to reloop and to the reverse lever. {cdj3k-man xdj1000}
+also: The quantize step is big :: It waits a whole beat. That is the factory setting :: Set QUANTIZE BEAT VALUE to 1/2, 1/4 or 1/8 {cdj3k-man}
+also: The cue itself was saved off the beat :: It is wrong with Quantize off too :: Delete it and set it again {cdj3k-man}
+see: dk-noquant dk-reverse
+
+@dk-noquant
+why: These functions work from the beat grid. rekordbox makes the grid when it analyzes the track. A file dragged onto the stick has none. {cdj3k-man}
+also: Quantize is off :: The word QUANTIZE is not on the screen :: Press the button {cdj3k-man}
+also: The grid is wrong :: They work and land in the wrong place :: Hold the rotary selector for Grid Adjust and turn it {cdj3k-man}
+see: us-noplaylist ln-sync
+
+@dk-cue
+why: CUE goes to the last point you set. If there is none, there is nowhere to go. A new cue wipes the one before. {cdj3k-man}
+also: Auto Cue is off :: Tracks used to load with a cue at the first sound :: Hold TIME MODE/AUTO CUE until its light comes on {cdj3k-man}
+also: The saved cue was not called up :: It was stored with MEMORY :: Press CUE/LOOP CALL {cdj3k-man}
+see: us-cuegone us-readonly
+fix: While the track plays, LOOP IN/CUE sets a cue without stopping. {cdj3k-man}
+
+@dk-screen-dark
+why: The deck sleeps only when it has been left alone: no stick, no laptop, no link, for four hours. {cdj3k-man}
+also: Screen saver :: A stick is in, or it is linked. It comes on after 5 minutes with no track, or 100 minutes on pause :: Use any control {cdj3k-man}
+also: It is a CDJ-3000X :: The QUANTIZE button is lit. This model turns itself off after 20 minutes alone :: Use any control. Then set Power Management to Never {cdj3x}
+also: The deck is cold :: It has just come in from outside and been turned on :: Give it time. The brightness comes back {cdj3k-man}
+also: Brightness is turned down :: There is a faint picture :: LCD BRIGHTNESS on the SHORTCUT screen {cdj3k-man}
+see: dk-weird
+
+@dk-touchscreen
+why: The screen has lost its sense of where your finger is. Calibration shows it again. {cdj3k-man xdj1000}
+also: You are using a pen, a nail or a lot of force :: A fingertip works :: Fingertip only, light touch {cdj3k-man}
+see: dk-touch-start dk-weird
+fix: Touch each plus sign as it appears. If it does not move, hold your finger there a little longer. {cdj3k-man}
+fix: You can do without the screen. Turn the rotary selector to move, press it to choose, BACK to go up. {cdj3k-man}
+
+@dk-touch-start
+why: The menu for calibration is on the touch screen, so the XDJ-1000MK2 has a way in from power on. {xdj1000}
+also: You can still use the knob :: The rotary selector moves through the Utility menu :: Pick TOUCH DISPLAY CALIBRATION with it {xdj1000}
+see: dk-touchscreen
+fix: There are 16 points to touch. Press the rotary selector at the end or it is not saved. {xdj1000}
+stop: Do not use a ballpoint pen on it. {xdj1000}
+
+@dk-settings
+why: The deck needs time to store what you changed. Turn it off at once and it may be lost. {cdj3k-man xdj1000}
+also: A DJ loaded their own :: The settings changed in the middle of the night. A stick can carry MY SETTINGS :: Set them back, or load yours {cdj3k-man}
+also: Another deck copied its settings over :: DUPLICATION sends them to all linked players :: Set one deck right and use the same function {cdj3k-man}
+see: dk-noload dk-touch dk-tempo-wild
+fix: Save the house settings on a stick. Pick the stick in SOURCE, press SHORTCUT, then SAVE under MY SETTINGS. Load them at the start of each night. {cdj3k-man}
+
+@dk-weird
+why: The makers put two things first for almost any fault: look at what is connected, then turn the unit off and on. {cdj3k-man cdj3x}
+also: Static :: It froze after a shock :: On an XDJ-1000MK2, leave it off for a full minute {xdj1000}
+also: It is in Emergency Loop :: It repeats a few beats and ignores you :: Load a track {cdj3k-man}
+also: It is in control mode :: It was last used with a laptop's DJ software :: Press SOURCE and pick a stick, then load from it {cdj3k-man}
+also: A Denon DJ player is stuck :: It does not turn off normally :: Hold the power button for 10 seconds. That resets it {engine54}
+see: dk-loop dk-static us-nothing
+stop: If a restart does not cure it, the manual sends you to an authorized service company or the dealer. {cdj3k-man cdj3x}
+
+@dk-static
+why: A static shock can upset the electronics. Taking the power away and giving it back can clear it. {djm750-man djm900n2}
+also: Something it is connected to is at fault :: It comes back with the same cable or unit plugged in :: Check the other gear {cdj3k-man}
+see: dk-weird tt-static
+fix: On the XDJ-1000MK2, the manual says one minute off before you turn it on. {xdj1000}
+stop: Turn the amps or powered speakers off first. Denon DJ gives that order for its own players. {engine54}
+
+@dk-noise
+why: The manual gives two things to check: the connection between the deck and the mixer, and a TV nearby. {cdj3k-man xdj1000}
+also: The channel is too hot :: That channel's meter goes well past 0 dB :: Turn its TRIM down {djma9-man}
+also: The deck is in a phono input :: It is loud and distorted :: Use the line input {xone23-man}
+see: sw-channel-red sw-line-phono co-plug-wiggle
+
+@dk-sizemode
+why: Auto Cue looks for the first sound in each track. A long silence at the start takes it a while. {cdj3k-man}
+also: The deck takes some quiet intros for silence :: AUTO CUE LEVEL is set high :: Pick a lower level in Utility, or MEMORY to use the first saved cue {cdj3k-man}
+see: us-slow dk-cue
+fix: Hold TIME MODE/AUTO CUE to turn it off. The deck remembers that after you turn it off. {cdj3k-man}
+
+@dk-bt
+why: Bluetooth and the 2.4 GHz kind of Wi-Fi use the same part of the air. Use both at once and they can get in each other's way. {xdjaz xdjan-man}
+also: A second phone took over :: The first phone is no longer paired. The XDJ-AZ keeps one device at a time :: Pair the first one again {xdjaz}
+also: It will not connect at all :: Pairing fails :: Turn both the phone and the unit off and on, then pair again. An XDJ-AZ looks for two minutes {xdjaz}
+see: co-bluetooth co-bt-wifi
+fix: On the XDJ-AZ too, set Wi-Fi Frequency to 5GHz, or turn Wi-Fi off. {xdjaz}
+
+@mx-rmx
+why: The unit hangs on the mixer's send and return. Sound goes there only when the mixer has it switched on, for the channel you picked. {djma9-man djmv5-man djm750-man}
+also: The button will not stay on :: DJM-V5: it turns itself off when no unit is connected :: Push the plugs home {djmv5-man}
+also: It is on the wrong return :: The switch is set to USB, for a phone :: Set it to RETURN, or 1/4" JACK {djma9-man djmv5-man djm750-man}
+also: The DJM-A9 is wired for the Return method :: There is no INSERT to press. A channel is set to RETURN :: Bring up that channel's fader {djma9-man}
+see: mx-sendch mx-source mx-sendlevel mx-return-cut
+fix: The lit or blinking button is your sign. On the DJM-A9 and DJM-V5 it blinks when it is on. {djma9-man djmv5-man}
+fix: On a DJM-750MK2 the unit works on the channel picked for Beat FX. Turn the Beat FX channel selector. {djm750-man}
+
+@mx-sendch
+why: The mixer sends one selection to the unit: a channel, a crossfader side, the mic or the master. The others never reach it. {djma9-man djm750-man}
+also: It is a DJM-750MK2 :: There is no separate selector. It follows the Beat FX channel :: Turn that one {djm750-man}
+also: It is a Xone:23 :: Each channel has its own switch, the blue FILTER button :: Press it on the other channel too {xone23-man}
+see: mx-rmx mx-aux-loop
+stop: On MASTER, whatever the unit does happens to the whole room. {djma9-man}
+
+@mx-source
+why: The mixer has two places for effects, the jacks at the back and a USB port for a phone. It listens to one at a time. {djma9-man djmv5-man djm750-man}
+also: INSERT is on and the channel goes silent :: The switch is right and the unit sends nothing back :: See the row on a silent channel {djma9-man}
+see: mx-rmx mx-phone mx-return-cut
+
+@mx-sendlevel
+why: SEND LEVEL sets how much goes to the unit. At the bottom, nothing does. {djma9-man}
+also: Wrong selector :: The knob is up and the unit still sees nothing :: Set SEND CH to a channel that is playing {djma9-man}
+also: The cables are crossed :: SEND goes to the unit's output :: SEND to its input, its output to RETURN {djma9-man xone23-man}
+also: It is a DJM-750MK2 on INSERT :: The LEVEL knob does not change what the unit gets. There it sets what comes back :: Turn it up all the same {djm750-man}
+see: mx-rmx mx-sendch mx-fxdist
+
+@mx-return-cut
+why: Insert replaces the channel's own sound with what comes back from the unit. If nothing comes back, the channel has nothing to play. {djma9-man}
+also: The return cable is out or in the wrong socket :: The unit's meter moves and the channel is silent :: Its output goes to RETURN {djma9-man}
+also: The switch is on USB :: The unit is on the jacks :: Set INSERT SOURCE to RETURN {djma9-man}
+also: It is a Xone:23 with nothing on the loop :: EXT is lit red :: Turn EXT off {xone23-man}
+see: mx-source mx-xone-extcut
+fix: To hear the dry sound and the effect together, use the Return method. The unit comes back on a spare channel set to RETURN, with its own fader. {djma9-man}
+
+@mx-returntype
+why: AUX brings the effect back on a channel of its own, so you mix it in. INSERT puts it straight into the channel you picked. {djm750-man}
+also: The return channel is not set up :: No channel's input switch is on RETURN AUX :: Set a spare one to it and raise its fader {djm750-man}
+see: mx-aux-loop mx-rmx
+fix: INSERT works the same way as on earlier DJM mixers. {djm750-man}
+fix: The LEVEL knob changes its job with the switch. On AUX it sets the send. On INSERT it sets the return. {djm750-man}
+
+@mx-aux-loop
+why: A channel that is both the send and the return would feed the unit its own output. The mixer switches off first. {djma9-man}
+also: SEND CH is on MASTER :: Any channel set to RETURN will do it, not only one :: Pick a single channel for the send {djma9-man}
+also: SEND CH is on a crossfader side :: The return channel is assigned to the same side :: Set that channel to THRU {djma9-man}
+also: It is a DJM-750MK2 :: RETURN TYPE is AUX and the effects channel is MASTER :: Pick a channel, or use INSERT {djm750-man}
+also: It is a DJM-V5 :: No unit is connected :: Check the plugs {djmv5-man}
+see: mx-returntype mx-sendch
+
+@mx-xone-ext
+why: On the Xone:23 two switches are in a row. FILTER sends the channel to the filter and the effects output. EXT turns the loop on. {xone23-man}
+also: The cables are crossed :: Both lights are on and nothing changes :: SND to the unit's input, its output to RTN {xone23-man}
+also: The unit is off :: Both switches are lit :: Turn it on {xone23-man}
+see: mx-xone-extcut mx-sendlevel
+
+@mx-xone-extcut
+why: With EXT on, the sound goes out to a unit and has to come back. Nothing is there to send it back. The manual says to leave EXT off when no unit is connected. {xone23-man}
+also: The filter is cutting it :: EXT is off and the sound is thin or dull :: Turn the frequency knob, or press the filter type switch {xone23-man}
+see: mx-xone-ext mx-return-cut
+
+@mx-beatfx
+why: Beat FX works on one channel and on the bands you light. If the three bands are all off, there is nothing left for it to work on. {djma9-man djm750-man}
+also: LEVEL/DEPTH is all the way left :: Everything is on and you hear the plain track :: Turn it up. On the left it gives the original sound {djma9-man}
+also: The effect is not on :: The ON/OFF button is not blinking :: Press it {djma9-man}
+also: It is out of time :: You hear it, on the wrong beat :: Tap the tempo in {djma9-man}
+see: mx-bpm mx-colorfx
+fix: Look at the Beat FX lights. The one for the chosen channel is lit, and blinks while the effect is working. {djma9-man}
+
+@mx-colorfx
+why: In the middle, the COLOR knob does nothing. The effect grows as you turn it either way. {djma9-man djm750-man}
+also: No effect is picked :: None of the SOUND COLOR FX buttons is blinking :: Press one. A second press turns it off {djma9-man}
+also: The knob seems to stick in the middle :: CENTER LOCK is on. Its light shows :: Let go of the knob and turn it again {djma9-man}
+see: mx-beatfx eq-killed
+
+@mx-v5send
+why: The channel's SEND knob sets how much goes to the effect. MASTER MIX LEVEL sets how much of the effect reaches the room. Both have to be up. {djmv5-man}
+also: No effect is picked :: No SEND button is blinking :: Press one. Pressing the blinking one turns it off {djmv5-man}
+also: You mean the unit on the side :: It is an RMX or a phone :: That is MULTI I/O, a different section {djmv5-man}
+see: mx-rmx mx-bpm
+
+@mx-xfader
+why: THRU sends the channel past the crossfader. The fader then has nothing to move. {djma9-man}
+also: The crossfader is worn :: It cuts out or crackles as you move it. That is how Allen and Heath describes wear on a Xone:23 :: A fader cleaner may help for a while. It needs a new one {xone23-man}
+also: It works, and not the way you expect :: The change comes at one end or spread across :: Try the other CROSSFADER curve {djma9-man}
+see: mx-xfadercut crossfader-side
+stop: Do not open the mixer to change a fader during a show. The power has to be off, and it can end the warranty. {xone23-man}
+
+@mx-input
+why: The selector does not find the source for you. A new DJ's cable may be in another socket than the last one's. {djma9-man}
+also: The plug is loose or dirty :: The selector is right and the meter is still flat :: Push it in. Wipe it if you have to {djma9-man djm900n2}
+also: The deck is a laptop :: It needs USB A or B, and the mixer picked in the software :: Set both {djma9-man}
+also: A channel is set to RETURN :: Somebody used it for the effects unit :: Turn it back {djma9-man}
+see: channel-input ns-new-dj ns-usb-mixer ln-wrongdeck
+
+@mx-bpm
+why: The mixer listens to the music and counts. It can lose count when the level is too low or too high, and with some tracks it cannot count at all. {djma9-man djm900n2}
+also: The track is outside the range :: Automatic counting covers 70 to 180 BPM :: Tap it in {djma9-man}
+also: The mixer is still on a tapped tempo :: The screen says TAP, not AUTO :: Press AUTO/TAP {djma9-man}
+also: The deck shows another number :: The two are a little apart :: They measure in different ways. Nothing is broken {djma9-man cdj3k-man}
+see: mx-beatfx dk-noquant
+fix: The BPM number blinks when the mixer is not sure. That is the moment to tap. {djma9-man}
+
+@mx-midi
+why: The mixer sends messages. The software has to be told what each one means. {djma9-man djm750-man}
+also: Only the tempo gets through :: The software follows the clock and ignores the knobs :: The DJM-A9 sends clock and start and stop even with MIDI off. Press MIDI ON/OFF {djma9-man}
+also: The laptop does not know the mixer :: The USB light blinks slowly :: Install the mixer's software {djma9-man}
+see: lc-djm-usb lc-midich
+fix: Check that the MIDI channel in the mixer's Utility menu is the one the software listens to. {djma9-man}
+
+@mx-phone
+why: The phone needs three things: a port the mixer accepts, the effects app open, and the source switch on USB. {djma9-man}
+also: The switch is on RETURN :: The port light is steady and nothing happens :: Set INSERT SOURCE to USB {djma9-man}
+also: It is not turned on for this channel :: The app is open :: Pick the channel, then press INSERT, or ON/OFF on a DJM-V5 {djma9-man djmv5-man}
+see: mx-source mx-rmx
+
+@mx-quiet
+why: MASTER OUT ATT. is a fixed cut. On the DJM-A9 it is 3, 6, 9 or 12 dB, and it covers both master outputs. From the factory it is 0. {djma9-man}
+also: The channels are low :: Their meters peak well under 0 dB :: Turn TRIM up {djma9-man}
+also: Only the booth is quiet :: The room is fine. The booth has an ATT. of its own :: Look under BOOTH in Utility {djma9-man}
+also: A plug is dirty :: It is one output or one channel :: Power down and wipe it {djma9-man djm900n2}
+see: master-att sw-too-quiet
+stop: The manual tells people to use this cut when the master distorts. Watch the meters after you take it off. {djma9-man}

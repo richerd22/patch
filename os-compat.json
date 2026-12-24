@@ -99,10 +99,10 @@
  {
   "id": "os-traktor-old",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-traktor-old",
-  "product": "Traktor Audio 2, 4 and 8 DJ, first versions",
-  "macos": "Not after 10.14, or 11, or 12, by model",
+  "product": "Traktor Audio 2, 4 and 8 DJ, first versions, and the S2, S4 and X1 MK1",
+  "macos": "Ended with 10.15, 11 or 12, by model",
   "windows": "See the maker's page",
-  "status": "Dropped by the maker",
+  "status": "No longer works on newer macOS",
   "as_of": "Dec 2026",
   "sources": [
    {
@@ -152,7 +152,7 @@
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-djay",
   "product": "djay Pro for Mac",
   "macos": "12 or later",
-  "windows": "Separate app",
+  "windows": "See the maker's page",
   "status": "Listed as required",
   "as_of": "Dec 2026",
   "sources": [
@@ -170,8 +170,8 @@
   "product": "DJUCED with Hercules controllers",
   "macos": "26",
   "windows": "11",
-  "status": "Most need no driver. Four old models need the latest one",
-  "as_of": "Oct 2025",
+  "status": "Most need no driver. On macOS four old models need the latest one, on Windows five. Microsoft says some of those old ones do not work with the new Windows 11 MIDI",
+  "as_of": "macOS Oct 2025, Windows Sept 2021",
   "sources": [
    {
     "title": "DJUCED: macOS compatibility info",
@@ -182,6 +182,12 @@
    {
     "title": "DJUCED: Microsoft Windows 11 compatibility info",
     "url": "https://www.djuced.com/kb/microsoft-windows-11-compatibility-info/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Windows MIDI Services 2026 release, known issues and workarounds",
+    "url": "https://devblogs.microsoft.com/windows-music-dev/windows-midi-services-rollout-known-issues-and-workarounds/",
     "kind": "maker",
     "opened": "2026-12-24"
    }

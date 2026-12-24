@@ -57,9 +57,9 @@
   "id": "master-att",
   "url": "https://patch.cold.fyi/master-knob/#master-att",
   "symptom": "The PA is much quieter than the meters suggest",
-  "likely_cause": "An output attenuator is set in the mixer's menu. On a DJM it is [ATT.] under [MASTER OUT]",
+  "likely_cause": "An output attenuator may be set in the mixer's menu. On a DJM-A9 it is [ATT.] under [MASTER OUT]",
   "first_try": "Open the Utility settings and read the [ATT.] value",
-  "next_try": "Set it back if nobody can say why it is there",
+  "next_try": "Ask whoever looks after the PA before you change it. It may be there to stop distortion",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
@@ -111,7 +111,7 @@
   "id": "wrong-output",
   "url": "https://patch.cold.fyi/master-knob/#wrong-output",
   "symptom": "Master is up, meters are up, the PA is silent",
-  "likely_cause": "The PA cable is in the monitor or booth output, or the two were swapped",
+  "likely_cause": "The PA cable may be in the monitor or booth output, or the two were swapped",
   "first_try": "Follow the cable from the mixer's master output by hand",
   "next_try": "Swap it back with the amps off",
   "sources": [
@@ -154,7 +154,7 @@
   "symptom": "One channel dead, the rest fine",
   "likely_cause": "The input selector on that channel is on the wrong input",
   "first_try": "Set the selector to the source in use",
-  "next_try": "Clean and reseat the plugs, then try the source on another channel",
+  "next_try": "Wipe and reseat the plugs, then try the source on another channel",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
@@ -357,8 +357,8 @@
   "id": "turn-off-on",
   "url": "https://patch.cold.fyi/master-knob/#turn-off-on",
   "symptom": "A deck or mixer is doing something that makes no sense",
-  "likely_cause": "The unit is in a bad state",
-  "first_try": "If nothing is playing through it, turn it off and on again",
+  "likely_cause": "You cannot tell from outside. The maker says a restart may bring it back",
+  "first_try": "If nothing is playing through it, turn it off and on again. For a mixer, amps off first",
   "next_try": "If it comes back, stop using it and get it serviced",
   "sources": [
    {
@@ -371,6 +371,12 @@
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
     "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
     "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Stage Supply: sound check",
+    "url": "https://stagesupply.co.uk/?p=183112",
+    "kind": "third",
     "opened": "2026-12-24"
    }
   ]

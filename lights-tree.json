@@ -40,7 +40,7 @@
   "url": "https://patch.cold.fyi/lights-not-responding/#lt-power",
   "ask": "Do the fixtures have power? Are their screens lit?",
   "yes": "go to lt-out: Go on",
-  "no": "Find the breaker or fuse. See everything stopped",
+  "no": "Check the plug and the power link from the fixture before. A fuse may have blown. See everything stopped",
   "sources": [
    {
     "title": "ENTTEC: DMX basics, troubleshooting",

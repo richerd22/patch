@@ -4,7 +4,7 @@
   "url": "https://patch.cold.fyi/lights-not-responding/#ds-ma3-onpc",
   "symptom": "grandMA3 onPC runs but no DMX comes out",
   "likely_cause": "onPC gives no output without grandMA3 hardware to unlock it",
-  "first_try": "Plug in the wing, node or key",
+  "first_try": "Connect the grandMA3 hardware that unlocks it",
   "next_try": "No hardware, no output. Use another desk",
   "sources": [
    {
@@ -162,9 +162,9 @@
   "id": "ds-cs-mac",
   "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-mac",
   "symptom": "MagicQ on a Mac sends nothing, though Local Network is switched on",
-  "likely_cause": "Versions 1.9.8.3 and earlier are not signed, so macOS ignores the switch",
+  "likely_cause": "Versions 1.9.8.3 and earlier are not signed, so the switch has no effect",
   "first_try": "Update to a stable 1.9.9 or later",
-  "next_try": "Use a Windows laptop",
+  "next_try": "ChamSys has a fix for older versions on its page",
   "sources": [
    {
     "title": "ChamSys: MagicQ on Mac, no network devices",
@@ -255,7 +255,7 @@
   "url": "https://patch.cold.fyi/lights-not-responding/#ds-cs-blue",
   "symptom": "MagicQ: all ten S buttons flash blue",
   "likely_cause": "The front panel has lost the computer inside",
-  "first_try": "Plug in a mouse and a screen and run it from those",
+  "first_try": "Plug in a mouse and use it to click on the screen",
   "next_try": "Service",
   "sources": [
    {
@@ -450,7 +450,7 @@
   "id": "ds-ss-mac",
   "url": "https://patch.cold.fyi/lights-not-responding/#ds-ss-mac",
   "symptom": "SoundSwitch will not connect on a Mac",
-  "likely_cause": "macOS is blocking it",
+  "likely_cause": "macOS may be blocking it",
   "first_try": "Privacy & Security, Local Network. Turn on SoundSwitch and Serato",
   "next_try": "Restart both",
   "sources": [
@@ -468,7 +468,7 @@
   "symptom": "SoundSwitch follows only one deck",
   "likely_cause": "Fader setting",
   "first_try": "In its preferences, choose Upfader Only. External Mixer off for Deck 1-2 mode",
-  "next_try": "Open all the upfaders",
+  "next_try": "In Serato Video, check the crossfader link and both upfader links are on",
   "sources": [
    {
     "title": "SoundSwitch: Serato performance mode troubleshooting",

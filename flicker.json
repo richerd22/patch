@@ -80,10 +80,10 @@
  {
   "id": "fl-cable",
   "url": "https://patch.cold.fyi/lights-flickering/#fl-cable",
-  "symptom": "One line flickers when somebody walks past or the bass hits",
+  "symptom": "One line flickers on and off, or drops out",
   "likely_cause": "Loose pin or a damaged cable",
   "first_try": "Swap the cable before the first bad fixture",
-  "next_try": "Swap a suspect with a cable from between two good fixtures. If the fault moves, it is the cable",
+  "next_try": "Swap a suspect with a cable from between two good fixtures. If the fault moves, it is likely the cable",
   "sources": [
    {
     "title": "ENTTEC: DMX basics, troubleshooting",
@@ -113,7 +113,7 @@
   "id": "fl-two",
   "url": "https://patch.cold.fyi/lights-flickering/#fl-two",
   "symptom": "Lights flicker or jump between two looks",
-  "likely_cause": "Two desks are sending to the same universe",
+  "likely_cause": "Two sources are sending to the same universe",
   "first_try": "Turn one off",
   "next_try": "On the node, turn merge on. ENTTEC nodes take two sources, no more",
   "sources": [
@@ -299,8 +299,8 @@
  {
   "id": "fl-opendmx",
   "url": "https://patch.cold.fyi/lights-flickering/#fl-opendmx",
-  "symptom": "Flicker only from a cheap USB DMX adapter",
-  "likely_cause": "The computer makes the timing itself and it wobbles",
+  "symptom": "Flicker only from an Open DMX type of USB adapter",
+  "likely_cause": "The computer makes the timing itself and it varies",
   "first_try": "Close other programs",
   "next_try": "Use an interface that makes its own timing",
   "sources": [
@@ -332,13 +332,19 @@
   "id": "fl-direct",
   "url": "https://patch.cold.fyi/lights-flickering/#fl-direct",
   "symptom": "One fixture still acts up on its own with a good cable",
-  "likely_cause": "The fixture's own DMX input is damaged",
+  "likely_cause": "The fixture's own DMX input may be damaged",
   "first_try": "Take it out of the chain. Join the cables across",
   "next_try": "Service",
   "sources": [
    {
     "title": "ETC: DMX512 information",
     "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -348,14 +354,20 @@
   "id": "fl-ground",
   "url": "https://patch.cold.fyi/lights-flickering/#fl-ground",
   "symptom": "Flicker between gear on two different power feeds",
-  "likely_cause": "The two ends do not agree on ground",
-  "first_try": "Put an isolated splitter between them",
+  "likely_cause": "The two ends may not agree on ground",
+  "first_try": "Put an optical isolator between them",
   "next_try": "Ask the electrician about the two feeds. Never lift the earth",
   "sources": [
    {
     "title": "ETC: DMX512 information",
     "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
     "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
     "opened": "2026-12-24"
    }
   ],
@@ -425,7 +437,7 @@
   "url": "https://patch.cold.fyi/lights-flickering/#fl-frozen",
   "symptom": "Lights freeze on the last look when the whole rig runs",
   "likely_cause": "Network or node is overloaded",
-  "first_try": "Fewer universes to each node",
+  "first_try": "Send to each node's own address, so it gets only its own universes",
   "next_try": "Look for a slow 100 Mbit link in the middle",
   "sources": [
    {
@@ -439,10 +451,10 @@
  {
   "id": "fl-storm",
   "url": "https://patch.cold.fyi/lights-flickering/#fl-storm",
-  "symptom": "Nodes drop out on a managed switch",
+  "symptom": "Nodes cannot be found, or data comes slowly, on a managed switch",
   "likely_cause": "Storm control is throwing the lighting data away",
   "first_try": "Use a plain switch",
-  "next_try": "Turn storm control off on the lighting ports",
+  "next_try": "Whoever runs the network turns storm control off, or raises its limit, on the lighting ports",
   "sources": [
    {
     "title": "ENTTEC: Art-Net and sACN troubleshooting",
@@ -456,7 +468,7 @@
   "id": "fl-twitch-cs",
   "url": "https://patch.cold.fyi/lights-flickering/#fl-twitch-cs",
   "symptom": "Lights twitch or lag on sACN with a ChamSys desk on a managed network",
-  "likely_cause": "Two devices are both trying to run the multicast",
+  "likely_cause": "Two devices may both be running the multicast",
   "first_try": "Turn IGMP snooping off in the desk, where it can be",
   "next_try": "Type the nodes' addresses into Setup, DMX I/O",
   "sources": [
@@ -471,8 +483,8 @@
  {
   "id": "fl-wrongdim",
   "url": "https://patch.cold.fyi/lights-flickering/#fl-wrongdim",
-  "symptom": "An LED lamp flickers on a wall dimmer",
-  "likely_cause": "That lamp and dimmer do not match",
+  "symptom": "A lamp flickers on a wall dimmer",
+  "likely_cause": "It may be the wrong lamp for a dimmer",
   "first_try": "Full or off",
   "next_try": "Swap the lamp for one made to dim",
   "sources": [

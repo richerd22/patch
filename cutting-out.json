@@ -163,11 +163,17 @@
   "symptom": "Works at home, glitches in the club",
   "likely_cause": "USB run beside speaker or power cables, or a ground loop",
   "first_try": "Move the USB cable away from speakers and power. Cross them, do not run them side by side",
-  "next_try": "Put the laptop and the mixer on the same power strip",
+  "next_try": "Put the laptop and the speakers on the same power strip, if it can carry the load",
   "sources": [
    {
     "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
     "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -250,10 +256,10 @@
  {
   "id": "co-power-plan",
   "url": "https://patch.cold.fyi/cutting-out/#co-power-plan",
-  "symptom": "Windows laptop crackles on battery",
+  "symptom": "Windows laptop crackles and the power plan is on a saving mode",
   "likely_cause": "The power plan is set to save energy, not for audio",
   "first_try": "Set the power plan to High Performance",
-  "next_try": "Plug the charger in. If that adds a whine, see hum",
+  "next_try": "Raise the buffer. If the charger adds a whine, see hum",
   "sources": [
    {
     "title": "Native Instruments: Windows tuning tips for audio",
@@ -381,7 +387,7 @@
   "symptom": "Bluetooth audio into the mixer cuts out",
   "likely_cause": "Distance, or something in the way",
   "first_try": "Move the phone next to the mixer",
-  "next_try": "Use a cable",
+  "next_try": "Move whatever is between them",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
@@ -395,7 +401,7 @@
   "id": "co-bt-wifi",
   "url": "https://patch.cold.fyi/cutting-out/#co-bt-wifi",
   "symptom": "Bluetooth audio cuts out while Wi-Fi is on, XDJ-AN",
-  "likely_cause": "The two radios are clashing",
+  "likely_cause": "The two radios may be clashing",
   "first_try": "Turn Wi-Fi off on the unit",
   "next_try": "Or set [Wi-Fi Frequency] to 5GHz in the Utility settings",
   "sources": [
@@ -411,9 +417,9 @@
   "id": "co-latencymon",
   "url": "https://patch.cold.fyi/cutting-out/#co-latencymon",
   "symptom": "Windows laptop crackles whatever you do",
-  "likely_cause": "A driver is hogging the processor",
-  "first_try": "Run LatencyMon for five minutes and look at the highest execution times",
-  "next_try": "Update or disable the device it names. Not mid-show",
+  "likely_cause": "A driver may be holding things up",
+  "first_try": "Run LatencyMon for at least five minutes and look at the highest execution times",
+  "next_try": "Update or disable the device it names, if the laptop can run without it. Not mid-show",
   "sources": [
    {
     "title": "Native Instruments: Windows tuning tips for audio",
@@ -426,7 +432,7 @@
  {
   "id": "co-exclusive",
   "url": "https://patch.cold.fyi/cutting-out/#co-exclusive",
-  "symptom": "djay on Windows crackles or loses the device",
+  "symptom": "djay on Windows drops out",
   "likely_cause": "Another program and exclusive mode",
   "first_try": "Sound > Properties > Advanced, flip \"Allow applications to take exclusive control of this device\" and compare",
   "next_try": "Try the other audio driver, WASAPI or ASIO",
@@ -448,10 +454,10 @@
  {
   "id": "co-rate",
   "url": "https://patch.cold.fyi/cutting-out/#co-rate",
-  "symptom": "Crackle or wrong pitch after changing interface",
+  "symptom": "Crackle after changing interface or settings",
   "likely_cause": "Sample rate set differently in Windows and the software",
   "first_try": "Set both to the same rate",
-  "next_try": "Restart the software",
+  "next_try": "44.1 kHz is the CD rate and 48 kHz is common on pro gear. Pick one for both",
   "sources": [
    {
     "title": "Native Instruments: Windows tuning tips for audio",

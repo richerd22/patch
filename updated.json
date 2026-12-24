@@ -2,9 +2,9 @@
  {
   "id": "nu-perm-doc",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-perm-doc",
-  "symptom": "App says it cannot save, or cues and playlists do not stick, after a Mac update",
+  "symptom": "DJUCED cannot save, or cues and playlists do not stick, after a Mac update",
   "likely_cause": "The update took away its access to folders",
-  "first_try": "System Settings, Privacy & Security, Files and Folders. Turn the folders on for that app",
+  "first_try": "System Settings, Privacy & Security, Files and Folders. Turn the folders on for DJUCED",
   "next_try": "Remove it from the list and open it again. It will ask",
   "sources": [
    {
@@ -13,6 +13,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "DJUCED keeps its settings, playlists and database in your Documents folder. Its maker has seen macOS updates take that permission away, or leave it broken."
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody clicked no the first time",
+    "how_to_tell": "The app never had access",
+    "what_to_do": "Turn its folders on in the same place"
+   },
+   {
+    "cause": "The music is on an external drive",
+    "how_to_tell": "Only the tracks on that drive fail",
+    "what_to_do": "Allow the external drive too"
+   }
+  ],
+  "see_rows": [
+   "cr-dj-db",
+   "nu-mic"
+  ],
+  "more_to_try": [
+   "Use the minus button to take the app off the list. The next time it opens it asks again, and you click Allow."
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/macos-privacy-settings-authorize-djuced/"
   ]
  },
  {
@@ -21,7 +46,7 @@
   "symptom": "Mac: controller's mic input does not work in the app, on a new laptop",
   "likely_cause": "The app was refused the microphone",
   "first_try": "System Settings, Privacy & Security, Microphone. Turn the app on",
-  "next_try": "Quit the app and open it again",
+  "next_try": "",
   "sources": [
    {
     "title": "Apple: Control access to the microphone on Mac",
@@ -35,6 +60,23 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "On a Mac every app has to be allowed to use a microphone input, and that covers the mic input on a controller. If it was refused, the app gets nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mic itself is off or its level is down",
+    "how_to_tell": "The Recording Indicator light in Control Center shows the app is using the mic",
+    "what_to_do": "Look at the mic and its knob"
+   }
+  ],
+  "see_rows": [
+   "nu-perm-doc"
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/macos-privacy-settings-authorize-djuced/",
+   "https://support.apple.com/guide/mac-help/control-access-to-the-microphone-on-mac-mchla1b1e1fe/mac"
   ]
  },
  {
@@ -43,7 +85,7 @@
   "symptom": "Mac will not open the app you just installed",
   "likely_cause": "macOS does not know the developer",
   "first_try": "Look for the same app in the Mac App Store",
-  "next_try": "Ask the maker for a version Apple has checked. Apple says not to override the warning",
+  "next_try": "Use another app. Apple says not to override the warning",
   "sources": [
    {
     "title": "Apple: Open a Mac app from an unknown developer",
@@ -51,6 +93,25 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The warning means the app was not registered with Apple by a known developer, and macOS cannot tell if it was changed after release."
+  ],
+  "other_causes": [
+   {
+    "cause": "You tried and the Open Anyway button is not there",
+    "how_to_tell": "Apple shows it for about an hour after you try to open the app",
+    "what_to_do": "Try to open the app, then look again"
+   }
+  ],
+  "see_rows": [
+   "ec-smartscreen"
+  ],
+  "when_to_stop": [
+   "Apple says overriding this warning is the most common way a Mac gets malware. On a club laptop, ask the owner."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac"
   ]
  },
  {
@@ -67,6 +128,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Traktor 4.4.2 handles audio devices in a new way and cannot read the old settings. So it puts sample rate, buffer, mixing mode, outputs and inputs back to default."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something else changed too",
+    "how_to_tell": "Layout, effects or loading settings are different",
+    "what_to_do": "The update is not to blame. It carries those over"
+   }
+  ],
+  "see_rows": [
+   "nu-phones",
+   "ns-controller-master"
+  ],
+  "more_to_try": [
+   "To see the old settings, close Traktor and open the version in the Backup folder, inside the Traktor Pro 4 folder. Connect the gear, write the settings down, close it, and type them into the new one."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879379-custom-audio-routing-reset-in-traktor-pro-4-4-2"
   ]
  },
  {
@@ -105,6 +186,35 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Windows needs a driver for a lot of DJ gear. Native Instruments says most of its devices need an ASIO driver there."
+  ],
+  "other_causes": [
+   {
+    "cause": "The gear needs no driver and Windows is behind",
+    "how_to_tell": "It is a newer class-compliant model",
+    "what_to_do": "Run the Windows updates, before the night and not during it"
+   },
+   {
+    "cause": "The driver is there and did not load",
+    "how_to_tell": "An exclamation mark next to it in Device Manager",
+    "what_to_do": "Right-click it, Update Driver, and point it at the maker's folder"
+   },
+   {
+    "cause": "The app is not sending to it",
+    "how_to_tell": "It shows in Windows and there is no sound in the app",
+    "what_to_do": "Pick it in the app's audio settings"
+   }
+  ],
+  "see_rows": [
+   "lc-cable",
+   "lc-portdriver",
+   "ec-smartscreen"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
   ]
  },
  {
@@ -121,6 +231,36 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Most DJ controllers work on a Mac with what is already in macOS."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is old gear that does need one",
+    "how_to_tell": "Native Instruments lists the Audio 2, 4 and 8 DJ, and the first X1 and S4",
+    "what_to_do": "Check the maker still has a driver for your macOS"
+   },
+   {
+    "cause": "It is an older Hercules",
+    "how_to_tell": "DJUCED lists the Glow, MP3 LE, RMX and 4-MX as needing one on macOS 26, version 6.44 or later",
+    "what_to_do": "Get it from Hercules"
+   },
+   {
+    "cause": "The Mac is blocking it",
+    "how_to_tell": "It charges or lights up only",
+    "what_to_do": "Allow the accessory"
+   }
+  ],
+  "see_rows": [
+   "lc-allow",
+   "lc-ni-old"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+   "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized",
+   "https://www.djuced.com/kb/macos-compatibility-info/",
+   "https://support.apple.com/en-us/102282"
   ]
  },
  {
@@ -129,7 +269,7 @@
   "symptom": "DJUCED on a cheap laptop: \"The application was unable to start correctly (0xc0000142)\"",
   "likely_cause": "The processor does not have AVX. No update adds it",
   "first_try": "Use another laptop",
-  "next_try": "Use another app that runs on it",
+  "next_try": "Some laptops can still run an old DJUCED 5 from the maker's archive",
   "sources": [
    {
     "title": "DJUCED: AVX is required, error 0xc0000142",
@@ -137,6 +277,21 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "AVX is built into the processor. DJUCED version 5 and up needs it, and some cheap laptops with a Pentium, Celeron or Athlon do not have it."
+  ],
+  "see_rows": [
+   "nu-avx-rb"
+  ],
+  "more_to_try": [
+   "DJUCED points to a free program called CPU-Z. AVX shows under Instructions on its first tab if you have it."
+  ],
+  "when_to_stop": [
+   "No update, driver or setting adds AVX. Stop trying and use another laptop."
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/djuced-avx-required/"
   ]
  },
  {
@@ -153,15 +308,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The rekordbox 7 page asks for a processor with AVX2 and at least 8 GB of memory, as of December 2026."
+  ],
+  "other_causes": [
+   {
+    "cause": "The system is too old",
+    "how_to_tell": "macOS is below 13, or Windows is below 10",
+    "what_to_do": "Those are the oldest on the maker's list"
+   },
+   {
+    "cause": "It opens and the stems do not work",
+    "how_to_tell": "On Windows, stems need an 8th generation Intel or an AMD Zen+",
+    "what_to_do": "Play without stems"
+   }
+  ],
+  "see_rows": [
+   "nu-avx",
+   "cr-rb-close"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/download/"
   ]
  },
  {
   "id": "nu-spot",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-spot",
   "symptom": "Mac stutters for a while after an external drive goes in",
-  "likely_cause": "Spotlight is indexing the drive",
+  "likely_cause": "Spotlight may be indexing the drive",
   "first_try": "Wait for it to finish",
-  "next_try": "Plug the drive in hours before the set",
+  "next_try": "Plug the drive in well before the set",
   "sources": [
    {
     "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
@@ -169,15 +346,38 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "macOS reads through a new drive to make it searchable. The drive is busy the whole time, and the audio can glitch."
+  ],
+  "other_causes": [
+   {
+    "cause": "Another app is copying or syncing",
+    "how_to_tell": "Dropbox, OneDrive or iCloud Drive is busy",
+    "what_to_do": "Pause it"
+   },
+   {
+    "cause": "The app is analyzing tracks",
+    "how_to_tell": "It is a new laptop with an unanalyzed library",
+    "what_to_do": "Stop the analysis"
+   }
+  ],
+  "see_rows": [
+   "nu-analyze",
+   "co-background"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+   "https://www.djuced.com/kb/djuced-is-slow-on-my-computer-why/"
   ]
  },
  {
   "id": "nu-analyze",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-analyze",
   "symptom": "New laptop runs hot and slow with a big library",
-  "likely_cause": "It is analyzing every track",
+  "likely_cause": "It is analyzing tracks",
   "first_try": "Stop the analysis and play",
-  "next_try": "Analyze at home, the day before",
+  "next_try": "Analyze at home, before the gig",
   "sources": [
    {
     "title": "DJUCED is slow or freezes on my computer",
@@ -191,6 +391,30 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Analyzing music works the processor hard and makes the laptop warm. DJUCED does each track once, so it ends."
+  ],
+  "other_causes": [
+   {
+    "cause": "Tracks are being analyzed as you load them",
+    "how_to_tell": "The processor jumps each time you load a track",
+    "what_to_do": "Analyze the ones for tonight before you start"
+   },
+   {
+    "cause": "The graphics driver is old, on Windows",
+    "how_to_tell": "It is slow with the analysis finished too",
+    "what_to_do": "Update it, at home"
+   }
+  ],
+  "see_rows": [
+   "cr-hot",
+   "cr-cpu",
+   "cr-tr-load"
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/djuced-is-slow-on-my-computer-why/",
+   "https://virtualdj.com/wiki/High%20CPU.html"
   ]
  },
  {
@@ -207,6 +431,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Windows gives each drive a letter, and rekordbox remembers it. If the drive comes back as another letter, rekordbox looks in the old place."
+  ],
+  "other_causes": [
+   {
+    "cause": "iTunes moved the files",
+    "how_to_tell": "Its Keep iTunes Media folder organized setting is on",
+    "what_to_do": "Turn that off, or it happens again"
+   },
+   {
+    "cause": "The files are gone",
+    "how_to_tell": "They are not on the drive either",
+    "what_to_do": "Remove them in the Missing File Manager"
+   }
+  ],
+  "see_rows": [
+   "ec-copying",
+   "nu-vdjerr"
+  ],
+  "more_to_try": [
+   "rekordbox 6 can look for them itself. File, Display All Missing Files, then Auto Relocate."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-6/"
   ]
  },
  {
@@ -223,12 +473,25 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "VirtualDJ keeps a list of where each song is. The song was moved, renamed or deleted from outside the app, so the list points at nothing."
+  ],
+  "see_rows": [
+   "nu-lib"
+  ],
+  "more_to_try": [
+   "After you add the folder again, use Remove missing files from search DB in the database options to clear the dead entries.",
+   "Move and rename songs inside VirtualDJ's own browser and this does not happen."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/Error%20in%20Deck.html"
   ]
  },
  {
   "id": "nu-license",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-license",
-  "symptom": "rekordbox forgot its license",
+  "symptom": "rekordbox 5 license stopped working",
   "likely_cause": "The startup disk was changed or restored from a backup",
   "first_try": "Use EXPORT mode or a stick",
   "next_try": "Activate again. Two computers per license",
@@ -239,6 +502,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The rekordbox 5 license is tied to the startup disk. Partitions, a new disk or a restore from Time Machine can break it."
+  ],
+  "other_causes": [
+   {
+    "cause": "You are on rekordbox 6 or later",
+    "how_to_tell": "An old key that came with DJ gear is not needed there",
+    "what_to_do": "Connect the gear and PERFORMANCE mode opens"
+   },
+   {
+    "cause": "It is already on two computers",
+    "how_to_tell": "You have used it on two others",
+    "what_to_do": "Deactivate one of them"
+   }
+  ],
+  "see_rows": [
+   "lc-rb-mode"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-6/"
   ]
  },
  {
@@ -255,6 +540,24 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A stick can hold two libraries, and different decks read different ones. Until 7.3.0 they could differ, so the same stick showed different playlists."
+  ],
+  "other_causes": [
+   {
+    "cause": "The stick was never plugged into rekordbox 7.3.0",
+    "how_to_tell": "Some decks still show the old list",
+    "what_to_do": "Plug it in once after the update"
+   }
+  ],
+  "see_rows": [
+   "us-onelib",
+   "us-old-nolib",
+   "ln-mixeds"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/2026/12/important-notice-rekordbox-ver-7-3-0-automatically-sync-the-libraries-on-your-usb-storage-devices/"
   ]
  },
  {
@@ -262,7 +565,7 @@
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-cdj364",
   "symptom": "CDJ-3000 stopped loading some tracks after a firmware update",
   "likely_cause": "Version 3.64, taken down by the maker on 18 December 2026",
-  "first_try": "Load from a stick in that deck",
+  "first_try": "Play from another deck",
   "next_try": "Contact the maker's support. Do not put 3.64 on any more decks",
   "sources": [
    {
@@ -271,13 +574,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The maker had reports of version 3.64 not loading tracks in some setups. It came out on 10 December 2026 and was pulled eight days later."
+  ],
+  "see_rows": [
+   "us-nothing",
+   "nu-unenc"
+  ],
+  "when_to_stop": [
+   "Do not try another firmware on it tonight. The maker asks people with this fault to contact its support."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/2026/12/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/"
   ]
  },
  {
   "id": "nu-unenc",
   "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-unenc",
   "symptom": "\"Unencrypted connection\" on a CDJ after its update",
-  "likely_cause": "One deck has the new link security and another does not",
+  "likely_cause": "Something on the link does not have the new link security",
   "first_try": "Check the model and player number on the screen match the gear in the booth",
   "next_try": "Accept if they match. If they do not, find out what is plugged in",
   "sources": [
@@ -287,6 +603,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Updated players encrypt the link. When one finds a device that does not have the update, it asks you to confirm."
+  ],
+  "other_causes": [
+   {
+    "cause": "An older deck that will never get the update",
+    "how_to_tell": "The maker names the CDJ-2000NXS2, CDJ-900NXS, XDJ-1000MK2 and XDJ-700",
+    "what_to_do": "Expect the message whenever one of these is linked"
+   },
+   {
+    "cause": "The link network is joined to the venue's",
+    "how_to_tell": "The decks share a switch with the house Wi-Fi",
+    "what_to_do": "Pull that cable. The maker wants only booth gear and the DJ's own devices on it"
+   }
+  ],
+  "see_rows": [
+   "ln-nonsecure",
+   "ec-nonsecure",
+   "nw-share"
+  ],
+  "when_to_stop": [
+   "If the name or number on the screen does not match anything in the booth, do not accept. Find out what is on the network."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/2026/12/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/"
   ]
  },
  {

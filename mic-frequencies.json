@@ -4,7 +4,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-uhf",
   "region": "USA",
   "band": "470-608 MHz",
-  "licence": "No licence up to 50 mW. Higher power needs a Part 74 licence",
+  "licence": "No licence up to 50 mW. Part 74 licence holders can use it too",
   "what_shares_it": "TV stations",
   "sources": [
    {
@@ -43,7 +43,7 @@
   "region": "USA",
   "band": "614-616 MHz",
   "licence": "No licence, 20 mW",
-  "what_shares_it": "Guard band next to mobile phones",
+  "what_shares_it": "Guard band below the 600 MHz wireless service",
   "sources": [
    {
     "title": "US CFR 47 section 15.236, wireless microphones, at Cornell LII",
@@ -59,7 +59,7 @@
   "region": "USA",
   "band": "657-663 MHz",
   "licence": "No licence, 20 mW",
-  "what_shares_it": "Gap between two mobile phone bands",
+  "what_shares_it": "Gap between the two halves of the 600 MHz wireless service",
   "sources": [
    {
     "title": "US CFR 47 section 15.236, wireless microphones, at Cornell LII",
@@ -75,11 +75,17 @@
   "region": "USA",
   "band": "653-657 MHz",
   "licence": "Part 74 licence only",
-  "what_shares_it": "Gap between two mobile phone bands",
+  "what_shares_it": "Gap between the two halves of the 600 MHz wireless service",
   "sources": [
    {
     "title": "US CFR 47 section 74.802, frequency assignment for low power auxiliary stations",
     "url": "https://www.law.cornell.edu/cfr/text/47/74.802",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "US CFR 47 section 15.236, wireless microphones, at Cornell LII",
+    "url": "https://www.law.cornell.edu/cfr/text/47/15.236",
     "kind": "regulator",
     "opened": "2026-12-24"
    }
@@ -91,12 +97,18 @@
   "region": "USA",
   "band": "941.5-944, 944-952, 952.85-956.25 and 956.45-959.85 MHz",
   "licence": "Part 74 licence only",
-  "what_shares_it": "Broadcast and fixed links",
+  "what_shares_it": "Links between studios and transmitters, in 944-952 MHz",
   "sources": [
    {
     "title": "US CFR 47 section 74.802, frequency assignment for low power auxiliary stations",
     "url": "https://www.law.cornell.edu/cfr/text/47/74.802",
     "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Wikipedia: Wireless microphone licensing",
+    "url": "https://en.wikipedia.org/wiki/Wireless_microphone_licensing",
+    "kind": "third",
     "opened": "2026-12-24"
    }
   ]
@@ -107,7 +119,7 @@
   "region": "USA",
   "band": "1435-1525 MHz",
   "licence": "Part 74 licence only",
-  "what_shares_it": "Other licensed users",
+  "what_shares_it": "Nobody gets a frequency to themselves",
   "sources": [
    {
     "title": "US CFR 47 section 74.802, frequency assignment for low power auxiliary stations",
@@ -123,7 +135,7 @@
   "region": "USA",
   "band": "617-652 and 663-698 MHz",
   "licence": "Not allowed since July 2020",
-  "what_shares_it": "Mobile phone service",
+  "what_shares_it": "The 600 MHz wireless service",
   "sources": [
    {
     "title": "Wikipedia: Wireless microphone licensing",
@@ -139,12 +151,18 @@
   "region": "USA",
   "band": "2400-2483.5 MHz",
   "licence": "No licence",
-  "what_shares_it": "Wi-Fi, Bluetooth and everything else",
+  "what_shares_it": "Wi-Fi, among others",
   "sources": [
    {
     "title": "US CFR 47 section 15.247",
     "url": "https://www.law.cornell.edu/cfr/text/47/15.247",
     "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure UK: Do wireless microphones need a licence?",
+    "url": "https://www.shure.com/en-GB/insights/wireless-microphones-need-licence",
+    "kind": "maker",
     "opened": "2026-12-24"
    }
   ]
@@ -171,7 +189,7 @@
   "region": "Canada",
   "band": "614-616 and 653-663 MHz",
   "licence": "No licence, 20 mW",
-  "what_shares_it": "Gaps around mobile phone bands",
+  "what_shares_it": "The standard gives you no protection from other users",
   "sources": [
    {
     "title": "Canada ISED RSS-210, licence-exempt radio apparatus",
@@ -186,7 +204,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-eu-823",
   "region": "European Union",
   "band": "823-832 MHz",
-  "licence": "Set aside for audio gear in every member state. Each state sets its own licence rule",
+  "licence": "Set aside for audio gear in every member state. The decision does not say whether you need a licence. Ask the national regulator",
   "what_shares_it": "Mobile phones on both sides",
   "sources": [
    {
@@ -219,7 +237,7 @@
   "region": "European Union",
   "band": "At least 30 MHz more, chosen by each state",
   "licence": "Differs by country. Ask the national regulator",
-  "what_shares_it": "Mostly TV",
+  "what_shares_it": "TV, where the state picked 470-790 MHz",
   "sources": [
    {
     "title": "EU Implementing Decision 2014/641/EU, PMSE audio equipment",
@@ -234,7 +252,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-uk-ch38",
   "region": "UK",
   "band": "606-614 MHz, channel 38",
-  "licence": "Yearly shared licence",
+  "licence": "Shared licence, for a fee",
   "what_shares_it": "Other mic users. Nobody coordinates it for you",
   "sources": [
    {
@@ -255,7 +273,7 @@
   "id": "mf-uk-uhf",
   "url": "https://patch.cold.fyi/mics/#mf-uk-uhf",
   "region": "UK",
-  "band": "470-694 MHz, between TV channels",
+  "band": "470-694 MHz except channel 38, between TV channels",
   "licence": "Licence per frequency, per place, per day",
   "what_shares_it": "TV stations",
   "sources": [
@@ -295,7 +313,7 @@
   "region": "UK",
   "band": "173.7-175.1 MHz",
   "licence": "No licence",
-  "what_shares_it": "Other licence-free mics",
+  "what_shares_it": "The source does not say. Room for 3 or 4 mics",
   "sources": [
    {
     "title": "Wikipedia: Wireless microphone licensing",
@@ -318,6 +336,12 @@
     "url": "https://en.wikipedia.org/wiki/Wireless_microphone_licensing",
     "kind": "third",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "EU Implementing Decision 2014/641/EU, PMSE audio equipment",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014D0641",
+    "kind": "regulator",
+    "opened": "2026-12-24"
    }
   ]
  },
@@ -326,7 +350,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-au",
   "region": "Australia",
   "band": "520-694 MHz on unused TV channels",
-  "licence": "Class licence, up to 100 mW, per Wikipedia. The class licence it cites was replaced in 2025",
+  "licence": "Class licence, up to 100 mW, per Wikipedia. Not checked with the regulator",
   "what_shares_it": "TV stations",
   "sources": [
    {

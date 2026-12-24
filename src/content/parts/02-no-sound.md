@@ -10,7 +10,7 @@
 | ns-side-stays | Swapped left and right at the mixer, the dead side did not move | The amp channel or speaker on that side | Check the volume control on that amp or powered speaker | Check the amp is not in protect, then swap the speaker cables at the amp with it switched off | yam-live1 |
 | ns-speakon | One speaker dead after someone moved it | Speaker connector not turned until it locks | Turn the amp off, push the Speakon in and twist until it locks | Try the cable from the other side | yam-live1 |
 | ns-laptop-itself | Music comes out of the laptop, not the PA | The laptop is still set to its own speakers | In the DJ software, pick the mixer or interface as the audio device | On a Mac: System Settings, Sound, Output. On Windows: the speaker icon, then the arrow beside the volume slider | apple-audio ms-nosnd rb-faq5 |
-| ns-hdmi | Laptop sound vanished when the projector or screen was plugged in | The computer picked the display as its sound output | Pick the audio interface again as the output | Set it as the default device in the system sound settings | ms-nosnd |
+| ns-hdmi | Laptop sound vanished when the projector or screen was plugged in | The computer may be using the display as its sound output, and the display may have no speakers | Pick the audio interface again as the output | Set it as the default device in the system sound settings | ms-nosnd |
 | ns-rekordbox | rekordbox plays, no sound | Wrong audio device, or a mixer mode that does not match the setup | [Preferences] > [Audio] > [Audio], check the device | In PERFORMANCE mode check [Mixer Mode] and [Output channels] on the same tab | rb-faq5 |
 | ns-usb-mixer | Laptop is on the mixer by USB, waveforms move, channel meter does not | The channel is not switched to USB, or the software is sending to another device | Set the channel's input selector to the USB port the laptop is in | Select the mixer in the software's audio settings. Plug in direct, not through a hub | djma9-man djmv5-man |
 | ns-djay-route | djay plays from the wrong output, or one deck only in the left or right | Mixer mode was changed by hand and no longer matches the hardware | Settings > Audio Devices > Reset to Defaults | Reselect the output device | djay-audio |
@@ -23,8 +23,8 @@
 
 ### One side only
 
-Test with something playing in the centre at a low master level. Swap one thing, listen, then decide. The rule is simple. If the fault moves with the cable it is the cable. If it stays, it is the box on that side.[^yam-live1]
+Test with something playing in the centre at a low master level. Swap one thing, listen, then decide. If the dead side moves when you swap left and right at the mixer, it is probably the cable from mixer to amp. If it stays, look at the amp, the speaker cable and the speaker on that side.[^yam-live1]
 
 ### When it is the whole room
 
-If every light on every amp went out together, or a siren is going, stop walking the mixer. That is power, a limiter or the fire system, and none of those are fixed at the booth.
+If every light on every amp went out together, or a siren is going, stop walking the mixer. It may be the power, the fire system, or a sound level limiter, which can be wired to cut the mains.[^fs-sentry] None of those are fixed at the booth.

@@ -13,6 +13,27 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The app has stopped answering. Force quit closes it without the usual tidying up, so changes you did not save can be lost."
+  ],
+  "other_causes": [
+   {
+    "cause": "The whole Mac is stuck",
+    "how_to_tell": "Force quit does nothing",
+    "what_to_do": "Restart from the Apple menu, then the power button if that fails"
+   }
+  ],
+  "see_rows": [
+   "cr-mac-dead",
+   "cr-slow"
+  ],
+  "more_to_try": [
+   "If the app is in front, Option-Shift-Command-Esc closes it at once. Or hold Control and Option, click its Dock icon, and choose Force Quit.",
+   "Try Command-Q first. If it works, the app gets to save."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102586"
   ]
  },
  {
@@ -45,6 +66,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "VirtualDJ calls a crash rare and lists what is behind most of them. Old versions, old drivers, add-ons, heat."
+  ],
+  "other_causes": [
+   {
+    "cause": "An add-on made for an older version",
+    "how_to_tell": "You have a custom skin, effect or video plugin",
+    "what_to_do": "Take it out"
+   },
+   {
+    "cause": "A pirated copy",
+    "how_to_tell": "You know if it is",
+    "what_to_do": "VirtualDJ says that is the most likely reason. Remove it and install the free version"
+   },
+   {
+    "cause": "The laptop is too hot",
+    "how_to_tell": "The fans are not turning or the vents are covered",
+    "what_to_do": "Give it air"
+   }
+  ],
+  "see_rows": [
+   "cr-vdj-reset",
+   "cr-hot",
+   "cr-cpu"
+  ],
+  "more_to_try": [
+   "Leave the internet on when you can. It sends the crash report by itself."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/My%20VirtualDJ%20keeps%20crashing%20or%20my%20computer%20keeps%20freezing.html"
   ]
  },
  {
@@ -61,6 +113,30 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "VirtualDJ reads its settings file as it opens. Without the file it starts with factory settings."
+  ],
+  "other_causes": [
+   {
+    "cause": "A skin or a plugin is doing it",
+    "how_to_tell": "You added one lately",
+    "what_to_do": "Go back to the default skin"
+   }
+  ],
+  "see_rows": [
+   "cr-vdj",
+   "lc-vdj-asio"
+  ],
+  "more_to_try": [
+   "Move the file somewhere safe instead of deleting it. Then you can put it back."
+  ],
+  "when_to_stop": [
+   "Factory settings means setting up the sound again. Have another source playing first."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/My%20VirtualDJ%20keeps%20crashing%20or%20my%20computer%20keeps%20freezing.html",
+   "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html"
   ]
  },
  {
@@ -68,8 +144,8 @@
   "url": "https://patch.cold.fyi/crashed/#cr-rb-close",
   "symptom": "rekordbox closes right after it opens, on Windows",
   "likely_cause": "Graphics driver",
-  "first_try": "Restart the laptop",
-  "next_try": "Update the display driver in Device Manager",
+  "first_try": "Update the display driver in Device Manager",
+  "next_try": "Get the driver from Intel, NVIDIA or AMD",
   "sources": [
    {
     "title": "rekordbox FAQ: troubleshooting, audio and control",
@@ -77,6 +153,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "rekordbox puts this down to the display driver on Windows."
+  ],
+  "other_causes": [
+   {
+    "cause": "The processor is too old",
+    "how_to_tell": "It is rekordbox 7 on a laptop without AVX2",
+    "what_to_do": "Use another laptop"
+   },
+   {
+    "cause": "Files are missing from Windows",
+    "how_to_tell": "A message names MFReadWrite.dll",
+    "what_to_do": "See that row"
+   }
+  ],
+  "see_rows": [
+   "cr-rb-dll",
+   "nu-avx-rb"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+   "https://rekordbox.com/en/download/"
   ]
  },
  {
@@ -109,6 +208,27 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A big library sync takes a lot from the laptop and the network."
+  ],
+  "other_causes": [
+   {
+    "cause": "Memory is short",
+    "how_to_tell": "A message says there is not enough memory to analyze",
+    "what_to_do": "Close the browser and other apps"
+   }
+  ],
+  "see_rows": [
+   "ec-memory",
+   "cr-rb-spin",
+   "co-background"
+  ],
+  "more_to_try": [
+   "Changes you make while it is paused do not reach your other devices until you start it again. Start it after the set."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-6/"
   ]
  },
  {
@@ -141,6 +261,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Traktor keeps a folder for Beatport and one for Beatsource. If the permissions on the __guest folder inside are wrong, it can crash as it opens."
+  ],
+  "other_causes": [
+   {
+    "cause": "The network blocks Beatport or Beatsource",
+    "how_to_tell": "It opens on another connection",
+    "what_to_do": "Use that one"
+   }
+  ],
+  "see_rows": [
+   "cr-tr-wave",
+   "us-stream"
+  ],
+  "more_to_try": [
+   "On Windows, type %localappdata% in the Start menu, then Native Instruments, Traktor, Streaming.",
+   "On a Mac, hold Option and open the Go menu in the Finder, choose Library, then Application Support, Native Instruments, Traktor, Streaming.",
+   "Delete __guest in both folders. Traktor makes new ones when it opens."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879380-traktor-pro-4-crash-on-startup-fixing-streaming-folder-permissions-for-beatport-beatsource"
   ]
  },
  {
@@ -157,6 +299,22 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Certain tracks crash Traktor 3.9 on an Apple silicon Mac if it has to analyze them as they load. Native Instruments saw it happen itself."
+  ],
+  "see_rows": [
+   "nu-analyze",
+   "cr-tr-wave"
+  ],
+  "more_to_try": [
+   "In Preferences, File Management, turn on Analyze new imported tracks. Then import the new music and wait for it to finish before you load anything."
+  ],
+  "when_to_stop": [
+   "If someone hands you a track mid-set, do not drag it straight to a deck. Import it, or play it from a stick in a player."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879401"
   ]
  },
  {
@@ -173,15 +331,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Some laptops have two graphics chips and switch between them. Native Instruments links the blur and the crash to that switch."
+  ],
+  "other_causes": [
+   {
+    "cause": "The screen changes its refresh rate by itself",
+    "how_to_tell": "The Mac has ProMotion, or a variable rate",
+    "what_to_do": "Set a fixed rate, such as 60 Hz"
+   }
+  ],
+  "see_rows": [
+   "cr-hot",
+   "cr-tr-start"
+  ],
+  "more_to_try": [
+   "On a Mac that has it, turn off Automatic Graphics Switching in the Battery settings.",
+   "Blurry waveforms are your warning. Get another source ready before you change settings."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879382-troubleshooting-blurry-waveforms-and-gpu-crashes-in-traktor-pro-4",
+   "https://support.apple.com/guide/mac-help/change-battery-settings-mchlfc3b7879/mac"
   ]
  },
  {
   "id": "cr-serato-win",
   "url": "https://patch.cold.fyi/crashed/#cr-serato-win",
   "symptom": "Serato DJ Pro crashes as it opens, on Windows",
-  "likely_cause": "A bug in an older version",
-  "first_try": "Restart the laptop and try again",
-  "next_try": "Update. The maker lists a fix",
+  "likely_cause": "A bug fixed in version 5.2.0",
+  "first_try": "Play from something else",
+  "next_try": "Update Serato DJ Pro",
   "sources": [
    {
     "title": "Serato: system requirements",
@@ -196,8 +376,8 @@
   "url": "https://patch.cold.fyi/crashed/#cr-dj-audioeng",
   "symptom": "DJUCED is stuck on \"Initialising Audio Engine\"",
   "likely_cause": "It cannot start one of the sound cards",
-  "first_try": "Unplug other sound cards. Open it again",
-  "next_try": "Delete config.xml in Documents, DJUCED. On Windows, remove ASIO4ALL",
+  "first_try": "If it has opened before, delete config.xml in Documents, DJUCED. That resets its settings",
+  "next_try": "On Windows, remove virtual drivers such as ASIO4ALL",
   "sources": [
    {
     "title": "DJUCED: Stuck on the splash screen",
@@ -205,6 +385,25 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "DJUCED goes through every sound card on the laptop as it starts. If one will not answer, it stops there."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop's own sound card is set too high",
+    "how_to_tell": "Its sample rate is above 48000 Hz in Windows",
+    "what_to_do": "Bring it down to 48000 or less"
+   }
+  ],
+  "see_rows": [
+   "cr-dj-db"
+  ],
+  "more_to_try": [
+   "Unplug any other sound card and open it again. That leaves DJUCED fewer to check."
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/djuced-is-stuck-on-the-splash-screen-what-can-i-do/"
   ]
  },
  {
@@ -221,6 +420,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "At this point DJUCED checks its library. If it cannot read or write its files, it waits."
+  ],
+  "other_causes": [
+   {
+    "cause": "The music is on a network drive, or one you cannot write to",
+    "how_to_tell": "It opens with that drive out",
+    "what_to_do": "Do not use that drive for the library"
+   },
+   {
+    "cause": "macOS took the permission away in an update",
+    "how_to_tell": "DJUCED is missing under Files and Folders",
+    "what_to_do": "Give it back"
+   }
+  ],
+  "see_rows": [
+   "nu-perm-doc",
+   "cr-dj-audioeng"
+  ],
+  "when_to_stop": [
+   "Before you delete DJUCED.db, copy it somewhere. The playlists are in it."
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/djuced-is-stuck-on-the-splash-screen-what-can-i-do/",
+   "https://www.djuced.com/kb/macos-privacy-settings-authorize-djuced/"
   ]
  },
  {
@@ -228,8 +453,8 @@
   "url": "https://patch.cold.fyi/crashed/#cr-hot",
   "symptom": "Laptop slows down and stutters late in the night",
   "likely_cause": "Heat",
-  "first_try": "Lift it off the desk. Clear the vents. Get it out of the lights",
-  "next_try": "Quit everything but the DJ app",
+  "first_try": "Put it on a hard surface with air around it. Clear the vents and the keyboard",
+  "next_try": "Find what is loading the processor and quit it",
   "sources": [
    {
     "title": "Apple: Mac notebook operating temperature",
@@ -243,6 +468,42 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Apple wants a Mac laptop used between 10 and 35 C, on a hard surface with air around it."
+  ],
+  "other_causes": [
+   {
+    "cause": "One program is running wild",
+    "how_to_tell": "The laptop is hot and you are hardly doing anything",
+    "what_to_do": "Open Activity Monitor, find it and quit it"
+   },
+   {
+    "cause": "The app is analyzing music",
+    "how_to_tell": "You just added tracks",
+    "what_to_do": "Stop it until after the set"
+   },
+   {
+    "cause": "The fan is dead",
+    "how_to_tell": "The laptop is hot and silent",
+    "what_to_do": "Get another laptop playing"
+   }
+  ],
+  "see_rows": [
+   "nu-analyze",
+   "cr-cpu",
+   "cr-ipad-hot"
+  ],
+  "more_to_try": [
+   "Take everything off the keyboard, records and phones included."
+  ],
+  "when_to_stop": [
+   "If a Mac keeps running hot with nothing open, it needs Apple or an authorized repair shop."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102336",
+   "https://www.djuced.com/kb/djuced-is-slow-on-my-computer-why/",
+   "https://virtualdj.com/wiki/My%20VirtualDJ%20keeps%20crashing%20or%20my%20computer%20keeps%20freezing.html"
   ]
  },
  {
@@ -259,6 +520,31 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "When the iPad gets hot, iPadOS can slow down the audio."
+  ],
+  "other_causes": [
+   {
+    "cause": "Low Power Mode is on",
+    "how_to_tell": "It is on in Settings, Battery",
+    "what_to_do": "Turn it off"
+   },
+   {
+    "cause": "The adapter or hub is poor",
+    "how_to_tell": "It stutters when it is cool too",
+    "what_to_do": "Use an Apple-certified adapter, and no hub without power"
+   }
+  ],
+  "see_rows": [
+   "co-phone",
+   "cr-hot"
+  ],
+  "more_to_try": [
+   "Close other apps, and turn off Bluetooth things you do not need."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
   ]
  },
  {
@@ -275,6 +561,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Apple's list is short. A full startup disk, an app that needs more memory than there is, and too many apps open."
+  ],
+  "other_causes": [
+   {
+    "cause": "Spotlight is reading a new drive",
+    "how_to_tell": "You plugged one in tonight",
+    "what_to_do": "Wait, or play from somewhere else"
+   },
+   {
+    "cause": "Low Power Mode is on",
+    "how_to_tell": "Click the battery icon in the menu bar. It says so there",
+    "what_to_do": "Turn it off in the Battery settings"
+   }
+  ],
+  "see_rows": [
+   "cr-hot",
+   "nu-spot",
+   "co-background"
+  ],
+  "more_to_try": [
+   "Activity Monitor shows which app is using the memory."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+   "https://support.apple.com/en-us/101613"
   ]
  },
  {
@@ -282,7 +596,7 @@
   "url": "https://patch.cold.fyi/crashed/#cr-cpu",
   "symptom": "CPU meter is high in VirtualDJ",
   "likely_cause": "Power saving, tracks not analyzed, or a drive going to sleep",
-  "first_try": "Plug the charger in and turn power saving off",
+  "first_try": "Turn power saving off",
   "next_try": "Close other apps",
   "sources": [
    {
@@ -291,6 +605,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "VirtualDJ has to do everything on time. A slow laptop, other programs and power saving all take from the same pot."
+  ],
+  "other_causes": [
+   {
+    "cause": "The music drive goes to sleep",
+    "how_to_tell": "The music is on an external hard drive",
+    "what_to_do": "Keep it awake in the power settings"
+   },
+   {
+    "cause": "Tracks are being analyzed as they load",
+    "how_to_tell": "The meter jumps on every load",
+    "what_to_do": "Analyze them before the set"
+   }
+  ],
+  "see_rows": [
+   "nu-analyze",
+   "co-power-plan",
+   "cr-stems"
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/High%20CPU.html"
   ]
  },
  {
@@ -306,13 +643,39 @@
     "url": "https://www.djuced.com/kb/i-can-feel-latency-on-my-windows-pc-what-can-i-do/",
     "kind": "maker",
     "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Splitting a track into stems is heavy work. If the laptop does not finish in time, you hear it as crackle."
+  ],
+  "other_causes": [
+   {
+    "cause": "The buffer is too small",
+    "how_to_tell": "It crackles with stems off too, when the laptop is busy",
+    "what_to_do": "Make it bigger"
    },
    {
-    "title": "rekordbox: system requirements",
-    "url": "https://rekordbox.com/en/download/",
-    "kind": "maker",
-    "opened": "2026-12-24"
+    "cause": "The laptop is below the line for stems",
+    "how_to_tell": "rekordbox asks for 16 GB of memory, and on Windows an 8th generation Intel or AMD Zen+",
+    "what_to_do": "Play without them"
+   },
+   {
+    "cause": "The sample rate is too high",
+    "how_to_tell": "It is set to 96 or 192 kHz",
+    "what_to_do": "DJUCED says to use 44.1"
    }
+  ],
+  "see_rows": [
+   "co-crackle",
+   "cr-cpu",
+   "nu-avx-rb"
+  ],
+  "more_to_try": [
+   "On Windows, the maker's ASIO driver gives the app a direct line to the controller. Install it before the night."
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/i-can-feel-latency-on-my-windows-pc-what-can-i-do/",
+   "https://rekordbox.com/en/download/"
   ]
  }
 ]

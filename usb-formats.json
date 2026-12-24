@@ -46,7 +46,7 @@
   "url": "https://patch.cold.fyi/usb-not-reading/#fs-3000",
   "deck": "CDJ-3000",
   "fat32": "Yes",
-  "exfat": "Sources differ. Pioneer DJ's list says yes. The first manual leaves it out. Update the firmware before relying on it",
+  "exfat": "Sources differ. Pioneer DJ's list says yes. The first manual leaves it out. Try it in that deck before you rely on it",
   "hfs": "Yes",
   "ntfs": "No",
   "library": "Device Library",
@@ -62,6 +62,12 @@
     "url": "https://rekordbox.com/en/support/faq/v7/",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0: automatic library sync on USB devices",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-rekordbox-ver-7-3-0-automatically-sync-the-libraries-on-your-usb-storage-devices/",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ]
  },
@@ -69,10 +75,10 @@
   "id": "fs-nxs2",
   "url": "https://patch.cold.fyi/usb-not-reading/#fs-nxs2",
   "deck": "CDJ-2000NXS2 and older CDJs",
-  "fat32": "Yes",
+  "fat32": "Not checked",
   "exfat": "No. Not on the list",
   "hfs": "Not checked",
-  "ntfs": "No",
+  "ntfs": "Not checked",
   "library": "Device Library",
   "sources": [
    {
@@ -84,6 +90,12 @@
    {
     "title": "rekordbox FAQ trouble-shooting-7",
     "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0: automatic library sync on USB devices",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-rekordbox-ver-7-3-0-automatically-sync-the-libraries-on-your-usb-storage-devices/",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -102,6 +114,12 @@
    {
     "title": "Pioneer DJ: XDJ-1000MK2 manual",
     "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0: automatic library sync on USB devices",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-rekordbox-ver-7-3-0-automatically-sync-the-libraries-on-your-usb-storage-devices/",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -177,10 +195,10 @@
   "id": "fs-an",
   "url": "https://patch.cold.fyi/usb-not-reading/#fs-an",
   "deck": "XDJ-AN",
-  "fat32": "Not checked",
+  "fat32": "Yes",
   "exfat": "Yes",
-  "hfs": "Not checked",
-  "ntfs": "Not checked",
+  "hfs": "Yes",
+  "ntfs": "No",
   "library": "OneLibrary only",
   "sources": [
    {
@@ -212,6 +230,12 @@
     "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0: automatic library sync on USB devices",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-rekordbox-ver-7-3-0-automatically-sync-the-libraries-on-your-usb-storage-devices/",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ]
  },
@@ -228,6 +252,12 @@
    {
     "title": "rekordbox FAQ",
     "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0: automatic library sync on USB devices",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-rekordbox-ver-7-3-0-automatically-sync-the-libraries-on-your-usb-storage-devices/",
     "kind": "maker",
     "opened": "2026-12-24"
    }

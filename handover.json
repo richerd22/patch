@@ -21,7 +21,7 @@
    }
   ],
   "why": [
-   "Everything on the back of a deck and a mixer is close together. The power lead and the LINK socket on a CDJ come loose easily when the deck is moved."
+   "The power lead on a CDJ can come loose when the deck is moved, and its LINK socket has a name for breaking. Knock either one and the other DJ's track can go."
   ],
   "other_causes": [
    {
@@ -55,8 +55,8 @@
   "id": "ho-mixeroff",
   "url": "https://patch.cold.fyi/handover/#ho-mixeroff",
   "symptom": "Mixer went dark during the change",
-  "likely_cause": "Its power lead came out. It takes a few seconds to start again",
-  "first_try": "Push the lead in. Master level down first",
+  "likely_cause": "Its power lead may have come out. It takes a few seconds to start again",
+  "first_try": "Master level down, then push the lead in",
   "next_try": "Wait for it to start before you touch anything else",
   "sources": [
    {
@@ -66,9 +66,9 @@
     "opened": "2026-12-24"
    },
    {
-    "title": "Yamaha: Live sound troubleshooting tips, part 1",
-    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
-    "kind": "maker",
+    "title": "Stage Supply: sound check",
+    "url": "https://stagesupply.co.uk/?p=183112",
+    "kind": "third",
     "opened": "2026-12-24"
    }
   ]
@@ -126,7 +126,7 @@
    "us-cuegone"
   ],
   "more_to_try": [
-   "Put your own stick in a deck nobody is using, and leave theirs in until your second track."
+   "Put your own stick in a deck nobody is using, and leave theirs in until no deck is playing from it."
   ],
   "more_sources": [
    "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
@@ -241,7 +241,7 @@
    }
   ],
   "why": [
-   "The trim is where the last DJ's track needed it. File quality and mastering differ from track to track."
+   "The trim is where the last DJ left it, and it sets the level of whatever plays on that channel. File quality plays a part too."
   ],
   "other_causes": [
    {
@@ -258,8 +258,9 @@
    "Do not chase the last DJ's level. If the mixer is already red, more makes it worse, not louder."
   ],
   "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
    "https://djcoursesonline.com/dj-blog/2021/7/14/doing-a-smooth-dj-changeover",
-   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {

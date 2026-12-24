@@ -350,8 +350,8 @@
  {
   "id": "ln-split",
   "url": "https://patch.cold.fyi/lights-not-responding/#ln-split",
-  "symptom": "Lights died after somebody used a Y cable",
-  "likely_cause": "DMX must run from one to the next. A Y split is not allowed",
+  "symptom": "Lights lose data now and then after somebody used a Y cable",
+  "likely_cause": "DMX has to run from one to the next. ETC says never to Y split it",
   "first_try": "Take the Y out. Chain them",
   "next_try": "Use a DMX splitter",
   "sources": [
@@ -385,7 +385,7 @@
   "symptom": "Node is on the network, no output",
   "likely_cause": "Computer and node are not in the same address range",
   "first_try": "Set the computer to the node's range with the same mask",
-  "next_try": "ENTTEC nodes fall back to 192.168.0.10. Many others use 2.x.x.x",
+  "next_try": "ENTTEC's current nodes fall back to 192.168.0.10. Some other makes use 2.x.x.x",
   "sources": [
    {
     "title": "ENTTEC: Art-Net and sACN troubleshooting",
@@ -527,7 +527,7 @@
  {
   "id": "ln-proto",
   "url": "https://patch.cold.fyi/lights-not-responding/#ln-proto",
-  "symptom": "Node's light blinks but the port gives nothing",
+  "symptom": "Data reaches the node but the port gives nothing",
   "likely_cause": "Port is set to input, or to the other protocol",
   "first_try": "Set the port to output",
   "next_try": "Match Art-Net or sACN to the desk",
@@ -544,7 +544,7 @@
   "id": "ln-dupe",
   "url": "https://patch.cold.fyi/lights-not-responding/#ln-dupe",
   "symptom": "Two new nodes, neither works right",
-  "likely_cause": "They share the address they left the factory with",
+  "likely_cause": "They may share the address they left the factory with",
   "first_try": "Unplug one",
   "next_try": "Give them different addresses, one at a time",
   "sources": [
@@ -561,7 +561,7 @@
   "url": "https://patch.cold.fyi/lights-not-responding/#ln-later",
   "symptom": "sACN works, then stops a few minutes in",
   "likely_cause": "Network switch lost track of who wants the data",
-  "first_try": "Restart the switch, or use a plain one",
+  "first_try": "Use a plain, unmanaged switch if you have one",
   "next_try": "Switch to Art-Net, or type in the nodes' addresses",
   "sources": [
    {
@@ -622,8 +622,8 @@
   "url": "https://patch.cold.fyi/lights-not-responding/#ln-usb",
   "symptom": "USB DMX box does nothing",
   "likely_cause": "App has not found it, or the output is off",
-  "first_try": "Plug it in again, then turn the output on in the app",
-  "next_try": "Close any other lighting app. Two cannot share it",
+  "first_try": "Check the app lists the box, then turn the output on in the app",
+  "next_try": "Close any other lighting app. Two at once can cause output errors",
   "sources": [
    {
     "title": "ENTTEC: DMX basics, troubleshooting",
@@ -677,7 +677,7 @@
   "id": "ln-one-app",
   "url": "https://patch.cold.fyi/lights-not-responding/#ln-one-app",
   "symptom": "Lights stopped when you opened a second lighting app",
-  "likely_cause": "They are fighting for the port",
+  "likely_cause": "They may be fighting for the network port",
   "first_try": "Close all but one",
   "next_try": "Rescan in the one you keep",
   "sources": [

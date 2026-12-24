@@ -2,8 +2,8 @@
  {
   "id": "dv-circle",
   "url": "https://patch.cold.fyi/turntables-dvs/#dv-circle",
-  "symptom": "Traktor scope circle is squashed or tilted",
-  "likely_cause": "Balance weight is wrong, or anti-skating is at zero",
+  "symptom": "Traktor scope circle is not round",
+  "likely_cause": "Balance weight is wrong, or anti-skating is at zero as well",
   "first_try": "Set the weight",
   "next_try": "Set anti-skating to the same number, then press the reset button on the scope",
   "sources": [
@@ -13,15 +13,36 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Traktor is getting the timecode, but the weight on the arm is off, so the shape is not round. With anti-skating at 0 as well, it looks worse in its own way."
+  ],
+  "other_causes": [
+   {
+    "cause": "Only one side is arriving",
+    "how_to_tell": "Traktor names the record and one channel is missing",
+    "what_to_do": "Check the cable and the cartridge"
+   }
+  ],
+  "see_rows": [
+   "dv-onechan",
+   "tt-skip",
+   "tt-notouch"
+  ],
+  "more_to_try": [
+   "Check that the zero mark on the balance weight was set right. Then set the weight. Then anti-skating, to the same number."
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/"
   ]
  },
  {
   "id": "dv-onechan",
   "url": "https://patch.cold.fyi/turntables-dvs/#dv-onechan",
-  "symptom": "Scope is a line, not a circle",
+  "symptom": "Traktor sees the record, with the left or right channel missing",
   "likely_cause": "Only one side of the signal is arriving",
-  "first_try": "Reseat the headshell",
-  "next_try": "Check the RCA plugs. Swap cartridges",
+  "first_try": "Check the cartridge connections",
+  "next_try": "Check the audio cable and plugs",
   "sources": [
    {
     "title": "DJ TechTools: Timecode and calibration, tutorial and problems",
@@ -29,6 +50,30 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Traktor has found the record but one of the two channels is missing. The author points at the cables and the cartridge connections."
+  ],
+  "other_causes": [
+   {
+    "cause": "Both cables are out",
+    "how_to_tell": "The scope shows noise and nothing else",
+    "what_to_do": "Plug them in"
+   }
+  ],
+  "see_rows": [
+   "tt-one",
+   "tt-nosound"
+  ],
+  "more_to_try": [
+   "Calibrate again after you touch any cable."
+  ],
+  "when_to_stop": [
+   "The amplifier should be off when you reseat a headshell. At the least, take the channel down."
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf"
   ]
  },
  {
@@ -45,6 +90,26 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Traktor is getting the signal from a timecode record while its input is set for a CD."
+  ],
+  "other_causes": [
+   {
+    "cause": "The cartridge has a high output",
+    "how_to_tell": "The dot is bigger than you would expect",
+    "what_to_do": "The fix is the same"
+   }
+  ],
+  "see_rows": [
+   "dv-huge",
+   "tt-quiet"
+  ],
+  "more_to_try": [
+   "On the Audio 8 DJ the setting is called Timecode Vinyl. On the Audio 4 DJ it is Vinyl Control."
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/"
   ]
  },
  {
@@ -66,10 +131,10 @@
  {
   "id": "dv-music",
   "url": "https://patch.cold.fyi/turntables-dvs/#dv-music",
-  "symptom": "Scope is a scribble",
-  "likely_cause": "An ordinary record is on the platter, not the timecode one",
+  "symptom": "Scope shows no circle and a normal record is on",
+  "likely_cause": "It is ordinary music, not timecode",
   "first_try": "Put the timecode record on",
-  "next_try": "",
+  "next_try": "Calibrate again",
   "sources": [
    {
     "title": "DJ TechTools: Timecode and calibration, tutorial and problems",
@@ -85,14 +150,43 @@
   "symptom": "Traktor says it is skipping",
   "likely_cause": "Dirty needle",
   "first_try": "Clean the needle",
-  "next_try": "Use another part of the record, or the other record",
+  "next_try": "Check the arm's weight, and the record for scratches",
   "sources": [
    {
     "title": "DJ TechTools: Timecode and calibration, tutorial and problems",
     "url": "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/",
     "kind": "third",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Traktor has found the timecode record and sees it skipping. The first thing to check is a dirty needle."
+  ],
+  "other_causes": [
+   {
+    "cause": "The needle is jumping, not just dirty",
+    "how_to_tell": "You can see it move across the record",
+    "what_to_do": "Set the weight"
+   },
+   {
+    "cause": "The record is warped or scratched",
+    "how_to_tell": "The same spot each time",
+    "what_to_do": "Use the other record"
+   }
+  ],
+  "see_rows": [
+   "tt-skip",
+   "tt-dust"
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf"
   ]
  },
  {
@@ -101,7 +195,7 @@
   "symptom": "Traktor says it is waiting for the signal",
   "likely_cause": "The needle is up. That is normal",
   "first_try": "Put the needle down",
-  "next_try": "If it is down, no signal is arriving. Check the cable and the input switch",
+  "next_try": "If it is down, check the cable",
   "sources": [
    {
     "title": "DJ TechTools: Timecode and calibration, tutorial and problems",
@@ -109,6 +203,29 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "With no signal coming in, Traktor waits. A lifted needle is the normal reason."
+  ],
+  "other_causes": [
+   {
+    "cause": "Both audio cables are out",
+    "how_to_tell": "The needle is down, and the scope shows only interference",
+    "what_to_do": "Plug them in"
+   },
+   {
+    "cause": "The headshell is loose",
+    "how_to_tell": "The needle is down and the cable is good",
+    "what_to_do": "Reseat it, channel down"
+   }
+  ],
+  "see_rows": [
+   "dv-tiny",
+   "tt-nosound"
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf"
   ]
  },
  {
@@ -116,8 +233,8 @@
   "url": "https://patch.cold.fyi/turntables-dvs/#dv-off",
   "symptom": "Scratch control is switched off in Traktor",
   "likely_cause": "The chosen sound card is not one that works with timecode",
-  "first_try": "Preferences, Audio Setup. Pick the mixer or the right interface",
-  "next_try": "See the maker's list of what is certified",
+  "first_try": "Preferences, Audio Setup. Pick one that is made to work with Traktor Scratch",
+  "next_try": "",
   "sources": [
    {
     "title": "DJ TechTools: Timecode and calibration, tutorial and problems",
@@ -133,7 +250,7 @@
   "symptom": "Track plays backward with the record going forward",
   "likely_cause": "The cables were changed after it was calibrated",
   "first_try": "Calibrate again",
-  "next_try": "Swap the RCA plugs at the mixer, then calibrate",
+  "next_try": "Check the cables, then calibrate once more",
   "sources": [
    {
     "title": "DJ TechTools: Timecode and calibration, tutorial and problems",
@@ -141,6 +258,24 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "This can happen after someone changes the cables. Traktor has to be calibrated again each time that is done."
+  ],
+  "other_causes": [
+   {
+    "cause": "The deck was used for a normal record or CD in between",
+    "how_to_tell": "It was right earlier in the night",
+    "what_to_do": "Calibrate. The same rule covers that"
+   }
+  ],
+  "see_rows": [
+   "dv-start",
+   "tt-swap",
+   "dk-reverse"
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/"
   ]
  },
  {
@@ -157,6 +292,27 @@
     "kind": "third",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Each deck has to be calibrated every time Traktor starts. The author of the guide allows no exception."
+  ],
+  "other_causes": [
+   {
+    "cause": "Someone changed the input mode or a cable",
+    "how_to_tell": "It worked earlier in the same session",
+    "what_to_do": "Calibrate again. The rule is the same"
+   }
+  ],
+  "see_rows": [
+   "dv-music",
+   "dv-back"
+  ],
+  "more_to_try": [
+   "Open the scratch panel, click it to get the scope, needle down on the timecode, press the reset button. It takes a few seconds.",
+   "Without calibrating you cannot switch to absolute mode."
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/"
   ]
  },
  {
@@ -173,6 +329,23 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "With DVS off, rekordbox does not listen to the record at all. When it is on, the deck shows INT, REL or ABS."
+  ],
+  "other_causes": [
+   {
+    "cause": "The audio device is wrong",
+    "how_to_tell": "There is no sound from rekordbox either",
+    "what_to_do": "Pick it under Preferences, Audio"
+   }
+  ],
+  "see_rows": [
+   "lc-rb-audio",
+   "dv-crss"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
   ]
  },
  {
@@ -189,13 +362,30 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "On Windows djay can talk to sound cards in two ways, WASAPI and ASIO. Turntable control works only with ASIO."
+  ],
+  "other_causes": [
+   {
+    "cause": "The maker's ASIO driver is not installed or is old",
+    "how_to_tell": "There is nothing to pick under ASIO",
+    "what_to_do": "Get it from the maker"
+   }
+  ],
+  "see_rows": [
+   "nu-driver",
+   "dv-djay-buf"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
   ]
  },
  {
   "id": "dv-djay-buf",
   "url": "https://patch.cold.fyi/turntables-dvs/#dv-djay-buf",
   "symptom": "djay on a Mac: timecode stutters",
-  "likely_cause": "Buffer is too small",
+  "likely_cause": "Buffer may be too small",
   "first_try": "Settings, DVS. Raise the buffer size",
   "next_try": "Close other apps",
   "sources": [
@@ -205,6 +395,33 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A small buffer gives the laptop very little time. If it is late, the audio breaks up."
+  ],
+  "other_causes": [
+   {
+    "cause": "The USB cable is loose",
+    "how_to_tell": "Tap the plugs while it plays and it drops out",
+    "what_to_do": "Change the cable or port"
+   },
+   {
+    "cause": "The laptop is busy",
+    "how_to_tell": "Cloud sync, a big copy or a browser is running",
+    "what_to_do": "Quit it"
+   }
+  ],
+  "see_rows": [
+   "co-tap",
+   "co-crackle",
+   "nu-spot"
+  ],
+  "more_to_try": [
+   "MOTU suggests 256 or 512 as a starting point for its own gear."
+  ],
+  "more_sources": [
+   "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
   ]
  },
  {
@@ -221,6 +438,34 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Without the arm, the turntable sends the record's movement to the app by itself. It only does that in Digital Vinyl mode, with the clamp holding the record."
+  ],
+  "other_causes": [
+   {
+    "cause": "Metal bits on the magnet",
+    "how_to_tell": "Look at the back of the clamp and in its center hole",
+    "what_to_do": "Clean them off"
+   },
+   {
+    "cause": "The app is in the wrong mode",
+    "how_to_tell": "The app is not on REL",
+    "what_to_do": "Set it to REL"
+   }
+  ],
+  "see_rows": [
+   "dv-crss-feel",
+   "dv-rb-enable"
+  ],
+  "more_to_try": [
+   "Press DECK to pick the right deck, and APPLICATION to pick the software you use."
+  ],
+  "when_to_stop": [
+   "The clamp has a magnet in it. Keep it away from anyone with a medical device."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf"
   ]
  },
  {
@@ -243,7 +488,7 @@
   "id": "dv-rumble",
   "url": "https://patch.cold.fyi/turntables-dvs/#dv-rumble",
   "symptom": "CDJ-3000 drifts out of sync in Traktor when the bass is heavy",
-  "likely_cause": "Bass shakes the jog wheel and the deck reads it as a nudge",
+  "likely_cause": "The jog wheel picks up rumble from the bass",
   "first_try": "Traktor Preferences, Pioneer CDJ-3000, turn Nudging Sensitivity down",
   "next_try": "At 0% the wheel hardly answers. Find a setting in between",
   "sources": [
@@ -253,6 +498,20 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The CDJ-3000 jog wheel is sensitive enough to feel very heavy bass. Traktor has had a filter for this since version 3.10.0. At 100%, the default, it does nothing."
+  ],
+  "see_rows": [
+   "co-vibration",
+   "dk-stops"
+  ],
+  "more_to_try": [
+   "In the middle of a set, pull the slider to 0% and live with a stiff wheel for the night. Native Instruments suggests that itself. Set it properly later.",
+   "To find your setting, use the lowest one where a nudge still does what you want."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879397"
   ]
  }
 ]

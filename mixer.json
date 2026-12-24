@@ -5,7 +5,7 @@
   "symptom": "The RMX or other effects unit is on and does nothing",
   "likely_cause": "The mixer is not sending to it. Nobody pressed the button on the mixer",
   "first_try": "DJM-A9: press INSERT so it blinks. DJM-V5: press ON/OFF in MULTI I/O. DJM-750MK2: press SEND/RETURN ON/OFF",
-  "next_try": "Set the channel selector next to it to the channel that is playing",
+  "next_try": "Set the send channel to the one that is playing. On a DJM-750MK2 that is the Beat FX channel selector",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
@@ -25,6 +25,41 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The unit hangs on the mixer's send and return. Sound goes there only when the mixer has it switched on, for the channel you picked."
+  ],
+  "other_causes": [
+   {
+    "cause": "The button will not stay on",
+    "how_to_tell": "DJM-V5: it turns itself off when no unit is connected",
+    "what_to_do": "Push the plugs home"
+   },
+   {
+    "cause": "It is on the wrong return",
+    "how_to_tell": "The switch is set to USB, for a phone",
+    "what_to_do": "Set it to RETURN, or 1/4\" JACK"
+   },
+   {
+    "cause": "The DJM-A9 is wired for the Return method",
+    "how_to_tell": "There is no INSERT to press. A channel is set to RETURN",
+    "what_to_do": "Bring up that channel's fader"
+   }
+  ],
+  "see_rows": [
+   "mx-sendch",
+   "mx-source",
+   "mx-sendlevel",
+   "mx-return-cut"
+  ],
+  "more_to_try": [
+   "The lit or blinking button is your sign. On the DJM-A9 and DJM-V5 it blinks when it is on.",
+   "On a DJM-750MK2 the unit works on the channel picked for Beat FX. Turn the Beat FX channel selector."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf"
   ]
  },
  {
@@ -32,7 +67,7 @@
   "url": "https://patch.cold.fyi/mixer-button/#mx-sendch",
   "symptom": "Effects unit works on one channel only",
   "likely_cause": "The send is set to that channel",
-  "first_try": "Turn the SEND CH or CH SELECT switch to the channel you want, or to MASTER",
+  "first_try": "Turn the SEND CH or CH SELECT switch to the channel you want",
   "next_try": "",
   "sources": [
    {
@@ -47,6 +82,33 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The mixer sends one selection to the unit: a channel, a crossfader side, the mic or the master. The others never reach it."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a DJM-750MK2",
+    "how_to_tell": "There is no separate selector. It follows the Beat FX channel",
+    "what_to_do": "Turn that one"
+   },
+   {
+    "cause": "It is a Xone:23",
+    "how_to_tell": "Each channel has its own switch, the blue FILTER button",
+    "what_to_do": "Press it on the other channel too"
+   }
+  ],
+  "see_rows": [
+   "mx-rmx",
+   "mx-aux-loop"
+  ],
+  "when_to_stop": [
+   "On MASTER, whatever the unit does happens to the whole room."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -75,6 +137,26 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The mixer has two places for effects, the jacks at the back and a USB port for a phone. It listens to one at a time."
+  ],
+  "other_causes": [
+   {
+    "cause": "INSERT is on and the channel goes silent",
+    "how_to_tell": "The switch is right and the unit sends nothing back",
+    "what_to_do": "See the row on a silent channel"
+   }
+  ],
+  "see_rows": [
+   "mx-rmx",
+   "mx-phone",
+   "mx-return-cut"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf"
   ]
  },
  {
@@ -97,6 +179,36 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "SEND LEVEL sets how much goes to the unit. At the bottom, nothing does."
+  ],
+  "other_causes": [
+   {
+    "cause": "Wrong selector",
+    "how_to_tell": "The knob is up and the unit still sees nothing",
+    "what_to_do": "Set SEND CH to a channel that is playing"
+   },
+   {
+    "cause": "The cables are crossed",
+    "how_to_tell": "SEND goes to the unit's output",
+    "what_to_do": "SEND to its input, its output to RETURN"
+   },
+   {
+    "cause": "It is a DJM-750MK2 on INSERT",
+    "how_to_tell": "The LEVEL knob does not change what the unit gets. There it sets what comes back",
+    "what_to_do": "Turn it up all the same"
+   }
+  ],
+  "see_rows": [
+   "mx-rmx",
+   "mx-sendch",
+   "mx-fxdist"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf"
   ]
  },
  {
@@ -119,6 +231,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Insert replaces the channel's own sound with what comes back from the unit. If nothing comes back, the channel has nothing to play."
+  ],
+  "other_causes": [
+   {
+    "cause": "The return cable is out or in the wrong socket",
+    "how_to_tell": "The unit's meter moves and the channel is silent",
+    "what_to_do": "Its output goes to RETURN"
+   },
+   {
+    "cause": "The switch is on USB",
+    "how_to_tell": "The unit is on the jacks",
+    "what_to_do": "Set INSERT SOURCE to RETURN"
+   },
+   {
+    "cause": "It is a Xone:23 with nothing on the loop",
+    "how_to_tell": "EXT is lit red",
+    "what_to_do": "Turn EXT off"
+   }
+  ],
+  "see_rows": [
+   "mx-source",
+   "mx-xone-extcut"
+  ],
+  "more_to_try": [
+   "To hear the dry sound and the effect together, use the Return method. The unit comes back on a spare channel set to RETURN, with its own fader."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -135,6 +278,27 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "AUX brings the effect back on a channel of its own, so you mix it in. INSERT puts it straight into the channel you picked."
+  ],
+  "other_causes": [
+   {
+    "cause": "The return channel is not set up",
+    "how_to_tell": "No channel's input switch is on RETURN AUX",
+    "what_to_do": "Set a spare one to it and raise its fader"
+   }
+  ],
+  "see_rows": [
+   "mx-aux-loop",
+   "mx-rmx"
+  ],
+  "more_to_try": [
+   "INSERT works the same way as on earlier DJM mixers.",
+   "The LEVEL knob changes its job with the switch. On AUX it sets the send. On INSERT it sets the return."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf"
   ]
  },
  {
@@ -151,6 +315,40 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A channel that is both the send and the return would feed the unit its own output. The mixer switches off first."
+  ],
+  "other_causes": [
+   {
+    "cause": "SEND CH is on MASTER",
+    "how_to_tell": "Any channel set to RETURN will do it, not only one",
+    "what_to_do": "Pick a single channel for the send"
+   },
+   {
+    "cause": "SEND CH is on a crossfader side",
+    "how_to_tell": "The return channel is assigned to the same side",
+    "what_to_do": "Set that channel to THRU"
+   },
+   {
+    "cause": "It is a DJM-750MK2",
+    "how_to_tell": "RETURN TYPE is AUX and the effects channel is MASTER",
+    "what_to_do": "Pick a channel, or use INSERT"
+   },
+   {
+    "cause": "It is a DJM-V5",
+    "how_to_tell": "No unit is connected",
+    "what_to_do": "Check the plugs"
+   }
+  ],
+  "see_rows": [
+   "mx-returntype",
+   "mx-sendch"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf"
   ]
  },
  {
@@ -159,7 +357,7 @@
   "symptom": "Effects unit sounds distorted",
   "likely_cause": "Its own output is too high",
   "first_try": "Turn the unit's output down",
-  "next_try": "Lower the send",
+  "next_try": "Check that the channel peaks near 0 dB",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
@@ -189,6 +387,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "On the Xone:23 two switches are in a row. FILTER sends the channel to the filter and the effects output. EXT turns the loop on."
+  ],
+  "other_causes": [
+   {
+    "cause": "The cables are crossed",
+    "how_to_tell": "Both lights are on and nothing changes",
+    "what_to_do": "SND to the unit's input, its output to RTN"
+   },
+   {
+    "cause": "The unit is off",
+    "how_to_tell": "Both switches are lit",
+    "what_to_do": "Turn it on"
+   }
+  ],
+  "see_rows": [
+   "mx-xone-extcut",
+   "mx-sendlevel"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -205,6 +425,23 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "With EXT on, the sound goes out to a unit and has to come back. Nothing is there to send it back. The manual says to leave EXT off when no unit is connected."
+  ],
+  "other_causes": [
+   {
+    "cause": "The filter is cutting it",
+    "how_to_tell": "EXT is off and the sound is thin or dull",
+    "what_to_do": "Turn the frequency knob, or press the filter type switch"
+   }
+  ],
+  "see_rows": [
+   "mx-xone-ext",
+   "mx-return-cut"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -227,6 +464,37 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Beat FX works on one channel and on the bands you light. If the three bands are all off, there is nothing left for it to work on."
+  ],
+  "other_causes": [
+   {
+    "cause": "LEVEL/DEPTH is all the way left",
+    "how_to_tell": "Everything is on and you hear the plain track",
+    "what_to_do": "Turn it up. On the left it gives the original sound"
+   },
+   {
+    "cause": "The effect is not on",
+    "how_to_tell": "The ON/OFF button is not blinking",
+    "what_to_do": "Press it"
+   },
+   {
+    "cause": "It is out of time",
+    "how_to_tell": "You hear it, on the wrong beat",
+    "what_to_do": "Tap the tempo in"
+   }
+  ],
+  "see_rows": [
+   "mx-bpm",
+   "mx-colorfx"
+  ],
+  "more_to_try": [
+   "Look at the Beat FX lights. The one for the chosen channel is lit, and blinks while the effect is working."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf"
   ]
  },
  {
@@ -235,7 +503,7 @@
   "symptom": "Color FX does nothing",
   "likely_cause": "COLOR knob is in the middle",
   "first_try": "Turn the COLOR knob on that channel",
-  "next_try": "Check PARAMETER is not at minimum",
+  "next_try": "On a DJM-A9, check the PARAMETER knob too",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
@@ -249,13 +517,36 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "In the middle, the COLOR knob does nothing. The effect grows as you turn it either way."
+  ],
+  "other_causes": [
+   {
+    "cause": "No effect is picked",
+    "how_to_tell": "None of the SOUND COLOR FX buttons is blinking",
+    "what_to_do": "Press one. A second press turns it off"
+   },
+   {
+    "cause": "The knob seems to stick in the middle",
+    "how_to_tell": "CENTER LOCK is on. Its light shows",
+    "what_to_do": "Let go of the knob and turn it again"
+   }
+  ],
+  "see_rows": [
+   "mx-beatfx",
+   "eq-killed"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf"
   ]
  },
  {
   "id": "mx-micfx",
   "url": "https://patch.cold.fyi/mixer-button/#mx-micfx",
   "symptom": "Mic effect does nothing",
-  "likely_cause": "Its parameter is at zero",
+  "likely_cause": "Its PARAMETER knob is turned down",
   "first_try": "Turn the MIC FX PARAMETER knob",
   "next_try": "",
   "sources": [
@@ -281,6 +572,28 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The channel's SEND knob sets how much goes to the effect. MASTER MIX LEVEL sets how much of the effect reaches the room. Both have to be up."
+  ],
+  "other_causes": [
+   {
+    "cause": "No effect is picked",
+    "how_to_tell": "No SEND button is blinking",
+    "what_to_do": "Press one. Pressing the blinking one turns it off"
+   },
+   {
+    "cause": "You mean the unit on the side",
+    "how_to_tell": "It is an RMX or a phone",
+    "what_to_do": "That is MULTI I/O, a different section"
+   }
+  ],
+  "see_rows": [
+   "mx-rmx",
+   "mx-bpm"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf"
   ]
  },
  {
@@ -303,6 +616,32 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "THRU sends the channel past the crossfader. The fader then has nothing to move."
+  ],
+  "other_causes": [
+   {
+    "cause": "The crossfader is worn",
+    "how_to_tell": "It cuts out or crackles as you move it. That is how Allen and Heath describes wear on a Xone:23",
+    "what_to_do": "A fader cleaner may help for a while. It needs a new one"
+   },
+   {
+    "cause": "It works, and not the way you expect",
+    "how_to_tell": "The change comes at one end or spread across",
+    "what_to_do": "Try the other CROSSFADER curve"
+   }
+  ],
+  "see_rows": [
+   "mx-xfadercut",
+   "crossfader-side"
+  ],
+  "when_to_stop": [
+   "Do not open the mixer to change a fader during a show. The power has to be off, and it can end the warranty."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.adorama.com/col/productManuals/AHXONE23.pdf"
   ]
  },
  {
@@ -341,6 +680,36 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The selector does not find the source for you. A new DJ's cable may be in another socket than the last one's."
+  ],
+  "other_causes": [
+   {
+    "cause": "The plug is loose or dirty",
+    "how_to_tell": "The selector is right and the meter is still flat",
+    "what_to_do": "Push it in. Wipe it if you have to"
+   },
+   {
+    "cause": "The deck is a laptop",
+    "how_to_tell": "It needs USB A or B, and the mixer picked in the software",
+    "what_to_do": "Set both"
+   },
+   {
+    "cause": "A channel is set to RETURN",
+    "how_to_tell": "Somebody used it for the effects unit",
+    "what_to_do": "Turn it back"
+   }
+  ],
+  "see_rows": [
+   "channel-input",
+   "ns-new-dj",
+   "ns-usb-mixer",
+   "ln-wrongdeck"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21"
   ]
  },
  {
@@ -357,6 +726,38 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The mixer listens to the music and counts. It can lose count when the level is too low or too high, and with some tracks it cannot count at all."
+  ],
+  "other_causes": [
+   {
+    "cause": "The track is outside the range",
+    "how_to_tell": "Automatic counting covers 70 to 180 BPM",
+    "what_to_do": "Tap it in"
+   },
+   {
+    "cause": "The mixer is still on a tapped tempo",
+    "how_to_tell": "The screen says TAP, not AUTO",
+    "what_to_do": "Press AUTO/TAP"
+   },
+   {
+    "cause": "The deck shows another number",
+    "how_to_tell": "The two are a little apart",
+    "what_to_do": "They measure in different ways. Nothing is broken"
+   }
+  ],
+  "see_rows": [
+   "mx-beatfx",
+   "dk-noquant"
+  ],
+  "more_to_try": [
+   "The BPM number blinks when the mixer is not sure. That is the moment to tap."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
   ]
  },
  {
@@ -365,7 +766,7 @@
   "symptom": "Buttons do nothing in the software",
   "likely_cause": "MIDI is off, or not mapped",
   "first_try": "Press MIDI ON/OFF",
-  "next_try": "Map it in the software",
+  "next_try": "Map it in the software. Its own manual says how",
   "sources": [
    {
     "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
@@ -379,6 +780,32 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The mixer sends messages. The software has to be told what each one means."
+  ],
+  "other_causes": [
+   {
+    "cause": "Only the tempo gets through",
+    "how_to_tell": "The software follows the clock and ignores the knobs",
+    "what_to_do": "The DJM-A9 sends clock and start and stop even with MIDI off. Press MIDI ON/OFF"
+   },
+   {
+    "cause": "The laptop does not know the mixer",
+    "how_to_tell": "The USB light blinks slowly",
+    "what_to_do": "Install the mixer's software"
+   }
+  ],
+  "see_rows": [
+   "lc-djm-usb",
+   "lc-midich"
+  ],
+  "more_to_try": [
+   "Check that the MIDI channel in the mixer's Utility menu is the one the software listens to."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf"
   ]
  },
  {
@@ -401,6 +828,29 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The phone needs three things: a port the mixer accepts, the effects app open, and the source switch on USB."
+  ],
+  "other_causes": [
+   {
+    "cause": "The switch is on RETURN",
+    "how_to_tell": "The port light is steady and nothing happens",
+    "what_to_do": "Set INSERT SOURCE to USB"
+   },
+   {
+    "cause": "It is not turned on for this channel",
+    "how_to_tell": "The app is open",
+    "what_to_do": "Pick the channel, then press INSERT, or ON/OFF on a DJM-V5"
+   }
+  ],
+  "see_rows": [
+   "mx-source",
+   "mx-rmx"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf"
   ]
  },
  {
@@ -423,14 +873,45 @@
     "kind": "mirror",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "MASTER OUT ATT. is a fixed cut. On the DJM-A9 it is 3, 6, 9 or 12 dB, and it covers both master outputs. From the factory it is 0."
+  ],
+  "other_causes": [
+   {
+    "cause": "The channels are low",
+    "how_to_tell": "Their meters peak well under 0 dB",
+    "what_to_do": "Turn TRIM up"
+   },
+   {
+    "cause": "Only the booth is quiet",
+    "how_to_tell": "The room is fine. The booth has an ATT. of its own",
+    "what_to_do": "Look under BOOTH in Utility"
+   },
+   {
+    "cause": "A plug is dirty",
+    "how_to_tell": "It is one output or one channel",
+    "what_to_do": "Power down and wipe it"
+   }
+  ],
+  "see_rows": [
+   "master-att",
+   "sw-too-quiet"
+  ],
+  "when_to_stop": [
+   "The manual tells people to use this cut when the master distorts. Watch the meters after you take it off."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21"
   ]
  },
  {
   "id": "mx-dirty",
   "url": "https://patch.cold.fyi/mixer-button/#mx-dirty",
-  "symptom": "A socket crackles",
-  "likely_cause": "Dirt",
-  "first_try": "Power down. Wipe the plug and socket dry",
+  "symptom": "No sound or low sound from one socket",
+  "likely_cause": "Dirt on the plug or socket",
+  "first_try": "Power down. Wipe the plug and the socket",
   "next_try": "Use another channel",
   "sources": [
    {

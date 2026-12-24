@@ -1,5 +1,5 @@
 @ho-pulled
-why: Everything on the back of a deck and a mixer is close together. The power lead and the LINK socket on a CDJ come loose easily when the deck is moved. {ho-cf}
+why: The power lead on a CDJ can come loose when the deck is moved, and its LINK socket has a name for breaking. Knock either one and the other DJ's track can go. {ho-cf}
 also: The deck was playing from a stick in another deck :: It repeats a few beats and does not stop :: That is a link fault, not sound. Go to that row {cdj3k-man}
 also: The mixer lost power, not the deck :: The mixer's lights are out :: Push the lead in {ho-cf}
 see: ho-loop ho-mixeroff ho-stick
@@ -14,10 +14,10 @@ see: crossfader-side mx-xfader channel-input
 fix: Ask before the change if they use the crossfader. {ho-hh}
 
 @ho-gain
-why: The trim is where the last DJ's track needed it. File quality and mastering differ from track to track. {ho-dco}
+why: The trim is where the last DJ left it, and it sets the level of whatever plays on that channel. File quality plays a part too. {djma9-man ho-dco}
 also: EQ is cut :: It is only the bass or only the top :: EQ to the middle {djma9-man}
 see: channel-trim ho-eq
-fix: Do not chase the last DJ's level. If the mixer is already red, more makes it worse, not louder. {ho-dco}
+fix: Do not chase the last DJ's level. If the mixer is already red, more makes it worse, not louder. {ho-dco xone23-man}
 
 @ho-dvs
 why: A sound card sits between the deck and the mixer, so two pairs of cables have to move for each deck while someone plays. {ho-cf}
@@ -30,7 +30,7 @@ fix: Order: charger, laptop, sound card into USB, app open, spare cables in the 
 why: With LINK, one stick can feed every deck in the booth. Pull it and any deck playing from it goes into Emergency Loop. {cdj3k-man}
 also: The deck was still writing to it :: The USB light was blinking :: Wait for the light {cdj3k-man}
 see: ho-loop ln-pulled us-cuegone
-fix: Put your own stick in a deck nobody is using, and leave theirs in until your second track. {cdj3k-man}
+fix: Put your own stick in a deck nobody is using, and leave theirs in until no deck is playing from it. {cdj3k-man}
 
 @bd-order
 why: Boxes make a thump as they start. With the amps off or not yet on, nobody hears it and no speaker has to take it. {bd-stage}

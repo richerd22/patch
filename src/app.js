@@ -2,7 +2,7 @@
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
   var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
-  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/wi[- ]fi/g, "wifi"); };
   var esc = function (s) { return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); };
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
 
@@ -60,19 +60,26 @@
   var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has ";
   var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
     lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl" };
-  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " "), (ch[r.c] || {}).t].join(" ")); });
+  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
+  /* a word counts for more when few rows have it, and when it starts a word */
+  function at(hay, w) { var i = hay.indexOf(w); if (i < 0) return 0; while (i > -1) { if (!i || !/[a-z0-9]/.test(hay[i - 1])) return 1; i = hay.indexOf(w, i + 1); } return 0.4; }
+  function rare(w) { var n = 0; rows.forEach(function (r) { if (at(r.S, w) === 1) n++; }); return 1 + Math.log(rows.length / (n + 1)) / 4; }
   function hits(t) {
     var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
     if (!words.length) return null;
-    var need = Math.max(1, Math.floor(words.length * 0.6)), out = [];
+    var need = Math.max(1, Math.floor(words.length * 0.6)), out = [], wt = words.map(rare);
+    var pairs = [], raw = norm(t).split(/[^a-z0-9.\-]+/).filter(Boolean);
+    for (var i = 1; i < raw.length; i++) pairs.push(raw[i - 1] + " " + raw[i]);
     rows.forEach(function (r) {
       if (btn && ch[r.c].b.indexOf(btn) < 0) return;
       var sc = 0, n = 0;
-      words.forEach(function (w) {
-        var alt = SAME[w], s = r.S.indexOf(w) > -1 || (alt && r.S.indexOf(alt) > -1), a = r.A.indexOf(w) > -1 || (alt && r.A.indexOf(alt) > -1);
-        if (s) { sc += 5; n++; } else if (a) { sc += 1; n++; }
+      words.forEach(function (w, j) {
+        var alt = SAME[w], s = Math.max(at(r.S, w), alt ? 0.9 * at(r.S, alt) : 0), a = Math.max(at(r.A, w), alt ? 0.9 * at(r.A, alt) : 0), c = Math.max(at(r.T, w), alt ? 0.9 * at(r.T, alt) : 0);
+        if (s || a || c) { sc += (s ? 5 * s : a) * wt[j] + 2 * c; n++; }
       });
-      if (n >= need) out.push([sc + (n === words.length ? 4 : 0) - r.k, r]);
+      if (n < need) return;
+      pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; });
+      out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.S ? 20 : 0) - r.k * 2, r]);
     });
     return out.sort(function (a, b) { return b[0] - a[0]; }).map(function (x) { return x[1]; });
   }

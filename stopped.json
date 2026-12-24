@@ -25,6 +25,38 @@
     "kind": "regulator",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Loud rooms drown out alarms, so many venues wire the sound to stop when the alarm starts. Some cut the lights that go with it too."
+  ],
+  "other_causes": [
+   {
+    "cause": "The alarm went off and the music kept playing",
+    "how_to_tell": "Not every system is linked. At a live show it may not be possible",
+    "what_to_do": "Someone has to stop the show and tell people. That should be in the venue's plan"
+   },
+   {
+    "cause": "The sound got quieter and did not stop",
+    "how_to_tell": "Some limiters lower the music by 20 or 70 dB for the alarm",
+    "what_to_do": "Stop playing and leave"
+   }
+  ],
+  "see_rows": [
+   "es-alarm-stays",
+   "es-estop",
+   "hz-alarm"
+  ],
+  "more_to_try": [
+   "Point people to the exits calmly. Staff are trained to walk customers out, so follow them."
+  ],
+  "when_to_stop": [
+   "Nobody in the booth decides it is a false alarm. The responsible person and the fire service do."
+  ],
+  "more_sources": [
+   "https://www.london-fire.gov.uk/safety/the-workplace/pubs-bars-and-clubs",
+   "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+   "https://www.notts-fire.gov.uk/business-fire-safety/information-and-guidance/licensed-premises/",
+   "https://r2.gear4music.com/media/18/182766/download_182766.pdf"
   ]
  },
  {
@@ -33,7 +65,7 @@
   "symptom": "Alarm was a false one, it is silent now, sound is still dead",
   "likely_cause": "Some systems need a person to reset the breaker by hand after the alarm is cleared",
   "first_try": "Find the venue manager",
-  "next_try": "They may need the alarm contractor or an electrician",
+  "next_try": "The reset is at the breaker panel, by whoever the venue sends",
   "sources": [
    {
     "title": "City of Raleigh: Amplified entertainment and sound shunt",
@@ -41,6 +73,37 @@
     "kind": "regulator",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Some fire rules want the sound's breaker reset by hand at the panel after an alarm. So a quiet alarm does not bring the sound back."
+  ],
+  "other_causes": [
+   {
+    "cause": "A sound shut-off button is still in play",
+    "how_to_tell": "A red button behind the bar or by the booth was pressed",
+    "what_to_do": "Tell the manager. Pulling it out again does not restore power on such a system"
+   },
+   {
+    "cause": "Not everything lost power",
+    "how_to_tell": "The mixer is lit and the amps are dark",
+    "what_to_do": "Say exactly which boxes are dead. It helps whoever goes to the panel"
+   }
+  ],
+  "see_rows": [
+   "es-alarm",
+   "es-estop",
+   "es-amps"
+  ],
+  "more_to_try": [
+   "Use the wait. Amps off, master down, so nothing bangs when the power returns."
+  ],
+  "when_to_stop": [
+   "The reset is at the breaker panel. That is for the venue's named person or an electrician."
+  ],
+  "more_sources": [
+   "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+   "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
   ]
  },
  {
@@ -57,6 +120,41 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "It has a microphone and a timer. Stay over the limit longer than the timer allows and it switches off the outlets it controls. On one model the timer is 10 to 70 seconds, about 20 from the factory."
+  ],
+  "other_causes": [
+   {
+    "cause": "A breaker tripped",
+    "how_to_tell": "No meter on the wall, or the meter has no reset light",
+    "what_to_do": "See the breaker row"
+   },
+   {
+    "cause": "A door or window was opened",
+    "how_to_tell": "Some have a security loop on doors, with its own light, and switch off for it",
+    "what_to_do": "Shut the door and tell the manager"
+   },
+   {
+    "cause": "The crowd set it off",
+    "how_to_tell": "The meter stays high when the music drops",
+    "what_to_do": "It hears the whole room. Bring the music down further"
+   }
+  ],
+  "see_rows": [
+   "es-limiter-wait",
+   "es-limiter-again",
+   "es-limiter-tamper"
+  ],
+  "more_to_try": [
+   "Watch it before it trips. Two red sections are a warning. The third means the clock is running.",
+   "Speakers can be damaged if the power comes back with the amps on. Amps go off first and on last."
+  ],
+  "when_to_stop": [
+   "The named person checks it is safe, then resets it. Leave its settings and its wiring to the installer."
+  ],
+  "more_sources": [
+   "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf"
   ]
  },
  {
@@ -65,7 +163,7 @@
   "symptom": "Limiter's reset button does nothing",
   "likely_cause": "It has a waiting time. The further over the limit, the longer",
   "first_try": "Wait. Then the venue's named person tries again",
-  "next_try": "Check nothing is still making noise near it",
+  "next_try": "Look for a MIC TAMPER or security light. If one is on, tell the venue manager",
   "sources": [
    {
     "title": "Formula Sound: Sentry manual, hosted by RS",
@@ -73,6 +171,36 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "How long it refuses depends on how far over you went. Just over is a few seconds. A long way over takes longer."
+  ],
+  "other_causes": [
+   {
+    "cause": "It has only just been powered up",
+    "how_to_tell": "The reset light is on and nothing was loud",
+    "what_to_do": "That is normal. It wants a few seconds and one press"
+   },
+   {
+    "cause": "MIC TAMPER or the security light is on",
+    "how_to_tell": "Another light is lit beside reset",
+    "what_to_do": "Waiting will not clear it. Tell the manager"
+   },
+   {
+    "cause": "The reset is somewhere else",
+    "how_to_tell": "Some venues have a second button or a key switch in the office",
+    "what_to_do": "Ask the manager"
+   }
+  ],
+  "see_rows": [
+   "es-limiter",
+   "es-limiter-tamper"
+  ],
+  "more_to_try": [
+   "While you wait, turn the amps off and pull the master down."
+  ],
+  "more_sources": [
+   "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf"
   ]
  },
  {
@@ -81,14 +209,53 @@
   "symptom": "Limiter trips again and again",
   "likely_cause": "You are still over. Short peaks add up too",
   "first_try": "Turn down and watch the meter. Stay in the green",
-  "next_try": "It hears the whole room, not only the PA. Ask where the limit is set",
+  "next_try": "Ask where the limit is set and who set it. Some hear the crowd as well as the PA",
   "sources": [
    {
     "title": "Formula Sound: Sentry manual, hosted by RS",
     "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Dateq: SPL-D3 manual, hosted by Thomann",
+    "url": "https://img.static-thomann.de/pics/atg/atgdata/document/manual/496038_spl_d3_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The timer adds up short overs as well as long ones. Many small peaks can trip it like one long one."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is the bass",
+    "how_to_tell": "The meter jumps on the kick",
+    "what_to_do": "One maker recommends a setting that hears bass well, because most noise trouble is there. Take the low end down"
+   },
+   {
+    "cause": "It is set lower at this hour",
+    "how_to_tell": "It was fine at the same level earlier",
+    "what_to_do": "Some have a second level on a time switch, with a light that says level 2"
+   },
+   {
+    "cause": "It is close to one speaker",
+    "how_to_tell": "One side of the room trips it",
+    "what_to_do": "Turn that side down. Moving the unit is for the installer"
+   }
+  ],
+  "see_rows": [
+   "es-limiter",
+   "pa-quiet-cap"
+  ],
+  "more_to_try": [
+   "Play with the meter in the green. A peak into the red now and then is fine."
+  ],
+  "when_to_stop": [
+   "If the limit is too low for the room, ask the venue after the show. It is set with a sound meter, often with the local authority."
+  ],
+  "more_sources": [
+   "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf"
   ]
  },
  {
@@ -105,6 +272,36 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The unit looks for something covering its microphone, or for an outside microphone that has been unplugged. While that light is on, it keeps the sound off."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something is stuck over it",
+    "how_to_tell": "There is tape or the like on the case",
+    "what_to_do": "Tell the manager. They deal with it"
+   },
+   {
+    "cause": "Its outside microphone is disconnected",
+    "how_to_tell": "This one uses a separate microphone somewhere in the room",
+    "what_to_do": "The installer"
+   },
+   {
+    "cause": "It is the security loop light instead",
+    "how_to_tell": "Next to it, a different label",
+    "what_to_do": "A door or window with a switch on it is open"
+   }
+  ],
+  "see_rows": [
+   "es-limiter",
+   "es-limiter-wait"
+  ],
+  "when_to_stop": [
+   "Do not open the case. There are security labels on it that show if anyone has."
+  ],
+  "more_sources": [
+   "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf"
   ]
  },
  {
@@ -113,7 +310,7 @@
   "symptom": "One rack or one side of the booth went dark",
   "likely_cause": "A breaker tripped. Overload or a fault",
   "first_try": "Unplug what was added last. Tell the venue",
-  "next_try": "Reset by the person the venue names, once, after finding out why",
+  "next_try": "Nobody resets it until somebody competent knows that the circuit and the gear are safe",
   "sources": [
    {
     "title": "US CFR 29 section 1910.334, use of electrical equipment",
@@ -121,22 +318,97 @@
     "kind": "regulator",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A breaker cuts a circuit when it carries too much, or when something on it is faulty. Until someone knows which, it stays off."
+  ],
+  "other_causes": [
+   {
+    "cause": "The strip's own breaker went",
+    "how_to_tell": "The strip's light is out and the wall outlet still works",
+    "what_to_do": "The strip was drawing too much. Move some gear to another circuit"
+   },
+   {
+    "cause": "An extension lead still coiled on its drum",
+    "how_to_tell": "It overheats that way, and can start a fire",
+    "what_to_do": "Unroll it fully. Only then can it carry its full load"
+   },
+   {
+    "cause": "Too many amps on one outlet",
+    "how_to_tell": "It went when the music got loud",
+    "what_to_do": "Spread them out"
+   }
+  ],
+  "see_rows": [
+   "es-breaker-again",
+   "es-rcd",
+   "po-trip-load"
+  ],
+  "more_to_try": [
+   "Look at what was plugged in for a cut or crushed lead, a cracked plug or a bent pin. Any of those comes out of use."
+  ],
+  "when_to_stop": [
+   "Tell the venue what tripped, when, and what was added. The named person decides on the reset."
+  ],
+  "more_sources": [
+   "https://www.law.cornell.edu/cfr/text/29/1910.334",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.hse.gov.uk/pubns/indg247.pdf",
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26"
   ]
  },
  {
   "id": "es-breaker-again",
   "url": "https://patch.cold.fyi/everything-stopped/#es-breaker-again",
   "symptom": "Breaker trips again when it is reset",
-  "likely_cause": "It is a fault, or too much on one circuit",
+  "likely_cause": "It may be a fault, or too much on one circuit",
   "first_try": "Leave it off",
-  "next_try": "Electrician. Resetting it over and over is banned in US workplaces",
+  "next_try": "Someone competent, such as an electrician. Resetting it over and over is banned in US workplaces",
   "sources": [
    {
     "title": "US CFR 29 section 1910.334, use of electrical equipment",
     "url": "https://www.law.cornell.edu/cfr/text/29/1910.334",
     "kind": "regulator",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The cause is still there. A circuit goes back on only once somebody knows it is safe. In US workplaces, resetting it over and over is not allowed."
+  ],
+  "other_causes": [
+   {
+    "cause": "One box is the fault",
+    "how_to_tell": "It went the moment that box was plugged in",
+    "what_to_do": "Leave it out and label it"
+   },
+   {
+    "cause": "Plain overload",
+    "how_to_tell": "It holds until it gets loud",
+    "what_to_do": "Fewer things on that circuit"
+   }
+  ],
+  "see_rows": [
+   "es-breaker",
+   "es-rcd",
+   "po-trip-now"
+  ],
+  "more_to_try": [
+   "Run the night on another circuit with less gear, if the venue can give you one."
+  ],
+  "when_to_stop": [
+   "Electrician. Do not swap in a bigger fuse or breaker."
+  ],
+  "more_sources": [
+   "https://www.law.cornell.edu/cfr/text/29/1910.334",
+   "https://www.hse.gov.uk/pubns/indg247.pdf",
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },
  {
@@ -145,7 +417,7 @@
   "symptom": "Power goes the moment one box is plugged in",
   "likely_cause": "That box is leaking current to earth. The RCD or GFCI caught it",
   "first_try": "Leave that box unplugged and mark it",
-  "next_try": "It goes to a repairer. The RCD stays in the circuit",
+  "next_try": "It goes to somebody competent. The RCD stays in the circuit",
   "sources": [
    {
     "title": "HSE INDG247: Electrical safety for entertainers",
@@ -153,6 +425,35 @@
     "kind": "regulator",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The RCD looks for current leaking to earth. A very small leak trips it in a fraction of a second. It is there because a small current through a person can kill."
+  ],
+  "other_causes": [
+   {
+    "cause": "Lighting dimmers",
+    "how_to_tell": "It trips with the lights, not the sound. Some dimmers leak enough to do it",
+    "what_to_do": "Put lighting and sound on separate RCDs"
+   },
+   {
+    "cause": "Too many boxes on one RCD",
+    "how_to_tell": "It trips with any one of them",
+    "what_to_do": "HSE says no more than six items on one"
+   }
+  ],
+  "see_rows": [
+   "es-breaker",
+   "po-rcd",
+   "po-tingle"
+  ],
+  "more_to_try": [
+   "Unplug the box and look at its lead and plug. Cuts, cracks, taped joints or loose parts all mean it stays out."
+  ],
+  "when_to_stop": [
+   "Never bypass it. The box that set it off goes to somebody competent to test it."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
   ]
  },
  {
@@ -161,7 +462,7 @@
   "symptom": "Sound cut, no alarm, no overload",
   "likely_cause": "Someone pressed a sound shut-off button",
   "first_try": "Ask the bar and the door",
-  "next_try": "The venue manager gets it reset at the panel",
+  "next_try": "The venue manager gets it reset at the breaker panel",
   "sources": [
    {
     "title": "City of Raleigh: Amplified entertainment and sound shunt",
@@ -169,6 +470,29 @@
     "kind": "regulator",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "Some venues must have a red button at the booth, the desk or the bar that cuts the sound and the lights that go with it. The sign beside it reads SOUND SHUT OFF."
+  ],
+  "other_causes": [
+   {
+    "cause": "The fire alarm did it",
+    "how_to_tell": "The alarm is sounding, or was a moment ago",
+    "what_to_do": "Treat it as an alarm"
+   }
+  ],
+  "see_rows": [
+   "es-alarm",
+   "es-alarm-stays"
+  ],
+  "more_to_try": [
+   "Ask why before anyone resets it. Somebody may have seen something you did not."
+  ],
+  "when_to_stop": [
+   "Pulling the button out does not bring the power back on these systems. The breaker panel does, and the venue's named person goes there."
+  ],
+  "more_sources": [
+   "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf"
   ]
  },
  {
@@ -191,6 +515,43 @@
     "kind": "maker",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "A lit mixer means its own supply is fine. Either the amps have lost theirs, or they have power and have muted themselves."
+  ],
+  "other_causes": [
+   {
+    "cause": "The rack's strip is off",
+    "how_to_tell": "Every amp is dark",
+    "what_to_do": "Check its switch and its light"
+   },
+   {
+    "cause": "The amps are muted, not off",
+    "how_to_tell": "Steady clip lights",
+    "what_to_do": "Usually heat. See the amp rows"
+   },
+   {
+    "cause": "A noise limiter cut the speakers and left the booth on",
+    "how_to_tell": "A meter on the wall has a reset light on",
+    "what_to_do": "See the limiter row"
+   }
+  ],
+  "see_rows": [
+   "pa-nolight",
+   "pa-clip-steady",
+   "es-limiter"
+  ],
+  "more_to_try": [
+   "Pull the master down before you switch anything back on."
+  ],
+  "when_to_stop": [
+   "If the rack's circuit is off at the panel, the named person resets it, not you."
+  ],
+  "more_sources": [
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+   "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+   "https://www.law.cornell.edu/cfr/text/29/1910.334"
   ]
  },
  {
@@ -199,7 +560,7 @@
   "symptom": "Sound stops, comes back, stops",
   "likely_cause": "Amps overheating",
   "first_try": "Turn down. Clear the vents",
-  "next_try": "Get a fan on the rack. Service it if its own fan is not turning",
+  "next_try": "Take away anything stacked on or near them. If an amp's own fan is not turning, it needs service",
   "sources": [
    {
     "title": "QSC PL236A manual, troubleshooting, on Manuals Online",
@@ -213,6 +574,43 @@
     "kind": "regulator",
     "opened": "2026-12-24"
    }
+  ],
+  "why": [
+   "The amp shuts its own output off when it is too hot, and brings it back when it cools. HSE warns that this can happen in the middle of a show."
+  ],
+  "other_causes": [
+   {
+    "cause": "Overload, not heat",
+    "how_to_tell": "It clicks off for three seconds and restarts",
+    "what_to_do": "Turn down"
+   },
+   {
+    "cause": "The fan is dead",
+    "how_to_tell": "Hot and quiet, no fan",
+    "what_to_do": "Service"
+   },
+   {
+    "cause": "A powered speaker is hot",
+    "how_to_tell": "One box, and a Yamaha shows THERMAL",
+    "what_to_do": "Turn it down, air to the back panel"
+   }
+  ],
+  "see_rows": [
+   "pa-clip-steady",
+   "pa-thermal-mute",
+   "pa-shuts"
+  ],
+  "more_to_try": [
+   "Take away anything stacked on or against the amps. That alone may be the cause.",
+   "Bring the level down and leave it down."
+  ],
+  "when_to_stop": [
+   "If it smells or smokes, switch it off and keep it off."
+  ],
+  "more_sources": [
+   "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
+   "https://www.hse.gov.uk/pubns/indg247.pdf",
+   "https://manual.yamaha.com/audio/speakers/dxr-mk3-dxs-mk3/en/10_appendix_en.html"
   ]
  }
 ]

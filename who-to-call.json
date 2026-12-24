@@ -3,7 +3,7 @@
   "id": "wc-breaker",
   "url": "https://patch.cold.fyi/everything-stopped/#wc-breaker",
   "fault": "Breaker tripped",
-  "who_may_touch_it": "The person the venue names, once the cause is known",
+  "who_may_touch_it": "The person the venue names, once the circuit and the gear are known to be safe",
   "what_you_can_do": "Unplug the last thing. Say what happened",
   "sources": [
    {
@@ -17,9 +17,9 @@
  {
   "id": "wc-breaker2",
   "url": "https://patch.cold.fyi/everything-stopped/#wc-breaker2",
-  "fault": "Breaker trips again, burning smell, hot plug, scorch marks",
-  "who_may_touch_it": "Electrician",
-  "what_you_can_do": "Unplug if it is safe. Keep people away",
+  "fault": "Breaker trips again, gear overheating, damaged lead or plug",
+  "who_may_touch_it": "Someone competent, such as an electrician",
+  "what_you_can_do": "Stop using it. Keep people away",
   "sources": [
    {
     "title": "HSE INDG247: Electrical safety for entertainers",
@@ -39,7 +39,7 @@
   "id": "wc-rcd",
   "url": "https://patch.cold.fyi/everything-stopped/#wc-rcd",
   "fault": "RCD or GFCI trips",
-  "who_may_touch_it": "A competent electrician or repairer checks the box that set it off",
+  "who_may_touch_it": "Someone competent checks the box that set it off",
   "what_you_can_do": "Leave that box out",
   "sources": [
    {
@@ -54,8 +54,8 @@
   "id": "wc-shock",
   "url": "https://patch.cold.fyi/everything-stopped/#wc-shock",
   "fault": "Tingle or shock off a mic, mixer or rack",
-  "who_may_touch_it": "Electrician, at once. It is an emergency",
-  "what_you_can_do": "Do not touch it again. Turn that supply off at its normal switch if you can reach it safely",
+  "who_may_touch_it": "Someone competent, such as an electrician. HSE says an audio expert might not be an expert in electrical safety",
+  "what_you_can_do": "Let go. Do not touch it again. Tell everyone. Out of service until it is checked",
   "sources": [
    {
     "title": "HSE INDG247: Electrical safety for entertainers",
@@ -105,7 +105,7 @@
   "id": "wc-interlock",
   "url": "https://patch.cold.fyi/everything-stopped/#wc-interlock",
   "fault": "Sound still cut after the alarm is cleared",
-  "who_may_touch_it": "Venue manager, then the fire alarm contractor or electrician",
+  "who_may_touch_it": "Venue manager, then whoever they send to the breaker panel",
   "what_you_can_do": "Wait",
   "sources": [
    {
@@ -135,7 +135,7 @@
   "id": "wc-limiter-level",
   "url": "https://patch.cold.fyi/everything-stopped/#wc-limiter-level",
   "fault": "Noise limiter is set too low",
-  "who_may_touch_it": "The installer, with the venue and whoever set the condition",
+  "who_may_touch_it": "The installer, with the venue and the local authority",
   "what_you_can_do": "Ask. It is not a tonight job",
   "sources": [
    {
@@ -147,6 +147,12 @@
    {
     "title": "Drawmer SL22 sound level limiter, product page",
     "url": "https://r2.gear4music.com/media/18/182766/download_182766.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -186,12 +192,18 @@
   "id": "wc-panel",
   "url": "https://patch.cold.fyi/everything-stopped/#wc-panel",
   "fault": "Anything behind a panel cover",
-  "who_may_touch_it": "Electrician",
+  "who_may_touch_it": "Someone competent, such as an electrician",
   "what_you_can_do": "Nothing",
   "sources": [
    {
     "title": "HSE INDG247: Electrical safety for entertainers",
     "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Electrical safety at events",
+    "url": "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
     "kind": "regulator",
     "opened": "2026-12-24"
    }

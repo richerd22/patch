@@ -46,7 +46,7 @@
   "url": "https://patch.cold.fyi/master-knob/#walk-amps",
   "ask": "Do the amps or powered speakers have power lights?",
   "yes": "go to walk-cable: They have power. Check what feeds them.",
-  "no": "Check the plug, the power strip and its switch, then the breaker. If a breaker has tripped, find out who looks after the power.",
+  "no": "Check the plug, the power strip and its switch, then the strip's own breaker. If that has gone, too much may be plugged into the strip. Find out who looks after the power.",
   "sources": [
    {
     "title": "Yamaha: Live sound troubleshooting tips, part 1",

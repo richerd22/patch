@@ -3,7 +3,7 @@
   "id": "ls-dark",
   "url": "https://patch.cold.fyi/lasers/#ls-dark",
   "symptom": "Laser has power and gives no light",
-  "likely_cause": "A safety stop is active. This is the usual reason and it is doing its job",
+  "likely_cause": "A safety stop may be active. If so, it is doing its job",
   "first_try": "Tell the laser operator",
   "next_try": "They find out what tripped it before it runs again",
   "sources": [
@@ -119,9 +119,9 @@
   "id": "ls-door",
   "url": "https://patch.cold.fyi/lasers/#ls-door",
   "symptom": "Laser stops when a door opens or somebody steps on a platform",
-  "likely_cause": "A door switch or pad is wired into the safety loop",
-  "first_try": "Shut the door. Clear the pad",
-  "next_try": "Leave the switch alone. It is there for that door",
+  "likely_cause": "A door switch or pad may be wired into the safety loop",
+  "first_try": "Tell the operator. Shut the door, clear the pad",
+  "next_try": "Only the operator restarts it. Leave the switch alone. It is there for that door",
   "sources": [
    {
     "title": "Unity Lasers: RAW DMX and ILDA manual",
@@ -141,7 +141,7 @@
   "id": "ls-low",
   "url": "https://patch.cold.fyi/lasers/#ls-low",
   "symptom": "Beam is at head height",
-  "likely_cause": "Aim has moved, or somebody loaded the wrong show",
+  "likely_cause": "Aim may have moved, or somebody loaded the wrong show",
   "first_try": "Emergency stop",
   "next_try": "The operator sets it again. Kvant and Unity both say 3 meters above the floor or more",
   "sources": [
@@ -272,8 +272,8 @@
  {
   "id": "ls-camera",
   "url": "https://patch.cold.fyi/lasers/#ls-camera",
-  "symptom": "Camera or phone shows a line or dead spots after a laser show",
-  "likely_cause": "Beam hit the sensor",
+  "symptom": "Camera or phone acts up after a laser show",
+  "likely_cause": "The beam may have damaged it",
   "first_try": "Keep cameras out of the beam",
   "next_try": "Get the camera looked at",
   "sources": [
@@ -289,14 +289,20 @@
   "id": "ls-eye",
   "url": "https://patch.cold.fyi/lasers/#ls-eye",
   "symptom": "Somebody took a beam in the eye",
-  "likely_cause": "Possible eye injury",
+  "likely_cause": "Possible eye injury. A show laser can do it in an instant",
   "first_try": "Stop the show laser. First aider",
-  "next_try": "The UK advice is to see a doctor if the spot lasts for hours or reading is hard. Note the time and which laser",
+  "next_try": "See a doctor. The UK advice to wait and see is for small consumer lasers. Note the time and which laser",
   "sources": [
    {
     "title": "UK government: Laser radiation, safety advice",
     "url": "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice",
     "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Unity Lasers: RAW DMX and ILDA manual",
+    "url": "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
+    "kind": "maker",
     "opened": "2026-12-24"
    }
   ]
@@ -305,10 +311,16 @@
   "id": "ls-outside",
   "url": "https://patch.cold.fyi/lasers/#ls-outside",
   "symptom": "Laser is going out of a window or into the sky",
-  "likely_cause": "Pilots and drivers",
+  "likely_cause": "Danger to pilots and drivers",
   "first_try": "Emergency stop",
-  "next_try": "Outdoor use needs the aviation authority in many countries",
+  "next_try": "Never aim one at aircraft. In the US that is a federal offense",
   "sources": [
+   {
+    "title": "Unity Lasers: RAW DMX and ILDA manual",
+    "url": "https://download.pangolin.com/_Prn/Unity%20Manuals/RAW%20DMX%20and%20ILDA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
    {
     "title": "Kvant: Clubmax FB4 series manual",
     "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",

@@ -3,7 +3,7 @@
   "id": "bd-order",
   "url": "https://patch.cold.fyi/before-doors/#bd-order",
   "do": "Turn on from the source end. Decks and mixer first, amps last, faders down",
-  "you_are_looking_for": "No bang",
+  "you_are_looking_for": "No thump",
   "if_it_fails": "Amps chapter",
   "sources": [
    {
@@ -142,8 +142,14 @@
   "if_it_fails": "Mic left on",
   "sources": [
    {
-    "title": "Yamaha: Live sound troubleshooting tips, part 1",
-    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "title": "Shure: How to control feedback in a sound system",
+    "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -198,8 +204,8 @@
   "if_it_fails": "Lights",
   "sources": [
    {
-    "title": "grandMA3 2.5 quick start: output DMX",
-    "url": "https://help.malighting.com/grandMA3/2.5/HTML/qsg_output_dmx.html",
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
     "kind": "maker",
     "opened": "2026-12-24"
    }
@@ -250,14 +256,20 @@
  {
   "id": "bd-rcd",
   "url": "https://patch.cold.fyi/before-doors/#bd-rcd",
-  "do": "Someone presses the test button on each RCD",
-  "you_are_looking_for": "It trips, and comes back when reset",
-  "if_it_fails": "The circuit is not used. Electrician",
+  "do": "Whoever looks after the power presses the test button on each RCD",
+  "you_are_looking_for": "It trips",
+  "if_it_fails": "The circuit is not used until someone competent has fixed it",
   "sources": [
    {
     "title": "IET: Temporary power for entertainment",
     "url": "https://electrical.theiet.org/media/1677/temporary-power-distribution-systems-and-electrical-supplies-for-entertainment-related-purposes.pdf",
     "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
     "opened": "2026-12-24"
    }
   ]
@@ -266,7 +278,7 @@
   "id": "bd-save",
   "url": "https://patch.cold.fyi/before-doors/#bd-save",
   "do": "Save the show file on every desk",
-  "you_are_looking_for": "A copy on a stick as well",
+  "you_are_looking_for": "The file is there when you look for it",
   "if_it_fails": "-",
   "sources": [
    {
@@ -288,12 +300,6 @@
     "title": "Stage Supply: sound check",
     "url": "https://stagesupply.co.uk/?p=183112",
     "kind": "third",
-    "opened": "2026-12-24"
-   },
-   {
-    "title": "HSE: generators at events",
-    "url": "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
-    "kind": "regulator",
     "opened": "2026-12-24"
    }
   ]

@@ -73,7 +73,7 @@
   "id": "gl-citp",
   "url": "https://patch.cold.fyi/glossary/#gl-citp",
   "word": "CITP",
-  "what_it_means_here": "How lighting desks and media servers swap previews",
+  "what_it_means_here": "How Avolites desks talk to media servers and a visualiser",
   "sources": [
    {
     "title": "Avolites: Troubleshooting",
@@ -101,12 +101,18 @@
   "id": "gl-di",
   "url": "https://patch.cold.fyi/glossary/#gl-di",
   "word": "DI, isolation box",
-  "what_it_means_here": "A box with a transformer that carries the sound across and leaves the hum behind",
+  "what_it_means_here": "A box that carries the sound across and breaks the ground loop. The ones here have a transformer inside",
   "sources": [
    {
     "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
     "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
     "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: Sound System Interconnection, RaneNote 110",
+    "url": "https://www.ranecommercial.com/legacy/note110.html",
+    "kind": "maker",
     "opened": "2026-12-24"
    }
   ]
@@ -233,7 +239,7 @@
   "id": "gl-phase",
   "url": "https://patch.cold.fyi/glossary/#gl-phase",
   "word": "Phase, polarity",
-  "what_it_means_here": "Two copies of one sound pushing against each other. Bass goes missing",
+  "what_it_means_here": "Two copies of one sound cancelling each other. Voices can go missing",
   "sources": [
    {
     "title": "JBL Professional: Phase cancellation, balanced vs stereo",
@@ -253,6 +259,12 @@
     "title": "HSE INDG247: Electrical safety for entertainers",
     "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
     "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bill Whitlock: Ground loops class handout, hosted by audioXpress",
+    "url": "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf",
+    "kind": "third",
     "opened": "2026-12-24"
    }
   ]
@@ -359,7 +371,7 @@
   "id": "gl-ups",
   "url": "https://patch.cold.fyi/glossary/#gl-ups",
   "word": "UPS",
-  "what_it_means_here": "A battery that keeps things on for minutes when the mains goes",
+  "what_it_means_here": "A battery that keeps things on for a while when the mains goes",
   "sources": [
    {
     "title": "CyberPower: CP1500AVRLCD user's manual",
@@ -373,7 +385,7 @@
   "id": "gl-limiter",
   "url": "https://patch.cold.fyi/glossary/#gl-limiter",
   "word": "Sound level limiter",
-  "what_it_means_here": "A box that turns the music down or cuts the power when it is louder than the license allows",
+  "what_it_means_here": "A box that turns the music down or cuts the power when it stays over a set level",
   "sources": [
    {
     "title": "Formula Sound: Sentry manual, hosted by RS",
