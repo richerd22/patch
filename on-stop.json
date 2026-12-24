@@ -1,0 +1,129 @@
+[
+ {
+  "id": "on-stop-who",
+  "url": "https://patch.cold.fyi/odd-nights/#on-stop-who",
+  "moment": "Before doors",
+  "what_the_booth_does": "Ask who can stop the show, who tells the DJ and who talks to the crowd",
+  "what_the_booth_does_not_do": "Guess who gives the orders",
+  "sources": [
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HSE says to pick the people who can stop the show, who speak to the performer and who speak to the crowd, and to tell the performer's side before it starts."
+  ],
+  "see_rows": [
+   "bd-mic"
+  ],
+  "more_to_try": [
+   "The radios and the PA used for announcements are tested before the event."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm"
+  ]
+ },
+ {
+  "id": "on-stop-words",
+  "url": "https://patch.cold.fyi/odd-nights/#on-stop-words",
+  "moment": "Before doors",
+  "what_the_booth_does": "Ask what wording has been agreed for the crowd",
+  "what_the_booth_does_not_do": "Make up your own",
+  "sources": [
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-stop-alarm",
+  "url": "https://patch.cold.fyi/odd-nights/#on-stop-alarm",
+  "moment": "Fire alarm sounds",
+  "what_the_booth_does": "Let the sound shut down if the system does that. If it does not, follow the venue's procedure for it",
+  "what_the_booth_does_not_do": "Bring the sound back. An alarm nobody hears delays people getting out",
+  "sources": [
+   {
+    "title": "London Fire Brigade: Nightclubs, bars and pubs",
+    "url": "https://www.london-fire.gov.uk/safety/the-workplace/pubs-bars-and-clubs",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "City of Raleigh: Amplified entertainment and sound shunt",
+    "url": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A loud room can drown an alarm. London's fire service recommends sound that shuts down by itself when the alarm goes, or a clear procedure when that is not possible."
+  ],
+  "see_rows": [
+   "es-alarm"
+  ],
+  "when_to_stop": [
+   "Silence after the alarm is not a fault. Do not try to bring the sound back."
+  ],
+  "more_sources": [
+   "https://www.london-fire.gov.uk/safety/the-workplace/pubs-bars-and-clubs",
+   "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR13/TB-15AmplifiedEntertainmentandSoundShunt01-12-2024.pdf"
+  ]
+ },
+ {
+  "id": "on-stop-mic",
+  "url": "https://patch.cold.fyi/odd-nights/#on-stop-mic",
+  "moment": "The show is stopped",
+  "what_the_booth_does": "Halt. The person picked to talk to the crowd uses the agreed words",
+  "what_the_booth_does_not_do": "Play over it. UK guidance wants a PA that can override the show and be heard everywhere",
+  "sources": [
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "UK government: fire safety risk assessment, large places of assembly",
+    "url": "https://assets.publishing.service.gov.uk/media/5a7960eced915d0422067f1d/fsra-large-assembly.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-stop-out",
+  "url": "https://patch.cold.fyi/odd-nights/#on-stop-out",
+  "moment": "All night",
+  "what_the_booth_does": "Keep escape routes and exits clear and usable",
+  "what_the_booth_does_not_do": "Leave cases or bags in one",
+  "sources": [
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-stop-back",
+  "url": "https://patch.cold.fyi/odd-nights/#on-stop-back",
+  "moment": "It looks over",
+  "what_the_booth_does": "Wait for the person in charge",
+  "what_the_booth_does_not_do": "Restart. They talk to the emergency services first, and staff go back into place",
+  "sources": [
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

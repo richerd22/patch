@@ -1,0 +1,390 @@
+[
+ {
+  "id": "mv-frozen",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-frozen",
+  "symptom": "One head is frozen and ignores the desk",
+  "likely_cause": "It has locked up, or the signal is not reaching it",
+  "first_try": "Cut its power for 30 seconds, then power it on and let it home",
+  "next_try": "Within reach of the floor: unplug its DMX and run it from its own menu. If it answers there, the fault is before it",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Unplugging the DMX is not a reset. Elation says to take the power away fully, wait 30 seconds and let it run its homing moves. That clears most lock-ups on its lights."
+  ],
+  "other_causes": [
+   {
+    "cause": "Address, mode or universe is wrong",
+    "how_to_tell": "It homes well and passes DMX on, but ignores you",
+    "what_to_do": "Match all three to the desk"
+   },
+   {
+    "cause": "The desk or cable is the fault",
+    "how_to_tell": "It works from its own menu",
+    "what_to_do": "Go back along the DMX line"
+   }
+  ],
+  "see_rows": [
+   "ln-mode",
+   "ln-addr"
+  ],
+  "more_to_try": [
+   "A factory reset is the last step. It wipes the address and mode, so write those down first."
+  ],
+  "when_to_stop": [
+   "If it locks up again doing the same thing, leave it out of the show. Ask the maker about a software update."
+  ],
+  "more_sources": [
+   "https://www.elationlighting.com/pages/faq-troubleshooting"
+  ]
+ },
+ {
+  "id": "mv-panerr",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-panerr",
+  "symptom": "Pan or tilt error after power-up",
+  "likely_cause": "It did not find its home position. Sensor, magnet, motor, or something blocked the head",
+  "first_try": "Look from the floor for something in its way, then reset it",
+  "next_try": "If it comes back, take the head out of the show and book service",
+  "sources": [
+   {
+    "title": "Elation Proteus Hybrid: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the Elation Proteus Hybrid and Robe Pointe, a sensor looks for a magnet. If the sensor fails, the magnet is gone or the motor does not turn, the head never finds home and shows an error."
+  ],
+  "other_causes": [
+   {
+    "cause": "The head was blocked while it reset",
+    "how_to_tell": "Something sits close to it",
+    "what_to_do": "Reset it again with room to move"
+   },
+   {
+    "cause": "A sensor failed or its magnet is missing",
+    "how_to_tell": "The error returns with clear space around it",
+    "what_to_do": "Bench job for a technician"
+   }
+  ],
+  "see_rows": [
+   "mv-lock",
+   "mv-e30"
+  ],
+  "when_to_stop": [
+   "The Proteus Hybrid already tries three times by itself. If the error stays, leave the light out of the show."
+  ],
+  "more_sources": [
+   "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf"
+  ]
+ },
+ {
+  "id": "mv-lock",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lock",
+  "symptom": "Head on the ground will not turn, straight after load-in",
+  "likely_cause": "A transport lock may still be on",
+  "first_try": "Power off. Release both the pan and the tilt lock, then power on",
+  "next_try": "Already hanging: turn it off and leave it for the venue's technician",
+  "sources": [
+   {
+    "title": "Robe Robin Forte: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Forte.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Clay Paky Sharpy: instruction manual",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f5c462860457ff.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many large heads have a latch for pan and one for tilt, to hold them for transport. Robe says of its Forte to move both to unlock before you use the light."
+  ],
+  "more_to_try": [
+   "The drawing in the manual shows where both latches are.",
+   "On a Clay Paky Sharpy the pan lock has a stop every 90 degrees and the tilt lock every 45."
+  ],
+  "when_to_stop": [
+   "If it is already overhead, turn it off and leave it for the venue's technician."
+  ],
+  "more_sources": [
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Forte.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f5c462860457ff.pdf"
+  ]
+ },
+ {
+  "id": "mv-resets",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-resets",
+  "symptom": "Elation Proteus Hybrid or ADJ Vizi Beam Hybrid 2R keeps trying to reset",
+  "likely_cause": "It found a motor error. It tries up to three times",
+  "first_try": "Let it finish, then read the display",
+  "next_try": "With three or more errors it goes to standby until repaired",
+  "sources": [
+   {
+    "title": "Elation Proteus Hybrid: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ Vizi Beam Hybrid 2R: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_Vizi_Beam_Hybrid_2R_-_User_Manual_2023-08-07.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Proteus Hybrid and the Vizi Beam Hybrid 2R test their motors at power-up. If one fails, they reset a second and a third time. Three or more errors means standby. Fewer means it runs with the error still flashing."
+  ],
+  "other_causes": [
+   {
+    "cause": "Blizzard Hypno: the channel mode is wrong",
+    "how_to_tell": "It starts normally with DMX unplugged, or its mode differs from its twins",
+    "what_to_do": "Set the mode to match"
+   }
+  ],
+  "see_rows": [
+   "mv-hypno",
+   "mv-panerr"
+  ],
+  "when_to_stop": [
+   "Leave a head in standby off until a technician has repaired it."
+  ],
+  "more_sources": [
+   "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+   "https://www.adj.com/cdn/shop/files/ADJ_Vizi_Beam_Hybrid_2R_-_User_Manual_2023-08-07.pdf",
+   "https://blizzardlightingllc.freshdesk.com/support/solutions/articles/24000088470-hypno-spot-beam-setting-troubleshooting"
+  ]
+ },
+ {
+  "id": "mv-hypno",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-hypno",
+  "symptom": "Blizzard Hypno resets over and over at power-up",
+  "likely_cause": "Its channel mode may differ from the others",
+  "first_try": "Set the channel mode to match",
+  "next_try": "Unplug its DMX and power it on. If it starts normally, the problem comes in on the DMX",
+  "sources": [
+   {
+    "title": "Blizzard Lighting: Hypno Spot or Beam constantly resetting",
+    "url": "https://blizzardlightingllc.freshdesk.com/support/solutions/articles/24000088470-hypno-spot-beam-setting-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lost",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lost",
+  "symptom": "ADJ Pocket Pro points at the wrong place after a knock",
+  "likely_cause": "It can slip on one axis when bumped",
+  "first_try": "Power it off and on so it finds home again",
+  "next_try": "ADJ Vizi Beam 5R: turn on the FEED setting in its menu",
+  "sources": [
+   {
+    "title": "ADJ forum: Pocket Pro losing pan tilt calibration",
+    "url": "https://forums.adj.com/topic/pocket-pro-losing-pan-tilt-calibration",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ Vizi Beam 5R: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/vizi_beam_5r_rev102013.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A Pocket Pro user on ADJ's forum found that bumps make the heads slip on one axis. The desk's values have not changed."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something loses its place with no knock",
+    "how_to_tell": "The MAC 500 manual lists wrong voltage setting and dirt",
+    "what_to_do": "Service"
+   }
+  ],
+  "more_to_try": [
+   "The same user restarts them before each service.",
+   "On the ADJ Vizi Beam 5R the setting is SPEC, then FEED, then ON. A bumped head then goes back to where it was."
+  ],
+  "more_sources": [
+   "https://forums.adj.com/topic/pocket-pro-losing-pan-tilt-calibration",
+   "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=32",
+   "https://www.adj.com/cdn/shop/files/vizi_beam_5r_rev102013.pdf"
+  ]
+ },
+ {
+  "id": "mv-wander",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-wander",
+  "symptom": "MAC 500 effect loses its place",
+  "likely_cause": "The wheel or its sensor needs adjusting, or the voltage setting is wrong",
+  "first_try": "Stop using that effect tonight",
+  "next_try": "A Martin technician",
+  "sources": [
+   {
+    "title": "Martin MAC 500 manual: troubleshooting",
+    "url": "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=32",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The MAC 500 manual says the wheel or its magnetic sensor requires mechanical adjustment. That is a Martin technician's job."
+  ],
+  "other_causes": [
+   {
+    "cause": "The transformer setting does not match the local voltage",
+    "how_to_tell": "Listed for the same symptom",
+    "what_to_do": "A technician checks it with the light disconnected"
+   }
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=32"
+  ]
+ },
+ {
+  "id": "mv-jumpy",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-jumpy",
+  "symptom": "Chauvet Q-Spot 160-LED head jumps or will not move",
+  "likely_cause": "Sensor, wiring, belt, motor or a board inside",
+  "first_try": "Turn the light off",
+  "next_try": "Service. Every cause on Chauvet's list is inside the case",
+  "sources": [
+   {
+    "title": "Chauvet Q-Spot 160-LED manual: troubleshooting",
+    "url": "https://audio.manualsonline.com/manuals/mfg/chauvet/160led.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Chauvet's list for the Q-Spot 160-LED is all inside the case: sensor, wiring, belt, control board, main board, motor. None of it is a show-time fix."
+  ],
+  "other_causes": [
+   {
+    "cause": "The DMX itself is bad",
+    "how_to_tell": "Other lights on the same line jump too",
+    "what_to_do": "See the flicker chapter"
+   }
+  ],
+  "see_rows": [
+   "fl-jerky",
+   "fl-term"
+  ],
+  "more_sources": [
+   "https://audio.manualsonline.com/manuals/mfg/chauvet/160led.html?p=21",
+   "https://c3.zzounds.com/media/CVTISPOTLED150_Manual-bc2f78c25fdb3267aafc8654e7709b24.pdf"
+  ]
+ },
+ {
+  "id": "mv-safe",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-safe",
+  "symptom": "Head still works but moves slowly, with a feedback error",
+  "likely_cause": "On the MAC 500, a safe mode that keeps it from losing its place",
+  "first_try": "Use it slowly for the night",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Martin MAC 500 manual: messages",
+    "url": "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=31",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-grind",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-grind",
+  "symptom": "High End SolaPix 19 hung upside down grinds and comes home to the wrong place",
+  "likely_cause": "A ring and spacer in the pan post may be missing. Other faults can look the same",
+  "first_try": "Turn it off",
+  "next_try": "Only a High End technician can fit them",
+  "sources": [
+   {
+    "title": "High End Systems: SolaPix 19 pan slipping position",
+    "url": "https://support.etcconnect.com/HES/Fixtures/LED/SolaPix/SolaPix_19_Pan_Slipping_Position",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-wiggle",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-wiggle",
+  "symptom": "Cyberlight LED mirror wiggles at power-up and cannot be controlled",
+  "likely_cause": "Its calibration was done wrong",
+  "first_try": "Turn it off for tonight",
+  "next_try": "A technician calibrates it on the bench",
+  "sources": [
+   {
+    "title": "High End Systems: pan or tilt wiggles",
+    "url": "https://support.etcconnect.com/HES/Fixtures/LED/Cyberlight_LED/Pan__or_Tilt_Wiggle_Uncontrollably",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-drop",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-drop",
+  "symptom": "High End Lonestar head swings to its stop when power is cut",
+  "likely_cause": "One side of the head is heavier",
+  "first_try": "Nothing. The maker says it does no damage",
+  "next_try": "Record a shutdown cue that parks tilt first",
+  "sources": [
+   {
+    "title": "High End Systems: Lonestar hits the tilt end stop",
+    "url": "https://support.etcconnect.com/HES/Fixtures/LED/Lonestar/Lonestar_is_hitting_the_tilt_end_stop_after_disconnecting_power_to_the_fixture",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-addr001",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-addr001",
+  "symptom": "High End TurboRay goes back to address 001 after a power cycle",
+  "likely_cause": "A software fault",
+  "first_try": "Set the address again for tonight",
+  "next_try": "Update every TurboRay, reset defaults, then set addresses",
+  "sources": [
+   {
+    "title": "High End Systems: TurboRay resets DMX address after power cycle",
+    "url": "https://support.etcconnect.com/HES/Fixtures/LED/Effects/TurboRay_Resets_DMX_Address_to_001_After_Power_Cycle",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-stuckup",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-stuckup",
+  "symptom": "Elation fixture stuck on Update Wait after a firmware update",
+  "likely_cause": "The update stalled",
+  "first_try": "Power off fully for 30 seconds, then on, once",
+  "next_try": "Send the update again with another cable, no hub",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

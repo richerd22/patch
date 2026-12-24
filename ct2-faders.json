@@ -1,0 +1,443 @@
+[
+ {
+  "id": "ct2-assign",
+  "url": "https://patch.cold.fyi/controllers/#ct2-assign",
+  "symptom": "Crossfader does not cut some channels. Rane FOUR",
+  "likely_cause": "Those channels are on THRU",
+  "first_try": "Set the switches on the front to L or R",
+  "next_try": "Usual setup is 1 and 3 left, 2 and 4 right",
+  "sources": [
+   {
+    "title": "Rane FOUR - Why is my crossfader not cutting out certain channels?",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000834842",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-xfoff",
+  "url": "https://patch.cold.fyi/controllers/#ct2-xfoff",
+  "symptom": "Crossfader does nothing on a Rane SYSTEM ONE or Denon DJ SC LIVE 2",
+  "likely_cause": "It is switched off in the Control Center",
+  "first_try": "Open the Control Center, tap X Fader",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane: SYSTEM ONE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SYSTEM%20ONE%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-xfserato",
+  "url": "https://patch.cold.fyi/controllers/#ct2-xfserato",
+  "symptom": "Crossfader does nothing in Serato DJ Lite or Pro",
+  "likely_cause": "Disable is on in the crossfader settings",
+  "first_try": "Turn Disable off. The Pro step is from an older manual",
+  "next_try": "Mix on the channel faders meanwhile",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-xfprime2",
+  "url": "https://patch.cold.fyi/controllers/#ct2-xfprime2",
+  "symptom": "PRIME 2 crossfader died after an update",
+  "likely_cause": "It was off in the old version, and the switch for it is gone",
+  "first_try": "Mix on the channel faders tonight",
+  "next_try": "Later, go back to 2.0, 2.0.1 or 2.0.2, turn X Fader on, then update",
+  "sources": [
+   {
+    "title": "PRIME 2 - Crossfader does not respond after updating the firmware",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000805393",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "From version 2.1.0 the switch in the menu was removed, because there is a real one on the front"
+  ],
+  "other_causes": [
+   {
+    "cause": "Both assign switches on the front are on Thru",
+    "how_to_tell": "Version 2.1.0 or later",
+    "what_to_do": "That is how you turn the crossfader off there. Set them to left and right"
+   }
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000805393"
+  ]
+ },
+ {
+  "id": "ct2-cutlag",
+  "url": "https://patch.cold.fyi/controllers/#ct2-cutlag",
+  "symptom": "DDJ-FLX4, DDJ-FLX10 or Rane FOUR crossfader opens too early or too late",
+  "likely_cause": "Cut lag setting",
+  "first_try": "DDJ, rekordbox Preferences, Cut Lag",
+  "next_try": "Rane FOUR, SHIFT + HW / SW FX, then CROSSFADER",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: FOUR user guide",
+    "url": "https://www.la-bs.com/ObjetsMultimedia/69394/FR/FOUR_RANE_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is the small distance at each end where the deck stays silent"
+  ],
+  "more_to_try": [
+   "Rane FOUR has one for each side, CUT IN LEFT and CUT IN RIGHT, 0 to 10. The factory setting is 3"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV1_User_Manual.pdf",
+   "https://www.la-bs.com/ObjetsMultimedia/69394/FR/FOUR_RANE_me.pdf"
+  ]
+ },
+ {
+  "id": "ct2-one2dead",
+  "url": "https://patch.cold.fyi/controllers/#ct2-one2dead",
+  "symptom": "Rane ONE MKII crossfader has a dead patch at the end",
+  "likely_cause": "It needs calibration",
+  "first_try": "Mix on the channel faders tonight",
+  "next_try": "On a Mac, with Serato closed, Rane control panel, Calibrate Crossfader",
+  "sources": [
+   {
+    "title": "Rane: ONE MKII crossfader calibration on macOS",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000874748-rane-one-mkii-crossfader-calibration-macos-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The tool comes with the Mac driver. Serato must stay closed or the calibration fails"
+  ],
+  "more_sources": [
+   "https://support.rane.com/en/support/solutions/articles/69000874748-rane-one-mkii-crossfader-calibration-macos-"
+  ]
+ },
+ {
+  "id": "ct2-scratchcal",
+  "url": "https://patch.cold.fyi/controllers/#ct2-scratchcal",
+  "symptom": "Numark Scratch crossfader leaks or drops out",
+  "likely_cause": "Calibration, and it means opening the mixer",
+  "first_try": "Mix on the channel faders",
+  "next_try": "A repairer, or on the bench with the power out",
+  "sources": [
+   {
+    "title": "Numark Scratch - Calibrating the Crossfader",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000801521",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "when_to_stop": [
+   "The mixer has to be opened to reach the button. Not at the gig, and not with power on"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000801521"
+  ]
+ },
+ {
+  "id": "ct2-autostart",
+  "url": "https://patch.cold.fyi/controllers/#ct2-autostart",
+  "symptom": "A deck starts by itself when a fader moves. DDJ-FLX4, DDJ-REV1 or PRIME 4",
+  "likely_cause": "Fader Start is on. On the two DDJ it needs SHIFT held",
+  "first_try": "DDJ, off in Utilities mode. FLX4, HOT CUE dark. REV1, left pad 3 lit",
+  "next_try": "PRIME 4, Fader Start switches on the front. They follow the crossfader",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-REV1 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV1_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-takeover",
+  "url": "https://patch.cold.fyi/controllers/#ct2-takeover",
+  "symptom": "Fader or pitch slider does nothing at first",
+  "likely_cause": "Soft takeover. The app waits until the slider meets its own value",
+  "first_try": "Move the slider the whole way, slowly",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "My fader doesn't respond until I move it up and down. What do I do?",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000830067",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The app waits so the speed or level does not jump. This is normal"
+  ],
+  "see_rows": [
+   "mx-xfader"
+  ],
+  "more_sources": [
+   "https://support.rane.com/en/support/solutions/articles/69000830067"
+  ]
+ },
+ {
+  "id": "ct2-recall",
+  "url": "https://patch.cold.fyi/controllers/#ct2-recall",
+  "symptom": "Levels and pitch are odd after a replug. NS6II",
+  "likely_cause": "It goes back to the software's old positions",
+  "first_try": "Check pitch and effects before you play",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark: NS6II user guide",
+    "url": "https://www.numark.com/images/product_downloads/NS6II-UserGuide-v1.1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-knobdrift",
+  "url": "https://patch.cold.fyi/controllers/#ct2-knobdrift",
+  "symptom": "Screen knob moves alone or does not match. Traktor Kontrol",
+  "likely_cause": "Calibration",
+  "first_try": "Use another control",
+  "next_try": "Traktor Preferences, your model, Calibration, Recalibrate. Not every model can",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Kontrol fader and knob calibration",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879396-traktor-kontrol-fader-and-knob-calibration",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: How to calibrate the Traktor S4 MK3 controls",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879395-how-to-calibrate-the-traktor-s4-mk3-controls",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "S2 MK3 and S3 cannot be recalibrated. On an S4 MK3 only the EQ and FX knobs can"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879396-traktor-kontrol-fader-and-knob-calibration",
+   "https://support.native-instruments.com/support/solutions/articles/69000879395-how-to-calibrate-the-traktor-s4-mk3-controls"
+  ]
+ },
+ {
+  "id": "ct2-crackle",
+  "url": "https://patch.cold.fyi/controllers/#ct2-crackle",
+  "symptom": "Channel fader crackles or sticks",
+  "likely_cause": "Dust and dirt",
+  "first_try": "Move it as little as you can",
+  "next_try": "Clean it another day, power out. See the details",
+  "sources": [
+   {
+    "title": "Rane DJ - Channel Fader Maintenance",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000866779",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Dirt between the contacts. Cleaning needs the faceplate off"
+  ],
+  "when_to_stop": [
+   "Not during a show. The power has to be off and unplugged first. If you are not used to it, give it to a repairer"
+  ],
+  "more_sources": [
+   "https://support.rane.com/en/support/solutions/articles/69000866779"
+  ]
+ },
+ {
+  "id": "ct2-padlock",
+  "url": "https://patch.cold.fyi/controllers/#ct2-padlock",
+  "symptom": "Denon DJ pads and pad mode buttons are dark and dead",
+  "likely_cause": "Pad Lock is on",
+  "first_try": "Profile, Safety, Pad Lock off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-loadlock",
+  "url": "https://patch.cold.fyi/controllers/#ct2-loadlock",
+  "symptom": "Will not load onto a playing deck. Denon DJ",
+  "likely_cause": "Lock Playing Deck is on",
+  "first_try": "Pause the deck, then load",
+  "next_try": "Profile, Safety, Lock Playing Deck off",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-layer",
+  "url": "https://patch.cold.fyi/controllers/#ct2-layer",
+  "symptom": "Buttons work the wrong deck",
+  "likely_cause": "The other layer is chosen",
+  "first_try": "Press Layer on an NS4 FX, or Deck 3 and Deck 4 on a PRIME 4",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark: NS4FX user guide",
+    "url": "https://www.numark.com/images/product_downloads/NS4_FX_-_User_Guide_-_v1.3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-lcport",
+  "url": "https://patch.cold.fyi/controllers/#ct2-lcport",
+  "symptom": "PRIME 4 Deck buttons do nothing",
+  "likely_cause": "An LC6000 is in rear USB 3 or 4. That turns them off",
+  "first_try": "Use the LC6000 for decks 3 and 4",
+  "next_try": "Unplug it to get the buttons back",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-debounce",
+  "url": "https://patch.cold.fyi/controllers/#ct2-debounce",
+  "symptom": "Rane FOUR buttons do not respond as they should",
+  "likely_cause": "Known fault, fixed in firmware 1.8",
+  "first_try": "Press again and watch the screen",
+  "next_try": "Update before the next gig. It resets all settings",
+  "sources": [
+   {
+    "title": "Rane FOUR - Firmware update 1.8",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000867735",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: FOUR firmware release notes",
+    "url": "https://cdn.inmusicbrands.com/Software/RD/Rane%20FOUR%20Firmware%20-%20Release%20Note%20History%20v1.8.0.18.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-midimode",
+  "url": "https://patch.cold.fyi/controllers/#ct2-midimode",
+  "symptom": "rekordbox or Serato DJ Pro runs, the controller works like a plain MIDI box",
+  "likely_cause": "It is set to general MIDI",
+  "first_try": "DDJ-FLX6-GT, Utilities mode, left BEAT JUMP button dark",
+  "next_try": "DDJ-REV7 with Serato DJ Pro, MIDI MODE to AUTO",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DDJ-FLX6-GT manual",
+    "url": "https://cdn.teufelaudio.com/products/PIONEER/DDJ-FLX6-GT/DDJ-FLX6-GT_manual_EN",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-REV7 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-XP2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-XP2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In this mode the unit stays a general MIDI controller even when the DJ app is running"
+  ],
+  "more_to_try": [
+   "On a DDJ-XP2 the setting is under PAD MODE 3 in its Utilities mode. Pad 3 is automatic, pad 7 is always general MIDI"
+  ],
+  "more_sources": [
+   "https://cdn.teufelaudio.com/products/PIONEER/DDJ-FLX6-GT/DDJ-FLX6-GT_manual_EN",
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-XP2_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-fx1",
+  "url": "https://patch.cold.fyi/controllers/#ct2-fx1",
+  "symptom": "First effect button on a Traktor Kontrol is dead",
+  "likely_cause": "The effect unit is in Group mode",
+  "first_try": "Click the FX unit's number and choose Single",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Native Instruments: TRAKTOR KONTROL - The First FX Button On My Controller Does Not Work",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879467",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

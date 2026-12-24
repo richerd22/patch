@@ -1,0 +1,220 @@
+[
+ {
+  "id": "lw2-l24",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-l24",
+  "symptom": "Some lights work, others show zero in the DMX Monitor",
+  "likely_cause": "They are past your license's channels. The free edition covers 24",
+  "first_try": "Lightkey menu, Manage License. Check it is active",
+  "next_try": "Move the lights you need into the active channels. Others are gray in the Fixture Manager",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A light past the limit shows zero no matter what you press. It is the license, not the light."
+  ],
+  "other_causes": [
+   {
+    "cause": "The license ran out",
+    "how_to_tell": "It lasts a year or a month",
+    "what_to_do": "Renew, or fit the show into the free channels"
+   },
+   {
+    "cause": "Output to that light is disabled",
+    "how_to_tell": "It is within the limit and still zero",
+    "what_to_do": "Turn it back on in the fixture settings"
+   }
+  ],
+  "see_rows": [
+   "lw2-x1"
+  ],
+  "more_sources": [
+   "https://lightkeyapp.com/en/help"
+  ]
+ },
+ {
+  "id": "lw2-lbox",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-lbox",
+  "symptom": "USB box is not recognized",
+  "likely_cause": "The wrong output option is on",
+  "first_try": "Settings, DMX Output. Turn on the option for your box",
+  "next_try": "Unplug it for a minute, plug it back in. Then restart the Mac",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The first three output options cannot be on together. The wrong one can tie your box to the wrong driver."
+  ],
+  "other_causes": [
+   {
+    "cause": "The box is not on Lightkey's list",
+    "how_to_tell": "It shows up and does nothing",
+    "what_to_do": "Use a listed one, or Art-Net or sACN"
+   }
+  ],
+  "more_to_try": [
+   "Open DMX USB and the plain Eurolite use Open DMX Interfaces. Eurolite Pro uses Eurolite PRO. Other USB boxes use Serial USB Interfaces."
+  ],
+  "more_sources": [
+   "https://lightkeyapp.com/en/help"
+  ]
+ },
+ {
+  "id": "lw2-lreset",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-lreset",
+  "symptom": "Box was there, then another program took it",
+  "likely_cause": "The two programs clash over it",
+  "first_try": "Quit the other one, then choose Reset DMX Output in the Lightkey menu",
+  "next_try": "Restart the Mac, open Lightkey again",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-lnet",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-lnet",
+  "symptom": "No Art-Net or sACN on macOS 15 or later",
+  "likely_cause": "The Mac has not given it local network access",
+  "first_try": "Privacy & Security, Local Network. Turn Lightkey on",
+  "next_try": "If it is already on, turn it off and on. Update macOS to 15.3 or later",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Mac asks once. If someone clicked Don't Allow, it never asks again."
+  ],
+  "see_rows": [
+   "ds-ss-mac"
+  ],
+  "more_to_try": [
+   "Quit Lightkey before you change the switch, then open it."
+  ],
+  "more_sources": [
+   "https://lightkeyapp.com/en/help"
+  ]
+ },
+ {
+  "id": "lw2-lnode",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-lnode",
+  "symptom": "Art-Net node is not found",
+  "likely_cause": "Wrong network port, or another address range",
+  "first_try": "Settings, DMX Output, Art-Net. Pick the right network, then Find Nodes",
+  "next_try": "Cable the node straight to the Mac and give the Mac a fixed address",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The node counts universes from 1",
+    "how_to_tell": "DMXking eDMX does",
+    "what_to_do": "Add 1 to Lightkey's number when you set the node"
+   }
+  ],
+  "see_rows": [
+   "ln-node-ip"
+  ],
+  "more_to_try": [
+   "The Mac's address must differ from the node's and sit in the same range. Some nodes want one that starts with 2 or 10."
+  ],
+  "more_sources": [
+   "https://lightkeyapp.com/en/help"
+  ]
+ },
+ {
+  "id": "lw2-lmaster",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-lmaster",
+  "symptom": "All lights dark, everything looks right",
+  "likely_cause": "The Master Dimmer is down",
+  "first_try": "Raise it, on the left of the Live view",
+  "next_try": "Check the universe is patched to an output",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-lpreview",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-lpreview",
+  "symptom": "A light does the wrong thing on the rig but looks right in the Preview",
+  "likely_cause": "Wrong address, mode or profile",
+  "first_try": "Match the address and mode",
+  "next_try": "Select it, Fixture menu, Show DMX Output. Compare with the light's DMX chart",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Preview shows what Lightkey thinks. If the Preview is wrong too, the fault is in a cue. If only the rig is wrong, it is address, mode or profile."
+  ],
+  "more_to_try": [
+   "Use the profile for the exact model. One for a near neighbor often will not work."
+  ],
+  "more_sources": [
+   "https://lightkeyapp.com/en/help"
+  ]
+ },
+ {
+  "id": "lw2-lother",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-lother",
+  "symptom": "Show will not open on another Mac",
+  "likely_cause": "That Mac has an older version",
+  "first_try": "Install the same version on both",
+  "next_try": "The project file holds its fixture profiles, so copy just that",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-lmove",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-lmove",
+  "symptom": "You must move the license to a spare Mac",
+  "likely_cause": "It can be active on one Mac at a time",
+  "first_try": "Old Mac: Manage License, Deactivate License. New Mac: Activate License",
+  "next_try": "No internet: use the No Internet connection option. It is handled in office hours",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

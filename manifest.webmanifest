@@ -1,0 +1,22 @@
+{
+ "name": "The Patch",
+ "short_name": "The Patch",
+ "description": "A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#101010",
+ "theme_color": "#101010",
+ "icons": [
+  {
+   "src": "/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

@@ -124,6 +124,210 @@
   ]
  },
  {
+  "id": "gf-tr-nolink",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-tr-nolink",
+  "symptom": "Traktor has no LINK button",
+  "likely_cause": "Link is not picked as the clock source",
+  "first_try": "Preferences, External Sync, External Clock Source, choose LINK",
+  "next_try": "Then click LINK in the Master Control panel",
+  "sources": [
+   {
+    "title": "Traktor Pro manual: advanced operation",
+    "url": "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Link needs all the apps on one local network. Native Instruments prefers a router and an Ethernet cable, or one cable straight between two computers."
+  ],
+  "other_causes": [
+   {
+    "cause": "Button is there, no other app shows up",
+    "how_to_tell": "The button shows how many others are connected",
+    "what_to_do": "Check they are on the same network"
+   }
+  ],
+  "see_rows": [
+   "sy-link-none"
+  ],
+  "more_to_try": [
+   "On Wi-Fi, use a password so nobody else can join your session."
+  ],
+  "more_sources": [
+   "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor"
+  ]
+ },
+ {
+  "id": "gf-tr-tempo",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-tr-tempo",
+  "symptom": "Traktor in Link: the tempo will not move from a deck",
+  "likely_cause": "Its Master Clock is always in charge while Link is on",
+  "first_try": "Change tempo in the Master Clock",
+  "next_try": "Everyone else in the session follows it",
+  "sources": [
+   {
+    "title": "Traktor Pro manual: advanced operation",
+    "url": "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-tr-drift",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-tr-drift",
+  "symptom": "Traktor drifts slowly away from a Link session",
+  "likely_cause": "Sync Mode is TempoSync",
+  "first_try": "Press the deck's SYNC twice",
+  "next_try": "Set Sync Mode to BeatSync under Transport. The beatgrids have to be right",
+  "sources": [
+   {
+    "title": "Traktor Pro manual: advanced operation",
+    "url": "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "TempoSync matches speed and leaves the beat alone. BeatSync matches both."
+  ],
+  "other_causes": [
+   {
+    "cause": "The grid on that track is wrong",
+    "how_to_tell": "Other tracks stay in",
+    "what_to_do": "Fix the beatgrid"
+   }
+  ],
+  "see_rows": [
+   "sy-link-bar"
+  ],
+  "more_to_try": [
+   "Avoid big, sudden tempo changes while Link is on."
+  ],
+  "more_sources": [
+   "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor"
+  ]
+ },
+ {
+  "id": "gf-tr-bar",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-tr-bar",
+  "symptom": "Traktor and Link: beats match, bars do not",
+  "likely_cause": "Traktor does not line up the first beat of a bar by itself",
+  "first_try": "Start your track on its first beat when the bar under LINK is empty",
+  "next_try": "Map Reset Downbeat in the Controller Manager",
+  "sources": [
+   {
+    "title": "Traktor Pro manual: advanced operation",
+    "url": "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-tr-clock",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-tr-clock",
+  "symptom": "Traktor sends no MIDI clock",
+  "likely_cause": "It is on in Preferences and not started",
+  "first_try": "Press Start/Stop in the Master Control panel. It lights blue",
+  "next_try": "Tick Enable MIDI Clock under External Sync. The Generic MIDI device needs the right Out-Port",
+  "sources": [
+   {
+    "title": "Traktor Pro manual: advanced operation",
+    "url": "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: send MIDI clock from Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879496-how-to-send-a-midi-clock-sync-signal-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Traktor sends clock through a Generic MIDI device that you add in the Controller Manager. No device, no clock."
+  ],
+  "other_causes": [
+   {
+    "cause": "Windows has no built-in MIDI port between apps",
+    "how_to_tell": "Both apps are on one Windows laptop",
+    "what_to_do": "Native Instruments suggests a virtual port called LoopBe1. On a Mac pick Traktor Virtual Output"
+   },
+   {
+    "cause": "Clock runs and the other box is off the beat",
+    "how_to_tell": "Tempo is right",
+    "what_to_do": "Click SYNC in the Master Control panel. It sends a stop and a start"
+   }
+  ],
+  "see_rows": [
+   "sy-midi"
+  ],
+  "more_to_try": [
+   "Set the In-Port to None, so the clock does not come back round."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879496-how-to-send-a-midi-clock-sync-signal-in-traktor",
+   "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor"
+  ]
+ },
+ {
+  "id": "gf-tr-extlink",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-tr-extlink",
+  "symptom": "Traktor ignores incoming MIDI clock",
+  "likely_cause": "Link is on, and Link wins",
+  "first_try": "Turn Link off",
+  "next_try": "Traktor can still send MIDI clock with Link on",
+  "sources": [
+   {
+    "title": "Traktor Pro manual: advanced operation",
+    "url": "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-link-order",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-link-order",
+  "symptom": "djay takes its tempo from the lighting app",
+  "likely_cause": "In Link nobody is in charge. Any app can change the tempo",
+  "first_try": "Turn Link on in the DJ app first, then in the lighting app",
+  "next_try": "That tip is from a forum, not a manual",
+  "sources": [
+   {
+    "title": "Algoriddim community: Ableton Link",
+    "url": "https://community.algoriddim.com/t/ableton-link-not-working-as-hoped/24565",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ableton Link: documentation",
+    "url": "https://ableton.github.io/link/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Link shares tempo. The first to join sets it. After that any app may change it, and the last change wins."
+  ],
+  "other_causes": [
+   {
+    "cause": "Someone else on the Wi-Fi has Link on",
+    "how_to_tell": "The count of linked apps is higher than you expect",
+    "what_to_do": "Ask, or change the network"
+   }
+  ],
+  "see_rows": [
+   "sy-link-tempo"
+  ],
+  "more_sources": [
+   "https://ableton.github.io/link/",
+   "https://docs.native-instruments.com/online-guides/traktor-pro-manual/en/advanced-operation-of-traktor"
+  ]
+ },
+ {
   "id": "sy-pio-none",
   "url": "https://patch.cold.fyi/sync-and-timecode/#sy-pio-none",
   "symptom": "Resolume shows no Pioneer players",
@@ -215,6 +419,67 @@
    {
     "title": "Resolume: Sync to Pioneer DJ players",
     "url": "https://resolume.com/support/en/sync-to-pioneer-dj-players",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pdl-number",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-pdl-number",
+  "symptom": "Lights or video follow the wrong deck",
+  "likely_cause": "Player numbers do not match the mixer channels",
+  "first_try": "Check PLAYER No. on each deck",
+  "next_try": "It can only be changed with sticks, cards and computers out and the LINK cable off",
+  "sources": [
+   {
+    "title": "PRO DJ LINK setup guide",
+    "url": "https://cdn.rekordbox.com/files/20251117092919/PRODJLINK_SetupGuide_ver2_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Decks number themselves in AUTO. The numbers can come out in another order than the channels on the mixer."
+  ],
+  "see_rows": [
+   "bd-numbers",
+   "sy-pio-none"
+  ],
+  "more_to_try": [
+   "Take out the LINK cable, sticks, cards and computers. Log out of CloudDirectPlay. Then set PLAYER No. in the UTILITY screen."
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20251117092919/PRODJLINK_SetupGuide_ver2_en.pdf"
+  ]
+ },
+ {
+  "id": "gf-pdl-reboot",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-pdl-reboot",
+  "symptom": "Decks lost the network after the switch or router lost power",
+  "likely_cause": "The network was cut after they connected",
+  "first_try": "Turn the decks off",
+  "next_try": "Start the router and switch, wait until they are fully on, then connect the decks",
+  "sources": [
+   {
+    "title": "PRO DJ LINK setup guide",
+    "url": "https://cdn.rekordbox.com/files/20251117092919/PRODJLINK_SetupGuide_ver2_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pdl-two",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-pdl-two",
+  "symptom": "Two rooms, one network, decks see the wrong rig",
+  "likely_cause": "Two PRO DJ LINK systems share it",
+  "first_try": "Give each room its own router",
+  "next_try": "Check nobody has plugged a cable from the switch back into itself",
+  "sources": [
+   {
+    "title": "PRO DJ LINK setup guide",
+    "url": "https://cdn.rekordbox.com/files/20251117092919/PRODJLINK_SetupGuide_ver2_en.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
    }

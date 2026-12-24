@@ -1,0 +1,207 @@
+[
+ {
+  "id": "md-r-x32",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-x32",
+  "desk": "Behringer X32 Compact",
+  "clear_solo": "Clear Solo button above the main fader",
+  "main_mute": "Mute button by the main fader",
+  "protect_a_channel_from_scenes": "-",
+  "lock": "Setup, Global. Hold HOME to unlock",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-m32",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-m32",
+  "desk": "Midas M32R LIVE",
+  "clear_solo": "CLR SOLO button",
+  "main_mute": "-",
+  "protect_a_channel_from_scenes": "Chan safe tab, SHOW CONTROL screen",
+  "lock": "-",
+  "sources": [
+   {
+    "title": "Midas M32R LIVE user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/M32R_LIVE_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-wing",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-wing",
+  "desk": "Behringer WING",
+  "clear_solo": "CLEAR SOLO button",
+  "main_mute": "-",
+  "protect_a_channel_from_scenes": "GLOBAL SAFES on the snapshot page",
+  "lock": "-",
+  "sources": [
+   {
+    "title": "Behringer WING quick start",
+    "url": "https://www.adorama.com/col/productManuals/BEHWINGK.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-sq",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-sq",
+  "desk": "Allen & Heath SQ",
+  "clear_solo": "Soft key you assign",
+  "main_mute": "-",
+  "protect_a_channel_from_scenes": "Safes in the scene pages",
+  "lock": "Home, Lock",
+  "sources": [
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-qu",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-qu",
+  "desk": "Allen & Heath Qu",
+  "clear_solo": "Soft key you assign",
+  "main_mute": "-",
+  "protect_a_channel_from_scenes": "Scenes, Safes",
+  "lock": "Home, Lock Surface",
+  "sources": [
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-tf",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-tf",
+  "desk": "Yamaha TF",
+  "clear_solo": "CLEAR key by the meter",
+  "main_mute": "-",
+  "protect_a_channel_from_scenes": "RECALL SAFE",
+  "lock": "Touch and hold to unlock",
+  "sources": [
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-dm3",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-dm3",
+  "desk": "Yamaha DM3",
+  "clear_solo": "-",
+  "main_mute": "-",
+  "protect_a_channel_from_scenes": "SETUP, Recall Safe",
+  "lock": "Long-press to unlock",
+  "sources": [
+   {
+    "title": "Yamaha DM3 Reference Manual: using recall safe",
+    "url": "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/6210243851.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha DM3 Reference Manual: CONSOLE LOCK screen",
+    "url": "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/6296325259.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha DM3 Reference Manual: SETUP screen",
+    "url": "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/6296253579.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-ql",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-ql",
+  "desk": "Yamaha QL",
+  "clear_solo": "CLEAR CUE in the meter area",
+  "main_mute": "-",
+  "protect_a_channel_from_scenes": "CH JOB, RECALL SAFE",
+  "lock": "SETUP, CONSOLE LOCK",
+  "sources": [
+   {
+    "title": "Yamaha QL reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-ui",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-ui",
+  "desk": "Soundcraft Ui24R",
+  "clear_solo": "CLEAR SOLO in the dashboard",
+  "main_mute": "MUTE ALL in the dashboard mutes the channels",
+  "protect_a_channel_from_scenes": "Channel Safes in shows and snapshots",
+  "lock": "MASTER LOCK holds the main fader only",
+  "sources": [
+   {
+    "title": "Soundcraft Ui24R user manual",
+    "url": "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-si",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-si",
+  "desk": "Soundcraft Si Impact",
+  "clear_solo": "SOLO CLR button, red when a solo is on",
+  "main_mute": "-",
+  "protect_a_channel_from_scenes": "Isolate on the channel",
+  "lock": "Security menu",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-r-sl",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-r-sl",
+  "desk": "PreSonus StudioLive III",
+  "clear_solo": "Clear in the solo section",
+  "main_mute": "-",
+  "protect_a_channel_from_scenes": "Scene Safe. A padlock shows on the name strip",
+  "lock": "-",
+  "sources": [
+   {
+    "title": "PreSonus StudioLive Series III owner's manual",
+    "url": "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

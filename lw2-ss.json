@@ -1,0 +1,274 @@
+[
+ {
+  "id": "lw2-ssdet",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ssdet",
+  "symptom": "DMX interface is not detected",
+  "likely_cause": "Its USB driver, or it is not picked",
+  "first_try": "Preferences, Hardware. Pick it there",
+  "next_try": "Install SoundSwitch again. That puts the drivers back",
+  "sources": [
+   {
+    "title": "SoundSwitch: my DMX interface is not detected",
+    "url": "https://support.inmusicstore.com/en/support/solutions/articles/69000847606-my-dmx-interface-is-not-detected-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It is another maker's box with old firmware",
+    "how_to_tell": "It works in other programs",
+    "what_to_do": "Update the box's firmware"
+   }
+  ],
+  "see_rows": [
+   "lw2-sslist",
+   "lw2-nodev"
+  ],
+  "more_sources": [
+   "https://support.inmusicstore.com/en/support/solutions/articles/69000847606-my-dmx-interface-is-not-detected-"
+  ]
+ },
+ {
+  "id": "lw2-sslist",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-sslist",
+  "symptom": "Your DMX box is not offered",
+  "likely_cause": "It is not on the supported list",
+  "first_try": "ENTTEC Open, Pro or Pro Mk2, Eurolite Pro MK2, DMXking ultraDMX Micro or 2 Pro",
+  "next_try": "Engine Lighting only takes SoundSwitch's own boxes",
+  "sources": [
+   {
+    "title": "SoundSwitch: supported DMX interfaces",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000847091-soundswitch-supported-dmx-interfaces",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-ssedit",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ssedit",
+  "symptom": "Lights work in Edit Mode, not in Performance Mode",
+  "likely_cause": "It may be the link to your DJ program",
+  "first_try": "Check the DJ program link first",
+  "next_try": "See SoundSwitch says Not Connected",
+  "sources": [
+   {
+    "title": "SoundSwitch: fixtures are not responding",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000848635",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Edit Mode drives the lights by hand, with no DJ program in the way. If they move there, look at the DJ program."
+  ],
+  "other_causes": [
+   {
+    "cause": "Dead in Edit Mode too",
+    "how_to_tell": "Nothing moves",
+    "what_to_do": "Check mode, address, profile and cable"
+   }
+  ],
+  "see_rows": [
+   "ds-ss-serato",
+   "ds-ss-onedeck"
+  ],
+  "more_sources": [
+   "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000848635"
+  ]
+ },
+ {
+  "id": "lw2-sseffect",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-sseffect",
+  "symptom": "Laser or effect light stays off",
+  "likely_cause": "Most lasers in SoundSwitch need Attribute Cues",
+  "first_try": "Make an Attribute Cue for it, then run Autoscript",
+  "next_try": "Check it is in the DMX mode the profile expects",
+  "sources": [
+   {
+    "title": "SoundSwitch: fixtures are not responding",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000848635",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "SoundSwitch: controlling lasers",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000847607-soundswitch-controlling-lasers-with-soundswitch",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The laser is in the wrong DMX mode",
+    "how_to_tell": "The cue is there and it still does nothing",
+    "what_to_do": "Match the mode to its manual"
+   }
+  ],
+  "see_rows": [
+   "ls-crowd"
+  ],
+  "more_sources": [
+   "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000847607-soundswitch-controlling-lasers-with-soundswitch"
+  ]
+ },
+ {
+  "id": "lw2-ssbpm",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ssbpm",
+  "symptom": "BPM does not update",
+  "likely_cause": "Most often the threshold",
+  "first_try": "Change the threshold in Audio BPM Detection",
+  "next_try": "Check the audio source is the one with sound",
+  "sources": [
+   {
+    "title": "SoundSwitch: BPM detection audio source troubleshooting",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000870082-soundswitch-bpm-detection-audio-source-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The USB sound box keeps dropping out",
+    "how_to_tell": "It comes and goes in the list",
+    "what_to_do": "Another cable and port. A hub needs its own power"
+   }
+  ],
+  "more_sources": [
+   "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000870082-soundswitch-bpm-detection-audio-source-troubleshooting"
+  ]
+ },
+ {
+  "id": "lw2-ssmic",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ssmic",
+  "symptom": "BPM detection hears nothing from the laptop mic",
+  "likely_cause": "No permission to use the microphone, or the wrong source",
+  "first_try": "Allow SoundSwitch to use it, and pick it as the source",
+  "next_try": "Turn off noise suppression. SoundSwitch advises against laptop mics",
+  "sources": [
+   {
+    "title": "SoundSwitch: BPM detection audio source troubleshooting",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000870082-soundswitch-bpm-detection-audio-source-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-ssmidi",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ssmidi",
+  "symptom": "Windows: controller works in the DJ program or SoundSwitch, not both",
+  "likely_cause": "Windows lets one program hold it, unless its driver can share",
+  "first_try": "Update the controller's driver",
+  "next_try": "Use a second small MIDI controller for lights",
+  "sources": [
+   {
+    "title": "SoundSwitch: MIDI troubleshooting for Windows",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000847105-soundswitch-midi-troubleshooting-for-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-sssave",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-sssave",
+  "symptom": "Scripted tracks are gone",
+  "likely_cause": "Save Project does not save scripting",
+  "first_try": "Use Save Lightshow, then Save Project",
+  "next_try": "Options, Rebuild trackmap, if the tracks are there without their lights",
+  "sources": [
+   {
+    "title": "SoundSwitch: moving a project to another computer",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000860388-soundswitch-how-do-i-move-my-soundswitch-project-to-a-different-computer-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Autoscripts are written into the details stored in the audio files. The project holds the venue, lights and cues. You need both."
+  ],
+  "more_sources": [
+   "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000860388-soundswitch-how-do-i-move-my-soundswitch-project-to-a-different-computer-"
+  ]
+ },
+ {
+  "id": "lw2-ssmove",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ssmove",
+  "symptom": "Project will not open on another laptop",
+  "likely_cause": "The .ssproj ending was lost, or the versions differ",
+  "first_try": "Check the file name still ends in .ssproj",
+  "next_try": "Same SoundSwitch version on both. Bring the scripted audio files too",
+  "sources": [
+   {
+    "title": "SoundSwitch: moving a project to another computer",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000860388-soundswitch-how-do-i-move-my-soundswitch-project-to-a-different-computer-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Old copies of the tracks are on the new laptop",
+    "how_to_tell": "Some have scripts, some do not",
+    "what_to_do": "Remove or rename the duplicates"
+   }
+  ],
+  "more_to_try": [
+   "Do not zip the project and the audio together. Copy them as they are.",
+   "Put the project in the SoundSwitch folder inside Music. Put the tracks where the DJ program expects them."
+  ],
+  "more_sources": [
+   "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000860388-soundswitch-how-do-i-move-my-soundswitch-project-to-a-different-computer-"
+  ]
+ },
+ {
+  "id": "lw2-ssvenue",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ssvenue",
+  "symptom": "Project opened, the lights are not yours",
+  "likely_cause": "Wrong venue is chosen",
+  "first_try": "Pick your venue",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "SoundSwitch: moving a project to another computer",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000860388-soundswitch-how-do-i-move-my-soundswitch-project-to-a-different-computer-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-ssapps",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ssapps",
+  "symptom": "Traktor or djay will not run scripted tracks",
+  "likely_cause": "SoundSwitch does not link to them directly",
+  "first_try": "Use Ableton Link or BPM detection and Autoloops",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "SoundSwitch: DJ software compatibility",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000847104-soundswitch-dj-software-compatibility-with-soundswitch",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-ssrb",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ssrb",
+  "symptom": "rekordbox will not link to SoundSwitch",
+  "likely_cause": "The version, the plan or a switch",
+  "first_try": "rekordbox: Preferences, Extensions, Lighting. Turn on lighting, then SoundSwitch",
+  "next_try": "Needs rekordbox 7.2.19 or later and a Creative or Professional plan",
+  "sources": [
+   {
+    "title": "rekordbox: FAQ, lighting",
+    "url": "https://rekordbox.com/en/support/faq/lighting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

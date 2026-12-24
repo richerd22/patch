@@ -1,0 +1,127 @@
+[
+ {
+  "id": "la-chbang",
+  "url": "https://patch.cold.fyi/live-acts/#la-chbang",
+  "symptom": "A bang in the PA each time a DI or mic is swapped",
+  "likely_cause": "Phantom is live on the line",
+  "first_try": "Mute or pull the channel down first",
+  "next_try": "Mute the channel before phantom goes on or off as well",
+  "sources": [
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "mi-phantom-pop",
+   "md-phantom"
+  ]
+ },
+ {
+  "id": "la-chopen",
+  "url": "https://patch.cold.fyi/live-acts/#la-chopen",
+  "symptom": "Stage noise and howl while the DJ plays",
+  "likely_cause": "Band mics are still open",
+  "first_try": "One mute group for every band channel",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: Microphone techniques for live sound",
+    "url": "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Every open mic takes gain away from the ones you need"
+  ],
+  "see_rows": [
+   "la-howl"
+  ],
+  "more_to_try": [
+   "A mute group shuts the monitors and effects sends as well as the room"
+  ],
+  "more_sources": [
+   "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf"
+  ]
+ },
+ {
+  "id": "la-chmusic",
+  "url": "https://patch.cold.fyi/live-acts/#la-chmusic",
+  "symptom": "DJ music dies each time the band's scene is recalled",
+  "likely_cause": "The DJ channel is in the scene",
+  "first_try": "Make the DJ channels scene safe",
+  "next_try": "See scene safes",
+  "sources": [
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "md-safe",
+   "ho-pulled"
+  ],
+  "more_to_try": [
+   "Load the band's scene in the soundcheck and see what moves, not at the change"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf"
+  ]
+ },
+ {
+  "id": "la-chfx",
+  "url": "https://patch.cold.fyi/live-acts/#la-chfx",
+  "symptom": "Reverb hangs on the singer's voice between songs",
+  "likely_cause": "Vocal effects are still open",
+  "first_try": "Mute the effects return or its mute group",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-chbreak",
+  "url": "https://patch.cold.fyi/live-acts/#la-chbreak",
+  "symptom": "Mackie ProFXv3+: DJ comes back and there is no sound",
+  "likely_cause": "Break switch is still in",
+  "first_try": "Press the main mute or break switch out",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mackie ProFXv3+ owner's manual",
+    "url": "https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

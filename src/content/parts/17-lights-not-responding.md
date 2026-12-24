@@ -53,7 +53,7 @@
 | ds-cs-slow | MagicQ is slow | Too much open, or it is saving to a stick | SHIFT and CLOSE. Take USB sticks out | Turn off the link to media servers | cs-slow |
 | ds-cs-blank | MagicQ screen is blank | Screen is asleep, off or locked | Press SHIFT | Hold CTRL and press the X soft button. CTRL and A locks and unlocks | cs-blank |
 | ds-cs-blue | MagicQ: all ten S buttons flash blue | The front panel has lost the computer inside | Plug in a mouse and use it to click on the screen | Service | cs-s10 |
-| ds-avo-grey | Avolites Titan on a PC stays on the pulsing grey screen | Antivirus, firewall, the wrong key for the app, or another program using its ports | Close other programs and try again | Turn off the Intel Graphics Command Center service and restart | avo-ts |
+| ds-avo-grey | Avolites Titan on a PC stays on the pulsing gray screen | Antivirus, firewall, the wrong key for the app, or another program using its ports | Close other programs and try again | Turn off the Intel Graphics Command Center service and restart | avo-ts |
 | ds-avo-touch | Avolites touch screen jumps about | Dirt in the edges of the screen | Clean the edges with a brush or a business card | Calibrate | avo-ts |
 | ds-avo-dongle | Titan One or Mobile cannot find its dongle after an update | Not enough power from that USB port, or the update itself | Use a USB port on the back of the computer, with a short cable | The maker has a document for the update case. It is on their page | avo-ts |
 | ds-mad-net | MADRIX 5 sends no Art-Net | It only reads the network settings when it starts | Restart MADRIX after any change to the network | Check the Windows firewall, then Preferences, Device Manager, Art-Net | madrix-net |

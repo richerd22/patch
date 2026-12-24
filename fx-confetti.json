@@ -1,0 +1,263 @@
+[
+ {
+  "id": "fx-cf-pressure",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-pressure",
+  "symptom": "Big air cannon will not build or hold pressure",
+  "likely_cause": "On a MAGICFX StadiumShot III, codes 016, 018, 206 and 210 are about pressure",
+  "first_try": "Stay out of the safety zone. Tell the operator the code",
+  "next_try": "The maker, if the operator's manual does not solve it",
+  "sources": [
+   {
+    "title": "MagicFX: Stadium Shot III manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "016 means it does not reach the set pressure. 018 means it dropped too far. 206 means it is not rising and 210 that it keeps dropping."
+  ],
+  "when_to_stop": [
+   "Nobody opens the machine. If the manual does not solve it, the maker says to contact them."
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf"
+  ]
+ },
+ {
+  "id": "fx-cf-misfire",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-misfire",
+  "symptom": "The cue ran and nothing came out",
+  "likely_cause": "Misfire. Code 019 on a StadiumShot III",
+  "first_try": "Treat it as loaded. Everyone stays out of the safety zone",
+  "next_try": "Operator only, by the maker's manual",
+  "sources": [
+   {
+    "title": "MagicFX: Stadium Shot III manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "fx-cf-pressure"
+  ],
+  "when_to_stop": [
+   "Only the operator goes near it, by the maker's manual."
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf"
+  ]
+ },
+ {
+  "id": "fx-cf-tilt",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-tilt",
+  "symptom": "A StadiumShot III shows 121",
+  "likely_cause": "It is tilted more than the maker allows",
+  "first_try": "Stay out of the safety zone. Tell the operator",
+  "next_try": "Operator only, by the maker's manual",
+  "sources": [
+   {
+    "title": "MagicFX: Stadium Shot III manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "121 means the machine is outside its safe angle."
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf"
+  ]
+ },
+ {
+  "id": "fx-cf-arm",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-arm",
+  "symptom": "A StadiumShot III cannot be made ready",
+  "likely_cause": "No signal from its safety controller, or the emergency stop was pressed",
+  "first_try": "Stay out of the safety zone. Tell the operator",
+  "next_try": "Only the operator puts it back into use",
+  "sources": [
+   {
+    "title": "MagicFX: Stadium Shot III manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Without the safety signal, the machine lets its air out and cannot fire."
+  ],
+  "when_to_stop": [
+   "Never work round the safety controller."
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf"
+  ]
+ },
+ {
+  "id": "fx-cf-charged",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-charged",
+  "symptom": "Someone wants to move a cannon that is ready to fire",
+  "likely_cause": "The tank is under pressure. Moving it can kill",
+  "first_try": "Stop them and tell the operator",
+  "next_try": "The maker says never keep the tank charged for more than 15 minutes",
+  "sources": [
+   {
+    "title": "MagicFX: Stadium Shot III manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-cf-wet",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-wet",
+  "symptom": "The confetti got wet",
+  "likely_cause": "The maker warns that using it can cause serious injury or death",
+  "first_try": "Do not use it. Tell the operator",
+  "next_try": "The operator picks other stock the maker approves",
+  "sources": [
+   {
+    "title": "MagicFX: Stadium Shot III manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-cf-blower",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-blower",
+  "symptom": "An electric blower gives little confetti",
+  "likely_cause": "On a StadiumBlower, 017 points to a blocked hopper and 015 to low mains",
+  "first_try": "Tell the operator the code",
+  "next_try": "203 is an open lid. That is for the operator too",
+  "sources": [
+   {
+    "title": "MagicFX: Stadium Blower manual",
+    "url": "https://halo.co.uk/wp-content/uploads/2023/08/MAGICFX_STADIUMBLOWER_MANUAL.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-cf-power",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-power",
+  "symptom": "Confetti or streamers could reach power lines",
+  "likely_cause": "They can cause electrocution. Metallic ones carry electricity",
+  "first_try": "Say stop",
+  "next_try": "The operator has to weigh up the lines and the wind first",
+  "sources": [
+   {
+    "title": "Artistry in Motion: Handgrip handheld instructions",
+    "url": "https://www.artistryinmotion.com/cdn/shop/files/Handgrip-Handheld-Instruction-2025.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MagicFX: Stadium Shot III manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "when_to_stop": [
+   "Something is touching a power line: keep everyone well back. The maker warns of electrocution."
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf"
+  ]
+ },
+ {
+  "id": "fx-cf-hand",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-hand",
+  "symptom": "Guests have hand cannons",
+  "likely_cause": "They are loud. One maker's can shoot over 50 feet",
+  "first_try": "Adults only. Up and away from everybody, 2 meters clear",
+  "next_try": "Pre-loaded ones are single use. No refilling",
+  "sources": [
+   {
+    "title": "Equinox: Confetti and streamer information",
+    "url": "https://www.prolight.co.uk/product_manual/Equinox_Confetti_Streamer_Information.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Artistry in Motion: Handgrip handheld instructions",
+    "url": "https://www.artistryinmotion.com/cdn/shop/files/Handgrip-Handheld-Instruction-2025.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "There is a cartridge of compressed gas in it."
+  ],
+  "see_rows": [
+   "fx-cf-ears"
+  ],
+  "more_to_try": [
+   "Do not use one with a broken or missing seal."
+  ],
+  "more_sources": [
+   "https://www.prolight.co.uk/product_manual/Equinox_Confetti_Streamer_Information.pdf"
+  ]
+ },
+ {
+  "id": "fx-cf-elec",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-elec",
+  "symptom": "A single-shot electric cannon goes off when it gets power",
+  "likely_cause": "It is built to fire the moment it is powered",
+  "first_try": "Keep everyone 3 meters clear",
+  "next_try": "Operator only, by the launcher's manual",
+  "sources": [
+   {
+    "title": "Equinox: Confetti and streamer information",
+    "url": "https://www.prolight.co.uk/product_manual/Equinox_Confetti_Streamer_Information.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-cf-ears",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-ears",
+  "symptom": "Ringing ears after a shot",
+  "likely_cause": "Too close",
+  "first_try": "Stop using them at once",
+  "next_try": "One maker wants hearing protection within 5 meters",
+  "sources": [
+   {
+    "title": "Equinox: Confetti and streamer information",
+    "url": "https://www.prolight.co.uk/product_manual/Equinox_Confetti_Streamer_Information.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MagicFX: Stadium Shot III manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-cf-stain",
+  "url": "https://patch.cold.fyi/special-effects/#fx-cf-stain",
+  "symptom": "Confetti has left color behind",
+  "likely_cause": "The maker warns that water or high humidity can cause permanent stains",
+  "first_try": "Keep water off it",
+  "next_try": "Keep unused cannons dry",
+  "sources": [
+   {
+    "title": "Equinox: Confetti and streamer information",
+    "url": "https://www.prolight.co.uk/product_manual/Equinox_Confetti_Streamer_Information.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,323 @@
+[
+ {
+  "id": "fx-fo-deep",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fo-deep",
+  "symptom": "You cannot see all round in the foam",
+  "likely_cause": "Too much foam, or too many people in it",
+  "first_try": "Say stop until you can see everyone",
+  "next_try": "The safety staff limit how many go in",
+  "sources": [
+   {
+    "title": "Eurolite: Foam 1200 Cannon manual",
+    "url": "https://www.steinigke.de/download/51707703-Manual-119833-1.300-eurolite-foam-1200-cannon-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-fo-power",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fo-power",
+  "symptom": "Foam is getting to plugs or cables",
+  "likely_cause": "Foam on live contacts can give a shock",
+  "first_try": "Say stop. Everyone keeps out of that foam. The maker says foam on live contacts can kill",
+  "next_try": "Connections in that area have to be waterproof, on an RCD",
+  "sources": [
+   {
+    "title": "Thomann: SF-650 foam machine manual",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/459927_c_459927_r1_en_online.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Eurolite: Foam 1200 Cannon manual",
+    "url": "https://www.steinigke.de/download/51707703-Manual-119833-1.300-eurolite-foam-1200-cannon-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker says not to use the machine where foam can reach open power sources."
+  ],
+  "when_to_stop": [
+   "Foam on live contacts can kill. Keep out of it."
+  ],
+  "more_sources": [
+   "https://im.static-thomann.de/pics/atg/atgdata/document/manual/459927_c_459927_r1_en_online.pdf"
+  ]
+ },
+ {
+  "id": "fx-fo-floor",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fo-floor",
+  "symptom": "People slip after the foam or bubbles",
+  "likely_cause": "Wet, soapy floor",
+  "first_try": "The staff get the liquid up and dry the floor",
+  "next_try": "Check it again when the foam is gone",
+  "sources": [
+   {
+    "title": "Eurolite: Foam 1200 Cannon manual",
+    "url": "https://www.steinigke.de/download/51707703-Manual-119833-1.300-eurolite-foam-1200-cannon-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Thomann: SF-650 foam machine manual",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/459927_c_459927_r1_en_online.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Antari: bubble machine manual",
+    "url": "https://archive.org/download/manualsonline-id-f344f483-3ce0-4cc1-b25a-31d7d9da9724/f344f483-3ce0-4cc1-b25a-31d7d9da9724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Foam leaves moisture behind as it dissolves."
+  ],
+  "see_rows": [
+   "fx-foam-lost"
+  ],
+  "more_to_try": [
+   "Keep cables and anything to trip on out of the foam."
+  ],
+  "more_sources": [
+   "https://im.static-thomann.de/pics/atg/atgdata/document/manual/459927_c_459927_r1_en_online.pdf",
+   "https://www.steinigke.de/download/51707703-Manual-119833-1.300-eurolite-foam-1200-cannon-de_en.pdf"
+  ]
+ },
+ {
+  "id": "fx-fo-none",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fo-none",
+  "symptom": "Foam machine runs, no foam",
+  "likely_cause": "Low fluid, or no flow through the suction hose",
+  "first_try": "Tell the operator",
+  "next_try": "The operator checks the fluid, then the hose with the machine off",
+  "sources": [
+   {
+    "title": "Thomann: SF-650 foam machine manual",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/459927_c_459927_r1_en_online.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-fo-eyes",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fo-eyes",
+  "symptom": "Foam fluid in someone's eyes",
+  "likely_cause": "It contains surfactants, as soap does",
+  "first_try": "Rinse well with water",
+  "next_try": "Get medical help if they feel unwell or it still hurts",
+  "sources": [
+   {
+    "title": "Thomann: SF-650 foam machine manual",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/459927_c_459927_r1_en_online.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-bu-few",
+  "url": "https://patch.cold.fyi/special-effects/#fx-bu-few",
+  "symptom": "Few bubbles",
+  "likely_cause": "One maker says the wheel needs regular cleaning",
+  "first_try": "Tell the operator",
+  "next_try": "It is unplugged before anyone cleans or refills it",
+  "sources": [
+   {
+    "title": "Antari: bubble machine manual",
+    "url": "https://archive.org/download/manualsonline-id-f344f483-3ce0-4cc1-b25a-31d7d9da9724/f344f483-3ce0-4cc1-b25a-31d7d9da9724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-bu-aim",
+  "url": "https://patch.cold.fyi/special-effects/#fx-bu-aim",
+  "symptom": "Bubble machine is pointed at people or a flame",
+  "likely_cause": "Long use makes everything under it slippery",
+  "first_try": "Have it turned away. Never at an open flame",
+  "next_try": "The fluid may mark clothes for good",
+  "sources": [
+   {
+    "title": "Antari: bubble machine manual",
+    "url": "https://archive.org/download/manualsonline-id-f344f483-3ce0-4cc1-b25a-31d7d9da9724/f344f483-3ce0-4cc1-b25a-31d7d9da9724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-sn-weak",
+  "url": "https://patch.cold.fyi/special-effects/#fx-sn-weak",
+  "symptom": "Snow machine gets weak or stops",
+  "likely_cause": "Low fluid, a fuse or the remote",
+  "first_try": "The operator unplugs it and checks those",
+  "next_try": "The maker wants the vents brushed often and clean water run through after each use",
+  "sources": [
+   {
+    "title": "Antari: SW-250 manual",
+    "url": "https://www.elationlighting.com/cdn/shop/files/antari_sw250_sw250x_user_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-sn-pump",
+  "url": "https://patch.cold.fyi/special-effects/#fx-sn-pump",
+  "symptom": "Snow machine sounds wrong",
+  "likely_cause": "A pump running with no fluid can overheat",
+  "first_try": "The operator turns it off and unplugs it",
+  "next_try": "Call the dealer",
+  "sources": [
+   {
+    "title": "Antari: S-500 manual",
+    "url": "https://antari.com/wp-content/uploads/S-500.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-lo-rise",
+  "url": "https://patch.cold.fyi/special-effects/#fx-lo-rise",
+  "symptom": "Low fog rises instead of lying on the floor",
+  "likely_cause": "On one water machine, the water is too low",
+  "first_try": "Look for its red warning light",
+  "next_try": "The operator tops it up",
+  "sources": [
+   {
+    "title": "Blizzard Lighting: Big Bad Lo Fo manual",
+    "url": "https://www.fullcompass.com/common/files/40986-BigBadLoFoUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-lo-blow",
+  "url": "https://patch.cold.fyi/special-effects/#fx-lo-blow",
+  "symptom": "Low fog blows off the stage",
+  "likely_cause": "Wind, a fan or air conditioning",
+  "first_try": "Look at what is moving the air. The maker names wind, fans and air conditioning",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Antari: DNG-250 low fog manual",
+    "url": "https://antari.com/wp-content/uploads/DNG-250.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Some low fog machines need no CO2 or dry ice. The floor still needs watching."
+  ],
+  "more_sources": [
+   "https://antari.com/wp-content/uploads/DNG-250.pdf",
+   "https://www.fullcompass.com/common/files/40986-BigBadLoFoUserManual.pdf"
+  ]
+ },
+ {
+  "id": "fx-lo-heat",
+  "url": "https://patch.cold.fyi/special-effects/#fx-lo-heat",
+  "symptom": "Dry ice machine stopped making fog",
+  "likely_cause": "The water is low, so the heater has switched itself off, or the ice is used up",
+  "first_try": "Do not touch the lid. It gets very hot",
+  "next_try": "Operator only, with thick gloves and eye protection",
+  "sources": [
+   {
+    "title": "Chauvet DJ: Nimbus dry ice machine manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2015/12/Nimbus_UM_Rev12.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The heater turns off when the water is too low, and the red light goes out."
+  ],
+  "other_causes": [
+   {
+    "cause": "It has just been switched on",
+    "how_to_tell": "One power lead, not two",
+    "what_to_do": "It takes about 50 minutes to heat"
+   }
+  ],
+  "when_to_stop": [
+   "The lid gets very hot. Operator only."
+  ],
+  "more_sources": [
+   "https://www.chauvetdj.com/wp-content/uploads/2015/12/Nimbus_UM_Rev12.pdf"
+  ]
+ },
+ {
+  "id": "fx-lo-sealed",
+  "url": "https://patch.cold.fyi/special-effects/#fx-lo-sealed",
+  "symptom": "Dry ice is in a closed box, or the nozzle is covered",
+  "likely_cause": "Pressure builds and it can explode",
+  "first_try": "Keep people away and tell the operator",
+  "next_try": "Dry ice must never be sealed in",
+  "sources": [
+   {
+    "title": "Chauvet DJ: Nimbus dry ice machine manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2015/12/Nimbus_UM_Rev12.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Pressure builds in anything that is shut. The maker warns of a fatal explosion."
+  ],
+  "see_rows": [
+   "fx-air"
+  ],
+  "when_to_stop": [
+   "Nobody but the operator goes near a closed container with dry ice in it. Clear the area."
+  ],
+  "more_sources": [
+   "https://www.chauvetdj.com/wp-content/uploads/2015/12/Nimbus_UM_Rev12.pdf"
+  ]
+ },
+ {
+  "id": "fx-lo-drip",
+  "url": "https://patch.cold.fyi/special-effects/#fx-lo-drip",
+  "symptom": "Floor is wet or greasy by the low fog",
+  "likely_cause": "Fog leaves residue after long use",
+  "first_try": "Watch the floor and the people walking on it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Antari: DNG-250 low fog manual",
+    "url": "https://antari.com/wp-content/uploads/DNG-250.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-fan",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fan",
+  "symptom": "A stage fan sits where people can reach it",
+  "likely_cause": "Moving blades",
+  "first_try": "Keep people away and tell the operator",
+  "next_try": "One maker wants a guard on anything below 2.7 meters, and no people in its direct blast",
+  "sources": [
+   {
+    "title": "MagicFX: Stage Fan XL manual",
+    "url": "https://www.la-bs.com/Objets/FX-STAGEFAN-XL_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The same maker wants half a meter of space round it, and nothing loose in front."
+  ],
+  "more_sources": [
+   "https://www.la-bs.com/Objets/FX-STAGEFAN-XL_me.pdf"
+  ]
+ }
+]

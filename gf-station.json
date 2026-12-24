@@ -1,0 +1,99 @@
+[
+ {
+  "id": "gf-eco-over",
+  "url": "https://patch.cold.fyi/power/#gf-eco-over",
+  "symptom": "EcoFlow DELTA Pro: overload icon flashing, sockets dead",
+  "likely_cause": "Too much plugged in",
+  "first_try": "Take off what overloaded it and restart the unit",
+  "next_try": "Stay within its rated power",
+  "sources": [
+   {
+    "title": "EcoFlow DELTA Pro troubleshooting",
+    "url": "https://www.webstaurantstore.com/documents/pdf/delta_pro_troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The unit cuts its output when the load is over its rating."
+  ],
+  "other_causes": [
+   {
+    "cause": "A DELTA 2 Max stopped charging",
+    "how_to_tell": "Its Overload Protection Switch has popped up. More than 20 A came in",
+    "what_to_do": "EcoFlow says to make sure nothing is wrong with the unit before it charges again"
+   }
+  ],
+  "see_rows": [
+   "gn-start"
+  ],
+  "more_sources": [
+   "https://www.webstaurantstore.com/documents/pdf/delta_pro_troubleshooting.pdf",
+   "https://cdn.shopify.com/s/files/1/0922/0059/9919/files/EcoFlow_DELTA_2_Max_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "gf-eco-hot",
+  "url": "https://patch.cold.fyi/power/#gf-eco-hot",
+  "symptom": "EcoFlow DELTA Pro: high temperature icon flashing",
+  "likely_cause": "It is too hot to carry on",
+  "first_try": "Check nothing blocks the fan inlet and outlet",
+  "next_try": "It comes back by itself when it has cooled",
+  "sources": [
+   {
+    "title": "EcoFlow DELTA Pro troubleshooting",
+    "url": "https://www.webstaurantstore.com/documents/pdf/delta_pro_troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-eco-cold",
+  "url": "https://patch.cold.fyi/power/#gf-eco-cold",
+  "symptom": "EcoFlow DELTA Pro will not charge on a cold night",
+  "likely_cause": "Battery is too cold",
+  "first_try": "Get it somewhere warmer",
+  "next_try": "Charging comes back above 5 C (41 F), output above -12 C (10 F)",
+  "sources": [
+   {
+    "title": "EcoFlow DELTA Pro troubleshooting",
+    "url": "https://www.webstaurantstore.com/documents/pdf/delta_pro_troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-eco-stays",
+  "url": "https://patch.cold.fyi/power/#gf-eco-stays",
+  "symptom": "EcoFlow DELTA Pro alarm is still there after a restart",
+  "likely_cause": "A fault inside",
+  "first_try": "Stop using it. Do not charge it or run anything from it",
+  "next_try": "EcoFlow",
+  "sources": [
+   {
+    "title": "EcoFlow DELTA Pro troubleshooting",
+    "url": "https://www.webstaurantstore.com/documents/pdf/delta_pro_troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-eco-rain",
+  "url": "https://patch.cold.fyi/power/#gf-eco-rain",
+  "symptom": "EcoFlow DELTA 2 Max at an outdoor party and it starts to rain",
+  "likely_cause": "It is not for use in the rain",
+  "first_try": "Stop using it and get it somewhere dry",
+  "next_try": "If there is water inside, do not use it or turn it on again. Call EcoFlow",
+  "sources": [
+   {
+    "title": "EcoFlow DELTA 2 Max user manual",
+    "url": "https://cdn.shopify.com/s/files/1/0922/0059/9919/files/EcoFlow_DELTA_2_Max_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,240 @@
+[
+ {
+  "id": "on-noshow",
+  "url": "https://patch.cold.fyi/odd-nights/#on-noshow",
+  "symptom": "The DJ has not turned up",
+  "likely_cause": "Late, lost or canceled",
+  "first_try": "Tell whoever runs the night. HSE says an event plan should cover an act that cancels late",
+  "next_try": "See what to carry",
+  "sources": [
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HSE names an act that cancels at short notice as something the event plan should already answer."
+  ],
+  "see_rows": [
+   "on-nostick",
+   "on-ph-bt"
+  ],
+  "more_to_try": [
+   "A DJM-A9 takes a phone over Bluetooth. Spotify says its app is not for playing in a bar."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://support.spotify.com/us/article/spotify-public-commercial-use/"
+  ]
+ },
+ {
+  "id": "on-nostick",
+  "url": "https://patch.cold.fyi/odd-nights/#on-nostick",
+  "symptom": "The DJ's stick has nothing that plays",
+  "likely_cause": "The deck may not read how the stick is formatted",
+  "first_try": "A CDJ-3000 reads FAT16, FAT32 and HFS+. A CDJ-3000X reads exFAT too. Neither reads NTFS",
+  "next_try": "Work down stick not read",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-wrongtrack",
+  "url": "https://patch.cold.fyi/odd-nights/#on-wrongtrack",
+  "symptom": "Wrong song is playing, or something with swearing at a family event",
+  "likely_cause": "The explicit version was loaded",
+  "first_try": "Channel fader down. Bring up the other deck",
+  "next_try": "In Spotify, look for the E or EXPLICIT tag before you load the next one",
+  "sources": [
+   {
+    "title": "Spotify: Explicit content settings",
+    "url": "https://support.spotify.com/us/article/explicit-content/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Spotify tags a song explicit when the label says so. A song with no tag can still have swearing in it."
+  ],
+  "see_rows": [
+   "on-explicit-off"
+  ],
+  "more_to_try": [
+   "Before a family event, turn tagged songs off in the app. Then they are skipped and grayed out."
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/article/explicit-content/"
+  ]
+ },
+ {
+  "id": "on-explicit-off",
+  "url": "https://patch.cold.fyi/odd-nights/#on-explicit-off",
+  "symptom": "You want no explicit tracks for the rest of the night",
+  "likely_cause": "Spotify tags them E when the label reports it",
+  "first_try": "Mobile: Settings and privacy, Content and display, Allow Explicit Content off",
+  "next_try": "Tagged songs are skipped. An untagged one still plays",
+  "sources": [
+   {
+    "title": "Spotify: Explicit content settings",
+    "url": "https://support.spotify.com/us/article/explicit-content/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-speech",
+  "url": "https://patch.cold.fyi/odd-nights/#on-speech",
+  "symptom": "Speech is now and nobody has a mic",
+  "likely_cause": "No mic was set up",
+  "first_try": "A dynamic mic into the DJ mixer's MIC input, or straight into a powered speaker that has a mic input",
+  "next_try": "See mic is silent",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Behringer B115D and B112D quick start guide",
+    "url": "https://r2.gear4music.com/media/21/214721/download_214721.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A dynamic mic needs no power from the mixer. A condenser mic does."
+  ],
+  "other_causes": [
+   {
+    "cause": "Mic is in and silent",
+    "how_to_tell": "MIC button dark, or its level is down",
+    "what_to_do": "Light it and bring the level up"
+   }
+  ],
+  "see_rows": [
+   "mi-mic-button",
+   "mi-phantom-needed",
+   "gf-lav-place"
+  ],
+  "more_to_try": [
+   "Turn off every mic nobody is talking into."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system"
+  ]
+ },
+ {
+  "id": "on-speech-howl",
+  "url": "https://patch.cold.fyi/odd-nights/#on-speech-howl",
+  "symptom": "The speech howls",
+  "likely_cause": "The mic is far from the mouth, or close to a speaker",
+  "first_try": "Mic closer to the mouth",
+  "next_try": "Keep it away from the speakers and never pointed at one",
+  "sources": [
+   {
+    "title": "Shure: How to control feedback in a sound system",
+    "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-cards",
+  "url": "https://patch.cold.fyi/odd-nights/#on-cards",
+  "symptom": "Internet is down and the bar cannot take cards",
+  "likely_cause": "The till needs a connection",
+  "first_try": "Look for offline payments in the till app. Square and Stripe both store cards and send them later",
+  "next_try": "Get the till online again inside 24 hours. Square's outside limit is 72",
+  "sources": [
+   {
+    "title": "Square: Process offline payments",
+    "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Stripe Terminal: Accept offline payments",
+    "url": "https://docs.stripe.com/terminal/features/operate-offline/overview",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The till keeps the payment on the device and sends it when the connection is back."
+  ],
+  "other_causes": [
+   {
+    "cause": "Square's own service is down, not your internet",
+    "how_to_tell": "Other sites load",
+    "what_to_do": "Offline payments cover that too, if they were allowed"
+   }
+  ],
+  "see_rows": [
+   "on-hotspot",
+   "on-cards-tap"
+  ],
+  "more_to_try": [
+   "As of December 2026 Square says offline payments are on by default unless the owner opted out."
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+   "https://docs.stripe.com/terminal/features/operate-offline/overview"
+  ]
+ },
+ {
+  "id": "on-cards-tap",
+  "url": "https://patch.cold.fyi/odd-nights/#on-cards-tap",
+  "symptom": "Offline payments are on, and phone taps are refused",
+  "likely_cause": "Square cannot do Tap to Pay on a phone, gift cards or typed card numbers offline",
+  "first_try": "Use the card reader",
+  "next_try": "Cash",
+  "sources": [
+   {
+    "title": "Square: Process offline payments",
+    "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-hotspot",
+  "url": "https://patch.cold.fyi/odd-nights/#on-hotspot",
+  "symptom": "Streaming tracks stopped, venue internet is dead",
+  "likely_cause": "The venue connection is down",
+  "first_try": "iPhone hotspot: Settings, Personal Hotspot, Allow Others to Join. Stay on that screen until it connects",
+  "next_try": "Android: swipe down, Hotspot. Some carriers limit it or charge extra",
+  "sources": [
+   {
+    "title": "Apple: Personal Hotspot",
+    "url": "https://support.apple.com/en-us/111785",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Android Help: Hotspot and tethering",
+    "url": "https://support.google.com/android/answer/9059108?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

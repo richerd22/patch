@@ -1,0 +1,120 @@
+[
+ {
+  "id": "vs-ptz-none",
+  "url": "https://patch.cold.fyi/video-software/#vs-ptz-none",
+  "symptom": "No picture",
+  "likely_cause": "Power, cable, or a resolution your equipment cannot take",
+  "first_try": "Look for the power lamp",
+  "next_try": "Check the camera's resolution setting. On PTZOptics it can be a dial on the back",
+  "sources": [
+   {
+    "title": "PTZOptics: camera manual",
+    "url": "https://www.adorama.com/col/productManuals/PTEPTIZCAMG2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ross Video: PTZ-12G troubleshooting",
+    "url": "https://help.rossvideo.com/cms/supported-products/ptz/ptz-12g/technical-manual-for-ptz-12g-plus-cameras-5000dr-363-03/5000dr-363-03/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The camera is on but its picture does not reach the screen",
+    "how_to_tell": "The power is fine",
+    "what_to_do": "Check the output is set to send, and that the screen can take the camera's resolution"
+   }
+  ],
+  "see_rows": [
+   "vs-ptz-poe"
+  ],
+  "more_to_try": [
+   "4K over SDI needs cables rated for 12G 4K UHD."
+  ],
+  "more_sources": [
+   "https://help.rossvideo.com/cms/supported-products/ptz/ptz-12g/technical-manual-for-ptz-12g-plus-cameras-5000dr-363-03/5000dr-363-03/troubleshooting/"
+  ]
+ },
+ {
+  "id": "vs-ptz-poe",
+  "url": "https://patch.cold.fyi/video-software/#vs-ptz-poe",
+  "symptom": "Will not start from the network cable",
+  "likely_cause": "The switch does not give enough power",
+  "first_try": "Plug in the camera's power cord",
+  "next_try": "Check the type of PoE. Ross's PTZ camera guide asks for PoE++ (IEEE802.3bt)",
+  "sources": [
+   {
+    "title": "Ross Video: PTZ-12G troubleshooting",
+    "url": "https://help.rossvideo.com/cms/supported-products/ptz/ptz-12g/technical-manual-for-ptz-12g-plus-cameras-5000dr-363-03/5000dr-363-03/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-ptz-ctl",
+  "url": "https://patch.cold.fyi/video-software/#vs-ptz-ctl",
+  "symptom": "Picture is fine, joystick does nothing",
+  "likely_cause": "Address, speed or cable",
+  "first_try": "Try the IR remote. If that works, the camera is fine",
+  "next_try": "Match the VISCA address and baud rate at both ends",
+  "sources": [
+   {
+    "title": "PTZOptics: camera manual",
+    "url": "https://www.adorama.com/col/productManuals/PTEPTIZCAMG2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ross Video: PTZ-12G troubleshooting",
+    "url": "https://help.rossvideo.com/cms/supported-products/ptz/ptz-12g/technical-manual-for-ptz-12g-plus-cameras-5000dr-363-03/5000dr-363-03/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "vs-ptz-ip"
+  ],
+  "more_to_try": [
+   "On a computer, check the right COM port is open.",
+   "On an RS485 lead, check the pins against the camera's manual."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/PTEPTIZCAMG2.pdf"
+  ]
+ },
+ {
+  "id": "vs-ptz-ip",
+  "url": "https://patch.cold.fyi/video-software/#vs-ptz-ip",
+  "symptom": "Lost the camera after changing its IP address",
+  "likely_cause": "It needs a restart",
+  "first_try": "Power off, wait 20 seconds, power on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ross Video: PTZ-12G troubleshooting",
+    "url": "https://help.rossvideo.com/cms/supported-products/ptz/ptz-12g/technical-manual-for-ptz-12g-plus-cameras-5000dr-363-03/5000dr-363-03/troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-ptz-shake",
+  "url": "https://patch.cold.fyi/video-software/#vs-ptz-shake",
+  "symptom": "Picture shakes when zoomed in",
+  "likely_cause": "The mount or the building is moving",
+  "first_try": "Zoom out",
+  "next_try": "Check the mount is solid and level. Ceiling mounts pick up more than wall mounts",
+  "sources": [
+   {
+    "title": "PTZOptics: camera manual",
+    "url": "https://www.adorama.com/col/productManuals/PTEPTIZCAMG2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

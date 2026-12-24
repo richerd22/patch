@@ -1,0 +1,426 @@
+@vs-dot
+why: The dot is a privacy sign. macOS shows it whenever something is using the mic or camera, and it sits in the menu bar. {vs-ap-dot}
+also: The big screen is set as the main display :: The menu bar is on the big screen :: Make the laptop the main display. The setting only works on a second one {vs-ap-dot}
+fix: The app has to be fullscreen on that display for the setting to hide the dot. {vs-ap-dot}
+fix: Any app that listens to the mic sets it off, video apps included. {vs-mi-faq}
+
+@vs-saver
+why: The Mac counts time with no key, mouse or trackpad. {vs-ap-saver}
+also: Someone's pointer went into a corner of the screen :: It starts at once, not after minutes :: A hot corner is set. Turn it off in settings {vs-ap-saver}
+see: vs-lock
+
+@vs-pop
+see: vs-dot vs-saver
+
+@vs-lic-res
+why: The demo has every feature. The logo and the voice are its only limits. {vs-res-regist}
+also: The license is in use on another computer :: It was registered before and now it is not :: Log in to your account in the Resolume shop and unregister the old computer {vs-res-regist}
+fix: Offline: write down the ID Code. On a computer with internet, open resolume.com/register and enter the serial number and the code. It makes a registration key file. Carry that back and use Load registration file. {vs-res-regist}
+see: vs-lic-off
+
+@vs-lic-off
+why: Resolume checks its license whenever there is internet. After 14 days without it, a red message shows at the bottom of the window. With three days left you get a pop-up. {vs-res-online}
+see: vs-lic-res
+
+@vs-lic-mad
+why: The demo and the licensed app are different downloads, so logging in to the demo does nothing. {vs-mm-fq}
+also: Lights go dark but the picture is fine :: It happens every 30 seconds :: The demo also cuts DMX. Same answer {vs-mm-fq}
+see: vs-lic-madauth
+
+@vs-lic-madauth
+also: It worked yesterday and asks again, on an MSI laptop :: After a restart :: The machine's ID changes on some of them. Write to MadMapper support {vs-mm-ts}
+also: The license is stuck on a dead computer :: You cannot log it out :: Use the remote reset in your account. Under ten seats you get one a year {vs-mm-ts}
+
+@vs-lic-mil
+also: The laptop was stolen or broke :: You need the seat back :: Emergency Deactivation on your account page {vs-mi-lic}
+fix: A project still opens, saves and plays with the lines on. It is a picture problem only. {vs-mi-lic}
+
+@vs-lic-syn
+why: Each license covers a number of machines and each one has to be switched on by hand. {vs-sy-lic}
+fix: Once activated it runs up to 30 days without internet. Log in and activate it before you go offline. {vs-sy-lic}
+
+@vs-lic-notch
+also: The block will not load anywhere :: No picture, not even a watermark :: It has to be exported from Notch RFX. Nothing else makes blocks for media servers {vs-no-blocks}
+also: The block uses NDI, Kinect or motion capture :: Other blocks play :: It needs extra files on the playback machine. Notch's page lists them {vs-no-dep}
+
+@vs-lic-td
+also: It is an NDI output that is missing :: Everything else works :: NDI is not in the free license either {vs-td-lic}
+fix: One key runs on one computer. Moving it needs internet on the old one. {vs-td-lic}
+
+@vs-choppy
+why: DXV is unpacked by the graphics card. Most other files are unpacked by the processor, which has other work to do. {vs-res-avc}
+fix: Resolume suggests a separate user account for shows, with less software starting up. {vs-res-avc}
+also: You already converted, from an old DXV file :: No better than before :: Making DXV2 into DXV3 High Quality gains nothing. Go back to the original {vs-res-render}
+fix: Keep sound separate, as WAV. {vs-res-avc}
+see: vs-res-heavy vs-disk
+
+@vs-many
+why: H.264 gives the smallest files and the fewest movies at once. HAP files are bigger and made for real-time playback. {vs-vd-codec}
+fix: VDMX's own page is happy with H.264 for one or two layers. From three HD layers up it says HAP. {vs-vd-codec}
+see: vs-choppy
+
+@vs-disk
+why: The graphics card unpacks HAP. The files have a high data rate, so the usual limit is how fast the SSD can read. {vs-td-hap}
+also: It is a very high resolution or frame rate file :: Smaller ones are smooth :: Ask for the file to be made with chunked encoding {vs-td-hap}
+
+@vs-alpha
+also: The file has alpha but Resolume ignores it :: Black box, and the clip's A toggle is off :: Turn it on {vs-res-clips}
+also: The file was converted to DXV without it :: The original is fine :: Render again as With Alpha {vs-res-render}
+see: vs-halo
+
+@vs-halo
+why: Transparent pictures are saved in two ways. Read one as the other and you get a halo at the edges. {vs-res-clips}
+fix: Going to a switcher, ProPresenter has the same choice, Straight or Premultiplied. {vs-pro-mult}
+
+@vs-skip
+why: Rates that do not match can play back unevenly, with skips you can see. {vs-no-vid}
+fix: If most of your clips are 30, a 30 composition looks smoother than a struggling 60. {vs-res-comp}
+
+@vs-red
+why: The composition stores where each file was, not the file. {vs-res-media}
+fix: Before you change laptop, use Collect Media. It copies the clips. It does not copy Advanced Output or presets, so copy the Resolume folder in Documents too. {vs-res-media}
+
+@vs-qt
+why: PowerPoint uses what the computer can already play. A file that works on the laptop it was made on may not work on this one. {vs-pp-fmt}
+fix: Microsoft says converting is easier than hunting for the missing codec. {vs-pp-fmt}
+see: vs-pp-swap
+
+@vs-avg
+also: The import did work before :: It stopped with no message :: AVG may have added it to the blocked list by itself {vs-pro-avg}
+
+@vs-res-bypass
+why: There are three places to turn picture off: layer, group and composition. Any one of them is enough. {vs-res-comp}
+also: The Composition preview shows a picture but the screen does not :: It shows it even when the output is faded down :: Look at the M slider, not the preview {vs-res-comp}
+also: The clip was ejected :: Nothing is lit in that layer :: Trigger it again {vs-res-layers}
+see: vs-res-over vs-res-xfade
+
+@vs-res-over
+why: Layers stack from the bottom. A full-frame clip on layer 3 hides 1 and 2. {vs-res-layers}
+fix: If you want both, give the upper clip transparency or change its blend. {vs-res-layers}
+see: vs-res-white vs-alpha
+
+@vs-res-white
+why: Add puts light on top of light. With three bright layers nothing is left but white. {vs-res-layers}
+
+@vs-res-shape
+fix: Fill cuts off the sides or the top and bottom, so a logo can lose its edges. Fit shows all of it, with bars. {vs-res-clips}
+
+@vs-res-heavy
+why: A big layer costs more than a small one, whatever is on it. {vs-res-layers}
+also: Someone set the composition to 16 bit :: It is slow even when nearly empty :: Set it back to 8 {vs-res-comp}
+also: Lots of virtual outputs in Advanced Output :: Slow only with outputs on :: Remove the ones you do not use {vs-res-screens}
+see: vs-choppy vs-res-optimus
+
+@vs-res-hang
+why: These sound tools hook into anything that looks like a game. Resolume draws the same way games do. {vs-res-freeze}
+fix: Removing it does not change the laptop's own sound. {vs-res-freeze}
+
+@vs-res-optimus
+why: Nvidia's driver has a preset for the game Total War: Arena. It goes by the file name Arena.exe, which Resolume Arena uses too, so Resolume gets the game's settings. {vs-res-opt}
+fix: In the Nvidia control panel, 3D settings, look for the Resolume Software preset. {vs-res-opt}
+see: vs-vm-tear
+
+@vs-res-block
+fix: Still there: in the Nvidia control panel set power management to maximum performance and turn triple buffering on. {vs-res-nv}
+see: vs-res-optimus
+
+@vs-res-pile
+why: If Resolume is assigned to one desktop, it puts everything on that one. macOS only lets you change it when there is more than one desktop. {vs-res-overlap}
+fix: You can delete the extra desktop afterwards. {vs-res-overlap}
+see: vs-mac-full
+
+@vs-adv-gone
+why: Pick a display that another screen already uses and Resolume takes it from the other one without asking. {vs-res-screens}
+also: The screen itself is switched off :: Its toggle is off :: Turn it on {vs-res-screens}
+also: The screen's opacity or brightness is down :: Very dark, not quite black :: Each screen has its own. Put it back {vs-res-screens}
+see: vs-adv-list
+
+@vs-adv-list
+why: Resolume can only offer what the computer offers. Sort the display out in Windows or macOS first. {vs-res-screens}
+see: vs-adv-gone
+
+@vs-adv-order
+fix: Show Test Card has a moving line, so you can also see whether a screen is live or frozen. {vs-res-setup}
+fix: Show FPS is in the same menu. If it stays under 30 the show is too heavy. {vs-res-setup}
+
+@vs-mad-bg
+why: The background image is only for the preview. With no content loaded the output stays black. {vs-mm-ts}
+fix: Guide lines not showing on the wall: turn on Show Info in the Output menu. {vs-mm-ts}
+
+@vs-mac-full
+why: With separate Spaces on, each screen is its own desktop with its own menu bar. Some apps want that and some want one big desktop. {vdmx}
+also: The app's own window was maximised :: The other screen goes black at that moment :: Do not maximise it, or turn the setting on {vs-mm-ts}
+see: vs-res-pile
+
+@vs-td-perf
+fix: Set which window opens in Perform Mode under Edit, Window Placement. {vs-td-perform}
+also: Perform Mode opens on the laptop :: Right window, wrong screen :: Check the monitor setting in the Window COMP {vs-td-window}
+see: vs-td-slow
+
+@vs-td-slow
+why: The two processors fail in different ways, so find out which one first. The Performance Monitor lists what takes longest. {vs-td-opt}
+see: vs-disk
+
+@vs-syn-black
+why: Scenes there are drawn from sound. In silence some of them have nothing to draw. {vs-sy-ts}
+also: One scene only :: Red lines in its console, at the bottom of the edit panel :: The scene has an error. It is not your sound or media {vs-sy-ts}
+fix: A green line shows the incoming level. Under 1 percent is too quiet. Stuck at 100 is too loud. {vs-sy-aud}
+
+@vs-syn-slow
+fix: Close other apps that use the graphics chip. {vs-sy-ts}
+see: vs-res-heavy
+
+@vs-notch-load
+why: A block loads the first time it is shown, not when you open the project. {vs-no-res}
+fix: Do it again each time the project is reopened. {vs-no-res}
+
+@vs-vm-screen
+why: vMix counts from the main display, whatever numbers Windows shows. {vs-vm-disp}
+also: The displays are on two different graphics cards :: One works, one stutters :: vMix wants them all on the same card {vs-vm-disp}
+see: vs-cursor vs-vm-black
+
+@vs-vm-black
+why: FTB is for the people watching. The window in the app is left alone so you can line up the next thing. {vs-vm-ftb}
+also: The recording has a black gap too :: It matches the time :: FTB fades recordings as well {vs-vm-ftb}
+see: vs-ftb
+
+@vs-vm-tear
+also: The laptop has two graphics chips :: The card vMix names is not the one its screen is on :: The choice is made in the Nvidia control panel, not in vMix {vs-vm-perf}
+fix: Smooth may add a couple of frames of delay. That matters if people can see the band and the screen at once. {vs-vm-perf}
+
+@vs-vm-alert
+fix: Pause Windows updates before a show. vMix has a setting that holds them off while it is running. {vs-vm-perf}
+
+@vs-pro-layer
+why: A Look decides which layers go to which screen. Changing the Look changes every screen at once. {vs-pro-looks}
+fix: Turn on Enable Identify to see which is which. {vs-pro-looks}
+see: vs-pro-key
+
+@vs-pro-key
+why: Key and fill are two signals. One is the picture, the other says which parts are see-through. {vs-pro-mult}
+also: The letters have a rim round them :: The key itself works :: Straight and Premultiplied may not match at the two ends {vs-res-clips}
+see: vs-halo
+
+@vs-pro-card
+also: The device is not seen by its own setup app either :: Desktop Video Setup does not list it :: Quit ProPresenter, power the device off and on, then reinstall the driver {vs-pro-bmd}
+fix: The driver does not update itself. {vs-pro-bmd}
+
+@vs-pp-swap
+why: PowerPoint sets up Presenter view by itself, and it can land on the wrong screen. {vs-pp-view}
+also: Both screens show the same thing :: Notes nowhere :: The computer is on Duplicate. Set it to Extend {vs-pp-multi}
+fix: Set Up Slide Show has a monitor choice. Leave Automatic and pick the screen by name. {vs-pp-multi}
+see: vs-pp-end vs-key-swap
+
+@vs-key-swap
+fix: With more than one extra screen, keep pressing X until each has the right thing. {vs-key-sep}
+fix: To check mirroring: System Settings, Displays, Arrange. {vs-key-sep}
+
+@vs-gs-swap
+also: The menu is there but no monitors are listed :: You said no when Chrome asked :: Allow it in Chrome's site settings {vs-gs}
+see: vs-pp-swap
+
+@vs-pp-end
+why: PowerPoint switches the computer to Extend for the show and puts it back afterwards. If it was on Duplicate, the audience gets your desktop. {vs-pp-multi}
+see: vs-pp-swap
+
+@vs-air-none
+fix: Check both ends have the latest software. {vs-air}
+see: vs-cc-guest
+
+@vs-cc-guest
+why: Hotel, guest and public Wi-Fi keep every device apart. It is a safety setting, not a fault, and only the network's owner can change it. {vs-cc-iso}
+also: You use a Wi-Fi extender :: Fine on the main network, not on the extender :: The extender has its own isolation setting {vs-cc-iso}
+
+@vs-ftb
+why: FTB covers everything: inputs, stills, keyers and the sound. It stays until somebody presses it again. {vs-atemmini}
+also: The button is not flashing :: Output is still black :: Look at which input is lit red. That is what is on air {vs-atemmini}
+see: vs-vm-black vs-sw-blk
+
+@vs-roland-fade
+also: It is white, not black :: Same knob, other way :: Back to the middle {vs-ro-v1man}
+also: The knob is in the middle and it is still black :: - :: Check the screen can take protected video, if that is what is playing {vs-ro-v1man}
+
+@vs-sw-frz
+why: The FREEZE button is lit for as long as the picture is held. Press it a second time to let go. {vs-ro-v1man}
+fix: On the V-1HD, freeze holds every input unless its menu says otherwise. {vs-ro-v1man}
+see: vs-led-freeze vs-vm-frozen
+
+@vs-sw-format
+why: The V-1HD does not support VESA resolutions, which is what many computers send. {vs-ro-v1man}
+also: The rate is wrong, not the size :: 1080p is set and still nothing :: The V-1HD takes 59.94 and 50. Match its setting {vs-ro-v1man}
+see: vs-sw-rate
+
+@vs-sw-rate
+why: The Mini copies the first source it sees and converts the rest to match. {vs-atemmini}
+
+@vs-sw-hdcp
+why: Protected video only passes if the switcher is set for it and the screen on the end supports it. {vs-ro-v1man}
+also: The HDCP light on the V-1HD is flashing :: - :: The screen on the end does not support it, or none is connected {vs-ro-v1man}
+stop: A protected source needs a screen that supports HDCP. {vs-ro-v1man}
+
+@vs-hy-noplay
+also: The card came from a computer :: The deck shows no clips :: It has to be HFS+ or exFAT {vs-hyper}
+see: vs-hy-play
+
+@vs-hy-full
+fix: Once a second disk is in, it carries on without stopping and the flashing ends. {vs-hyper}
+see: vs-hy-rec
+
+@vs-mx-all
+also: The matrix is sending the wrong source :: Other sources work :: Check the routing {vs-p8-none}
+see: vs-mx-one vs-mx-order
+
+@vs-mx-one
+fix: Move that cable to another output on the matrix. If the picture comes back, the output is at fault. {vs-p8-none}
+also: The run is long :: Its link test reads Poor or Moderate :: Remake the ends before you replace the cable {vs-p8-none}
+see: vs-mx-4k
+
+@vs-mx-order
+why: At switch-on, each screen tells the matrix what it can show. A screen that was asleep then says nothing. {vs-p8-none}
+fix: Screens in standby do not count as on. {vs-p8-none}
+
+@vs-mx-4k
+why: Some matrixes do not scale the picture down. If the source sends 4K, a screen that cannot take 4K stays black. {vs-p8-edid}
+see: vs-mx-spark
+
+@vs-led-black
+also: No lights on the processor at all :: - :: Power lead and power button {vs-cl-x8m}
+see: vs-led-freeze
+
+@vs-led-double
+why: The maker blames an HDMI cable that is too long. A lower resolution is its other answer. {vs-cl-x8m}
+see: vs-mx-spark
+
+@vs-ptz-none
+also: The camera is on but its picture does not reach the screen :: The power is fine :: Check the output is set to send, and that the screen can take the camera's resolution {vs-ross-ptz}
+fix: 4K over SDI needs cables rated for 12G 4K UHD. {vs-ross-ptz}
+see: vs-ptz-poe
+
+@vs-ptz-ctl
+fix: On a computer, check the right COM port is open. {vs-ptz-man}
+fix: On an RS485 lead, check the pins against the camera's manual. {vs-ptz-man}
+see: vs-ptz-ip
+
+@fx-air
+why: CO2 is heavier than air and has no color or smell. It fills the low places first, and people can be overcome without warning. {fx-hse-co2 fx-wsv}
+stop: Think of your own air before you go in after anyone. {fx-ccohs-co2}
+see: fx-co-meter fx-co-low
+
+@fx-burn
+why: One maker puts the blast at minus 78.5 C, and says bits of dry ice can fly out with it. {fx-cry-safe}
+stop: Do not pull off frozen clothing. Waxy white or yellow skin and blisters are signs of a bad one. {fx-ccohs-co2}
+
+@fx-foam-lost
+why: Foam hides people. The maker calls it a danger to life for anyone lying under it. {fx-euro-foam}
+fix: Only let in people who are fully alert. The manual makes that the job of the safety staff. {fx-euro-foam}
+see: fx-fo-deep fx-fo-power
+
+@fx-tank-loose
+why: A bottle can hold 850 to 900 psi. One with a broken valve can go through a house wall. {fx-cry-safe}
+
+@fx-co-noplume
+why: The white needs liquid CO2. An ordinary bottle gives gas only, and gas shows almost nothing. {fx-cry-ts}
+also: The air is hot and dry :: Everything else checks out :: The cloud is harder to see in dry heat, even when all is right {fx-cry-ts}
+stop: Only trained people change bottles. {fx-shrop}
+see: fx-co-weak
+
+@fx-co-none
+also: The unit is lit and its button does nothing :: The operator has tried it :: The bottle is shut, or the valve is frozen. Operator only {fx-cry-ts}
+see: fx-co-dmx fx-co-frozen
+
+@fx-co-dmx
+why: These jets are on or off. On a dimmer channel, one may not fire below full, or not at all. {fx-cry-ts}
+also: Some models have a safety channel :: The effect channel is up and nothing happens :: That channel has to be set as well. The operator knows it {fx-tcm-led}
+fix: One maker wants effects on their own DMX universe, so nothing else can set them off. {fx-cry-safe}
+stop: Keep people at the full distance while it is tested. {fx-cry-safe}
+
+@fx-co-frozen
+why: Many blasts in quick succession freeze the valve. It can stick shut or stick open. {fx-cry-ts fx-cry-safe}
+stop: If it is stuck open, everyone moves back and the operator shuts the bottle. {fx-cry-safe}
+see: fx-air
+
+@fx-co-leak
+why: At the bottle it is most often a missing or worn washer. At the nozzle it is most often dirt in the valve. {fx-cry-ts}
+stop: A joint undone under pressure flies off with force. Nobody but the operator touches it. {fx-cry-safe}
+
+@fx-co-meter
+why: Meters belong near the floor. One at chest height can read safe while the floor is not. {fx-cry-safe}
+stop: Meter going off in a cellar or cold room: nobody goes in except trained and protected emergency staff. {fx-wsv fx-nsw}
+see: fx-air
+
+@fx-co-low
+why: Wind does not fully clear it. British guidance warns of trenches and dips outdoors as well. {fx-cry-safe fx-hse-co2}
+see: fx-co-meter
+
+@fx-cf-misfire
+stop: Only the operator goes near it, by the maker's manual. {fx-mf-shot}
+see: fx-cf-pressure
+
+@fx-cf-pressure
+why: 016 means it does not reach the set pressure. 018 means it dropped too far. 206 means it is not rising and 210 that it keeps dropping. {fx-mf-shot}
+stop: Nobody opens the machine. If the manual does not solve it, the maker says to contact them. {fx-mf-shot}
+
+@fx-cf-tilt
+why: 121 means the machine is outside its safe angle. {fx-mf-shot}
+
+@fx-cf-arm
+why: Without the safety signal, the machine lets its air out and cannot fire. {fx-mf-shot}
+stop: Never work round the safety controller. {fx-mf-shot}
+
+@fx-cf-power
+stop: Something is touching a power line: keep everyone well back. The maker warns of electrocution. {fx-mf-shot}
+
+@fx-cf-hand
+why: There is a cartridge of compressed gas in it. {fx-eqx}
+fix: Do not use one with a broken or missing seal. {fx-eqx}
+see: fx-cf-ears
+
+@fx-sp-tip
+why: The sensor trips when the machine leans too far. It did its job. {fx-bt01}
+see: fx-fl-error
+
+@fx-sp-hot
+why: E3 is the case, E5 is the core. Both stop the machine. {fx-bt01}
+stop: No more than six on one standard power cable, or three on 110 volts. The maker warns that more can cause a fire. {fx-bt01}
+
+@fx-sp-near
+why: Sellers may say these are not fireworks. That can be true in one place and wrong in the next. {fx-mn}
+stop: In that state, using them at a show without a permit is an offence. The local authority or the fire marshal gives it, not the seller. {fx-mn}
+see: fx-w-spark
+
+@fx-fl-error
+why: Its sensors stop it when it is moved, tilted or knocked. {fx-mf-flame}
+stop: Only the flame operator puts it back into use. {fx-mf-flame}
+see: fx-fl-estop
+
+@fx-fl-wind
+fix: That machine is not to be used in winds over 32 km/h. {fx-mf-blaz}
+
+@fx-fl-cloth
+fix: Treat costumes again after washing. {fx-on-flame}
+fix: Ask for the flame certificates for drapes and set pieces before the day. {fx-clark}
+
+@fx-fo-power
+why: The maker says not to use the machine where foam can reach open power sources. {fx-thom-foam}
+stop: Foam on live contacts can kill. Keep out of it. {fx-thom-foam}
+
+@fx-fo-floor
+why: Foam leaves moisture behind as it dissolves. {fx-thom-foam}
+fix: Keep cables and anything to trip on out of the foam. {fx-euro-foam}
+see: fx-foam-lost
+
+@fx-lo-heat
+why: The heater turns off when the water is too low, and the red light goes out. {fx-nimbus}
+also: It has just been switched on :: One power lead, not two :: It takes about 50 minutes to heat {fx-nimbus}
+stop: The lid gets very hot. Operator only. {fx-nimbus}
+
+@fx-lo-sealed
+why: Pressure builds in anything that is shut. The maker warns of a fatal explosion. {fx-nimbus}
+stop: Nobody but the operator goes near a closed container with dry ice in it. Clear the area. {fx-nimbus}
+see: fx-air
+
+@fx-lo-blow
+fix: Some low fog machines need no CO2 or dry ice. The floor still needs watching. {fx-dng fx-lofo}
+
+@fx-fan
+why: The same maker wants half a meter of space round it, and nothing loose in front. {fx-mf-fan}

@@ -1,0 +1,342 @@
+@on-spill-mixer
+why: Wet circuits short, and that can destroy the parts. You have seconds. Drinks leave salts and sugars that eat metal contacts. {on-djtt-spill}
+also: It still plays :: Everything works and one fader is sticky :: See the sticky fader row {on-edj-spill}
+fix: Power lead first, then USB, because USB carries power too, then the audio cables. Then dry it as well as you can. {on-djtt-spill}
+fix: One DJ gear site says turn DJ gear upside down so it runs back out. Lenovo says never do that with a laptop. {on-djtt-spill on-len-liq}
+stop: Water conducts electricity. In a wet spot it may be safer to have the whole supply switched off. {on-bhc-shock}
+see: po-rcd-wet po-trip-now
+
+@on-spill-laptop
+why: Leaving it on may cost you the laptop. Turning it off may cost you some data or work. That is how Lenovo puts the choice. {on-len-liq}
+also: Only the USB-C port got wet :: A newer Mac tells you :: See the Mac row under this one {on-ap-maclq}
+fix: Some keyboards have drain holes underneath. That is why it stays the right way up. {on-len-liq}
+see: on-mac-liquid on-nostick
+
+@on-mac-liquid
+why: Charging through a wet port can corrode the pins. The alert needs macOS Sequoia or later and one of the models on Apple's list. {on-ap-maclq}
+also: The Mac is dry and one cable always sets it off :: Another cable does not :: That cable might be damaged. Ask its maker {on-ap-maclq}
+fix: If the alert comes back after a day, shut it down again and leave it another day in moving air. {on-ap-maclq}
+stop: Nothing goes in the port. No cotton swab, no paper towel. {on-ap-maclq}
+
+@on-iphone-liquid
+why: The phone turns off charging and accessories until the connector is dry, to save the pins. {on-ap-liq}
+also: Phone is dry, one cable always sets it off :: Another cable works :: That cable might be damaged. Ask its maker {on-ap-liq}
+fix: A wireless charger still works. Dry the back of the phone first. {on-ap-liq}
+fix: Need the song now? A DJM-A9 takes a phone over Bluetooth, with no cable. {djma9-man}
+see: on-ph-bt
+
+@on-rain
+why: HSE tells event organizers to protect any electrical gear that rain could reach with covers, enclosures or shelter, and to keep it where the public cannot touch it. {on-hse-evel}
+also: An RCD tripped :: The power went :: That is a sign of a fault that could be dangerous. It stays off until a competent person has found it {hse-inde}
+stop: Water conducts electricity. Be careful around anything wet that may still be live. {on-bhc-shock}
+see: po-rcd-wet gf-hon-rain gf-eco-rain
+
+@on-thunder
+why: The US weather service says no place outside is safe in a thunderstorm. A tent or a picnic shelter does not count as shelter. {on-nws-big on-nws-elec}
+fix: Speaker makers tell you to unplug in a lightning storm. The weather service says not to unplug while it is overhead, because you could be hit. So do it before the storm, not during it. {jbl-eon on-nws-elec}
+stop: Do not touch electrical gear or cords during the storm. {on-nws-elec}
+see: on-stop-who
+
+@on-sun-speaker
+why: Electro-Voice says a sunny day can heat a speaker until its protection shuts it off for a while. The ZLX is not to be used above 40 C (104 F), the EKX not above 35 C (95 F). {gf-evzlx gf-evekx}
+also: It is being driven too hard :: The EKX screen shows a large LIMIT :: Turn the master volume down {gf-evekx}
+fix: JBL says long hard sun also dries out the cone's edge and spoils the finish. {jbl-eon}
+see: pa-thermal gf-ev-hot
+
+@on-phone-hot
+why: When it is too hot an iPhone charges slowly or stops, dims the screen and loses signal before it gives up. {on-ap-temp}
+fix: Get it out of the sun and give it time. Do not leave it in a hot car. {on-ap-temp}
+
+@on-cold-in
+why: Warm damp air meets cold metal and turns to water. It can form on the parts you cannot see. {plx-man on-amer}
+also: Cold air from an air conditioner blowing on the gear :: It happens in summer :: Move it out of the draft {plx-man}
+see: tt-cold
+
+@on-dust-amp
+why: Powersoft says dust clogs the front air filters and gets in the way of cooling. Lab.gruppen says to vacuum the front grille from time to time. {gf-psm gf-lgfp}
+also: Smoke fluid is in the amp :: It lives next to a haze machine that uses cracked oil :: Service has to clean the inside {gf-lgfp}
+see: pa-thermal
+
+@on-shock
+why: Muscles can lock so the person cannot let go. Touch them while they are in contact and you can be electrocuted too. {on-hse-shock2 on-sja-ec}
+fix: If the power cannot be cut, stand on something dry that does not conduct and push their limb away with a wooden pole or broom handle. Do not touch them. {on-sja-ec on-bhc-shock}
+fix: Once they are clear, check whether they respond and breathe. They may need CPR. Put the phone on loudspeaker and do what the operator says. {on-bhc-shock}
+fix: If they are breathing steadily and answering you, cool any burn under cool running water for 20 minutes. {on-bhc-shock}
+stop: HSE says as little as 50 volts can stop the heart beating properly or stop someone breathing. {on-hse-shock2}
+see: po-tingle es-alarm
+
+@on-shock-ok
+why: A shock can upset the heart and burn tissue inside the body. The person may look unharmed. {on-bhc-shock}
+stop: The gear stays out of use until someone competent has checked it. Tell whoever takes over. {hse-inde}
+see: po-tingle
+
+@on-faint
+why: Someone who has fainted usually wakes up within 30 seconds. {on-nhs-faint}
+fix: Someone who is pregnant is better on their side, above all after 28 weeks. {on-nhs-faint}
+stop: Call your local emergency number too for chest pain or a pounding heartbeat, no full recovery, trouble speaking or moving, a serious injury, shaking or jerking, or a faint while lying down or exercising. {on-nhs-faint}
+see: on-heat on-seizure
+
+@on-heat
+why: Heat exhaustion does not usually need emergency help if the person cools down within 30 minutes. Heatstroke is an emergency. {on-nhs-heat}
+fix: Spray or sponge them with cool water and fan them. Cold packs wrapped in a cloth go under the armpits or on the neck. {on-nhs-heat}
+stop: A very high temperature, hot skin with no sweat, a fast heartbeat, fast breathing, confusion, a seizure or passing out: call your local emergency number at once. {on-nhs-heat}
+see: on-faint
+
+@on-seizure
+why: Most seizures stop by themselves in seconds or minutes. Your job is to keep the person from getting hurt while it does. {on-epi-es}
+also: They are awake, wandering or plucking at clothes :: No shaking, does not answer you properly :: Speak gently, guide them away from danger, do not grab them {on-epi-es on-epi-seiz}
+fix: Loosen anything tight at the neck. Move them only if they are in danger. Talk calmly to them until they are fully back. {on-nhs-seiz}
+fix: In a wheelchair, put the brakes on and leave the belt or harness done up. Cushion the head and do not try to move them. {on-nhs-seiz}
+fix: Turn the strobes off. They can trigger seizures in some people. {epi-act}
+stop: No food or drink until they have fully recovered. {on-nhs-seiz}
+see: on-seizure-call on-strobe-ill
+
+@on-strobe-ill
+why: Light has to reach both eyes to trigger a seizure. Covering one breaks that. Closing both can make a flicker of its own. {epi-act}
+also: A faulty fixture is flickering :: It is not in the show :: Turn that one off {epi-uk}
+fix: The rate matters most. The range people name runs from 3 to 60 flashes a second, with 16 to 25 the worst according to the Epilepsy Society and 10 to 25 according to Epilepsy Action. {epi-uk epi-act}
+see: on-seizure
+
+@on-ring
+why: Loud sound tires the cells that hear. They often recover. With regular loud noise the damage can be permanent, and so can the ringing. {on-who-deaf}
+also: It never goes away, or it gets worse :: It is there on quiet days :: See a doctor {on-nhs-tin}
+fix: HSE counts muffled hearing at the end of a working day as a sign you are at risk, even when it is better by morning. {on-hse-worry}
+see: on-loudbooth on-ring-urgent
+
+@on-loudbooth
+why: 10 dB more cuts the safe time from 40 hours a week to 4. At 100 dB it is 20 minutes. {on-who-deaf}
+fix: Free meter apps show the level. WHO names one, NIOSH SLM. {on-who-deaf}
+fix: HSE's rule of thumb at work is having to raise your voice to someone 2 m (6 ft) away. {on-hse-worry}
+see: ho-booth
+
+@on-subs-close
+why: HSE strongly recommends that no part of the audience gets more than an average of 107 dB over the event, or peaks over 140 dB(C). In big venues the front of the stage can be much louder than the mixing desk. {on-hse-aud}
+fix: If the average is likely to pass 96 dB, HSE says to warn people on tickets or at the door. {on-hse-aud}
+
+@on-ph-bt
+why: The mixer takes one Bluetooth device. Pair a second one and it forgets the first. {djma9-man}
+also: It pairs and stays silent :: The button is lit and does not blink :: The channel's input switch is still on something else, or TRIM is down {djma9-man}
+fix: A phone that has been paired before comes back with a short press of the same button. {djma9-man}
+see: on-ph-iphonec on-ph-nosignal
+
+@on-ph-l1
+why: The speaker remembers phones it has met. {gf-bosel1}
+also: It asks for a code or fails each time :: It worked with another phone :: Hold the Bluetooth button ten seconds to clear its memory, remove the L1 from the phone and pair again {gf-bosel1}
+fix: Turn off Bluetooth on the other phones around it. {gf-bosel1}
+see: pa-bt
+
+@on-ph-androidc
+why: A phone with only USB-C sends digital sound. Something has to turn it into a headphone signal. Android's own spec allows only adapters that do this themselves. {on-aosp on-sam-jack}
+also: An adapter from another brand :: It is not made by Samsung :: Make sure it says it has a DAC {on-sam-jack}
+see: on-ph-bt
+
+@on-ph-nosignal
+why: A streaming app plays without a signal only if the song was downloaded on that phone beforehand. {on-sp-off on-goo-music}
+also: Free account :: No download button on music :: Free Spotify only downloads podcasts {on-sp-off}
+fix: Android hotspot: swipe down, Hotspot. Some carriers charge for it. {on-goo-hot}
+see: on-hotspot
+
+@on-wrongtrack
+why: Spotify tags a song explicit when the label says so. A song with no tag can still have swearing in it. {on-sp-expl}
+fix: Before a family event, turn tagged songs off in the app. Then they are skipped and grayed out. {on-sp-expl}
+see: on-explicit-off
+
+@on-noshow
+why: HSE names an act that cancels at short notice as something the event plan should already answer. {on-hse-inc}
+fix: A DJM-A9 takes a phone over Bluetooth. Spotify says its app is not for playing in a bar. {djma9-man on-sp-public}
+see: on-nostick on-ph-bt
+
+@on-speech
+why: A dynamic mic needs no power from the mixer. A condenser mic does. {djma9-man}
+also: Mic is in and silent :: MIC button dark, or its level is down :: Light it and bring the level up {djma9-man}
+fix: Turn off every mic nobody is talking into. {shure-fb}
+see: mi-mic-button mi-phantom-needed gf-lav-place
+
+@on-cards
+why: The till keeps the payment on the device and sends it when the connection is back. {on-square on-stripe}
+also: Square's own service is down, not your internet :: Other sites load :: Offline payments cover that too, if they were allowed {on-square}
+fix: As of December 2026 Square says offline payments are on by default unless the owner opted out. {on-square}
+see: on-hotspot on-cards-tap
+
+@on-mac-gone
+why: Marking it lost locks it. The Mac has to be powered on and online for that. {on-ap-lost}
+also: It is not in the list :: Find My was never turned on :: Change the passwords and report it {on-ap-lost}
+fix: The serial number is on the box or the receipt. {on-ap-lost}
+see: on-accounts
+
+@on-win-gone
+why: Find My Device only works if it was turned on and the laptop is signed in with a personal Microsoft account. {on-ms-find}
+fix: The serial number is on the same site, under Info and support. Microsoft says to tell the police and your insurer. {on-ms-find}
+see: on-accounts
+
+@on-iphone-gone
+why: Lost Mode locks it, stops Apple Pay and can show a phone number on the screen. {on-ap-lostip}
+stop: Do not give a passcode or a code to anyone who writes to say they have it. {on-ap-lostip}
+see: on-accounts
+
+@on-quieter
+why: A council guide to pub and club noise says low notes pass through walls and windows without being absorbed. It says to cut the bass, and keep speakers away from windows and outside doors. {on-nyorks}
+also: The doors are propped open :: It got worse when it got hot :: Close them. The guide suggests air conditioning so they can stay shut {on-nyorks}
+fix: Find a level at soundcheck that is all right outside, and do not go past it. {on-nyorks}
+see: pa-quiet-cap es-limiter
+
+@on-lean
+why: HSE lists surging and swaying, and crushing against fixed structures, as the first hazards of a crowd. {on-hse-crass}
+fix: Know before the doors open who can call a stop, and how you reach them. {on-hse-inc}
+stop: If somebody is trapped, the music stops and you call your local emergency number. {on-hse-inc}
+see: on-climb on-stack
+
+@on-table
+why: The needle picks up anything that shakes the deck. {on-djt-jump plx-man}
+also: It only jumps in the loudest part :: Turn the bass down and it stops :: The subs are the cause. Move them or the decks {on-djt-jump plx-man}
+also: One foot of the deck is off the table :: The deck rocks :: Turn that foot until it sits level {plx-man}
+fix: More weight on the arm is the last resort. {on-djt-jump}
+see: tt-skip dv-rumble
+
+@on-stack
+why: Speakers move by themselves on a slippery surface. One maker allows a stack only when it is held against slipping and tipping. Another says no stacking unless the manual allows it. {jbl-eon on-omni-sub gf-rcfg}
+also: A top on a pole :: The sub under it is not on flat ground :: It needs a level floor {gf-rcfg}
+stop: This can fall on people. You clear the space and the crew does the rest. If someone is hurt, call your local emergency number. {on-omni-sub on-hse-inc}
+see: on-walk on-hung
+
+@on-stop-alarm
+why: A loud room can drown an alarm. London's fire service recommends sound that shuts down by itself when the alarm goes, or a clear procedure when that is not possible. {lfb-clubs}
+stop: Silence after the alarm is not a fault. Do not try to bring the sound back. {lfb-clubs raleigh-shunt}
+see: es-alarm
+
+@on-stop-who
+why: HSE says to pick the people who can stop the show, who speak to the performer and who speak to the crowd, and to tell the performer's side before it starts. {on-hse-inc}
+fix: The radios and the PA used for announcements are tested before the event. {on-hse-inc}
+see: bd-mic
+
+@gf-tl-beep
+why: The alarm tells you which stage you are at. Four beeps and a pause is time to act. One long tone means it is about to switch off. {gf-fa1}
+stop: Do not pull its plug to test the battery. Use the self-test. {gf-fa1}
+see: up-beep up-half
+
+@gf-tl-online
+why: In bypass the gear gets filtered wall power. It gets nothing from the battery in a power cut. {gf-fa2}
+see: up-over
+
+@gf-hon-over
+why: The engine keeps running. Only the output is cut, because more than 2.2 kVA was asked of it or something plugged in is shorted. {gf-heu}
+also: Its AC circuit protector has tripped :: No power at the sockets :: The operator checks the load first, then follows the manual {gf-heu}
+also: It is too hot :: Air inlet is blocked :: The operator clears it, then stops and restarts the engine {gf-heu}
+see: gn-noout gn-start
+
+@gf-hon-co
+why: The set measures carbon monoxide around itself and stops the engine when it builds up. {gf-heu}
+also: Oil Alert is lit as well :: CO ALARM is flashing at the same time :: It is the carbon monoxide stop. That light comes on with it {gf-heu}
+fix: Early signs are headache, tiredness, short breath, nausea and dizziness. Honda says to get medical attention at once. Call your local emergency number. {gf-heu}
+stop: The shutoff did its job. Honda says it must not be altered. {gf-heu}
+see: gn-indoors gn-stops
+
+@gf-eco-over
+why: The unit cuts its output when the load is over its rating. {gf-ecodp}
+also: A DELTA 2 Max stopped charging :: Its Overload Protection Switch has popped up. More than 20 A came in :: EcoFlow says to make sure nothing is wrong with the unit before it charges again {gf-ecod2}
+see: gn-start
+
+@gf-wo-invalid
+why: Timecode is a digital signal dressed as sound. Noise, distortion, filtering or resampling spoils it. {gf-wo-ltc}
+also: No signal at all :: The volume bar is red or empty :: Look at the row above {gf-wo-ltc}
+see: tc-none tc-pa
+
+@gf-mif-dark
+why: The FPS lights double as a signal light. None lit means nothing is arriving. {gf-mif5}
+also: Timecode is running backward or far off speed :: The display moves, the software only jumps to spots :: The box sends locate messages, not running timecode, when it is more than 6 percent off or in reverse {gf-mif5 gf-mif6}
+see: tc-none
+
+@gf-mif-err
+why: MIDI timecode from a computer arrives unevenly. The box smooths it, up to a point. {gf-mif6}
+fix: When the dot at the far right of the display is lit, it is locked and sending good timecode. {gf-mif6 gf-mif7}
+see: tc-late
+
+@gf-tr-nolink
+why: Link needs all the apps on one local network. Native Instruments prefers a router and an Ethernet cable, or one cable straight between two computers. {gf-tr-adv}
+also: Button is there, no other app shows up :: The button shows how many others are connected :: Check they are on the same network {gf-tr-adv}
+fix: On Wi-Fi, use a password so nobody else can join your session. {gf-tr-adv}
+see: sy-link-none
+
+@gf-tr-drift
+why: TempoSync matches speed and leaves the beat alone. BeatSync matches both. {gf-tr-adv}
+also: The grid on that track is wrong :: Other tracks stay in :: Fix the beatgrid {gf-tr-adv}
+fix: Avoid big, sudden tempo changes while Link is on. {gf-tr-adv}
+see: sy-link-bar
+
+@gf-tr-clock
+why: Traktor sends clock through a Generic MIDI device that you add in the Controller Manager. No device, no clock. {gf-tr-send}
+also: Windows has no built-in MIDI port between apps :: Both apps are on one Windows laptop :: Native Instruments suggests a virtual port called LoopBe1. On a Mac pick Traktor Virtual Output {gf-tr-send}
+also: Clock runs and the other box is off the beat :: Tempo is right :: Click SYNC in the Master Control panel. It sends a stop and a start {gf-tr-adv}
+fix: Set the In-Port to None, so the clock does not come back round. {gf-tr-send}
+see: sy-midi
+
+@gf-link-order
+why: Link shares tempo. The first to join sets it. After that any app may change it, and the last change wins. {link}
+also: Someone else on the Wi-Fi has Link on :: The count of linked apps is higher than you expect :: Ask, or change the network {link gf-tr-adv}
+see: sy-link-tempo
+
+@gf-pdl-number
+why: Decks number themselves in AUTO. The numbers can come out in another order than the channels on the mixer. {gf-prolink}
+fix: Take out the LINK cable, sticks, cards and computers. Log out of CloudDirectPlay. Then set PLAYER No. in the UTILITY screen. {gf-prolink}
+see: bd-numbers sy-pio-none
+
+@gf-sen-red
+why: Steady red means only that there is no link. Flashing red is a low battery in the transmitter. {gf-sewd-em gf-sen-ewdf}
+also: The mic is from the older ew G4 set :: It will not pair at all :: The two series do not work together {gf-sen-ewdf}
+fix: Sennheiser says not to press SYNC too long. A short press on both. {gf-sen-ewdf}
+see: mi-wl-nolink
+
+@gf-at-none
+why: This transmitter can be on, lit and sending nothing, if its radio output is set to off in the menu. {gf-at3k}
+also: The mic head is loose :: The channel matches and nothing comes through :: Screw the capsule on again {gf-at3k}
+also: The trouble is after the receiver :: Channel, mute and RF Power are all right :: Check the cable to the mixer and the mixer level {gf-at3k}
+see: mi-wl-audio-rf mi-wl-level
+
+@gf-sony-none
+why: Sony lists the line level setting as a cause of no sound and of weak sound. {gf-sony}
+also: The two units use different compander modes :: Sound is there, weak or odd :: Set both to the same mode {gf-sony}
+also: Battery terminals are dirty :: It will not turn on :: Clean them with a cotton swab {gf-sony}
+see: mi-wl-nolink
+
+@gf-lav-place
+why: The chest adds its own boom, and the chin blocks the sound if the mic is right under it. Two inches can change the voice. {gf-vmlav}
+also: The voice comes and goes as they turn their head :: It is clipped to one lapel :: Move it to the middle, or to the side they will face {gf-vmlav}
+fix: Popping on P and T: turn the mic upside down in its clip. {gf-rodelav}
+see: mi-feedback gf-lav-rustle
+
+@gf-pack-drop
+why: Bodies and objects between the pack and the receiver weaken the signal. {gf-akg40}
+also: The lead from the mic to the pack is bad :: It crackles when the cable moves, radio lights stay on :: Swap the lapel mic {gf-akg40 shure-drop}
+see: mi-wl-drop mi-wl-audio-rf
+
+@gf-bose-hum
+why: Bose tells you to check the outlet first, for reversed or open contacts, when it hums with nothing plugged into it. {gf-bosel1}
+stop: A badly wired outlet is a job for a competent person. An audio expert may not be one. {hse-inde}
+see: hb-bad-psu po-tingle
+
+@gf-bose-fault
+why: The unit has shut itself down to cool. Thirty minutes is Bose's own figure. {gf-bosel1}
+also: It went to sleep :: No light, no flashing :: Press Standby {gf-bosel1}
+stop: Hold Standby for ten seconds and it goes back to factory settings. Short press only. {gf-bosel1}
+see: pa-thermal-mute
+
+@gf-ev-hot
+why: The amp has heated to the point where the speaker will cut out or shut down. {gf-evekx}
+fix: A large LIMIT sign on the same screen is a different warning. Turn the master volume down. {gf-evekx}
+see: on-sun-speaker
+
+@gf-db-prot
+why: Flashing means it is hot and has pulled the level down. Steady means it has muted itself. {gf-dbt1}
+also: Wrong mains voltage :: The supply does not match the speaker :: Have the supply checked {gf-dbt1}
+also: READY lit with MUTE/PROT flashing fast :: It still plays :: A smaller fault. It runs with less. Get it looked at if it is still there next time {gf-dbt1}
+see: pa-thermal
+
+@gf-k-prot
+why: The amp mutes that channel when the load draws too much current, waits two seconds and checks again. {gf-psk}
+also: The speaker load on that channel is too low in ohms :: There is no short :: Whoever wired the rack works out the load {gf-psk}
+see: pa-clip-flash pa-restart
+
+@gf-lg-speakon
+why: If the bar lights, Lab.gruppen says nothing is wrong with the amp. {gf-lgfp}
+also: The VHF protection is on :: The amp shows it :: Something is sending very high frequencies into that input. Take it away {gf-lgfp}
+see: pa-signal-nosound

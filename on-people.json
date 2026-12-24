@@ -1,0 +1,300 @@
+[
+ {
+  "id": "on-shock",
+  "url": "https://patch.cold.fyi/odd-nights/#on-shock",
+  "symptom": "Someone got a shock and may still be touching it",
+  "likely_cause": "The gear or cable is live",
+  "first_try": "Do not touch them. Switch off the power first",
+  "next_try": "If you cannot, push them clear with something dry that does not conduct, like a wooden broom handle. Then first aid, and call your local emergency number",
+  "sources": [
+   {
+    "title": "Better Health Channel: electric shock",
+    "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "St John Ambulance: electrocution",
+    "url": "https://www.sja.org.uk/first-aid-advice/electrocution/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Muscles can lock so the person cannot let go. Touch them while they are in contact and you can be electrocuted too."
+  ],
+  "see_rows": [
+   "po-tingle",
+   "es-alarm"
+  ],
+  "more_to_try": [
+   "If the power cannot be cut, stand on something dry that does not conduct and push their limb away with a wooden pole or broom handle. Do not touch them.",
+   "Once they are clear, check whether they respond and breathe. They may need CPR. Put the phone on loudspeaker and do what the operator says.",
+   "If they are breathing steadily and answering you, cool any burn under cool running water for 20 minutes."
+  ],
+  "when_to_stop": [
+   "HSE says as little as 50 volts can stop the heart beating properly or stop someone breathing."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/electricity/injuries.htm",
+   "https://www.sja.org.uk/first-aid-advice/electrocution/",
+   "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock"
+  ]
+ },
+ {
+  "id": "on-shock-ok",
+  "url": "https://patch.cold.fyi/odd-nights/#on-shock-ok",
+  "symptom": "Someone got a shock and says they are fine",
+  "likely_cause": "Harm may not show at first",
+  "first_try": "They still need medical attention. A check-up matters after any shock",
+  "next_try": "That gear is out of use until a competent person has checked it. See who to call",
+  "sources": [
+   {
+    "title": "Better Health Channel: electric shock",
+    "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE INDG247: Electrical safety for entertainers",
+    "url": "https://www.hse.gov.uk/pubns/indg247.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A shock can upset the heart and burn tissue inside the body. The person may look unharmed."
+  ],
+  "see_rows": [
+   "po-tingle"
+  ],
+  "when_to_stop": [
+   "The gear stays out of use until someone competent has checked it. Tell whoever takes over."
+  ],
+  "more_sources": [
+   "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
+  ]
+ },
+ {
+  "id": "on-faint",
+  "url": "https://patch.cold.fyi/odd-nights/#on-faint",
+  "symptom": "Someone has fainted near the booth",
+  "likely_cause": "Heat, no food or water, alcohol or drugs are among the causes",
+  "first_try": "No answer when you shake their shoulders and call: shout for help, tilt the head back, lift the chin, listen for breathing for at least 10 seconds. Breathing normally: on their back, legs raised",
+  "next_try": "Not breathing, or cannot be woken within 1 minute: call your local emergency number",
+  "sources": [
+   {
+    "title": "NHS: fainting",
+    "url": "https://www.nhs.uk/symptoms/fainting/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Someone who has fainted usually wakes up within 30 seconds."
+  ],
+  "see_rows": [
+   "on-heat",
+   "on-seizure"
+  ],
+  "more_to_try": [
+   "Someone who is pregnant is better on their side, above all after 28 weeks."
+  ],
+  "when_to_stop": [
+   "Call your local emergency number too for chest pain or a pounding heartbeat, no full recovery, trouble speaking or moving, a serious injury, shaking or jerking, or a faint while lying down or exercising."
+  ],
+  "more_sources": [
+   "https://www.nhs.uk/symptoms/fainting/"
+  ]
+ },
+ {
+  "id": "on-aboutto",
+  "url": "https://patch.cold.fyi/odd-nights/#on-aboutto",
+  "symptom": "Someone feels faint",
+  "likely_cause": "The same causes",
+  "first_try": "Lie down with legs raised. If they cannot, sit with head between knees",
+  "next_try": "Drink some water",
+  "sources": [
+   {
+    "title": "NHS: fainting",
+    "url": "https://www.nhs.uk/symptoms/fainting/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-heat",
+  "url": "https://patch.cold.fyi/odd-nights/#on-heat",
+  "symptom": "Hot, dizzy and sick after hours of dancing or loading in",
+  "likely_cause": "Heat exhaustion",
+  "first_try": "In this order: a cool place, extra clothes off, plenty of water, cool the skin. Stay with them",
+  "next_try": "Still unwell after 30 minutes of that: call your local emergency number",
+  "sources": [
+   {
+    "title": "NHS: heat exhaustion and heatstroke",
+    "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Heat exhaustion does not usually need emergency help if the person cools down within 30 minutes. Heatstroke is an emergency."
+  ],
+  "see_rows": [
+   "on-faint"
+  ],
+  "more_to_try": [
+   "Spray or sponge them with cool water and fan them. Cold packs wrapped in a cloth go under the armpits or on the neck."
+  ],
+  "when_to_stop": [
+   "A very high temperature, hot skin with no sweat, a fast heartbeat, fast breathing, confusion, a seizure or passing out: call your local emergency number at once."
+  ],
+  "more_sources": [
+   "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+  ]
+ },
+ {
+  "id": "on-seizure",
+  "url": "https://patch.cold.fyi/odd-nights/#on-seizure",
+  "symptom": "Someone is having a seizure",
+  "likely_cause": "It may be epilepsy. Flashing light sets off seizures in about 3 in 100 of the people who have it",
+  "first_try": "Note the time. Move things away from them. Something soft under the head",
+  "next_try": "Do not hold them down. Nothing in the mouth. On their side once the shaking stops",
+  "sources": [
+   {
+    "title": "NHS: what to do if someone has a seizure",
+    "url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epilepsy Society: First aid for epileptic seizures",
+    "url": "https://epilepsysociety.org.uk/about-epilepsy/first-aid-epileptic-seizures",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epilepsy Society: Photosensitive epilepsy",
+    "url": "https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Most seizures stop by themselves in seconds or minutes. Your job is to keep the person from getting hurt while it does."
+  ],
+  "other_causes": [
+   {
+    "cause": "They are awake, wandering or plucking at clothes",
+    "how_to_tell": "No shaking, does not answer you properly",
+    "what_to_do": "Speak gently, guide them away from danger, do not grab them"
+   }
+  ],
+  "see_rows": [
+   "on-seizure-call",
+   "on-strobe-ill"
+  ],
+  "more_to_try": [
+   "Loosen anything tight at the neck. Move them only if they are in danger. Talk calmly to them until they are fully back.",
+   "In a wheelchair, put the brakes on and leave the belt or harness done up. Cushion the head and do not try to move them.",
+   "Turn the strobes off. They can trigger seizures in some people."
+  ],
+  "when_to_stop": [
+   "No food or drink until they have fully recovered."
+  ],
+  "more_sources": [
+   "https://epilepsysociety.org.uk/about-epilepsy/first-aid-epileptic-seizures",
+   "https://www.epilepsy.org.uk/info/first-aid",
+   "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+   "https://www.epilepsy.org.uk/info/seizure-triggers/photosensitive-epilepsy"
+  ]
+ },
+ {
+  "id": "on-seizure-call",
+  "url": "https://patch.cold.fyi/odd-nights/#on-seizure-call",
+  "symptom": "You do not know if a seizure needs an ambulance",
+  "likely_cause": "Most stop by themselves",
+  "first_try": "Call your local emergency number if it is their first, it lasts more than 5 minutes, or they are badly hurt",
+  "next_try": "Call too if they do not come round, have one after another, or have trouble breathing after",
+  "sources": [
+   {
+    "title": "NHS: what to do if someone has a seizure",
+    "url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epilepsy Society: First aid for epileptic seizures",
+    "url": "https://epilepsysociety.org.uk/about-epilepsy/first-aid-epileptic-seizures",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-strobe-ill",
+  "url": "https://patch.cold.fyi/odd-nights/#on-strobe-ill",
+  "symptom": "A guest says the strobe is making them ill",
+  "likely_cause": "Flashing light can trigger a seizure in some people",
+  "first_try": "Stop the strobe",
+  "next_try": "Tell them to cover one eye with a palm and turn away. Eyes stay open",
+  "sources": [
+   {
+    "title": "Epilepsy Action: Photosensitive epilepsy",
+    "url": "https://www.epilepsy.org.uk/info/seizure-triggers/photosensitive-epilepsy",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epilepsy Society: Photosensitive epilepsy",
+    "url": "https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Light has to reach both eyes to trigger a seizure. Covering one breaks that. Closing both can make a flicker of its own."
+  ],
+  "other_causes": [
+   {
+    "cause": "A faulty fixture is flickering",
+    "how_to_tell": "It is not in the show",
+    "what_to_do": "Turn that one off"
+   }
+  ],
+  "see_rows": [
+   "on-seizure"
+  ],
+  "more_to_try": [
+   "The rate matters most. The range people name runs from 3 to 60 flashes a second, with 16 to 25 the worst according to the Epilepsy Society and 10 to 25 according to Epilepsy Action."
+  ],
+  "more_sources": [
+   "https://www.epilepsy.org.uk/info/seizure-triggers/photosensitive-epilepsy",
+   "https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy"
+  ]
+ },
+ {
+  "id": "on-strobe-ask",
+  "url": "https://patch.cold.fyi/odd-nights/#on-strobe-ask",
+  "symptom": "A guest asks whether there are strobes tonight",
+  "likely_cause": "They may be photosensitive",
+  "first_try": "Tell them before they go in. Epilepsy Action tells people to ask, because shows do not always warn",
+  "next_try": "HSE recommends four flashes a second or fewer in clubs, says the Epilepsy Society",
+  "sources": [
+   {
+    "title": "Epilepsy Action: Photosensitive epilepsy",
+    "url": "https://www.epilepsy.org.uk/info/seizure-triggers/photosensitive-epilepsy",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epilepsy Society: Photosensitive epilepsy",
+    "url": "https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

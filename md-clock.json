@@ -1,0 +1,133 @@
+[
+ {
+  "id": "md-click",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-click",
+  "symptom": "Clicks, pops or noise over everything after you linked two digital boxes",
+  "likely_cause": "They do not share one clock",
+  "first_try": "Make one box the clock and set the rest to follow it",
+  "next_try": "A desk on its own goes on Internal",
+  "sources": [
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Linked digital boxes have to sample at the same moment. If each runs on its own clock they drift apart and you hear it as noise, clicks or distortion"
+  ],
+  "other_causes": [
+   {
+    "cause": "Source is on another sample rate",
+    "how_to_tell": "Only the box you just added is noisy",
+    "what_to_do": "Match the rate"
+   }
+  ],
+  "see_rows": [
+   "nw-crack",
+   "co-rate"
+  ],
+  "more_to_try": [
+   "Pick one box on the network as the clock and set the rest to take it from the port it arrives on"
+  ],
+  "when_to_stop": [
+   "Changing clock or sample rate can interrupt the sound. An X32 needs a reboot for a rate change. Pull the main down first"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+   "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+   "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-redsq",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-redsq",
+  "symptom": "X32: a red square at the top of the screen",
+  "likely_cause": "Set to follow a clock that is not there",
+  "first_try": "Setup, Config, and pick a clock source that is really connected",
+  "next_try": "Changing the sample rate there needs a reboot of the desk",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The small squares show clock state. Normal is one to four green ones, depending on what is connected"
+  ],
+  "other_causes": [
+   {
+    "cause": "The box that gives the clock is switched off",
+    "how_to_tell": "Red started when it lost power",
+    "what_to_do": "Power it up, or set the console to its own clock"
+   }
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-sqred",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-sqred",
+  "symptom": "SQ: red cross in the title bar",
+  "likely_cause": "Clock source has no usable clock",
+  "first_try": "Touch it to read the error, then set Audio Clock Source",
+  "next_try": "Linked to a Qu, the SQ has to follow the port the Qu is on",
+  "sources": [
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-tfclock",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-tfclock",
+  "symptom": "TF says Wrong Word Clock!",
+  "likely_cause": "The Dante card or a Dante box is on another sample rate",
+  "first_try": "Set that device to the desk's rate",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-gigabit",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-gigabit",
+  "symptom": "TF says Linked at 10/100Mbps",
+  "likely_cause": "A cable or switch in the Dante line is not gigabit",
+  "first_try": "Swap the cable, then the switch",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

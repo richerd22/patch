@@ -1,0 +1,302 @@
+[
+ {
+  "id": "md-patch-local",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-patch-local",
+  "symptom": "Mic is in socket 5, nothing on channel 5",
+  "likely_cause": "Channel is patched to another socket, to a stage box, or to USB",
+  "first_try": "Open the channel's input or patch page and read the source",
+  "next_try": "Yamaha TF: a stage box channel needs INPUT SELECT on SLOT",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Two channels are fed from one socket",
+    "how_to_tell": "Both meters move together",
+    "what_to_do": "That is allowed on a Qu, so unpatch the one you do not want"
+   },
+   {
+    "cause": "Another person's show moved the patch",
+    "how_to_tell": "More than one channel is wrong",
+    "what_to_do": "Recall the right show, or go back to one-to-one"
+   }
+  ],
+  "see_rows": [
+   "channel-input",
+   "md-sbox"
+  ],
+  "more_to_try": [
+   "On a Qu the source buttons are red for local sockets and yellow for the stage box"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-trimonly",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-trimonly",
+  "symptom": "X32: gain knob only gives a little trim",
+  "likely_cause": "The channel is fed from the USB card, not the preamp",
+  "first_try": "Set the inputs back from Card on the routing page",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The preamp gain belongs to the socket. When a channel is fed from the USB card there is no preamp in the path, so the knob is a trim of plus or minus 12 dB"
+  ],
+  "see_rows": [
+   "md-play"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-sbox",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-sbox",
+  "symptom": "Stage box is not found",
+  "likely_cause": "Cable, wrong port, or the box has no power",
+  "first_try": "Reseat the network cable at both ends. Then look at the desk: green squares top right on an X32, a yellow dS icon on a Qu",
+  "next_try": "Try another cable, straight from desk to box. X32 to S16 takes shielded Cat 5e only",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The clock or channel block is not set",
+    "how_to_tell": "The AES50 square is green and no channel meters move",
+    "what_to_do": "Pick the stage box blocks on the routing page"
+   },
+   {
+    "cause": "A cable that is too long or not shielded",
+    "how_to_tell": "A short known cable works",
+    "what_to_do": "X32 to S16 takes shielded Cat 5e, up to 100 m"
+   }
+  ],
+  "see_rows": [
+   "co-cable",
+   "md-redsq"
+  ],
+  "more_to_try": [
+   "On a Qu, a yellow dS icon in the status bar means the box is found and running"
+  ],
+  "when_to_stop": [
+   "Somebody has to check the box end. Do not reboot the desk while the cable is unproven"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf"
+  ]
+ },
+ {
+  "id": "md-sboxqu",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-sboxqu",
+  "symptom": "Allen & Heath: no stage box icon on a Qu, or Not Connected on an SQ",
+  "likely_cause": "The desk does not see the box",
+  "first_try": "Check power at the box and the plug at both ends",
+  "next_try": "SLink on an SQ does not run more than one protocol on a connection",
+  "sources": [
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Only ME personal mixers are on the line",
+    "how_to_tell": "They work and no icon shows",
+    "what_to_do": "Normal, the Qu does not list them"
+   }
+  ],
+  "more_to_try": [
+   "A Qu takes two AudioRacks at most, and an AR2412 cannot be the second one"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf"
+  ]
+ },
+ {
+  "id": "md-tio",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-tio",
+  "symptom": "Yamaha Tio1608-D on a TF: no audio",
+  "likely_cause": "Quick Config, unit ID or the switches are wrong",
+  "first_try": "Quick Config on at the box and on the SLOT SETUP page",
+  "next_try": "Restart the desk and the box",
+  "sources": [
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The network card is not seated",
+    "how_to_tell": "No Tio setting makes a difference",
+    "what_to_do": "Have the card checked with the power off"
+   },
+   {
+    "cause": "Dante devices are locked",
+    "how_to_tell": "The desk says so when you press Quick Config",
+    "what_to_do": "They have to be unlocked in Dante Controller"
+   },
+   {
+    "cause": "Two boxes share a unit ID",
+    "how_to_tell": "Message says two or more devices have the same ID",
+    "what_to_do": "Change one"
+   }
+  ],
+  "see_rows": [
+   "nw-crack",
+   "nw-orange"
+  ],
+  "more_sources": [
+   "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+   "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf"
+  ]
+ },
+ {
+  "id": "md-tioha",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-tioha",
+  "symptom": "Tio1608-D passes sound but the desk will not change its gain",
+  "likely_cause": "Head amp control is off, or too many controllers",
+  "first_try": "Turn HA on in SLOT SETUP",
+  "next_try": "Get down to two consoles or remotes, then restart the box",
+  "sources": [
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-qlio",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-qlio",
+  "symptom": "Yamaha QL: rack has no input",
+  "likely_cause": "Unit ID or DIP switches set after power-up, or wrong",
+  "first_try": "Look for the SIG light on the rack",
+  "next_try": "Power down, set ID and switches, power up",
+  "sources": [
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Dante setup on the desk does not mount the rack",
+    "how_to_tell": "SIG lights on the rack and nothing on the desk",
+    "what_to_do": "Check DANTE SETUP"
+   },
+   {
+    "cause": "Phantom is off at one of three places",
+    "how_to_tell": "Only condensers are dead",
+    "what_to_do": "Check the rack, the desk master and the channel"
+   }
+  ],
+  "see_rows": [
+   "md-phantom"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf"
+  ]
+ },
+ {
+  "id": "md-phantom",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-phantom",
+  "symptom": "Condenser mic or active DI is dead on a Yamaha",
+  "likely_cause": "Master phantom is off as well as the channel's",
+  "first_try": "Mute the channel, then turn +48V Master on in SETUP, then the channel's",
+  "next_try": "On a QL the rack has its own +48V master",
+  "sources": [
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha DM3 troubleshooting",
+    "url": "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/7398934539.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Changing phantom can put a loud pop on the line, so the channel should be muted first"
+  ],
+  "see_rows": [
+   "mi-phantom-needed",
+   "mi-phantom-pop"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf"
+  ]
+ }
+]

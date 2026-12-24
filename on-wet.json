@@ -1,0 +1,511 @@
+[
+ {
+  "id": "on-spill-mixer",
+  "url": "https://patch.cold.fyi/odd-nights/#on-spill-mixer",
+  "symptom": "Drink went into the mixer or a deck",
+  "likely_cause": "Liquid shorts parts inside while there is power on them",
+  "first_try": "Power cable first, then USB, then audio. Wet plug or socket: leave it alone and have the supply switched off",
+  "next_try": "Out of use until it has been serviced. The makers say so for any spill",
+  "sources": [
+   {
+    "title": "DJ TechTools: beer or booze on your gear",
+    "url": "https://djtechtools.com/2014/06/15/what-to-do-if-you-spill-beer-or-booze-on-your-mixer-laptop-or-controller",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Better Health Channel: electric shock",
+    "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Wet circuits short, and that can destroy the parts. You have seconds. Drinks leave salts and sugars that eat metal contacts."
+  ],
+  "other_causes": [
+   {
+    "cause": "It still plays",
+    "how_to_tell": "Everything works and one fader is sticky",
+    "what_to_do": "See the sticky fader row"
+   }
+  ],
+  "see_rows": [
+   "po-rcd-wet",
+   "po-trip-now"
+  ],
+  "more_to_try": [
+   "Power lead first, then USB, because USB carries power too, then the audio cables. Then dry it as well as you can.",
+   "One DJ gear site says turn DJ gear upside down so it runs back out. Lenovo says never do that with a laptop."
+  ],
+  "when_to_stop": [
+   "Water conducts electricity. In a wet spot it may be safer to have the whole supply switched off."
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2014/06/15/what-to-do-if-you-spill-beer-or-booze-on-your-mixer-laptop-or-controller",
+   "https://community.enginedj.com/t/booze-spilled-on-my-right-pitch-fader-still-works-but-is-very-sticky/37014",
+   "https://download.lenovo.com/pccbbs/pubs/legion5_16irx9/ug/html_en/en/faq_drain_liquid.html",
+   "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock"
+  ]
+ },
+ {
+  "id": "on-spill-laptop",
+  "url": "https://patch.cold.fyi/odd-nights/#on-spill-laptop",
+  "symptom": "Drink went into the laptop",
+  "likely_cause": "Current through wet parts does the damage",
+  "first_try": "Charger out carefully, laptop off at once. Do not stop to save",
+  "next_try": "Do not turn it over, says Lenovo. Leave it off until you are certain it is dry",
+  "sources": [
+   {
+    "title": "Lenovo: liquid spilled on the computer",
+    "url": "https://download.lenovo.com/pccbbs/pubs/legion5_16irx9/ug/html_en/en/faq_drain_liquid.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Leaving it on may cost you the laptop. Turning it off may cost you some data or work. That is how Lenovo puts the choice."
+  ],
+  "other_causes": [
+   {
+    "cause": "Only the USB-C port got wet",
+    "how_to_tell": "A newer Mac tells you",
+    "what_to_do": "See the Mac row under this one"
+   }
+  ],
+  "see_rows": [
+   "on-mac-liquid",
+   "on-nostick"
+  ],
+  "more_to_try": [
+   "Some keyboards have drain holes underneath. That is why it stays the right way up."
+  ],
+  "more_sources": [
+   "https://download.lenovo.com/pccbbs/pubs/legion5_16irx9/ug/html_en/en/faq_drain_liquid.html",
+   "https://support.apple.com/en-tm/120854"
+  ]
+ },
+ {
+  "id": "on-mac-liquid",
+  "url": "https://patch.cold.fyi/odd-nights/#on-mac-liquid",
+  "symptom": "Mac says there is liquid in the USB-C port",
+  "likely_cause": "It is wet, or the cable end is",
+  "first_try": "Unplug the cable at both ends and shut the Mac down",
+  "next_try": "Wait at least a day, then look at the port. No heat, no compressed air, no rice",
+  "sources": [
+   {
+    "title": "Apple: Mac laptop liquid-detection alert",
+    "url": "https://support.apple.com/en-tm/120854",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Charging through a wet port can corrode the pins. The alert needs macOS Sequoia or later and one of the models on Apple's list."
+  ],
+  "other_causes": [
+   {
+    "cause": "The Mac is dry and one cable always sets it off",
+    "how_to_tell": "Another cable does not",
+    "what_to_do": "That cable might be damaged. Ask its maker"
+   }
+  ],
+  "more_to_try": [
+   "If the alert comes back after a day, shut it down again and leave it another day in moving air."
+  ],
+  "when_to_stop": [
+   "Nothing goes in the port. No cotton swab, no paper towel."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-tm/120854"
+  ]
+ },
+ {
+  "id": "on-iphone-liquid",
+  "url": "https://patch.cold.fyi/odd-nights/#on-iphone-liquid",
+  "symptom": "iPhone says liquid was detected and will not charge or play out",
+  "likely_cause": "Water in the connector or on the cable",
+  "first_try": "Unplug it. Tap the phone on your hand, connector down",
+  "next_try": "Leave it in moving air for at least 30 minutes. It can take a day",
+  "sources": [
+   {
+    "title": "Apple: iPhone liquid-detection alert",
+    "url": "https://support.apple.com/en-us/102643",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The phone turns off charging and accessories until the connector is dry, to save the pins."
+  ],
+  "other_causes": [
+   {
+    "cause": "Phone is dry, one cable always sets it off",
+    "how_to_tell": "Another cable works",
+    "what_to_do": "That cable might be damaged. Ask its maker"
+   }
+  ],
+  "see_rows": [
+   "on-ph-bt"
+  ],
+  "more_to_try": [
+   "A wireless charger still works. Dry the back of the phone first.",
+   "Need the song now? A DJM-A9 takes a phone over Bluetooth, with no cable."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102643",
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "on-sticky-fader",
+  "url": "https://patch.cold.fyi/odd-nights/#on-sticky-fader",
+  "symptom": "It survived the spill, and now a fader sticks",
+  "likely_cause": "Drinks leave sticky, corrosive gunk inside",
+  "first_try": "Send it for service",
+  "next_try": "One owner warns that fader cleaner used while it is still built in can do more harm",
+  "sources": [
+   {
+    "title": "Engine DJ community: sticky pitch fader",
+    "url": "https://community.enginedj.com/t/booze-spilled-on-my-right-pitch-fader-still-works-but-is-very-sticky/37014",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJ TechTools: beer or booze on your gear",
+    "url": "https://djtechtools.com/2014/06/15/what-to-do-if-you-spill-beer-or-booze-on-your-mixer-laptop-or-controller",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-rain",
+  "url": "https://patch.cold.fyi/odd-nights/#on-rain",
+  "symptom": "Rain is reaching the booth",
+  "likely_cause": "The gear is not waterproof. Wet gear can cause a fire or a shock",
+  "first_try": "Switch it off from somewhere dry, then get it covered or under shelter",
+  "next_try": "Anything that got wet is serviced before it is used again",
+  "sources": [
+   {
+    "title": "HSE: Electrical safety at events",
+    "url": "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Better Health Channel: electric shock",
+    "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HSE tells event organizers to protect any electrical gear that rain could reach with covers, enclosures or shelter, and to keep it where the public cannot touch it."
+  ],
+  "other_causes": [
+   {
+    "cause": "An RCD tripped",
+    "how_to_tell": "The power went",
+    "what_to_do": "That is a sign of a fault that could be dangerous. It stays off until a competent person has found it"
+   }
+  ],
+  "see_rows": [
+   "po-rcd-wet",
+   "gf-hon-rain",
+   "gf-eco-rain"
+  ],
+  "when_to_stop": [
+   "Water conducts electricity. Be careful around anything wet that may still be live."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/electrical-safety.htm",
+   "https://www.hse.gov.uk/pubns/indg247.pdf",
+   "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock"
+  ]
+ },
+ {
+  "id": "on-thunder",
+  "url": "https://patch.cold.fyi/odd-nights/#on-thunder",
+  "symptom": "You can hear thunder at an outdoor party",
+  "likely_cause": "Lightning is close enough to hit you",
+  "first_try": "Stop. Everyone goes into a solid building or a closed metal-roofed vehicle",
+  "next_try": "Wait 30 minutes after the last thunder. Do not go back to unplug things",
+  "sources": [
+   {
+    "title": "US National Weather Service: Lightning tips",
+    "url": "https://www.weather.gov/safety/lightning-tips",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "US National Weather Service: Lightning indoors",
+    "url": "https://www.weather.gov/safety/lightning-indoors",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The US weather service says no place outside is safe in a thunderstorm. A tent or a picnic shelter does not count as shelter."
+  ],
+  "see_rows": [
+   "on-stop-who"
+  ],
+  "more_to_try": [
+   "Speaker makers tell you to unplug in a lightning storm. The weather service says not to unplug while it is overhead, because you could be hit. So do it before the storm, not during it."
+  ],
+  "when_to_stop": [
+   "Do not touch electrical gear or cords during the storm."
+  ],
+  "more_sources": [
+   "https://www.weather.gov/safety/lightning-tips",
+   "https://www.weather.gov/safety/lightning-indoors",
+   "https://jblpro.com/en/site_elements/eon700-series-user-guide"
+  ]
+ },
+ {
+  "id": "on-sun-screen",
+  "url": "https://patch.cold.fyi/odd-nights/#on-sun-screen",
+  "symptom": "Deck screen cannot be read in the sun",
+  "likely_cause": "Light bouncing off it",
+  "first_try": "Block the sun from the screen",
+  "next_try": "Pioneer DJ rates both decks up to 35 C (95 F)",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-sun-speaker",
+  "url": "https://patch.cold.fyi/odd-nights/#on-sun-speaker",
+  "symptom": "Powered speaker cuts out on a hot day",
+  "likely_cause": "It is protecting itself. Direct sun is enough to do it",
+  "first_try": "Get it in the shade with nothing covering the back",
+  "next_try": "Switch it off and let it cool",
+  "sources": [
+   {
+    "title": "Electro-Voice ZLX user manual, hosted by Thomann",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/313075.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Electro-Voice EKX powered user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/Electro-Voice_EKX-12P_EKX-15P_EKX-15SP_EKX-18SP_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Electro-Voice says a sunny day can heat a speaker until its protection shuts it off for a while. The ZLX is not to be used above 40 C (104 F), the EKX not above 35 C (95 F)."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is being driven too hard",
+    "how_to_tell": "The EKX screen shows a large LIMIT",
+    "what_to_do": "Turn the master volume down"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal",
+   "gf-ev-hot"
+  ],
+  "more_to_try": [
+   "JBL says long hard sun also dries out the cone's edge and spoils the finish."
+  ],
+  "more_sources": [
+   "https://im.static-thomann.de/pics/atg/atgdata/document/manual/313075.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/Electro-Voice_EKX-12P_EKX-15P_EKX-15SP_EKX-18SP_User_Manual.pdf",
+   "https://jblpro.com/en/site_elements/eon700-series-user-guide"
+  ]
+ },
+ {
+  "id": "on-phone-hot",
+  "url": "https://patch.cold.fyi/odd-nights/#on-phone-hot",
+  "symptom": "iPhone or iPad shows a temperature warning",
+  "likely_cause": "It is too hot inside. Direct sun and parked cars do it",
+  "first_try": "Turn it off and move it somewhere cooler",
+  "next_try": "It is made for 0 to 35 C (32 to 95 F)",
+  "sources": [
+   {
+    "title": "Apple: If your iPhone or iPad gets too hot or too cold",
+    "url": "https://support.apple.com/en-us/118431",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "When it is too hot an iPhone charges slowly or stops, dims the screen and loses signal before it gives up."
+  ],
+  "more_to_try": [
+   "Get it out of the sun and give it time. Do not leave it in a hot car."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/118431"
+  ]
+ },
+ {
+  "id": "on-mac-hot",
+  "url": "https://patch.cold.fyi/odd-nights/#on-mac-hot",
+  "symptom": "Mac laptop in a hot booth",
+  "likely_cause": "Apple rates it for 10 to 35 C (50 to 95 F)",
+  "first_try": "A stable surface with air around it. Nothing over the keyboard",
+  "next_try": "Do not leave it in a car",
+  "sources": [
+   {
+    "title": "Apple: Mac laptop operating temperature",
+    "url": "https://support.apple.com/en-us/102336",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-cold-in",
+  "url": "https://patch.cold.fyi/odd-nights/#on-cold-in",
+  "symptom": "Gear has just come in from the cold",
+  "likely_cause": "Water can form inside as it warms up",
+  "first_try": "Leave it off until it reaches room temperature",
+  "next_try": "Pioneer DJ says 1 to 2 hours for a turntable",
+  "sources": [
+   {
+    "title": "American Audio M-822FX manual",
+    "url": "https://www.manualsdir.com/manuals/41959/american-audio-m822fx.html?page=6",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Warm damp air meets cold metal and turns to water. It can form on the parts you cannot see."
+  ],
+  "other_causes": [
+   {
+    "cause": "Cold air from an air conditioner blowing on the gear",
+    "how_to_tell": "It happens in summer",
+    "what_to_do": "Move it out of the draft"
+   }
+  ],
+  "see_rows": [
+   "tt-cold"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+   "https://www.manualsdir.com/manuals/41959/american-audio-m822fx.html?page=6"
+  ]
+ },
+ {
+  "id": "on-cold-dark",
+  "url": "https://patch.cold.fyi/odd-nights/#on-cold-dark",
+  "symptom": "Deck screen is dark for a while in a cold room",
+  "likely_cause": "Cold screen",
+  "first_try": "Give it time",
+  "next_try": "Pioneer DJ rates the deck from 5 C (41 F)",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-cold-phone",
+  "url": "https://patch.cold.fyi/odd-nights/#on-cold-phone",
+  "symptom": "iPhone dies in the cold with charge left",
+  "likely_cause": "Cold cuts battery life for a while",
+  "first_try": "Get it somewhere warmer",
+  "next_try": "Battery life goes back to normal when it is warm",
+  "sources": [
+   {
+    "title": "Apple: If your iPhone or iPad gets too hot or too cold",
+    "url": "https://support.apple.com/en-us/118431",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-dust-plugs",
+  "url": "https://patch.cold.fyi/odd-nights/#on-dust-plugs",
+  "symptom": "DJM-A9: low sound or none, and the plugs are dusty",
+  "likely_cause": "Dust or dirt on the plugs and sockets",
+  "first_try": "Wipe them, then connect them",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-dust-amp",
+  "url": "https://patch.cold.fyi/odd-nights/#on-dust-amp",
+  "symptom": "Amp runs hot in a dusty or sandy place",
+  "likely_cause": "Dust blocks the air filters",
+  "first_try": "Check there is space for air behind it",
+  "next_try": "Whoever owns the rack cleans the filters as its manual says",
+  "sources": [
+   {
+    "title": "Powersoft M Series user manual",
+    "url": "https://www.fullcompass.com/common/files/18965-M20DUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Powersoft says dust clogs the front air filters and gets in the way of cooling. Lab.gruppen says to vacuum the front grille from time to time."
+  ],
+  "other_causes": [
+   {
+    "cause": "Smoke fluid is in the amp",
+    "how_to_tell": "It lives next to a haze machine that uses cracked oil",
+    "what_to_do": "Service has to clean the inside"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/18965-M20DUserManual.pdf",
+   "https://www.manualsdir.com/manuals/738593/labgruppen-fp-6400.html?page=18"
+  ]
+ }
+]

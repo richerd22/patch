@@ -1,0 +1,281 @@
+[
+ {
+  "id": "la-iemnone",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemnone",
+  "symptom": "Shure PSM300: no sound in the pack",
+  "likely_cause": "Pack and transmitter are on different channels, or a volume is down",
+  "first_try": "Match group and channel",
+  "next_try": "Check the transmitter's meter, then the earphone plug and pack volume",
+  "sources": [
+   {
+    "title": "Shure PSM300 user guide",
+    "url": "https://pubs.shure.com/guide/PSM300/en-US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Earphones not fully in",
+    "how_to_tell": "Other earphones work",
+    "what_to_do": "Push the plug home"
+   },
+   {
+    "cause": "Levels never reach the transmitter",
+    "how_to_tell": "Its meter is flat",
+    "what_to_do": "Check the send on the desk"
+   }
+  ],
+  "see_rows": [
+   "la-iemsenn"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/guide/PSM300/en-US"
+  ]
+ },
+ {
+  "id": "la-iemdist",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemdist",
+  "symptom": "Ears are distorted",
+  "likely_cause": "Overload in the chain, weak batteries, or a half-in plug",
+  "first_try": "Turn the send down until the meter stops hitting the top",
+  "next_try": "Fresh batteries. Never feed it from a speaker output",
+  "sources": [
+   {
+    "title": "Shure PSM300 user guide",
+    "url": "https://pubs.shure.com/guide/PSM300/en-US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Unbalanced cable from the desk",
+    "how_to_tell": "Noise with the distortion",
+    "what_to_do": "Use a balanced quarter inch lead, two rings on the plug"
+   },
+   {
+    "cause": "Already distorted before the transmitter",
+    "how_to_tell": "Desk send is red",
+    "what_to_do": "Fix it at the desk"
+   }
+  ],
+  "more_to_try": [
+   "Aim for about three quarters of the transmitter meter on average"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/guide/PSM300/en-US"
+  ]
+ },
+ {
+  "id": "la-iemlow",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemlow",
+  "symptom": "One performer hears almost nothing",
+  "likely_cause": "Mix knob is turned to an empty side",
+  "first_try": "Turn the pack's mix knob back",
+  "next_try": "With one send, set the transmitter to mono",
+  "sources": [
+   {
+    "title": "Shure PSM300 user guide",
+    "url": "https://pubs.shure.com/guide/PSM300/en-US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-iemdrop",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemdrop",
+  "symptom": "Ears drop out",
+  "likely_cause": "Busy frequency or no clear line to the antenna",
+  "first_try": "Move the transmitter so it can see the performer",
+  "next_try": "Scan with everything on, then sync the pack",
+  "sources": [
+   {
+    "title": "Shure PSM300 user guide",
+    "url": "https://pubs.shure.com/guide/PSM300/en-US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Another wireless system drops at the same time",
+    "how_to_tell": "Vocals and ears both cut",
+    "what_to_do": "The problem is shared, plan the frequencies again"
+   },
+   {
+    "cause": "Antenna for another band",
+    "how_to_tell": "It came from a different system",
+    "what_to_do": "Fit the one that belongs to it"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-drop",
+   "mi-wl-two"
+  ],
+  "more_to_try": [
+   "With several systems, leave each one on while you set up the next"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/guide/PSM300/en-US"
+  ]
+ },
+ {
+  "id": "la-iemsync",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemsync",
+  "symptom": "Pack will not sync",
+  "likely_cause": "Distance is wrong",
+  "first_try": "Hold the pack 6 to 11 cm from the sync window",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure PSM300 user guide",
+    "url": "https://pubs.shure.com/guide/PSM300/en-US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "On a PSM900, start from the pack's scan button and wait for SYNC NOW"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM900/en-US.pdf"
+  ]
+ },
+ {
+  "id": "la-iemknob",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemknob",
+  "symptom": "Mix knob does nothing",
+  "likely_cause": "Transmitter is in mono, or both sends are the same",
+  "first_try": "Set it to Stereo-MX and the pack to MixMode",
+  "next_try": "Send two different mixes",
+  "sources": [
+   {
+    "title": "Shure PSM300 user guide",
+    "url": "https://pubs.shure.com/guide/PSM300/en-US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-iemsenn",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemsenn",
+  "symptom": "Sennheiser G4: RF Mute warning on the transmitter, pack hears nothing",
+  "likely_cause": "RF is muted",
+  "first_try": "Press STANDBY, turn the dial to change the RF mute, press it",
+  "next_try": "The warning on the display and the warning lights go away",
+  "sources": [
+   {
+    "title": "Sennheiser ew IEM G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40953-en-ew_iem_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "RF mute keeps the frequency on the display and stops the transmission, so the pack goes quiet with the frequency still showing. The RF Mute warning and the warning lights tell you"
+  ],
+  "more_sources": [
+   "https://www.sennheiser.com/globalassets/digizuite/40953-en-ew_iem_g4_manual_v2-2_10_2019_en.pdf"
+  ]
+ },
+ {
+  "id": "la-iemmono",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemmono",
+  "symptom": "Sennheiser G4: one side only with one send",
+  "likely_cause": "Transmitter mode and pack mode do not match",
+  "first_try": "Transmitter to Mono, cable in the left input",
+  "next_try": "Pack to Focus, pilot tone evaluation off",
+  "sources": [
+   {
+    "title": "Sennheiser ew IEM G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40953-en-ew_iem_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In mono mode only the left input is used. With the pilot tone check off, the pack plays the same signal in both ears"
+  ],
+  "more_sources": [
+   "https://www.sennheiser.com/globalassets/digizuite/40953-en-ew_iem_g4_manual_v2-2_10_2019_en.pdf"
+  ]
+ },
+ {
+  "id": "la-iemlock",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemlock",
+  "symptom": "Pack or rack will not take settings",
+  "likely_cause": "It is locked",
+  "first_try": "Sennheiser: unlock on the display, it locks again after 10 seconds",
+  "next_try": "Shure PSM900 rack: press exit, select OFF, press enter",
+  "sources": [
+   {
+    "title": "Sennheiser ew IEM G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40953-en-ew_iem_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-iemloud",
+  "url": "https://patch.cold.fyi/live-acts/#la-iemloud",
+  "symptom": "Performer says the ears are painfully loud",
+  "likely_cause": "No limiter, or a jump in level",
+  "first_try": "Pack down now, then the send",
+  "next_try": "Turn the pack's limiter on, set low, before the ears go back in",
+  "sources": [
+   {
+    "title": "Sennheiser ew IEM G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40953-en-ew_iem_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Loud sound in the ears does damage fast. Sennheiser says to set the limiter to its lowest step before putting earphones in"
+  ],
+  "when_to_stop": [
+   "Do not change squelch during a show. Set very low it can put a loud hiss in the ears"
+  ],
+  "more_sources": [
+   "https://www.sennheiser.com/globalassets/digizuite/40953-en-ew_iem_g4_manual_v2-2_10_2019_en.pdf"
+  ]
+ },
+ {
+  "id": "la-iembatt",
+  "url": "https://patch.cold.fyi/live-acts/#la-iembatt",
+  "symptom": "PSM900 pack light is red",
+  "likely_cause": "Battery is nearly gone",
+  "first_try": "Change it now",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The PSM900 pack light goes green, amber, red. Red means change at once"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM900/en-US.pdf"
+  ]
+ }
+]

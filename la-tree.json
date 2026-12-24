@@ -1,0 +1,80 @@
+[
+ {
+  "id": "la-t-meter",
+  "url": "https://patch.cold.fyi/live-acts/#la-t-meter",
+  "ask": "Does its channel meter move on the desk?",
+  "yes": "go to la-t-out: The signal gets there",
+  "no": "go to la-t-box: Look at the stage end",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-t-box",
+  "url": "https://patch.cold.fyi/live-acts/#la-t-box",
+  "ask": "Is there an active DI in the line?",
+  "yes": "Phantom on, with the channel down first",
+  "no": "go to la-t-inst: Not a power problem at the DI",
+  "sources": [
+   {
+    "title": "Radial J48 user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2018/03/manual-j48.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-t-inst",
+  "url": "https://patch.cold.fyi/live-acts/#la-t-inst",
+  "ask": "Does the instrument make sound in headphones plugged into it?",
+  "yes": "The cable, the DI or the desk socket. Swap one at a time",
+  "no": "The instrument itself. Go to keys or boxes",
+  "sources": [
+   {
+    "title": "Yamaha MONTAGE M: troubleshooting",
+    "url": "https://manual.yamaha.com/mi/synth/montage_m/en/om02screenparameters0480.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Roland GO:PIANO88PX: troubleshooting",
+    "url": "https://static.roland.com/manuals/go-88px_reference/en-US/219634571.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-t-out",
+  "url": "https://patch.cold.fyi/live-acts/#la-t-out",
+  "ask": "Is anything else reaching the main?",
+  "yes": "That channel is muted, unassigned or gated",
+  "no": "The main is the problem. Go to mixing desks",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Ui24R user manual",
+    "url": "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

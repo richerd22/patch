@@ -1,0 +1,200 @@
+[
+ {
+  "id": "vs-c-res",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-res",
+  "app": "Resolume",
+  "plays_best": "DXV3",
+  "transparency": "DXV with alpha",
+  "note": "Only Resolume gets hardware speed from DXV",
+  "sources": [
+   {
+    "title": "Resolume: Rendering to DXV",
+    "url": "https://resolume.com/support/en/rendering-to-dxv",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: DXV",
+    "url": "https://resolume.com/software/codec",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-mad",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-mad",
+  "app": "MadMapper",
+  "plays_best": "H.264",
+  "transparency": "-",
+  "note": "HAP for very high resolution",
+  "sources": [
+   {
+    "title": "MadMapper: Troubleshooting",
+    "url": "https://docs.madmapper.com/madmapper/6/15.-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-vdmx",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-vdmx",
+  "app": "VDMX",
+  "plays_best": "HAP",
+  "transparency": "HAP with alpha, ProRes with alpha",
+  "note": "H.264 or ProRes is fine for one or two layers. ProRes needs Apple's Pro Video Formats",
+  "sources": [
+   {
+    "title": "VDMX: About Video Codecs",
+    "url": "https://docs.vidvox.net/vdmx/vdmx_video_codecs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-td",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-td",
+  "app": "TouchDesigner",
+  "plays_best": "Hap Q for very high resolution",
+  "transparency": "Hap Alpha, Hap Q Alpha",
+  "note": "Drive speed is the usual limit",
+  "sources": [
+   {
+    "title": "Derivative: Hap",
+    "url": "https://docs.derivative.ca/Hap",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-mil",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-mil",
+  "app": "Millumin",
+  "plays_best": "ProRes 422",
+  "transparency": "ProRes 4444, HAP Alpha",
+  "note": "HAP for 4K and up. Mac only",
+  "sources": [
+   {
+    "title": "Millumin: Recommendations",
+    "url": "https://help.millumin.com/docs/general/recommendations/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-heavy",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-heavy",
+  "app": "HeavyM",
+  "plays_best": "-",
+  "transparency": "-",
+  "note": "Lists AppleProRes, H264, H265, HAP and PhotoJPEG / MotionJPEG",
+  "sources": [
+   {
+    "title": "HeavyM: Download and compatibility",
+    "url": "https://www.heavym.net/download-demo/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-syn",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-syn",
+  "app": "Synesthesia",
+  "plays_best": "HAP or DXV",
+  "transparency": "-",
+  "note": "Also .mp4, .mov, .gif, .png, .jpg",
+  "sources": [
+   {
+    "title": "Synesthesia: Video",
+    "url": "https://app.synesthesia.live/docs/faq/video.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-notch",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-notch",
+  "app": "Notch",
+  "plays_best": "-",
+  "transparency": "-",
+  "note": "Lists NotchLC, DXV2, HAP, HAPQ, PhotoJPEG, Animation, HEVC and H.264",
+  "sources": [
+   {
+    "title": "Notch: Importing videos",
+    "url": "https://manual.notch.one/2026.2/en/docs/learning/working-with-video/importing-videos/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-vmix",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-vmix",
+  "app": "vMix",
+  "plays_best": "-",
+  "transparency": "-",
+  "note": "Takes AVI, MPG, MXF, MP4, WMV and QuickTime",
+  "sources": [
+   {
+    "title": "vMix help: Video",
+    "url": "https://www.vmix.com/help28/Video.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-ppt",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-ppt",
+  "app": "PowerPoint",
+  "plays_best": ".mp4 with H.264 and AAC",
+  "transparency": "-",
+  "note": "Same advice for Windows and Mac",
+  "sources": [
+   {
+    "title": "Microsoft: PowerPoint cannot insert a video",
+    "url": "https://support.microsoft.com/article/acd46430-9e0c-4dca-9484-19cf0afdde7c",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-vlc",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-vlc",
+  "app": "VLC",
+  "plays_best": "-",
+  "transparency": "-",
+  "note": "Plays Hap and Hap Q but not Hap Q Alpha or Hap R, as of VLC 3.0.4. That is from the TouchDesigner wiki",
+  "sources": [
+   {
+    "title": "Derivative: Hap",
+    "url": "https://docs.derivative.ca/Hap",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-c-hyper",
+  "url": "https://patch.cold.fyi/video-software/#vs-c-hyper",
+  "app": "HyperDeck Shuttle",
+  "plays_best": "ProRes, DNxHD or H.264",
+  "transparency": "-",
+  "note": "Set its codec to match the files before you press play",
+  "sources": [
+   {
+    "title": "Blackmagic Design: HyperDeck Shuttle HD manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/HyperDeckShuttleHDManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

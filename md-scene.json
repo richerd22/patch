@@ -1,0 +1,204 @@
+[
+ {
+  "id": "md-wrongscene",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-wrongscene",
+  "symptom": "Wrong scene recalled, mix is gone",
+  "likely_cause": "A scene brings back every setting it is allowed to",
+  "first_try": "Pull the main down, recall the right scene, bring it up",
+  "next_try": "An M32R has an undo on the sixth encoder of the SHOW CONTROL home tab",
+  "sources": [
+   {
+    "title": "Midas M32R LIVE user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/M32R_LIVE_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A Qu scene holds all the live mix settings and overwrites whatever is on the desk unless something is filtered or safe"
+  ],
+  "see_rows": [
+   "md-safe"
+  ],
+  "more_to_try": [
+   "On an SQ, switch on Confirm Scene Operations in the surface preferences. It asks before it stores or recalls",
+   "On an X32, Safe Main Levels stops a scene from turning the main up"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+   "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-safe",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-safe",
+  "symptom": "Every recall wrecks the DJ channel or the walk-in music",
+  "likely_cause": "Channel is not safe",
+  "first_try": "Put that channel in the desk's safe list",
+  "next_try": "Block whole kinds of setting with the global filter if the desk has one",
+  "sources": [
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Ui24R user manual",
+    "url": "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A safe protects one channel from every scene. A global filter protects one kind of setting on all channels"
+  ],
+  "other_causes": [
+   {
+    "cause": "SQ safes gone after a reset",
+    "how_to_tell": "Somebody ran Reset Mix Settings",
+    "what_to_do": "Set them again"
+   }
+  ],
+  "see_rows": [
+   "la-chmusic"
+  ],
+  "more_to_try": [
+   "On a WING, items in red on the Global Safes page are never touched by a snapshot, blue ones are recalled, gray ones are not",
+   "On a StudioLive, a padlock on the channel's name strip shows it is scene safe"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+   "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+   "https://www.adorama.com/col/productManuals/BEHWINGK.pdf",
+   "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf"
+  ]
+ },
+ {
+  "id": "md-notrecalled",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-notrecalled",
+  "symptom": "Scene recalled, some channels did not change",
+  "likely_cause": "Safe, filter, focus or user limits",
+  "first_try": "Look for the safe marks on those channels",
+  "next_try": "A SQ safe button is white, a Qu shows a dot on the tab",
+  "sources": [
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The channel's bus settings did change and its own did not",
+    "how_to_tell": "Yamaha says bus settings always follow the scene",
+    "what_to_do": "Expect both"
+   }
+  ],
+  "see_rows": [
+   "md-safe"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf"
+  ]
+ },
+ {
+  "id": "md-slowscene",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-slowscene",
+  "symptom": "Yamaha QL: scene recalled, faders crawl",
+  "likely_cause": "The scene has a Fade Time",
+  "first_try": "Wait for it, or set the Fade Time to zero",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-nostore",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-nostore",
+  "symptom": "Scene will not save",
+  "likely_cause": "Scene is protected or read-only, or your login is not allowed",
+  "first_try": "Save to an empty scene",
+  "next_try": "Ask whoever holds the admin login",
+  "sources": [
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "USB stick is full or write protected",
+    "how_to_tell": "Saving inside the desk works",
+    "what_to_do": "Free some space or use another stick"
+   }
+  ],
+  "see_rows": [
+   "md-denied"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf"
+  ]
+ },
+ {
+  "id": "md-usbstop",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-usbstop",
+  "symptom": "SQ: USB audio dropped out when someone saved a show",
+  "likely_cause": "Storing or recalling a show interrupts USB streaming",
+  "first_try": "Start the player or DAW again",
+  "next_try": "Do not store shows while anything plays from USB",
+  "sources": [
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

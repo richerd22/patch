@@ -18,6 +18,9 @@
 | hb-usb | Digital whine that follows what the laptop is doing | Computer noise on the USB ground | Run on battery. If it is still there, use a transformer DI on the interface's outputs | Try another interface. Some are worse than others | sos-laptop |
 | hb-lift | Someone suggests taking the earth pin off a plug | Dangerous. Whitlock's handout calls it illegal too | Never do it. HSE says removed earths are a common cause of shocks to entertainers, some of them fatal | Isolate the audio line instead. The earth stays | whit-ground hse-inde yam-live1 |
 | hb-bad-psu | Hum with nothing connected to the powered speaker | A damaged power lead or a fault inside | Check the plug's earth pin is there and whole. Replace the lead | Take the speaker out of service | yam-live1 |
+| gf-bose-hum | Bose L1 Pro hums with nothing plugged into it | The outlet may be wired wrong, or it is on an extension lead | Plug it straight into the wall, no extension | Have the outlet tested. A bad one is a job for an electrician | gf-bosel1 |
+| gf-bose-chain | Two Bose L1 Pro units linked, and they hum | The second one is turned up too far | Turn the linked unit down | - | gf-bosel1 |
+| gf-at-noise | Wireless receiver buzzes | It shares an outlet with something noisy, or sits near a tube light | Move its power to another outlet | Move the receiver away from the light. LED lamps near the transmitter count too | gf-at3k |
 | hb-tv | Hum starts when a video feed is connected | The cable TV or video ground is another path to earth | Unplug the video cable and listen | A ground isolator on that cable, fitted where it reaches the system | whit-ground |
 
 ### Hum or buzz

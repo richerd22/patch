@@ -1,0 +1,206 @@
+[
+ {
+  "id": "ct2-lightshow",
+  "url": "https://patch.cold.fyi/controllers/#ct2-lightshow",
+  "symptom": "Lights run a show by themselves. DDJ-FLX4 or DDJ-FLX10",
+  "likely_cause": "Demo mode. It starts after 10 minutes untouched unless changed",
+  "first_try": "Touch any control",
+  "next_try": "Turn it off in the settings",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "On a DDJ-FLX4 the choices are off, 1, 5 and 10 minutes. It ships on 10"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-numdemo",
+  "url": "https://patch.cold.fyi/controllers/#ct2-numdemo",
+  "symptom": "Mixtrack Platinum lights run by themselves",
+  "likely_cause": "Demo mode. 30 seconds on USB with no app open",
+  "first_try": "Open Serato DJ",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark: Mixtrack Platinum user guide",
+    "url": "https://www.numark.com/images/product_downloads/MixtrackPlatinum-UserGuide-v1.1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-hercdemo",
+  "url": "https://patch.cold.fyi/controllers/#ct2-hercdemo",
+  "symptom": "Hercules Inpulse 300 MK2 only runs a light show",
+  "likely_cause": "It is on a USB power supply, not a computer",
+  "first_try": "Plug it into the computer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Hercules: DJControl Inpulse 300 MK2 user manual",
+    "url": "https://d.otto.de/files/9f634acb-9e08-52ec-91aa-cf77db2aa07b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-ns7demo",
+  "url": "https://patch.cold.fyi/controllers/#ct2-ns7demo",
+  "symptom": "NS7II platters and lights move at power on",
+  "likely_cause": "Demo mode. Right SYNC and CUE were held",
+  "first_try": "Turn it off and on with nothing pressed",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark NS7II - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000835552",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-mixdemo",
+  "url": "https://patch.cold.fyi/controllers/#ct2-mixdemo",
+  "symptom": "Numark MIXDECK screen says PWR ON DEMO",
+  "likely_cause": "Demo at power on is set",
+  "first_try": "Turn it off with PROG and PARAMETER, on both decks. See the details",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark: Mixdeck FAQ and troubleshooting",
+    "url": "https://www.numark.com/images/product_downloads/MIXDECK_-_FAQ_and_Troubleshooting_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Hold PROG. Turn PARAMETER until PWR ON DEMO shows, and press PARAMETER so the text flashes. Turn it to OFF and press again. Release PROG. Do the same on the other deck",
+   "PWR ON PLAY is in the same menu. It plays a disc left in the deck at the next power on"
+  ],
+  "more_sources": [
+   "https://www.numark.com/images/product_downloads/MIXDECK_-_FAQ_and_Troubleshooting_01.pdf"
+  ]
+ },
+ {
+  "id": "ct2-oled",
+  "url": "https://patch.cold.fyi/controllers/#ct2-oled",
+  "symptom": "Rane FOUR small screens turn inside out",
+  "likely_cause": "They invert after 2 minutes idle to protect the screen. Normal",
+  "first_try": "Touch a control",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane: FOUR frequently asked questions",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000828752-rane-four-frequently-asked-questions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-coldlcd",
+  "url": "https://patch.cold.fyi/controllers/#ct2-coldlcd",
+  "symptom": "DDJ-FLX10 display is dark for a while in a cold room",
+  "likely_cause": "Cold",
+  "first_try": "Give it time to warm up",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-s4blank",
+  "url": "https://patch.cold.fyi/controllers/#ct2-s4blank",
+  "symptom": "Kontrol S4 MK3 displays are blank on Windows 10",
+  "likely_cause": "The display driver did not install",
+  "first_try": "Use the laptop screen for now",
+  "next_try": "Device Manager, Other devices, Traktor Kontrol S4 Mk3 BD, Update driver",
+  "sources": [
+   {
+    "title": "Native Instruments: My TRAKTOR KONTROL S4 MK3 Displays are not Working (Windows 10)",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879432",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-s4flicker",
+  "url": "https://patch.cold.fyi/controllers/#ct2-s4flicker",
+  "symptom": "Traktor Kontrol displays flicker on Windows, or the laptop waveform stutters",
+  "likely_cause": "Traktor 3.9 on some AMD graphics",
+  "first_try": "Mix by ear",
+  "next_try": "Update to Traktor 3.10.1 or later in Native Access",
+  "sources": [
+   {
+    "title": "Native Instruments: Display Flickering On X1 MK3, S4MK3, D2, S5 And S8 After Updating To Traktor Pro 3.9 (Windows)",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879406",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-waveover",
+  "url": "https://patch.cold.fyi/controllers/#ct2-waveover",
+  "symptom": "Some Rane screens show no track overview",
+  "likely_cause": "Bug in Serato DJ Pro 3.2.0 and 3.2.1",
+  "first_try": "Watch the laptop",
+  "next_try": "Update to 3.2.2 or later",
+  "sources": [
+   {
+    "title": "Rane DJ hardware - Missing waveform overviews",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000859838",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-triangle",
+  "url": "https://patch.cold.fyi/controllers/#ct2-triangle",
+  "symptom": "Warning triangle flashes on a Kontrol S4, S2 or Z2",
+  "likely_cause": "Computer load, laptop on battery, or main or headphone volume near zero",
+  "first_try": "Plug the laptop in and check MAIN and VOL",
+  "next_try": "Raise the buffer in Audio Setup",
+  "sources": [
+   {
+    "title": "Native Instruments: The Warning Triangle on my TRAKTOR KONTROL S4 / S2 / Z2 is Flashing",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879491",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "co-rate"
+  ],
+  "more_to_try": [
+   "On an S4 MK3 the main and headphone reason does not apply"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879491"
+  ]
+ }
+]

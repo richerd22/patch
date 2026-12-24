@@ -1,0 +1,100 @@
+[
+ {
+  "id": "sw2-searchtext",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-searchtext",
+  "symptom": "Most of the tracks vanished from the list",
+  "likely_cause": "Text is still in the search box",
+  "first_try": "Clear the box",
+  "next_try": "Engine DJ, the X. Serato, the X in an older manual",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The older Serato manual also gives Esc to clear the box, but lists Esc as the key that quits the app. Use the X"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "sw2-rbfilter",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-rbfilter",
+  "symptom": "rekordbox list is short and the search box is empty",
+  "likely_cause": "Track filter is on",
+  "first_try": "Untick the filter's boxes",
+  "next_try": "RST clears the My Tag ones",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-rbmaster",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-rbmaster",
+  "symptom": "rekordbox list changes by itself as you mix",
+  "likely_cause": "The filter follows the tempo or key of the master deck",
+  "first_try": "Turn off MASTER DECK or MASTER PLAYER in the filter",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-vdjtype",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-vdjtype",
+  "symptom": "VirtualDJ list jumps to nothing when you press a key",
+  "likely_cause": "Every letter and number types into the search",
+  "first_try": "Delete the text",
+  "next_try": "Hold ALT with the key for deck controls",
+  "sources": [
+   {
+    "title": "VirtualDJ: default keyboard",
+    "url": "https://virtualdj.com/manuals/hardware/keyboard/default.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-hidden",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-hidden",
+  "symptom": "Mixxx track is not in the library but the file is there",
+  "likely_cause": "It was hidden",
+  "first_try": "Look in Hidden Tracks",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

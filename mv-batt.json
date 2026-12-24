@@ -1,0 +1,160 @@
+[
+ {
+  "id": "mv-bflat",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-bflat",
+  "symptom": "Freedom Par Q9 will not turn on, even on its charger",
+  "likely_cause": "It is fully flat",
+  "first_try": "Leave it charging a few minutes, then try",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Chauvet DJ Freedom Par Q9: user manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2023/04/Freedom-Par-Q9_and-Q9X4_UM_Rev5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Chauvet says a fully flat battery needs a few minutes on the charger before the light turns on."
+  ],
+  "when_to_stop": [
+   "Do not run it below 10% or leave it charging for more than 24 hours."
+  ],
+  "more_sources": [
+   "https://www.chauvetdj.com/wp-content/uploads/2023/04/Freedom-Par-Q9_and-Q9X4_UM_Rev5.pdf"
+  ]
+ },
+ {
+  "id": "mv-bshort",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-bshort",
+  "symptom": "Freedom Par Q9 is running low before the end",
+  "likely_cause": "Its battery lights show about 100, 80, 60, 40 or 20%",
+  "first_try": "Turn it down, or put it on its charger",
+  "next_try": "Rated up to 12 hours, from a 3 hour charge. Turn it off at 10%",
+  "sources": [
+   {
+    "title": "Chauvet DJ Freedom Par Q9: user manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2023/04/Freedom-Par-Q9_and-Q9X4_UM_Rev5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It is at the end of its life",
+    "how_to_tell": "It charges right and still will not hold",
+    "what_to_do": "New battery through the maker"
+   }
+  ],
+  "more_to_try": [
+   "Charge it between 0 and 35 C."
+  ],
+  "more_sources": [
+   "https://www.adj.com/cdn/shop/files/ADJ_Wifly_Par_QA5_-_User_Manual.pdf",
+   "https://www.chauvetdj.com/wp-content/uploads/2023/04/Freedom-Par-Q9_and-Q9X4_UM_Rev5.pdf"
+  ]
+ },
+ {
+  "id": "mv-bold",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-bold",
+  "symptom": "A full charge no longer lasts",
+  "likely_cause": "The battery is worn out",
+  "first_try": "Use it for short spots",
+  "next_try": "Get a new battery through the maker",
+  "sources": [
+   {
+    "title": "ADJ WiFly EXR Battery: user manual",
+    "url": "https://goknight.com/content/documentation/ADJ%20WiFly%20EXR%20Battery%20User%20Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ WiFly Par QA5: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_Wifly_Par_QA5_-_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-bhot",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-bhot",
+  "symptom": "Battery light is hot, swollen, smoking or smells",
+  "likely_cause": "The battery is failing. Lithium batteries can catch fire",
+  "first_try": "Stop charging it. Keep people away from it",
+  "next_try": "If it smokes, treat it as a fire",
+  "sources": [
+   {
+    "title": "Chauvet DJ Freedom Par Q9: user manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2023/04/Freedom-Par-Q9_and-Q9X4_UM_Rev5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Fit only the maker's own battery and use only the maker's charger. Dispose of the old one by local rules."
+  ],
+  "when_to_stop": [
+   "Chauvet says never go on charging a battery that is hot, smoking, swollen or smells. Do not put it back in a closed case.",
+   "ADJ says of the WiFly Par QA5: do not use a battery with a smell or a leak, and keep it away from fire."
+  ],
+  "more_sources": [
+   "https://www.chauvetdj.com/wp-content/uploads/2023/04/Freedom-Par-Q9_and-Q9X4_UM_Rev5.pdf",
+   "https://www.adj.com/cdn/shop/files/ADJ_Wifly_Par_QA5_-_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mv-bcharge",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-bcharge",
+  "symptom": "Freedom Par Q9 gets very hot while plugged in",
+  "likely_cause": "It is running at full output while charging",
+  "first_try": "Turn it off, or turn it down",
+  "next_try": "Charge it switched off",
+  "sources": [
+   {
+    "title": "Chauvet DJ Freedom Par Q9: user manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2023/04/Freedom-Par-Q9_and-Q9X4_UM_Rev5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-bcase",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-bcase",
+  "symptom": "Loading battery lights into a charging case",
+  "likely_cause": "Lithium batteries are a fire risk, and more so shut in",
+  "first_try": "Lid open, lights switched off",
+  "next_try": "Do not leave it unattended",
+  "sources": [
+   {
+    "title": "Chauvet DJ Freedom Charge 8P: user manual",
+    "url": "https://www.fullcompass.com/common/files/85348-FreedomCharge8PUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-bstore",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-bstore",
+  "symptom": "Putting battery lights away for weeks",
+  "likely_cause": "Batteries lose charge and age on the shelf",
+  "first_try": "Chauvet says store at 40 to 60%",
+  "next_try": "ADJ says at least 50%, and charge every 6 months",
+  "sources": [
+   {
+    "title": "Chauvet DJ Freedom Par Q9: user manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2023/04/Freedom-Par-Q9_and-Q9X4_UM_Rev5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ WiFly EXR Battery: user manual",
+    "url": "https://goknight.com/content/documentation/ADJ%20WiFly%20EXR%20Battery%20User%20Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

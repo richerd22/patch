@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#101010"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
 <meta property="og:title" content="By product | The Patch"><meta property="og:description" content="Every fault in the guide, by the name on the box. Decks, mixers, software, desks and speakers."><meta property="og:url" content="https://patch.cold.fyi/by-product/">
 <meta property="og:image" content="https://patch.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{var t=localStorage.getItem('patch-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"By product","description":"Every fault in the guide, by the name on the box. Decks, mixers, software, desks and speakers.","url":"https://patch.cold.fyi/by-product/","inLanguage":"en","datePublished":"2026-12-24","dateModified":"2026-12-24","image":"https://patch.cold.fyi/og.png","author":{"@type":"Organization","name":"Third Polar Arch","url":"https://thirdpolararch.com"},"publisher":{"@type":"Organization","name":"Third Polar Arch","url":"https://thirdpolararch.com"},"isPartOf":{"@type":"CreativeWork","name":"The Patch","url":"https://patch.cold.fyi/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Patch","item":"https://patch.cold.fyi/"},{"@type":"ListItem","position":2,"name":"By product","item":"https://patch.cold.fyi/by-product/"}]}</script><style>@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Patch: read in the dark, one thumb. Amber on black. */
@@ -168,6 +168,7 @@ article h3{margin-top:2rem}
   .dc,.dc tbody,.dc tr,.dc td{display:block;width:100%}.dc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   article table.dc{display:block}
   .dc tr{padding:.8rem 0;border-bottom:2px solid var(--line)}.dc td{border:0;padding:.25rem .2rem}
+  .dc td.nil{display:none}
   .dc td::before{content:attr(data-h);display:block;font:600 .68rem/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
   .dc td.nm::before{display:none}.dc td.nm .sym{font-size:1.18rem}.dc td:empty{display:none}
   .rl{margin:0}
@@ -181,6 +182,19 @@ article h3{margin-top:2rem}
 .deep p{margin:.2rem 0 .5rem}.deep ul{margin:.2rem 0 .5rem;padding-left:1.1rem}.deep li{margin:.35rem 0}.deep i{color:var(--muted)}
 @media (max-width:820px){.dc tr.hasdeep{border-bottom:0;padding-bottom:0}.dc tr.deep{padding:0 0 .6rem}.dc tr.deep td{padding:.1rem .2rem}.dc tr.deep td::before{display:none}}
 .deep .ht{display:block}
+
+/* send, ticks, recent, offline */
+.nm .rl{display:inline-block;margin-right:.7rem}
+.tx{font:400 .72rem/1 var(--f-mono);color:var(--muted);background:none;border:0;padding:.45rem .5rem .3rem 0;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+.tick{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer}.tick input{flex:none;width:1.5rem;height:1.5rem;margin:.1rem 0 0;accent-color:var(--beam)}
+tr.done .sym{text-decoration:line-through;color:var(--muted)}
+.ticks{font:400 .8rem/1.4 var(--f-mono);color:var(--muted);margin:.2rem 0 .8rem}
+.ticks button{font:600 .8rem/1 var(--f-mono);margin-left:.6rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--paper2);color:var(--ink);cursor:pointer}
+.hit.sm{padding:.55rem .8rem;border-left-color:var(--line)}.hit.sm b{font-size:1rem;font-weight:400}
+#recent .k{margin:1.1rem 0 .4rem}
+.off{font:400 .8rem/1.5 var(--f-mono);color:var(--muted)}
+@media print{:root,:root[data-theme="light"],:root .mod{color-scheme:light;--ink:#000;--muted:#444;--bg:#fff;--paper:#fff;--line:#bbb;--link:#000;--beam:#000}
+  body,.mod{background:#fff!important;color:#000!important}.jump,.pn,.fix,.rl,.tx,.ticks button,tr.deep,.skip,.refs,td.sc,.mod-head .meta{display:none!important}.mod{break-inside:auto;border:0}tr{break-inside:avoid}}
 </style>
 <!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
@@ -188,10 +202,134 @@ article h3{margin-top:2rem}
 <style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
 </head><body><a class="skip" href="#main">Skip to the text</a>
 <header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Patch</a></span><span class="mr"><a href="/#q" class="find">Find</a><button class="theme-btn" id="theme-btn" type="button">House lights</button></span></header>
-<div class="layout"><nav class="tracks" aria-label="Chapters"><p class="sl">Chapters</p><ol><li class="part"><span>Start</span></li><li><a href="/master-knob/"><span class="tn">01</span><span class="tt">Start at the master knob</span></a></li><li class="part"><span>Sound</span></li><li><a href="/no-sound/"><span class="tn">02</span><span class="tt">No sound</span></a></li><li><a href="/headphones/"><span class="tn">03</span><span class="tt">Nothing in the headphones</span></a></li><li><a href="/sounds-wrong/"><span class="tn">04</span><span class="tt">It sounds wrong</span></a></li><li><a href="/cutting-out/"><span class="tn">05</span><span class="tt">It keeps cutting in and out</span></a></li><li><a href="/hum-and-buzz/"><span class="tn">06</span><span class="tt">Hum, buzz and hiss</span></a></li><li><a href="/mics/"><span class="tn">07</span><span class="tt">Microphones, wired and wireless</span></a></li><li><a href="/pa-and-amps/"><span class="tn">08</span><span class="tt">The PA, the amps and the booth</span></a></li><li><a href="/everything-stopped/"><span class="tn">09</span><span class="tt">Everything stopped at once</span></a></li><li class="part"><span>Decks and laptops</span></li><li><a href="/usb-not-reading/"><span class="tn">10</span><span class="tt">The deck will not read the USB</span></a></li><li><a href="/decks-not-linked/"><span class="tn">11</span><span class="tt">The decks are not linked</span></a></li><li><a href="/deck-acting-up/"><span class="tn">12</span><span class="tt">The deck is acting up</span></a></li><li><a href="/mixer-button/"><span class="tn">13</span><span class="tt">A mixer button does nothing</span></a></li><li><a href="/laptop-wont-connect/"><span class="tn">14</span><span class="tt">The laptop will not connect</span></a></li><li><a href="/new-or-updated-laptop/"><span class="tn">15</span><span class="tt">New laptop, or it updated last night</span></a></li><li><a href="/turntables-dvs/"><span class="tn">16</span><span class="tt">Turntables and timecode</span></a></li><li class="part"><span>Lights</span></li><li><a href="/lights-not-responding/"><span class="tn">17</span><span class="tt">The lights are not responding</span></a></li><li><a href="/lights-flickering/"><span class="tn">18</span><span class="tt">Lights flickering or doing their own thing</span></a></li><li><a href="/haze-and-fog/"><span class="tn">19</span><span class="tt">Haze, fog and the smoke detector</span></a></li><li><a href="/lasers/"><span class="tn">20</span><span class="tt">Lasers</span></a></li><li class="part"><span>Video</span></li><li><a href="/black-screen/"><span class="tn">21</span><span class="tt">Screen is black</span></a></li><li><a href="/picture-wrong/"><span class="tn">22</span><span class="tt">The picture is wrong</span></a></li><li><a href="/video-in/"><span class="tn">23</span><span class="tt">The camera or other video is not arriving</span></a></li><li class="part"><span>Under everything</span></li><li><a href="/network-and-wifi/"><span class="tn">24</span><span class="tt">The network, and Wi-Fi in a full room</span></a></li><li><a href="/power/"><span class="tn">25</span><span class="tt">Power</span></a></li><li><a href="/sync-and-timecode/"><span class="tn">26</span><span class="tt">Sync and timecode</span></a></li><li><a href="/crashed/"><span class="tn">27</span><span class="tt">Crashed, froze, or will not open</span></a></li><li><a href="/stream/"><span class="tn">28</span><span class="tt">The stream</span></a></li><li class="part"><span>People</span></li><li><a href="/handover/"><span class="tn">29</span><span class="tt">The handover</span></a></li><li><a href="/before-doors/"><span class="tn">30</span><span class="tt">Before doors</span></a></li><li class="part"><span>Back matter</span></li><li><a href="/usual-suspects/"><span class="tn">-</span><span class="tt">The usual suspects</span></a></li><li><a href="/by-product/" aria-current=page class=on><span class="tn">-</span><span class="tt">By product</span></a></li><li><a href="/other-sources/"><span class="tn">-</span><span class="tt">Not us, but a great source</span></a></li><li><a href="/glossary/"><span class="tn">-</span><span class="tt">Glossary</span></a></li><li><a href="/tables/"><span class="tn">-</span><span class="tt">Every table</span></a></li><li><a href="/gaps/"><span class="tn">-</span><span class="tt">Open questions and known gaps</span></a></li><li><a href="/sources/"><span class="tn">-</span><span class="tt">Every source</span></a></li><li><a href="/corrections/"><span class="tn">-</span><span class="tt">Corrections</span></a></li></ol></nav><main class="col wide" id="main">
+<div class="layout"><nav class="tracks" aria-label="Chapters"><p class="sl">Chapters</p><ol><li class="part"><span>Start</span></li><li><a href="/master-knob/"><span class="tn">01</span><span class="tt">Start at the master knob</span></a></li><li class="part"><span>Sound</span></li><li><a href="/no-sound/"><span class="tn">02</span><span class="tt">No sound</span></a></li><li><a href="/headphones/"><span class="tn">03</span><span class="tt">Nothing in the headphones</span></a></li><li><a href="/sounds-wrong/"><span class="tn">04</span><span class="tt">It sounds wrong</span></a></li><li><a href="/cutting-out/"><span class="tn">05</span><span class="tt">It keeps cutting in and out</span></a></li><li><a href="/hum-and-buzz/"><span class="tn">06</span><span class="tt">Hum, buzz and hiss</span></a></li><li><a href="/mics/"><span class="tn">07</span><span class="tt">Microphones, wired and wireless</span></a></li><li><a href="/pa-and-amps/"><span class="tn">08</span><span class="tt">The PA, the amps and the booth</span></a></li><li><a href="/mixing-desks/"><span class="tn">09</span><span class="tt">Mixing desks</span></a></li><li><a href="/live-acts/"><span class="tn">10</span><span class="tt">Live acts</span></a></li><li><a href="/everything-stopped/"><span class="tn">11</span><span class="tt">Everything stopped at once</span></a></li><li class="part"><span>Decks and laptops</span></li><li><a href="/usb-not-reading/"><span class="tn">12</span><span class="tt">The deck will not read the USB</span></a></li><li><a href="/decks-not-linked/"><span class="tn">13</span><span class="tt">The decks are not linked</span></a></li><li><a href="/deck-acting-up/"><span class="tn">14</span><span class="tt">The deck is acting up</span></a></li><li><a href="/mixer-button/"><span class="tn">15</span><span class="tt">A mixer button does nothing</span></a></li><li><a href="/controllers/"><span class="tn">16</span><span class="tt">The controller is acting up</span></a></li><li><a href="/laptop-wont-connect/"><span class="tn">17</span><span class="tt">The laptop will not connect</span></a></li><li><a href="/new-or-updated-laptop/"><span class="tn">18</span><span class="tt">New laptop, or it updated last night</span></a></li><li><a href="/dj-software/"><span class="tn">19</span><span class="tt">The DJ app is doing something odd</span></a></li><li><a href="/turntables-dvs/"><span class="tn">20</span><span class="tt">Turntables and timecode</span></a></li><li class="part"><span>Lights</span></li><li><a href="/lights-not-responding/"><span class="tn">21</span><span class="tt">The lights are not responding</span></a></li><li><a href="/lights-flickering/"><span class="tn">22</span><span class="tt">Lights flickering or doing their own thing</span></a></li><li><a href="/moving-lights/"><span class="tn">23</span><span class="tt">Moving lights, pars and dimmers</span></a></li><li><a href="/lighting-software/"><span class="tn">24</span><span class="tt">Lighting software</span></a></li><li><a href="/haze-and-fog/"><span class="tn">25</span><span class="tt">Haze, fog and the smoke detector</span></a></li><li><a href="/lasers/"><span class="tn">26</span><span class="tt">Lasers</span></a></li><li><a href="/special-effects/"><span class="tn">27</span><span class="tt">Special effects</span></a></li><li class="part"><span>Video</span></li><li><a href="/black-screen/"><span class="tn">28</span><span class="tt">Screen is black</span></a></li><li><a href="/picture-wrong/"><span class="tn">29</span><span class="tt">The picture is wrong</span></a></li><li><a href="/video-in/"><span class="tn">30</span><span class="tt">The camera or other video is not arriving</span></a></li><li><a href="/video-software/"><span class="tn">31</span><span class="tt">Video software and boxes</span></a></li><li class="part"><span>Under everything</span></li><li><a href="/network-and-wifi/"><span class="tn">32</span><span class="tt">The network, and Wi-Fi in a full room</span></a></li><li><a href="/power/"><span class="tn">33</span><span class="tt">Power</span></a></li><li><a href="/sync-and-timecode/"><span class="tn">34</span><span class="tt">Sync and timecode</span></a></li><li><a href="/crashed/"><span class="tn">35</span><span class="tt">Crashed, froze, or will not open</span></a></li><li><a href="/stream/"><span class="tn">36</span><span class="tt">The stream</span></a></li><li class="part"><span>People</span></li><li><a href="/handover/"><span class="tn">37</span><span class="tt">The handover</span></a></li><li><a href="/before-doors/"><span class="tn">38</span><span class="tt">Before doors</span></a></li><li><a href="/odd-nights/"><span class="tn">39</span><span class="tt">Odd nights</span></a></li><li class="part"><span>Back matter</span></li><li><a href="/usual-suspects/"><span class="tn">-</span><span class="tt">The usual suspects</span></a></li><li><a href="/by-product/" aria-current=page class=on><span class="tn">-</span><span class="tt">By product</span></a></li><li><a href="/other-sources/"><span class="tn">-</span><span class="tt">Not us, but a great source</span></a></li><li><a href="/glossary/"><span class="tn">-</span><span class="tt">Glossary</span></a></li><li><a href="/tables/"><span class="tn">-</span><span class="tt">Every table</span></a></li><li><a href="/gaps/"><span class="tn">-</span><span class="tt">Open questions and known gaps</span></a></li><li><a href="/sources/"><span class="tn">-</span><span class="tt">Every source</span></a></li><li><a href="/corrections/"><span class="tn">-</span><span class="tt">Corrections</span></a></li></ol></nav><main class="col wide" id="main">
 <p class="readmeta">Back matter · as of December 2026</p>
 <h1>By product</h1>
 <article><p>Find the name on the box. Each link goes to the row.</p>
+<p><a href="#ableton-live">Ableton Live</a> · <a href="#adj">ADJ</a> · <a href="#allen-amp-heath-digital-desks">Allen &amp; Heath digital desks</a> · <a href="#allen-amp-heath-xone-23">Allen &amp; Heath Xone:23</a> · <a href="#android-phones">Android phones</a> · <a href="#avolites-titan">Avolites Titan</a> · <a href="#behringer-x32-and-midas-m32">Behringer X32 and Midas M32</a> · <a href="#blackmagic">Blackmagic</a> · <a href="#cdj-2000-and-cdj-2000nxs2">CDJ-2000 and CDJ-2000NXS2</a> · <a href="#cdj-3000">CDJ-3000</a> · <a href="#cdj-3000x">CDJ-3000X</a> · <a href="#chamsys-magicq">ChamSys MagicQ</a> · <a href="#chauvet">Chauvet</a> · <a href="#clay-paky">Clay Paky</a> · <a href="#co2-effects">CO2 effects</a> · <a href="#cold-sparks">Cold sparks</a> · <a href="#colorlight-and-linsn">Colorlight and Linsn</a> · <a href="#confetti">Confetti</a> · <a href="#dante">Dante</a> · <a href="#daslight">Daslight</a> · <a href="#ddj-controllers">DDJ controllers</a> · <a href="#denon-dj-and-engine-dj">Denon DJ and Engine DJ</a> · <a href="#djay">djay</a> · <a href="#djm-250mk2">DJM-250MK2</a> · <a href="#djm-750mk2">DJM-750MK2</a> · <a href="#djm-900nxs2">DJM-900NXS2</a> · <a href="#djm-a9">DJM-A9</a> · <a href="#djm-v5">DJM-V5</a> · <a href="#djuced-and-hercules">DJUCED and Hercules</a> · <a href="#elation">Elation</a> · <a href="#electro-voice">Electro-Voice</a> · <a href="#enttec-nodes">ENTTEC nodes</a> · <a href="#epson-projectors">Epson projectors</a> · <a href="#etc-eos-and-colorsource">ETC Eos and ColorSource</a> · <a href="#etc-hog">ETC Hog</a> · <a href="#generators-and-power-stations">Generators and power stations</a> · <a href="#grandma3">grandMA3</a> · <a href="#iphone">iPhone</a> · <a href="#jbl-speakers">JBL speakers</a> · <a href="#lasers-any-make">Lasers, any make</a> · <a href="#lightkey">Lightkey</a> · <a href="#mac">Mac</a> · <a href="#madmapper">MadMapper</a> · <a href="#madrix">MADRIX</a> · <a href="#mainstage">MainStage</a> · <a href="#martin-and-high-end-systems-haze">Martin and High End Systems haze</a> · <a href="#martin-moving-lights">Martin moving lights</a> · <a href="#millumin">Millumin</a> · <a href="#mixing-station">Mixing Station</a> · <a href="#mixxx">Mixxx</a> · <a href="#ndi">NDI</a> · <a href="#numark">Numark</a> · <a href="#obs">OBS</a> · <a href="#obsidian-onyx">Obsidian Onyx</a> · <a href="#omnis-duo">OMNIS-DUO</a> · <a href="#opus-quad">OPUS-QUAD</a> · <a href="#powerpoint-and-keynote">PowerPoint and Keynote</a> · <a href="#presonus">PreSonus</a> · <a href="#propresenter">ProPresenter</a> · <a href="#qlab">QLab</a> · <a href="#qlc">QLC+</a> · <a href="#qsc-speakers-and-amps">QSC speakers and amps</a> · <a href="#rane">Rane</a> · <a href="#rcf">RCF</a> · <a href="#rekordbox">rekordbox</a> · <a href="#reloop">Reloop</a> · <a href="#resolume">Resolume</a> · <a href="#rmx-1000-and-rmx-ignite">RMX-1000 and RMX-IGNITE</a> · <a href="#robe">Robe</a> · <a href="#sennheiser">Sennheiser</a> · <a href="#serato">Serato</a> · <a href="#shure-wireless">Shure wireless</a> · <a href="#soundcraft">Soundcraft</a> · <a href="#soundswitch">SoundSwitch</a> · <a href="#technics-and-other-turntables">Technics and other turntables</a> · <a href="#touchdesigner">TouchDesigner</a> · <a href="#traktor">Traktor</a> · <a href="#ups-any-make">UPS, any make</a> · <a href="#vdmx">VDMX</a> · <a href="#virtualdj">VirtualDJ</a> · <a href="#vmix">vMix</a> · <a href="#windows-laptops">Windows laptops</a> · <a href="#wireless-dmx">Wireless DMX</a> · <a href="#xdj-1000mk2">XDJ-1000MK2</a> · <a href="#xdj-an">XDJ-AN</a> · <a href="#xdj-az">XDJ-AZ</a> · <a href="#xdj-rx3-and-xdj-rx">XDJ-RX3 and XDJ-RX</a> · <a href="#yamaha-digital-desks">Yamaha digital desks</a></p>
+<h3 id="ableton-live">Ableton Live<a class="anchor" href="#ableton-live" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/live-acts/#la-clickpa">The room hears the click</a></li>
+<li><a href="/live-acts/#la-clickmet">Ableton: the metronome is in the PA</a></li>
+<li><a href="/live-acts/#la-clickgone">Ableton: no metronome</a></li>
+<li><a href="/lighting-software/#lw2-ssapps">Traktor or djay will not run scripted tracks</a></li>
+</ul>
+<h3 id="adj">ADJ<a class="anchor" href="#adj" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/deck-acting-up/#dk-brake">Track winds down slowly after pause</a></li>
+<li><a href="/moving-lights/#mv-resets">Elation Proteus Hybrid or ADJ Vizi Beam Hybrid 2R keeps trying to reset</a></li>
+<li><a href="/moving-lights/#mv-lost">ADJ Pocket Pro points at the wrong place after a knock</a></li>
+<li><a href="/moving-lights/#mv-manual">ADJ Vizi Beam Hybrid 2R cooled down and the lamp stayed off</a></li>
+<li><a href="/moving-lights/#mv-lamplife">Elation Proteus Hybrid flashes Replace The Lamp</a></li>
+<li><a href="/moving-lights/#mv-dead1800">Proteus Hybrid or Hydro Beam X2 ignores DMX and only a few menus work</a></li>
+<li><a href="/moving-lights/#mv-flash">Display is flashing, with no error</a></li>
+<li><a href="/moving-lights/#mv-wifly">ADJ WiFly receiver light is not green</a></li>
+<li><a href="/moving-lights/#mv-bold">A full charge no longer lasts</a></li>
+<li><a href="/moving-lights/#mv-bstore">Putting battery lights away for weeks</a></li>
+<li><a href="/moving-lights/#mv-ballload">Bigger mirror ball going up</a></li>
+<li><a href="/lighting-software/#lw2-dno">Detected, no DMX</a></li>
+<li><a href="/lighting-software/#lw2-myblock">myDMX 3 box looks fine, lights show no signal</a></li>
+<li><a href="/lighting-software/#lw2-mygo">myDMX GO box is not in the app</a></li>
+<li><a href="/lighting-software/#lw2-mygo1">myDMX GO is connected to one thing and refuses another</a></li>
+<li><a href="/lighting-software/#lw2-mygonet">The tablet has no internet while on myDMX GO</a></li>
+</ul>
+<h3 id="allen-amp-heath-digital-desks">Allen &amp; Heath digital desks<a class="anchor" href="#allen-amp-heath-digital-desks" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mixing-desks/#md-sof">Faders jumped, and moving them does not change the room</a></li>
+<li><a href="/mixing-desks/#md-dcamon">Pulling the DCA down does not quiet the monitors</a></li>
+<li><a href="/mixing-desks/#md-sbox">Stage box is not found</a></li>
+<li><a href="/mixing-desks/#md-sboxqu">Allen &amp; Heath: no stage box icon on a Qu, or Not Connected on an SQ</a></li>
+<li><a href="/mixing-desks/#md-wrongscene">Wrong scene recalled, mix is gone</a></li>
+<li><a href="/mixing-desks/#md-notrecalled">Scene recalled, some channels did not change</a></li>
+<li><a href="/mixing-desks/#md-usbstop">SQ: USB audio dropped out when someone saved a show</a></li>
+<li><a href="/mixing-desks/#md-solostuck">Headphones are stuck on one channel</a></li>
+<li><a href="/mixing-desks/#md-sqmode">SQ: computer or stick has no audio</a></li>
+<li><a href="/mixing-desks/#md-cqrate">CQ and the laptop play wrong or not at all</a></li>
+<li><a href="/mixing-desks/#md-stick">Desk does not see the stick, or calls it an illegal format</a></li>
+<li><a href="/mixing-desks/#md-skip">Recording skips, stops or gives a buffer error</a></li>
+<li><a href="/mixing-desks/#md-driver">Windows laptop does not see the desk as a sound card</a></li>
+<li><a href="/mixing-desks/#md-sqred">SQ: red cross in the title bar</a></li>
+<li><a href="/mixing-desks/#md-cqver">CQ app will not connect</a></li>
+<li><a href="/mixing-desks/#md-full">One more phone will not connect</a></li>
+<li><a href="/mixing-desks/#md-unknown">Hired desk is full of somebody's settings</a></li>
+<li><a href="/live-acts/#la-btdrop">Track is on Bluetooth and drops</a></li>
+<li><a href="/live-acts/#la-suppress">Allen &amp; Heath CQ: the Feedback Assistant cuts a flute, a synth or guitar feedback</a></li>
+<li><a href="/live-acts/#la-chopen">Stage noise and howl while the DJ plays</a></li>
+<li><a href="/live-acts/#la-chmusic">DJ music dies each time the band's scene is recalled</a></li>
+<li><a href="/live-acts/#la-chfx">Reverb hangs on the singer's voice between songs</a></li>
+</ul>
+<h3 id="allen-amp-heath-xone-23">Allen &amp; Heath Xone:23<a class="anchor" href="#allen-amp-heath-xone-23" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/master-knob/#master-down">Meters are moving on the mixer, nothing from the PA</a></li>
+<li><a href="/master-knob/#channel-trim">Channel meter barely moves</a></li>
+<li><a href="/master-knob/#crossfader-side">Channel meter moves, the master meter does not</a></li>
+<li><a href="/master-knob/#eq-killed">Channel plays, very faint or missing a whole band</a></li>
+<li><a href="/headphones/#hp-cue-off">No sound in the headphones, PA is fine</a></li>
+<li><a href="/headphones/#hp-mix-cue">You hear the next track but not the room</a></li>
+<li><a href="/headphones/#hp-level">Cue is lit, still silent</a></li>
+<li><a href="/headphones/#hp-trim">Cue is lit but very faint</a></li>
+<li><a href="/sounds-wrong/#sw-channel-red">One channel distorted, others clean</a></li>
+<li><a href="/sounds-wrong/#sw-line-phono">Loud and distorted from a CD player or laptop</a></li>
+<li><a href="/sounds-wrong/#sw-crush">You push the level and it stops getting louder</a></li>
+<li><a href="/sounds-wrong/#sw-late-night">It sounds quieter than at doors, meters unchanged</a></li>
+<li><a href="/hum-and-buzz/#hb-mic-on">Buzz, rumble or hiss with no music playing</a></li>
+<li><a href="/hum-and-buzz/#hb-turntable">Hum from one turntable</a></li>
+<li><a href="/hum-and-buzz/#hb-hiss">Steady hiss, no hum</a></li>
+<li><a href="/mics/#mi-left-on">Low buzz or room noise under the music</a></li>
+<li><a href="/mixer-button/#mx-sendlevel">Effects unit's meter does not move</a></li>
+<li><a href="/mixer-button/#mx-return-cut">Turn INSERT on and the channel goes silent</a></li>
+<li><a href="/mixer-button/#mx-xone-ext">External effect not heard on a Xone:23</a></li>
+<li><a href="/mixer-button/#mx-xone-extcut">Xone:23 loses sound when FILTER is pressed</a></li>
+</ul>
+<h3 id="android-phones">Android phones<a class="anchor" href="#android-phones" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/cutting-out/#co-android">djay on Android glitches</a></li>
+<li><a href="/controllers/#ct2-android">Android phone on a DDJ-FLX4. Distorted, or the headphones are silent</a></li>
+<li><a href="/odd-nights/#on-ph-bt2">Phone does not find the mixer</a></li>
+<li><a href="/odd-nights/#on-hotspot">Streaming tracks stopped, venue internet is dead</a></li>
+<li><a href="/odd-nights/#on-android-gone">Android phone is missing</a></li>
+</ul>
+<h3 id="avolites-titan">Avolites Titan<a class="anchor" href="#avolites-titan" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lights-not-responding/#ds-avo-grey">Avolites Titan on a PC stays on the pulsing gray screen</a></li>
+<li><a href="/lights-not-responding/#ds-avo-touch">Avolites touch screen jumps about</a></li>
+<li><a href="/lights-not-responding/#ds-avo-dongle">Titan One or Mobile cannot find its dongle after an update</a></li>
+</ul>
+<h3 id="behringer-x32-and-midas-m32">Behringer X32 and Midas M32<a class="anchor" href="#behringer-x32-and-midas-m32" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mixing-desks/#md-silent">All channels meter, the room is silent</a></li>
+<li><a href="/mixing-desks/#md-sof">Faders jumped, and moving them does not change the room</a></li>
+<li><a href="/mixing-desks/#md-dca">Channel fader is up, channel is silent or low</a></li>
+<li><a href="/mixing-desks/#md-xmaster">X32 or M32: master fader changes your headphones, not the room</a></li>
+<li><a href="/mixing-desks/#md-trimonly">X32: gain knob only gives a little trim</a></li>
+<li><a href="/mixing-desks/#md-sbox">Stage box is not found</a></li>
+<li><a href="/mixing-desks/#md-wrongscene">Wrong scene recalled, mix is gone</a></li>
+<li><a href="/mixing-desks/#md-talk">Your voice, or a tone, is in the PA or on stage</a></li>
+<li><a href="/mixing-desks/#md-notalk">Talkback does nothing</a></li>
+<li><a href="/mixing-desks/#md-driver">Windows laptop does not see the desk as a sound card</a></li>
+<li><a href="/mixing-desks/#md-redsq">X32: a red square at the top of the screen</a></li>
+<li><a href="/mixing-desks/#md-jump">Mixing Station on an X32: app keeps jumping to another channel</a></li>
+<li><a href="/mixing-desks/#md-xlock">X32 screen shows a big X</a></li>
+<li><a href="/mixing-desks/#md-update">X32 sits in update mode and never boots</a></li>
+<li><a href="/mixing-desks/#md-unknown">Hired desk is full of somebody's settings</a></li>
+<li><a href="/live-acts/#la-chbang">A bang in the PA each time a DI or mic is swapped</a></li>
+</ul>
+<h3 id="blackmagic">Blackmagic<a class="anchor" href="#blackmagic" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-in/#vi-format">Blackmagic card ignores a laptop or camera</a></li>
+<li><a href="/video-in/#vi-dir">Blackmagic box does input or output, no input</a></li>
+<li><a href="/video-in/#vi-hdcp">Blackmagic card is black from a disc player or cable box</a></li>
+<li><a href="/video-software/#vs-pro-card">Blackmagic output missing on a Mac after an update</a></li>
+</ul>
+<h3 id="cdj-2000-and-cdj-2000nxs2">CDJ-2000 and CDJ-2000NXS2<a class="anchor" href="#cdj-2000-and-cdj-2000nxs2" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/deck-acting-up/#dk-disc">CD will not read</a></li>
+<li><a href="/deck-acting-up/#dk-disc-stuck">Disc will not load or come out, E-9101</a></li>
+<li><a href="/mixer-button/#mx-xfader">Crossfader does nothing</a></li>
+<li><a href="/mixer-button/#mx-input">Channel is dead, deck is playing</a></li>
+<li><a href="/mixer-button/#mx-quiet">Whole mixer is quieter than it should be</a></li>
+<li><a href="/mixer-button/#mx-digital">Digital output gives nothing</a></li>
+</ul>
 <h3 id="cdj-3000">CDJ-3000<a class="anchor" href="#cdj-3000" aria-label="Link to this">#</a></h3>
 <ul>
 <li><a href="/master-knob/#source-stopped">No channel meter at all, the deck looks like it is playing</a></li>
@@ -240,6 +378,10 @@ article h3{margin-top:2rem}
 <li><a href="/handover/#ho-loop">A deck repeats a few beats after someone reached behind it</a></li>
 <li><a href="/handover/#ho-stick">The last DJ's track stopped when you pulled a stick</a></li>
 <li><a href="/handover/#ho-settings">The deck behaves differently from yours</a></li>
+<li><a href="/odd-nights/#on-sun-screen">Deck screen cannot be read in the sun</a></li>
+<li><a href="/odd-nights/#on-cold-dark">Deck screen is dark for a while in a cold room</a></li>
+<li><a href="/odd-nights/#on-nostick">The DJ's stick has nothing that plays</a></li>
+<li><a href="/odd-nights/#on-left">A stick was left in a deck</a></li>
 </ul>
 <h3 id="cdj-3000x">CDJ-3000X<a class="anchor" href="#cdj-3000x" aria-label="Link to this">#</a></h3>
 <ul>
@@ -254,51 +396,218 @@ article h3{margin-top:2rem}
 <li><a href="/deck-acting-up/#dk-noload">Cannot load a track onto a playing deck</a></li>
 <li><a href="/deck-acting-up/#dk-noeject">CDJ-3000X will not let go of a track</a></li>
 <li><a href="/deck-acting-up/#dk-weird">Deck is stuck or doing something odd</a></li>
+<li><a href="/odd-nights/#on-nostick">The DJ's stick has nothing that plays</a></li>
 </ul>
-<h3 id="cdj-2000-and-cdj-2000nxs2">CDJ-2000 and CDJ-2000NXS2<a class="anchor" href="#cdj-2000-and-cdj-2000nxs2" aria-label="Link to this">#</a></h3>
+<h3 id="chamsys-magicq">ChamSys MagicQ<a class="anchor" href="#chamsys-magicq" aria-label="Link to this">#</a></h3>
 <ul>
-<li><a href="/deck-acting-up/#dk-disc">CD will not read</a></li>
-<li><a href="/deck-acting-up/#dk-disc-stuck">Disc will not load or come out, E-9101</a></li>
+<li><a href="/lights-not-responding/#ds-cs-net">MagicQ on a PC flashes "invalid net"</a></li>
+<li><a href="/lights-not-responding/#ds-cs-enable">MagicQ: Outputs Window looks right, no light</a></li>
+<li><a href="/lights-not-responding/#ds-cs-mac">MagicQ on a Mac sends nothing, though Local Network is switched on</a></li>
+<li><a href="/lights-not-responding/#ds-cs-frozen">MagicQ desk ignores you</a></li>
+<li><a href="/lights-not-responding/#ds-cs-slow">MagicQ is slow</a></li>
+<li><a href="/lights-not-responding/#ds-cs-blank">MagicQ screen is blank</a></li>
+<li><a href="/lights-not-responding/#ds-cs-blue">MagicQ: all ten S buttons flash blue</a></li>
+<li><a href="/lights-flickering/#fl-twitch-cs">Lights twitch or lag on sACN with a ChamSys desk on a managed network</a></li>
+</ul>
+<h3 id="chauvet">Chauvet<a class="anchor" href="#chauvet" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/moving-lights/#mv-jumpy">Chauvet Q-Spot 160-LED head jumps or will not move</a></li>
+<li><a href="/moving-lights/#mv-noignite">Lamp never lights and an error shows</a></li>
+<li><a href="/moving-lights/#mv-lampoff">Lamp goes out in the middle of the show</a></li>
+<li><a href="/moving-lights/#mv-dim">One light is dimmer than its twins</a></li>
+<li><a href="/moving-lights/#mv-fan">A fan error is showing</a></li>
+<li><a href="/moving-lights/#mv-wheel">Gobo or color wheel is stuck or on the wrong one</a></li>
+<li><a href="/moving-lights/#mv-onecolor">One LED, a group of LEDs, or all of them stay dark</a></li>
+<li><a href="/moving-lights/#mv-allout">Chauvet Q-Spot 160-LED gives no light at all</a></li>
+<li><a href="/moving-lights/#mv-locked">Menu asks for a passcode</a></li>
+<li><a href="/moving-lights/#mv-nopower">Light is completely dead</a></li>
+<li><a href="/moving-lights/#mv-breaker">Breaker trips when the lights come on</a></li>
+<li><a href="/moving-lights/#mv-offmenu">You need to set an address with no power</a></li>
+<li><a href="/moving-lights/#mv-support">You are about to call Chauvet or another maker</a></li>
+<li><a href="/moving-lights/#mv-lostlink">CRMX Outdoor receiver was linked, now RF Link is flashing fast</a></li>
+<li><a href="/moving-lights/#mv-unall">Every wireless light dropped at once</a></li>
+<li><a href="/moving-lights/#mv-steal">Your lights follow someone else's desk</a></li>
+<li><a href="/moving-lights/#mv-dfi">Chauvet D-Fi lights do nothing</a></li>
+<li><a href="/moving-lights/#mv-linkdata">Link light is good, no control</a></li>
+<li><a href="/moving-lights/#mv-bflat">Freedom Par Q9 will not turn on, even on its charger</a></li>
+<li><a href="/moving-lights/#mv-bshort">Freedom Par Q9 is running low before the end</a></li>
+<li><a href="/moving-lights/#mv-bhot">Battery light is hot, swollen, smoking or smells</a></li>
+<li><a href="/moving-lights/#mv-bcharge">Freedom Par Q9 gets very hot while plugged in</a></li>
+<li><a href="/moving-lights/#mv-bcase">Loading battery lights into a charging case</a></li>
+<li><a href="/moving-lights/#mv-bstore">Putting battery lights away for weeks</a></li>
+<li><a href="/moving-lights/#mv-d1ch">One channel of a dimmer pack is dead</a></li>
+<li><a href="/moving-lights/#mv-dled">LED or moving light flickers or acts odd on a dimmer pack</a></li>
+<li><a href="/lighting-software/#lw2-sled">USB light on the XPRESS box is not flashing</a></li>
+<li><a href="/lighting-software/#lw2-sart">Art-Net node gets nothing from ShowXpress</a></li>
+<li><a href="/lighting-software/#lw2-suni">Second universe is missing</a></li>
+<li><a href="/lighting-software/#lw2-slost">An Art-Net universe stopped when the XPRESS box came out</a></li>
+<li><a href="/special-effects/#fx-lo-heat">Dry ice machine stopped making fog</a></li>
+<li><a href="/special-effects/#fx-lo-sealed">Dry ice is in a closed box, or the nozzle is covered</a></li>
+</ul>
+<h3 id="clay-paky">Clay Paky<a class="anchor" href="#clay-paky" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/moving-lights/#mv-lock">Head on the ground will not turn, straight after load-in</a></li>
+<li><a href="/moving-lights/#mv-hot">Lamp was turned off by mistake and will not come back</a></li>
+<li><a href="/moving-lights/#mv-poscut">Clay Paky Sharpy closes its beam by itself</a></li>
+<li><a href="/moving-lights/#mv-nodmxdark">Sharpy goes dark a few seconds after the desk stops</a></li>
+</ul>
+<h3 id="co2-effects">CO2 effects<a class="anchor" href="#co2-effects" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/haze-and-fog/#hz-ice">Dry ice or CO2 in a low or closed space</a></li>
+<li><a href="/special-effects/#fx-co-smell">The hose smells or has bubbles in its skin</a></li>
+<li><a href="/special-effects/#fx-co-meter">The CO2 meter goes off</a></li>
+</ul>
+<h3 id="cold-sparks">Cold sparks<a class="anchor" href="#cold-sparks" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/special-effects/#fx-sp-warm">Spark machine will not fire yet</a></li>
+<li><a href="/special-effects/#fx-sp-tip">A Sparkular stopped and shows E7</a></li>
+<li><a href="/special-effects/#fx-sp-hot">A Sparkular stopped and shows E3 or E5</a></li>
+<li><a href="/special-effects/#fx-sp-card">A Sparkular shows E4</a></li>
+</ul>
+<h3 id="colorlight-and-linsn">Colorlight and Linsn<a class="anchor" href="#colorlight-and-linsn" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-software/#vs-led-black">Whole wall is blank, Colorlight X4e is on</a></li>
+<li><a href="/video-software/#vs-led-freeze">Wall is stuck on one picture</a></li>
+<li><a href="/video-software/#vs-led-double">Ghost or double image, Colorlight X8m</a></li>
+<li><a href="/video-software/#vs-led-src">Blank after changing source, Colorlight X8m</a></li>
+<li><a href="/video-software/#vs-led-green">Linsn TS952D: no green light</a></li>
+<li><a href="/video-software/#vs-led-dim">Wall changes brightness by itself</a></li>
+</ul>
+<h3 id="confetti">Confetti<a class="anchor" href="#confetti" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/special-effects/#fx-cf-wet">The confetti got wet</a></li>
+<li><a href="/special-effects/#fx-cf-blower">An electric blower gives little confetti</a></li>
+<li><a href="/special-effects/#fx-cf-power">Confetti or streamers could reach power lines</a></li>
+<li><a href="/special-effects/#fx-cf-stain">Confetti has left color behind</a></li>
+</ul>
+<h3 id="dante">Dante<a class="anchor" href="#dante" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/network-and-wifi/#nw-crack">Dante audio cracks or drops now and then</a></li>
+<li><a href="/network-and-wifi/#nw-mute">A Dante device mutes itself</a></li>
+<li><a href="/network-and-wifi/#nw-orange">Dante Controller shows orange icons</a></li>
+<li><a href="/mixing-desks/#md-tfclock">TF says Wrong Word Clock!</a></li>
+<li><a href="/mixing-desks/#md-gigabit">TF says Linked at 10/100Mbps</a></li>
+</ul>
+<h3 id="daslight">Daslight<a class="anchor" href="#daslight" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lighting-software/#lw2-ddet">Daslight does not detect the interface</a></li>
+<li><a href="/lighting-software/#lw2-dgzm">A GZM interface is not detected</a></li>
+<li><a href="/lighting-software/#lw2-dno">Detected, no DMX</a></li>
+<li><a href="/lighting-software/#lw2-dold">An older interface will not work in Daslight 5</a></li>
+<li><a href="/lighting-software/#lw2-dfour">A fifth scene will not run, or Super Scenes are missing</a></li>
+<li><a href="/lighting-software/#lw2-dpulse">Scenes do not follow the music</a></li>
+<li><a href="/lighting-software/#lw2-dbpm">BPM jumps around or sits still</a></li>
+<li><a href="/lighting-software/#lw2-dsnap">Live changes are gone when you run the scene again</a></li>
+<li><a href="/lighting-software/#lw2-dmidi">MIDI controller does nothing</a></li>
+<li><a href="/lighting-software/#lw2-dremote">Daslight Remote shows an empty page</a></li>
+</ul>
+<h3 id="ddj-controllers">DDJ controllers<a class="anchor" href="#ddj-controllers" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/controllers/#ct2-nopower">USB-powered controller will not turn on</a></li>
+<li><a href="/controllers/#ct2-inout">IN and OUT buttons flash on both decks and do nothing. DDJ-FLX4 or DDJ-GRV6</a></li>
+<li><a href="/controllers/#ct2-redmeters">Red channel lights flash on a DDJ-GRV6 and it does not work</a></li>
+<li><a href="/controllers/#ct2-bankoff">Controller switches itself off on a battery pack</a></li>
+<li><a href="/controllers/#ct2-sleep">DDJ-FLX10, DDJ-GRV6 or DDJ-REV7 went dark after a quiet spell</a></li>
+<li><a href="/controllers/#ct2-odd">Lights flash or it behaves oddly for no reason. DDJ-FLX10</a></li>
+<li><a href="/controllers/#ct2-static">Controller or RMX-1000 froze after a static shock</a></li>
+<li><a href="/controllers/#ct2-inputsw">DDJ-FLX10 or DDJ-REV7 channel is silent, the software is playing</a></li>
+<li><a href="/controllers/#ct2-btphone">DDJ-FLX4 on Bluetooth. Sound comes from the phone</a></li>
+<li><a href="/controllers/#ct2-usbphone">DDJ-FLX4 on a USB cable. The phone is silent</a></li>
+<li><a href="/controllers/#ct2-android">Android phone on a DDJ-FLX4. Distorted, or the headphones are silent</a></li>
+<li><a href="/controllers/#ct2-weakphones">Headphones too quiet on a DDJ-FLX4 or DDJ-REV1</a></li>
+<li><a href="/controllers/#ct2-micoff">Mic is dead. DDJ-FLX10, Rane FOUR or Rane ONE MKII</a></li>
+<li><a href="/controllers/#ct2-micbooth">Mic is in the room, not in the booth. DDJ-REV7, DDJ-FLX6-GT, Rane FOUR or PRIME 4</a></li>
+<li><a href="/controllers/#ct2-lowout">Main output is low with the knob up. DDJ-FLX10 or DDJ-REV7</a></li>
+<li><a href="/controllers/#ct2-rev7stop">DDJ-REV7 platter does not turn</a></li>
+<li><a href="/controllers/#ct2-spinback">Backspin runs too long or too short on a DDJ-FLX4, DDJ-FLX6-GT or DDJ-REV1</a></li>
+<li><a href="/controllers/#ct2-torque">Motor platter feels too strong or too weak</a></li>
+<li><a href="/controllers/#ct2-xfserato">Crossfader does nothing in Serato DJ Lite or Pro</a></li>
+<li><a href="/controllers/#ct2-cutlag">DDJ-FLX4, DDJ-FLX10 or Rane FOUR crossfader opens too early or too late</a></li>
+<li><a href="/controllers/#ct2-autostart">A deck starts by itself when a fader moves. DDJ-FLX4, DDJ-REV1 or PRIME 4</a></li>
+<li><a href="/controllers/#ct2-midimode">rekordbox or Serato DJ Pro runs, the controller works like a plain MIDI box</a></li>
+<li><a href="/controllers/#ct2-lightshow">Lights run a show by themselves. DDJ-FLX4 or DDJ-FLX10</a></li>
+<li><a href="/controllers/#ct2-coldlcd">DDJ-FLX10 display is dark for a while in a cold room</a></li>
+<li><a href="/controllers/#ct2-export">DDJ-FLX10 cannot control rekordbox</a></li>
+<li><a href="/controllers/#ct2-practice">Serato is open with the controller plugged in, but shows no decks for it</a></li>
+</ul>
+<h3 id="denon-dj-and-engine-dj">Denon DJ and Engine DJ<a class="anchor" href="#denon-dj-and-engine-dj" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/usb-not-reading/#us-denon-fs">Denon DJ player will not read a Mac stick</a></li>
+<li><a href="/usb-not-reading/#us-engine-eject">Denon DJ player warns when you eject</a></li>
+<li><a href="/decks-not-linked/#ln-denon">Denon DJ players do not see each other</a></li>
+<li><a href="/decks-not-linked/#ln-denon4">A fifth Denon DJ player will not join</a></li>
+<li><a href="/decks-not-linked/#ln-brands">Pioneer DJ and Denon DJ decks do not share tracks</a></li>
+<li><a href="/deck-acting-up/#dk-touch">Touching the top of the wheel does not stop the track</a></li>
+<li><a href="/deck-acting-up/#dk-brake">Track winds down slowly after pause</a></li>
+<li><a href="/deck-acting-up/#dk-motor">SC6000M platter does not turn</a></li>
+<li><a href="/laptop-wont-connect/#lc-lc6000">Denon DJ LC6000 plugged into a Mac, other controllers stop</a></li>
+<li><a href="/lights-not-responding/#ds-ss-engine">Engine Lighting does nothing</a></li>
+<li><a href="/controllers/#ct2-micphones">Mic is not in the headphones. Denon DJ</a></li>
+<li><a href="/controllers/#ct2-cold">SC6000M speed drifts early in the night</a></li>
+<li><a href="/controllers/#ct2-xfoff">Crossfader does nothing on a Rane SYSTEM ONE or Denon DJ SC LIVE 2</a></li>
+<li><a href="/controllers/#ct2-padlock">Denon DJ pads and pad mode buttons are dark and dead</a></li>
+<li><a href="/controllers/#ct2-loadlock">Will not load onto a playing deck. Denon DJ</a></li>
+<li><a href="/controllers/#ct2-lcport">PRIME 4 Deck buttons do nothing</a></li>
+<li><a href="/dj-software/#sw2-en-miss">Engine DJ tracks are red</a></li>
+<li><a href="/dj-software/#sw2-en-auto">Engine DJ auto relocate skips some tracks</a></li>
+<li><a href="/dj-software/#sw2-en-dropbox">Engine DJ cannot load tracks kept in a paid Dropbox account</a></li>
+<li><a href="/dj-software/#sw2-searchtext">Most of the tracks vanished from the list</a></li>
+<li><a href="/dj-software/#sw2-gridlock">Grid tools are gray or do nothing</a></li>
+<li><a href="/dj-software/#sw2-synclost">Engine DJ lets go of sync on a new track</a></li>
+<li><a href="/dj-software/#sw2-en-restore">Engine DJ library is empty or corrupt</a></li>
+<li><a href="/dj-software/#sw2-en-drive">Engine DJ says the library on the stick is corrupt</a></li>
+<li><a href="/dj-software/#sw2-en-playlist">Playlists vanished from an Engine DJ stick</a></li>
+<li><a href="/dj-software/#sw2-en-music">Engine DJ "Your Music folder can't be accessed" on Windows</a></li>
+<li><a href="/dj-software/#sw2-tidal-dl">Engine DJ player says "Track Download Failed. Please sign in to TIDAL"</a></li>
+<li><a href="/dj-software/#sw2-tidal-login">Engine DJ player says TIDAL Login Failed after you changed the plan</a></li>
+<li><a href="/dj-software/#sw2-tidal-gray">Downloaded TIDAL tracks are gray on an Engine DJ player</a></li>
+<li><a href="/dj-software/#sw2-streamwave">Streaming waveform does not match the sound. Engine DJ player</a></li>
+<li><a href="/dj-software/#sw2-enstems">Stems do nothing on an Engine DJ player</a></li>
+<li><a href="/lighting-software/#lw2-sslist">Your DMX box is not offered</a></li>
+</ul>
+<h3 id="djay">djay<a class="anchor" href="#djay" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/no-sound/#ns-djay-route">djay plays from the wrong output, or one deck only in the left or right</a></li>
+<li><a href="/headphones/#hp-djay">djay: no headphones icon in the toolbar</a></li>
+<li><a href="/cutting-out/#co-phone">djay on an iPhone or iPad glitches</a></li>
+<li><a href="/cutting-out/#co-android">djay on Android glitches</a></li>
+<li><a href="/cutting-out/#co-exclusive">djay on Windows drops out</a></li>
+<li><a href="/laptop-wont-connect/#lc-djay-out">djay plays one deck on the left and one on the right</a></li>
+<li><a href="/turntables-dvs/#dv-djay-win">djay on Windows: timecode does nothing</a></li>
+<li><a href="/turntables-dvs/#dv-djay-buf">djay on a Mac: timecode stutters</a></li>
+<li><a href="/sync-and-timecode/#gf-link-order">djay takes its tempo from the lighting app</a></li>
+<li><a href="/crashed/#cr-ipad-hot">iPad running djay stutters and is hot to touch</a></li>
+<li><a href="/dj-software/#sw2-dj-miss">djay Pro for Mac tracks are gray. "Could not load track" or "Track not available"</a></li>
+<li><a href="/dj-software/#sw2-chipmunk">Voices go high or low when you change the speed</a></li>
+<li><a href="/dj-software/#sw2-keysdead">Keyboard shortcuts do nothing</a></li>
+<li><a href="/dj-software/#sw2-dj-db">djay "Error reading djay Media Library database" or "Version mismatch"</a></li>
+<li><a href="/dj-software/#sw2-tidal-plan">TIDAL does not work in djay or DJUCED</a></li>
+<li><a href="/dj-software/#sw2-norec">Record is gray or refused. djay, rekordbox or DJUCED</a></li>
+<li><a href="/lighting-software/#lw2-ssapps">Traktor or djay will not run scripted tracks</a></li>
+</ul>
+<h3 id="djm-250mk2">DJM-250MK2<a class="anchor" href="#djm-250mk2" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/master-knob/#channel-input">One channel dead, the rest fine</a></li>
+<li><a href="/sounds-wrong/#sw-phono-line">Turntable is distorted and the trim does nothing</a></li>
+</ul>
+<h3 id="djm-750mk2">DJM-750MK2<a class="anchor" href="#djm-750mk2" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mixer-button/#mx-rmx">The RMX or other effects unit is on and does nothing</a></li>
+<li><a href="/mixer-button/#mx-source">Effects unit is in, INSERT is on, still nothing</a></li>
+<li><a href="/mixer-button/#mx-returntype">On a DJM-750MK2, the effect only works through a channel</a></li>
+<li><a href="/mixer-button/#mx-fxdist">Effects unit sounds distorted</a></li>
+<li><a href="/mixer-button/#mx-beatfx">Beat FX does nothing</a></li>
+<li><a href="/mixer-button/#mx-colorfx">Color FX does nothing</a></li>
+<li><a href="/mixer-button/#mx-midi">Buttons do nothing in the software</a></li>
+<li><a href="/mixer-button/#mx-dirty">No sound or low sound from one socket</a></li>
+<li><a href="/laptop-wont-connect/#lc-djm-input">Laptop plays, meters on the app move, nothing on the mixer channel</a></li>
+</ul>
+<h3 id="djm-900nxs2">DJM-900NXS2<a class="anchor" href="#djm-900nxs2" aria-label="Link to this">#</a></h3>
+<ul>
 <li><a href="/mixer-button/#mx-xfader">Crossfader does nothing</a></li>
 <li><a href="/mixer-button/#mx-input">Channel is dead, deck is playing</a></li>
 <li><a href="/mixer-button/#mx-quiet">Whole mixer is quieter than it should be</a></li>
 <li><a href="/mixer-button/#mx-digital">Digital output gives nothing</a></li>
-</ul>
-<h3 id="xdj-1000mk2">XDJ-1000MK2<a class="anchor" href="#xdj-1000mk2" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/usb-not-reading/#us-cannotplay">E-8302 CANNOT PLAY TRACK</a></li>
-<li><a href="/decks-not-linked/#ln-cable">One deck cannot see the others</a></li>
-<li><a href="/decks-not-linked/#ln-hub-off">No deck can see any other</a></li>
-<li><a href="/decks-not-linked/#ln-usbdriver">Laptop on USB does not link</a></li>
-<li><a href="/deck-acting-up/#dk-loop">Deck repeats a few beats and will not respond</a></li>
-<li><a href="/deck-acting-up/#dk-touch-start">Touch screen is so far off you cannot reach the menu</a></li>
-<li><a href="/deck-acting-up/#dk-static">Deck or mixer froze after a static shock</a></li>
-</ul>
-<h3 id="xdj-rx3-and-xdj-rx">XDJ-RX3 and XDJ-RX<a class="anchor" href="#xdj-rx3-and-xdj-rx" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/laptop-wont-connect/#lc-rx-midi">XDJ-RX: deck 2 comes out of channel 1</a></li>
-</ul>
-<h3 id="xdj-az">XDJ-AZ<a class="anchor" href="#xdj-az" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
-<li><a href="/usb-not-reading/#us-blink">USB light blinks and the deck ignores the stick</a></li>
-<li><a href="/usb-not-reading/#us-cloud">CloudDirectPlay shows no tracks</a></li>
-<li><a href="/decks-not-linked/#ln-az">XDJ-AZ will not link to a player</a></li>
-<li><a href="/deck-acting-up/#dk-bt">Bluetooth audio to an all-in-one drops out</a></li>
-</ul>
-<h3 id="xdj-an">XDJ-AN<a class="anchor" href="#xdj-an" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/cutting-out/#co-bt-wifi">Bluetooth audio cuts out while Wi-Fi is on, XDJ-AN</a></li>
-<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
-<li><a href="/deck-acting-up/#dk-bt">Bluetooth audio to an all-in-one drops out</a></li>
-</ul>
-<h3 id="opus-quad">OPUS-QUAD<a class="anchor" href="#opus-quad" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
-</ul>
-<h3 id="omnis-duo">OMNIS-DUO<a class="anchor" href="#omnis-duo" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
 </ul>
 <h3 id="djm-a9">DJM-A9<a class="anchor" href="#djm-a9" aria-label="Link to this">#</a></h3>
 <ul>
@@ -360,6 +669,10 @@ article h3{margin-top:2rem}
 <li><a href="/handover/#ho-gain">Your track is far louder or quieter than the last one</a></li>
 <li><a href="/handover/#ho-cueghost">You hear a track in the headphones that is not yours</a></li>
 <li><a href="/handover/#ho-booth">Booth monitor is painfully loud</a></li>
+<li><a href="/odd-nights/#on-dust-plugs">DJM-A9: low sound or none, and the plugs are dusty</a></li>
+<li><a href="/odd-nights/#on-ph-bt">Guest has the song, no cable in the booth</a></li>
+<li><a href="/odd-nights/#on-ph-bt2">Phone does not find the mixer</a></li>
+<li><a href="/odd-nights/#on-speech">Speech is now and nobody has a mic</a></li>
 </ul>
 <h3 id="djm-v5">DJM-V5<a class="anchor" href="#djm-v5" aria-label="Link to this">#</a></h3>
 <ul>
@@ -371,145 +684,6 @@ article h3{margin-top:2rem}
 <li><a href="/mixer-button/#mx-v5send">DJM-V5 send effect is not heard</a></li>
 <li><a href="/mixer-button/#mx-phone">Effects app on the phone does nothing</a></li>
 </ul>
-<h3 id="djm-750mk2">DJM-750MK2<a class="anchor" href="#djm-750mk2" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/mixer-button/#mx-rmx">The RMX or other effects unit is on and does nothing</a></li>
-<li><a href="/mixer-button/#mx-source">Effects unit is in, INSERT is on, still nothing</a></li>
-<li><a href="/mixer-button/#mx-returntype">On a DJM-750MK2, the effect only works through a channel</a></li>
-<li><a href="/mixer-button/#mx-fxdist">Effects unit sounds distorted</a></li>
-<li><a href="/mixer-button/#mx-beatfx">Beat FX does nothing</a></li>
-<li><a href="/mixer-button/#mx-colorfx">Color FX does nothing</a></li>
-<li><a href="/mixer-button/#mx-midi">Buttons do nothing in the software</a></li>
-<li><a href="/mixer-button/#mx-dirty">No sound or low sound from one socket</a></li>
-<li><a href="/laptop-wont-connect/#lc-djm-input">Laptop plays, meters on the app move, nothing on the mixer channel</a></li>
-</ul>
-<h3 id="djm-900nxs2">DJM-900NXS2<a class="anchor" href="#djm-900nxs2" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/mixer-button/#mx-xfader">Crossfader does nothing</a></li>
-<li><a href="/mixer-button/#mx-input">Channel is dead, deck is playing</a></li>
-<li><a href="/mixer-button/#mx-quiet">Whole mixer is quieter than it should be</a></li>
-<li><a href="/mixer-button/#mx-digital">Digital output gives nothing</a></li>
-</ul>
-<h3 id="djm-250mk2">DJM-250MK2<a class="anchor" href="#djm-250mk2" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/master-knob/#channel-input">One channel dead, the rest fine</a></li>
-<li><a href="/sounds-wrong/#sw-phono-line">Turntable is distorted and the trim does nothing</a></li>
-</ul>
-<h3 id="allen-amp-heath-xone-23">Allen &amp; Heath Xone:23<a class="anchor" href="#allen-amp-heath-xone-23" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/master-knob/#master-down">Meters are moving on the mixer, nothing from the PA</a></li>
-<li><a href="/master-knob/#channel-trim">Channel meter barely moves</a></li>
-<li><a href="/master-knob/#crossfader-side">Channel meter moves, the master meter does not</a></li>
-<li><a href="/master-knob/#eq-killed">Channel plays, very faint or missing a whole band</a></li>
-<li><a href="/headphones/#hp-cue-off">No sound in the headphones, PA is fine</a></li>
-<li><a href="/headphones/#hp-mix-cue">You hear the next track but not the room</a></li>
-<li><a href="/headphones/#hp-level">Cue is lit, still silent</a></li>
-<li><a href="/headphones/#hp-trim">Cue is lit but very faint</a></li>
-<li><a href="/sounds-wrong/#sw-channel-red">One channel distorted, others clean</a></li>
-<li><a href="/sounds-wrong/#sw-line-phono">Loud and distorted from a CD player or laptop</a></li>
-<li><a href="/sounds-wrong/#sw-crush">You push the level and it stops getting louder</a></li>
-<li><a href="/sounds-wrong/#sw-late-night">It sounds quieter than at doors, meters unchanged</a></li>
-<li><a href="/hum-and-buzz/#hb-mic-on">Buzz, rumble or hiss with no music playing</a></li>
-<li><a href="/hum-and-buzz/#hb-turntable">Hum from one turntable</a></li>
-<li><a href="/hum-and-buzz/#hb-hiss">Steady hiss, no hum</a></li>
-<li><a href="/mics/#mi-left-on">Low buzz or room noise under the music</a></li>
-<li><a href="/mixer-button/#mx-sendlevel">Effects unit's meter does not move</a></li>
-<li><a href="/mixer-button/#mx-return-cut">Turn INSERT on and the channel goes silent</a></li>
-<li><a href="/mixer-button/#mx-xone-ext">External effect not heard on a Xone:23</a></li>
-<li><a href="/mixer-button/#mx-xone-extcut">Xone:23 loses sound when FILTER is pressed</a></li>
-</ul>
-<h3 id="denon-dj-and-engine-dj">Denon DJ and Engine DJ<a class="anchor" href="#denon-dj-and-engine-dj" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/usb-not-reading/#us-denon-fs">Denon DJ player will not read a Mac stick</a></li>
-<li><a href="/usb-not-reading/#us-engine-eject">Denon DJ player warns when you eject</a></li>
-<li><a href="/decks-not-linked/#ln-denon">Denon DJ players do not see each other</a></li>
-<li><a href="/decks-not-linked/#ln-denon4">A fifth Denon DJ player will not join</a></li>
-<li><a href="/decks-not-linked/#ln-brands">Pioneer DJ and Denon DJ decks do not share tracks</a></li>
-<li><a href="/deck-acting-up/#dk-touch">Touching the top of the wheel does not stop the track</a></li>
-<li><a href="/deck-acting-up/#dk-brake">Track winds down slowly after pause</a></li>
-<li><a href="/deck-acting-up/#dk-motor">SC6000M platter does not turn</a></li>
-<li><a href="/laptop-wont-connect/#lc-lc6000">Denon DJ LC6000 plugged into a Mac, other controllers stop</a></li>
-<li><a href="/lights-not-responding/#ds-ss-engine">Engine Lighting does nothing</a></li>
-</ul>
-<h3 id="rekordbox">rekordbox<a class="anchor" href="#rekordbox" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/no-sound/#ns-rekordbox">rekordbox plays, no sound</a></li>
-<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
-<li><a href="/usb-not-reading/#us-noplaylist">Folders and file names, no playlists</a></li>
-<li><a href="/usb-not-reading/#us-old-nolib">New OneLibrary stick shows no playlists on an older deck</a></li>
-<li><a href="/usb-not-reading/#us-wholelib">Playlists vanished from the stick after moving to rekordbox 6</a></li>
-<li><a href="/decks-not-linked/#ln-laptop">rekordbox shows no LINK button</a></li>
-<li><a href="/decks-not-linked/#ln-firewall">rekordbox is in EXPORT mode and still does not link</a></li>
-<li><a href="/decks-not-linked/#ln-nonsecure">rekordbox shows a "Non-secure connection" screen</a></li>
-<li><a href="/decks-not-linked/#ln-mixeds">CDJ-3000X cannot see an old stick in another deck</a></li>
-<li><a href="/decks-not-linked/#ln-sync">SYNC does nothing</a></li>
-<li><a href="/deck-acting-up/#dk-latecue">Hot cue fires late</a></li>
-<li><a href="/deck-acting-up/#dk-noquant">Quantize, sync or beat loops do nothing</a></li>
-<li><a href="/laptop-wont-connect/#lc-rb-audio">rekordbox is open, gear is plugged in, no sound</a></li>
-<li><a href="/laptop-wont-connect/#lc-rb-fast">rekordbox plays the track too fast with no sound</a></li>
-<li><a href="/laptop-wont-connect/#lc-rb-mode">No LINK button in rekordbox</a></li>
-<li><a href="/new-or-updated-laptop/#nu-avx-rb">rekordbox will not run on an old laptop</a></li>
-<li><a href="/new-or-updated-laptop/#nu-lib">rekordbox shows "File is Missing" on tracks from a drive</a></li>
-<li><a href="/new-or-updated-laptop/#nu-license">rekordbox 5 license stopped working</a></li>
-<li><a href="/new-or-updated-laptop/#nu-stick73">Stick shows more playlists than before on some decks</a></li>
-<li><a href="/turntables-dvs/#dv-rb-enable">rekordbox ignores the control record</a></li>
-<li><a href="/sync-and-timecode/#sy-beat">A light or video system gets no beat from the decks</a></li>
-<li><a href="/crashed/#cr-rb-close">rekordbox closes right after it opens, on Windows</a></li>
-<li><a href="/crashed/#cr-rb-dll">rekordbox: MFReadWrite.dll is missing</a></li>
-<li><a href="/crashed/#cr-rb-cloud">rekordbox is slow for no reason</a></li>
-<li><a href="/crashed/#cr-rb-spin">rekordbox shows the busy cursor and will not stop</a></li>
-</ul>
-<h3 id="serato">Serato<a class="anchor" href="#serato" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/laptop-wont-connect/#lc-lc6000">Denon DJ LC6000 plugged into a Mac, other controllers stop</a></li>
-<li><a href="/lights-not-responding/#ds-ss-serato">SoundSwitch says Not Connected with Serato open</a></li>
-<li><a href="/lights-not-responding/#ds-ss-mac">SoundSwitch will not connect on a Mac</a></li>
-<li><a href="/lights-not-responding/#ds-ss-onedeck">SoundSwitch follows only one deck</a></li>
-<li><a href="/crashed/#cr-serato-win">Serato DJ Pro crashes as it opens, on Windows</a></li>
-</ul>
-<h3 id="traktor">Traktor<a class="anchor" href="#traktor" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/headphones/#hp-traktor">Traktor: no headphone signal</a></li>
-<li><a href="/laptop-wont-connect/#lc-ni-default">Traktor sees the controller but it does nothing</a></li>
-<li><a href="/laptop-wont-connect/#lc-ni-agent">Traktor controller lights up and Traktor ignores it</a></li>
-<li><a href="/laptop-wont-connect/#lc-ni-old">Old Traktor sound card or controller is dead on a newer Mac</a></li>
-<li><a href="/laptop-wont-connect/#lc-ni-psu">Traktor controller does not light up, or does not start</a></li>
-<li><a href="/new-or-updated-laptop/#nu-routing">Traktor's outputs, sample rate and buffer all went back to default</a></li>
-<li><a href="/new-or-updated-laptop/#nu-phones">Traktor: no headphones after the update, with a controller from another maker</a></li>
-<li><a href="/turntables-dvs/#dv-circle">Traktor scope circle is not round</a></li>
-<li><a href="/turntables-dvs/#dv-onechan">Traktor sees the record, with the left or right channel missing</a></li>
-<li><a href="/turntables-dvs/#dv-skip">Traktor says it is skipping</a></li>
-<li><a href="/turntables-dvs/#dv-wait">Traktor says it is waiting for the signal</a></li>
-<li><a href="/turntables-dvs/#dv-off">Scratch control is switched off in Traktor</a></li>
-<li><a href="/turntables-dvs/#dv-rumble">CDJ-3000 drifts out of sync in Traktor when the bass is heavy</a></li>
-<li><a href="/crashed/#cr-tr-start">Traktor Pro 4 crashes as it opens</a></li>
-<li><a href="/crashed/#cr-tr-load">Traktor 3.9 on an Apple silicon Mac crashes when you load a new track</a></li>
-<li><a href="/crashed/#cr-tr-wave">Traktor Pro 4 waveforms go blurry, then it crashes or drops out</a></li>
-</ul>
-<h3 id="virtualdj">VirtualDJ<a class="anchor" href="#virtualdj" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/no-sound/#ns-vdj-asio">VirtualDJ says "Error in ASIO Sound Driver"</a></li>
-<li><a href="/laptop-wont-connect/#lc-firstapp">App was open before the controller was plugged in</a></li>
-<li><a href="/laptop-wont-connect/#lc-vdj-winerr">VirtualDJ shows a Connection Error on Windows</a></li>
-<li><a href="/laptop-wont-connect/#lc-vdj-asio">VirtualDJ says "Error in ASIO Sound Driver"</a></li>
-<li><a href="/laptop-wont-connect/#lc-vdj-lic">Controller works in VirtualDJ for 10 minutes and stops</a></li>
-<li><a href="/new-or-updated-laptop/#nu-vdjerr">VirtualDJ shows Error on a deck</a></li>
-<li><a href="/crashed/#cr-vdj">VirtualDJ keeps crashing</a></li>
-<li><a href="/crashed/#cr-vdj-reset">VirtualDJ crashes every time it opens</a></li>
-<li><a href="/crashed/#cr-cpu">CPU meter is high in VirtualDJ</a></li>
-</ul>
-<h3 id="djay">djay<a class="anchor" href="#djay" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/no-sound/#ns-djay-route">djay plays from the wrong output, or one deck only in the left or right</a></li>
-<li><a href="/headphones/#hp-djay">djay: no headphones icon in the toolbar</a></li>
-<li><a href="/cutting-out/#co-phone">djay on an iPhone or iPad glitches</a></li>
-<li><a href="/cutting-out/#co-android">djay on Android glitches</a></li>
-<li><a href="/cutting-out/#co-exclusive">djay on Windows drops out</a></li>
-<li><a href="/laptop-wont-connect/#lc-djay-out">djay plays one deck on the left and one on the right</a></li>
-<li><a href="/turntables-dvs/#dv-djay-win">djay on Windows: timecode does nothing</a></li>
-<li><a href="/turntables-dvs/#dv-djay-buf">djay on a Mac: timecode stutters</a></li>
-<li><a href="/crashed/#cr-ipad-hot">iPad running djay stutters and is hot to touch</a></li>
-</ul>
 <h3 id="djuced-and-hercules">DJUCED and Hercules<a class="anchor" href="#djuced-and-hercules" aria-label="Link to this">#</a></h3>
 <ul>
 <li><a href="/headphones/#hp-djuced">DJUCED: no headphone signal</a></li>
@@ -520,17 +694,134 @@ article h3{margin-top:2rem}
 <li><a href="/new-or-updated-laptop/#nu-avx">DJUCED on a cheap laptop: "The application was unable to start correctly (0xc0000142)"</a></li>
 <li><a href="/crashed/#cr-dj-audioeng">DJUCED is stuck on "Initialising Audio Engine"</a></li>
 <li><a href="/crashed/#cr-dj-db">DJUCED is stuck on "Initialising Audio Database"</a></li>
+<li><a href="/controllers/#ct2-novinyl">Wheel only bends the speed. It will not scratch or stop the track</a></li>
+<li><a href="/controllers/#ct2-hercdemo">Hercules Inpulse 300 MK2 only runs a light show</a></li>
+<li><a href="/dj-software/#sw2-dc-miss">DJUCED tracks will not load after folders were moved</a></li>
+<li><a href="/dj-software/#sw2-dc-none">DJUCED loads no files at all on Windows</a></li>
+<li><a href="/dj-software/#sw2-livedrum">Grid is right at the start and wrong later</a></li>
+<li><a href="/dj-software/#sw2-map">Buttons on the controller do the wrong thing</a></li>
+<li><a href="/dj-software/#sw2-djuced-offline">DJUCED mixing features are limited</a></li>
+<li><a href="/dj-software/#sw2-dc-db">DJUCED library misbehaves</a></li>
+<li><a href="/dj-software/#sw2-dc-unsaved">DJUCED on Windows forgets grids and cues</a></li>
+<li><a href="/dj-software/#sw2-tidal-plan">TIDAL does not work in djay or DJUCED</a></li>
+<li><a href="/dj-software/#sw2-norec">Record is gray or refused. djay, rekordbox or DJUCED</a></li>
+<li><a href="/dj-software/#sw2-dc-recgone">DJUCED on Windows recorded and there is no file</a></li>
 </ul>
-<h3 id="technics-and-other-turntables">Technics and other turntables<a class="anchor" href="#technics-and-other-turntables" aria-label="Link to this">#</a></h3>
+<h3 id="elation">Elation<a class="anchor" href="#elation" aria-label="Link to this">#</a></h3>
 <ul>
-<li><a href="/sounds-wrong/#sw-phono-line">Turntable is distorted and the trim does nothing</a></li>
-<li><a href="/hum-and-buzz/#hb-turntable">Hum from one turntable</a></li>
-<li><a href="/turntables-dvs/#tt-nosound">No sound from one turntable</a></li>
-<li><a href="/turntables-dvs/#tt-quiet">Turntable is very quiet and thin</a></li>
-<li><a href="/turntables-dvs/#tt-loud">Turntable is far too loud and distorted</a></li>
-<li><a href="/turntables-dvs/#tt-nopower">Turntable is dead</a></li>
-<li><a href="/turntables-dvs/#dv-crss">PLX-CRSS12 will not play right without the arm</a></li>
-<li><a href="/turntables-dvs/#dv-crss-feel">PLX-CRSS12 platter feels too heavy or too light</a></li>
+<li><a href="/moving-lights/#mv-frozen">One head is frozen and ignores the desk</a></li>
+<li><a href="/moving-lights/#mv-panerr">Pan or tilt error after power-up</a></li>
+<li><a href="/moving-lights/#mv-resets">Elation Proteus Hybrid or ADJ Vizi Beam Hybrid 2R keeps trying to reset</a></li>
+<li><a href="/moving-lights/#mv-stuckup">Elation fixture stuck on Update Wait after a firmware update</a></li>
+<li><a href="/moving-lights/#mv-ballast">Elation Proteus Hybrid shows Ballast Fault</a></li>
+<li><a href="/moving-lights/#mv-lamplife">Elation Proteus Hybrid flashes Replace The Lamp</a></li>
+<li><a href="/moving-lights/#mv-dead1800">Proteus Hybrid or Hydro Beam X2 ignores DMX and only a few menus work</a></li>
+<li><a href="/moving-lights/#mv-colorwrong">Colors look off on one Elation LED fixture</a></li>
+<li><a href="/moving-lights/#mv-flickled">LED fixture flickers</a></li>
+<li><a href="/moving-lights/#mv-nopower">Light is completely dead</a></li>
+<li><a href="/moving-lights/#mv-fuse2">Elation fixture blows its replacement fuse straight away</a></li>
+<li><a href="/moving-lights/#mv-offmenu">You need to set an address with no power</a></li>
+</ul>
+<h3 id="electro-voice">Electro-Voice<a class="anchor" href="#electro-voice" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/pa-and-amps/#gf-ev-hot">Electro-Voice EKX says AMP HOT!</a></li>
+<li><a href="/odd-nights/#on-sun-speaker">Powered speaker cuts out on a hot day</a></li>
+</ul>
+<h3 id="enttec-nodes">ENTTEC nodes<a class="anchor" href="#enttec-nodes" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lights-not-responding/#ln-node-ip">Node is on the network, no output</a></li>
+<li><a href="/lights-flickering/#fl-two">Lights flicker or jump between two looks</a></li>
+<li><a href="/lighting-software/#lw2-devmgr">ENTTEC USB Pro is still not found, Windows</a></li>
+<li><a href="/lighting-software/#lw2-sysrep">ENTTEC USB Pro is still not found, Mac</a></li>
+<li><a href="/lighting-software/#lw2-proled">ENTTEC USB Pro light stays on and never blinks</a></li>
+<li><a href="/lighting-software/#lw2-prooff">ENTTEC USB Pro light stays off</a></li>
+<li><a href="/lighting-software/#lw2-qflick">Windows: flicker with a copy of the ENTTEC Open DMX</a></li>
+<li><a href="/lighting-software/#lw2-mdead">The laptop with the license died</a></li>
+<li><a href="/lighting-software/#lw2-rusb">ENTTEC USB box is not listed</a></li>
+<li><a href="/lighting-software/#lw2-brent">ENTTEC box does nothing</a></li>
+<li><a href="/lighting-software/#lw2-sslist">Your DMX box is not offered</a></li>
+</ul>
+<h3 id="epson-projectors">Epson projectors<a class="anchor" href="#epson-projectors" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/picture-wrong/#pj-ghost">An old picture is still faintly there</a></li>
+</ul>
+<h3 id="etc-eos-and-colorsource">ETC Eos and ColorSource<a class="anchor" href="#etc-eos-and-colorsource" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/moving-lights/#mv-csflash">ETC ColorSource flashes white or a color for an instant</a></li>
+<li><a href="/lighting-software/#lw2-egate">Nomad is in Primary with the dongle, no light</a></li>
+<li><a href="/lighting-software/#lw2-emode">Eos console does not output</a></li>
+<li><a href="/lighting-software/#lw2-eboot">No output after every cold start. Fine once you exit and pick Primary again</a></li>
+<li><a href="/lighting-software/#lw2-eup">Upgrade Dongle does nothing in Eos 3.0</a></li>
+</ul>
+<h3 id="etc-hog">ETC Hog<a class="anchor" href="#etc-hog" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lights-not-responding/#ds-hog">Hog: no Art-Net from the console</a></li>
+</ul>
+<h3 id="generators-and-power-stations">Generators and power stations<a class="anchor" href="#generators-and-power-stations" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/power/#gn-noout">Generator runs, no power</a></li>
+<li><a href="/power/#gn-parallel">Someone wants to feed the building from it</a></li>
+<li><a href="/power/#gn-earth">Tingle from metal on generator power</a></li>
+<li><a href="/power/#gf-hon-rain">It starts to rain on the generator</a></li>
+<li><a href="/power/#gf-eco-over">EcoFlow DELTA Pro: overload icon flashing, sockets dead</a></li>
+<li><a href="/power/#gf-eco-hot">EcoFlow DELTA Pro: high temperature icon flashing</a></li>
+<li><a href="/power/#gf-eco-cold">EcoFlow DELTA Pro will not charge on a cold night</a></li>
+<li><a href="/power/#gf-eco-stays">EcoFlow DELTA Pro alarm is still there after a restart</a></li>
+<li><a href="/power/#gf-eco-rain">EcoFlow DELTA 2 Max at an outdoor party and it starts to rain</a></li>
+</ul>
+<h3 id="grandma3">grandMA3<a class="anchor" href="#grandma3" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lights-not-responding/#ds-ma3-onpc">grandMA3 onPC runs but no DMX comes out</a></li>
+<li><a href="/lights-not-responding/#ds-ma3-enable">grandMA3: Art-Net or sACN is set up, nothing arrives</a></li>
+<li><a href="/lights-not-responding/#ds-ma3-idle">grandMA3 on its own, not in a session, no Art-Net</a></li>
+<li><a href="/lights-not-responding/#ds-ma3-port">grandMA3: a DMX socket does nothing</a></li>
+<li><a href="/sync-and-timecode/#tc-ma-slot">grandMA3 does not get timecode</a></li>
+<li><a href="/sync-and-timecode/#tc-ma-run">grandMA3 keeps running after timecode stops</a></li>
+<li><a href="/sync-and-timecode/#tc-ma-bits">grandMA3: timecode stopped being received after a change</a></li>
+</ul>
+<h3 id="iphone">iPhone<a class="anchor" href="#iphone" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/cutting-out/#co-phone">djay on an iPhone or iPad glitches</a></li>
+<li><a href="/odd-nights/#on-iphone-liquid">iPhone says liquid was detected and will not charge or play out</a></li>
+<li><a href="/odd-nights/#on-phone-hot">iPhone or iPad shows a temperature warning</a></li>
+<li><a href="/odd-nights/#on-cold-phone">iPhone dies in the cold with charge left</a></li>
+<li><a href="/odd-nights/#on-ph-iphonec">iPhone 15 or later, and a headphone cable</a></li>
+<li><a href="/odd-nights/#on-hotspot">Streaming tracks stopped, venue internet is dead</a></li>
+<li><a href="/odd-nights/#on-iphone-gone">iPhone or iPad is missing</a></li>
+</ul>
+<h3 id="jbl-speakers">JBL speakers<a class="anchor" href="#jbl-speakers" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mics/#mi-eon-gain">Mic into a JBL EON700 is very faint</a></li>
+<li><a href="/mics/#mi-duck">Music drops every time the mic picks something up</a></li>
+<li><a href="/pa-and-amps/#pa-one-mute">One powered speaker or one input is silent</a></li>
+</ul>
+<h3 id="lasers-any-make">Lasers, any make<a class="anchor" href="#lasers-any-make" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lasers/#ls-dark">Laser has power and gives no light</a></li>
+<li><a href="/lasers/#ls-blip">Laser stayed off after the power blinked</a></li>
+<li><a href="/lasers/#ls-chain">Every laser in the rig went off together</a></li>
+<li><a href="/lasers/#ls-door">Laser stops when a door opens or somebody steps on a platform</a></li>
+<li><a href="/lasers/#ls-hot">Laser shuts off after a while</a></li>
+<li><a href="/lasers/#ls-camera">Camera or phone acts up after a laser show</a></li>
+<li><a href="/lasers/#ls-eye">Somebody took a beam in the eye</a></li>
+<li><a href="/lasers/#ls-outside">Laser is going out of a window or into the sky</a></li>
+<li><a href="/lasers/#ls-control">Laser is armed and safe, but does not follow the desk</a></li>
+<li><a href="/lighting-software/#lw2-brfix">Some features of a light do nothing</a></li>
+<li><a href="/lighting-software/#lw2-sseffect">Laser or effect light stays off</a></li>
+</ul>
+<h3 id="lightkey">Lightkey<a class="anchor" href="#lightkey" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lighting-software/#lw2-cheapflick">Lights flicker on a cheap USB box when the laptop is busy</a></li>
+<li><a href="/lighting-software/#lw2-l24">Some lights work, others show zero in the DMX Monitor</a></li>
+<li><a href="/lighting-software/#lw2-lbox">USB box is not recognized</a></li>
+<li><a href="/lighting-software/#lw2-lreset">Box was there, then another program took it</a></li>
+<li><a href="/lighting-software/#lw2-lnet">No Art-Net or sACN on macOS 15 or later</a></li>
+<li><a href="/lighting-software/#lw2-lnode">Art-Net node is not found</a></li>
+<li><a href="/lighting-software/#lw2-lmaster">All lights dark, everything looks right</a></li>
+<li><a href="/lighting-software/#lw2-lpreview">A light does the wrong thing on the rig but looks right in the Preview</a></li>
+<li><a href="/lighting-software/#lw2-lother">Show will not open on another Mac</a></li>
+<li><a href="/lighting-software/#lw2-lmove">You must move the license to a spare Mac</a></li>
+<li><a href="/lighting-software/#lw2-clk">Lightkey on the same Mac does not reach the visualizer</a></li>
 </ul>
 <h3 id="mac">Mac<a class="anchor" href="#mac" aria-label="Link to this">#</a></h3>
 <ul>
@@ -567,6 +858,620 @@ article h3{margin-top:2rem}
 <li><a href="/crashed/#cr-tr-load">Traktor 3.9 on an Apple silicon Mac crashes when you load a new track</a></li>
 <li><a href="/crashed/#cr-slow">Everything on a Mac is slow</a></li>
 <li><a href="/stream/#st-macblack">OBS on a Mac: screen capture is black</a></li>
+<li><a href="/mixing-desks/#md-driver">Windows laptop does not see the desk as a sound card</a></li>
+<li><a href="/live-acts/#la-qlic">A cue that worked elsewhere is broken here with License required</a></li>
+<li><a href="/live-acts/#la-qmic">Mic cue is silent</a></li>
+<li><a href="/live-acts/#la-qremote">QLab Remote does not find the Mac</a></li>
+<li><a href="/live-acts/#la-qstutter">Late cues or stuttering playback</a></li>
+<li><a href="/live-acts/#la-msnone">MainStage is silent</a></li>
+<li><a href="/controllers/#ct2-clicks">Clicks and pops on an NS7II with Serato</a></li>
+<li><a href="/controllers/#ct2-one2dead">Rane ONE MKII crossfader has a dead patch at the end</a></li>
+<li><a href="/dj-software/#sw2-en-auto">Engine DJ auto relocate skips some tracks</a></li>
+<li><a href="/dj-software/#sw2-dj-miss">djay Pro for Mac tracks are gray. "Could not load track" or "Track not available"</a></li>
+<li><a href="/dj-software/#sw2-chipmunk">Voices go high or low when you change the speed</a></li>
+<li><a href="/lighting-software/#lw2-sysrep">ENTTEC USB Pro is still not found, Mac</a></li>
+<li><a href="/lighting-software/#lw2-qvcp">Box is not found, or stops, after you installed a driver</a></li>
+<li><a href="/lighting-software/#lw2-lbox">USB box is not recognized</a></li>
+<li><a href="/lighting-software/#lw2-lreset">Box was there, then another program took it</a></li>
+<li><a href="/lighting-software/#lw2-lnet">No Art-Net or sACN on macOS 15 or later</a></li>
+<li><a href="/lighting-software/#lw2-lnode">Art-Net node is not found</a></li>
+<li><a href="/lighting-software/#lw2-lother">Show will not open on another Mac</a></li>
+<li><a href="/lighting-software/#lw2-lmove">You must move the license to a spare Mac</a></li>
+<li><a href="/lighting-software/#lw2-eup">Upgrade Dongle does nothing in Eos 3.0</a></li>
+<li><a href="/lighting-software/#lw2-mmac">EMU v26 acts strangely on an older Mac</a></li>
+<li><a href="/lighting-software/#lw2-brent">ENTTEC box does nothing</a></li>
+<li><a href="/lighting-software/#lw2-cnet">Capture does not see the desk</a></li>
+<li><a href="/lighting-software/#lw2-clk">Lightkey on the same Mac does not reach the visualizer</a></li>
+<li><a href="/video-software/#vs-dot">Orange or green dot in the corner of a Mac's output</a></li>
+<li><a href="/video-software/#vs-saver">Screen saver starts in the middle of the show on a Mac</a></li>
+<li><a href="/video-software/#vs-lock">The Mac wants a password after the screen saver</a></li>
+<li><a href="/video-software/#vs-pop">Messages and pop-ups on the output</a></li>
+<li><a href="/video-software/#vs-lic-madauth">MadMapper cannot reach the server to authorise</a></li>
+<li><a href="/video-software/#vs-mac-perm">Files will not load in VDMX or cannot be relinked</a></li>
+<li><a href="/video-software/#vs-res-pile">Several outputs piled on one screen on a Mac</a></li>
+<li><a href="/video-software/#vs-res-fx">Effects from the old laptop are missing</a></li>
+<li><a href="/video-software/#vs-mac-full">Fullscreen goes wrong on a Mac with two screens</a></li>
+<li><a href="/video-software/#vs-pro-card">Blackmagic output missing on a Mac after an update</a></li>
+<li><a href="/video-software/#vs-pp-mac">Same, PowerPoint on a Mac</a></li>
+<li><a href="/video-software/#vs-key-swap">Same, Keynote</a></li>
+<li><a href="/video-software/#vs-sl-black">Slides went black, app still running</a></li>
+<li><a href="/odd-nights/#on-mac-liquid">Mac says there is liquid in the USB-C port</a></li>
+<li><a href="/odd-nights/#on-mac-hot">Mac laptop in a hot booth</a></li>
+<li><a href="/odd-nights/#on-mac-gone">Mac laptop is missing</a></li>
+<li><a href="/odd-nights/#on-accounts">The laptop is gone for good</a></li>
+</ul>
+<h3 id="madmapper">MadMapper<a class="anchor" href="#madmapper" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-software/#vs-lic-mad">MadMapper watermark, will not save, lights go dark every 30 seconds</a></li>
+<li><a href="/video-software/#vs-lic-madauth">MadMapper cannot reach the server to authorise</a></li>
+<li><a href="/video-software/#vs-mad-bpm">MadMapper animations have stopped</a></li>
+<li><a href="/video-software/#vs-mad-bg">MadMapper shows your photo in the editor, output is black</a></li>
+<li><a href="/video-software/#vs-mad-cam">MadMapper stopped opening a camera</a></li>
+<li><a href="/video-software/#vs-mad-obs">MadMapper crashes on opening, on Windows with OBS installed</a></li>
+</ul>
+<h3 id="madrix">MADRIX<a class="anchor" href="#madrix" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lights-not-responding/#ds-mad-net">MADRIX 5 sends no Art-Net</a></li>
+<li><a href="/lights-not-responding/#ds-mad-add">MADRIX 5 does not list a node</a></li>
+</ul>
+<h3 id="mainstage">MainStage<a class="anchor" href="#mainstage" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/live-acts/#la-msnone">MainStage is silent</a></li>
+</ul>
+<h3 id="martin-and-high-end-systems-haze">Martin and High End Systems haze<a class="anchor" href="#martin-and-high-end-systems-haze" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/haze-and-fog/#hz-silent">High End Systems HQ-100 makes no noise at all when on</a></li>
+<li><a href="/moving-lights/#mv-grind">High End SolaPix 19 hung upside down grinds and comes home to the wrong place</a></li>
+<li><a href="/moving-lights/#mv-drop">High End Lonestar head swings to its stop when power is cut</a></li>
+<li><a href="/moving-lights/#mv-addr001">High End TurboRay goes back to address 001 after a power cycle</a></li>
+</ul>
+<h3 id="martin-moving-lights">Martin moving lights<a class="anchor" href="#martin-moving-lights" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/moving-lights/#mv-wander">MAC 500 effect loses its place</a></li>
+<li><a href="/moving-lights/#mv-safe">Head still works but moves slowly, with a feedback error</a></li>
+<li><a href="/moving-lights/#mv-hot">Lamp was turned off by mistake and will not come back</a></li>
+<li><a href="/moving-lights/#mv-500e">MAC 500 E lamp will not strike after a power cut</a></li>
+<li><a href="/moving-lights/#mv-dimheat">Martin ERA 800 gets dimmer as the night goes on</a></li>
+<li><a href="/moving-lights/#mv-cold">FIXTURE COLD on a Martin Atomic 3000 LED</a></li>
+<li><a href="/moving-lights/#mv-wheel">Gobo or color wheel is stuck or on the wrong one</a></li>
+<li><a href="/moving-lights/#mv-strobehot">Atomic 3000 LED strobe stops, with BEAM TMP CUTOFF, PSU TEMP CUT OFF, UI TEMP CUT OFF or SAFETY LOOP</a></li>
+<li><a href="/moving-lights/#mv-dark">Martin ERA 800 display is black but the light works</a></li>
+<li><a href="/moving-lights/#mv-flash">Display is flashing, with no error</a></li>
+</ul>
+<h3 id="millumin">Millumin<a class="anchor" href="#millumin" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-software/#vs-lic-mil">White lines over Millumin</a></li>
+<li><a href="/video-software/#vs-many">One H.264 clip is fine, three layers stutter</a></li>
+<li><a href="/video-software/#vs-alpha">Logo has a black box behind it</a></li>
+<li><a href="/video-software/#vs-mil-once">Millumin clip ends and the screen goes black</a></li>
+<li><a href="/video-software/#vs-mil-exit">Millumin output vanished after a key press</a></li>
+</ul>
+<h3 id="mixing-station">Mixing Station<a class="anchor" href="#mixing-station" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mixing-desks/#md-sleep">App drops each time the screen goes dark</a></li>
+<li><a href="/mixing-desks/#md-notlisted">App does not find the desk</a></li>
+<li><a href="/mixing-desks/#md-full">One more phone will not connect</a></li>
+<li><a href="/mixing-desks/#md-readonly">Mixing Station shows a WING but changes nothing</a></li>
+<li><a href="/mixing-desks/#md-siapp">Soundcraft Si or Vi does not accept the app</a></li>
+<li><a href="/mixing-desks/#md-jump">Mixing Station on an X32: app keeps jumping to another channel</a></li>
+</ul>
+<h3 id="mixxx">Mixxx<a class="anchor" href="#mixxx" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/dj-software/#sw2-mx-miss">Mixxx tracks are missing after you moved a folder</a></li>
+<li><a href="/dj-software/#sw2-hidden">Mixxx track is not in the library but the file is there</a></li>
+<li><a href="/dj-software/#sw2-bothmove">Both decks change speed when you move one slider</a></li>
+<li><a href="/dj-software/#sw2-chipmunk">Voices go high or low when you change the speed</a></li>
+<li><a href="/dj-software/#sw2-keylater">Song is in the wrong key</a></li>
+<li><a href="/dj-software/#sw2-undo">Wrong track loaded over the playing one</a></li>
+<li><a href="/dj-software/#sw2-layout">Decks, mixer or waveforms vanished</a></li>
+<li><a href="/dj-software/#sw2-space">Whole screen turned into the track list. rekordbox or Mixxx</a></li>
+</ul>
+<h3 id="ndi">NDI<a class="anchor" href="#ndi" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-in/#nd-missing">NDI source is not in the list</a></li>
+<li><a href="/video-in/#nd-offline">NDI source shows in the list and says Offline, or 0x0</a></li>
+<li><a href="/video-in/#nd-wifi">NDI is choppy</a></li>
+<li><a href="/video-in/#nd-full">NDI is fine with one source and breaks with several</a></li>
+<li><a href="/video-in/#nd-fw">NDI connects and no picture comes</a></li>
+<li><a href="/video-in/#nd-group">NDI: two computers see some sources and not others</a></li>
+<li><a href="/video-in/#nd-server">NDI: a source vanished after somebody set up a Discovery Server</a></li>
+<li><a href="/video-in/#nd-screen">NDI Screen Capture runs and nobody sees it</a></li>
+<li><a href="/video-in/#nd-sound">NDI picture without sound</a></li>
+<li><a href="/network-and-wifi/#nw-company">A work laptop does not find NDI sources</a></li>
+</ul>
+<h3 id="numark">Numark<a class="anchor" href="#numark" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/no-sound/#ns-controller-master">Controller, channel fader up, no sound</a></li>
+<li><a href="/headphones/#hp-in-master">The room hears your cue</a></li>
+<li><a href="/sounds-wrong/#sw-slow">Music sounds slow and torn up on a controller</a></li>
+<li><a href="/controllers/#ct2-adapter">Numark NS6II or NS4 FX has the wrong power adapter</a></li>
+<li><a href="/controllers/#ct2-btpop">Bluetooth light flashes and the output pops. Party Mix III or MixTrack Go run from a phone</a></li>
+<li><a href="/controllers/#ct2-btnumark">Party Mix III or MixTrack Go plays nothing over Bluetooth</a></li>
+<li><a href="/controllers/#ct2-btpair">Party Mix III or MixTrack Go is paired, the DJ app does not see it</a></li>
+<li><a href="/controllers/#ct2-clicks">Clicks and pops on an NS7II with Serato</a></li>
+<li><a href="/controllers/#ct2-motoroff">Motor platter stopped, the track plays on</a></li>
+<li><a href="/controllers/#ct2-ns6cal">NS6II wheel misses touches after it was switched on</a></li>
+<li><a href="/controllers/#ct2-slowstart">NS7II tracks start slowly, as if Start Time were at maximum</a></li>
+<li><a href="/controllers/#ct2-scratchcal">Numark Scratch crossfader leaks or drops out</a></li>
+<li><a href="/controllers/#ct2-recall">Levels and pitch are odd after a replug. NS6II</a></li>
+<li><a href="/controllers/#ct2-layer">Buttons work the wrong deck</a></li>
+<li><a href="/controllers/#ct2-numdemo">Mixtrack Platinum lights run by themselves</a></li>
+<li><a href="/controllers/#ct2-ns7demo">NS7II platters and lights move at power on</a></li>
+<li><a href="/controllers/#ct2-mixdemo">Numark MIXDECK screen says PWR ON DEMO</a></li>
+<li><a href="/controllers/#ct2-compmode">All-in-one is plugged into the laptop and nothing happens. Mixstream Pro Go</a></li>
+<li><a href="/controllers/#ct2-ns7fw">NS7II died in the middle of an update</a></li>
+</ul>
+<h3 id="obs">OBS<a class="anchor" href="#obs" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-in/#vi-mac-perm">Mac: camera or capture is black</a></li>
+<li><a href="/video-in/#vi-obs-res">OBS: capture device added, nothing shown</a></li>
+<li><a href="/video-in/#vi-obs-delay">OBS: camera lags or stutters</a></li>
+<li><a href="/video-in/#vi-obs-gone">OBS: camera takes a moment each time you switch scene</a></li>
+<li><a href="/stream/#st-drop">OBS shows dropped frames, or the stream disconnects</a></li>
+<li><a href="/stream/#st-encode">OBS says encoding overloaded, picture is choppy</a></li>
+<li><a href="/stream/#st-noaudio">YouTube says there is no audio stream</a></li>
+<li><a href="/stream/#st-quiet">Picture is live, stream is silent</a></li>
+<li><a href="/stream/#st-blackdc">OBS on a Windows laptop: display capture is black</a></li>
+<li><a href="/stream/#st-macblack">OBS on a Mac: screen capture is black</a></li>
+<li><a href="/stream/#st-antivirus">Stream drops at random on Windows</a></li>
+<li><a href="/stream/#st-window">OBS window capture went blank</a></li>
+<li><a href="/stream/#st-srt">SRT link breaks up</a></li>
+<li><a href="/stream/#st-dynamic">You cannot fix the network tonight</a></li>
+<li><a href="/video-software/#vs-mad-obs">MadMapper crashes on opening, on Windows with OBS installed</a></li>
+</ul>
+<h3 id="obsidian-onyx">Obsidian Onyx<a class="anchor" href="#obsidian-onyx" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lighting-software/#lw2-ofree">Only universe 1 comes out</a></li>
+<li><a href="/lighting-software/#lw2-ousb">Your USB DMX box is not offered</a></li>
+<li><a href="/lighting-software/#lw2-omidi">MIDI, OSC or timecode stopped</a></li>
+<li><a href="/lighting-software/#lw2-owater">A watermark shows on DyLOS pixels</a></li>
+<li><a href="/lighting-software/#lw2-otwo">Two ONYX keys in, no more universes</a></li>
+</ul>
+<h3 id="omnis-duo">OMNIS-DUO<a class="anchor" href="#omnis-duo" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
+</ul>
+<h3 id="opus-quad">OPUS-QUAD<a class="anchor" href="#opus-quad" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
+</ul>
+<h3 id="powerpoint-and-keynote">PowerPoint and Keynote<a class="anchor" href="#powerpoint-and-keynote" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-software/#vs-qt">Video will not play in PowerPoint</a></li>
+<li><a href="/video-software/#vs-vm-slides">vMix will not add a PowerPoint</a></li>
+<li><a href="/video-software/#vs-pp-swap">The audience can see the speaker's notes, PowerPoint on Windows</a></li>
+<li><a href="/video-software/#vs-pp-mac">Same, PowerPoint on a Mac</a></li>
+<li><a href="/video-software/#vs-key-swap">Same, Keynote</a></li>
+<li><a href="/video-software/#vs-pp-end">Desktop or laptop screen appears when the slideshow ends</a></li>
+<li><a href="/video-software/#vs-sl-black">Slides went black, app still running</a></li>
+</ul>
+<h3 id="presonus">PreSonus<a class="anchor" href="#presonus" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mixing-desks/#md-sip">You pressed solo and the room lost everything else</a></li>
+<li><a href="/mixing-desks/#md-slfader">StudioLive: faders do nothing to the room</a></li>
+<li><a href="/mixing-desks/#md-slmaster">StudioLive: the master fader does not change the room</a></li>
+<li><a href="/mixing-desks/#md-faint">Solo is silent with the fader down</a></li>
+<li><a href="/mixing-desks/#md-notalk">Talkback does nothing</a></li>
+</ul>
+<h3 id="propresenter">ProPresenter<a class="anchor" href="#propresenter" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-software/#vs-lic-pro">You have lost access to ProPresenter</a></li>
+<li><a href="/video-software/#vs-avg">Media imports do nothing in ProPresenter, or give a blank slide</a></li>
+<li><a href="/video-software/#vs-pro-layer">Words show on one ProPresenter screen and not the other</a></li>
+<li><a href="/video-software/#vs-pro-key">Lyrics arrive at the switcher on a solid black box</a></li>
+<li><a href="/video-software/#vs-pro-card">Blackmagic output missing on a Mac after an update</a></li>
+</ul>
+<h3 id="qlab">QLab<a class="anchor" href="#qlab" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/live-acts/#la-ltcpa">A harsh screech when a track starts</a></li>
+<li><a href="/live-acts/#la-qx">A cue has a red X</a></li>
+<li><a href="/live-acts/#la-qgroup">A group has a red X and looks fine</a></li>
+<li><a href="/live-acts/#la-qpatch">All audio cues are broken at once</a></li>
+<li><a href="/live-acts/#la-qfile">Cue says Missing audio file</a></li>
+<li><a href="/live-acts/#la-qgrey">Cue runs, no sound</a></li>
+<li><a href="/live-acts/#la-qslash">Cue runs and sends nothing, with a red slashed circle</a></li>
+<li><a href="/live-acts/#la-qred">GO does nothing for a moment, red border</a></li>
+<li><a href="/live-acts/#la-qesc">Everything faded out and stopped</a></li>
+<li><a href="/live-acts/#la-qlic">A cue that worked elsewhere is broken here with License required</a></li>
+<li><a href="/live-acts/#la-qseat">License button is gray</a></li>
+<li><a href="/live-acts/#la-qmic">Mic cue is silent</a></li>
+<li><a href="/live-acts/#la-qtcin">Timecode comes in, cues do not fire</a></li>
+<li><a href="/live-acts/#la-qtcout">Timecode cue runs, the other end sees nothing</a></li>
+<li><a href="/live-acts/#la-qremote">QLab Remote does not find the Mac</a></li>
+<li><a href="/live-acts/#la-qstutter">Late cues or stuttering playback</a></li>
+</ul>
+<h3 id="qlc">QLC+<a class="anchor" href="#qlc" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lighting-software/#lw2-qout">No output</a></li>
+<li><a href="/lighting-software/#lw2-qeuro">Eurolite USB-DMX512 Pro is listed, no output</a></li>
+<li><a href="/lighting-software/#lw2-qvcp">Box is not found, or stops, after you installed a driver</a></li>
+<li><a href="/lighting-software/#lw2-qlinux">Linux: box is listed, no output</a></li>
+<li><a href="/lighting-software/#lw2-qflick">Windows: flicker with a copy of the ENTTEC Open DMX</a></li>
+<li><a href="/lighting-software/#lw2-quni">Art-Net goes to the wrong port on the node</a></li>
+<li><a href="/lighting-software/#lw2-qloop">Art-Net to a program on the same computer fails</a></li>
+<li><a href="/lighting-software/#lw2-qpass">Some levels ignore the QLC+ grand master</a></li>
+<li><a href="/lighting-software/#lw2-qmidi">MIDI pad or program does not press a button</a></li>
+<li><a href="/lighting-software/#lw2-qfeed">MIDI lights on the controller stay dark</a></li>
+<li><a href="/lighting-software/#lw2-qaudio">Sound trigger fires once and never again</a></li>
+<li><a href="/lighting-software/#lw2-qaudio2">Sound trigger moves nothing</a></li>
+<li><a href="/lighting-software/#lw2-mopen">EMU does not find an Open DMX USB</a></li>
+</ul>
+<h3 id="qsc-speakers-and-amps">QSC speakers and amps<a class="anchor" href="#qsc-speakers-and-amps" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mics/#mi-line-speaker">Mic straight into a powered speaker is very faint</a></li>
+<li><a href="/pa-and-amps/#pa-limit-idle">Limit light is on with the gain at zero</a></li>
+</ul>
+<h3 id="rane">Rane<a class="anchor" href="#rane" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/hum-and-buzz/#hb-loop">Steady low hum that comes when you connect two boxes</a></li>
+<li><a href="/hum-and-buzz/#hb-long-rca">Buzz on a long run of RCA cable</a></li>
+<li><a href="/hum-and-buzz/#hb-adaptor">Hum after connecting unbalanced gear to balanced gear</a></li>
+<li><a href="/controllers/#ct2-micoff">Mic is dead. DDJ-FLX10, Rane FOUR or Rane ONE MKII</a></li>
+<li><a href="/controllers/#ct2-micbooth">Mic is in the room, not in the booth. DDJ-REV7, DDJ-FLX6-GT, Rane FOUR or PRIME 4</a></li>
+<li><a href="/controllers/#ct2-eqstems">Rane ONE MKII EQ knobs take out the voice or drums</a></li>
+<li><a href="/controllers/#ct2-cfx">Rane ONE MKII Channel FX knob does nothing</a></li>
+<li><a href="/controllers/#ct2-novinyl">Wheel only bends the speed. It will not scratch or stop the track</a></li>
+<li><a href="/controllers/#ct2-motoroff">Motor platter stopped, the track plays on</a></li>
+<li><a href="/controllers/#ct2-foursens">Rane FOUR wheel too sensitive, or not enough</a></li>
+<li><a href="/controllers/#ct2-cutout">Platter answers on and off. Rane</a></li>
+<li><a href="/controllers/#ct2-striplaunch">Rane ONE track jumps when you brush the strip</a></li>
+<li><a href="/controllers/#ct2-torque">Motor platter feels too strong or too weak</a></li>
+<li><a href="/controllers/#ct2-12flash">Deck buttons keep flashing</a></li>
+<li><a href="/controllers/#ct2-12wrong">It controls the wrong deck</a></li>
+<li><a href="/controllers/#ct2-12warp">The record looks warped</a></li>
+<li><a href="/controllers/#ct2-12usb">TWELVE MKII is not seen by Serato</a></li>
+<li><a href="/controllers/#ct2-12pitch">Pitch fader does not reach full range, or 0 is off center</a></li>
+<li><a href="/controllers/#ct2-assign">Crossfader does not cut some channels. Rane FOUR</a></li>
+<li><a href="/controllers/#ct2-xfoff">Crossfader does nothing on a Rane SYSTEM ONE or Denon DJ SC LIVE 2</a></li>
+<li><a href="/controllers/#ct2-cutlag">DDJ-FLX4, DDJ-FLX10 or Rane FOUR crossfader opens too early or too late</a></li>
+<li><a href="/controllers/#ct2-one2dead">Rane ONE MKII crossfader has a dead patch at the end</a></li>
+<li><a href="/controllers/#ct2-crackle">Channel fader crackles or sticks</a></li>
+<li><a href="/controllers/#ct2-debounce">Rane FOUR buttons do not respond as they should</a></li>
+<li><a href="/controllers/#ct2-oled">Rane FOUR small screens turn inside out</a></li>
+<li><a href="/controllers/#ct2-waveover">Some Rane screens show no track overview</a></li>
+<li><a href="/controllers/#ct2-rane-win">Rane driver will not finish installing on Windows</a></li>
+</ul>
+<h3 id="rcf">RCF<a class="anchor" href="#rcf" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/odd-nights/#on-hung">A speaker hangs by its handle</a></li>
+</ul>
+<h3 id="rekordbox">rekordbox<a class="anchor" href="#rekordbox" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/no-sound/#ns-rekordbox">rekordbox plays, no sound</a></li>
+<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
+<li><a href="/usb-not-reading/#us-noplaylist">Folders and file names, no playlists</a></li>
+<li><a href="/usb-not-reading/#us-old-nolib">New OneLibrary stick shows no playlists on an older deck</a></li>
+<li><a href="/usb-not-reading/#us-wholelib">Playlists vanished from the stick after moving to rekordbox 6</a></li>
+<li><a href="/decks-not-linked/#ln-laptop">rekordbox shows no LINK button</a></li>
+<li><a href="/decks-not-linked/#ln-firewall">rekordbox is in EXPORT mode and still does not link</a></li>
+<li><a href="/decks-not-linked/#ln-nonsecure">rekordbox shows a "Non-secure connection" screen</a></li>
+<li><a href="/decks-not-linked/#ln-mixeds">CDJ-3000X cannot see an old stick in another deck</a></li>
+<li><a href="/decks-not-linked/#ln-sync">SYNC does nothing</a></li>
+<li><a href="/deck-acting-up/#dk-latecue">Hot cue fires late</a></li>
+<li><a href="/deck-acting-up/#dk-noquant">Quantize, sync or beat loops do nothing</a></li>
+<li><a href="/laptop-wont-connect/#lc-rb-audio">rekordbox is open, gear is plugged in, no sound</a></li>
+<li><a href="/laptop-wont-connect/#lc-rb-fast">rekordbox plays the track too fast with no sound</a></li>
+<li><a href="/laptop-wont-connect/#lc-rb-mode">No LINK button in rekordbox</a></li>
+<li><a href="/new-or-updated-laptop/#nu-avx-rb">rekordbox will not run on an old laptop</a></li>
+<li><a href="/new-or-updated-laptop/#nu-lib">rekordbox shows "File is Missing" on tracks from a drive</a></li>
+<li><a href="/new-or-updated-laptop/#nu-license">rekordbox 5 license stopped working</a></li>
+<li><a href="/new-or-updated-laptop/#nu-stick73">Stick shows more playlists than before on some decks</a></li>
+<li><a href="/turntables-dvs/#dv-rb-enable">rekordbox ignores the control record</a></li>
+<li><a href="/sync-and-timecode/#sy-beat">A light or video system gets no beat from the decks</a></li>
+<li><a href="/crashed/#cr-rb-close">rekordbox closes right after it opens, on Windows</a></li>
+<li><a href="/crashed/#cr-rb-dll">rekordbox: MFReadWrite.dll is missing</a></li>
+<li><a href="/crashed/#cr-rb-cloud">rekordbox is slow for no reason</a></li>
+<li><a href="/crashed/#cr-rb-spin">rekordbox shows the busy cursor and will not stop</a></li>
+<li><a href="/controllers/#ct2-cutlag">DDJ-FLX4, DDJ-FLX10 or Rane FOUR crossfader opens too early or too late</a></li>
+<li><a href="/controllers/#ct2-midimode">rekordbox or Serato DJ Pro runs, the controller works like a plain MIDI box</a></li>
+<li><a href="/controllers/#ct2-export">DDJ-FLX10 cannot control rekordbox</a></li>
+<li><a href="/dj-software/#sw2-rb-miss">rekordbox shows (!) next to a track and will not play it</a></li>
+<li><a href="/dj-software/#sw2-rbfilter">rekordbox list is short and the search box is empty</a></li>
+<li><a href="/dj-software/#sw2-rbmaster">rekordbox list changes by itself as you mix</a></li>
+<li><a href="/dj-software/#sw2-gridlock">Grid tools are gray or do nothing</a></li>
+<li><a href="/dj-software/#sw2-livedrum">Grid is right at the start and wrong later</a></li>
+<li><a href="/dj-software/#sw2-syncmaster">Sync pulled the wrong deck</a></li>
+<li><a href="/dj-software/#sw2-syncoff">rekordbox sync drops out when you set a tiny loop</a></li>
+<li><a href="/dj-software/#sw2-snap">Cues land off from where you pressed. rekordbox, or Serato in an older manual</a></li>
+<li><a href="/dj-software/#sw2-chipmunk">Voices go high or low when you change the speed</a></li>
+<li><a href="/dj-software/#sw2-keylater">Song is in the wrong key</a></li>
+<li><a href="/dj-software/#sw2-undo">Wrong track loaded over the playing one</a></li>
+<li><a href="/dj-software/#sw2-noloadplay">App will not load onto a playing deck</a></li>
+<li><a href="/dj-software/#sw2-jumpback">Track jumps ahead after a scratch or loop</a></li>
+<li><a href="/dj-software/#sw2-xf-curve">Crossfader cuts too sharply or too softly</a></li>
+<li><a href="/dj-software/#sw2-gain">One track is much louder or quieter than the rest. rekordbox, Traktor or VirtualDJ</a></li>
+<li><a href="/dj-software/#sw2-layout">Decks, mixer or waveforms vanished</a></li>
+<li><a href="/dj-software/#sw2-space">Whole screen turned into the track list. rekordbox or Mixxx</a></li>
+<li><a href="/dj-software/#sw2-keysdead">Keyboard shortcuts do nothing</a></li>
+<li><a href="/dj-software/#sw2-rb-restore">rekordbox library is empty or wrong</a></li>
+<li><a href="/dj-software/#sw2-rb-noexport">rekordbox streaming tracks cannot go to a stick, a sampler or EXPORT mode</a></li>
+<li><a href="/dj-software/#sw2-norec">Record is gray or refused. djay, rekordbox or DJUCED</a></li>
+<li><a href="/dj-software/#sw2-rb-rec">rekordbox will not record the mix</a></li>
+<li><a href="/dj-software/#sw2-rbstems">Stems take a long time in rekordbox 7.3</a></li>
+<li><a href="/lighting-software/#lw2-ssrb">rekordbox will not link to SoundSwitch</a></li>
+</ul>
+<h3 id="reloop">Reloop<a class="anchor" href="#reloop" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/controllers/#ct2-novinyl">Wheel only bends the speed. It will not scratch or stop the track</a></li>
+</ul>
+<h3 id="resolume">Resolume<a class="anchor" href="#resolume" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/laptop-wont-connect/#lc-midi-resolume">Resolume does not get MIDI on Windows 11</a></li>
+<li><a href="/black-screen/#bs-dock">System sees the screen, Resolume's output on it is black</a></li>
+<li><a href="/black-screen/#bs-res-full">Resolume is running, output screen shows the desktop</a></li>
+<li><a href="/black-screen/#bs-res-ui">Resolume's output has covered the controls</a></li>
+<li><a href="/picture-wrong/#pw-swap">Output is on the wrong screen</a></li>
+<li><a href="/picture-wrong/#pw-fps">Video stutters</a></li>
+<li><a href="/video-in/#vi-sound">Camera picture is there, no sound in Resolume</a></li>
+<li><a href="/sync-and-timecode/#tc-clip">Resolume: SMPTE is not offered on a clip</a></li>
+<li><a href="/sync-and-timecode/#tc-nothing">Resolume: timecode runs and nothing shows</a></li>
+<li><a href="/sync-and-timecode/#sy-pio-none">Resolume shows no Pioneer players</a></li>
+<li><a href="/sync-and-timecode/#sy-pio-wifi">Resolume finds no players, and Wi-Fi is on as well</a></li>
+<li><a href="/sync-and-timecode/#sy-osc">OSC does nothing in Resolume</a></li>
+<li><a href="/stream/#st-interlace">Lines or other marks on the stream</a></li>
+<li><a href="/lighting-software/#lw2-ravenue">There is no DMX output option</a></li>
+<li><a href="/lighting-software/#lw2-rbig">It struggles with many universes</a></li>
+<li><a href="/video-software/#vs-nvicon">Small Nvidia icons over a Resolume output</a></li>
+<li><a href="/video-software/#vs-lic-res">Resolume logo on the output now and then, and a robot voice in the sound</a></li>
+<li><a href="/video-software/#vs-lic-off">Resolume was registered and the logo came back</a></li>
+<li><a href="/video-software/#vs-choppy">Clip stutters in Resolume</a></li>
+<li><a href="/video-software/#vs-alpha">Logo has a black box behind it</a></li>
+<li><a href="/video-software/#vs-halo">Dark or light edge round a cut-out</a></li>
+<li><a href="/video-software/#vs-codecpack">Video apps misbehave after a codec pack went on</a></li>
+<li><a href="/video-software/#vs-red">Clips are red and will not play in Resolume</a></li>
+<li><a href="/video-software/#vs-res-hang">Resolume freezes the moment you go fullscreen, on an ASUS or MSI laptop</a></li>
+<li><a href="/video-software/#vs-res-optimus">Frame rate falls a lot when output goes to an external screen, on an Nvidia laptop</a></li>
+<li><a href="/video-software/#vs-res-pile">Several outputs piled on one screen on a Mac</a></li>
+<li><a href="/video-software/#vs-res-fx">Effects from the old laptop are missing</a></li>
+<li><a href="/video-software/#vs-adv-list">Your display is not in the list</a></li>
+<li><a href="/video-software/#vs-notch-load">Output pauses when a Notch block loads in Resolume</a></li>
+</ul>
+<h3 id="rmx-1000-and-rmx-ignite">RMX-1000 and RMX-IGNITE<a class="anchor" href="#rmx-1000-and-rmx-ignite" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mixer-button/#mx-rmx">The RMX or other effects unit is on and does nothing</a></li>
+<li><a href="/controllers/#ct2-static">Controller or RMX-1000 froze after a static shock</a></li>
+<li><a href="/controllers/#ct2-ig-usb">RMX-IGNITE passes no sound on its analog plugs</a></li>
+<li><a href="/controllers/#ct2-ig-dark">RMX-IGNITE went to sleep and AUTO (WAKE UP) is lit</a></li>
+<li><a href="/controllers/#ct2-ig-nofx">RMX-IGNITE levers and isolators do nothing</a></li>
+<li><a href="/controllers/#ct2-ig-loop">A sample will not stop on an RMX-IGNITE</a></li>
+<li><a href="/controllers/#ct2-ig-long">RMX-IGNITE will not load a sound</a></li>
+<li><a href="/controllers/#ct2-ig-clip">RMX-IGNITE distorts</a></li>
+<li><a href="/controllers/#ct2-rmx-lvl">RMX-1000 is distorted, or much too loud or quiet</a></li>
+<li><a href="/controllers/#ct2-rmx-bpm">RMX-1000 echoes are out of time</a></li>
+<li><a href="/moving-lights/#mv-nolink">LumenRadio CRMX Outdoor receiver will not link</a></li>
+<li><a href="/moving-lights/#mv-lostlink">CRMX Outdoor receiver was linked, now RF Link is flashing fast</a></li>
+<li><a href="/moving-lights/#mv-unall">Every wireless light dropped at once</a></li>
+<li><a href="/moving-lights/#mv-steal">Your lights follow someone else's desk</a></li>
+<li><a href="/moving-lights/#mv-somew">Some wireless lights answer, some do not</a></li>
+<li><a href="/moving-lights/#mv-linkdata">Link light is good, no control</a></li>
+</ul>
+<h3 id="robe">Robe<a class="anchor" href="#robe" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/moving-lights/#mv-panerr">Pan or tilt error after power-up</a></li>
+<li><a href="/moving-lights/#mv-lock">Head on the ground will not turn, straight after load-in</a></li>
+<li><a href="/moving-lights/#mv-noignite">Lamp never lights and an error shows</a></li>
+<li><a href="/moving-lights/#mv-lampoff">Lamp goes out in the middle of the show</a></li>
+<li><a href="/moving-lights/#mv-filter">Robe Esprite or Pointe says the air filters need cleaning</a></li>
+<li><a href="/moving-lights/#mv-fan">A fan error is showing</a></li>
+<li><a href="/moving-lights/#mv-smell">First time on, a new Robe Esprite smells or smokes a little</a></li>
+<li><a href="/moving-lights/#mv-condens">Lights just came in from the cold</a></li>
+<li><a href="/moving-lights/#mv-battmsg">Robe Esprite says Recharge The battery</a></li>
+<li><a href="/moving-lights/#mv-dled">LED or moving light flickers or acts odd on a dimmer pack</a></li>
+<li><a href="/moving-lights/#mv-ohbad">A light hangs crooked, a clamp looks loose, or a safety bond is off</a></li>
+</ul>
+<h3 id="sennheiser">Sennheiser<a class="anchor" href="#sennheiser" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mics/#gf-sen-red">Sennheiser EW-D receiver: LINK is steady red</a></li>
+<li><a href="/mics/#gf-sen-redfl">Sennheiser EW-D receiver: LINK flashes red</a></li>
+<li><a href="/mics/#gf-sen-yellow">Sennheiser EW-D receiver: LINK is steady yellow, no sound</a></li>
+<li><a href="/mics/#gf-sen-yelfl">Sennheiser EW-D receiver: LINK flashes yellow</a></li>
+<li><a href="/mics/#gf-sen-6000">Sennheiser Digital 6000 shows Low Signal</a></li>
+<li><a href="/mics/#gf-sen-6bat">Sennheiser Digital 6000 shows Low Battery</a></li>
+<li><a href="/mics/#gf-pack-drop">Belt pack cuts out</a></li>
+<li><a href="/live-acts/#la-iemsenn">Sennheiser G4: RF Mute warning on the transmitter, pack hears nothing</a></li>
+<li><a href="/live-acts/#la-iemmono">Sennheiser G4: one side only with one send</a></li>
+<li><a href="/live-acts/#la-iemlock">Pack or rack will not take settings</a></li>
+<li><a href="/live-acts/#la-iemloud">Performer says the ears are painfully loud</a></li>
+</ul>
+<h3 id="serato">Serato<a class="anchor" href="#serato" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/laptop-wont-connect/#lc-lc6000">Denon DJ LC6000 plugged into a Mac, other controllers stop</a></li>
+<li><a href="/lights-not-responding/#ds-ss-serato">SoundSwitch says Not Connected with Serato open</a></li>
+<li><a href="/lights-not-responding/#ds-ss-mac">SoundSwitch will not connect on a Mac</a></li>
+<li><a href="/lights-not-responding/#ds-ss-onedeck">SoundSwitch follows only one deck</a></li>
+<li><a href="/crashed/#cr-serato-win">Serato DJ Pro crashes as it opens, on Windows</a></li>
+<li><a href="/controllers/#ct2-double">Everything sounds doubled or has an echo. Serato</a></li>
+<li><a href="/controllers/#ct2-clicks">Clicks and pops on an NS7II with Serato</a></li>
+<li><a href="/controllers/#ct2-slowstart">NS7II tracks start slowly, as if Start Time were at maximum</a></li>
+<li><a href="/controllers/#ct2-12usb">TWELVE MKII is not seen by Serato</a></li>
+<li><a href="/controllers/#ct2-xfserato">Crossfader does nothing in Serato DJ Lite or Pro</a></li>
+<li><a href="/controllers/#ct2-one2dead">Rane ONE MKII crossfader has a dead patch at the end</a></li>
+<li><a href="/controllers/#ct2-midimode">rekordbox or Serato DJ Pro runs, the controller works like a plain MIDI box</a></li>
+<li><a href="/controllers/#ct2-numdemo">Mixtrack Platinum lights run by themselves</a></li>
+<li><a href="/controllers/#ct2-waveover">Some Rane screens show no track overview</a></li>
+<li><a href="/controllers/#ct2-practice">Serato is open with the controller plugged in, but shows no decks for it</a></li>
+<li><a href="/dj-software/#sw2-se-miss">Serato tracks turn red</a></li>
+<li><a href="/dj-software/#sw2-prepare">Serato Prepare panel is empty</a></li>
+<li><a href="/dj-software/#sw2-searchtext">Most of the tracks vanished from the list</a></li>
+<li><a href="/dj-software/#sw2-bothmove">Both decks change speed when you move one slider</a></li>
+<li><a href="/dj-software/#sw2-nosyncbtn">Serato has no Sync button</a></li>
+<li><a href="/dj-software/#sw2-snap">Cues land off from where you pressed. rekordbox, or Serato in an older manual</a></li>
+<li><a href="/dj-software/#sw2-undo">Wrong track loaded over the playing one</a></li>
+<li><a href="/dj-software/#sw2-jumpback">Track jumps ahead after a scratch or loop</a></li>
+<li><a href="/dj-software/#sw2-xf-off">Crossfader does nothing in Serato or VirtualDJ</a></li>
+<li><a href="/dj-software/#sw2-xf-rev">Crossfader works backward in Serato or VirtualDJ</a></li>
+<li><a href="/dj-software/#sw2-safety">Serato turntable or player dies mid-track</a></li>
+<li><a href="/dj-software/#sw2-keysdead">Keyboard shortcuts do nothing</a></li>
+</ul>
+<h3 id="shure-wireless">Shure wireless<a class="anchor" href="#shure-wireless" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mics/#mi-wl-nolink">Wireless mic is on, receiver shows no signal</a></li>
+<li><a href="/mics/#mi-wl-batt">Wireless mic dead, or its light flashes red</a></li>
+<li><a href="/mics/#mi-wl-batt-lies">Battery meter said full and it died</a></li>
+<li><a href="/mics/#mi-wl-fail">Shure QLX-D receiver shows FAIL</a></li>
+<li><a href="/live-acts/#la-iemnone">Shure PSM300: no sound in the pack</a></li>
+<li><a href="/live-acts/#la-iemlock">Pack or rack will not take settings</a></li>
+</ul>
+<h3 id="soundcraft">Soundcraft<a class="anchor" href="#soundcraft" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/mixing-desks/#md-sip">You pressed solo and the room lost everything else</a></li>
+<li><a href="/mixing-desks/#md-insert">Channel meters at the input and dies after it</a></li>
+<li><a href="/mixing-desks/#md-phase">Two mics or two copies of one source nearly cancel</a></li>
+<li><a href="/mixing-desks/#md-mutegroup">Channel looks on but is silent, or its mute light flashes</a></li>
+<li><a href="/mixing-desks/#md-faint">Solo is silent with the fader down</a></li>
+<li><a href="/mixing-desks/#md-siapp">Soundcraft Si or Vi does not accept the app</a></li>
+<li><a href="/mixing-desks/#md-uihot">Ui24R shows Connecting again and again</a></li>
+</ul>
+<h3 id="soundswitch">SoundSwitch<a class="anchor" href="#soundswitch" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/lights-not-responding/#ds-ss-serato">SoundSwitch says Not Connected with Serato open</a></li>
+<li><a href="/lights-not-responding/#ds-ss-mac">SoundSwitch will not connect on a Mac</a></li>
+<li><a href="/lights-not-responding/#ds-ss-onedeck">SoundSwitch follows only one deck</a></li>
+<li><a href="/lighting-software/#lw2-ssdet">DMX interface is not detected</a></li>
+<li><a href="/lighting-software/#lw2-sslist">Your DMX box is not offered</a></li>
+<li><a href="/lighting-software/#lw2-ssedit">Lights work in Edit Mode, not in Performance Mode</a></li>
+<li><a href="/lighting-software/#lw2-sseffect">Laser or effect light stays off</a></li>
+<li><a href="/lighting-software/#lw2-ssmic">BPM detection hears nothing from the laptop mic</a></li>
+<li><a href="/lighting-software/#lw2-ssmidi">Windows: controller works in the DJ program or SoundSwitch, not both</a></li>
+<li><a href="/lighting-software/#lw2-ssmove">Project will not open on another laptop</a></li>
+<li><a href="/lighting-software/#lw2-ssapps">Traktor or djay will not run scripted tracks</a></li>
+<li><a href="/lighting-software/#lw2-ssrb">rekordbox will not link to SoundSwitch</a></li>
+</ul>
+<h3 id="technics-and-other-turntables">Technics and other turntables<a class="anchor" href="#technics-and-other-turntables" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/sounds-wrong/#sw-phono-line">Turntable is distorted and the trim does nothing</a></li>
+<li><a href="/hum-and-buzz/#hb-turntable">Hum from one turntable</a></li>
+<li><a href="/turntables-dvs/#tt-nosound">No sound from one turntable</a></li>
+<li><a href="/turntables-dvs/#tt-quiet">Turntable is very quiet and thin</a></li>
+<li><a href="/turntables-dvs/#tt-loud">Turntable is far too loud and distorted</a></li>
+<li><a href="/turntables-dvs/#tt-nopower">Turntable is dead</a></li>
+<li><a href="/turntables-dvs/#dv-crss">PLX-CRSS12 will not play right without the arm</a></li>
+<li><a href="/turntables-dvs/#dv-crss-feel">PLX-CRSS12 platter feels too heavy or too light</a></li>
+<li><a href="/controllers/#ct2-s4ttmode">Kontrol S4 MK3 wheels spin by themselves</a></li>
+<li><a href="/dj-software/#sw2-timecode">Traktor deck has no turntable buttons</a></li>
+<li><a href="/dj-software/#sw2-safety">Serato turntable or player dies mid-track</a></li>
+<li><a href="/odd-nights/#on-cold-in">Gear has just come in from the cold</a></li>
+</ul>
+<h3 id="touchdesigner">TouchDesigner<a class="anchor" href="#touchdesigner" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-software/#vs-lic-td">TouchDesigner output stuck at 1280 x 1280</a></li>
+<li><a href="/video-software/#vs-td-perf">TouchDesigner shows its network on the big screen</a></li>
+<li><a href="/video-software/#vs-td-grey">Black picture with a gray square, bottom right, in TouchDesigner</a></li>
+<li><a href="/video-software/#vs-td-slow">TouchDesigner drops frames</a></li>
+</ul>
+<h3 id="traktor">Traktor<a class="anchor" href="#traktor" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/headphones/#hp-traktor">Traktor: no headphone signal</a></li>
+<li><a href="/laptop-wont-connect/#lc-ni-default">Traktor sees the controller but it does nothing</a></li>
+<li><a href="/laptop-wont-connect/#lc-ni-agent">Traktor controller lights up and Traktor ignores it</a></li>
+<li><a href="/laptop-wont-connect/#lc-ni-old">Old Traktor sound card or controller is dead on a newer Mac</a></li>
+<li><a href="/laptop-wont-connect/#lc-ni-psu">Traktor controller does not light up, or does not start</a></li>
+<li><a href="/new-or-updated-laptop/#nu-routing">Traktor's outputs, sample rate and buffer all went back to default</a></li>
+<li><a href="/new-or-updated-laptop/#nu-phones">Traktor: no headphones after the update, with a controller from another maker</a></li>
+<li><a href="/turntables-dvs/#dv-circle">Traktor scope circle is not round</a></li>
+<li><a href="/turntables-dvs/#dv-onechan">Traktor sees the record, with the left or right channel missing</a></li>
+<li><a href="/turntables-dvs/#dv-skip">Traktor says it is skipping</a></li>
+<li><a href="/turntables-dvs/#dv-wait">Traktor says it is waiting for the signal</a></li>
+<li><a href="/turntables-dvs/#dv-off">Scratch control is switched off in Traktor</a></li>
+<li><a href="/turntables-dvs/#dv-rumble">CDJ-3000 drifts out of sync in Traktor when the bass is heavy</a></li>
+<li><a href="/sync-and-timecode/#gf-tr-nolink">Traktor has no LINK button</a></li>
+<li><a href="/sync-and-timecode/#gf-tr-tempo">Traktor in Link: the tempo will not move from a deck</a></li>
+<li><a href="/sync-and-timecode/#gf-tr-drift">Traktor drifts slowly away from a Link session</a></li>
+<li><a href="/sync-and-timecode/#gf-tr-bar">Traktor and Link: beats match, bars do not</a></li>
+<li><a href="/sync-and-timecode/#gf-tr-clock">Traktor sends no MIDI clock</a></li>
+<li><a href="/sync-and-timecode/#gf-tr-extlink">Traktor ignores incoming MIDI clock</a></li>
+<li><a href="/crashed/#cr-tr-start">Traktor Pro 4 crashes as it opens</a></li>
+<li><a href="/crashed/#cr-tr-load">Traktor 3.9 on an Apple silicon Mac crashes when you load a new track</a></li>
+<li><a href="/crashed/#cr-tr-wave">Traktor Pro 4 waveforms go blurry, then it crashes or drops out</a></li>
+<li><a href="/controllers/#ct2-s3sens">Kontrol S2 MK3 or S3 wheel misses touches</a></li>
+<li><a href="/controllers/#ct2-oldjog">Kontrol S2 or S4, MK1 or MK2. Pushing the wheel does nothing</a></li>
+<li><a href="/controllers/#ct2-knobdrift">Screen knob moves alone or does not match. Traktor Kontrol</a></li>
+<li><a href="/controllers/#ct2-fx1">First effect button on a Traktor Kontrol is dead</a></li>
+<li><a href="/controllers/#ct2-s4blank">Kontrol S4 MK3 displays are blank on Windows 10</a></li>
+<li><a href="/controllers/#ct2-s4flicker">Traktor Kontrol displays flicker on Windows, or the laptop waveform stutters</a></li>
+<li><a href="/controllers/#ct2-s4standalone">Kontrol S4 MK3 stops mixing outside gear once a laptop is on it</a></li>
+<li><a href="/dj-software/#sw2-tr-miss">Traktor says a track could not be played, and a yellow mark appears</a></li>
+<li><a href="/dj-software/#sw2-m4a">M4A tracks play at the wrong level on Windows 11</a></li>
+<li><a href="/dj-software/#sw2-history">Traktor History is empty after a restart</a></li>
+<li><a href="/dj-software/#sw2-gridlock">Grid tools are gray or do nothing</a></li>
+<li><a href="/dj-software/#sw2-tr-tempo">Traktor tempo fader does nothing</a></li>
+<li><a href="/dj-software/#sw2-noloadplay">App will not load onto a playing deck</a></li>
+<li><a href="/dj-software/#sw2-xf-curve">Crossfader cuts too sharply or too softly</a></li>
+<li><a href="/dj-software/#sw2-gain">One track is much louder or quieter than the rest. rekordbox, Traktor or VirtualDJ</a></li>
+<li><a href="/dj-software/#sw2-trgain">Traktor gain knob shows a number you did not set</a></li>
+<li><a href="/dj-software/#sw2-fxsilent">Traktor effect is on and you hear nothing</a></li>
+<li><a href="/dj-software/#sw2-timecode">Traktor deck has no turntable buttons</a></li>
+<li><a href="/dj-software/#sw2-layout">Decks, mixer or waveforms vanished</a></li>
+<li><a href="/dj-software/#sw2-trsettings">Traktor lost its look, mappings or audio setup</a></li>
+<li><a href="/dj-software/#sw2-tr-restore">Traktor collection or playlists are gone</a></li>
+<li><a href="/dj-software/#sw2-tr-root">Traktor "Could not initialize Traktor with root directory"</a></li>
+<li><a href="/dj-software/#sw2-wifi">Streaming tracks load slowly or break up in Traktor</a></li>
+<li><a href="/dj-software/#sw2-beatport">Beatport in Traktor crashes, fails or loads nothing</a></li>
+<li><a href="/dj-software/#sw2-tr-recsil">Traktor recording is silent</a></li>
+<li><a href="/dj-software/#sw2-analyzing">Traktor skips while you play</a></li>
+<li><a href="/dj-software/#sw2-stemslow">Stems take a long time in Traktor</a></li>
+<li><a href="/lighting-software/#lw2-ssapps">Traktor or djay will not run scripted tracks</a></li>
+</ul>
+<h3 id="ups-any-make">UPS, any make<a class="anchor" href="#ups-any-make" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/power/#up-over">UPS went off and its breaker button is sticking out</a></li>
+<li><a href="/power/#up-noon">UPS will not turn on</a></li>
+<li><a href="/power/#up-half">Half of what is on the UPS died</a></li>
+<li><a href="/power/#up-beep">UPS beeps</a></li>
+<li><a href="/power/#gf-tl-beep">Tripp Lite UPS gives four short beeps, a pause, then again</a></li>
+<li><a href="/power/#gf-tl-fault">Tripp Lite UPS shows FAULT after its self-test and beeps once a minute</a></li>
+<li><a href="/power/#gf-tl-replace">Tripp Lite UPS shows REPLACE after its self-test</a></li>
+<li><a href="/power/#gf-tl-short">Tripp Lite SmartOnline: OVERLOAD is flashing</a></li>
+</ul>
+<h3 id="vdmx">VDMX<a class="anchor" href="#vdmx" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/black-screen/#bs-vdmx">VDMX: output does not show on the second screen</a></li>
+<li><a href="/picture-wrong/#pw-fps">Video stutters</a></li>
+<li><a href="/video-in/#vi-busy">Card works in one app and is black in the other</a></li>
+<li><a href="/video-in/#vi-format">Blackmagic card ignores a laptop or camera</a></li>
+<li><a href="/video-in/#vi-dir">Blackmagic box does input or output, no input</a></li>
+<li><a href="/video-in/#vi-hdcp">Blackmagic card is black from a disc player or cable box</a></li>
+<li><a href="/video-in/#vi-mac-perm">Mac: camera or capture is black</a></li>
+<li><a href="/video-in/#nd-wifi">NDI is choppy</a></li>
+<li><a href="/network-and-wifi/#wf-art">Lights over Wi-Fi are choppy</a></li>
+<li><a href="/sync-and-timecode/#sy-link-none">Link apps do not find each other</a></li>
+<li><a href="/sync-and-timecode/#sy-osc-local">OSC works on one computer and not from another</a></li>
+<li><a href="/video-software/#vs-many">One H.264 clip is fine, three layers stutter</a></li>
+<li><a href="/video-software/#vs-mac-perm">Files will not load in VDMX or cannot be relinked</a></li>
+</ul>
+<h3 id="virtualdj">VirtualDJ<a class="anchor" href="#virtualdj" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/no-sound/#ns-vdj-asio">VirtualDJ says "Error in ASIO Sound Driver"</a></li>
+<li><a href="/laptop-wont-connect/#lc-firstapp">App was open before the controller was plugged in</a></li>
+<li><a href="/laptop-wont-connect/#lc-vdj-winerr">VirtualDJ shows a Connection Error on Windows</a></li>
+<li><a href="/laptop-wont-connect/#lc-vdj-asio">VirtualDJ says "Error in ASIO Sound Driver"</a></li>
+<li><a href="/laptop-wont-connect/#lc-vdj-lic">Controller works in VirtualDJ for 10 minutes and stops</a></li>
+<li><a href="/new-or-updated-laptop/#nu-vdjerr">VirtualDJ shows Error on a deck</a></li>
+<li><a href="/crashed/#cr-vdj">VirtualDJ keeps crashing</a></li>
+<li><a href="/crashed/#cr-vdj-reset">VirtualDJ crashes every time it opens</a></li>
+<li><a href="/crashed/#cr-cpu">CPU meter is high in VirtualDJ</a></li>
+<li><a href="/dj-software/#sw2-vdjtype">VirtualDJ list jumps to nothing when you press a key</a></li>
+<li><a href="/dj-software/#sw2-bothmove">Both decks change speed when you move one slider</a></li>
+<li><a href="/dj-software/#sw2-noloadplay">App will not load onto a playing deck</a></li>
+<li><a href="/dj-software/#sw2-xf-off">Crossfader does nothing in Serato or VirtualDJ</a></li>
+<li><a href="/dj-software/#sw2-xf-rev">Crossfader works backward in Serato or VirtualDJ</a></li>
+<li><a href="/dj-software/#sw2-gain">One track is much louder or quieter than the rest. rekordbox, Traktor or VirtualDJ</a></li>
+<li><a href="/dj-software/#sw2-sandbox">VirtualDJ. You hear the mix, the room hears something else</a></li>
+<li><a href="/dj-software/#sw2-shopdemo">VirtualDJ cannot be closed and settings reset every 5 minutes</a></li>
+<li><a href="/dj-software/#sw2-layout">Decks, mixer or waveforms vanished</a></li>
+<li><a href="/dj-software/#sw2-hidename">VirtualDJ hides the title and artist</a></li>
+<li><a href="/dj-software/#sw2-map">Buttons on the controller do the wrong thing</a></li>
+<li><a href="/dj-software/#sw2-vdj-restore">VirtualDJ library or settings are wrong</a></li>
+</ul>
+<h3 id="vmix">vMix<a class="anchor" href="#vmix" aria-label="Link to this">#</a></h3>
+<ul>
+<li><a href="/video-software/#vs-cursor">Mouse pointer sitting on a vMix output</a></li>
+<li><a href="/video-software/#vs-vm-screen">vMix fullscreen lands on the wrong display</a></li>
+<li><a href="/video-software/#vs-vm-black">Output window in vMix looks fine, the screen is black</a></li>
+<li><a href="/video-software/#vs-vm-frozen">Camera is stuck on one frame in vMix</a></li>
+<li><a href="/video-software/#vs-vm-tear">Flickering lines across the middle of moving video</a></li>
+<li><a href="/video-software/#vs-vm-alert">vMix warns about GPU or CPU</a></li>
+<li><a href="/video-software/#vs-vm-slides">vMix will not add a PowerPoint</a></li>
 </ul>
 <h3 id="windows-laptops">Windows laptops<a class="anchor" href="#windows-laptops" aria-label="Link to this">#</a></h3>
 <ul>
@@ -606,161 +1511,109 @@ article h3{margin-top:2rem}
 <li><a href="/crashed/#cr-dj-audioeng">DJUCED is stuck on "Initialising Audio Engine"</a></li>
 <li><a href="/stream/#st-blackdc">OBS on a Windows laptop: display capture is black</a></li>
 <li><a href="/stream/#st-antivirus">Stream drops at random on Windows</a></li>
+<li><a href="/mixing-desks/#md-driver">Windows laptop does not see the desk as a sound card</a></li>
+<li><a href="/live-acts/#la-lnone">Meters move, nothing leaves the laptop</a></li>
+<li><a href="/controllers/#ct2-s4blank">Kontrol S4 MK3 displays are blank on Windows 10</a></li>
+<li><a href="/controllers/#ct2-s4flicker">Traktor Kontrol displays flicker on Windows, or the laptop waveform stutters</a></li>
+<li><a href="/controllers/#ct2-compmode">All-in-one is plugged into the laptop and nothing happens. Mixstream Pro Go</a></li>
+<li><a href="/controllers/#ct2-rane-win">Rane driver will not finish installing on Windows</a></li>
+<li><a href="/dj-software/#sw2-dc-none">DJUCED loads no files at all on Windows</a></li>
+<li><a href="/dj-software/#sw2-m4a">M4A tracks play at the wrong level on Windows 11</a></li>
+<li><a href="/dj-software/#sw2-keysdead">Keyboard shortcuts do nothing</a></li>
+<li><a href="/dj-software/#sw2-en-music">Engine DJ "Your Music folder can't be accessed" on Windows</a></li>
+<li><a href="/dj-software/#sw2-dc-unsaved">DJUCED on Windows forgets grids and cues</a></li>
+<li><a href="/dj-software/#sw2-dc-recgone">DJUCED on Windows recorded and there is no file</a></li>
+<li><a href="/lighting-software/#lw2-devmgr">ENTTEC USB Pro is still not found, Windows</a></li>
+<li><a href="/lighting-software/#lw2-qvcp">Box is not found, or stops, after you installed a driver</a></li>
+<li><a href="/lighting-software/#lw2-qflick">Windows: flicker with a copy of the ENTTEC Open DMX</a></li>
+<li><a href="/lighting-software/#lw2-ekey">Nomad only offers Offline w/ Viz, Mirror, Offline and Settings</a></li>
+<li><a href="/lighting-software/#lw2-eup">Upgrade Dongle does nothing in Eos 3.0</a></li>
+<li><a href="/lighting-software/#lw2-ssmidi">Windows: controller works in the DJ program or SoundSwitch, not both</a></li>
+<li><a href="/lighting-software/#lw2-csame">Desk software on the same Windows PC is not seen, no network plugged in</a></li>
+<li><a href="/video-software/#vs-pop">Messages and pop-ups on the output</a></li>
+<li><a href="/video-software/#vs-res-optimus">Frame rate falls a lot when output goes to an external screen, on an Nvidia laptop</a></li>
+<li><a href="/video-software/#vs-res-fx">Effects from the old laptop are missing</a></li>
+<li><a href="/video-software/#vs-mad-obs">MadMapper crashes on opening, on Windows with OBS installed</a></li>
+<li><a href="/video-software/#vs-pp-swap">The audience can see the speaker's notes, PowerPoint on Windows</a></li>
+<li><a href="/video-software/#vs-sl-black">Slides went black, app still running</a></li>
+<li><a href="/video-software/#vs-pp-big">Slides are huge or tiny on the second screen</a></li>
+<li><a href="/odd-nights/#on-win-gone">Windows laptop is missing</a></li>
 </ul>
-<h3 id="shure-wireless">Shure wireless<a class="anchor" href="#shure-wireless" aria-label="Link to this">#</a></h3>
+<h3 id="wireless-dmx">Wireless DMX<a class="anchor" href="#wireless-dmx" aria-label="Link to this">#</a></h3>
 <ul>
-<li><a href="/mics/#mi-wl-nolink">Wireless mic is on, receiver shows no signal</a></li>
-<li><a href="/mics/#mi-wl-batt">Wireless mic dead, or its light flashes red</a></li>
-<li><a href="/mics/#mi-wl-batt-lies">Battery meter said full and it died</a></li>
-<li><a href="/mics/#mi-wl-fail">Shure QLX-D receiver shows FAIL</a></li>
+<li><a href="/moving-lights/#mv-nolink">LumenRadio CRMX Outdoor receiver will not link</a></li>
+<li><a href="/moving-lights/#mv-lostlink">CRMX Outdoor receiver was linked, now RF Link is flashing fast</a></li>
+<li><a href="/moving-lights/#mv-unall">Every wireless light dropped at once</a></li>
+<li><a href="/moving-lights/#mv-dfi">Chauvet D-Fi lights do nothing</a></li>
 </ul>
-<h3 id="qsc-speakers-and-amps">QSC speakers and amps<a class="anchor" href="#qsc-speakers-and-amps" aria-label="Link to this">#</a></h3>
+<h3 id="xdj-1000mk2">XDJ-1000MK2<a class="anchor" href="#xdj-1000mk2" aria-label="Link to this">#</a></h3>
 <ul>
-<li><a href="/mics/#mi-line-speaker">Mic straight into a powered speaker is very faint</a></li>
-<li><a href="/pa-and-amps/#pa-limit-idle">Limit light is on with the gain at zero</a></li>
+<li><a href="/usb-not-reading/#us-cannotplay">E-8302 CANNOT PLAY TRACK</a></li>
+<li><a href="/decks-not-linked/#ln-cable">One deck cannot see the others</a></li>
+<li><a href="/decks-not-linked/#ln-hub-off">No deck can see any other</a></li>
+<li><a href="/decks-not-linked/#ln-usbdriver">Laptop on USB does not link</a></li>
+<li><a href="/deck-acting-up/#dk-loop">Deck repeats a few beats and will not respond</a></li>
+<li><a href="/deck-acting-up/#dk-touch-start">Touch screen is so far off you cannot reach the menu</a></li>
+<li><a href="/deck-acting-up/#dk-static">Deck or mixer froze after a static shock</a></li>
 </ul>
-<h3 id="jbl-speakers">JBL speakers<a class="anchor" href="#jbl-speakers" aria-label="Link to this">#</a></h3>
+<h3 id="xdj-an">XDJ-AN<a class="anchor" href="#xdj-an" aria-label="Link to this">#</a></h3>
 <ul>
-<li><a href="/mics/#mi-eon-gain">Mic into a JBL EON700 is very faint</a></li>
-<li><a href="/mics/#mi-duck">Music drops every time the mic picks something up</a></li>
-<li><a href="/pa-and-amps/#pa-one-mute">One powered speaker or one input is silent</a></li>
+<li><a href="/cutting-out/#co-bt-wifi">Bluetooth audio cuts out while Wi-Fi is on, XDJ-AN</a></li>
+<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
+<li><a href="/deck-acting-up/#dk-bt">Bluetooth audio to an all-in-one drops out</a></li>
 </ul>
-<h3 id="grandma3">grandMA3<a class="anchor" href="#grandma3" aria-label="Link to this">#</a></h3>
+<h3 id="xdj-az">XDJ-AZ<a class="anchor" href="#xdj-az" aria-label="Link to this">#</a></h3>
 <ul>
-<li><a href="/lights-not-responding/#ds-ma3-onpc">grandMA3 onPC runs but no DMX comes out</a></li>
-<li><a href="/lights-not-responding/#ds-ma3-enable">grandMA3: Art-Net or sACN is set up, nothing arrives</a></li>
-<li><a href="/lights-not-responding/#ds-ma3-idle">grandMA3 on its own, not in a session, no Art-Net</a></li>
-<li><a href="/lights-not-responding/#ds-ma3-port">grandMA3: a DMX socket does nothing</a></li>
-<li><a href="/sync-and-timecode/#tc-ma-slot">grandMA3 does not get timecode</a></li>
-<li><a href="/sync-and-timecode/#tc-ma-run">grandMA3 keeps running after timecode stops</a></li>
-<li><a href="/sync-and-timecode/#tc-ma-bits">grandMA3: timecode stopped being received after a change</a></li>
+<li><a href="/usb-not-reading/#us-onelib">"rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN</a></li>
+<li><a href="/usb-not-reading/#us-blink">USB light blinks and the deck ignores the stick</a></li>
+<li><a href="/usb-not-reading/#us-cloud">CloudDirectPlay shows no tracks</a></li>
+<li><a href="/decks-not-linked/#ln-az">XDJ-AZ will not link to a player</a></li>
+<li><a href="/deck-acting-up/#dk-bt">Bluetooth audio to an all-in-one drops out</a></li>
+<li><a href="/odd-nights/#on-sun-screen">Deck screen cannot be read in the sun</a></li>
 </ul>
-<h3 id="chamsys-magicq">ChamSys MagicQ<a class="anchor" href="#chamsys-magicq" aria-label="Link to this">#</a></h3>
+<h3 id="xdj-rx3-and-xdj-rx">XDJ-RX3 and XDJ-RX<a class="anchor" href="#xdj-rx3-and-xdj-rx" aria-label="Link to this">#</a></h3>
 <ul>
-<li><a href="/lights-not-responding/#ds-cs-net">MagicQ on a PC flashes "invalid net"</a></li>
-<li><a href="/lights-not-responding/#ds-cs-enable">MagicQ: Outputs Window looks right, no light</a></li>
-<li><a href="/lights-not-responding/#ds-cs-mac">MagicQ on a Mac sends nothing, though Local Network is switched on</a></li>
-<li><a href="/lights-not-responding/#ds-cs-frozen">MagicQ desk ignores you</a></li>
-<li><a href="/lights-not-responding/#ds-cs-slow">MagicQ is slow</a></li>
-<li><a href="/lights-not-responding/#ds-cs-blank">MagicQ screen is blank</a></li>
-<li><a href="/lights-not-responding/#ds-cs-blue">MagicQ: all ten S buttons flash blue</a></li>
-<li><a href="/lights-flickering/#fl-twitch-cs">Lights twitch or lag on sACN with a ChamSys desk on a managed network</a></li>
+<li><a href="/laptop-wont-connect/#lc-rx-midi">XDJ-RX: deck 2 comes out of channel 1</a></li>
 </ul>
-<h3 id="avolites-titan">Avolites Titan<a class="anchor" href="#avolites-titan" aria-label="Link to this">#</a></h3>
+<h3 id="yamaha-digital-desks">Yamaha digital desks<a class="anchor" href="#yamaha-digital-desks" aria-label="Link to this">#</a></h3>
 <ul>
-<li><a href="/lights-not-responding/#ds-avo-grey">Avolites Titan on a PC stays on the pulsing grey screen</a></li>
-<li><a href="/lights-not-responding/#ds-avo-touch">Avolites touch screen jumps about</a></li>
-<li><a href="/lights-not-responding/#ds-avo-dongle">Titan One or Mobile cannot find its dongle after an update</a></li>
-</ul>
-<h3 id="etc-hog">ETC Hog<a class="anchor" href="#etc-hog" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/lights-not-responding/#ds-hog">Hog: no Art-Net from the console</a></li>
-</ul>
-<h3 id="madrix">MADRIX<a class="anchor" href="#madrix" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/lights-not-responding/#ds-mad-net">MADRIX 5 sends no Art-Net</a></li>
-<li><a href="/lights-not-responding/#ds-mad-add">MADRIX 5 does not list a node</a></li>
-</ul>
-<h3 id="enttec-nodes">ENTTEC nodes<a class="anchor" href="#enttec-nodes" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/lights-not-responding/#ln-node-ip">Node is on the network, no output</a></li>
-<li><a href="/lights-flickering/#fl-two">Lights flicker or jump between two looks</a></li>
-</ul>
-<h3 id="soundswitch">SoundSwitch<a class="anchor" href="#soundswitch" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/lights-not-responding/#ds-ss-serato">SoundSwitch says Not Connected with Serato open</a></li>
-<li><a href="/lights-not-responding/#ds-ss-mac">SoundSwitch will not connect on a Mac</a></li>
-<li><a href="/lights-not-responding/#ds-ss-onedeck">SoundSwitch follows only one deck</a></li>
-</ul>
-<h3 id="resolume">Resolume<a class="anchor" href="#resolume" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/laptop-wont-connect/#lc-midi-resolume">Resolume does not get MIDI on Windows 11</a></li>
-<li><a href="/black-screen/#bs-dock">System sees the screen, Resolume's output on it is black</a></li>
-<li><a href="/black-screen/#bs-res-full">Resolume is running, output screen shows the desktop</a></li>
-<li><a href="/black-screen/#bs-res-ui">Resolume's output has covered the controls</a></li>
-<li><a href="/picture-wrong/#pw-swap">Output is on the wrong screen</a></li>
-<li><a href="/picture-wrong/#pw-fps">Video stutters</a></li>
-<li><a href="/video-in/#vi-sound">Camera picture is there, no sound in Resolume</a></li>
-<li><a href="/sync-and-timecode/#tc-clip">Resolume: SMPTE is not offered on a clip</a></li>
-<li><a href="/sync-and-timecode/#tc-nothing">Resolume: timecode runs and nothing shows</a></li>
-<li><a href="/sync-and-timecode/#sy-pio-none">Resolume shows no Pioneer players</a></li>
-<li><a href="/sync-and-timecode/#sy-pio-wifi">Resolume finds no players, and Wi-Fi is on as well</a></li>
-<li><a href="/sync-and-timecode/#sy-osc">OSC does nothing in Resolume</a></li>
-<li><a href="/stream/#st-interlace">Lines or other marks on the stream</a></li>
-</ul>
-<h3 id="obs">OBS<a class="anchor" href="#obs" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/video-in/#vi-mac-perm">Mac: camera or capture is black</a></li>
-<li><a href="/video-in/#vi-obs-res">OBS: capture device added, nothing shown</a></li>
-<li><a href="/video-in/#vi-obs-delay">OBS: camera lags or stutters</a></li>
-<li><a href="/video-in/#vi-obs-gone">OBS: camera takes a moment each time you switch scene</a></li>
-<li><a href="/stream/#st-drop">OBS shows dropped frames, or the stream disconnects</a></li>
-<li><a href="/stream/#st-encode">OBS says encoding overloaded, picture is choppy</a></li>
-<li><a href="/stream/#st-noaudio">YouTube says there is no audio stream</a></li>
-<li><a href="/stream/#st-quiet">Picture is live, stream is silent</a></li>
-<li><a href="/stream/#st-blackdc">OBS on a Windows laptop: display capture is black</a></li>
-<li><a href="/stream/#st-macblack">OBS on a Mac: screen capture is black</a></li>
-<li><a href="/stream/#st-antivirus">Stream drops at random on Windows</a></li>
-<li><a href="/stream/#st-window">OBS window capture went blank</a></li>
-<li><a href="/stream/#st-srt">SRT link breaks up</a></li>
-<li><a href="/stream/#st-dynamic">You cannot fix the network tonight</a></li>
-</ul>
-<h3 id="ndi">NDI<a class="anchor" href="#ndi" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/video-in/#nd-missing">NDI source is not in the list</a></li>
-<li><a href="/video-in/#nd-offline">NDI source shows in the list and says Offline, or 0x0</a></li>
-<li><a href="/video-in/#nd-wifi">NDI is choppy</a></li>
-<li><a href="/video-in/#nd-full">NDI is fine with one source and breaks with several</a></li>
-<li><a href="/video-in/#nd-fw">NDI connects and no picture comes</a></li>
-<li><a href="/video-in/#nd-group">NDI: two computers see some sources and not others</a></li>
-<li><a href="/video-in/#nd-server">NDI: a source vanished after somebody set up a Discovery Server</a></li>
-<li><a href="/video-in/#nd-screen">NDI Screen Capture runs and nobody sees it</a></li>
-<li><a href="/video-in/#nd-sound">NDI picture without sound</a></li>
-<li><a href="/network-and-wifi/#nw-company">A work laptop does not find NDI sources</a></li>
-</ul>
-<h3 id="dante">Dante<a class="anchor" href="#dante" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/network-and-wifi/#nw-crack">Dante audio cracks or drops now and then</a></li>
-<li><a href="/network-and-wifi/#nw-mute">A Dante device mutes itself</a></li>
-<li><a href="/network-and-wifi/#nw-orange">Dante Controller shows orange icons</a></li>
-</ul>
-<h3 id="epson-projectors">Epson projectors<a class="anchor" href="#epson-projectors" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/picture-wrong/#pj-ghost">An old picture is still faintly there</a></li>
-</ul>
-<h3 id="blackmagic">Blackmagic<a class="anchor" href="#blackmagic" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/video-in/#vi-format">Blackmagic card ignores a laptop or camera</a></li>
-<li><a href="/video-in/#vi-dir">Blackmagic box does input or output, no input</a></li>
-<li><a href="/video-in/#vi-hdcp">Blackmagic card is black from a disc player or cable box</a></li>
-</ul>
-<h3 id="martin-and-high-end-systems-haze">Martin and High End Systems haze<a class="anchor" href="#martin-and-high-end-systems-haze" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/haze-and-fog/#hz-silent">High End Systems HQ-100 makes no noise at all when on</a></li>
-</ul>
-<h3 id="lasers-any-make">Lasers, any make<a class="anchor" href="#lasers-any-make" aria-label="Link to this">#</a></h3>
-<ul>
-<li><a href="/lasers/#ls-dark">Laser has power and gives no light</a></li>
-<li><a href="/lasers/#ls-blip">Laser stayed off after the power blinked</a></li>
-<li><a href="/lasers/#ls-chain">Every laser in the rig went off together</a></li>
-<li><a href="/lasers/#ls-door">Laser stops when a door opens or somebody steps on a platform</a></li>
-<li><a href="/lasers/#ls-hot">Laser shuts off after a while</a></li>
-<li><a href="/lasers/#ls-camera">Camera or phone acts up after a laser show</a></li>
-<li><a href="/lasers/#ls-eye">Somebody took a beam in the eye</a></li>
-<li><a href="/lasers/#ls-outside">Laser is going out of a window or into the sky</a></li>
-<li><a href="/lasers/#ls-control">Laser is armed and safe, but does not follow the desk</a></li>
+<li><a href="/mixing-desks/#md-qlsolo">Yamaha QL: a CUE key muted the rest of the show</a></li>
+<li><a href="/mixing-desks/#md-comp">One channel is up and still far too quiet</a></li>
+<li><a href="/mixing-desks/#md-insert">Channel meters at the input and dies after it</a></li>
+<li><a href="/mixing-desks/#md-pump">One channel goes up and down by itself</a></li>
+<li><a href="/mixing-desks/#md-dist">One channel is distorted</a></li>
+<li><a href="/mixing-desks/#md-nomove">Motor faders stop in the wrong place or do not respond</a></li>
+<li><a href="/mixing-desks/#md-oneknob">Yamaha TF: a setting will not move</a></li>
+<li><a href="/mixing-desks/#md-patch-local">Mic is in socket 5, nothing on channel 5</a></li>
+<li><a href="/mixing-desks/#md-tio">Yamaha Tio1608-D on a TF: no audio</a></li>
+<li><a href="/mixing-desks/#md-tioha">Tio1608-D passes sound but the desk will not change its gain</a></li>
+<li><a href="/mixing-desks/#md-qlio">Yamaha QL: rack has no input</a></li>
+<li><a href="/mixing-desks/#md-phantom">Condenser mic or active DI is dead on a Yamaha</a></li>
+<li><a href="/mixing-desks/#md-slowscene">Yamaha QL: scene recalled, faders crawl</a></li>
+<li><a href="/mixing-desks/#md-nostore">Scene will not save</a></li>
+<li><a href="/mixing-desks/#md-nophones">Nothing in the desk's headphones</a></li>
+<li><a href="/mixing-desks/#md-talk">Your voice, or a tone, is in the PA or on stage</a></li>
+<li><a href="/mixing-desks/#md-play">Desk plays from USB, meters move, room is silent</a></li>
+<li><a href="/mixing-desks/#md-rate">Yamaha TF says USB Sample Rate Mismatch on USB</a></li>
+<li><a href="/mixing-desks/#md-stick">Desk does not see the stick, or calls it an illegal format</a></li>
+<li><a href="/mixing-desks/#md-tflimit">TF recorder shows no files</a></li>
+<li><a href="/mixing-desks/#md-driver">Windows laptop does not see the desk as a sound card</a></li>
+<li><a href="/mixing-desks/#md-tfclock">TF says Wrong Word Clock!</a></li>
+<li><a href="/mixing-desks/#md-gigabit">TF says Linked at 10/100Mbps</a></li>
+<li><a href="/mixing-desks/#md-lock">Every control is dead, a lock screen is up</a></li>
+<li><a href="/mixing-desks/#md-unknown">Hired desk is full of somebody's settings</a></li>
 </ul></article>
 <p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20correction%20-%20by-product">Something here wrong? Report it.</a> · <a href="/corrections/">Corrections</a></p>
 <nav class="pn"><a href="/usual-suspects/"><span>Previous</span>The usual suspects</a><a class="nx" href="/other-sources/"><span>Next</span>Not us, but a great source</a></nav>
 
 </main></div><footer class="foot"><div class="foot-in"><p class="k">Why it works, not how to fix it</p><ul class="sis"><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://club.cold.fyi/">Club</a> <span>- the club guide</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li></ul>
 <p><a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker named here. Product names belong to their owners. General information, not electrical, fire or legal advice.
-<a href="/corrections/">Corrections</a> · <a href="/gaps/">Open questions and known gaps</a> · <a href="/tables/">All 66 tables</a> · <a href="/sources/">All 256 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20by-product">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<a href="/corrections/">Corrections</a> · <a href="/gaps/">Open questions and known gaps</a> · <a href="/tables/">All 170 tables</a> · <a href="/sources/">All 750 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20by-product">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
 <script>(function () {
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
   var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
-  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/wi[- ]fi/g, "wifi"); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\u2019/g, "'").replace(/wi[- ]fi/g, "wifi"); };
   var esc = function (s) { return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); };
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
 
@@ -781,6 +1634,66 @@ article h3{margin-top:2rem}
   /* a link to a row opens the part under it */
   function openRow() { var r = location.hash.length > 1 && $(location.hash.slice(1)), n = r && r.nextElementSibling; if (n && n.className === "deep") n.querySelector("details").open = true; }
   openRow(); window.addEventListener("hashchange", openRow);
+
+  /* the last few rows this device opened, shown on the front page. Kept on the device only */
+  function seen(tr) {
+    var s = tr && tr.querySelector(".sym"), l = [];
+    if (!s) return;
+    try { l = JSON.parse(store("patch-seen")) || []; } catch (e) {}
+    var u = location.pathname + "#" + tr.id;
+    l = l.filter(function (x) { return x.u !== u; }); l.unshift({ u: u, t: s.textContent });
+    store("patch-seen", JSON.stringify(l.slice(0, 5)));
+  }
+  function seenHash() { var r = location.hash.length > 1 && $(location.hash.slice(1)); if (r && r.tagName === "TR") seen(r); }
+  seenHash(); window.addEventListener("hashchange", seenHash);
+  all("tr.deep details").forEach(function (d) { d.addEventListener("toggle", function () { if (d.open) seen(d.closest("tr").previousElementSibling); }); });
+
+  /* send a fix to somebody as plain text */
+  all("table.rows").forEach(function (t) {
+    var h = [].map.call(t.tHead.rows[0].cells, function (c) { return c.textContent; });
+    if (h[0] !== "Symptom") return;
+    [].forEach.call(t.tBodies[0].rows, function (tr) {
+      var rl = tr.querySelector(".rl"); if (!rl) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "tx"; b.textContent = "send this fix";
+      b.addEventListener("click", function () {
+        var c = function (i) { return tr.children[i].textContent.trim(); };
+        var m = tr.querySelector(".sym").textContent + "\nFirst: " + c(2) + (c(3) && c(3) !== "-" ? "\nThen: " + c(3) : "") + "\n" + rl.href;
+        if (navigator.share) navigator.share({ text: m }).catch(function () {});
+        else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { b.textContent = "copied"; setTimeout(function () { b.textContent = "send this fix"; }, 1600); }, function () {});
+      });
+      rl.parentNode.insertBefore(b, rl.nextSibling);
+    });
+  });
+
+  /* checklists: ticks stay on this device until cleared */
+  ["doors", "freeze", "kit", "step-up"].forEach(function (id) {
+    var sec = $(id); if (!sec) return;
+    var key = "patch-tick-" + id, on = {}, trs = all("tbody tr:not(.deep)", sec), cl = document.createElement("p");
+    try { on = JSON.parse(store(key)) || {}; } catch (e) {}
+    cl.className = "ticks";
+    cl.innerHTML = '<span></span> <button type="button">Clear ticks</button> <button type="button">Print</button>';
+    function count() { cl.firstChild.textContent = trs.filter(function (r) { return on[r.id]; }).length + " of " + trs.length + " done"; }
+    trs.forEach(function (r) {
+      var s = r.querySelector(".sym"), l = document.createElement("label"), c = document.createElement("input");
+      c.type = "checkbox"; c.checked = !!on[r.id]; r.classList.toggle("done", c.checked);
+      c.addEventListener("change", function () { if (c.checked) on[r.id] = 1; else delete on[r.id]; r.classList.toggle("done", c.checked); store(key, JSON.stringify(on)); count(); });
+      s.parentNode.insertBefore(l, s); l.appendChild(c); l.appendChild(s); l.className = "tick";
+    });
+    var bs = cl.querySelectorAll("button");
+    bs[0].addEventListener("click", function () { on = {}; store(key, "{}"); trs.forEach(function (r) { r.classList.remove("done"); r.querySelector("input").checked = false; }); count(); });
+    bs[1].addEventListener("click", function () { window.print(); });
+    count(); sec.insertBefore(cl, sec.children[1]);
+  });
+
+  /* keep a copy of the whole guide, for rooms with no signal */
+  function off() { var o = $("off"); if (o) o.hidden = false; }
+  if ("serviceWorker" in navigator) window.addEventListener("load", function () {
+    navigator.serviceWorker.addEventListener("message", function (e) { if (e.data === "saved") { store("patch-off", "1"); off(); } });
+    navigator.serviceWorker.register("/sw.js").then(function () { return navigator.serviceWorker.ready; }).then(function (r) {
+      if (navigator.connection && navigator.connection.saveData) return;
+      setTimeout(function () { r.active.postMessage("fill"); }, 1500);
+    }).catch(function () {});
+  });
 
   /* decision trees: one step at a time, with the flat table underneath */
   all("table.tree").forEach(function (t) {
@@ -815,16 +1728,45 @@ article h3{margin-top:2rem}
   var q = $("q"), rd = $("rows-data");
   if (!q || !rd) return;
   var data = JSON.parse(rd.textContent), rows = data.r, ch = data.c, btn = "", shown = 25;
-  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has ";
+  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has didnt didn't isnt isn't cant can't dont don't up ";
   var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
-    lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl" };
-  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
+    lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl",
+    beamer: "projector", static: "crackl", popping: "crackl", frozen: "froze", freezing: "froze", freeze: "froze", squeal: "howl", feedback: "howl", screech: "howl", movers: "moving", cord: "cable", lead: "cable", wire: "cable", pc: "laptop", iphone: "phone", android: "phone", thumbdrive: "usb", flashdrive: "usb", karaoke: "backing", breakers: "breaker", fuse: "breaker", wall: "led",
+    beatgrid: "grid", grid: "beatgrid", grids: "grid", iem: "in-ear", ears: "in-ear", inears: "in-ear", spilled: "drink", spill: "drink", beer: "drink", fainted: "faint", collapsed: "faint", passed: "faint", noshow: "arrived", powerpoint: "powerpoint", ppt: "powerpoint", keynote: "keynote", singer: "sing", movinghead: "moving", spark: "spark", sparkular: "spark", generator: "generator", genny: "generator", stolen: "lost", evacuate: "evacuat", police: "officer", neighbor: "neighbour", neighbour: "neighbor", quieter: "noise" };
+  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
   /* a word counts for more when few rows have it, and when it starts a word */
   function at(hay, w) { var i = hay.indexOf(w); if (i < 0) return 0; while (i > -1) { if (!i || !/[a-z0-9]/.test(hay[i - 1])) return 1; i = hay.indexOf(w, i + 1); } return 0.4; }
   function rare(w) { var n = 0; rows.forEach(function (r) { if (at(r.S, w) === 1) n++; }); return 1 + Math.log(rows.length / (n + 1)) / 4; }
+  /* a word no row has is read as the closest one that some row does */
+  var vocab = {}, fixed = "", typed = "";
+  rows.forEach(function (r) { (r.S + " " + r.A + " " + r.T + " " + r.Z).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) vocab[w] = (vocab[w] || 0) + 1; }); });
+  var words1 = Object.keys(vocab);
+  function dist(a, b, m) {
+    if (Math.abs(a.length - b.length) > m) return 9;
+    var p = [], c, i, j, pp = [];
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      c = [i];
+      for (j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], pp[j - 2] + 1);
+      }
+      pp = p; p = c;
+    }
+    return p[b.length];
+  }
+  function near(w) {
+    if (w.length < 4 || SAME[w] !== undefined || /\d/.test(w) || words1.some(function (v) { return v.indexOf(w) > -1; })) return w;
+    var m = w.length > 7 ? 2 : 1, best = w, bd = m + 1;
+    words1.forEach(function (v) { var d = dist(w, v, m); if (d < bd || (d === bd && d <= m && vocab[v] > (vocab[best] || 0))) { bd = d; best = v; } });
+    return bd <= m ? best : w;
+  }
   function hits(t) {
+    t = norm(t).replace(/\b(didn'?t|not|never|hasn'?t) (show|turn|shown|turned|come|arrive)d?\b(?! (on|off))( up)?|\bno[- ]?show\b/g, "not turned up");
     var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
+    typed = words.join(" ");
     if (!words.length) return null;
+    words = words.map(near); fixed = words.join(" ");
     var need = Math.max(1, Math.floor(words.length * 0.6)), out = [], wt = words.map(rare);
     var pairs = [], raw = norm(t).split(/[^a-z0-9.\-]+/).filter(Boolean);
     for (var i = 1; i < raw.length; i++) pairs.push(raw[i - 1] + " " + raw[i]);
@@ -833,7 +1775,8 @@ article h3{margin-top:2rem}
       var sc = 0, n = 0;
       words.forEach(function (w, j) {
         var alt = SAME[w], s = Math.max(at(r.S, w), alt ? 0.9 * at(r.S, alt) : 0), a = Math.max(at(r.A, w), alt ? 0.9 * at(r.A, alt) : 0), c = Math.max(at(r.T, w), alt ? 0.9 * at(r.T, alt) : 0);
-        if (s || a || c) { sc += (s ? 5 * s : a) * wt[j] + 2 * c; n++; }
+        var z = Math.max(at(r.Z, w), 0) === 1 ? 1 : 0, model = /\d/.test(w) && /[a-z]/.test(w);
+        if (s || a || c || z) { sc += (s ? 5 * s : a ? a * (model ? 4 : 1) : 0) * wt[j] + 2 * c + z * (model ? 4 / Math.max(1, r.z.length / 2) : 1); n++; }
       });
       if (n < need) return;
       pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; });
@@ -841,11 +1784,17 @@ article h3{margin-top:2rem}
     });
     return out.sort(function (a, b) { return b[0] - a[0]; }).map(function (x) { return x[1]; });
   }
+  function recent(show) {
+    var l = []; try { l = JSON.parse(store("patch-seen")) || []; } catch (e) {}
+    $("recent").innerHTML = show && l.length ? '<p class="k">You looked at</p>' + l.map(function (x) { return '<a class="hit sm" href="' + esc(x.u) + '"><b>' + esc(x.t) + "</b></a>"; }).join("") : "";
+  }
   function draw() {
+    recent(!q.value.trim() && !btn);
     var t = q.value.trim(), list = t ? hits(t) : null;
     if (!list) list = btn ? rows.filter(function (r) { return ch[r.c].b.indexOf(btn) > -1; }).sort(function (a, b) { return a.k - b.k; }) : null;
     if (!list) { $("res").innerHTML = ""; $("cnt").textContent = ""; return; }
     $("cnt").textContent = list.length ? list.length + (list.length === 1 ? " match" : " matches") : "Nothing matches. Try fewer words, or start at the master knob.";
+    if (t && fixed !== typed && list.length) $("cnt").textContent += " for " + fixed;
     $("res").innerHTML = list.slice(0, shown).map(function (r) {
       var b = r.k ? "<span>" + [r.w, r.f, r.n].map(function (v, i) { return v && r.h[i + 1] ? "<i>" + esc(r.h[i + 1]) + "</i>" + esc(v) + " " : ""; }).join("") + "</span>"
         : "<span><i>First</i>" + esc(r.f) + "</span><span><i>Then</i>" + esc(r.n) + "</span>";
@@ -853,7 +1802,15 @@ article h3{margin-top:2rem}
     }).join("") + (list.length > shown ? '<button type="button" class="more" id="more">Show more</button>' : "");
     var m = $("more"); if (m) m.addEventListener("click", function () { shown += 50; draw(); });
   }
-  q.addEventListener("input", function () { shown = 25; draw(); });
+  var wait;
+  q.addEventListener("input", function () {
+    shown = 25; draw(); clearTimeout(wait);
+    wait = setTimeout(function () { var t = q.value.trim(); try { history.replaceState(null, "", t ? "/?q=" + encodeURIComponent(t) : "/"); } catch (e) {} }, 400);
+  });
+  q.addEventListener("keydown", function (e) { if (e.key === "Enter") q.blur(); });
+  var asked = /[?&]q=([^&]*)/.exec(location.search);
+  if (asked) try { q.value = decodeURIComponent(asked[1].replace(/\+/g, " ")); } catch (e) {}
+  if (store("patch-off")) off();
   all(".btns button").forEach(function (b) {
     b.addEventListener("click", function () {
       btn = btn === b.dataset.b ? "" : b.dataset.b; shown = 25;

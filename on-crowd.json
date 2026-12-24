@@ -1,0 +1,258 @@
+[
+ {
+  "id": "on-quieter",
+  "url": "https://patch.cold.fyi/odd-nights/#on-quieter",
+  "symptom": "A neighbor, the police or a council officer asks for it quieter",
+  "likely_cause": "Bass goes through walls and windows more easily than the rest",
+  "first_try": "Turn the bass down, and the whole level",
+  "next_try": "Close doors and windows",
+  "sources": [
+   {
+    "title": "North Yorkshire Council: Noise from pubs and clubs",
+    "url": "https://www.northyorks.gov.uk/environment-and-neighbourhoods/pollution/noise-pollution/noise-pollution-pubs-clubs-and-licensed-premises",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A council guide to pub and club noise says low notes pass through walls and windows without being absorbed. It says to cut the bass, and keep speakers away from windows and outside doors."
+  ],
+  "other_causes": [
+   {
+    "cause": "The doors are propped open",
+    "how_to_tell": "It got worse when it got hot",
+    "what_to_do": "Close them. The guide suggests air conditioning so they can stay shut"
+   }
+  ],
+  "see_rows": [
+   "pa-quiet-cap",
+   "es-limiter"
+  ],
+  "more_to_try": [
+   "Find a level at soundcheck that is all right outside, and do not go past it."
+  ],
+  "more_sources": [
+   "https://www.northyorks.gov.uk/environment-and-neighbourhoods/pollution/noise-pollution/noise-pollution-pubs-clubs-and-licensed-premises"
+  ]
+ },
+ {
+  "id": "on-quieter-again",
+  "url": "https://patch.cold.fyi/odd-nights/#on-quieter-again",
+  "symptom": "They come back a second time",
+  "likely_cause": "It is still too loud where they are",
+  "first_try": "Turn it down now",
+  "next_try": "In the UK a council can serve a notice, and breaking it is an offense. See levels that will not go up",
+  "sources": [
+   {
+    "title": "North Yorkshire Council: Noise from pubs and clubs",
+    "url": "https://www.northyorks.gov.uk/environment-and-neighbourhoods/pollution/noise-pollution/noise-pollution-pubs-clubs-and-licensed-premises",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-lean",
+  "url": "https://patch.cold.fyi/odd-nights/#on-lean",
+  "symptom": "The crowd is pushing against the booth or stage",
+  "likely_cause": "People can be crushed against anything fixed",
+  "first_try": "Tell security now. Be ready to stop the music",
+  "next_try": "Whoever runs the night can call a show stop",
+  "sources": [
+   {
+    "title": "HSE: Crowd safety risks and hazards",
+    "url": "https://www.hse.gov.uk/event-safety/crowd-management-assess.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HSE lists surging and swaying, and crushing against fixed structures, as the first hazards of a crowd."
+  ],
+  "see_rows": [
+   "on-climb",
+   "on-stack"
+  ],
+  "more_to_try": [
+   "Know before the doors open who can call a stop, and how you reach them."
+  ],
+  "when_to_stop": [
+   "If somebody is trapped, the music stops and you call your local emergency number."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/crowd-management-assess.htm",
+   "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm"
+  ]
+ },
+ {
+  "id": "on-climb",
+  "url": "https://patch.cold.fyi/odd-nights/#on-climb",
+  "symptom": "People are climbing on speakers or truss",
+  "likely_cause": "They want a better view, and others follow. They can fall",
+  "first_try": "Get security to bring them down",
+  "next_try": "If it cannot be made safe, whoever is in charge calls a show stop",
+  "sources": [
+   {
+    "title": "HSE: Crowd safety risks and hazards",
+    "url": "https://www.hse.gov.uk/event-safety/crowd-management-assess.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Omnitronic BX-1850 manual",
+    "url": "https://www.steinigke.de/download/11037731-Manual-64404-1.400-omnitronic-bx-1850-subwoofer-1200w-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-table",
+  "url": "https://patch.cold.fyi/odd-nights/#on-table",
+  "symptom": "Table shakes and the needle jumps",
+  "likely_cause": "Footsteps, a bouncing floor or bass getting into the decks",
+  "first_try": "Something soft under the decks",
+  "next_try": "Move the subs or the decks apart. In DVS, relative mode does not follow the jump",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: stop turntables jumping",
+    "url": "https://www.digitaldjtips.com/your-questions-best-way-to-stop-turntables-jumping/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The needle picks up anything that shakes the deck."
+  ],
+  "other_causes": [
+   {
+    "cause": "It only jumps in the loudest part",
+    "how_to_tell": "Turn the bass down and it stops",
+    "what_to_do": "The subs are the cause. Move them or the decks"
+   },
+   {
+    "cause": "One foot of the deck is off the table",
+    "how_to_tell": "The deck rocks",
+    "what_to_do": "Turn that foot until it sits level"
+   }
+  ],
+  "see_rows": [
+   "tt-skip",
+   "dv-rumble"
+  ],
+  "more_to_try": [
+   "More weight on the arm is the last resort."
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/your-questions-best-way-to-stop-turntables-jumping/",
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "on-walk",
+  "url": "https://patch.cold.fyi/odd-nights/#on-walk",
+  "symptom": "A speaker is creeping across the stage",
+  "likely_cause": "It moves by its own vibration on a slippery floor",
+  "first_try": "Turn it down and keep people out of the way",
+  "next_try": "Whoever set it up secures it so it cannot move or fall off",
+  "sources": [
+   {
+    "title": "JBL EON700 user guide",
+    "url": "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Omnitronic BX-1850 manual",
+    "url": "https://www.steinigke.de/download/11037731-Manual-64404-1.400-omnitronic-bx-1850-subwoofer-1200w-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-stack",
+  "url": "https://patch.cold.fyi/odd-nights/#on-stack",
+  "symptom": "A stack of speakers is leaning or rocking",
+  "likely_cause": "Not held against slipping and tipping, or stacked in a way the maker does not allow",
+  "first_try": "Keep everyone clear of it. Bass down",
+  "next_try": "The crew that built it deals with it. If it puts people at risk, stop the show",
+  "sources": [
+   {
+    "title": "Omnitronic BX-1850 manual",
+    "url": "https://www.steinigke.de/download/11037731-Manual-64404-1.400-omnitronic-bx-1850-subwoofer-1200w-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "RCF ART 7 series owner's manual",
+    "url": "https://r2.gear4music.com/media/21/212505/download_212505.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: incidents and emergencies at events",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Speakers move by themselves on a slippery surface. One maker allows a stack only when it is held against slipping and tipping. Another says no stacking unless the manual allows it."
+  ],
+  "other_causes": [
+   {
+    "cause": "A top on a pole",
+    "how_to_tell": "The sub under it is not on flat ground",
+    "what_to_do": "It needs a level floor"
+   }
+  ],
+  "see_rows": [
+   "on-walk",
+   "on-hung"
+  ],
+  "when_to_stop": [
+   "This can fall on people. You clear the space and the crew does the rest. If someone is hurt, call your local emergency number."
+  ],
+  "more_sources": [
+   "https://jblpro.com/en/site_elements/eon700-series-user-guide",
+   "https://www.steinigke.de/download/11037731-Manual-64404-1.400-omnitronic-bx-1850-subwoofer-1200w-de_en.pdf",
+   "https://r2.gear4music.com/media/21/212505/download_212505.pdf",
+   "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm"
+  ]
+ },
+ {
+  "id": "on-hung",
+  "url": "https://patch.cold.fyi/odd-nights/#on-hung",
+  "symptom": "A speaker hangs by its handle",
+  "likely_cause": "Handles are not made for that. Only the proper anchor points are",
+  "first_try": "Clear everyone from under it",
+  "next_try": "Only a qualified installer touches it",
+  "sources": [
+   {
+    "title": "RCF ART 7 series owner's manual",
+    "url": "https://r2.gear4music.com/media/21/212505/download_212505.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

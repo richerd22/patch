@@ -1,0 +1,119 @@
+[
+ {
+  "id": "ct2-w8-late",
+  "url": "https://patch.cold.fyi/controllers/#ct2-w8-late",
+  "symptom": "Sound arrives late from the speaker",
+  "likely_cause": "It is on Bluetooth, which is not the low-delay link",
+  "first_try": "Use the SonicLink transmitter",
+  "next_try": "Use a cable",
+  "sources": [
+   {
+    "title": "WAVE-EIGHT manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/WAVE-EIGHT_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Bluetooth adds a delay. The maker's own link is built to avoid it"
+  ],
+  "more_to_try": [
+   "Only one of the two works at a time. Green light is SonicLink, blue is Bluetooth"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/WAVE-EIGHT_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-w8-aux",
+  "url": "https://patch.cold.fyi/controllers/#ct2-w8-aux",
+  "symptom": "AUX is silent",
+  "likely_cause": "SonicLink or Bluetooth is on. AUX waits",
+  "first_try": "Turn the wireless off",
+  "next_try": "LINE IN and MIC always play. Use one of those",
+  "sources": [
+   {
+    "title": "WAVE-EIGHT manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/WAVE-EIGHT_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-w8-off",
+  "url": "https://patch.cold.fyi/controllers/#ct2-w8-off",
+  "symptom": "Speaker went off by itself",
+  "likely_cause": "No signal or operation for about 20 minutes, or an empty battery",
+  "first_try": "Turn it on again",
+  "next_try": "Turn the POWER MANAGEMENT switch off",
+  "sources": [
+   {
+    "title": "WAVE-EIGHT manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/WAVE-EIGHT_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "One light blinking on the battery scale means nearly empty. Run it on the power cable"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/WAVE-EIGHT_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-w8-pair",
+  "url": "https://patch.cold.fyi/controllers/#ct2-w8-pair",
+  "symptom": "Pairing does not finish",
+  "likely_cause": "It gives up after about 3 minutes. A slow blink means waiting, not pairing",
+  "first_try": "Put both within 1 meter and start over. Double blink is pairing",
+  "next_try": "Look for other 2.4 GHz gear nearby",
+  "sources": [
+   {
+    "title": "WAVE-EIGHT manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/WAVE-EIGHT_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Transmitter: hold power for 5 seconds. Speaker: hold SonicLink for 3 seconds"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/WAVE-EIGHT_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-w8-lock",
+  "url": "https://patch.cold.fyi/controllers/#ct2-w8-lock",
+  "symptom": "Speaker answers nothing",
+  "likely_cause": "It needs a reset",
+  "first_try": "Hold Bluetooth and SonicLink for at least 5 seconds, then press Power",
+  "next_try": "Pair everything again. The reset wipes paired devices",
+  "sources": [
+   {
+    "title": "WAVE-EIGHT manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/WAVE-EIGHT_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-w8-red",
+  "url": "https://patch.cold.fyi/controllers/#ct2-w8-red",
+  "symptom": "LIMIT or the power light is red",
+  "likely_cause": "Too much level coming in, or the limiter is working",
+  "first_try": "Turn the source down",
+  "next_try": "Turn the speaker down",
+  "sources": [
+   {
+    "title": "WAVE-EIGHT manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/WAVE-EIGHT_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

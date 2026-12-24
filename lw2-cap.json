@@ -1,0 +1,108 @@
+[
+ {
+  "id": "lw2-csave",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-csave",
+  "symptom": "Capture will not save, or stops by itself",
+  "likely_cause": "It is the demo. No saving, and 90 minutes at a time",
+  "first_try": "Load your license",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Capture reference manual, version 23.0",
+    "url": "https://cdb.s3.amazonaws.com/ItemRelatedFiles/11202/CAPTURE%20Reference%20Manual%20Version%2023.0%20Rev%20A.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-cdark",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-cdark",
+  "symptom": "Desk is connected, nothing lights in Capture",
+  "likely_cause": "That view is not in Live mode",
+  "first_try": "Set the view to Live",
+  "next_try": "Universes tab: link the desk's universe to yours",
+  "sources": [
+   {
+    "title": "Capture reference manual, version 23.0",
+    "url": "https://cdb.s3.amazonaws.com/ItemRelatedFiles/11202/CAPTURE%20Reference%20Manual%20Version%2023.0%20Rev%20A.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Capture tries to link universes by itself. With more than one desk on the network you may want to choose."
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk sends MA-Net",
+    "how_to_tell": "It is not listed",
+    "what_to_do": "Right-click the External Universes list to turn it on. Windows only"
+   }
+  ],
+  "more_to_try": [
+   "Click your universe, then double-click the outside one on the right. That also stops it from changing by itself."
+  ],
+  "more_sources": [
+   "https://cdb.s3.amazonaws.com/ItemRelatedFiles/11202/CAPTURE%20Reference%20Manual%20Version%2023.0%20Rev%20A.pdf"
+  ]
+ },
+ {
+  "id": "lw2-cnet",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-cnet",
+  "symptom": "Capture does not see the desk",
+  "likely_cause": "It is using another network address",
+  "first_try": "Tools, Options. Pick the primary IP address",
+  "next_try": "Mac: try turning the macOS firewall off and on",
+  "sources": [
+   {
+    "title": "Capture reference manual, version 23.0",
+    "url": "https://cdb.s3.amazonaws.com/ItemRelatedFiles/11202/CAPTURE%20Reference%20Manual%20Version%2023.0%20Rev%20A.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Old video driver",
+    "how_to_tell": "The picture is broken, not the signal",
+    "what_to_do": "Update the graphics driver"
+   }
+  ],
+  "more_sources": [
+   "https://cdb.s3.amazonaws.com/ItemRelatedFiles/11202/CAPTURE%20Reference%20Manual%20Version%2023.0%20Rev%20A.pdf"
+  ]
+ },
+ {
+  "id": "lw2-csame",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-csame",
+  "symptom": "Desk software on the same Windows PC is not seen, no network plugged in",
+  "likely_cause": "With no network it may need a stand-in",
+  "first_try": "Install the Microsoft Loopback adapter",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Capture reference manual, version 23.0",
+    "url": "https://cdb.s3.amazonaws.com/ItemRelatedFiles/11202/CAPTURE%20Reference%20Manual%20Version%2023.0%20Rev%20A.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-clk",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-clk",
+  "symptom": "Lightkey on the same Mac does not reach the visualizer",
+  "likely_cause": "It is not sending to its own computer",
+  "first_try": "Lightkey: DMX Output, Art-Net, Manual, Use loopback device",
+  "next_try": "Or use sACN",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,508 @@
+@md-silent
+why: With the X32's Safe Main Levels option on, the main is down each time the console boots, and a scene cannot turn it up. It is a protection, not a fault {md-x32}
+also: PA is on the wrong sockets :: the main meter moves and the amp shows no signal :: on an X32 Compact the main left and right normally leave on XLR outputs 7 and 8 {md-x32}
+also: a solo is on with solo in place active :: a solo light is lit :: clear the solo {md-siimp}
+fix: Check the output patch of the main as well as its fader {md-siimp}
+see: master-down pa-signal-nosound md-sip
+
+@md-nolr
+why: Each input has its own switch into the main mix. A channel can be up, open and metering and still go nowhere {md-x32 md-siimp}
+also: panned to a side that is not connected :: it comes back with pan in the middle :: leave pan centered and check the other output {md-siimp}
+also: the signal is meant to go through a group :: the group fader is down :: check the output channel the same way you checked the input {md-siimp}
+
+@md-sip
+why: A normal solo only goes to headphones and the desk's monitor output. Solo in place mutes every channel you did not solo, in the main mix. Both makers say to keep it off during a show {md-sl3 md-siimp}
+also: Soundcraft Si Impact :: an SIP logo sits at the top of the touch screen :: switch it off in the solo menu {md-siimp}
+also: Soundcraft Ui24R :: a solo changes the main only when the MASTER + HP solo mode is on in SETTINGS :: use CLEAR SOLO in the dashboard, then change the mode {md-ui24}
+see: md-qlsolo md-solostuck
+
+@md-qlsolo
+why: Solo mode on a QL sends only the cued channel to the buses and output sockets and mutes the rest. The desk asks you to confirm before it goes on {=}
+
+@md-gate
+why: With the threshold set too high the signal never gets loud enough to open the gate {md-siimp md-ui24}
+also: the preamp gain was lowered after the gate was set :: the input meter is lower than it was :: put the gain back first {md-siimp md-tfqg}
+fix: On a Ui24R the gate bypass is in the DYN tab of the channel's edit page {md-ui24}
+see: nu-gate
+
+@md-comp
+also: input patched right, source weak :: the input meter hardly moves with gain up :: turn the source up {md-tfqg md-qlom}
+fix: Follow the meters along the channel. The point where the level drops is the point to fix {md-qlom md-siimp}
+see: sw-too-quiet
+
+@md-insert
+why: An insert sends the channel out of one socket and waits for it to come back on another. If nothing returns, the signal ends there {md-siimp}
+fix: Check the insert patch for another person's rack unit that is not in the building tonight {md-siimp}
+
+@md-phase
+also: one source reaches two channels by two paths :: it changes tone when you mute either one :: use only one of them {md-siimp}
+see: sw-vocals-gone la-3to1
+
+@md-dist
+also: EQ boost pushed too far :: distortion goes when EQ is bypassed :: cut instead of boosting {md-qlom}
+also: word clock is wrong :: every channel has it :: go to the clock rows {md-qlom}
+also: Dante latency set too low :: only the Dante sources have it :: raise the latency on the DANTE SETUP screen {md-qlom}
+see: md-click sw-channel-red
+
+@md-break
+why: The switch mutes the mics and line inputs in the main, control room and phones outputs. Monitor and effects sends carry on. Mackie says to check it first when there is no sound {=}
+
+@md-sof
+why: While sends on fader is active, the same faders show how much of each channel goes to one monitor mix. The room mix has not changed {md-x32}
+also: the graphic EQ is on the faders :: on a Si Impact the faders glow red :: leave the GEQ mode {md-siimp}
+also: Mixing Station has its own sends on fader mode :: the desk looks normal and the app does not :: turn sends on fader off in the app {md-ms-sof}
+fix: On an SQ, press LR to get the main mix back {md-sq}
+fix: On a DM3, touch Exit in the sends area or press HOME {md-dm3e}
+see: md-slfader
+
+@md-layer
+why: A desk has more channels than faders, so the same fader is several channels. The layer button that is lit tells you which set you have {md-x32}
+also: a custom layer built by the last engineer :: name strips are in an odd order :: on a Si Impact, layers A and B hold the inputs unless somebody changed them {md-siimp}
+
+@md-dca
+why: A DCA carries no sound of its own. It moves the level of the channels assigned to it {md-qu}
+also: its mute is on, not its fader :: channel mute lights flash on an SQ :: unmute the DCA {md-sq}
+fix: On a Yamaha QL, a channel whose DCA is muted shows a flashing ON key. Pressing that key opens the one channel for now {md-qlrm2}
+see: md-mutegroup
+
+@md-dcamon
+why: The Qu applies the DCA level at the channel fader. Sends taken before the fader are not touched by it {=}
+
+@md-mutegroup
+also: channel muted twice, once by itself and once by the group :: the SQ changes how long its light stays on :: clear both {md-sq}
+also: a foot pedal set to Mute All on a Ui24R :: everything mutes when somebody steps on it :: unplug the pedal {md-ui24}
+fix: On a Yamaha QL or TF, take the DJ channels out of mute groups with Mute Safe {md-qlrm2 md-tfqg}
+see: la-chopen
+
+@md-nomove
+why: The maker calls it a mismatch in the movement of the motor faders. The sound follows the desk's number, not where the cap sits {md-dm3ts}
+stop: Calibration means a restart of the desk. Do not do it with a crowd in the room {md-tfqg}
+
+@md-slfader
+also: channels not assigned to the main :: they do not move the main meter even with Main Mix lit :: assign them to Main {md-sl3}
+
+@md-slmaster
+also: the opposite patch fault :: the monitor controls do nothing :: the monitors are on the Main outputs, and belong on Control Room {md-sl3}
+fix: Hold the master Select button to lock the master fader to the main mix. Its light goes out. Hold again to undo {md-sl3}
+
+@md-xmaster
+why: With that option on, the master fader sets the solo level in the monitor output, and the main output cannot be changed from it while a solo is up {md-x32}
+
+@md-patch-local
+also: two channels are fed from one socket :: both meters move together :: that is allowed on a Qu, so unpatch the one you do not want {md-qu}
+also: another person's show moved the patch :: more than one channel is wrong :: recall the right show, or go back to one-to-one {md-siimp md-qu}
+fix: On a Qu the source buttons are red for local sockets and yellow for the stage box {md-qu}
+see: channel-input md-sbox
+
+@md-trimonly
+why: The preamp gain belongs to the socket. When a channel is fed from the USB card there is no preamp in the path, so the knob is a trim of plus or minus 12 dB {=}
+see: md-play
+
+@md-sbox
+also: the clock or channel block is not set :: the AES50 square is green and no channel meters move :: pick the stage box blocks on the routing page {md-x32}
+also: a cable that is too long or not shielded :: a short known cable works :: X32 to S16 takes shielded Cat 5e, up to 100 m {md-x32}
+fix: On a Qu, a yellow dS icon in the status bar means the box is found and running {md-qu}
+stop: Somebody has to check the box end. Do not reboot the desk while the cable is unproven {md-qu}
+see: co-cable md-redsq
+
+@md-sboxqu
+also: only ME personal mixers are on the line :: they work and no icon shows :: normal, the Qu does not list them {md-qu}
+fix: A Qu takes two AudioRacks at most, and an AR2412 cannot be the second one {md-qu}
+
+@md-tio
+also: the network card is not seated :: no Tio setting makes a difference :: have the card checked with the power off {md-tfqg}
+also: Dante devices are locked :: the desk says so when you press Quick Config :: they have to be unlocked in Dante Controller {md-tfrm2}
+also: two boxes share a unit ID :: message says two or more devices have the same ID :: change one {md-tfrm2}
+see: nw-crack nw-orange
+
+@md-qlio
+also: Dante setup on the desk does not mount the rack :: SIG lights on the rack and nothing on the desk :: check DANTE SETUP {md-qlom}
+also: phantom is off at one of three places :: only condensers are dead :: check the rack, the desk master and the channel {md-qlom}
+see: md-phantom
+
+@md-phantom
+why: Changing phantom can put a loud pop on the line, so the channel should be muted first {md-x32}
+see: mi-phantom-needed mi-phantom-pop
+
+@md-wrongscene
+why: A Qu scene holds all the live mix settings and overwrites whatever is on the desk unless something is filtered or safe {md-qu}
+fix: On an SQ, switch on Confirm Scene Operations in the surface preferences. It asks before it stores or recalls {md-sq}
+fix: On an X32, Safe Main Levels stops a scene from turning the main up {md-x32}
+see: md-safe
+
+@md-safe
+why: A safe protects one channel from every scene. A global filter protects one kind of setting on all channels {md-qu md-sq}
+fix: On a WING, items in red on the Global Safes page are never touched by a snapshot, blue ones are recalled, gray ones are not {md-wingqs}
+fix: On a StudioLive, a padlock on the channel's name strip shows it is scene safe {md-sl3}
+also: SQ safes gone after a reset :: somebody ran Reset Mix Settings :: set them again {md-sq}
+see: la-chmusic
+
+@md-notrecalled
+also: the channel's bus settings did change and its own did not :: Yamaha says bus settings always follow the scene :: expect both {md-qlrm2}
+see: md-safe
+
+@md-nostore
+also: USB stick is full or write protected :: saving inside the desk works :: free some space or use another stick {md-qlom}
+see: md-denied
+
+@md-solostuck
+why: Some desks let solos add up. One left on, on another layer, keeps the headphones away from the main mix {md-x32 md-siimp}
+also: two solo modes :: a new solo adds to the old one :: turn on exclusive or auto-cancel solo {md-x32 md-siimp}
+fix: On a CQ, with no Listen button pressed and the source on Listen, the headphones go back to the main mix {md-cq}
+see: hp-cue-off
+
+@md-nophones
+also: monitor source is an unused mix :: the phones meter is flat :: pick the main mix {md-sl3 md-qlom}
+fix: On a StudioLive, solo has its own level knob as well as the phones level {md-sl3}
+stop: Turn phones down before you search. When it comes back it may be loud {md-v3p}
+see: hp-level
+
+@md-talk
+also: oscillator left on after a speaker test :: steady tone or hiss in one output :: turn it off on the oscillator page {md-qlom}
+see: mi-left-on
+
+@md-notalk
+fix: On a StudioLive talkback has a level in each mix, so it can be down in one and up in another {md-sl3}
+stop: StudioLive keeps phantom on at the talkback socket all the time. Check that your mic is happy with that before you plug it in {md-sl3}
+
+@md-play
+also: CQ playing multitrack :: it comes from the SD card, not from the stick :: put the files on the card {md-cq}
+also: the DAW sends to other USB numbers :: the DAW meters move, the desk's do not :: match the DAW outputs to the channels {md-ui24}
+also: iPhone or iPad in a TF :: the desk hides its play button :: press play on the device {md-tfrm2}
+see: md-trimonly md-stick
+
+@md-stick
+also: a hard drive on a Ui24R :: sticks work, the drive does not :: the Ui mixers do not support USB hard drives {md-uiconn}
+also: TF warns about allocation size :: small old stick :: format it in the console's other USB port {md-tfrm2}
+stop: Formatting wipes the stick. Copy it first {md-qu}
+see: us-ntfs
+
+@md-skip
+why: Many sticks print a fast read speed and are slow at writing {md-uirec}
+also: Qu shows a USB buffer error :: it appears during recording :: format the stick in the desk, or change it {md-qu}
+fix: The TF manual recommends a hard drive or SSD for recording and calls sticks playback only. Drives over 2 TB are not supported {md-tfrm2}
+fix: On a Ui24R, watch the speed indicator. It goes from green through yellow and orange before the error {md-ui24}
+
+@md-driver
+also: SQ on a USB 3 port :: many of those do not carry its audio :: use a USB 2 port {md-sq}
+fix: Mackie's Windows driver is a separate download. A Mac should just work {md-dl32s}
+see: lc-cable lc-hub
+
+@md-click
+why: Linked digital boxes have to sample at the same moment. If each runs on its own clock they drift apart and you hear it as noise, clicks or distortion {md-qlom md-sq}
+also: source is on another sample rate :: only the box you just added is noisy :: match the rate {md-tfrm2}
+fix: Pick one box on the network as the clock and set the rest to take it from the port it arrives on {md-sq}
+stop: Changing clock or sample rate can interrupt the sound. An X32 needs a reboot for a rate change. Pull the main down first {md-x32}
+see: nw-crack co-rate
+
+@md-redsq
+why: The small squares show clock state. Normal is one to four green ones, depending on what is connected {md-x32}
+also: the box that gives the clock is switched off :: red started when it lost power :: power it up, or set the console to its own clock {md-x32}
+
+@md-lost
+also: the desk is too hot :: Ui24R in the sun or a closed rack :: shade and air, 8 cm (3 in) at the sides, a fan {md-uiconn}
+also: the router was started after the desk :: it fails on every start :: Mackie wants the router on before the mixer {md-dl32s}
+see: wf-control wf-full
+
+@md-notlisted
+also: the list cannot see it but it is there :: another device can reach it :: in the CQ app choose Other and type the address from the Info screen {md-cq}
+also: PreSonus Universal Control is running on the same computer :: the Mixing Station search finds nothing :: type the address or close the PreSonus service {md-ms-sl3}
+fix: If you said no to the local network question on an iPad, the app stays blind until you turn it on in Settings {md-ms-start}
+see: lc-allow
+
+@md-cqver
+fix: Firmware 1.1.3 works with app 1.1.5 and not with app 1.2.3 {md-cq}
+fix: The CQ-20B light flashes blue for Wi-Fi and yellow for Ethernet {md-cq}
+
+@md-full
+also: Mixing Station license used on too many devices :: the app says so :: turn off old devices in your account {md-ms-faq}
+
+@md-siapp
+why: These desks connect back to the app, so each app needs its own HiQnet address {md-ms-hiq}
+fix: Give every copy of the app, and ViSi Remote, a different address {md-ms-hiq}
+fix: Turn off access restrictions on the desk while you test {md-ms-hiq}
+
+@md-uihot
+why: The desk stores each change without overwriting the last one, so a show file used for months grows until the mixer stumbles {md-uiconn}
+fix: The desk's own Wi-Fi is weak. An external router is the lasting fix {md-uiconn}
+fix: Do not charge a phone from the desk or plug in a hard drive. The older manual says charging is fine, the current help page says no {md-uiconn md-ui24}
+see: wf-control
+
+@md-lock
+also: a Qu :: Lock Surface is on the Home screen :: it asks for a password if the user has one {md-qu}
+fix: On a TF the administrator can release a lock that another user set {md-tfrm2}
+fix: A locked QL can still be run by MIDI or from QL Editor {md-qlrm2}
+stop: Do not reset the desk to get past a password. Find the person who has it {md-qlrm2}
+
+@md-denied
+fix: On a StudioLive each user can be blocked from the preamps, the output EQ, the scenes and more. An administrator profile can change that {md-sl3}
+
+@md-off
+why: An X32 can lose data if power goes while it stores. Its Safe Shutdown and the Shut Down button on SQ and Qu finish the writing first {md-x32 md-qu}
+fix: On a StudioLive wait for the AutoStore icon in the top left to flash. It saves every 3 seconds {md-sl3}
+
+@md-unknown
+fix: X32: hold the Scenes/Undo button while it boots to load factory settings. Press the same button afterward to get the old state back {md-x32}
+stop: On a Ui24R the full reset removes the firmware updates as well. Do not do it on a show day {md-ui24}
+
+@la-thin
+why: Laptop and phone sockets carry left and right in one jack. A mono input is not made for that {la-jpc}
+fix: If the DI has a pad, start with it in and bring the level up {la-jpc}
+see: co-cable sw-vocals-gone ns-one-side
+
+@la-hum
+why: The laptop and the desk each have their own path to ground, and the difference is heard as hum. A transformer passes the sound without joining the grounds {la-jpc}
+fix: The lift switch on a DI only opens pin 1 of the audio plug {la-prodi}
+stop: Never remove the earth from a power plug to stop a hum {whit-ground}
+see: hb-charger hb-adaptor hb-loop
+
+@la-jpcdead
+why: The box has no battery and no power supply of its own {la-jpc}
+stop: Phantom coming on can bang hard enough to damage a speaker. Channels down first {la-jpc}
+see: mi-phantom-needed
+
+@la-tdist
+also: the desk input is clipping, not the DI :: channel shows red with the DI pad in :: lower the gain {la-prodi}
+see: sw-channel-red
+
+@la-tweak
+see: sw-too-quiet
+
+@la-btdrop
+also: a CQ on 2.4 GHz Wi-Fi :: Bluetooth and Wi-Fi share the band :: move the desk's Wi-Fi to 5 GHz if it has it {md-cq}
+also: static shock at the mixer :: it dropped when somebody touched it :: connect it again by hand {md-v3p}
+see: co-bluetooth
+
+@la-dibuzz
+also: a power supply or transformer is close to the cable :: the ground lift does not cure it all :: keep the two apart {la-jdi}
+fix: A J48 has the same switch, and its transformer already isolates most loops {la-j48}
+see: hb-find
+
+@la-active
+why: Some consoles can only give a few milliamps on phantom. Many active DIs run short on that and distort or sound thin {la-j48}
+fix: A passive DI needs no power and ignores phantom, so it is the quick swap {la-prodi}
+
+@la-hot
+also: the desk input is already clipping :: the pad on the DI makes no difference :: lower the gain first {la-prodi}
+
+@la-boom
+fix: The J48 low-cut starts rolling off at 80 Hz {la-j48}
+see: la-acmic mi-feedback
+
+@la-howl
+why: Each time the number of open mics doubles, the level you can reach before feedback drops 3 dB {la-shlive}
+fix: Point the back of a cardioid mic at the thing you do not want to hear {la-shlive}
+see: mi-feedback mi-cup
+
+@la-wedge
+why: A cardioid mic is deafest straight behind. A supercardioid hears a little from behind and is deafest about 55 degrees off the rear line {la-shlive}
+see: mi-monitor
+
+@la-3to1
+fix: Two mics each 30 cm (1 ft) from a singer should be at least 90 cm (3 ft) apart {la-shlive}
+see: md-phase
+
+@la-acmic
+also: about 15 cm (6 in) above the side, over the bridge :: natural sound with less room and leakage :: use it when feedback is under control {la-shlive}
+fix: Use the guitar's own pickup and a DI on a loud stage {la-jpc}
+see: la-boom
+
+@la-suppress
+why: The CQ manual names guitar feedback, synths, flute and operatic singing as things its detector takes for feedback {md-cq}
+fix: Fixed filters stay until somebody deletes them. Check for old ones from the last act {md-cq}
+
+@la-iemnone
+also: earphones not fully in :: other earphones work :: push the plug home {la-psm3b}
+also: levels never reach the transmitter :: its meter is flat :: check the send on the desk {la-psm3b}
+see: la-iemsenn
+
+@la-iemdist
+also: unbalanced cable from the desk :: noise with the distortion :: use a balanced quarter inch lead, two rings on the plug {la-psm3b}
+also: already distorted before the transmitter :: desk send is red :: fix it at the desk {la-psm3b}
+fix: Aim for about three quarters of the transmitter meter on average {la-psm3b}
+
+@la-iemdrop
+also: another wireless system drops at the same time :: vocals and ears both cut :: the problem is shared, plan the frequencies again {la-psm3b}
+also: antenna for another band :: it came from a different system :: fit the one that belongs to it {la-psm3b}
+fix: With several systems, leave each one on while you set up the next {la-psm3b}
+see: mi-wl-drop mi-wl-two
+
+@la-iemsync
+fix: On a PSM900, start from the pack's scan button and wait for SYNC NOW {la-psm900}
+
+@la-iemsenn
+why: RF mute keeps the frequency on the display and stops the transmission, so the pack goes quiet with the frequency still showing. The RF Mute warning and the warning lights tell you {la-senn}
+
+@la-iemmono
+why: In mono mode only the left input is used. With the pilot tone check off, the pack plays the same signal in both ears {la-senn}
+
+@la-iemloud
+why: Loud sound in the ears does damage fast. Sennheiser says to set the limiter to its lowest step before putting earphones in {la-senn}
+stop: Do not change squelch during a show. Set very low it can put a loud hiss in the ears {la-senn}
+
+@la-iembatt
+why: The PSM900 pack light goes green, amber, red. Red means change at once {la-psm900}
+
+@la-clickpa
+also: outputs 3 and 4 are not in the chooser :: the Audio Settings decide which outputs Live can use :: open Configure from the chooser {la-lvroute}
+see: la-lchooser
+
+@la-ltcpa
+why: LTC is a loud signal with a lot of high end. The QLab manual warns it can hurt hearing if it reaches speakers {la-q-tc}
+see: tc-pa
+
+@la-lnone
+also: Main Out points at a pair with nothing on it :: meters move in Live, the interface shows nothing :: pick 1/2 {la-lvmix}
+also: the act's Mac follows the system device :: sound came from the laptop speakers :: pick the interface by name in Live {la-lvfirst}
+see: wrong-output
+
+@la-loffline
+why: Live stores where a sample is, not the sample. Move the folder or leave a drive at home and the link breaks {la-lvfiles}
+also: the clip is open in a sample editor :: Edit is lit on that clip :: switch Edit off {la-lvfiles}
+fix: You can drag the right file from the browser onto its line in the missing list {la-lvfiles}
+
+@la-lback
+why: In one track only a Session clip or the Arrangement can play. The Arrangement waits until you ask for it back {la-lvsess}
+
+@la-lsolo
+also: solo is set as cue :: the buttons show headphones :: solo then only goes to Cue Out {la-lvmix}
+also: track is assigned to the far side of the crossfader :: it comes back when the crossfader moves :: center it or unassign A and B {la-lvmix}
+
+@la-lmon
+why: With Monitor on In, Live passes the input and holds back the clips. The track's activator turns blue {la-lvroute}
+
+@la-ldouble
+why: The sound takes a moment to go through the computer. The desk already sends the voice direct {la-lvroute}
+
+@la-lcrackle
+also: the CPU warning is off by default :: only Disk ever shows :: turn on Warn on Current CPU Overload in the meter's menu {la-lvcpu}
+fix: Switch off inputs and outputs you do not use in the audio settings. Not during the set, some interfaces glitch when they change {la-lvcpu}
+fix: Test before the show by playing a clip on every track. If the Current figure stays well under 100% it should hold {la-lvcpu}
+see: cr-hot co-hub
+
+@la-lfrozen
+fix: Volume, pan, sends and launching clips still work while it is frozen {la-lvcpu}
+also: the act wants to change an effect tail :: it may sound different after unfreezing :: check it in headphones {la-lvcpu}
+
+@la-lctrl
+also: controller is in the list of control surfaces but not mapped :: lights work, knobs do not :: map one by hand to test {la-lvmidi}
+see: lc-midi11
+
+@la-lsyncin
+also: Tempo Follower is on :: the External Sync option is off :: turn Tempo Follower off, only one can run {la-lvsync}
+also: Link is on :: tempo jumps to somebody else's :: turn Link off {la-lvsync}
+see: sy-midi
+
+@la-lsyncout
+fix: The lower light beside External Sync flashes when Live sends clock {la-lvsync}
+see: sy-midi
+
+@la-llink
+why: Anybody in a Link session can change the tempo, and the last change wins. It also overrides tempo automation in the set {la-lvsync}
+see: sy-link-tempo sy-link-bar
+
+@la-qx
+why: A broken cue is missing something it needs. In a sequence QLab still counts its waits so the cues after it run {la-q-status}
+fix: Select the warning and press Inspect Cue. Open Help goes to the page about that fault {la-q-status}
+
+@la-qpatch
+also: the Mac does not see the interface either :: it is not in the Mac's sound output list :: cable, power or driver {la-qxts}
+also: Dante Virtual Soundcard is stopped :: its window shows Start :: press Start {la-qxts}
+fix: If nothing else works, shut the Mac and everything plugged into it down, then start them again {la-qxts}
+see: co-cable
+
+@la-qfile
+also: file is in the Trash :: the warning says so :: put it back {la-q-audio}
+fix: Look at the target path in the Basics tab. It shows where QLab expects the file {la-qxts}
+see: la-loffline
+
+@la-qgrey
+also: cue level or trim is right down :: handle is yellow but low :: raise it a little at a time {la-q-audio}
+stop: A small mouse move there is a big jump in level. Pull the desk down first {la-q-audio}
+
+@la-qslash
+why: Overrides stop QLab from sending one kind of signal, for every open workspace. With an input override on, the footer shows a red message {la-q-over}
+
+@la-qlic
+also: a rental passed midnight on its last day :: it worked yesterday :: the features lock at the next launch {la-q-lic}
+also: demo mode ran out :: it lasts 60 minutes :: the paid features stop again {la-q-feat}
+fix: Once installed, QLab does not need the internet. Do it before you travel {la-q-lic}
+fix: For a Mac with no internet there is a USB license or remote activation. Both need another computer online {la-q-lic}
+
+@la-qtcin
+also: short gaps in the timecode stop the cues :: display hops :: raise the freewheel time, up to 2 seconds {la-q-usetc}
+also: no trigger time on the cues :: list is running, nothing starts :: tick Timecode on each cue's Triggers tab {la-q-usetc}
+also: a timecode override is on :: red text in the footer :: clear it in Override Controls {la-q-over}
+see: tc-none tc-jump
+
+@la-qtcout
+why: QLab leaves the LTC channel at 0 on purpose, so timecode does not reach a speaker by accident {la-q-tc}
+also: it locks and then drifts :: rates like 29.97 and 30 look the same at first :: set the same rate at both ends {la-q-tc}
+fix: Start timecode a few frames early. Some devices need a few before they lock {la-q-tc}
+
+@la-qremote
+fix: A firewall has to let ports 53000 and 53001 through {la-q-rem}
+fix: The padlock in the list is normal for QLab 5. Tap No passcode if the show allows it {la-q-rem}
+see: nw-public
+
+@la-msnone
+also: interface maker has not updated for this macOS :: it began after an update :: use another interface tonight {la-msapple}
+see: nu-mic
+
+@la-msfile
+fix: You can test in a new macOS user account. If it works there, the fault is in the old account's settings {la-msapple}
+stop: Resetting preferences loses your settings. Write them down first, and not during a show {la-msapple}
+
+@la-ksilent
+also: keyboard control or part mute is off for one layer :: other sounds play :: turn the part back on {la-mont}
+also: Local Control is off :: keys are silent, the laptop can still play it :: turn Local Control on {la-mont}
+also: filter is closed :: it comes back when you raise the cutoff :: raise the cutoff {la-mont}
+fix: It has no built-in speakers. Try headphones in it before you blame the DI {la-mont}
+
+@la-kpedal
+why: Some keyboards work out which way round the pedal is while they start {la-go88}
+
+@la-kkey
+see: la-kdouble
+
+@la-bmute
+fix: In mute mode a lit TRIG key is a track that plays and an unlit one is muted. Green track keys mean global, magenta means this pattern {la-dt2}
+
+@la-bsync
+also: tempo is set per pattern :: it jumps when the pattern changes :: set one tempo for the project {la-dt2}
+fix: To match a deck by ear, hold an arrow key to nudge the tempo, then let go {la-dt2}
+see: sy-midi sy-beat
+
+@la-belek
+also: hardware fault :: the self test logs errors :: call Elektron or the shop {la-elek la-dt2}
+stop: The self test plays a loud beep from all outputs. Channels down, headphones off {la-elek}
+
+@la-btr
+fix: To lock it to a laptop on USB, set TempoSync to AUTO or USB {la-tr8s}
+see: sy-midi
+
+@la-bdjs
+also: a stick full of folders and other files :: it gets there after a long wait :: keep only music files on it {la-djs}
+also: file is copy protected or damaged :: other files play :: use another copy {la-djs}
+see: us-hub
+
+@la-lpnone
+also: track output is sent to another socket :: level meter moves on the looper :: check its output routing {la-rc500 la-rc505}
+also: rhythm is silent and loops play :: rhythm has its own level and routing :: raise the rhythm level {la-rc500 la-rc505}
+
+@la-lptempo
+fix: The tempo cannot be changed while you record or overdub {la-rc505 la-rc500}
+fix: The clock may come over USB as well as the MIDI socket. Unplug both to test {la-rc505 la-rc500}
+see: sy-midi
+
+@la-chbang
+see: mi-phantom-pop md-phantom
+
+@la-chopen
+why: Every open mic takes gain away from the ones you need {la-shlive}
+fix: A mute group shuts the monitors and effects sends as well as the room {md-qu}
+see: la-howl
+
+@la-chmusic
+fix: Load the band's scene in the soundcheck and see what moves, not at the change {md-qu}
+see: md-safe ho-pulled

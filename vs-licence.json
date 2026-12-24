@@ -1,0 +1,284 @@
+[
+ {
+  "id": "vs-lic-res",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-res",
+  "symptom": "Resolume logo on the output now and then, and a robot voice in the sound",
+  "likely_cause": "This copy is running as the demo",
+  "first_try": "Preferences, Registration tab, enter the serial number, click Register",
+  "next_try": "No internet here: use the Offline Registration button. You need the ID Code it shows and another computer that is online",
+  "sources": [
+   {
+    "title": "Resolume: Registering",
+    "url": "https://resolume.com/support/en/registering",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The demo has every feature. The logo and the voice are its only limits."
+  ],
+  "other_causes": [
+   {
+    "cause": "The license is in use on another computer",
+    "how_to_tell": "It was registered before and now it is not",
+    "what_to_do": "Log in to your account in the Resolume shop and unregister the old computer"
+   }
+  ],
+  "see_rows": [
+   "vs-lic-off"
+  ],
+  "more_to_try": [
+   "Offline: write down the ID Code. On a computer with internet, open resolume.com/register and enter the serial number and the code. It makes a registration key file. Carry that back and use Load registration file."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/registering"
+  ]
+ },
+ {
+  "id": "vs-lic-off",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-off",
+  "symptom": "Resolume was registered and the logo came back",
+  "likely_cause": "No internet for 30 days",
+  "first_try": "Put the laptop online for a few seconds and restart Resolume",
+  "next_try": "A dongle, from version 7.16, needs no internet once it is set up",
+  "sources": [
+   {
+    "title": "Resolume: Online verification",
+    "url": "https://resolume.com/support/en/online-verification",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Dongle",
+    "url": "https://resolume.com/support/en/dongle",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Resolume checks its license whenever there is internet. After 14 days without it, a red message shows at the bottom of the window. With three days left you get a pop-up."
+  ],
+  "see_rows": [
+   "vs-lic-res"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/online-verification"
+  ]
+ },
+ {
+  "id": "vs-lic-mad",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-mad",
+  "symptom": "MadMapper watermark, will not save, lights go dark every 30 seconds",
+  "likely_cause": "It is the demo download",
+  "first_try": "Download the full version. The demo cannot be authorised",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "MadMapper: FAQs",
+    "url": "https://docs.madmapper.com/madmapper/6/faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The demo and the licensed app are different downloads, so logging in to the demo does nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "Lights go dark but the picture is fine",
+    "how_to_tell": "It happens every 30 seconds",
+    "what_to_do": "The demo also cuts DMX. Same answer"
+   }
+  ],
+  "see_rows": [
+   "vs-lic-madauth"
+  ],
+  "more_sources": [
+   "https://docs.madmapper.com/madmapper/6/faqs"
+  ]
+ },
+ {
+  "id": "vs-lic-madauth",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-madauth",
+  "symptom": "MadMapper cannot reach the server to authorise",
+  "likely_cause": "A connection blocker or a SOCKS proxy",
+  "first_try": "Turn the blocker off",
+  "next_try": "On a Mac, turn off the SOCKS proxy in network settings",
+  "sources": [
+   {
+    "title": "MadMapper: Troubleshooting",
+    "url": "https://docs.madmapper.com/madmapper/6/15.-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It worked yesterday and asks again, on an MSI laptop",
+    "how_to_tell": "After a restart",
+    "what_to_do": "The machine's ID changes on some of them. Write to MadMapper support"
+   },
+   {
+    "cause": "The license is stuck on a dead computer",
+    "how_to_tell": "You cannot log it out",
+    "what_to_do": "Use the remote reset in your account. Under ten seats you get one a year"
+   }
+  ],
+  "more_sources": [
+   "https://docs.madmapper.com/madmapper/6/15.-troubleshooting"
+  ]
+ },
+ {
+  "id": "vs-lic-mil",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-mil",
+  "symptom": "White lines over Millumin",
+  "likely_cause": "30-day trial has ended or the license was deactivated",
+  "first_try": "Activate it in the app",
+  "next_try": "Error while activating: set the computer's clock right and make sure wyday.com is not blocked",
+  "sources": [
+   {
+    "title": "Millumin: License",
+    "url": "https://help.millumin.com/docs/general/license/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop was stolen or broke",
+    "how_to_tell": "You need the seat back",
+    "what_to_do": "Emergency Deactivation on your account page"
+   }
+  ],
+  "more_to_try": [
+   "A project still opens, saves and plays with the lines on. It is a picture problem only."
+  ],
+  "more_sources": [
+   "https://help.millumin.com/docs/general/license/"
+  ]
+ },
+ {
+  "id": "vs-lic-syn",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-syn",
+  "symptom": "Signed in to Synesthesia, watermark still there",
+  "likely_cause": "Signing in does not activate the machine",
+  "first_try": "User Account tab, activate this machine",
+  "next_try": "None left: remove an old computer first",
+  "sources": [
+   {
+    "title": "Synesthesia: License",
+    "url": "https://app.synesthesia.live/docs/faq/license.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each license covers a number of machines and each one has to be switched on by hand."
+  ],
+  "more_to_try": [
+   "Once activated it runs up to 30 days without internet. Log in and activate it before you go offline."
+  ],
+  "more_sources": [
+   "https://app.synesthesia.live/docs/faq/license.html"
+  ]
+ },
+ {
+  "id": "vs-lic-heavy",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-heavy",
+  "symptom": "HeavyM has a watermark and will not save",
+  "likely_cause": "It is the demo",
+  "first_try": "Download the licensed version from the license manager",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "HeavyM: Demo",
+    "url": "https://www.heavym.net/trial/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HeavyM: Download and compatibility",
+    "url": "https://www.heavym.net/download-demo/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-lic-notch",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-notch",
+  "symptom": "Notch block plays with a watermark, or not at all",
+  "likely_cause": "The playback license on this machine is the free watermarked type, or missing",
+  "first_try": "Check the CodeMeter dongle is in the playback machine",
+  "next_try": "The playback machine needs a Playback license of its own. The free one adds the watermark",
+  "sources": [
+   {
+    "title": "Notch: Blocks",
+    "url": "https://manual.notch.one/2026.2/en/docs/workflows/working-with-media-servers/blocks/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The block will not load anywhere",
+    "how_to_tell": "No picture, not even a watermark",
+    "what_to_do": "It has to be exported from Notch RFX. Nothing else makes blocks for media servers"
+   },
+   {
+    "cause": "The block uses NDI, Kinect or motion capture",
+    "how_to_tell": "Other blocks play",
+    "what_to_do": "It needs extra files on the playback machine. Notch's page lists them"
+   }
+  ],
+  "more_sources": [
+   "https://manual.notch.one/2026.2/en/docs/workflows/working-with-media-servers/blocks/",
+   "https://manual.notch.one/2026.2/en/docs/workflows/working-with-media-servers/blocks/dependencies/"
+  ]
+ },
+ {
+  "id": "vs-lic-td",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-td",
+  "symptom": "TouchDesigner output stuck at 1280 x 1280",
+  "likely_cause": "Non-Commercial license",
+  "first_try": "Use a paid key for a paid show. The free one is not allowed on paying work",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Derivative: Licensing",
+    "url": "https://docs.derivative.ca/Licensing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It is an NDI output that is missing",
+    "how_to_tell": "Everything else works",
+    "what_to_do": "NDI is not in the free license either"
+   }
+  ],
+  "more_to_try": [
+   "One key runs on one computer. Moving it needs internet on the old one."
+  ],
+  "more_sources": [
+   "https://docs.derivative.ca/Licensing"
+  ]
+ },
+ {
+  "id": "vs-lic-pro",
+  "url": "https://patch.cold.fyi/video-software/#vs-lic-pro",
+  "symptom": "You have lost access to ProPresenter",
+  "likely_cause": "The subscription was cancelled",
+  "first_try": "The subscription is what gives access. The account holder has to take it out again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Renewed Vision: ProPresenter subscription",
+    "url": "https://support.renewedvision.com/hc/en-us/articles/31800299361427-ProPresenter-Subscription",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

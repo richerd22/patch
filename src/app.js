@@ -2,7 +2,7 @@
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
   var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
-  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/wi[- ]fi/g, "wifi"); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\u2019/g, "'").replace(/wi[- ]fi/g, "wifi"); };
   var esc = function (s) { return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); };
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
 
@@ -23,6 +23,66 @@
   /* a link to a row opens the part under it */
   function openRow() { var r = location.hash.length > 1 && $(location.hash.slice(1)), n = r && r.nextElementSibling; if (n && n.className === "deep") n.querySelector("details").open = true; }
   openRow(); window.addEventListener("hashchange", openRow);
+
+  /* the last few rows this device opened, shown on the front page. Kept on the device only */
+  function seen(tr) {
+    var s = tr && tr.querySelector(".sym"), l = [];
+    if (!s) return;
+    try { l = JSON.parse(store("patch-seen")) || []; } catch (e) {}
+    var u = location.pathname + "#" + tr.id;
+    l = l.filter(function (x) { return x.u !== u; }); l.unshift({ u: u, t: s.textContent });
+    store("patch-seen", JSON.stringify(l.slice(0, 5)));
+  }
+  function seenHash() { var r = location.hash.length > 1 && $(location.hash.slice(1)); if (r && r.tagName === "TR") seen(r); }
+  seenHash(); window.addEventListener("hashchange", seenHash);
+  all("tr.deep details").forEach(function (d) { d.addEventListener("toggle", function () { if (d.open) seen(d.closest("tr").previousElementSibling); }); });
+
+  /* send a fix to somebody as plain text */
+  all("table.rows").forEach(function (t) {
+    var h = [].map.call(t.tHead.rows[0].cells, function (c) { return c.textContent; });
+    if (h[0] !== "Symptom") return;
+    [].forEach.call(t.tBodies[0].rows, function (tr) {
+      var rl = tr.querySelector(".rl"); if (!rl) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "tx"; b.textContent = "send this fix";
+      b.addEventListener("click", function () {
+        var c = function (i) { return tr.children[i].textContent.trim(); };
+        var m = tr.querySelector(".sym").textContent + "\nFirst: " + c(2) + (c(3) && c(3) !== "-" ? "\nThen: " + c(3) : "") + "\n" + rl.href;
+        if (navigator.share) navigator.share({ text: m }).catch(function () {});
+        else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { b.textContent = "copied"; setTimeout(function () { b.textContent = "send this fix"; }, 1600); }, function () {});
+      });
+      rl.parentNode.insertBefore(b, rl.nextSibling);
+    });
+  });
+
+  /* checklists: ticks stay on this device until cleared */
+  ["doors", "freeze", "kit", "step-up"].forEach(function (id) {
+    var sec = $(id); if (!sec) return;
+    var key = "patch-tick-" + id, on = {}, trs = all("tbody tr:not(.deep)", sec), cl = document.createElement("p");
+    try { on = JSON.parse(store(key)) || {}; } catch (e) {}
+    cl.className = "ticks";
+    cl.innerHTML = '<span></span> <button type="button">Clear ticks</button> <button type="button">Print</button>';
+    function count() { cl.firstChild.textContent = trs.filter(function (r) { return on[r.id]; }).length + " of " + trs.length + " done"; }
+    trs.forEach(function (r) {
+      var s = r.querySelector(".sym"), l = document.createElement("label"), c = document.createElement("input");
+      c.type = "checkbox"; c.checked = !!on[r.id]; r.classList.toggle("done", c.checked);
+      c.addEventListener("change", function () { if (c.checked) on[r.id] = 1; else delete on[r.id]; r.classList.toggle("done", c.checked); store(key, JSON.stringify(on)); count(); });
+      s.parentNode.insertBefore(l, s); l.appendChild(c); l.appendChild(s); l.className = "tick";
+    });
+    var bs = cl.querySelectorAll("button");
+    bs[0].addEventListener("click", function () { on = {}; store(key, "{}"); trs.forEach(function (r) { r.classList.remove("done"); r.querySelector("input").checked = false; }); count(); });
+    bs[1].addEventListener("click", function () { window.print(); });
+    count(); sec.insertBefore(cl, sec.children[1]);
+  });
+
+  /* keep a copy of the whole guide, for rooms with no signal */
+  function off() { var o = $("off"); if (o) o.hidden = false; }
+  if ("serviceWorker" in navigator) window.addEventListener("load", function () {
+    navigator.serviceWorker.addEventListener("message", function (e) { if (e.data === "saved") { store("patch-off", "1"); off(); } });
+    navigator.serviceWorker.register("/sw.js").then(function () { return navigator.serviceWorker.ready; }).then(function (r) {
+      if (navigator.connection && navigator.connection.saveData) return;
+      setTimeout(function () { r.active.postMessage("fill"); }, 1500);
+    }).catch(function () {});
+  });
 
   /* decision trees: one step at a time, with the flat table underneath */
   all("table.tree").forEach(function (t) {
@@ -57,16 +117,45 @@
   var q = $("q"), rd = $("rows-data");
   if (!q || !rd) return;
   var data = JSON.parse(rd.textContent), rows = data.r, ch = data.c, btn = "", shown = 25;
-  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has ";
+  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has didnt didn't isnt isn't cant can't dont don't up ";
   var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
-    lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl" };
-  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
+    lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl",
+    beamer: "projector", static: "crackl", popping: "crackl", frozen: "froze", freezing: "froze", freeze: "froze", squeal: "howl", feedback: "howl", screech: "howl", movers: "moving", cord: "cable", lead: "cable", wire: "cable", pc: "laptop", iphone: "phone", android: "phone", thumbdrive: "usb", flashdrive: "usb", karaoke: "backing", breakers: "breaker", fuse: "breaker", wall: "led",
+    beatgrid: "grid", grid: "beatgrid", grids: "grid", iem: "in-ear", ears: "in-ear", inears: "in-ear", spilled: "drink", spill: "drink", beer: "drink", fainted: "faint", collapsed: "faint", passed: "faint", noshow: "arrived", powerpoint: "powerpoint", ppt: "powerpoint", keynote: "keynote", singer: "sing", movinghead: "moving", spark: "spark", sparkular: "spark", generator: "generator", genny: "generator", stolen: "lost", evacuate: "evacuat", police: "officer", neighbor: "neighbour", neighbour: "neighbor", quieter: "noise" };
+  rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
   /* a word counts for more when few rows have it, and when it starts a word */
   function at(hay, w) { var i = hay.indexOf(w); if (i < 0) return 0; while (i > -1) { if (!i || !/[a-z0-9]/.test(hay[i - 1])) return 1; i = hay.indexOf(w, i + 1); } return 0.4; }
   function rare(w) { var n = 0; rows.forEach(function (r) { if (at(r.S, w) === 1) n++; }); return 1 + Math.log(rows.length / (n + 1)) / 4; }
+  /* a word no row has is read as the closest one that some row does */
+  var vocab = {}, fixed = "", typed = "";
+  rows.forEach(function (r) { (r.S + " " + r.A + " " + r.T + " " + r.Z).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) vocab[w] = (vocab[w] || 0) + 1; }); });
+  var words1 = Object.keys(vocab);
+  function dist(a, b, m) {
+    if (Math.abs(a.length - b.length) > m) return 9;
+    var p = [], c, i, j, pp = [];
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      c = [i];
+      for (j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], pp[j - 2] + 1);
+      }
+      pp = p; p = c;
+    }
+    return p[b.length];
+  }
+  function near(w) {
+    if (w.length < 4 || SAME[w] !== undefined || /\d/.test(w) || words1.some(function (v) { return v.indexOf(w) > -1; })) return w;
+    var m = w.length > 7 ? 2 : 1, best = w, bd = m + 1;
+    words1.forEach(function (v) { var d = dist(w, v, m); if (d < bd || (d === bd && d <= m && vocab[v] > (vocab[best] || 0))) { bd = d; best = v; } });
+    return bd <= m ? best : w;
+  }
   function hits(t) {
+    t = norm(t).replace(/\b(didn'?t|not|never|hasn'?t) (show|turn|shown|turned|come|arrive)d?\b(?! (on|off))( up)?|\bno[- ]?show\b/g, "not turned up");
     var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
+    typed = words.join(" ");
     if (!words.length) return null;
+    words = words.map(near); fixed = words.join(" ");
     var need = Math.max(1, Math.floor(words.length * 0.6)), out = [], wt = words.map(rare);
     var pairs = [], raw = norm(t).split(/[^a-z0-9.\-]+/).filter(Boolean);
     for (var i = 1; i < raw.length; i++) pairs.push(raw[i - 1] + " " + raw[i]);
@@ -75,7 +164,8 @@
       var sc = 0, n = 0;
       words.forEach(function (w, j) {
         var alt = SAME[w], s = Math.max(at(r.S, w), alt ? 0.9 * at(r.S, alt) : 0), a = Math.max(at(r.A, w), alt ? 0.9 * at(r.A, alt) : 0), c = Math.max(at(r.T, w), alt ? 0.9 * at(r.T, alt) : 0);
-        if (s || a || c) { sc += (s ? 5 * s : a) * wt[j] + 2 * c; n++; }
+        var z = Math.max(at(r.Z, w), 0) === 1 ? 1 : 0, model = /\d/.test(w) && /[a-z]/.test(w);
+        if (s || a || c || z) { sc += (s ? 5 * s : a ? a * (model ? 4 : 1) : 0) * wt[j] + 2 * c + z * (model ? 4 / Math.max(1, r.z.length / 2) : 1); n++; }
       });
       if (n < need) return;
       pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; });
@@ -83,11 +173,17 @@
     });
     return out.sort(function (a, b) { return b[0] - a[0]; }).map(function (x) { return x[1]; });
   }
+  function recent(show) {
+    var l = []; try { l = JSON.parse(store("patch-seen")) || []; } catch (e) {}
+    $("recent").innerHTML = show && l.length ? '<p class="k">You looked at</p>' + l.map(function (x) { return '<a class="hit sm" href="' + esc(x.u) + '"><b>' + esc(x.t) + "</b></a>"; }).join("") : "";
+  }
   function draw() {
+    recent(!q.value.trim() && !btn);
     var t = q.value.trim(), list = t ? hits(t) : null;
     if (!list) list = btn ? rows.filter(function (r) { return ch[r.c].b.indexOf(btn) > -1; }).sort(function (a, b) { return a.k - b.k; }) : null;
     if (!list) { $("res").innerHTML = ""; $("cnt").textContent = ""; return; }
     $("cnt").textContent = list.length ? list.length + (list.length === 1 ? " match" : " matches") : "Nothing matches. Try fewer words, or start at the master knob.";
+    if (t && fixed !== typed && list.length) $("cnt").textContent += " for " + fixed;
     $("res").innerHTML = list.slice(0, shown).map(function (r) {
       var b = r.k ? "<span>" + [r.w, r.f, r.n].map(function (v, i) { return v && r.h[i + 1] ? "<i>" + esc(r.h[i + 1]) + "</i>" + esc(v) + " " : ""; }).join("") + "</span>"
         : "<span><i>First</i>" + esc(r.f) + "</span><span><i>Then</i>" + esc(r.n) + "</span>";
@@ -95,7 +191,15 @@
     }).join("") + (list.length > shown ? '<button type="button" class="more" id="more">Show more</button>' : "");
     var m = $("more"); if (m) m.addEventListener("click", function () { shown += 50; draw(); });
   }
-  q.addEventListener("input", function () { shown = 25; draw(); });
+  var wait;
+  q.addEventListener("input", function () {
+    shown = 25; draw(); clearTimeout(wait);
+    wait = setTimeout(function () { var t = q.value.trim(); try { history.replaceState(null, "", t ? "/?q=" + encodeURIComponent(t) : "/"); } catch (e) {} }, 400);
+  });
+  q.addEventListener("keydown", function (e) { if (e.key === "Enter") q.blur(); });
+  var asked = /[?&]q=([^&]*)/.exec(location.search);
+  if (asked) try { q.value = decodeURIComponent(asked[1].replace(/\+/g, " ")); } catch (e) {}
+  if (store("patch-off")) off();
   all(".btns button").forEach(function (b) {
     b.addEventListener("click", function () {
       btn = btn === b.dataset.b ? "" : b.dataset.b; shown = 25;

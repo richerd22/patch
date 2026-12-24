@@ -1,0 +1,142 @@
+[
+ {
+  "id": "ct2-ig-usb",
+  "url": "https://patch.cold.fyi/controllers/#ct2-ig-usb",
+  "symptom": "RMX-IGNITE passes no sound on its analog plugs",
+  "likely_cause": "The mixer is also on its USB port for MULTI I/O. That turns the plugs off",
+  "first_try": "Use one or the other. Unplug that USB cable",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RMX-IGNITE manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RMX-IGNITE_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The unit takes sound from one place only. The USB link to the mixer wins"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/RMX-IGNITE_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-ig-dark",
+  "url": "https://patch.cold.fyi/controllers/#ct2-ig-dark",
+  "symptom": "RMX-IGNITE went to sleep and AUTO (WAKE UP) is lit",
+  "likely_cause": "20 minutes with no sound and no PRO DJ LINK connection",
+  "first_try": "Press AUTO (WAKE UP)",
+  "next_try": "Set POWER MANAGEMENT to OFF",
+  "sources": [
+   {
+    "title": "RMX-IGNITE manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RMX-IGNITE_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-ig-nofx",
+  "url": "https://patch.cold.fyi/controllers/#ct2-ig-nofx",
+  "symptom": "RMX-IGNITE levers and isolators do nothing",
+  "likely_cause": "Its FX SOURCE buttons are off",
+  "first_try": "Light INPUT and SMPLR",
+  "next_try": "Check the knobs and levers are not at rest",
+  "sources": [
+   {
+    "title": "RMX-IGNITE manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RMX-IGNITE_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-ig-loop",
+  "url": "https://patch.cold.fyi/controllers/#ct2-ig-loop",
+  "symptom": "A sample will not stop on an RMX-IGNITE",
+  "likely_cause": "It is set to loop, or roll is held",
+  "first_try": "Press the pad again",
+  "next_try": "Press HOLD/MUTE",
+  "sources": [
+   {
+    "title": "RMX-IGNITE manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RMX-IGNITE_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-ig-long",
+  "url": "https://patch.cold.fyi/controllers/#ct2-ig-long",
+  "symptom": "RMX-IGNITE will not load a sound",
+  "likely_cause": "It is longer than 16 seconds",
+  "first_try": "Use a shorter one",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RMX-IGNITE manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RMX-IGNITE_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-ig-clip",
+  "url": "https://patch.cold.fyi/controllers/#ct2-ig-clip",
+  "symptom": "RMX-IGNITE distorts",
+  "likely_cause": "Too much level, or the CONNECTION switch is wrong",
+  "first_try": "CLIP INPUT on screen, turn the source down",
+  "next_try": "CLIP OUTPUT on screen, back the effect off",
+  "sources": [
+   {
+    "title": "RMX-IGNITE manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RMX-IGNITE_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-rmx-lvl",
+  "url": "https://patch.cold.fyi/controllers/#ct2-rmx-lvl",
+  "symptom": "RMX-1000 is distorted, or much too loud or quiet",
+  "likely_cause": "The rear CONNECTION switch does not match the wiring",
+  "first_try": "SEND/RETURN for a send loop or a player, MASTER for the main output",
+  "next_try": "Set both level knobs to peak near 0 dB",
+  "sources": [
+   {
+    "title": "RMX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RMX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-rmx-bpm",
+  "url": "https://patch.cold.fyi/controllers/#ct2-rmx-bpm",
+  "symptom": "RMX-1000 echoes are out of time",
+  "likely_cause": "It cannot read the tempo",
+  "first_try": "Tap it in with TAP",
+  "next_try": "Set the input level near 0 dB so AUTO works",
+  "sources": [
+   {
+    "title": "RMX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RMX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Press TAP at least twice in time with the kick"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/RMX-1000_User_Manual.pdf"
+  ]
+ }
+]

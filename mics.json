@@ -1273,5 +1273,409 @@
    "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
    "https://www.ifixit.com/Wiki/Troubleshooting_Shure_SM58"
   ]
+ },
+ {
+  "id": "gf-sen-red",
+  "url": "https://patch.cold.fyi/mics/#gf-sen-red",
+  "symptom": "Sennheiser EW-D receiver: LINK is steady red",
+  "likely_cause": "No link to a transmitter",
+  "first_try": "Press SYNC briefly on both",
+  "next_try": "They have to be the same frequency range",
+  "sources": [
+   {
+    "title": "Sennheiser EW-D receiver lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-d/ew-d-em-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sennheiser EW-D FAQ",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/faq-usability.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Steady red means only that there is no link. Flashing red is a low battery in the transmitter."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mic is from the older ew G4 set",
+    "how_to_tell": "It will not pair at all",
+    "what_to_do": "The two series do not work together"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-nolink"
+  ],
+  "more_to_try": [
+   "Sennheiser says not to press SYNC too long. A short press on both."
+  ],
+  "more_sources": [
+   "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-d/ew-d-em-led-meaning.html",
+   "https://docs.cloud.sennheiser.com/en-us/ew-d/faq-usability.html"
+  ]
+ },
+ {
+  "id": "gf-sen-redfl",
+  "url": "https://patch.cold.fyi/mics/#gf-sen-redfl",
+  "symptom": "Sennheiser EW-D receiver: LINK flashes red",
+  "likely_cause": "Transmitter battery is low",
+  "first_try": "New battery",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sennheiser EW-D receiver lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-d/ew-d-em-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-sen-yellow",
+  "url": "https://patch.cold.fyi/mics/#gf-sen-yellow",
+  "symptom": "Sennheiser EW-D receiver: LINK is steady yellow, no sound",
+  "likely_cause": "The mic is muted",
+  "first_try": "Unmute it at the transmitter",
+  "next_try": "On the handheld, check the mic head is screwed on",
+  "sources": [
+   {
+    "title": "Sennheiser EW-D receiver lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-d/ew-d-em-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-sen-yelfl",
+  "url": "https://patch.cold.fyi/mics/#gf-sen-yelfl",
+  "symptom": "Sennheiser EW-D receiver: LINK flashes yellow",
+  "likely_cause": "The sound is clipping",
+  "first_try": "Bring the level down",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sennheiser EW-D receiver lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-d/ew-d-em-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-sen-6000",
+  "url": "https://patch.cold.fyi/mics/#gf-sen-6000",
+  "symptom": "Sennheiser Digital 6000 shows Low Signal",
+  "likely_cause": "Weak radio",
+  "first_try": "Look at where the antennas are",
+  "next_try": "Change frequency",
+  "sources": [
+   {
+    "title": "Sennheiser Digital 6000 status messages",
+    "url": "https://docs.cloud.sennheiser.com/en-us/digital-6000/manual-em6000-status.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-sen-6bat",
+  "url": "https://patch.cold.fyi/mics/#gf-sen-6bat",
+  "symptom": "Sennheiser Digital 6000 shows Low Battery",
+  "likely_cause": "Less than 30 minutes left",
+  "first_try": "Swap the batteries now",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sennheiser Digital 6000 status messages",
+    "url": "https://docs.cloud.sennheiser.com/en-us/digital-6000/manual-em6000-status.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-at-none",
+  "url": "https://patch.cold.fyi/mics/#gf-at-none",
+  "symptom": "Audio-Technica 3000 Series: mic is on, no sound",
+  "likely_cause": "Muted, on another channel, or its radio output is set to off",
+  "first_try": "Check both are on the same channel",
+  "next_try": "Check mute and RF Power on the transmitter. Then the antennas and the mic head",
+  "sources": [
+   {
+    "title": "Audio-Technica 3000 Series manual",
+    "url": "https://ollitest.gmu.edu/olliav/at3k_4gen_userman.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This transmitter can be on, lit and sending nothing, if its radio output is set to off in the menu."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mic head is loose",
+    "how_to_tell": "The channel matches and nothing comes through",
+    "what_to_do": "Screw the capsule on again"
+   },
+   {
+    "cause": "The trouble is after the receiver",
+    "how_to_tell": "Channel, mute and RF Power are all right",
+    "what_to_do": "Check the cable to the mixer and the mixer level"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-audio-rf",
+   "mi-wl-level"
+  ],
+  "more_sources": [
+   "https://ollitest.gmu.edu/olliav/at3k_4gen_userman.pdf"
+  ]
+ },
+ {
+  "id": "gf-at-dark",
+  "url": "https://patch.cold.fyi/mics/#gf-at-dark",
+  "symptom": "Audio-Technica 2000 Series: battery light does not come on",
+  "likely_cause": "Batteries are in wrong or dead",
+  "first_try": "Check which way round they are",
+  "next_try": "New batteries. Red is normal here. It should turn red when you switch on",
+  "sources": [
+   {
+    "title": "Audio-Technica 2000 Series manual",
+    "url": "https://finearts.uvic.ca/sim/wp-content/uploads/2018/11/AudioTechnica-2000-Series.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-sony-none",
+  "url": "https://patch.cold.fyi/mics/#gf-sony-none",
+  "symptom": "Sony UWP-D: no sound",
+  "likely_cause": "Different channel, muted, or set to line level",
+  "first_try": "Same channel on both. Press POWER/MUTE to unmute",
+  "next_try": "Set it to microphone input. Then match the compander mode",
+  "sources": [
+   {
+    "title": "Sony UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sony lists the line level setting as a cause of no sound and of weak sound."
+  ],
+  "other_causes": [
+   {
+    "cause": "The two units use different compander modes",
+    "how_to_tell": "Sound is there, weak or odd",
+    "what_to_do": "Set both to the same mode"
+   },
+   {
+    "cause": "Battery terminals are dirty",
+    "how_to_tell": "It will not turn on",
+    "what_to_do": "Clean them with a cotton swab"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-nolink"
+  ],
+  "more_sources": [
+   "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf"
+  ]
+ },
+ {
+  "id": "gf-sony-bat",
+  "url": "https://patch.cold.fyi/mics/#gf-sony-bat",
+  "symptom": "Sony UWP-D battery light flashes green",
+  "likely_cause": "Battery is low",
+  "first_try": "Change both batteries",
+  "next_try": "Alkaline. Manganese ones last less than half as long",
+  "sources": [
+   {
+    "title": "Sony UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-sony-chan",
+  "url": "https://patch.cold.fyi/mics/#gf-sony-chan",
+  "symptom": "Sony UWP-D channel will not change",
+  "likely_cause": "It is transmitting",
+  "first_try": "Turn it off. Hold SET and turn it on again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sony UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-akg-red",
+  "url": "https://patch.cold.fyi/mics/#gf-akg-red",
+  "symptom": "AKG WMS 470 transmitter light is red",
+  "likely_cause": "Under an hour of battery, or it is muted",
+  "first_try": "Slide the switch to ON",
+  "next_try": "New battery. Flashing red is an error, shown on its screen",
+  "sources": [
+   {
+    "title": "AKG WMS 470 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/AKHT470D5BD8.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-akg-none",
+  "url": "https://patch.cold.fyi/mics/#gf-akg-none",
+  "symptom": "AKG WMS 40: no sound",
+  "likely_cause": "On that set the color codes of the two halves have to match",
+  "first_try": "Check the colors, then the ON switch",
+  "next_try": "Turn SQUELCH down and VOLUME up on the receiver",
+  "sources": [
+   {
+    "title": "AKG WMS 40 manual",
+    "url": "https://cf3.zzounds.com/media/wms40-manual-40515b3f66acd1dc493950344e998440.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-lav-place",
+  "url": "https://patch.cold.fyi/mics/#gf-lav-place",
+  "symptom": "Lapel mic sounds thin, boomy or far away",
+  "likely_cause": "It is in the wrong place on the chest",
+  "first_try": "Start about 8 inches (20 cm) below the chin, in the middle",
+  "next_try": "Move it up or down until it sounds right",
+  "sources": [
+   {
+    "title": "Videomaker: lavalier lessons",
+    "url": "https://www.videomaker.com/article/c4/1193-sound-reasoning-lavalier-lessons/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: choosing a lavalier",
+    "url": "https://www.shure.com/en-US/insights/how-to-choose-the-best-lavalier-microphone",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The chest adds its own boom, and the chin blocks the sound if the mic is right under it. Two inches can change the voice."
+  ],
+  "other_causes": [
+   {
+    "cause": "The voice comes and goes as they turn their head",
+    "how_to_tell": "It is clipped to one lapel",
+    "what_to_do": "Move it to the middle, or to the side they will face"
+   }
+  ],
+  "see_rows": [
+   "mi-feedback",
+   "gf-lav-rustle"
+  ],
+  "more_to_try": [
+   "Popping on P and T: turn the mic upside down in its clip."
+  ],
+  "more_sources": [
+   "https://www.videomaker.com/article/c4/1193-sound-reasoning-lavalier-lessons/",
+   "https://rode.com/en/about/news-info/lavalier-mounting-best-practices"
+  ]
+ },
+ {
+  "id": "gf-lav-rustle",
+  "url": "https://patch.cold.fyi/mics/#gf-lav-rustle",
+  "symptom": "Lapel mic rustles",
+  "likely_cause": "Clothes rubbing on it, or the cable pulling",
+  "first_try": "Clip it where nothing moves over it",
+  "next_try": "Tape a small loop in the cable under the clip. Silk and synthetics are the worst",
+  "sources": [
+   {
+    "title": "Rode: lavalier mounting",
+    "url": "https://rode.com/en/about/news-info/lavalier-mounting-best-practices",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Videomaker: lavalier lessons",
+    "url": "https://www.videomaker.com/article/c4/1193-sound-reasoning-lavalier-lessons/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-lav-tshirt",
+  "url": "https://patch.cold.fyi/mics/#gf-lav-tshirt",
+  "symptom": "Nothing to clip a lapel mic to",
+  "likely_cause": "A plain clip needs an edge",
+  "first_try": "The neck of the shirt",
+  "next_try": "A clip with small teeth holds on to flat fabric",
+  "sources": [
+   {
+    "title": "Shure: choosing a lavalier",
+    "url": "https://www.shure.com/en-US/insights/how-to-choose-the-best-lavalier-microphone",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rode: lavalier mounting",
+    "url": "https://rode.com/en/about/news-info/lavalier-mounting-best-practices",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pack-drop",
+  "url": "https://patch.cold.fyi/mics/#gf-pack-drop",
+  "symptom": "Belt pack cuts out",
+  "likely_cause": "Body or hand over the antenna",
+  "first_try": "Clip it on the clothes, antenna straight and away from skin",
+  "next_try": "Keep a clear line from the pack to the receiver",
+  "sources": [
+   {
+    "title": "Sennheiser EW-D FAQ",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/faq-usability.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AKG WMS 40 manual, troubleshooting",
+    "url": "https://www.manualsdir.com/manuals/44412/akg-acoustics-wms-40.html?page=36",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Bodies and objects between the pack and the receiver weaken the signal."
+  ],
+  "other_causes": [
+   {
+    "cause": "The lead from the mic to the pack is bad",
+    "how_to_tell": "It crackles when the cable moves, radio lights stay on",
+    "what_to_do": "Swap the lapel mic"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-drop",
+   "mi-wl-audio-rf"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/44412/akg-acoustics-wms-40.html?page=36",
+   "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps"
+  ]
  }
 ]

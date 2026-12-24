@@ -1,0 +1,247 @@
+[
+ {
+  "id": "on-ph-bt",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ph-bt",
+  "symptom": "Guest has the song, no cable in the booth",
+  "likely_cause": "The mixer or speaker may take Bluetooth",
+  "first_try": "DJM-A9: hold BLUETOOTH PAIRING about 2 seconds, pair, then set a channel's input switch to Bluetooth",
+  "next_try": "Play the song and set the level with that channel's TRIM",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mixer takes one Bluetooth device. Pair a second one and it forgets the first."
+  ],
+  "other_causes": [
+   {
+    "cause": "It pairs and stays silent",
+    "how_to_tell": "The button is lit and does not blink",
+    "what_to_do": "The channel's input switch is still on something else, or TRIM is down"
+   }
+  ],
+  "see_rows": [
+   "on-ph-iphonec",
+   "on-ph-nosignal"
+  ],
+  "more_to_try": [
+   "A phone that has been paired before comes back with a short press of the same button."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "on-ph-bt2",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ph-bt2",
+  "symptom": "Phone does not find the mixer",
+  "likely_cause": "Pairing times out after about 2 minutes, and it takes one device at a time",
+  "first_try": "Hold the pairing button again",
+  "next_try": "On Android, swipe down, hold Bluetooth, Pair new device",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Android Help: Bluetooth devices",
+    "url": "https://support.google.com/android/answer/9417604",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-ph-l1",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ph-l1",
+  "symptom": "Same, into a Bose L1 Pro",
+  "likely_cause": "It is not in pairing mode",
+  "first_try": "Hold the Bluetooth button two seconds until it flashes blue, then pick it on the phone",
+  "next_try": "Move the phone closer",
+  "sources": [
+   {
+    "title": "Bose L1 Pro8 and L1 Pro16 owner's guide",
+    "url": "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The speaker remembers phones it has met."
+  ],
+  "other_causes": [
+   {
+    "cause": "It asks for a code or fails each time",
+    "how_to_tell": "It worked with another phone",
+    "what_to_do": "Hold the Bluetooth button ten seconds to clear its memory, remove the L1 from the phone and pair again"
+   }
+  ],
+  "see_rows": [
+   "pa-bt"
+  ],
+  "more_to_try": [
+   "Turn off Bluetooth on the other phones around it."
+  ],
+  "more_sources": [
+   "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf"
+  ]
+ },
+ {
+  "id": "on-ph-iphonec",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ph-iphonec",
+  "symptom": "iPhone 15 or later, and a headphone cable",
+  "likely_cause": "It has USB-C and no headphone socket",
+  "first_try": "Apple's USB-C to 3.5 mm adapter",
+  "next_try": "With only a Lightning adapter around, Apple also sells USB-C to Lightning",
+  "sources": [
+   {
+    "title": "Apple: The USB-C connector on your iPhone",
+    "url": "https://support.apple.com/en-us/105099",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-ph-androidc",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ph-androidc",
+  "symptom": "Samsung phone, USB-C headphone adapter is silent",
+  "likely_cause": "The adapter may have no converter in it",
+  "first_try": "Try one sold with a built-in DAC",
+  "next_try": "Use Bluetooth",
+  "sources": [
+   {
+    "title": "Samsung: 3.5 mm headphones over USB-C",
+    "url": "https://www.samsung.com/uk/support/mobile-devices/connecting-a-35mm-headphone-jack-via-usb-c-to-your-samsung-galaxy-device/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Android: USB-C to analog adapter",
+    "url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A phone with only USB-C sends digital sound. Something has to turn it into a headphone signal. Android's own spec allows only adapters that do this themselves."
+  ],
+  "other_causes": [
+   {
+    "cause": "An adapter from another brand",
+    "how_to_tell": "It is not made by Samsung",
+    "what_to_do": "Make sure it says it has a DAC"
+   }
+  ],
+  "see_rows": [
+   "on-ph-bt"
+  ],
+  "more_sources": [
+   "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+   "https://www.samsung.com/uk/support/mobile-devices/connecting-a-35mm-headphone-jack-via-usb-c-to-your-samsung-galaxy-device/"
+  ]
+ },
+ {
+  "id": "on-ph-nosignal",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ph-nosignal",
+  "symptom": "Song will not stream in the basement",
+  "likely_cause": "No signal, and it was never downloaded",
+  "first_try": "Go outside, download it, come back",
+  "next_try": "Put it on the venue Wi-Fi, or another phone's hotspot",
+  "sources": [
+   {
+    "title": "Spotify: Listen offline",
+    "url": "https://support.spotify.com/us/article/listen-offline/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Personal Hotspot",
+    "url": "https://support.apple.com/en-us/111785",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A streaming app plays without a signal only if the song was downloaded on that phone beforehand."
+  ],
+  "other_causes": [
+   {
+    "cause": "Free account",
+    "how_to_tell": "No download button on music",
+    "what_to_do": "Free Spotify only downloads podcasts"
+   }
+  ],
+  "see_rows": [
+   "on-hotspot"
+  ],
+  "more_to_try": [
+   "Android hotspot: swipe down, Hotspot. Some carriers charge for it."
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/article/listen-offline/",
+   "https://support.google.com/youtubemusic/answer/6313535",
+   "https://support.google.com/android/answer/9059108?hl=en"
+  ]
+ },
+ {
+  "id": "on-ph-onesong",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ph-onesong",
+  "symptom": "Spotify will not download the one song",
+  "likely_cause": "It only downloads playlists, albums and podcasts. Music needs Premium",
+  "first_try": "Put the song in a playlist and download that",
+  "next_try": "Do it on Wi-Fi. Mobile data is off for downloads until you allow it",
+  "sources": [
+   {
+    "title": "Spotify: Listen offline",
+    "url": "https://support.spotify.com/us/article/listen-offline/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-ph-expired",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ph-expired",
+  "symptom": "Downloads are gone",
+  "likely_cause": "The app has not been online for 30 days",
+  "first_try": "Get it online once",
+  "next_try": "YouTube Music has the same 30 day rule",
+  "sources": [
+   {
+    "title": "Spotify: Listen offline",
+    "url": "https://support.spotify.com/us/article/listen-offline/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "YouTube Music Help: Listen offline",
+    "url": "https://support.google.com/youtubemusic/answer/6313535",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-ph-rights",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ph-rights",
+  "symptom": "Venue wants to run the night off someone's Spotify",
+  "likely_cause": "It is a personal account",
+  "first_try": "Spotify says no. It is for personal use, not for bars",
+  "next_try": "Spotify points businesses to a service called Soundtrack",
+  "sources": [
+   {
+    "title": "Spotify: Public or commercial use",
+    "url": "https://support.spotify.com/us/article/spotify-public-commercial-use/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

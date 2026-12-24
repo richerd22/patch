@@ -1,0 +1,72 @@
+[
+ {
+  "id": "la-msnone",
+  "url": "https://patch.cold.fyi/live-acts/#la-msnone",
+  "symptom": "MainStage is silent",
+  "likely_cause": "Interface or its driver",
+  "first_try": "Unplug it and pick the Mac's own speakers in Preferences, Audio",
+  "next_try": "If that works, the interface is the fault",
+  "sources": [
+   {
+    "title": "Apple: If MainStage isn't working",
+    "url": "https://support.apple.com/en-us/101941",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Interface maker has not updated for this macOS",
+    "how_to_tell": "It began after an update",
+    "what_to_do": "Use another interface tonight"
+   }
+  ],
+  "see_rows": [
+   "nu-mic"
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/101941"
+  ]
+ },
+ {
+  "id": "la-msplug",
+  "url": "https://patch.cold.fyi/live-acts/#la-msplug",
+  "symptom": "It misbehaves in one patch",
+  "likely_cause": "A third-party plug-in",
+  "first_try": "Bypass the plug-ins in that patch",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Apple: If MainStage isn't working",
+    "url": "https://support.apple.com/en-us/101941",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-msfile",
+  "url": "https://patch.cold.fyi/live-acts/#la-msfile",
+  "symptom": "One concert acts up, others are fine",
+  "likely_cause": "The concert file is damaged",
+  "first_try": "Make a new concert and test",
+  "next_try": "After the show, export layout and patches and rebuild it",
+  "sources": [
+   {
+    "title": "Apple: If MainStage isn't working",
+    "url": "https://support.apple.com/en-us/101941",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "You can test in a new macOS user account. If it works there, the fault is in the old account's settings"
+  ],
+  "when_to_stop": [
+   "Resetting preferences loses your settings. Write them down first, and not during a show"
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/101941"
+  ]
+ }
+]

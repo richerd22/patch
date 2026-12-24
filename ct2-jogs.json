@@ -1,0 +1,371 @@
+[
+ {
+  "id": "ct2-novinyl",
+  "url": "https://patch.cold.fyi/controllers/#ct2-novinyl",
+  "symptom": "Wheel only bends the speed. It will not scratch or stop the track",
+  "likely_cause": "Vinyl mode is off",
+  "first_try": "Press SHIFT + SLIP on a Rane FOUR, Hercules Inpulse 300 MK2 or Reloop Mixon 8 Pro",
+  "next_try": "On an NS4 FX, press Scratch",
+  "sources": [
+   {
+    "title": "Rane: FOUR user guide",
+    "url": "https://www.la-bs.com/ObjetsMultimedia/69394/FR/FOUR_RANE_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Hercules: DJControl Inpulse 300 MK2 user manual",
+    "url": "https://d.otto.de/files/9f634acb-9e08-52ec-91aa-cf77db2aa07b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Reloop: Mixon 8 Pro user guide",
+    "url": "https://henleyaudio.co.uk/Media/downloads/products/RDJPMIXON8PRO/RDJPMIXON8PRO_User%20Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Numark: NS4FX user guide",
+    "url": "https://www.numark.com/images/product_downloads/NS4_FX_-_User_Guide_-_v1.3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-rev7stop",
+  "url": "https://patch.cold.fyi/controllers/#ct2-rev7stop",
+  "symptom": "DDJ-REV7 platter does not turn",
+  "likely_cause": "The input selector is not on A or B",
+  "first_try": "Set it to A or B",
+  "next_try": "Press START/STOP",
+  "sources": [
+   {
+    "title": "DDJ-REV7 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-motoroff",
+  "url": "https://patch.cold.fyi/controllers/#ct2-motoroff",
+  "symptom": "Motor platter stopped, the track plays on",
+  "likely_cause": "The motor was switched off by accident",
+  "first_try": "Rane ONE MKII, press SHIFT + SLIP",
+  "next_try": "NS7II, press SHIFT + SLIP MODE",
+  "sources": [
+   {
+    "title": "Rane: ONE MKII user guide",
+    "url": "https://www.adorama.com/col/productManuals/RAONEMKIIXUS.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Numark NS7II - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000835552",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-hover",
+  "url": "https://patch.cold.fyi/controllers/#ct2-hover",
+  "symptom": "Track stops when your hand is above the wheel, not on it",
+  "likely_cause": "The wheel senses touch from a small distance. This is normal on touch-sensitive platters",
+  "first_try": "Keep your hand farther away",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Hovering my hand above the platter stops playback - Is this normal?",
+    "url": "https://support.denondj.com/en/support/solutions/articles/69000852939",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The wheel is a touch sensor. A hand very close counts as a touch"
+  ],
+  "more_sources": [
+   "https://support.denondj.com/en/support/solutions/articles/69000852939"
+  ]
+ },
+ {
+  "id": "ct2-primecal",
+  "url": "https://patch.cold.fyi/controllers/#ct2-primecal",
+  "symptom": "PRIME 4 or 4+ platter reacts too much or too little to touch",
+  "likely_cause": "Touch sensitivity needs setting again",
+  "first_try": "Settings, Platter Touch Sensitivity, Calibrate",
+  "next_try": "Do not touch any platter while it runs",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-ns6cal",
+  "url": "https://patch.cold.fyi/controllers/#ct2-ns6cal",
+  "symptom": "NS6II wheel misses touches after it was switched on",
+  "likely_cause": "It learns touch from your hand",
+  "first_try": "Touch both platters before you play",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark: NS6II user guide",
+    "url": "https://www.numark.com/images/product_downloads/NS6II-UserGuide-v1.1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-foursens",
+  "url": "https://patch.cold.fyi/controllers/#ct2-foursens",
+  "symptom": "Rane FOUR wheel too sensitive, or not enough",
+  "likely_cause": "Touch sensitivity setting",
+  "first_try": "SHIFT + HW / SW FX, then TOUCH, SENSITIVITY",
+  "next_try": "No such line means firmware older than 1.8",
+  "sources": [
+   {
+    "title": "Rane: FOUR user guide",
+    "url": "https://www.la-bs.com/ObjetsMultimedia/69394/FR/FOUR_RANE_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: FOUR firmware release notes",
+    "url": "https://cdn.inmusicbrands.com/Software/RD/Rane%20FOUR%20Firmware%20-%20Release%20Note%20History%20v1.8.0.18.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-s3sens",
+  "url": "https://patch.cold.fyi/controllers/#ct2-s3sens",
+  "symptom": "Kontrol S2 MK3 or S3 wheel misses touches",
+  "likely_cause": "Its sensitivity setting",
+  "first_try": "Change deck, or play without the wheel for now",
+  "next_try": "With Traktor closed, set it as shown in the details",
+  "sources": [
+   {
+    "title": "Native Instruments: Jog wheel issues with the Traktor Kontrol S2, S3 and S4",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879497-traktor-troubleshooting-jog-wheel-issues-with-the-traktor-kontrol-s2-s3-s4",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Level 6 is the factory setting. 0 is the least sensitive, 9 the most"
+  ],
+  "more_to_try": [
+   "Put the latest firmware on it first, at home",
+   "Close Traktor and unplug USB. Hold SYNC and KEYLOCK on the right deck and plug it in. Turn the BROWSE knob of the wheel you want",
+   "To save on an S2 MK3 press MIC. On an S3 hold PLAY for 5 seconds"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879497-traktor-troubleshooting-jog-wheel-issues-with-the-traktor-kontrol-s2-s3-s4"
+  ]
+ },
+ {
+  "id": "ct2-s4stiff",
+  "url": "https://patch.cold.fyi/controllers/#ct2-s4stiff",
+  "symptom": "Kontrol S4 MK3 wheel too loose or too stiff",
+  "likely_cause": "Tension setting",
+  "first_try": "Hold JOG and turn the wheel. Clockwise is tighter",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Native Instruments: Jog wheel issues with the Traktor Kontrol S2, S3 and S4",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879497-traktor-troubleshooting-jog-wheel-issues-with-the-traktor-kontrol-s2-s3-s4",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-s4ttmode",
+  "url": "https://patch.cold.fyi/controllers/#ct2-s4ttmode",
+  "symptom": "Kontrol S4 MK3 wheels spin by themselves",
+  "likely_cause": "TT mode, turntable mode",
+  "first_try": "Choose JOG mode",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Kontrol S4 MK3 manual",
+    "url": "https://www.native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/TRAKTOR_KONTROL_S4_MK3_Manual_English_1218.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-oldjog",
+  "url": "https://patch.cold.fyi/controllers/#ct2-oldjog",
+  "symptom": "Kontrol S2 or S4, MK1 or MK2. Pushing the wheel does nothing",
+  "likely_cause": "Jog push is off, or it needs calibration",
+  "first_try": "Traktor Preferences, your model, untick Disable Jog Wheel Push",
+  "next_try": "MK1, Recalibrate Left or Right on that page. MK2, hold LOAD for 2 seconds",
+  "sources": [
+   {
+    "title": "Native Instruments: Jog wheel issues with the Traktor Kontrol S2, S3 and S4",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879497-traktor-troubleshooting-jog-wheel-issues-with-the-traktor-kontrol-s2-s3-s4",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The top plate came loose",
+    "how_to_tell": "It rocks or lifts",
+    "what_to_do": "Play with sync and the buttons, and have it reseated after the show"
+   }
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879497-traktor-troubleshooting-jog-wheel-issues-with-the-traktor-kontrol-s2-s3-s4"
+  ]
+ },
+ {
+  "id": "ct2-cutout",
+  "url": "https://patch.cold.fyi/controllers/#ct2-cutout",
+  "symptom": "Platter answers on and off. Rane",
+  "likely_cause": "Hub or loose USB, or a ground loop",
+  "first_try": "Plug straight into the computer",
+  "next_try": "Put all the gear on one outlet",
+  "sources": [
+   {
+    "title": "Rane DJ - Intermittent Platter Response",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000865054",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "co-hub"
+  ],
+  "more_to_try": [
+   "To rule out extension cords and surge protectors, plug straight into the wall outlet",
+   "Update the firmware on another day"
+  ],
+  "more_sources": [
+   "https://support.rane.com/en/support/solutions/articles/69000865054"
+  ]
+ },
+ {
+  "id": "ct2-cold",
+  "url": "https://patch.cold.fyi/controllers/#ct2-cold",
+  "symptom": "SC6000M speed drifts early in the night",
+  "likely_cause": "The motors are cold",
+  "first_try": "Run them 5 to 10 minutes before use",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ SC6000M - Inconsistent Motor Speeds & Pitch Drift",
+    "url": "https://support.denondj.com/en/support/solutions/articles/69000853176",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-slowstart",
+  "url": "https://patch.cold.fyi/controllers/#ct2-slowstart",
+  "symptom": "NS7II tracks start slowly, as if Start Time were at maximum",
+  "likely_cause": "Serato and the unit do not agree on where the knobs are",
+  "first_try": "Turn the Start and Stop Time knobs fully both ways, on each deck",
+  "next_try": "Move the pitch slider and faders before you play too",
+  "sources": [
+   {
+    "title": "Numark NS7II - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000835552",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Moving every control makes sure the unit and Serato are talking properly"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000835552"
+  ]
+ },
+ {
+  "id": "ct2-striplaunch",
+  "url": "https://patch.cold.fyi/controllers/#ct2-striplaunch",
+  "symptom": "Rane ONE track jumps when you brush the strip",
+  "likely_cause": "The touch strip is very sensitive. Normal",
+  "first_try": "Keep off it while a track plays",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane: ONE frequently asked questions",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000814127-rane-dj-one-frequently-asked-questions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-spinback",
+  "url": "https://patch.cold.fyi/controllers/#ct2-spinback",
+  "symptom": "Backspin runs too long or too short on a DDJ-FLX4, DDJ-FLX6-GT or DDJ-REV1",
+  "likely_cause": "Back Spin Length setting",
+  "first_try": "Change it in Utilities mode. Short, normal or long",
+  "next_try": "FLX4 and REV1, left pads 5, 6, 7. FLX6-GT, right pads 1, 2, 3",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DDJ-FLX6-GT manual",
+    "url": "https://cdn.teufelaudio.com/products/PIONEER/DDJ-FLX6-GT/DDJ-FLX6-GT_manual_EN",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-REV1 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV1_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-torque",
+  "url": "https://patch.cold.fyi/controllers/#ct2-torque",
+  "symptom": "Motor platter feels too strong or too weak",
+  "likely_cause": "Motor torque setting",
+  "first_try": "Rane ONE MKII, switch on the back",
+  "next_try": "DDJ-REV7 and Rane PERFORMER have it in the menu",
+  "sources": [
+   {
+    "title": "Rane: ONE MKII user guide",
+    "url": "https://www.adorama.com/col/productManuals/RAONEMKIIXUS.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-REV7 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane Performer - Adjusting Motor Torque",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000865031",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

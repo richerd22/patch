@@ -1,0 +1,336 @@
+[
+ {
+  "id": "sw2-undo",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-undo",
+  "symptom": "Wrong track loaded over the playing one",
+  "likely_cause": "-",
+  "first_try": "rekordbox, Ctrl + Z in PERFORMANCE mode. Serato, Ctrl + Z on its 2014 key list",
+  "next_try": "Mixxx, double-click Eject",
+  "sources": [
+   {
+    "title": "Serato: Pro tips, keyboard shortcuts",
+    "url": "https://the-drop.serato.com/how-to/pro-tips-serato-dj-keyboard-shortcuts/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.0.5 Default Keyboard Shortcut Reference",
+    "url": "https://cdn.rekordbox.com/files/20241203185020/rekordbox7.0.5_default_keyboard_shortcut_reference_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixxx manual: User interface",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/user_interface",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Serato with turntables or CDJs in REL or ABS puts the old track back and plays on from its place, says the 2014 page",
+   "Mixxx, one click on Eject on an empty deck brings back the last track you ejected"
+  ],
+  "more_sources": [
+   "https://the-drop.serato.com/how-to/pro-tips-serato-dj-keyboard-shortcuts/",
+   "https://manual.mixxx.org/2.5/en/chapters/user_interface"
+  ]
+ },
+ {
+  "id": "sw2-noloadplay",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-noloadplay",
+  "symptom": "App will not load onto a playing deck",
+  "likely_cause": "Load lock is on",
+  "first_try": "Stop that deck first",
+  "next_try": "rekordbox, Eject/Load Lock. Traktor, Loading only into stopped Deck. VirtualDJ, loadSecurity",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Someone set it to stop the playing track from being replaced. Leave it on if you can"
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+   "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+   "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "sw2-jumpback",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-jumpback",
+  "symptom": "Track jumps ahead after a scratch or loop",
+  "likely_cause": "Slip is on",
+  "first_try": "rekordbox, SLIP in the JOG panel. Serato, Slip Mode, in an older manual",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-xf-off",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-xf-off",
+  "symptom": "Crossfader does nothing in Serato or VirtualDJ",
+  "likely_cause": "It is disabled in the settings",
+  "first_try": "Mix on the channel faders",
+  "next_try": "VirtualDJ, crossfaderDisable. Serato, Setup, Mixer, Disable, in an older manual",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ct2-assign"
+  ]
+ },
+ {
+  "id": "sw2-xf-rev",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-xf-rev",
+  "symptom": "Crossfader works backward in Serato or VirtualDJ",
+  "likely_cause": "Reverse is on",
+  "first_try": "VirtualDJ, turn off crossfaderHamster",
+  "next_try": "Serato, Setup, Mixer, Reverse, in an older manual",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-xf-curve",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-xf-curve",
+  "symptom": "Crossfader cuts too sharply or too softly",
+  "likely_cause": "Curve setting",
+  "first_try": "Traktor, Preferences, Mixer, between Smooth and Sharp",
+  "next_try": "rekordbox, Preferences, Controller, Mixer",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-gain",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-gain",
+  "symptom": "One track is much louder or quieter than the rest. rekordbox, Traktor or VirtualDJ",
+  "likely_cause": "Auto gain may be off",
+  "first_try": "Set it by ear with the gain knob",
+  "next_try": "Turn auto gain on before the next set",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Setting Up Channel Gain And Auto Gain",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879529",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-trgain",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-trgain",
+  "symptom": "Traktor gain knob shows a number you did not set",
+  "likely_cause": "It shows Autogain, not your gain. Orange is Autogain",
+  "first_try": "Click the button next to the knob",
+  "next_try": "Both are added together",
+  "sources": [
+   {
+    "title": "Native Instruments: Setting Up Channel Gain And Auto Gain",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879529",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-limred",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-limred",
+  "symptom": "Limiter light in the app stays red",
+  "likely_cause": "Too much level",
+  "first_try": "Turn the channel gains down",
+  "next_try": "Leave the limiter on",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: Master headroom and limiter explained",
+    "url": "https://www.djuced.com/kb/master-headroom-and-limiter-explained/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The limiter is pushing the level down to stop clipping. An older Serato manual says it can make the sound worse"
+  ],
+  "when_to_stop": [
+   "Do not turn a limiter off to get more level. Traktor's manual advises leaving it on"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+   "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf"
+  ]
+ },
+ {
+  "id": "sw2-fxsilent",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-fxsilent",
+  "symptom": "Traktor effect is on and you hear nothing",
+  "likely_cause": "The effect unit is not assigned to the deck",
+  "first_try": "Press the FX assign button on that channel",
+  "next_try": "No such button on screen means the layout hides it",
+  "sources": [
+   {
+    "title": "Native Instruments: I Cannot Hear my Effects in TRAKTOR",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879511",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-sandbox",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-sandbox",
+  "symptom": "VirtualDJ. You hear the mix, the room hears something else",
+  "likely_cause": "Sandbox mode",
+  "first_try": "Turn SANDBOX off at the top",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-shopdemo",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-shopdemo",
+  "symptom": "VirtualDJ cannot be closed and settings reset every 5 minutes",
+  "likely_cause": "Shop Demo Mode is on",
+  "first_try": "Turn off shopDemoMode in the options",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-timecode",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-timecode",
+  "symptom": "Traktor deck has no turntable buttons",
+  "likely_cause": "The deck is not in Scratch Control",
+  "first_try": "Click the deck letter, choose Scratch Control",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Native Instruments: The Timecode Mode Buttons Do Not Appear on my Decks in TRAKTOR",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879526",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-safety",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-safety",
+  "symptom": "Serato turntable or player dies mid-track",
+  "likely_cause": "Needle, cable or signal",
+  "first_try": "Older Serato DJ Pro manual, switch that deck to INT. F3 left, F8 right",
+  "next_try": "Fix the needle, then back to REL. F2 or F7",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "INT is Internal Mode. The deck keeps the tempo it had"
+  ],
+  "more_to_try": [
+   "Ctrl + F3 or F8 is called Safety Mode there. It also turns sync off, resets the tempo to 0 and presses play"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ }
+]

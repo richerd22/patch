@@ -208,5 +208,86 @@
     "opened": "2026-12-24"
    }
   ]
+ },
+ {
+  "id": "el-live",
+  "url": "https://patch.cold.fyi/other-sources/#el-live",
+  "area": "Ableton Live",
+  "best_maker_page": "Live manual, mixing",
+  "best_forum_we_could_open": "-",
+  "sources": [
+   {
+    "title": "Ableton manual: mixing",
+    "url": "https://www.ableton.com/en/manual/mixing/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-qlab",
+  "url": "https://patch.cold.fyi/other-sources/#el-qlab",
+  "area": "QLab",
+  "best_maker_page": "QLab manual, preparing your Mac",
+  "best_forum_we_could_open": "-",
+  "sources": [
+   {
+    "title": "QLab preparing your Mac",
+    "url": "https://qlab.app/docs/v5/general/preparing-your-mac/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-mixxx",
+  "url": "https://patch.cold.fyi/other-sources/#el-mixxx",
+  "area": "Mixxx",
+  "best_maker_page": "Mixxx manual",
+  "best_forum_we_could_open": "-",
+  "sources": [
+   {
+    "title": "Mixxx manual: User interface",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/user_interface",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-qlc",
+  "url": "https://patch.cold.fyi/other-sources/#el-qlc",
+  "area": "QLC+",
+  "best_maker_page": "QLC+ inputs and outputs",
+  "best_forum_we_could_open": "ControlBooth",
+  "sources": [
+   {
+    "title": "QLC+ documentation: input and output",
+    "url": "https://docs.qlcplus.org/v4/input-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ControlBooth",
+    "url": "https://www.controlbooth.com/",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "el-mm",
+  "url": "https://patch.cold.fyi/other-sources/#el-mm",
+  "area": "MadMapper",
+  "best_maker_page": "MadMapper FAQ",
+  "best_forum_we_could_open": "-",
+  "sources": [
+   {
+    "title": "MadMapper: FAQs",
+    "url": "https://docs.madmapper.com/madmapper/6/faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
  }
 ]

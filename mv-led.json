@@ -1,0 +1,256 @@
+[
+ {
+  "id": "mv-wheel",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-wheel",
+  "symptom": "Gobo or color wheel is stuck or on the wrong one",
+  "likely_cause": "The wheel did not find its home position",
+  "first_try": "Reset the fixture from its menu or the desk",
+  "next_try": "Stop using that wheel and use the rest",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet Legend 300E Spot manual: error messages",
+    "url": "https://www.manualsdir.com/manuals/60512/chauvet-300e.html?page=30",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Martin's MAC list has a separate code for each wheel, with its own magnetic sensing. The rest of the fixture can still work."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something inside is stuck",
+    "how_to_tell": "The error returns after a reset",
+    "what_to_do": "On the Legend 300E Chauvet's first check is that the part moves freely, a bench job"
+   }
+  ],
+  "see_rows": [
+   "mv-e5",
+   "mv-e47"
+  ],
+  "more_to_try": [
+   "On Ayrton's Cobra, an error on one channel leaves the others working."
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+   "https://www.ayrton.eu/wp-content/uploads/2020/03/Cobra-User-Manual.pdf",
+   "https://www.manualsdir.com/manuals/60512/chauvet-300e.html?page=30"
+  ]
+ },
+ {
+  "id": "mv-onecolor",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-onecolor",
+  "symptom": "One LED, a group of LEDs, or all of them stay dark",
+  "likely_cause": "On the Chauvet COLORado 1-Tri IP: a failed LED board, driver or main board",
+  "first_try": "Check it from its own menu, so you know it is not the desk",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Chauvet COLORado 1-Tri IP manual: troubleshooting",
+    "url": "https://www.manualsdir.com/manuals/59729/chauvet-colorado-1-tri-ip.html?page=23",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "For the COLORado 1-Tri IP, Chauvet points at the LED board for a single dark LED, adds the driver for a group, and adds the main board when all are dark."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mode is wrong",
+    "how_to_tell": "It is right from the light's own menu",
+    "what_to_do": "Match the mode to the desk"
+   }
+  ],
+  "see_rows": [
+   "ln-mode"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/59729/chauvet-colorado-1-tri-ip.html?page=23",
+   "https://www.elationlighting.com/pages/faq-troubleshooting"
+  ]
+ },
+ {
+  "id": "mv-colorwrong",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-colorwrong",
+  "symptom": "Colors look off on one Elation LED fixture",
+  "likely_cause": "Lost or drifted color calibration",
+  "first_try": "Swap it to a spot where it shows least",
+  "next_try": "Recalibrate from its menu before the next show. Some updates clear the calibration",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Elation says some Fuze lights drift over time, and some updates wipe the calibration."
+  ],
+  "other_causes": [
+   {
+    "cause": "The DMX mode itself",
+    "how_to_tell": "Elation's KL Fresnel 8 FC showed a blue tint in 1-channel mode",
+    "what_to_do": "Use a mode with more channels"
+   }
+  ],
+  "see_rows": [
+   "mv-onecolor"
+  ],
+  "more_to_try": [
+   "The usual fix on Elation lights: in the calibration page set every color to 255 and save. The menu differs by model."
+  ],
+  "more_sources": [
+   "https://www.elationlighting.com/pages/faq-troubleshooting"
+  ]
+ },
+ {
+  "id": "mv-allout",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-allout",
+  "symptom": "Chauvet Q-Spot 160-LED gives no light at all",
+  "likely_cause": "Dimmer at zero, or an LED, driver or main board fault",
+  "first_try": "Raise the dimmer channel and check the dimmer setting on its panel",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Chauvet Q-Spot 160-LED manual: troubleshooting",
+    "url": "https://audio.manualsonline.com/manuals/mfg/chauvet/160led.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-flickled",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-flickled",
+  "symptom": "LED fixture flickers",
+  "likely_cause": "The DMX signal, most often",
+  "first_try": "Run it from its own menu. If the flicker stops, look at the DMX chain",
+  "next_try": "Try another dimming curve. Raise the LED refresh rate for cameras",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Bad DMX is the most common cause on Elation's list. Running it from its own menu splits the signal from the light in one step."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is only on camera",
+    "how_to_tell": "The room sees nothing",
+    "what_to_do": "Raise the LED refresh rate to match or beat the shutter speed"
+   },
+   {
+    "cause": "The LED driver is failing",
+    "how_to_tell": "It flickers in every mode, off the desk, after an update",
+    "what_to_do": "Service"
+   }
+  ],
+  "see_rows": [
+   "fl-term",
+   "fl-cable"
+  ],
+  "more_sources": [
+   "https://www.elationlighting.com/pages/faq-troubleshooting"
+  ]
+ },
+ {
+  "id": "mv-csflash",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-csflash",
+  "symptom": "ETC ColorSource flashes white or a color for an instant",
+  "likely_cause": "A preset is still active behind the DMX",
+  "first_try": "Unplug its DMX, tap mode until the preset is off, plug DMX back. Only if you can reach it from the floor",
+  "next_try": "Update to 1.7.1 or later",
+  "sources": [
+   {
+    "title": "ETC: ColorSource fixture is flashing briefly when DMX is present",
+    "url": "https://support.etcconnect.com/Source_Articles/ETC/Fixtures/ColorSource/ColorSource_fixture_is_flashing_briefly_when_DMX_is_present",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light thinks for an instant that DMX is gone and drops back to its preset. ETC says it is rare and has been there since version 1.4.0."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/Source_Articles/ETC/Fixtures/ColorSource/ColorSource_fixture_is_flashing_briefly_when_DMX_is_present"
+  ]
+ },
+ {
+  "id": "mv-poscut",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-poscut",
+  "symptom": "Clay Paky Sharpy closes its beam by itself",
+  "likely_cause": "It can be set to close when pan or tilt loses position",
+  "first_try": "Reset the head",
+  "next_try": "Look at System Errors in its Information menu",
+  "sources": [
+   {
+    "title": "Clay Paky Sharpy: instruction manual",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f5c462860457ff.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-nodmxdark",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-nodmxdark",
+  "symptom": "Sharpy goes dark a few seconds after the desk stops",
+  "likely_cause": "Safety Black Out is on. It acts after 3 seconds with no DMX",
+  "first_try": "Get the DMX back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Clay Paky Sharpy: instruction manual",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f5c462860457ff.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-strobehot",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-strobehot",
+  "symptom": "Atomic 3000 LED strobe stops, with BEAM TMP CUTOFF, PSU TEMP CUT OFF, UI TEMP CUT OFF or SAFETY LOOP",
+  "likely_cause": "It got too hot",
+  "first_try": "Rest it and let the fans run",
+  "next_try": "Once cool, a reset clears the first three. SAFETY LOOP resets itself",
+  "sources": [
+   {
+    "title": "Martin Atomic 3000 LED: user manual",
+    "url": "https://goknight.com/content/documentation/UM_AtomicLED_EN_C.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Atomic 3000 LED has warnings and errors. Short codes BETW, PUTW and UITW are warnings. BETC, PUTC and UITC mean the light is off and the fans are at full."
+  ],
+  "other_causes": [
+   {
+    "cause": "The lamp circuit's heat breaker opened",
+    "how_to_tell": "The message is SAFETY LOOP",
+    "what_to_do": "It closes by itself when it cools"
+   },
+   {
+    "cause": "A sensor failed",
+    "how_to_tell": "The message ends in SEN ERR",
+    "what_to_do": "Service"
+   }
+  ],
+  "more_sources": [
+   "https://goknight.com/content/documentation/UM_AtomicLED_EN_C.pdf"
+  ]
+ }
+]

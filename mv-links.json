@@ -1,0 +1,197 @@
+[
+ {
+  "id": "mv-lk1",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk1",
+  "unit": "LumenRadio CRMX Outdoor receiver",
+  "light": "RF Link on",
+  "meaning": "Linked, with signal",
+  "sources": [
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk2",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk2",
+  "unit": "LumenRadio CRMX Outdoor receiver",
+  "light": "RF Link off",
+  "meaning": "Not linked",
+  "sources": [
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk3",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk3",
+  "unit": "LumenRadio CRMX Outdoor receiver",
+  "light": "RF Link flashing fast",
+  "meaning": "Linking, or linked and the signal is lost",
+  "sources": [
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk4",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk4",
+  "unit": "LumenRadio CRMX Outdoor receiver",
+  "light": "Signal bar amber",
+  "meaning": "20% signal quality",
+  "sources": [
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk5",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk5",
+  "unit": "LumenRadio CRMX Outdoor receiver",
+  "light": "Signal bar red",
+  "meaning": "Link problem",
+  "sources": [
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk6",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk6",
+  "unit": "LumenRadio CRMX Outdoor transmitter",
+  "light": "RF Link flashing slowly",
+  "meaning": "It is unlinking its receivers",
+  "sources": [
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk7",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk7",
+  "unit": "Chauvet W-DMX Micro T-1 receiver",
+  "light": "LINK off",
+  "meaning": "No active link",
+  "sources": [
+   {
+    "title": "Chauvet Professional W-DMX Micro: user manual",
+    "url": "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk8",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk8",
+  "unit": "Chauvet W-DMX Micro T-1 receiver",
+  "light": "LINK blinking",
+  "meaning": "Lost its link. Transmitter is off or out of range",
+  "sources": [
+   {
+    "title": "Chauvet Professional W-DMX Micro: user manual",
+    "url": "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk9",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk9",
+  "unit": "Chauvet W-DMX Micro T-1",
+  "light": "DATA off",
+  "meaning": "No data. Check the DMX cable at the transmitter",
+  "sources": [
+   {
+    "title": "Chauvet Professional W-DMX Micro: user manual",
+    "url": "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk10",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk10",
+  "unit": "W-DMX UglyBox MKII as receiver",
+  "light": "Almost always on, a short blink off",
+  "meaning": "Linked, but no DMX present",
+  "sources": [
+   {
+    "title": "Wireless Solution UglyBox MKII: manual",
+    "url": "https://www.fullcompass.com/common/files/33332-WDMXUglyBoxG5Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk11",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk11",
+  "unit": "Thomann WDMX TRX",
+  "light": "DATA green or red",
+  "meaning": "Green is DMX. Red is RDM",
+  "sources": [
+   {
+    "title": "Thomann WDMX TRX: quick start guide",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/gettingstarted/c_578082_quick_start_guide_v4_en_online.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk12",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk12",
+  "unit": "Chauvet D-Fi Hub 2",
+  "light": "Status red or green",
+  "meaning": "Red is receive. Green is transmit. It blinks while signal passes",
+  "sources": [
+   {
+    "title": "Chauvet DJ D-Fi Hub 2: user manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2025/10/D-Fi_Hub_2_UM_Rev3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lk13",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lk13",
+  "unit": "ADJ WiFly transceiver",
+  "light": "Green, yellow, red",
+  "meaning": "Green is receiving. Yellow is sending. Red is power",
+  "sources": [
+   {
+    "title": "ADJ WiFly TransCeiver: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/wifly-transceiver.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

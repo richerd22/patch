@@ -1,0 +1,425 @@
+[
+ {
+  "id": "la-lnone",
+  "url": "https://patch.cold.fyi/live-acts/#la-lnone",
+  "symptom": "Meters move, nothing leaves the laptop",
+  "likely_cause": "Wrong audio device",
+  "first_try": "Settings, Audio, pick the interface",
+  "next_try": "Check Main Out. On Windows use the ASIO driver",
+  "sources": [
+   {
+    "title": "Ableton manual: first steps",
+    "url": "https://www.ableton.com/en/manual/first-steps/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ableton manual: mixing",
+    "url": "https://www.ableton.com/en/manual/mixing/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Main Out points at a pair with nothing on it",
+    "how_to_tell": "Meters move in Live, the interface shows nothing",
+    "what_to_do": "Pick 1/2"
+   },
+   {
+    "cause": "The act's Mac follows the system device",
+    "how_to_tell": "Sound came from the laptop speakers",
+    "what_to_do": "Pick the interface by name in Live"
+   }
+  ],
+  "see_rows": [
+   "wrong-output"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/mixing/",
+   "https://www.ableton.com/en/manual/first-steps/"
+  ]
+ },
+ {
+  "id": "la-lchooser",
+  "url": "https://patch.cold.fyi/live-acts/#la-lchooser",
+  "symptom": "Outputs 3 and 4 are not in the list",
+  "likely_cause": "They are switched off in Live",
+  "first_try": "Settings, Audio, Output Config, turn them on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton manual: routing",
+    "url": "https://www.ableton.com/en/manual/routing-and-i-o/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ableton manual: computer audio resources",
+    "url": "https://www.ableton.com/en/manual/computer-audio-resources-and-strategies/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-loffline",
+  "url": "https://patch.cold.fyi/live-acts/#la-loffline",
+  "symptom": "A clip says Offline and plays silence",
+  "likely_cause": "Its sample is missing",
+  "first_try": "Click the message in the status bar, then Go under Automatic Search",
+  "next_try": "Plug in the drive it came from. Before the next show, Collect All and Save",
+  "sources": [
+   {
+    "title": "Ableton manual: managing files and sets",
+    "url": "https://www.ableton.com/en/manual/managing-files-and-sets/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Live stores where a sample is, not the sample. Move the folder or leave a drive at home and the link breaks"
+  ],
+  "other_causes": [
+   {
+    "cause": "The clip is open in a sample editor",
+    "how_to_tell": "Edit is lit on that clip",
+    "what_to_do": "Switch Edit off"
+   }
+  ],
+  "more_to_try": [
+   "You can drag the right file from the browser onto its line in the missing list"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/managing-files-and-sets/"
+  ]
+ },
+ {
+  "id": "la-lback",
+  "url": "https://patch.cold.fyi/live-acts/#la-lback",
+  "symptom": "Arrangement plays and one track is silent or wrong",
+  "likely_cause": "A Session clip took that track over",
+  "first_try": "Click the lit Back to Arrangement button",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton manual: session view",
+    "url": "https://www.ableton.com/en/manual/session-view/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In one track only a Session clip or the Arrangement can play. The Arrangement waits until you ask for it back"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/session-view/"
+  ]
+ },
+ {
+  "id": "la-lsolo",
+  "url": "https://patch.cold.fyi/live-acts/#la-lsolo",
+  "symptom": "Everything but one track went quiet",
+  "likely_cause": "A solo is on",
+  "first_try": "Turn the lit Solo off",
+  "next_try": "Check Track Activators, then the crossfader assignments",
+  "sources": [
+   {
+    "title": "Ableton manual: mixing",
+    "url": "https://www.ableton.com/en/manual/mixing/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Solo is set as cue",
+    "how_to_tell": "The buttons show headphones",
+    "what_to_do": "Solo then only goes to Cue Out"
+   },
+   {
+    "cause": "Track is assigned to the far side of the crossfader",
+    "how_to_tell": "It comes back when the crossfader moves",
+    "what_to_do": "Center it or unassign A and B"
+   }
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/mixing/"
+  ]
+ },
+ {
+  "id": "la-lmon",
+  "url": "https://patch.cold.fyi/live-acts/#la-lmon",
+  "symptom": "Clips on a track are silent, the input is live",
+  "likely_cause": "Monitor is set to In",
+  "first_try": "Set Monitor to Auto",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton manual: routing",
+    "url": "https://www.ableton.com/en/manual/routing-and-i-o/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With Monitor on In, Live passes the input and holds back the clips. The track's activator turns blue"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/routing-and-i-o/"
+  ]
+ },
+ {
+  "id": "la-ldouble",
+  "url": "https://patch.cold.fyi/live-acts/#la-ldouble",
+  "symptom": "The singer hears themselves twice, a little late",
+  "likely_cause": "Live is passing the mic through as well as the desk",
+  "first_try": "Set Monitor to Off on that track",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton manual: routing",
+    "url": "https://www.ableton.com/en/manual/routing-and-i-o/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The sound takes a moment to go through the computer. The desk already sends the voice direct"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/routing-and-i-o/"
+  ]
+ },
+ {
+  "id": "la-lcrackle",
+  "url": "https://patch.cold.fyi/live-acts/#la-lcrackle",
+  "symptom": "Crackles or dropouts",
+  "likely_cause": "Processor or disk cannot keep up",
+  "first_try": "Look at the Overload light. Other apps can cause it",
+  "next_try": "Freeze the heaviest tracks. If it says Disk, put clips in RAM mode",
+  "sources": [
+   {
+    "title": "Ableton manual: computer audio resources",
+    "url": "https://www.ableton.com/en/manual/computer-audio-resources-and-strategies/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ableton manual: clip view",
+    "url": "https://www.ableton.com/en/manual/clip-view/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The CPU warning is off by default",
+    "how_to_tell": "Only Disk ever shows",
+    "what_to_do": "Turn on Warn on Current CPU Overload in the meter's menu"
+   }
+  ],
+  "see_rows": [
+   "cr-hot",
+   "co-hub"
+  ],
+  "more_to_try": [
+   "Switch off inputs and outputs you do not use in the audio settings. Not during the set, some interfaces glitch when they change",
+   "Test before the show by playing a clip on every track. If the Current figure stays well under 100% it should hold"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/computer-audio-resources-and-strategies/"
+  ]
+ },
+ {
+  "id": "la-lfrozen",
+  "url": "https://patch.cold.fyi/live-acts/#la-lfrozen",
+  "symptom": "A track will not let you change its effects",
+  "likely_cause": "It is frozen",
+  "first_try": "Unfreeze Track, if the laptop can take it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton manual: computer audio resources",
+    "url": "https://www.ableton.com/en/manual/computer-audio-resources-and-strategies/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The act wants to change an effect tail",
+    "how_to_tell": "It may sound different after unfreezing",
+    "what_to_do": "Check it in headphones"
+   }
+  ],
+  "more_to_try": [
+   "Volume, pan, sends and launching clips still work while it is frozen"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/computer-audio-resources-and-strategies/"
+  ]
+ },
+ {
+  "id": "la-lkeys",
+  "url": "https://patch.cold.fyi/live-acts/#la-lkeys",
+  "symptom": "MIDI keyboard plays nothing",
+  "likely_cause": "Track is off for that port, or the track is not armed",
+  "first_try": "Settings, Tempo & MIDI, turn Track on for its input",
+  "next_try": "Arm the track. Set its input to All Ins",
+  "sources": [
+   {
+    "title": "Ableton manual: routing",
+    "url": "https://www.ableton.com/en/manual/routing-and-i-o/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-lctrl",
+  "url": "https://patch.cold.fyi/live-acts/#la-lctrl",
+  "symptom": "Controller knobs and pads do nothing",
+  "likely_cause": "Remote is off for that port",
+  "first_try": "Turn Remote on for its input",
+  "next_try": "For lights and motor faders, turn it on for the output too",
+  "sources": [
+   {
+    "title": "Ableton manual: MIDI remote",
+    "url": "https://www.ableton.com/en/manual/midi-and-key-remote-control/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Controller is in the list of control surfaces but not mapped",
+    "how_to_tell": "Lights work, knobs do not",
+    "what_to_do": "Map one by hand to test"
+   }
+  ],
+  "see_rows": [
+   "lc-midi11"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/midi-and-key-remote-control/"
+  ]
+ },
+ {
+  "id": "la-lnote",
+  "url": "https://patch.cold.fyi/live-acts/#la-lnote",
+  "symptom": "One key on the keyboard is silent and does something else",
+  "likely_cause": "That key is mapped to a control",
+  "first_try": "Delete the mapping",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton manual: MIDI remote",
+    "url": "https://www.ableton.com/en/manual/midi-and-key-remote-control/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-ltakeover",
+  "url": "https://patch.cold.fyi/live-acts/#la-ltakeover",
+  "symptom": "A fader does nothing until you move it a long way",
+  "likely_cause": "Takeover is on Pick-Up",
+  "first_try": "Move it through the value on screen",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton manual: MIDI remote",
+    "url": "https://www.ableton.com/en/manual/midi-and-key-remote-control/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-lsyncin",
+  "url": "https://patch.cold.fyi/live-acts/#la-lsyncin",
+  "symptom": "Live does not follow the drum machine",
+  "likely_cause": "Sync is off for the port, or External Sync is off",
+  "first_try": "Turn Sync on for the input, then External Sync in the control bar",
+  "next_try": "The upper light by that switch flashes when clock arrives. Tempo Follower blocks it",
+  "sources": [
+   {
+    "title": "Ableton manual: synchronizing",
+    "url": "https://www.ableton.com/en/manual/synchronizing-with-link-tempo-follower-and-midi/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Tempo Follower is on",
+    "how_to_tell": "The External Sync option is off",
+    "what_to_do": "Turn Tempo Follower off, only one can run"
+   },
+   {
+    "cause": "Link is on",
+    "how_to_tell": "Tempo jumps to somebody else's",
+    "what_to_do": "Turn Link off"
+   }
+  ],
+  "see_rows": [
+   "sy-midi"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/synchronizing-with-link-tempo-follower-and-midi/"
+  ]
+ },
+ {
+  "id": "la-lsyncout",
+  "url": "https://patch.cold.fyi/live-acts/#la-lsyncout",
+  "symptom": "Drum machine does not follow Live",
+  "likely_cause": "Sync is off for the output, or the box is not listening",
+  "first_try": "Turn Sync on for the output port",
+  "next_try": "Set the box to receive clock",
+  "sources": [
+   {
+    "title": "Ableton manual: synchronizing",
+    "url": "https://www.ableton.com/en/manual/synchronizing-with-link-tempo-follower-and-midi/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "sy-midi"
+  ],
+  "more_to_try": [
+   "The lower light beside External Sync flashes when Live sends clock"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/synchronizing-with-link-tempo-follower-and-midi/"
+  ]
+ },
+ {
+  "id": "la-llink",
+  "url": "https://patch.cold.fyi/live-acts/#la-llink",
+  "symptom": "Tempo changed and nobody in the act touched it",
+  "likely_cause": "Another Link device on the network changed it",
+  "first_try": "Turn Link off if you are not using it",
+  "next_try": "See Link",
+  "sources": [
+   {
+    "title": "Ableton manual: synchronizing",
+    "url": "https://www.ableton.com/en/manual/synchronizing-with-link-tempo-follower-and-midi/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Anybody in a Link session can change the tempo, and the last change wins. It also overrides tempo automation in the set"
+  ],
+  "see_rows": [
+   "sy-link-tempo",
+   "sy-link-bar"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/synchronizing-with-link-tempo-follower-and-midi/"
+  ]
+ }
+]

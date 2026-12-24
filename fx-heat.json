@@ -1,0 +1,262 @@
+[
+ {
+  "id": "fx-sp-warm",
+  "url": "https://patch.cold.fyi/special-effects/#fx-sp-warm",
+  "symptom": "Spark machine will not fire yet",
+  "likely_cause": "It is still heating. A Sparkular takes about 5 minutes. READY flashes, then stays lit",
+  "first_try": "Wait",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Showven: Sparkular manual V1.0",
+    "url": "https://usercontent.one/wp/www.iconicevent.se/wp-content/uploads/2022/09/Sparkular-BT01-Host-Controller-Iconic-Event.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-sp-tip",
+  "url": "https://patch.cold.fyi/special-effects/#fx-sp-tip",
+  "symptom": "A Sparkular stopped and shows E7",
+  "likely_cause": "It tipped past 45 degrees",
+  "first_try": "Keep people back and tell the operator",
+  "next_try": "Operator only, by the maker's manual",
+  "sources": [
+   {
+    "title": "Showven: Sparkular manual V1.0",
+    "url": "https://usercontent.one/wp/www.iconicevent.se/wp-content/uploads/2022/09/Sparkular-BT01-Host-Controller-Iconic-Event.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The sensor trips when the machine leans too far. It did its job."
+  ],
+  "see_rows": [
+   "fx-fl-error"
+  ],
+  "more_sources": [
+   "https://usercontent.one/wp/www.iconicevent.se/wp-content/uploads/2022/09/Sparkular-BT01-Host-Controller-Iconic-Event.pdf"
+  ]
+ },
+ {
+  "id": "fx-sp-hot",
+  "url": "https://patch.cold.fyi/special-effects/#fx-sp-hot",
+  "symptom": "A Sparkular stopped and shows E3 or E5",
+  "likely_cause": "Too hot",
+  "first_try": "Keep people back and tell the operator",
+  "next_try": "Nothing may block its air intake or outlet",
+  "sources": [
+   {
+    "title": "Showven: Sparkular manual V1.0",
+    "url": "https://usercontent.one/wp/www.iconicevent.se/wp-content/uploads/2022/09/Sparkular-BT01-Host-Controller-Iconic-Event.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "E3 is the case, E5 is the core. Both stop the machine."
+  ],
+  "when_to_stop": [
+   "No more than six on one standard power cable, or three on 110 volts. The maker warns that more can cause a fire."
+  ],
+  "more_sources": [
+   "https://usercontent.one/wp/www.iconicevent.se/wp-content/uploads/2022/09/Sparkular-BT01-Host-Controller-Iconic-Event.pdf"
+  ]
+ },
+ {
+  "id": "fx-sp-card",
+  "url": "https://patch.cold.fyi/special-effects/#fx-sp-card",
+  "symptom": "A Sparkular shows E4",
+  "likely_cause": "Its allowed time is used up. Each bag of granules comes with a card",
+  "first_try": "Tell the operator",
+  "next_try": "Operator only, by the maker's manual",
+  "sources": [
+   {
+    "title": "Showven: Sparkular manual V1.0",
+    "url": "https://usercontent.one/wp/www.iconicevent.se/wp-content/uploads/2022/09/Sparkular-BT01-Host-Controller-Iconic-Event.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-sp-near",
+  "url": "https://patch.cold.fyi/special-effects/#fx-sp-near",
+  "symptom": "Sparks reach the ceiling, a drape or a person",
+  "likely_cause": "Too close or too high",
+  "first_try": "Say stop",
+  "next_try": "Showven says 3 meters from people and anything that burns. One US township wants 3 feet below the ceiling and none in tents",
+  "sources": [
+   {
+    "title": "Showven: Sparkular manual V1.0",
+    "url": "https://usercontent.one/wp/www.iconicevent.se/wp-content/uploads/2022/09/Sparkular-BT01-Host-Controller-Iconic-Event.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bensalem Township Fire Rescue: cold spark permit form",
+    "url": "https://bensalempa.gov/wp-content/uploads/2026/04/Cold-Sparks-Application_Update426-1.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sellers may say these are not fireworks. That can be true in one place and wrong in the next."
+  ],
+  "see_rows": [
+   "fx-w-spark"
+  ],
+  "when_to_stop": [
+   "In that state, using them at a show without a permit is an offence. The local authority or the fire marshal gives it, not the seller."
+  ],
+  "more_sources": [
+   "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/cold-spark-fountains"
+  ]
+ },
+ {
+  "id": "fx-sp-block",
+  "url": "https://patch.cold.fyi/special-effects/#fx-sp-block",
+  "symptom": "Sparks are thin or uneven",
+  "likely_cause": "Granules may have stuck in the nozzle",
+  "first_try": "Do not touch it. The nozzle burns",
+  "next_try": "Operator only, by the maker's manual",
+  "sources": [
+   {
+    "title": "Showven: Sparkular manual V1.0",
+    "url": "https://usercontent.one/wp/www.iconicevent.se/wp-content/uploads/2022/09/Sparkular-BT01-Host-Controller-Iconic-Event.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-sp-fire",
+  "url": "https://patch.cold.fyi/special-effects/#fx-sp-fire",
+  "symptom": "The granules caught fire",
+  "likely_cause": "They are metal powder",
+  "first_try": "Clear the area and raise the alarm",
+  "next_try": "Keep water away. The maker says only sand puts it out. That is for trained people",
+  "sources": [
+   {
+    "title": "Showven: Sparkular manual V1.0",
+    "url": "https://usercontent.one/wp/www.iconicevent.se/wp-content/uploads/2022/09/Sparkular-BT01-Host-Controller-Iconic-Event.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Minnesota State Fire Marshal: Cold spark fountains",
+    "url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/cold-spark-fountains",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-fl-error",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fl-error",
+  "symptom": "A Stage Flame stopped and shows an error",
+  "likely_cause": "It failed, or was moved, tilted or knocked. It is built to stop",
+  "first_try": "Leave it alone and tell the operator",
+  "next_try": "It goes back on only when the operator knows why",
+  "sources": [
+   {
+    "title": "MagicFX: Stage Flame manual",
+    "url": "https://finale3d.com/wp-content/uploads/2021/05/MAGICFX_STAGE-FLAME_MANUAL.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Its sensors stop it when it is moved, tilted or knocked."
+  ],
+  "see_rows": [
+   "fx-fl-estop"
+  ],
+  "when_to_stop": [
+   "Only the flame operator puts it back into use."
+  ],
+  "more_sources": [
+   "https://finale3d.com/wp-content/uploads/2021/05/MAGICFX_STAGE-FLAME_MANUAL.pdf"
+  ]
+ },
+ {
+  "id": "fx-fl-estop",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fl-estop",
+  "symptom": "The emergency stop is in and nobody knows why",
+  "likely_cause": "Someone may have seen a danger or a fault",
+  "first_try": "Do not reset it. Tell the operator",
+  "next_try": "The maker says it can be reset only when the danger is entirely gone",
+  "sources": [
+   {
+    "title": "MagicFX: Stage Flame manual",
+    "url": "https://finale3d.com/wp-content/uploads/2021/05/MAGICFX_STAGE-FLAME_MANUAL.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-fl-wind",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fl-wind",
+  "symptom": "Flame leans over outdoors",
+  "likely_cause": "Wind",
+  "first_try": "Say stop. The safe distance grows with the wind",
+  "next_try": "On a Flameblazer, 5 m/s of wind adds 5 meters on that side",
+  "sources": [
+   {
+    "title": "MagicFX: Flameblazer manual",
+    "url": "https://finale3d.com/wp-content/uploads/2021/05/MAGICFX_FLAMEBLAZER_MANUAL_HR.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "That machine is not to be used in winds over 32 km/h."
+  ],
+  "more_sources": [
+   "https://finale3d.com/wp-content/uploads/2021/05/MAGICFX_FLAMEBLAZER_MANUAL_HR.pdf"
+  ]
+ },
+ {
+  "id": "fx-fl-cloth",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fl-cloth",
+  "symptom": "Costume, wig or drape near a flame",
+  "likely_cause": "It can catch",
+  "first_try": "Nothing untreated within 1 meter, and further for bigger flames. Wigs cannot be treated",
+  "next_try": "The operator sets the distance",
+  "sources": [
+   {
+    "title": "Ontario: live performance guidelines, flame effects",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/flame-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Treat costumes again after washing.",
+   "Ask for the flame certificates for drapes and set pieces before the day."
+  ],
+  "more_sources": [
+   "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/flame-effects",
+   "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:1c7a246b-1485-415d-a2af-61ed33db9adb/original/as/FPG---Flame-Effect.pdf"
+  ]
+ },
+ {
+  "id": "fx-fl-view",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fl-view",
+  "symptom": "The operator cannot see the flame",
+  "likely_cause": "Someone is standing in the way, or it is a bad spot",
+  "first_try": "Say stop",
+  "next_try": "The operator needs a spotter who can see it and talk to them",
+  "sources": [
+   {
+    "title": "Ontario: live performance guidelines, flame effects",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/flame-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -143,5 +143,130 @@
     "opened": "2026-12-24"
    }
   ]
+ },
+ {
+  "id": "gf-hon-over",
+  "url": "https://patch.cold.fyi/power/#gf-hon-over",
+  "symptom": "Honda EU2200i: red overload light on, green output light off, engine still running",
+  "likely_cause": "Too much load, or a short in something plugged in. It cuts the output after about four seconds",
+  "first_try": "The operator checks the load, stops the engine and starts it again",
+  "next_try": "Check the cooling air inlet. Keep the load under 2.2 kVA",
+  "sources": [
+   {
+    "title": "Honda EU2200i owner's manual",
+    "url": "https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31Z446100.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The engine keeps running. Only the output is cut, because more than 2.2 kVA was asked of it or something plugged in is shorted."
+  ],
+  "other_causes": [
+   {
+    "cause": "Its AC circuit protector has tripped",
+    "how_to_tell": "No power at the sockets",
+    "what_to_do": "The operator checks the load first, then follows the manual"
+   },
+   {
+    "cause": "It is too hot",
+    "how_to_tell": "Air inlet is blocked",
+    "what_to_do": "The operator clears it, then stops and restarts the engine"
+   }
+  ],
+  "see_rows": [
+   "gn-noout",
+   "gn-start"
+  ],
+  "more_sources": [
+   "https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31Z446100.pdf"
+  ]
+ },
+ {
+  "id": "gf-hon-blink",
+  "url": "https://patch.cold.fyi/power/#gf-hon-blink",
+  "symptom": "Honda EU2200i: red overload light keeps blinking",
+  "likely_cause": "A fault in its inverter",
+  "first_try": "It goes to a Honda dealer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Honda EU2200i owner's manual",
+    "url": "https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31Z446100.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-hon-oil",
+  "url": "https://patch.cold.fyi/power/#gf-hon-oil",
+  "symptom": "Honda EU2200i stops with the Oil Alert light on",
+  "likely_cause": "Low oil",
+  "first_try": "Operator checks the oil first",
+  "next_try": "The same light comes on after a carbon monoxide stop",
+  "sources": [
+   {
+    "title": "Honda EU2200i owner's manual",
+    "url": "https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31Z446100.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-hon-co",
+  "url": "https://patch.cold.fyi/power/#gf-hon-co",
+  "symptom": "Honda EU2200i stops and CO ALARM flashes",
+  "likely_cause": "Carbon monoxide built up around it",
+  "first_try": "Everyone out of that area at once, into fresh air. Anyone who feels ill needs medical help now",
+  "next_try": "It goes to a well-ventilated spot outdoors before it runs again. Do not tent or cover it",
+  "sources": [
+   {
+    "title": "Honda EU2200i owner's manual",
+    "url": "https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31Z446100.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The set measures carbon monoxide around itself and stops the engine when it builds up."
+  ],
+  "other_causes": [
+   {
+    "cause": "Oil Alert is lit as well",
+    "how_to_tell": "CO ALARM is flashing at the same time",
+    "what_to_do": "It is the carbon monoxide stop. That light comes on with it"
+   }
+  ],
+  "see_rows": [
+   "gn-indoors",
+   "gn-stops"
+  ],
+  "more_to_try": [
+   "Early signs are headache, tiredness, short breath, nausea and dizziness. Honda says to get medical attention at once. Call your local emergency number."
+  ],
+  "when_to_stop": [
+   "The shutoff did its job. Honda says it must not be altered."
+  ],
+  "more_sources": [
+   "https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31Z446100.pdf"
+  ]
+ },
+ {
+  "id": "gf-hon-rain",
+  "url": "https://patch.cold.fyi/power/#gf-hon-rain",
+  "symptom": "It starts to rain on the generator",
+  "likely_cause": "Honda says not to use it in rain or snow. Wet, it can electrocute someone",
+  "first_try": "Operator shuts it down",
+  "next_try": "Do not put a tent or boards over it to keep it running",
+  "sources": [
+   {
+    "title": "Honda EU2200i owner's manual",
+    "url": "https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31Z446100.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
  }
 ]

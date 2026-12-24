@@ -24,6 +24,15 @@
 | pa-k2-service | Speaker is lit, its signal light flashes, no sound | The speaker has failed | Try that cable in another speaker first | Service | qsc-k2no |
 | pa-gain-hunt | Sound is weak and everything is turned up | A processor in between is holding it down | Look for a limiter or a speaker protector between the mixer and the amps | Leave it if it is locked. Ask whoever set it | fs-gear fs-gear2 |
 | pa-quiet-cap | It will not go past a certain level however far you push | A sound level limiter or speaker protector is in the chain | Stop pushing. The unit holds the level where it was set, whatever you send it | Ask the venue manager what the level is | fs-gear fs-gear2 |
+| gf-bose-asleep | Bose L1 Pro is dead after a quiet spell | AutoOff. It shuts down after four hours without use | Press Standby | Check the Mute button. White means muted | gf-bosel1 |
+| gf-bose-fault | Bose L1 Pro: Standby light flashes red | Too hot | Turn it off for 30 minutes | Move it somewhere cooler with air around it. Steady red is a fault. Contact Bose | gf-bosel1 |
+| gf-ev-hot | Electro-Voice EKX says AMP HOT! | It is about to cut out or shut down | Get it out of the sun and clear the back | Switch it off to cool if you can. Still there once cool: contact Electro-Voice | gf-evekx |
+| gf-db-prot | dBTechnologies DVA: yellow MUTE/PROT light stays on | It has muted itself after a fault | Turn it off at the mains for a few minutes and try again | Still on: an authorized service center. Five seconds of it at switch-on is normal | gf-dbt1 |
+| gf-k-prot | Powersoft K amp shows PROT | A short on that output is one cause | Amp off. Check the speaker cable and connector | It tries again every two seconds. After 50 tries it stays off until it is switched off and on | gf-psk |
+| gf-k-mute4 | Powersoft K amp is silent for a few seconds after switch-on | Normal. It mutes for about four seconds | Wait | - | gf-psk |
+| gf-lg-speakon | Lab.gruppen fP 6400: output bar moves, no sound | A Speakon plug that is not locked | Amp off, then push the plug in and lock it | See whether the VHF protection is active | gf-lgfp |
+| gf-lg-lowtherm | Lab.gruppen fP 6400 goes into thermal protection at a low level | A short on the output | Amp off. Check the speaker line for a short | The short can be inside the speaker, when its coil gets hot | gf-lgfp |
+| gf-lg-off | Lab.gruppen fP 6400 is in protection with its power lights off | Mains voltage is outside its range | Tell whoever runs the power | If it was put on three-phase by mistake it goes back to the supplier | gf-lgfp |
 | pa-booth-only | Room is fine, booth monitor is silent | Booth has its own level and its own speakers | Turn up BOOTH LEVEL. Check the power light on the booth speaker | Check the mixer is not set to mute the booth when a mic is on | djma9-man yam-live1 |
 
 ### Order for switching on and off
@@ -63,6 +72,27 @@ A locked box in the rack with a security cover is a different thing. It is there
 | pl-eon-limit | JBL EON700 | Limit | On | Amplifier is reaching clip | jbl-eon |
 | pl-dxr-limit | Yamaha DXR mk3 | LIMIT | On often or always | Input too high | yam-dxr |
 | pl-dxr-therm | Yamaha DXR mk3 | THERMAL on the screen | Shown | Too hot. Level cut, or muted | yam-dxr |
+| gf-pl-rcf-lim | RCF ART 7 speaker | LIMITER | Orange, blinking | Now and then is fine. Often or steady: turn it down | gf-rcfg |
+| gf-pl-rcf-stat | RCF ART 7 speaker | STATUS | Flashing | Temperature protection is active | gf-rcfg |
+| gf-pl-ev-clip | Electro-Voice EKX | Screen | CLIP | Input too high. Turn down the input or the mixer | gf-evekx |
+| gf-pl-ev-lim | Electro-Voice EKX | Screen | LIMIT, small or large | Small is fine. Large: turn the master down | gf-evekx |
+| gf-pl-ev-front | Electro-Voice ZLX | Front LED | Off, on or limit | Set in the menu. In LIMIT mode it goes off while the speaker is limiting | gf-evzlx |
+| gf-pl-bose | Bose L1 Pro | Standby | White, flashing red, steady red | On, too hot, system fault | gf-bosel1 |
+| gf-pl-bose-sig | Bose L1 Pro | Signal/clip | Green, red | Signal, clipping or limiting | gf-bosel1 |
+| gf-pl-ber | Behringer B115D or B112D | CLIP | On | Input is starting to overload. A second CLIP light does the same for the output | gf-ber3 |
+| gf-pl-db-ok | dBTechnologies DVA MS12 | READY | Steady | Working | gf-dbt1 |
+| gf-pl-db-heat | dBTechnologies DVA MS12 | MUTE/PROT | Yellow, flashing | It is hot and has turned itself down | gf-dbt1 |
+| gf-pl-db-dead | dBTechnologies DVA MS12 | MUTE/PROT and LIMITER | Yellow steady, with LIMITER flashing | Serious fault. It is muted | gf-dbt1 |
+| gf-pl-xls-clip | Crown XLS DriveCore 2 amp | Clip | Red | That channel's output is overdriven | gf-xls |
+| gf-pl-xls-therm | Crown XLS DriveCore 2 amp | Thermal | Red | It is hot and has started to hold the level back | gf-xls |
+| gf-pl-xls-blue | Crown XLS DriveCore 2 amp | Blue LEDs | On, or blinking | On, or asleep | gf-xls |
+| gf-pl-k-red | Powersoft K amp | Top LED | Red, steady | Clipping, or that channel is muted to protect itself | gf-psk |
+| gf-pl-k-yel | Powersoft K amp | Yellow LED | Blinking, or steady | Blinking: 80 to 85 C. Steady: hotter than that and muted, or the output is near clip | gf-psk |
+| gf-pl-m-clip | Powersoft M amp | CLIP | Red | Clipping, a short, or DC protection | gf-psm |
+| gf-pl-m-temp | Powersoft M amp | TEMP | On | 75 C and holding power back. It mutes above 85 C | gf-psm |
+| gf-pl-lab-clip | Lab.gruppen LAB 2002 amp | Clip/limit | Flickers, or stays on longer | Flicker: its limiter is working. Longer: clipping with the limiter off | gf-lab2 |
+| gf-pl-lab-temp | Lab.gruppen LAB 2002 amp | Temperature | On | It mutes about five seconds later, and comes back after 15 to 20 seconds | gf-lab2 |
+| gf-pl-lgfp-ac | Lab.gruppen fP 6400 amp | AC | Green | Mains is reaching it. It is lit even with the switch off | gf-lgfp |
 | pl-blx-ready | Shure BLX receiver | Ready | On | Linked to the transmitter | shure-blx |
 | pl-blx-ready-fl | Shure BLX receiver | Ready | Flickering | Losing the signal. Change group or channel | shure-blx |
 | pl-blx-batt | Shure BLX transmitter | Status | Red | Steady: under an hour left on alkalines, or rechargeables that are dead. Flashes and goes off: batteries dead. Fast flashing: locked, not a battery fault | shure-blx |

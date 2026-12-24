@@ -1,0 +1,95 @@
+[
+ {
+  "id": "mv-t1",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-t1",
+  "ask": "Is the light's display lit? Press a button, it may be asleep",
+  "yes": "go to mv-t2: Look at what it says",
+  "no": "go to mv-t5: Check its power",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Martin ERA 800 Performance and Profile: user guide",
+    "url": "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-t2",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-t2",
+  "ask": "Is a word or code flashing, or a warning triangle showing?",
+  "yes": "Find the maker in the message table",
+  "no": "go to mv-t3: Test it without the desk",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Martin ERA 800 Performance and Profile: user guide",
+    "url": "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-t3",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-t3",
+  "ask": "If you can reach it from the floor: does it move and light from its own menu with DMX unplugged?",
+  "yes": "go to mv-t4: Look at the signal",
+  "no": "Power it off for 30 seconds, then on. If it is the same, leave it dark and send it for service",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-t4",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-t4",
+  "ask": "Do its address and mode match the desk?",
+  "yes": "Check its dimmer channel is above zero, then the cable. Lights not responding",
+  "no": "Set them to match",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-t5",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-t5",
+  "ask": "Is the outlet live and the power plug seated and locked?",
+  "yes": "Leave it dark. The fuse is for the venue's technician, unplugged and on the ground",
+  "no": "Fix the power first",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet DJ Intimidator Spot LED 150: user manual",
+    "url": "https://c3.zzounds.com/media/CVTISPOTLED150_Manual-bc2f78c25fdb3267aafc8654e7709b24.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

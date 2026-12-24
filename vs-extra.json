@@ -1,0 +1,148 @@
+[
+ {
+  "id": "vs-dot",
+  "url": "https://patch.cold.fyi/video-software/#vs-dot",
+  "symptom": "Orange or green dot in the corner of a Mac's output",
+  "likely_cause": "macOS showing that the mic or camera is in use",
+  "first_try": "Close whatever is using the mic or camera, if the show can spare it",
+  "next_try": "macOS 14.4 or later can hide it on a second display. Apple's page has the steps. The Mac has to start from Recovery first",
+  "sources": [
+   {
+    "title": "Apple: Hide privacy indicators on external displays",
+    "url": "https://support.apple.com/en-us/118449",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The dot is a privacy sign. macOS shows it whenever something is using the mic or camera, and it sits in the menu bar."
+  ],
+  "other_causes": [
+   {
+    "cause": "The big screen is set as the main display",
+    "how_to_tell": "The menu bar is on the big screen",
+    "what_to_do": "Make the laptop the main display. The setting only works on a second one"
+   }
+  ],
+  "more_to_try": [
+   "The app has to be fullscreen on that display for the setting to hide the dot.",
+   "Any app that listens to the mic sets it off, video apps included."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/118449",
+   "https://help.millumin.com/docs/general/faq/"
+  ]
+ },
+ {
+  "id": "vs-saver",
+  "url": "https://patch.cold.fyi/video-software/#vs-saver",
+  "symptom": "Screen saver starts in the middle of the show on a Mac",
+  "likely_cause": "Nobody touched the Mac for the time set in Lock Screen settings",
+  "first_try": "Move the mouse",
+  "next_try": "System Settings, Lock Screen. Lengthen the inactive times, on battery and on the adapter",
+  "sources": [
+   {
+    "title": "Apple: use a screen saver on your Mac",
+    "url": "https://support.apple.com/guide/mac-help/use-a-screen-saver-mchl4b68853d/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Lock Screen settings on Mac",
+    "url": "https://support.apple.com/guide/mac-help/change-lock-screen-settings-on-mac-mh11784/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Mac counts time with no key, mouse or trackpad."
+  ],
+  "other_causes": [
+   {
+    "cause": "Someone's pointer went into a corner of the screen",
+    "how_to_tell": "It starts at once, not after minutes",
+    "what_to_do": "A hot corner is set. Turn it off in settings"
+   }
+  ],
+  "see_rows": [
+   "vs-lock"
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/use-a-screen-saver-mchl4b68853d/mac"
+  ]
+ },
+ {
+  "id": "vs-lock",
+  "url": "https://patch.cold.fyi/video-software/#vs-lock",
+  "symptom": "The Mac wants a password after the screen saver",
+  "likely_cause": "\"Require password\" is on in Lock Screen settings",
+  "first_try": "Type it",
+  "next_try": "Change the delay in the same place before the show",
+  "sources": [
+   {
+    "title": "Apple: Lock Screen settings on Mac",
+    "url": "https://support.apple.com/guide/mac-help/change-lock-screen-settings-on-mac-mh11784/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-pop",
+  "url": "https://patch.cold.fyi/video-software/#vs-pop",
+  "symptom": "Messages and pop-ups on the output",
+  "likely_cause": "Notifications are on",
+  "first_try": "Turn them off. Mac, Windows",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Apple: Turn on Focus",
+    "url": "https://support.apple.com/guide/mac-help/set-up-a-focus-to-stay-on-task-mchl613dc43f/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Notifications and do not disturb",
+    "url": "https://support.microsoft.com/en-us/windows/notifications-and-do-not-disturb-in-windows-feeca47f-0baf-5680-16f0-8801db1a8466",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "vs-dot",
+   "vs-saver"
+  ]
+ },
+ {
+  "id": "vs-nvicon",
+  "url": "https://patch.cold.fyi/video-software/#vs-nvicon",
+  "symptom": "Small Nvidia icons over a Resolume output",
+  "likely_cause": "The Nvidia overlay",
+  "first_try": "In GeForce Experience, turn Share off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Resolume: ShadowPlay",
+    "url": "https://resolume.com/support/en/shadowplay",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-cursor",
+  "url": "https://patch.cold.fyi/video-software/#vs-cursor",
+  "symptom": "Mouse pointer sitting on a vMix output",
+  "likely_cause": "Hide Cursor is off",
+  "first_try": "Settings, Display, Hide Cursor",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "vMix help: Display",
+    "url": "https://www.vmix.com/help28/Display.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

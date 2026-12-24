@@ -1,0 +1,277 @@
+[
+ {
+  "id": "md-play",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-play",
+  "symptom": "Desk plays from USB, meters move, room is silent",
+  "likely_cause": "The channel is listening to its socket, not to USB",
+  "first_try": "Set the channel's source to playback or USB",
+  "next_try": "On a TF that is ST IN 1, set to PLAYBACK",
+  "sources": [
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath CQ user guide",
+    "url": "https://r2.gear4music.com/media/140/1401054/download_1401054.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "CQ playing multitrack",
+    "how_to_tell": "It comes from the SD card, not from the stick",
+    "what_to_do": "Put the files on the card"
+   },
+   {
+    "cause": "The DAW sends to other USB numbers",
+    "how_to_tell": "The DAW meters move, the desk's do not",
+    "what_to_do": "Match the DAW outputs to the channels"
+   },
+   {
+    "cause": "iPhone or iPad in a TF",
+    "how_to_tell": "The desk hides its play button",
+    "what_to_do": "Press play on the device"
+   }
+  ],
+  "see_rows": [
+   "md-trimonly",
+   "md-stick"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/140/1401054/download_1401054.pdf",
+   "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+   "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf"
+  ]
+ },
+ {
+  "id": "md-sqmode",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-sqmode",
+  "symptom": "SQ: computer or stick has no audio",
+  "likely_cause": "SQ-Drive and the computer port cannot run together",
+  "first_try": "I/O screen, USB tab, USB Source",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-rate",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-rate",
+  "symptom": "Yamaha TF says USB Sample Rate Mismatch on USB",
+  "likely_cause": "Desk and computer are on different rates",
+  "first_try": "Set the computer to the rate the desk shows",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-cqrate",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-cqrate",
+  "symptom": "CQ and the laptop play wrong or not at all",
+  "likely_cause": "Sample rate in the desk and the DAW differ",
+  "first_try": "Set both to the same rate",
+  "next_try": "A CQ on 96 kHz will not play 48 kHz multitracks from the card",
+  "sources": [
+   {
+    "title": "Allen & Heath CQ user guide",
+    "url": "https://r2.gear4music.com/media/140/1401054/download_1401054.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-stick",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-stick",
+  "symptom": "Desk does not see the stick, or calls it an illegal format",
+  "likely_cause": "Wrong format",
+  "first_try": "Copy the files off. On a Yamaha TF or a Qu, format the stick in the desk",
+  "next_try": "FAT32 for Yamaha TF and the Ui24R, FAT16 or FAT32 for a QL. The Ui24R reads 32 GB at most",
+  "sources": [
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft: Ui24R USB direct recording requirements",
+    "url": "https://harman.helpjuice.com/en_US/ui24r-usb-direct-recording-requirements",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A hard drive on a Ui24R",
+    "how_to_tell": "Sticks work, the drive does not",
+    "what_to_do": "The Ui mixers do not support USB hard drives"
+   },
+   {
+    "cause": "TF warns about allocation size",
+    "how_to_tell": "Small old stick",
+    "what_to_do": "Format it in the console's other USB port"
+   }
+  ],
+  "see_rows": [
+   "us-ntfs"
+  ],
+  "when_to_stop": [
+   "Formatting wipes the stick. Copy it first"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/en_US/troubleshooting-connections-to-the-ui24r",
+   "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf"
+  ]
+ },
+ {
+  "id": "md-skip",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-skip",
+  "symptom": "Recording skips, stops or gives a buffer error",
+  "likely_cause": "Stick writes too slowly",
+  "first_try": "Use a faster stick. On a Qu, format it in the desk",
+  "next_try": "The Ui24R wants 25 MB/s or better for multitrack",
+  "sources": [
+   {
+    "title": "Soundcraft: Ui24R USB direct recording requirements",
+    "url": "https://harman.helpjuice.com/en_US/ui24r-usb-direct-recording-requirements",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Ui24R user manual",
+    "url": "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many sticks print a fast read speed and are slow at writing"
+  ],
+  "other_causes": [
+   {
+    "cause": "Qu shows a USB buffer error",
+    "how_to_tell": "It appears during recording",
+    "what_to_do": "Format the stick in the desk, or change it"
+   }
+  ],
+  "more_to_try": [
+   "The TF manual recommends a hard drive or SSD for recording and calls sticks playback only. Drives over 2 TB are not supported",
+   "On a Ui24R, watch the speed indicator. It goes from green through yellow and orange before the error"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/en_US/ui24r-usb-direct-recording-requirements",
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+   "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+   "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf"
+  ]
+ },
+ {
+  "id": "md-tflimit",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-tflimit",
+  "symptom": "TF recorder shows no files",
+  "likely_cause": "More than 150 items in the folder",
+  "first_try": "Move files into other folders",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-driver",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-driver",
+  "symptom": "Windows laptop does not see the desk as a sound card",
+  "likely_cause": "No driver",
+  "first_try": "Install the maker's driver",
+  "next_try": "A Mac needs none for X32, Qu, TF or DL32S",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mackie DL16S DL32S owner's manual",
+    "url": "https://mackie.com/img/file_resources/DL16S_DL32S_OM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "SQ on a USB 3 port",
+    "how_to_tell": "Many of those do not carry its audio",
+    "what_to_do": "Use a USB 2 port"
+   }
+  ],
+  "see_rows": [
+   "lc-cable",
+   "lc-hub"
+  ],
+  "more_to_try": [
+   "Mackie's Windows driver is a separate download. A Mac should just work"
+  ],
+  "more_sources": [
+   "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+   "https://mackie.com/img/file_resources/DL16S_DL32S_OM.pdf"
+  ]
+ }
+]

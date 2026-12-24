@@ -1,0 +1,246 @@
+[
+ {
+  "id": "ct2-nopower",
+  "url": "https://patch.cold.fyi/controllers/#ct2-nopower",
+  "symptom": "USB-powered controller will not turn on",
+  "likely_cause": "The USB power adapter, battery pack or cable",
+  "first_try": "Change the cable",
+  "next_try": "Change the power adapter or battery pack",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The unit is fine but the supply is too small",
+    "how_to_tell": "Lights come on, then IN and OUT flash",
+    "what_to_do": "Use a 9 V 3 A supply"
+   }
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-inout",
+  "url": "https://patch.cold.fyi/controllers/#ct2-inout",
+  "symptom": "IN and OUT buttons flash on both decks and do nothing. DDJ-FLX4 or DDJ-GRV6",
+  "likely_cause": "The USB power supply may be too weak",
+  "first_try": "Use one rated 9 V DC, 3 A",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-GRV6 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-GRV6_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The controller has power, but not enough to run. It says so with those buttons"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-GRV6_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-redmeters",
+  "url": "https://patch.cold.fyi/controllers/#ct2-redmeters",
+  "symptom": "Red channel lights flash on a DDJ-GRV6 and it does not work",
+  "likely_cause": "The computer's USB port does not give enough power",
+  "first_try": "Put the laptop on its charger",
+  "next_try": "Add a 9 V 3 A supply to the controller",
+  "sources": [
+   {
+    "title": "DDJ-GRV6 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-GRV6_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-bankoff",
+  "url": "https://patch.cold.fyi/controllers/#ct2-bankoff",
+  "symptom": "Controller switches itself off on a battery pack",
+  "likely_cause": "The pack has a power-saving mode",
+  "first_try": "Use a pack without one",
+  "next_try": "Run it from a USB power adapter",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-sleep",
+  "url": "https://patch.cold.fyi/controllers/#ct2-sleep",
+  "symptom": "DDJ-FLX10, DDJ-GRV6 or DDJ-REV7 went dark after a quiet spell",
+  "likely_cause": "Standby",
+  "first_try": "Press the wake button for your model. It is in the settings table below",
+  "next_try": "Turn standby off in the settings",
+  "sources": [
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-GRV6 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-GRV6_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-REV7 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The unit goes to standby after a set time. A DDJ-GRV6 and DDJ-REV7 count time without sound, a DDJ-FLX10 time without sound or controls"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-GRV6_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-adapter",
+  "url": "https://patch.cold.fyi/controllers/#ct2-adapter",
+  "symptom": "Numark NS6II or NS4 FX has the wrong power adapter",
+  "likely_cause": "It got swapped or lost",
+  "first_try": "Do not try one that only fits the hole",
+  "next_try": "It needs 12 V DC, 2 A, center-positive",
+  "sources": [
+   {
+    "title": "Numark: NS6II user guide",
+    "url": "https://www.numark.com/images/product_downloads/NS6II-UserGuide-v1.1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Numark: NS4FX user guide",
+    "url": "https://www.numark.com/images/product_downloads/NS4_FX_-_User_Guide_-_v1.3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-odd",
+  "url": "https://patch.cold.fyi/controllers/#ct2-odd",
+  "symptom": "Lights flash or it behaves oddly for no reason. DDJ-FLX10",
+  "likely_cause": "It needs a restart",
+  "first_try": "Take the power out, wait, put it back",
+  "next_try": "If it goes on, repair",
+  "sources": [
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-static",
+  "url": "https://patch.cold.fyi/controllers/#ct2-static",
+  "symptom": "Controller or RMX-1000 froze after a static shock",
+  "likely_cause": "Static",
+  "first_try": "DDJ-FLX4, turn it off and on. RMX-1000, unplug the power cord and plug it back in",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "RMX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RMX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-prime-cut",
+  "url": "https://patch.cold.fyi/controllers/#ct2-prime-cut",
+  "symptom": "PRIME 4 lost power and let go of the stick",
+  "likely_cause": "A protection circuit ejects the media so the data is not damaged",
+  "first_try": "Reconnect the power",
+  "next_try": "Load the stick again",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-go-led",
+  "url": "https://patch.cold.fyi/controllers/#ct2-go-led",
+  "symptom": "PRIME GO charging light went out",
+  "likely_cause": "It is full",
+  "first_try": "Nothing to fix",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-btpop",
+  "url": "https://patch.cold.fyi/controllers/#ct2-btpop",
+  "symptom": "Bluetooth light flashes and the output pops. Party Mix III or MixTrack Go run from a phone",
+  "likely_cause": "The phone does not give enough power",
+  "first_try": "Add a USB power adapter, 5 V and at least 500 mA, to its power port",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Party Mix III - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000880584",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Numark MixTrack Go - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000880702",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "USB power from a phone is too small for the unit and its lights"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000880584",
+   "https://support.numark.com/en/support/solutions/articles/69000880702"
+  ]
+ }
+]

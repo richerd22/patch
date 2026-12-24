@@ -1,0 +1,281 @@
+[
+ {
+  "id": "sw2-rb-miss",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-rb-miss",
+  "symptom": "rekordbox shows [!] next to a track and will not play it",
+  "likely_cause": "The file was moved, renamed or deleted, or its drive is out",
+  "first_try": "Plug the drive in",
+  "next_try": "File, Display All Missing Files, then Auto Relocate or Relocate",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A drive letter changed on Windows",
+    "how_to_tell": "Every track from one drive is marked",
+    "what_to_do": "Put the letter back"
+   }
+  ],
+  "see_rows": [
+   "nu-lib"
+  ],
+  "more_to_try": [
+   "Auto Relocate looks in the folders set under Preferences, Advanced, Database"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+   "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "sw2-se-miss",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-se-miss",
+  "symptom": "Serato tracks turn red",
+  "likely_cause": "Serato cannot find the file",
+  "first_try": "Plug the drive in",
+  "next_try": "Older Serato DJ Pro manual, Files panel. Drag the right folder onto Relocate Lost Files",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "In the older Serato DJ Pro manual, clicking the button without a folder searches every drive. It can take very long, so not mid-set"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "sw2-tr-miss",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-tr-miss",
+  "symptom": "Traktor says a track could not be played, and a yellow mark appears",
+  "likely_cause": "Missing file, damaged file, or a format it does not read",
+  "first_try": "Load another track",
+  "next_try": "Right-click it, Relocate, pick the file or its folder",
+  "sources": [
+   {
+    "title": "Native Instruments: TRAKTOR Error Message: \"*filename* Could Not Be Played Due To A Missing Or Corrupt File....\"",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879453",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The file is damaged",
+    "how_to_tell": "It is there, but it will not load",
+    "what_to_do": "Get a fresh copy"
+   },
+   {
+    "cause": "The format is not supported",
+    "how_to_tell": "Other tracks from the same folder play",
+    "what_to_do": "Convert it"
+   }
+  ],
+  "more_to_try": [
+   "You can pick a whole folder or drive and Traktor will scan it. Slow with many files"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879453"
+  ]
+ },
+ {
+  "id": "sw2-en-miss",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-en-miss",
+  "symptom": "Engine DJ tracks are red",
+  "likely_cause": "The path to the file is lost",
+  "first_try": "Plug the drive in",
+  "next_try": "Right-click, Relocate Missing File",
+  "sources": [
+   {
+    "title": "Missing Files Within Engine DJ - Deleting & Removing groups and selected tracks",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000856265",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Auto Relocate All in the same menu tries every missing track at once"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000836209"
+  ]
+ },
+ {
+  "id": "sw2-en-auto",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-en-auto",
+  "symptom": "Engine DJ auto relocate skips some tracks",
+  "likely_cause": "It found more than one copy of the file",
+  "first_try": "Right-click, Relocate Missing File, and pick one",
+  "next_try": "On a Mac, capitals in the file name must match",
+  "sources": [
+   {
+    "title": "Why does auto relocate fail to find some of my files?",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000828907",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-en-dropbox",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-en-dropbox",
+  "symptom": "Engine DJ cannot load tracks kept in a paid Dropbox account",
+  "likely_cause": "The files are online only",
+  "first_try": "Make the Engine Library folder available offline in Dropbox",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Engine Desktop 3.0 - Dropbox files & folders available Online Only",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000836210",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-dj-miss",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-dj-miss",
+  "symptom": "djay Pro for Mac tracks are gray. \"Could not load track\" or \"Track not available\"",
+  "likely_cause": "The file moved, or its drive is out",
+  "first_try": "Plug the drive in",
+  "next_try": "Library, Relink Missing Files in My Collection",
+  "sources": [
+   {
+    "title": "djay Pro for Mac manual: Tracking and relinking files",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/your-collection/relinking",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The window lists what it found. Check the list before you press Apply Changes, because Delete is one of the choices"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/your-collection/relinking"
+  ]
+ },
+ {
+  "id": "sw2-mx-miss",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-mx-miss",
+  "symptom": "Mixxx tracks are missing after you moved a folder",
+  "likely_cause": "It has not looked again",
+  "first_try": "Library, Rescan Library",
+  "next_try": "The Missing Tracks view keeps their cues and grids",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-dc-miss",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-dc-miss",
+  "symptom": "DJUCED tracks will not load after folders were moved",
+  "likely_cause": "Paths are out of date",
+  "first_try": "Add the track again from its new folder",
+  "next_try": "Later, gear next to All Songs, Check Library. Remove Missing deletes the dead entries",
+  "sources": [
+   {
+    "title": "DJUCED: Duplicates and missing files",
+    "url": "https://www.djuced.com/?p=9690",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The maker advises against library maintenance during a live set"
+  ],
+  "more_sources": [
+   "https://www.djuced.com/?p=13455"
+  ]
+ },
+ {
+  "id": "sw2-dc-none",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-dc-none",
+  "symptom": "DJUCED loads no files at all on Windows",
+  "likely_cause": "Windows Media Player, and its codecs, are switched off",
+  "first_try": "Use another laptop or app",
+  "next_try": "Windows Features, Media Features, tick Windows Media Player",
+  "sources": [
+   {
+    "title": "DJUCED: No audio files can be loaded into a deck on Windows",
+    "url": "https://www.djuced.com/kb/no-audio-files-can-be-loaded-into-a-djuced-deck-on-my-windows-pc-why/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-m4a",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-m4a",
+  "symptom": "M4A tracks play at the wrong level on Windows 11",
+  "likely_cause": "A Windows codec problem",
+  "first_try": "Play another format",
+  "next_try": "Install Windows updates. Fixed for Traktor Pro 3 in March 2024",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 3: Issues with M4A Files from iTunes on Windows 11",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879403",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: M4A and AAC files too quiet on Windows 11",
+    "url": "https://www.djuced.com/kb/my-m4a-and-aac-files-volume-are-too-low-on-windows-11-update-22h2/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "DJUCED 6.0.1 and later can take an extra decoder file from its support page"
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/my-m4a-and-aac-files-volume-are-too-low-on-windows-11-update-22h2/"
+  ]
+ },
+ {
+  "id": "sw2-prepare",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-prepare",
+  "symptom": "Serato Prepare panel is empty",
+  "likely_cause": "Closing Serato clears it, and played tracks leave it. From an older Serato DJ Pro manual",
+  "first_try": "Load from your crates",
+  "next_try": "Put the list in a crate next time",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-history",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-history",
+  "symptom": "Traktor History is empty after a restart",
+  "likely_cause": "It is cleared each time Traktor closes",
+  "first_try": "Explorer, Archive holds the old ones",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Native Instruments: My History Playlist is Empty After Restarting TRAKTOR",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879487",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

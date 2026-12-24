@@ -1,0 +1,154 @@
+[
+ {
+  "id": "sw2-p-rb",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-p-rb",
+  "app": "rekordbox",
+  "find_missing_tracks": "File, Display All Missing Files",
+  "backup_or_restore": "File, Library",
+  "halve_or_double_the_tempo": "GRID panel",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-p-se",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-p-se",
+  "app": "Serato DJ Pro, older manual",
+  "find_missing_tracks": "Files panel, Relocate Lost Files",
+  "backup_or_restore": "It offers a backup when you quit. Folder Serato_Backup",
+  "halve_or_double_the_tempo": "Edit the BPM, then Alt + Up or Down",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-p-tr",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-p-tr",
+  "app": "Traktor",
+  "find_missing_tracks": "Right-click Track Collection, Check Consistency",
+  "backup_or_restore": "Right-click Track Collection, Import another Collection",
+  "halve_or_double_the_tempo": "GRID panel, /2 and x2",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: How to Restore the TRAKTOR Track Collection from a Backup",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879494",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-p-vdj",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-p-vdj",
+  "app": "VirtualDJ",
+  "find_missing_tracks": "Browser Options, Database. It can only remove them",
+  "backup_or_restore": "Browser Options, Database",
+  "halve_or_double_the_tempo": "See its manual",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-p-en",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-p-en",
+  "app": "Engine DJ",
+  "find_missing_tracks": "Right-click, Auto Relocate All",
+  "backup_or_restore": "Preferences, Library, System",
+  "halve_or_double_the_tempo": "Grid edit, /2 and X2",
+  "sources": [
+   {
+    "title": "Engine Desktop 3.0 - Dropbox files missing",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000836209",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-p-dj",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-p-dj",
+  "app": "djay Pro for Mac",
+  "find_missing_tracks": "Library, Relink Missing Files in My Collection",
+  "backup_or_restore": "Music folder, djay, Backups",
+  "halve_or_double_the_tempo": "See its manual",
+  "sources": [
+   {
+    "title": "djay Pro for Mac manual: Tracking and relinking files",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/your-collection/relinking",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: What to do if djay reports an error with the Media Library database",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/djay-media-library-database-error",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-p-dc",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-p-dc",
+  "app": "DJUCED",
+  "find_missing_tracks": "Gear next to All Songs, Check Library",
+  "backup_or_restore": "Settings, About. Delete saves the old one as DJUCED.back",
+  "halve_or_double_the_tempo": "See its manual",
+  "sources": [
+   {
+    "title": "DJUCED: Duplicates and missing files",
+    "url": "https://www.djuced.com/?p=9690",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: How to reset the audio library and playlists",
+    "url": "https://www.djuced.com/kb/how-to-reset-the-audio-library-and-playlists/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-p-mx",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-p-mx",
+  "app": "Mixxx",
+  "find_missing_tracks": "Library, Rescan Library",
+  "backup_or_restore": "See its manual",
+  "halve_or_double_the_tempo": "See its manual",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

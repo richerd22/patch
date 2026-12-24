@@ -336,6 +336,342 @@
   ]
  },
  {
+  "id": "gf-pl-rcf-lim",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-rcf-lim",
+  "device": "RCF ART 7 speaker",
+  "light": "LIMITER",
+  "color_or_pattern": "Orange, blinking",
+  "meaning": "Now and then is fine. Often or steady: turn it down",
+  "sources": [
+   {
+    "title": "RCF ART 7 series owner's manual",
+    "url": "https://r2.gear4music.com/media/21/212505/download_212505.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-rcf-stat",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-rcf-stat",
+  "device": "RCF ART 7 speaker",
+  "light": "STATUS",
+  "color_or_pattern": "Flashing",
+  "meaning": "Temperature protection is active",
+  "sources": [
+   {
+    "title": "RCF ART 7 series owner's manual",
+    "url": "https://r2.gear4music.com/media/21/212505/download_212505.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-ev-clip",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-ev-clip",
+  "device": "Electro-Voice EKX",
+  "light": "Screen",
+  "color_or_pattern": "CLIP",
+  "meaning": "Input too high. Turn down the input or the mixer",
+  "sources": [
+   {
+    "title": "Electro-Voice EKX powered user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/Electro-Voice_EKX-12P_EKX-15P_EKX-15SP_EKX-18SP_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-ev-lim",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-ev-lim",
+  "device": "Electro-Voice EKX",
+  "light": "Screen",
+  "color_or_pattern": "LIMIT, small or large",
+  "meaning": "Small is fine. Large: turn the master down",
+  "sources": [
+   {
+    "title": "Electro-Voice EKX powered user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/Electro-Voice_EKX-12P_EKX-15P_EKX-15SP_EKX-18SP_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-ev-front",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-ev-front",
+  "device": "Electro-Voice ZLX",
+  "light": "Front LED",
+  "color_or_pattern": "Off, on or limit",
+  "meaning": "Set in the menu. In LIMIT mode it goes off while the speaker is limiting",
+  "sources": [
+   {
+    "title": "Electro-Voice ZLX user manual, hosted by Thomann",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/313075.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-bose",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-bose",
+  "device": "Bose L1 Pro",
+  "light": "Standby",
+  "color_or_pattern": "White, flashing red, steady red",
+  "meaning": "On, too hot, system fault",
+  "sources": [
+   {
+    "title": "Bose L1 Pro8 and L1 Pro16 owner's guide",
+    "url": "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-bose-sig",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-bose-sig",
+  "device": "Bose L1 Pro",
+  "light": "Signal/clip",
+  "color_or_pattern": "Green, red",
+  "meaning": "Signal, clipping or limiting",
+  "sources": [
+   {
+    "title": "Bose L1 Pro8 and L1 Pro16 owner's guide",
+    "url": "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-ber",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-ber",
+  "device": "Behringer B115D or B112D",
+  "light": "CLIP",
+  "color_or_pattern": "On",
+  "meaning": "Input is starting to overload. A second CLIP light does the same for the output",
+  "sources": [
+   {
+    "title": "Behringer B115D and B112D quick start guide",
+    "url": "https://r2.gear4music.com/media/21/214721/download_214721.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-db-ok",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-db-ok",
+  "device": "dBTechnologies DVA MS12",
+  "light": "READY",
+  "color_or_pattern": "Steady",
+  "meaning": "Working",
+  "sources": [
+   {
+    "title": "dBTechnologies DVA MS12 manual, lights and protection",
+    "url": "https://www.manualsdir.com/manuals/557429/db-technologies-dva-ms12.html?page=11",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-db-heat",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-db-heat",
+  "device": "dBTechnologies DVA MS12",
+  "light": "MUTE/PROT",
+  "color_or_pattern": "Yellow, flashing",
+  "meaning": "It is hot and has turned itself down",
+  "sources": [
+   {
+    "title": "dBTechnologies DVA MS12 manual, lights and protection",
+    "url": "https://www.manualsdir.com/manuals/557429/db-technologies-dva-ms12.html?page=11",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-db-dead",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-db-dead",
+  "device": "dBTechnologies DVA MS12",
+  "light": "MUTE/PROT and LIMITER",
+  "color_or_pattern": "Yellow steady, with LIMITER flashing",
+  "meaning": "Serious fault. It is muted",
+  "sources": [
+   {
+    "title": "dBTechnologies DVA MS12 manual, lights and protection",
+    "url": "https://www.manualsdir.com/manuals/557429/db-technologies-dva-ms12.html?page=11",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-xls-clip",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-xls-clip",
+  "device": "Crown XLS DriveCore 2 amp",
+  "light": "Clip",
+  "color_or_pattern": "Red",
+  "meaning": "That channel's output is overdriven",
+  "sources": [
+   {
+    "title": "Crown XLS DriveCore 2 operation manual, hosted by Farnell",
+    "url": "https://www.farnell.com/datasheets/2003705.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-xls-therm",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-xls-therm",
+  "device": "Crown XLS DriveCore 2 amp",
+  "light": "Thermal",
+  "color_or_pattern": "Red",
+  "meaning": "It is hot and has started to hold the level back",
+  "sources": [
+   {
+    "title": "Crown XLS DriveCore 2 operation manual, hosted by Farnell",
+    "url": "https://www.farnell.com/datasheets/2003705.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-xls-blue",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-xls-blue",
+  "device": "Crown XLS DriveCore 2 amp",
+  "light": "Blue LEDs",
+  "color_or_pattern": "On, or blinking",
+  "meaning": "On, or asleep",
+  "sources": [
+   {
+    "title": "Crown XLS DriveCore 2 operation manual, hosted by Farnell",
+    "url": "https://www.farnell.com/datasheets/2003705.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-k-red",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-k-red",
+  "device": "Powersoft K amp",
+  "light": "Top LED",
+  "color_or_pattern": "Red, steady",
+  "meaning": "Clipping, or that channel is muted to protect itself",
+  "sources": [
+   {
+    "title": "Powersoft K Series user guide",
+    "url": "https://www.fullcompass.com/common/files/24274-PowersoftKSeriesUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-k-yel",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-k-yel",
+  "device": "Powersoft K amp",
+  "light": "Yellow LED",
+  "color_or_pattern": "Blinking, or steady",
+  "meaning": "Blinking: 80 to 85 C. Steady: hotter than that and muted, or the output is near clip",
+  "sources": [
+   {
+    "title": "Powersoft K Series user guide",
+    "url": "https://www.fullcompass.com/common/files/24274-PowersoftKSeriesUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-m-clip",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-m-clip",
+  "device": "Powersoft M amp",
+  "light": "CLIP",
+  "color_or_pattern": "Red",
+  "meaning": "Clipping, a short, or DC protection",
+  "sources": [
+   {
+    "title": "Powersoft M Series user manual",
+    "url": "https://www.fullcompass.com/common/files/18965-M20DUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-m-temp",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-m-temp",
+  "device": "Powersoft M amp",
+  "light": "TEMP",
+  "color_or_pattern": "On",
+  "meaning": "75 C and holding power back. It mutes above 85 C",
+  "sources": [
+   {
+    "title": "Powersoft M Series user manual",
+    "url": "https://www.fullcompass.com/common/files/18965-M20DUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-lab-clip",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-lab-clip",
+  "device": "Lab.gruppen LAB 2002 amp",
+  "light": "Clip/limit",
+  "color_or_pattern": "Flickers, or stays on longer",
+  "meaning": "Flicker: its limiter is working. Longer: clipping with the limiter off",
+  "sources": [
+   {
+    "title": "Lab.gruppen LAB 2002 manual, indicators and protection",
+    "url": "https://www.manualsdir.com/manuals/738607/labgruppen-lab-2002.html?page=9",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-lab-temp",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-lab-temp",
+  "device": "Lab.gruppen LAB 2002 amp",
+  "light": "Temperature",
+  "color_or_pattern": "On",
+  "meaning": "It mutes about five seconds later, and comes back after 15 to 20 seconds",
+  "sources": [
+   {
+    "title": "Lab.gruppen LAB 2002 manual, indicators and protection",
+    "url": "https://www.manualsdir.com/manuals/738607/labgruppen-lab-2002.html?page=9",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-pl-lgfp-ac",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-pl-lgfp-ac",
+  "device": "Lab.gruppen fP 6400 amp",
+  "light": "AC",
+  "color_or_pattern": "Green",
+  "meaning": "Mains is reaching it. It is lit even with the switch off",
+  "sources": [
+   {
+    "title": "Lab.gruppen fP 6400 manual, troubleshooting",
+    "url": "https://www.manualsdir.com/manuals/738593/labgruppen-fp-6400.html?page=18",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
   "id": "pl-blx-ready",
   "url": "https://patch.cold.fyi/pa-and-amps/#pl-blx-ready",
   "device": "Shure BLX receiver",

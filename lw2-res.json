@@ -1,0 +1,124 @@
+[
+ {
+  "id": "lw2-ravenue",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ravenue",
+  "symptom": "There is no DMX output option",
+  "likely_cause": "Only Resolume Arena has it",
+  "first_try": "Open the show in Arena",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Resolume: DMX",
+    "url": "https://resolume.com/support/en/dmx",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-rusb",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-rusb",
+  "symptom": "ENTTEC USB box is not listed",
+  "likely_cause": "Arena 6 and later do not support ENTTEC USB boxes",
+  "first_try": "Use an Art-Net node",
+  "next_try": "Arena 5 still supports them",
+  "sources": [
+   {
+    "title": "Resolume: DMX",
+    "url": "https://resolume.com/support/en/dmx",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Resolume dropped USB boxes because each maker does it a different way."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/dmx"
+  ]
+ },
+ {
+  "id": "lw2-rnode",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-rnode",
+  "symptom": "Node is not in the list",
+  "likely_cause": "Different address range, or wrong network card",
+  "first_try": "Preferences, DMX. Pick the right network",
+  "next_try": "Put both in the same range, or type the node's IP by hand",
+  "sources": [
+   {
+    "title": "Resolume: DMX",
+    "url": "https://resolume.com/support/en/dmx",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Resolume can listen on Wi-Fi while the node is on the cable."
+  ],
+  "other_causes": [
+   {
+    "cause": "A home-made node does not answer the search",
+    "how_to_tell": "It is not listed but works",
+    "what_to_do": "Type its IP, universe and subnet. Most start at 0 and 0"
+   }
+  ],
+  "see_rows": [
+   "ln-node-ip",
+   "ln-wifi"
+  ],
+  "more_to_try": [
+   "Pick a node by name when you can. Resolume then follows it if its address changes. A typed address stays put."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/dmx"
+  ]
+ },
+ {
+  "id": "lw2-rlate",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-rlate",
+  "symptom": "Lights run ahead of the picture, or behind it",
+  "likely_cause": "DMX output has its own delay setting",
+  "first_try": "Preferences, DMX. Change the delay. It starts at 40 ms",
+  "next_try": "Lights only, no picture: set it to 0",
+  "sources": [
+   {
+    "title": "Resolume: DMX",
+    "url": "https://resolume.com/support/en/dmx",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-rspan",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-rspan",
+  "symptom": "Colors go wrong where a long strip crosses into the next universe",
+  "likely_cause": "A pixel was split between two universes",
+  "first_try": "Turn Align Output on",
+  "next_try": "Check what the strip's driver expects",
+  "sources": [
+   {
+    "title": "Resolume: DMX",
+    "url": "https://resolume.com/support/en/dmx",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-rbig",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-rbig",
+  "symptom": "It struggles with many universes",
+  "likely_cause": "Broadcast sends everything to everyone",
+  "first_try": "Send to a node by name instead",
+  "next_try": "Resolume says stop broadcasting at about 30 universes",
+  "sources": [
+   {
+    "title": "Resolume: DMX",
+    "url": "https://resolume.com/support/en/dmx",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

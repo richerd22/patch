@@ -1,0 +1,141 @@
+[
+ {
+  "id": "on-left",
+  "url": "https://patch.cold.fyi/odd-nights/#on-left",
+  "symptom": "A stick was left in a deck",
+  "likely_cause": "Left behind at the changeover",
+  "first_try": "Hold USB STOP until its light stops blinking, then pull it out. Pulled while it blinks, it can lose data",
+  "next_try": "Give it to the venue",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-mac-gone",
+  "url": "https://patch.cold.fyi/odd-nights/#on-mac-gone",
+  "symptom": "Mac laptop is missing",
+  "likely_cause": "Left behind, or stolen",
+  "first_try": "icloud.com/find or the Find My app. Play a sound first",
+  "next_try": "Mark it lost, then report it to the police with its serial number",
+  "sources": [
+   {
+    "title": "Apple: If your Mac is lost or stolen",
+    "url": "https://support.apple.com/en-us/102481",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Marking it lost locks it. The Mac has to be powered on and online for that."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is not in the list",
+    "how_to_tell": "Find My was never turned on",
+    "what_to_do": "Change the passwords and report it"
+   }
+  ],
+  "see_rows": [
+   "on-accounts"
+  ],
+  "more_to_try": [
+   "The serial number is on the box or the receipt."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102481"
+  ]
+ },
+ {
+  "id": "on-win-gone",
+  "url": "https://patch.cold.fyi/odd-nights/#on-win-gone",
+  "symptom": "Windows laptop is missing",
+  "likely_cause": "Left behind, or stolen",
+  "first_try": "account.microsoft.com/devices, Find My Device, Find",
+  "next_try": "Lock it. This only works if it was turned on before",
+  "sources": [
+   {
+    "title": "Microsoft: Find or lock a lost Windows device",
+    "url": "https://support.microsoft.com/en-us/accounts-billing/security/find-and-lock-a-lost-windows-device",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Find My Device only works if it was turned on and the laptop is signed in with a personal Microsoft account."
+  ],
+  "see_rows": [
+   "on-accounts"
+  ],
+  "more_to_try": [
+   "The serial number is on the same site, under Info and support. Microsoft says to tell the police and your insurer."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/accounts-billing/security/find-and-lock-a-lost-windows-device"
+  ]
+ },
+ {
+  "id": "on-iphone-gone",
+  "url": "https://patch.cold.fyi/odd-nights/#on-iphone-gone",
+  "symptom": "iPhone or iPad is missing",
+  "likely_cause": "Left behind, or stolen",
+  "first_try": "In any browser, go to icloud.com/find and sign in. Mark it as lost",
+  "next_try": "Apple never contacts you to say it was found. Do not give codes to anyone who does",
+  "sources": [
+   {
+    "title": "Apple: Find your lost iPhone or iPad",
+    "url": "https://support.apple.com/en-us/101593",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Lost Mode locks it, stops Apple Pay and can show a phone number on the screen."
+  ],
+  "see_rows": [
+   "on-accounts"
+  ],
+  "when_to_stop": [
+   "Do not give a passcode or a code to anyone who writes to say they have it."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/101593"
+  ]
+ },
+ {
+  "id": "on-android-gone",
+  "url": "https://patch.cold.fyi/odd-nights/#on-android-gone",
+  "symptom": "Android phone is missing",
+  "likely_cause": "Left behind, or stolen",
+  "first_try": "Open Find Hub in any browser, or on a friend's phone as a guest",
+  "next_try": "It needs power, a connection and a Google account signed in",
+  "sources": [
+   {
+    "title": "Android Help: Find a lost device",
+    "url": "https://support.google.com/android/answer/6160491?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-accounts",
+  "url": "https://patch.cold.fyi/odd-nights/#on-accounts",
+  "symptom": "The laptop is gone for good",
+  "likely_cause": "Your logins are on it",
+  "first_try": "Change your Apple, email, bank and shopping passwords",
+  "next_try": "You can erase a Mac from a distance. After that you cannot find it",
+  "sources": [
+   {
+    "title": "Apple: If your Mac is lost or stolen",
+    "url": "https://support.apple.com/en-us/102481",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

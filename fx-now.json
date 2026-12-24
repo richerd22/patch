@@ -1,0 +1,184 @@
+[
+ {
+  "id": "fx-air",
+  "url": "https://patch.cold.fyi/special-effects/#fx-air",
+  "what_you_see": "People feel dizzy, breathless, confused or get a headache while CO2 or dry ice is in use",
+  "risk": "CO2 is pushing the air out. You cannot see it or smell it",
+  "do_this": "Say stop. Get everyone out to fresh air. Call emergency services",
+  "then": "Nobody goes back into a low room, pit or cellar to fetch someone without proper gear",
+  "sources": [
+   {
+    "title": "HSE: General hazards of carbon dioxide",
+    "url": "https://www.hse.gov.uk/coshh/basics/carbondioxide.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "CCOHS: carbon dioxide",
+    "url": "https://www.ccohs.ca/oshanswers/chemicals/chem_profiles/carbon_dioxide.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "WorkSafe Victoria: beverage gas safety",
+    "url": "https://www.worksafe.vic.gov.au/cellar-and-cool-rooms-beverage-gas-safety",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "SafeWork NSW: Gases in cellars and cool rooms",
+    "url": "https://www.safework.nsw.gov.au/safety-alerts/safety-alerts/gases-in-cellars-and-cool-rooms",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shropshire Council: Cellar safety",
+    "url": "https://shropshire.gov.uk/media/28607/cellar-safety-safe-method.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "CO2 is heavier than air and has no color or smell. It fills the low places first, and people can be overcome without warning."
+  ],
+  "see_rows": [
+   "fx-co-meter",
+   "fx-co-low"
+  ],
+  "when_to_stop": [
+   "Think of your own air before you go in after anyone."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/coshh/basics/carbondioxide.htm",
+   "https://www.worksafe.vic.gov.au/cellar-and-cool-rooms-beverage-gas-safety",
+   "https://www.ccohs.ca/oshanswers/chemicals/chem_profiles/carbon_dioxide.html"
+  ]
+ },
+ {
+  "id": "fx-burn",
+  "url": "https://patch.cold.fyi/special-effects/#fx-burn",
+  "what_you_see": "Someone was hit by a CO2 blast or touched dry ice or a cold hose",
+  "risk": "Cold burn",
+  "do_this": "Do not rub it and do not put heat on it. Get medical help at once",
+  "then": "Cover skin loosely with a clean dressing. Eyes: rinse gently with plenty of water for 15 minutes, then hospital",
+  "sources": [
+   {
+    "title": "CCOHS: carbon dioxide",
+    "url": "https://www.ccohs.ca/oshanswers/chemicals/chem_profiles/carbon_dioxide.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One maker puts the blast at minus 78.5 C, and says bits of dry ice can fly out with it."
+  ],
+  "when_to_stop": [
+   "Do not pull off frozen clothing. Waxy white or yellow skin and blisters are signs of a bad one."
+  ],
+  "more_sources": [
+   "https://www.cryofx.com/co2-cannon-safety-guide",
+   "https://www.ccohs.ca/oshanswers/chemicals/chem_profiles/carbon_dioxide.html"
+  ]
+ },
+ {
+  "id": "fx-foam-lost",
+  "url": "https://patch.cold.fyi/special-effects/#fx-foam-lost",
+  "what_you_see": "Someone goes down in the foam and you cannot see them",
+  "risk": "They can suffocate under it",
+  "do_this": "Say stop. The safety staff go to them at once",
+  "then": "Staff stay until all the foam is gone",
+  "sources": [
+   {
+    "title": "Eurolite: Foam 1200 Cannon manual",
+    "url": "https://www.steinigke.de/download/51707703-Manual-119833-1.300-eurolite-foam-1200-cannon-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Foam hides people. The maker calls it a danger to life for anyone lying under it."
+  ],
+  "see_rows": [
+   "fx-fo-deep",
+   "fx-fo-power"
+  ],
+  "more_to_try": [
+   "Only let in people who are fully alert. The manual makes that the job of the safety staff."
+  ],
+  "more_sources": [
+   "https://www.steinigke.de/download/51707703-Manual-119833-1.300-eurolite-foam-1200-cannon-de_en.pdf"
+  ]
+ },
+ {
+  "id": "fx-hose",
+  "url": "https://patch.cold.fyi/special-effects/#fx-hose",
+  "what_you_see": "A CO2 hose or fitting lets go",
+  "risk": "A loose hose under pressure moves by itself",
+  "do_this": "Everyone back. The operator shuts the bottle",
+  "then": "If they cannot tell which bottle feeds it, they shut them all",
+  "sources": [
+   {
+    "title": "CryoFX: CO2 cannon safety guide",
+    "url": "https://www.cryofx.com/co2-cannon-safety-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-tank-loose",
+  "url": "https://patch.cold.fyi/special-effects/#fx-tank-loose",
+  "what_you_see": "A gas bottle is standing free or has been knocked over",
+  "risk": "If the valve breaks off, the bottle can take off",
+  "do_this": "Keep people away and tell the operator",
+  "then": "Bottles have to be strapped or chained before anything is connected",
+  "sources": [
+   {
+    "title": "CryoFX: CO2 cannon safety guide",
+    "url": "https://www.cryofx.com/co2-cannon-safety-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "SafeWork NSW: Gases in cellars and cool rooms",
+    "url": "https://www.safework.nsw.gov.au/safety-alerts/safety-alerts/gases-in-cellars-and-cool-rooms",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A bottle can hold 850 to 900 psi. One with a broken valve can go through a house wall."
+  ],
+  "more_sources": [
+   "https://www.cryofx.com/co2-cannon-safety-guide"
+  ]
+ },
+ {
+  "id": "fx-fire",
+  "url": "https://patch.cold.fyi/special-effects/#fx-fire",
+  "what_you_see": "Fuel or cloth is burning on or near a flame machine",
+  "risk": "Fire",
+  "do_this": "Press the emergency stop. Raise the alarm. The standby fire staff use the extinguishers",
+  "then": "Nobody resets the stop until the danger is over and someone knows why it was pressed",
+  "sources": [
+   {
+    "title": "MagicFX: Flameblazer manual",
+    "url": "https://finale3d.com/wp-content/uploads/2021/05/MAGICFX_FLAMEBLAZER_MANUAL_HR.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MagicFX: Stage Flame manual",
+    "url": "https://finale3d.com/wp-content/uploads/2021/05/MAGICFX_STAGE-FLAME_MANUAL.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ontario: live performance guidelines, flame effects",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/flame-effects",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

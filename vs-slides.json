@@ -1,0 +1,170 @@
+[
+ {
+  "id": "vs-pp-swap",
+  "url": "https://patch.cold.fyi/video-software/#vs-pp-swap",
+  "symptom": "The audience can see the speaker's notes, PowerPoint on Windows",
+  "likely_cause": "Presenter view is on the wrong screen",
+  "first_try": "Display Settings at the top of Presenter view, Swap Presenter View and Slide Show",
+  "next_try": "Slide Show tab, untick Use Presenter View",
+  "sources": [
+   {
+    "title": "Microsoft: Start the presentation and see your notes in Presenter view",
+    "url": "https://support.microsoft.com/help/4de90e28-487e-435c-9401-eb49a3801257",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "PowerPoint sets up Presenter view by itself, and it can land on the wrong screen."
+  ],
+  "other_causes": [
+   {
+    "cause": "Both screens show the same thing",
+    "how_to_tell": "Notes nowhere",
+    "what_to_do": "The computer is on Duplicate. Set it to Extend"
+   }
+  ],
+  "see_rows": [
+   "vs-pp-end",
+   "vs-key-swap"
+  ],
+  "more_to_try": [
+   "Set Up Slide Show has a monitor choice. Leave Automatic and pick the screen by name."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/help/4de90e28-487e-435c-9401-eb49a3801257",
+   "https://support.microsoft.com/en-us/powerpoint/present-on-multiple-monitors-and-view-speaker-notes-privately"
+  ]
+ },
+ {
+  "id": "vs-pp-mac",
+  "url": "https://patch.cold.fyi/video-software/#vs-pp-mac",
+  "symptom": "Same, PowerPoint on a Mac",
+  "likely_cause": "Same",
+  "first_try": "Swap Displays",
+  "next_try": "Turn Presenter view off",
+  "sources": [
+   {
+    "title": "Microsoft: Start the presentation and see your notes in Presenter view",
+    "url": "https://support.microsoft.com/help/4de90e28-487e-435c-9401-eb49a3801257",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-key-swap",
+  "url": "https://patch.cold.fyi/video-software/#vs-key-swap",
+  "symptom": "Same, Keynote",
+  "likely_cause": "Same",
+  "first_try": "Press X",
+  "next_try": "Check the Mac is not mirroring",
+  "sources": [
+   {
+    "title": "Apple: Play a Keynote presentation on a separate display",
+    "url": "https://support.apple.com/guide/keynote/tana4da2681/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "With more than one extra screen, keep pressing X until each has the right thing.",
+   "To check mirroring: System Settings, Displays, Arrange."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/keynote/tana4da2681/mac"
+  ]
+ },
+ {
+  "id": "vs-gs-swap",
+  "url": "https://patch.cold.fyi/video-software/#vs-gs-swap",
+  "symptom": "Same, Google Slides",
+  "likely_cause": "Same",
+  "first_try": "Slideshow arrow, Presentation display options, pick the monitor",
+  "next_try": "It needs Chrome, and forgets the choice if the page reloads",
+  "sources": [
+   {
+    "title": "Google: Present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The menu is there but no monitors are listed",
+    "how_to_tell": "You said no when Chrome asked",
+    "what_to_do": "Allow it in Chrome's site settings"
+   }
+  ],
+  "see_rows": [
+   "vs-pp-swap"
+  ],
+  "more_sources": [
+   "https://support.google.com/docs/answer/1696787?hl=en"
+  ]
+ },
+ {
+  "id": "vs-pp-end",
+  "url": "https://patch.cold.fyi/video-software/#vs-pp-end",
+  "symptom": "Desktop or laptop screen appears when the slideshow ends",
+  "likely_cause": "PowerPoint goes back to Duplicate when the show ends",
+  "first_try": "Set the computer to Extend yourself, before you start",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: Present on multiple monitors",
+    "url": "https://support.microsoft.com/en-us/powerpoint/present-on-multiple-monitors-and-view-speaker-notes-privately",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "PowerPoint switches the computer to Extend for the show and puts it back afterwards. If it was on Duplicate, the audience gets your desktop."
+  ],
+  "see_rows": [
+   "vs-pp-swap"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/powerpoint/present-on-multiple-monitors-and-view-speaker-notes-privately"
+  ]
+ },
+ {
+  "id": "vs-sl-black",
+  "url": "https://patch.cold.fyi/video-software/#vs-sl-black",
+  "symptom": "Slides went black, app still running",
+  "likely_cause": "Someone pressed B",
+  "first_try": "Press any key in Google Slides. Press B again in PowerPoint on a Mac",
+  "next_try": "In PowerPoint on Windows, use Black or unblack in Presenter view",
+  "sources": [
+   {
+    "title": "Google: Present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Start the presentation and see your notes in Presenter view",
+    "url": "https://support.microsoft.com/help/4de90e28-487e-435c-9401-eb49a3801257",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-pp-big",
+  "url": "https://patch.cold.fyi/video-software/#vs-pp-big",
+  "symptom": "Slides are huge or tiny on the second screen",
+  "likely_cause": "An old Office or Windows 10 with screens of different resolution",
+  "first_try": "Update Office",
+  "next_try": "Windows 10 has to be version 1607 or later",
+  "sources": [
+   {
+    "title": "Microsoft: PowerPoint wrong size on external monitors",
+    "url": "https://support.microsoft.com/topic/acdb40d4-a38a-4c53-aa70-6828aa7c3f29",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,131 @@
+[
+ {
+  "id": "vs-adv-gone",
+  "url": "https://patch.cold.fyi/video-software/#vs-adv-gone",
+  "symptom": "A screen in the list plays nothing",
+  "likely_cause": "It has gone back to a virtual output",
+  "first_try": "Pick the real display again",
+  "next_try": "Each display can feed only one screen",
+  "sources": [
+   {
+    "title": "Resolume: Screens",
+    "url": "https://resolume.com/support/en/screens",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Pick a display that another screen already uses and Resolume takes it from the other one without asking."
+  ],
+  "other_causes": [
+   {
+    "cause": "The screen itself is switched off",
+    "how_to_tell": "Its toggle is off",
+    "what_to_do": "Turn it on"
+   },
+   {
+    "cause": "The screen's opacity or brightness is down",
+    "how_to_tell": "Very dark, not quite black",
+    "what_to_do": "Each screen has its own. Put it back"
+   }
+  ],
+  "see_rows": [
+   "vs-adv-list"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/screens"
+  ]
+ },
+ {
+  "id": "vs-adv-list",
+  "url": "https://patch.cold.fyi/video-software/#vs-adv-list",
+  "symptom": "Your display is not in the list",
+  "likely_cause": "The computer cannot see it, or it is mirrored",
+  "first_try": "Set it to extend, then look again",
+  "next_try": "Plug displays in before you start Resolume",
+  "sources": [
+   {
+    "title": "Resolume: Screens",
+    "url": "https://resolume.com/support/en/screens",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Resolume can only offer what the computer offers. Sort the display out in Windows or macOS first."
+  ],
+  "see_rows": [
+   "vs-adv-gone"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/screens"
+  ]
+ },
+ {
+  "id": "vs-adv-mask",
+  "url": "https://patch.cold.fyi/video-software/#vs-adv-mask",
+  "symptom": "One slice is empty",
+  "likely_cause": "Its mask has moved right outside it",
+  "first_try": "Select the slice and look for the mask",
+  "next_try": "Use Transform to move the mask back over the slice",
+  "sources": [
+   {
+    "title": "Resolume: Input selection",
+    "url": "https://resolume.com/support/en/input-selection",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-adv-order",
+  "url": "https://patch.cold.fyi/video-software/#vs-adv-order",
+  "symptom": "Panels show each other's picture",
+  "likely_cause": "Displays are in the wrong order",
+  "first_try": "Output menu, Identify Displays. It puts a number and a color on each one",
+  "next_try": "In Advanced Output, right-click the screen and pick the right display",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Screens",
+    "url": "https://resolume.com/support/en/screens",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Show Test Card has a moving line, so you can also see whether a screen is live or frozen.",
+   "Show FPS is in the same menu. If it stays under 30 the show is too heavy."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/output-setup"
+  ]
+ },
+ {
+  "id": "vs-adv-blend",
+  "url": "https://patch.cold.fyi/video-software/#vs-adv-blend",
+  "symptom": "Bright strip where two projectors meet",
+  "likely_cause": "Overlap is too small for soft edge",
+  "first_try": "Overlap by 15 percent or more",
+  "next_try": "Soft edge is in Arena, not Avenue",
+  "sources": [
+   {
+    "title": "Resolume: Edge blending",
+    "url": "https://resolume.com/support/en/edge-blending",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

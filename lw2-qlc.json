@@ -1,0 +1,262 @@
+[
+ {
+  "id": "lw2-qout",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qout",
+  "symptom": "No output",
+  "likely_cause": "No output line is ticked for that universe",
+  "first_try": "Input/Output tab. Pick the universe, tick the output next to your box",
+  "next_try": "If the only choice is None, QLC+ does not see a device it knows",
+  "sources": [
+   {
+    "title": "QLC+ documentation: input and output",
+    "url": "https://docs.qlcplus.org/v4/input-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each universe takes one output. Ticking another line moves the tick, so you can turn off an output by accident."
+  ],
+  "other_causes": [
+   {
+    "cause": "The plugin wants setting up first",
+    "how_to_tell": "No lines are listed for it",
+    "what_to_do": "Use its settings button"
+   }
+  ],
+  "more_to_try": [
+   "The mapping is saved in the project. After a new box, set it once and save."
+  ],
+  "when_to_stop": [
+   "Do not remove a universe to clean up. QLC+ cannot undo it."
+  ],
+  "more_sources": [
+   "https://docs.qlcplus.org/v4/input-output"
+  ]
+ },
+ {
+  "id": "lw2-qeuro",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qeuro",
+  "symptom": "Eurolite USB-DMX512 Pro is listed, no output",
+  "likely_cause": "QLC+ needs it set to one type by hand",
+  "first_try": "Open the box's settings and force it to Pro RX/TX",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "QLC+ documentation: DMX USB plugin",
+    "url": "https://docs.qlcplus.org/v4/plugins/dmx-usb",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The other types in that list: Open TX for the ENTTEC Open and its copies, Pro RX/TX for the USB Pro and most DMXking boxes, Pro Mk2 for the Mk2, Ultra Pro for the ultraDMX Pro."
+  ],
+  "more_sources": [
+   "https://docs.qlcplus.org/v4/plugins/dmx-usb"
+  ]
+ },
+ {
+  "id": "lw2-qvcp",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qvcp",
+  "symptom": "Box is not found, or stops, after you installed a driver",
+  "likely_cause": "The VCP driver gets in the way",
+  "first_try": "Remove the VCP driver",
+  "next_try": "Windows needs the D2XX driver. A Mac needs none for QLC+",
+  "sources": [
+   {
+    "title": "QLC+ documentation: DMX USB plugin",
+    "url": "https://docs.qlcplus.org/v4/plugins/dmx-usb",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-qlinux",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qlinux",
+  "symptom": "Linux: box is listed, no output",
+  "likely_cause": "Your user may not have access to the port",
+  "first_try": "Add your user to the dialout group",
+  "next_try": "Check libftdi is installed",
+  "sources": [
+   {
+    "title": "QLC+ documentation: DMX USB plugin",
+    "url": "https://docs.qlcplus.org/v4/plugins/dmx-usb",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-qflick",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qflick",
+  "symptom": "Windows: flicker with a copy of the ENTTEC Open DMX",
+  "likely_cause": "QLC+ says copies can flicker at 44 Hz",
+  "first_try": "Lower the output frequency in the box's settings",
+  "next_try": "Keep lowering it until it stops",
+  "sources": [
+   {
+    "title": "QLC+ documentation: DMX USB plugin",
+    "url": "https://docs.qlcplus.org/v4/plugins/dmx-usb",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-quni",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-quni",
+  "symptom": "Art-Net goes to the wrong port on the node",
+  "likely_cause": "QLC+ universe 1 is sent as Art-Net universe 0",
+  "first_try": "Set the node one lower than the QLC+ number",
+  "next_try": "Or change the Art-Net universe in the plugin settings",
+  "sources": [
+   {
+    "title": "QLC+ documentation: Art-Net plugin",
+    "url": "https://docs.qlcplus.org/v4/plugins/art-net",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Universe 1 in QLC+ is 0 on the wire, 2 is 1, and so on. That suits nodes that count from 0."
+  ],
+  "other_causes": [
+   {
+    "cause": "The node is not in the Nodes list",
+    "how_to_tell": "Some nodes do not answer the search",
+    "what_to_do": "It may still work. Send to it anyway"
+   },
+   {
+    "cause": "Partial mode is on",
+    "how_to_tell": "The node acts oddly on low channel counts",
+    "what_to_do": "Use Standard unless the node supports it"
+   }
+  ],
+  "see_rows": [
+   "ln-node-uni"
+  ],
+  "more_sources": [
+   "https://docs.qlcplus.org/v4/plugins/art-net"
+  ]
+ },
+ {
+  "id": "lw2-qloop",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qloop",
+  "symptom": "Art-Net to a program on the same computer fails",
+  "likely_cause": "The output is set to the computer's own address",
+  "first_try": "Use 127.0.0.1",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "QLC+ documentation: Art-Net plugin",
+    "url": "https://docs.qlcplus.org/v4/plugins/art-net",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-qpass",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qpass",
+  "symptom": "Some levels ignore the QLC+ grand master",
+  "likely_cause": "Passthrough is on. It skips the grand master",
+  "first_try": "Use Blackout. That one works on passthrough",
+  "next_try": "Turn Passthrough off for that universe",
+  "sources": [
+   {
+    "title": "QLC+ documentation: input and output",
+    "url": "https://docs.qlcplus.org/v4/input-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-qmidi",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qmidi",
+  "symptom": "MIDI pad or program does not press a button",
+  "likely_cause": "It sends Note On at velocity 0, which counts as off",
+  "first_try": "Send a velocity above 0",
+  "next_try": "Check the MIDI channel, or set it to 1-16",
+  "sources": [
+   {
+    "title": "QLC+ documentation: MIDI plugin",
+    "url": "https://docs.qlcplus.org/v4/plugins/midi",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The MIDI standard treats Note On with velocity 0 as Note Off. QLC+ has seen this with ProPresenter."
+  ],
+  "other_causes": [
+   {
+    "cause": "X axis on a Korg nanoPAD is dead",
+    "how_to_tell": "The X axis is not mapped out of the box",
+    "what_to_do": "Set it to CC2 in Korg's utility"
+   }
+  ],
+  "more_sources": [
+   "https://docs.qlcplus.org/v4/plugins/midi"
+  ]
+ },
+ {
+  "id": "lw2-qfeed",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qfeed",
+  "symptom": "MIDI lights on the controller stay dark",
+  "likely_cause": "Feedback is off, or that device is set as an output",
+  "first_try": "Tick Feedback for it in Input/Output",
+  "next_try": "It can be an output or feedback, not both",
+  "sources": [
+   {
+    "title": "QLC+ documentation: MIDI plugin",
+    "url": "https://docs.qlcplus.org/v4/plugins/midi",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-qaudio",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qaudio",
+  "symptom": "Sound trigger fires once and never again",
+  "likely_cause": "The level never drops below the disable threshold",
+  "first_try": "Bring the two thresholds closer together",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "QLC+ documentation: audio triggers",
+    "url": "https://docs.qlcplus.org/v4/virtual-console/audio-triggers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "For cue lists and speed dials, the level must fall below the disable line before the next hit counts."
+  ],
+  "more_to_try": [
+   "The divisor passes on every second, fourth or later beat. Set it to 1 for every beat."
+  ],
+  "more_sources": [
+   "https://docs.qlcplus.org/v4/virtual-console/audio-triggers"
+  ]
+ },
+ {
+  "id": "lw2-qaudio2",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qaudio2",
+  "symptom": "Sound trigger moves nothing",
+  "likely_cause": "Nothing is assigned to that bar, or the enable threshold is too high",
+  "first_try": "Watch the bars. Set the threshold where the beat crosses it",
+  "next_try": "Assign a function or a button to the bar",
+  "sources": [
+   {
+    "title": "QLC+ documentation: audio triggers",
+    "url": "https://docs.qlcplus.org/v4/virtual-console/audio-triggers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "lw2-x1",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-x1",
+  "program": "Lightkey free",
+  "free_or_basic_version": "First 24 channels of one universe",
+  "what_it_leaves_out": "Everything past channel 24",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-x2",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-x2",
+  "program": "ONYX FREE on a PC",
+  "free_or_basic_version": "Universe 1, over Art-Net or sACN",
+  "what_it_leaves_out": "Output on more universes. MIDI, OSC and timecode after a short trial",
+  "sources": [
+   {
+    "title": "Obsidian: ONYX PC modes",
+    "url": "https://support.obsidiancontrol.com/Content/License_Information/Onyx_PC_Modes.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-x3",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-x3",
+  "program": "ONYX NOVA, with a NETRON node or NX DMX",
+  "free_or_basic_version": "Universes 1 to 4",
+  "what_it_leaves_out": "MIDI, OSC and timecode after a short trial",
+  "sources": [
+   {
+    "title": "Obsidian: ONYX PC modes",
+    "url": "https://support.obsidiancontrol.com/Content/License_Information/Onyx_PC_Modes.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-x4",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-x4",
+  "program": "ETCnomad with no dongle",
+  "free_or_basic_version": "Offline work",
+  "what_it_leaves_out": "All output",
+  "sources": [
+   {
+    "title": "ETC: ETCnomad cannot launch into Primary, Backup or Client",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/ETCnomad_and_ETCnomad_Puck/ETCnomad_Cannot_Launch_Into_Primary_Backup_or_Client",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-x5",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-x5",
+  "program": "Daslight 5 Express",
+  "free_or_basic_version": "4 scenes at once",
+  "what_it_leaves_out": "Super Scenes and the Live Mixer",
+  "sources": [
+   {
+    "title": "Daslight: FAQ",
+    "url": "https://www.daslight.com/faqs.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-x6",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-x6",
+  "program": "Daslight 4 Express",
+  "free_or_basic_version": "4 scenes at once, 32 steps each",
+  "what_it_leaves_out": "More of either",
+  "sources": [
+   {
+    "title": "Daslight: FAQ",
+    "url": "https://www.daslight.com/faqs.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-x7",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-x7",
+  "program": "ENTTEC EMU free",
+  "free_or_basic_version": "One universe, no time limit",
+  "what_it_leaves_out": "Art-Net to 32 universes, MIDI, the full fixture library",
+  "sources": [
+   {
+    "title": "ENTTEC EMU: free to download",
+    "url": "https://support.enttec.com/dmx-software/emu/emu-free-to-download-premium-is-optional",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-x8",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-x8",
+  "program": "Capture demo, version 23",
+  "free_or_basic_version": "Everything, for 90 minutes",
+  "what_it_leaves_out": "Saving",
+  "sources": [
+   {
+    "title": "Capture reference manual, version 23.0",
+    "url": "https://cdb.s3.amazonaws.com/ItemRelatedFiles/11202/CAPTURE%20Reference%20Manual%20Version%2023.0%20Rev%20A.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

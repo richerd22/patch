@@ -1,0 +1,194 @@
+[
+ {
+  "id": "md-solostuck",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-solostuck",
+  "symptom": "Headphones are stuck on one channel",
+  "likely_cause": "A solo is on, maybe on a layer you cannot see",
+  "first_try": "Press Clear Solo or Clear Cue",
+  "next_try": "On SQ and Qu, clear is a job you give a soft key",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some desks let solos add up. One left on, on another layer, keeps the headphones away from the main mix"
+  ],
+  "other_causes": [
+   {
+    "cause": "Two solo modes",
+    "how_to_tell": "A new solo adds to the old one",
+    "what_to_do": "Turn on exclusive or auto-cancel solo"
+   }
+  ],
+  "see_rows": [
+   "hp-cue-off"
+  ],
+  "more_to_try": [
+   "On a CQ, with no Listen button pressed and the source on Listen, the headphones go back to the main mix"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+   "https://r2.gear4music.com/media/140/1401054/download_1401054.pdf"
+  ]
+ },
+ {
+  "id": "md-nophones",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-nophones",
+  "symptom": "Nothing in the desk's headphones",
+  "likely_cause": "Phones level, monitor source or dim",
+  "first_try": "Turn up phones, then pick a monitor source",
+  "next_try": "On a Yamaha QL, check DIMMER is off",
+  "sources": [
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PreSonus StudioLive Series III owner's manual",
+    "url": "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Monitor source is an unused mix",
+    "how_to_tell": "The phones meter is flat",
+    "what_to_do": "Pick the main mix"
+   }
+  ],
+  "see_rows": [
+   "hp-level"
+  ],
+  "more_to_try": [
+   "On a StudioLive, solo has its own level knob as well as the phones level"
+  ],
+  "when_to_stop": [
+   "Turn phones down before you search. When it comes back it may be loud"
+  ],
+  "more_sources": [
+   "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+   "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+   "https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf"
+  ]
+ },
+ {
+  "id": "md-faint",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-faint",
+  "symptom": "Solo is silent with the fader down",
+  "likely_cause": "Solo is after the fader",
+  "first_try": "Switch solo to PFL",
+  "next_try": "A Si Impact on Auto changes from PFL to AFL when you solo a second input",
+  "sources": [
+   {
+    "title": "PreSonus StudioLive Series III owner's manual",
+    "url": "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-talk",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-talk",
+  "symptom": "Your voice, or a tone, is in the PA or on stage",
+  "likely_cause": "Talkback is latched, or the oscillator is on",
+  "first_try": "Turn talk off, then the oscillator",
+  "next_try": "On an X32, View beside the Talk button shows where it goes",
+  "sources": [
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Oscillator left on after a speaker test",
+    "how_to_tell": "Steady tone or hiss in one output",
+    "what_to_do": "Turn it off on the oscillator page"
+   }
+  ],
+  "see_rows": [
+   "mi-left-on"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf"
+  ]
+ },
+ {
+  "id": "md-notalk",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-notalk",
+  "symptom": "Talkback does nothing",
+  "likely_cause": "No talkback mic, no destination, or the level is down",
+  "first_try": "Press Talk, then check where it is sent and its level",
+  "next_try": "StudioLive has no built-in talk mic. Plug one in the back",
+  "sources": [
+   {
+    "title": "PreSonus StudioLive Series III owner's manual",
+    "url": "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "On a StudioLive talkback has a level in each mix, so it can be down in one and up in another"
+  ],
+  "when_to_stop": [
+   "StudioLive keeps phantom on at the talkback socket all the time. Check that your mic is happy with that before you plug it in"
+  ],
+  "more_sources": [
+   "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf"
+  ]
+ }
+]

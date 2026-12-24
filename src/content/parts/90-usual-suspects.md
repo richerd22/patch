@@ -22,8 +22,8 @@ The first four are the ones the person who runs this page meets most. The rest a
 | us-top-perm | [Mac asking permission for a device, a folder or the network](/laptop-wont-connect/#lc-allow) | Unlock the Mac. Unplug and plug in. Click Allow | 4 | apple-usbacc djuced-perm apple-mic ss-serato |
 | us-top-mbatt | [Wireless mic battery](/mics/#mi-wl-batt) | Put new batteries in, the right way round | 4 | shure-blx shure-drop shure-slxd shure-qlxd |
 | us-top-split | [One side dead, or split cue on](/no-sound/#ns-one-side) | Reseat both ends of the cable to the dead side, with the amps off | 4 | yam-live1 djma9-man ni-hp djuced-hp |
-| us-top-xf | [Crossfader on the wrong side](/master-knob/#crossfader-side) | Move the crossfader to the centre | 3 | xone23-man djma9-man ho-hh |
-| us-top-eq | [EQ or filter left turned](/master-knob/#eq-killed) | Put the EQ knobs in the centre | 3 | xone23-man djma9-man ho-hh |
+| us-top-xf | [Crossfader on the wrong side](/master-knob/#crossfader-side) | Move the crossfader to the center | 3 | xone23-man djma9-man ho-hh |
+| us-top-eq | [EQ or filter left turned](/master-knob/#eq-killed) | Put the EQ knobs in the center | 3 | xone23-man djma9-man ho-hh |
 | us-top-power | [Power lead loose, or a strip switched off](/master-knob/#power-loose) | Push the lead home. Look at the strip | 3 | yam-live1 qsc-pl hse-inde |
 | us-top-trim | [Trim too low or too high](/master-knob/#channel-trim) | Set it so peaks sit near 0 dB | 3 | xone23-man djma9-man ho-hh |
 | us-top-buffer | [Buffer too small](/cutting-out/#co-crackle) | Raise the buffer. 256 or 512 samples is a fair start | 3 | motu-win ni-win djay-drop |

@@ -1,0 +1,257 @@
+[
+ {
+  "id": "vs-ftb",
+  "url": "https://patch.cold.fyi/video-software/#vs-ftb",
+  "symptom": "ATEM Mini output is black and silent, FTB button flashing",
+  "likely_cause": "Fade to black is on. It fades the sound too",
+  "first_try": "Press FTB again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Blackmagic Design: ATEM Mini manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEM_Mini_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "FTB covers everything: inputs, stills, keyers and the sound. It stays until somebody presses it again."
+  ],
+  "other_causes": [
+   {
+    "cause": "The button is not flashing",
+    "how_to_tell": "Output is still black",
+    "what_to_do": "Look at which input is lit red. That is what is on air"
+   }
+  ],
+  "see_rows": [
+   "vs-vm-black",
+   "vs-sw-blk"
+  ],
+  "more_sources": [
+   "https://documents.blackmagicdesign.com/UserManuals/ATEM_Mini_Manual.pdf"
+  ]
+ },
+ {
+  "id": "vs-roland-fade",
+  "url": "https://patch.cold.fyi/video-software/#vs-roland-fade",
+  "symptom": "Roland V-1HD output is black or white",
+  "likely_cause": "The OUTPUT FADE knob is off center",
+  "first_try": "Turn it to the middle",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland: V-1HD user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It is white, not black",
+    "how_to_tell": "Same knob, other way",
+    "what_to_do": "Back to the middle"
+   },
+   {
+    "cause": "The knob is in the middle and it is still black",
+    "how_to_tell": "-",
+    "what_to_do": "Check the screen can take protected video, if that is what is playing"
+   }
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "vs-sw-frz",
+  "url": "https://patch.cold.fyi/video-software/#vs-sw-frz",
+  "symptom": "Everything is stuck on one frame",
+  "likely_cause": "Freeze is on",
+  "first_try": "Roland V-1HD: FREEZE is lit. Barco PDS: FRZ is lit solid. Press it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland: V-1HD user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Barco: PDS quick start",
+    "url": "https://archive.org/download/manualsonline-id-4933bccf-c4ca-4153-bfe1-3245bfd65ddc/4933bccf-c4ca-4153-bfe1-3245bfd65ddc.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The FREEZE button is lit for as long as the picture is held. Press it a second time to let go."
+  ],
+  "see_rows": [
+   "vs-led-freeze",
+   "vs-vm-frozen"
+  ],
+  "more_to_try": [
+   "On the V-1HD, freeze holds every input unless its menu says otherwise."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "vs-sw-blk",
+  "url": "https://patch.cold.fyi/video-software/#vs-sw-blk",
+  "symptom": "Barco PDS shows black",
+  "likely_cause": "BLACK is lit solid, so black is what is on air",
+  "first_try": "Pick a source, press TAKE",
+  "next_try": "A blinking button is only waiting for TAKE",
+  "sources": [
+   {
+    "title": "Barco: PDS quick start",
+    "url": "https://archive.org/download/manualsonline-id-4933bccf-c4ca-4153-bfe1-3245bfd65ddc/4933bccf-c4ca-4153-bfe1-3245bfd65ddc.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-sw-format",
+  "url": "https://patch.cold.fyi/video-software/#vs-sw-format",
+  "symptom": "A computer shows nothing on a Roland V-1HD",
+  "likely_cause": "It takes 1080p, 1080i and 720p, not computer resolutions",
+  "first_try": "Set the laptop's output to 1080p",
+  "next_try": "Buttons flashing white: the source does not match the FORMAT switch",
+  "sources": [
+   {
+    "title": "Roland: V-1HD user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The V-1HD does not support VESA resolutions, which is what many computers send."
+  ],
+  "other_causes": [
+   {
+    "cause": "The rate is wrong, not the size",
+    "how_to_tell": "1080p is set and still nothing",
+    "what_to_do": "The V-1HD takes 59.94 and 50. Match its setting"
+   }
+  ],
+  "see_rows": [
+   "vs-sw-rate"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "vs-sw-rate",
+  "url": "https://patch.cold.fyi/video-software/#vs-sw-rate",
+  "symptom": "Wrong frame rate on every ATEM Mini input",
+  "likely_cause": "The first source plugged in set the format",
+  "first_try": "Plug the camera that is right in first",
+  "next_try": "Set it in ATEM Software Control",
+  "sources": [
+   {
+    "title": "Blackmagic Design: ATEM Mini manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEM_Mini_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Mini copies the first source it sees and converts the rest to match."
+  ],
+  "more_sources": [
+   "https://documents.blackmagicdesign.com/UserManuals/ATEM_Mini_Manual.pdf"
+  ]
+ },
+ {
+  "id": "vs-sw-hdcp",
+  "url": "https://patch.cold.fyi/video-software/#vs-sw-hdcp",
+  "symptom": "Protected source is black through a switcher",
+  "likely_cause": "HDCP is off on the input, or a screen does not support it",
+  "first_try": "Barco PDS and Roland V-1HD both have an HDCP setting in the menu",
+  "next_try": "Connect a screen that supports HDCP. More in video in",
+  "sources": [
+   {
+    "title": "Barco: PDS-4K user guide",
+    "url": "https://www.fullcompass.com/common/files/83820-PDS4KUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Roland: V-1HD user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Protected video only passes if the switcher is set for it and the screen on the end supports it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The HDCP light on the V-1HD is flashing",
+    "how_to_tell": "-",
+    "what_to_do": "The screen on the end does not support it, or none is connected"
+   }
+  ],
+  "when_to_stop": [
+   "A protected source needs a screen that supports HDCP."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "vs-sw-menu",
+  "url": "https://patch.cold.fyi/video-software/#vs-sw-menu",
+  "symptom": "Roland V-1HD buttons do nothing",
+  "likely_cause": "A menu is open",
+  "first_try": "Leave the menu",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland: V-1HD user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-sw-colour",
+  "url": "https://patch.cold.fyi/video-software/#vs-sw-colour",
+  "symptom": "Colors are wrong after a Roland V-1HD",
+  "likely_cause": "Color space does not match the screen",
+  "first_try": "SETUP, OUTPUT COLOR SPACE",
+  "next_try": "Change it on the screen instead",
+  "sources": [
+   {
+    "title": "Roland: V-1HD user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/V-1HD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-sw-reset",
+  "url": "https://patch.cold.fyi/video-software/#vs-sw-reset",
+  "symptom": "Barco PDS-4K outputs are misbehaving",
+  "likely_cause": "HDMI needs to start again",
+  "first_try": "Output menu, HDMI Soft Reset",
+  "next_try": "It blacks out every HDMI output for a few seconds. Pick your moment",
+  "sources": [
+   {
+    "title": "Barco: PDS-4K user guide",
+    "url": "https://www.fullcompass.com/common/files/83820-PDS4KUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

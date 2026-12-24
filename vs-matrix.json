@@ -1,0 +1,136 @@
+[
+ {
+  "id": "vs-mx-all",
+  "url": "https://patch.cold.fyi/video-software/#vs-mx-all",
+  "symptom": "Every screen is dark",
+  "likely_cause": "The source, its cable to the matrix, or the matrix",
+  "first_try": "Plug the source straight into a screen",
+  "next_try": "If the source works that way, the matrix input may be faulty",
+  "sources": [
+   {
+    "title": "Pulse-Eight: neo matrix, no signal or blank picture",
+    "url": "https://support.pulse-eight.com/support/solutions/articles/30000052411",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The matrix is sending the wrong source",
+    "how_to_tell": "Other sources work",
+    "what_to_do": "Check the routing"
+   }
+  ],
+  "see_rows": [
+   "vs-mx-one",
+   "vs-mx-order"
+  ],
+  "more_sources": [
+   "https://support.pulse-eight.com/support/solutions/articles/30000052411"
+  ]
+ },
+ {
+  "id": "vs-mx-one",
+  "url": "https://patch.cold.fyi/video-software/#vs-mx-one",
+  "symptom": "One screen is dark, the rest are fine",
+  "likely_cause": "That cable run, its receiver or that screen",
+  "first_try": "Reseat both ends. Swap the short HDMI cable",
+  "next_try": "Swap the receiver with one that works",
+  "sources": [
+   {
+    "title": "Pulse-Eight: neo matrix, no signal or blank picture",
+    "url": "https://support.pulse-eight.com/support/solutions/articles/30000052411",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The run is long",
+    "how_to_tell": "Its link test reads Poor or Moderate",
+    "what_to_do": "Remake the ends before you replace the cable"
+   }
+  ],
+  "see_rows": [
+   "vs-mx-4k"
+  ],
+  "more_to_try": [
+   "Move that cable to another output on the matrix. If the picture comes back, the output is at fault."
+  ],
+  "more_sources": [
+   "https://support.pulse-eight.com/support/solutions/articles/30000052411"
+  ]
+ },
+ {
+  "id": "vs-mx-order",
+  "url": "https://patch.cold.fyi/video-software/#vs-mx-order",
+  "symptom": "Dark after a power cut or a move, cables are fine",
+  "likely_cause": "The matrix and the screens never agreed a format",
+  "first_try": "Matrix and sources off, screens on, wait 45 seconds. Matrix on, wait for three solid green lights on its front, then 45 seconds more, then sources",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pulse-Eight: neo matrix, no signal or blank picture",
+    "url": "https://support.pulse-eight.com/support/solutions/articles/30000052411",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "At switch-on, each screen tells the matrix what it can show. A screen that was asleep then says nothing."
+  ],
+  "more_to_try": [
+   "Screens in standby do not count as on."
+  ],
+  "more_sources": [
+   "https://support.pulse-eight.com/support/solutions/articles/30000052411"
+  ]
+ },
+ {
+  "id": "vs-mx-4k",
+  "url": "https://patch.cold.fyi/video-software/#vs-mx-4k",
+  "symptom": "1080p works, 4K does not",
+  "likely_cause": "The run is too long, or one screen cannot take 4K",
+  "first_try": "Set the source to 1080p",
+  "next_try": "Check the maker's distance. On one range it is 40 meters for 4K and 70 or 100 for 1080p",
+  "sources": [
+   {
+    "title": "Pulse-Eight: neo matrix, no signal or blank picture",
+    "url": "https://support.pulse-eight.com/support/solutions/articles/30000052411",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pulse-Eight: general EDID issues",
+    "url": "https://support.pulse-eight.com/support/solutions/articles/30000052397",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some matrixes do not scale the picture down. If the source sends 4K, a screen that cannot take 4K stays black."
+  ],
+  "see_rows": [
+   "vs-mx-spark"
+  ],
+  "more_sources": [
+   "https://support.pulse-eight.com/support/solutions/articles/30000052397"
+  ]
+ },
+ {
+  "id": "vs-mx-spark",
+  "url": "https://patch.cold.fyi/video-software/#vs-mx-spark",
+  "symptom": "White sparkles in the picture",
+  "likely_cause": "Bad HDMI cable or a badly ended network cable",
+  "first_try": "Lower the source's resolution",
+  "next_try": "Replace or re-end the cable",
+  "sources": [
+   {
+    "title": "AVPro: HDMI 2.0 troubleshooting guide",
+    "url": "https://www.avproglobal.com/blogs/news/hdmi-20-troubleshooting-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

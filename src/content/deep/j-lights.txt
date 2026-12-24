@@ -1,0 +1,428 @@
+@mv-frozen
+why: Unplugging the DMX is not a reset. Elation says to take the power away fully, wait 30 seconds and let it run its homing moves. That clears most lock-ups on its lights. {mv-eleltt}
+also: Address, mode or universe is wrong :: It homes well and passes DMX on, but ignores you :: Match all three to the desk {mv-eleltt}
+also: The desk or cable is the fault :: It works from its own menu :: Go back along the DMX line {mv-eleltt}
+fix: A factory reset is the last step. It wipes the address and mode, so write those down first. {mv-eleltt}
+stop: If it locks up again doing the same thing, leave it out of the show. Ask the maker about a software update. {mv-eleltt}
+see: ln-mode ln-addr
+
+@mv-panerr
+why: On the Elation Proteus Hybrid and Robe Pointe, a sensor looks for a magnet. If the sensor fails, the magnet is gone or the motor does not turn, the head never finds home and shows an error. {mv-eleu mv-rpointe}
+also: The head was blocked while it reset :: Something sits close to it :: Reset it again with room to move {mv-eleu}
+also: A sensor failed or its magnet is missing :: The error returns with clear space around it :: Bench job for a technician {mv-rpointe}
+stop: The Proteus Hybrid already tries three times by itself. If the error stays, leave the light out of the show. {mv-eleu}
+see: mv-lock mv-e30
+
+@mv-lock
+why: Many large heads have a latch for pan and one for tilt, to hold them for transport. Robe says of its Forte to move both to unlock before you use the light. {mv-rforte}
+fix: The drawing in the manual shows where both latches are. {mv-rforte}
+fix: On a Clay Paky Sharpy the pan lock has a stop every 90 degrees and the tilt lock every 45. {mv-sharpy}
+stop: If it is already overhead, turn it off and leave it for the venue's technician. {mv-rforte}
+
+@mv-resets
+why: The Proteus Hybrid and the Vizi Beam Hybrid 2R test their motors at power-up. If one fails, they reset a second and a third time. Three or more errors means standby. Fewer means it runs with the error still flashing. {mv-eleu mv-vb2r}
+also: Blizzard Hypno: the channel mode is wrong :: It starts normally with DMX unplugged, or its mode differs from its twins :: Set the mode to match {mv-hypno}
+stop: Leave a head in standby off until a technician has repaired it. {mv-eleu}
+see: mv-hypno mv-panerr
+
+@mv-lost
+why: A Pocket Pro user on ADJ's forum found that bumps make the heads slip on one axis. The desk's values have not changed. {mv-adjslip}
+fix: The same user restarts them before each service. {mv-adjslip}
+fix: On the ADJ Vizi Beam 5R the setting is SPEC, then FEED, then ON. A bumped head then goes back to where it was. {mv-vb5r}
+also: Something loses its place with no knock :: The MAC 500 manual lists wrong voltage setting and dirt :: Service {mv-mac500t}
+
+@mv-wander
+why: The MAC 500 manual says the wheel or its magnetic sensor requires mechanical adjustment. That is a Martin technician's job. {mv-mac500t}
+also: The transformer setting does not match the local voltage :: Listed for the same symptom :: A technician checks it with the light disconnected {mv-mac500t}
+
+@mv-jumpy
+why: Chauvet's list for the Q-Spot 160-LED is all inside the case: sensor, wiring, belt, control board, main board, motor. None of it is a show-time fix. {mv-chled160}
+also: The DMX itself is bad :: Other lights on the same line jump too :: See the flicker chapter {mv-ispot150}
+see: fl-jerky fl-term
+
+@mv-hot
+why: The Sharpy manual says it has no hot restrike. The MAC 500 stores your lamp-on and fires when 8 minutes are up. {mv-sharpy mv-mac500}
+fix: For a short blackout, close the dimmer and leave the lamp lit. Clay Paky says fast cycles, such as 10 minutes on and 10 off, shorten the lamp's life. {mv-sharpy}
+see: mv-manual mv-500e
+
+@mv-noignite
+why: Robe's Pointe tries three times, then shows Lamp Error. The lamp may be bad or missing, or its driver has failed. {mv-rpointe}
+also: The lamp is still hot :: MAC 500: it was on less than 8 minutes ago :: Wait. It strikes by itself {mv-mac500}
+stop: Lamps are under pressure and very hot. Changing one is for a trained person with the light unplugged and cool. {mv-vbcmy mv-hx2}
+
+@mv-ballast
+why: On the Proteus Hybrid, 1 is lamp voltage too high, 2 is input voltage too high, 3 is heat, 5 is lamp voltage too low, 6 is input voltage too low. {mv-eleu}
+also: The power is bad :: Fault 2 or 6 :: Get the supply checked {mv-eleu}
+stop: If it comes back after the fixture has been fully off, Elation says call support. {mv-eleu}
+
+@mv-lampoff
+why: The Robe Pointe turns its lamp off when the head overheats. The Chauvet Legend 300E Spot drops to low power over 105 C and turns the lamp off over 110 C. {mv-rpointe mv-ch300}
+also: A fan has stopped :: Robe Pointe shows a fan error :: Leave the light off {mv-rpointe}
+also: The voltage setting is wrong :: MAC 500: ballast and transformer settings do not match the power :: Service {mv-mac500t}
+stop: The Vizi Beam Hybrid 2R lets you set the cutoff temperature. ADJ recommends 130 C. Do not raise it to get through a show. {mv-vb2r}
+see: mv-fan mv-filter
+
+@mv-lamplife
+why: Elation wants the lamp changed at 1,500 hours or sooner. An old lamp can burst inside a sealed head. After about 300 more hours the light shuts itself down. {mv-eleu}
+fix: On the Hydro Beam X2, ENTER clears the 15% and 10% messages. Near zero it stops taking DMX. {mv-hx2}
+also: It flickers for the first five minutes :: Past 1,500 hours :: That is part of the warning. It settles {mv-eleu}
+stop: The lamp change is for the venue's technician, with the light down, off and cold. The hours are reset only after a new lamp is in. {mv-eleu mv-hx2}
+
+@mv-dimheat
+why: Martin's ERA 800 cuts its own light when it passes its temperature range. If it still climbs, the light goes off. It comes back when the heat goes. {mv-ingram}
+also: Dirt inside or a slow fan :: Martin MAC One: warm when it should not be :: A technician compares its fan speed with another fixture {mv-macone}
+see: mv-filter mv-e19
+
+@mv-dim
+why: Robe says of its Esprite that dust and smoke fluid residue cut the light output if they build up. {mv-resp}
+also: The dimmer is set low on its own panel :: Q-Spot 160-LED: the desk says full and it is not :: Check the dimmer setting in the menu {mv-chled160}
+also: A lens assembly is out of line :: COLORado 1-Tri IP: cleaning changes nothing :: Service {mv-col1}
+
+@mv-filter
+why: Robe's Spiider starts with a 300 hour alert. Robe says no fixed time suits every room, so look sooner where there is haze. {mv-rspik}
+fix: Cleaning is a power-off job for the venue's technician. After that the counter is set back in Fixture Information. {mv-resp}
+
+@mv-fan
+why: Chauvet's list for the Maverick Storm 2 gives two causes for each fan message: a dead fan or a loose fan wire. Both are inside. {mv-storm2}
+also: The fan is slow or fast, not dead :: ADJ's Hydro Beam X2 has its own Too Low and Too High messages :: Service {mv-hx2}
+stop: Robe's Pointe turns its own lamp off when a lamp fan or front fan fails. {mv-rpointe}
+
+@mv-wheel
+why: Martin's MAC list has a separate code for each wheel, with its own magnetic sensing. The rest of the fixture can still work. {mv-merr mv-cobra}
+also: Something inside is stuck :: The error returns after a reset :: On the Legend 300E Chauvet's first check is that the part moves freely, a bench job {mv-ch300}
+fix: On Ayrton's Cobra, an error on one channel leaves the others working. {mv-cobra}
+see: mv-e5 mv-e47
+
+@mv-onecolor
+why: For the COLORado 1-Tri IP, Chauvet points at the LED board for a single dark LED, adds the driver for a group, and adds the main board when all are dark. {mv-col1}
+also: The mode is wrong :: It is right from the light's own menu :: Match the mode to the desk {mv-eleltt}
+see: ln-mode
+
+@mv-colorwrong
+why: Elation says some Fuze lights drift over time, and some updates wipe the calibration. {mv-eleltt}
+also: The DMX mode itself :: Elation's KL Fresnel 8 FC showed a blue tint in 1-channel mode :: Use a mode with more channels {mv-eleltt}
+fix: The usual fix on Elation lights: in the calibration page set every color to 255 and save. The menu differs by model. {mv-eleltt}
+see: mv-onecolor
+
+@mv-flickled
+why: Bad DMX is the most common cause on Elation's list. Running it from its own menu splits the signal from the light in one step. {mv-eleltt}
+also: It is only on camera :: The room sees nothing :: Raise the LED refresh rate to match or beat the shutter speed {mv-eleltt}
+also: The LED driver is failing :: It flickers in every mode, off the desk, after an update :: Service {mv-eleltt}
+see: fl-term fl-cable
+
+@mv-csflash
+why: The light thinks for an instant that DMX is gone and drops back to its preset. ETC says it is rare and has been there since version 1.4.0. {mv-csflash}
+
+@mv-strobehot
+why: The Atomic 3000 LED has warnings and errors. Short codes BETW, PUTW and UITW are warnings. BETC, PUTC and UITC mean the light is off and the fans are at full. {mv-atomled}
+also: The lamp circuit's heat breaker opened :: The message is SAFETY LOOP :: It closes by itself when it cools {mv-atomled}
+also: A sensor failed :: The message ends in SEN ERR :: Service {mv-atomled}
+
+@mv-dark
+why: It goes dark after 60 seconds. The red error triangle can be waiting behind it. {mv-ingram}
+fix: On Martin MAC lights an error shows even when the display is asleep. {mv-merr}
+
+@mv-nopower
+why: Elation's order is outlet, cable, plug, fuse. Its TRUE1 and powerCON plugs must be fully seated and locked. {mv-eleltt}
+also: The board is alive but the supply is not :: On a Fuze Max Profile or Fuze SFX a button wakes the display from a battery :: Power supply or start-up fault. Service {mv-eleltt}
+also: It hangs on a logo or on Homing :: Fans run and it stops there :: A blocked motor, a sensor or its software {mv-eleltt}
+stop: Elation puts no sign of life at all down to the power supply. That is for service. {mv-eleltt}
+see: mv-fuse2 mv-breaker
+
+@mv-breaker
+why: Chauvet says keep the total under 80% of the breaker or fuse. {mv-ispot150}
+also: A cable is shorted :: It still trips with less on the circuit :: Take the damaged cable out of use {mv-ispot150}
+stop: If it trips again, leave it off and get the person in charge of the power. {mv-ispot150}
+
+@mv-support
+fix: Chauvet's order: cut the line down to the simplest part that works, then swap the cable, then suspect the light. They will ask if you did. {mv-chtalk}
+fix: Also have the lot number, the voltage, whether you are on a generator, and how long it has been installed. {mv-chtalk}
+
+@mv-nolink
+why: Aputure says a linked CRMX light listens only to that transmitter until it is unlinked or linked to another. {mv-apucrmx}
+also: Two transmitters are linking in the same room :: It links and then follows the wrong desk :: Link one at a time {mv-apucrmx}
+also: Old W-DMX gear in the mix :: CRMX Outdoor links with W-DMX G2, G3 and G4 transmitters on 2.4 GHz only :: Set the transmitter to 2.4 GHz {mv-crmx}
+fix: Aputure's order for its own lights: unlink in the CRMX menu, then power off and on and link again. {mv-apucrmx}
+
+@mv-lostlink
+why: Fast flashing on the CRMX Outdoor covers two cases: linking now, or linked with the signal lost. If nobody is linking, it is lost. {mv-crmx}
+also: The transmitter was power-cycled and sends a new key :: Aputure's Sidus units can do this :: Link again {mv-apucrmx}
+also: People, water or snow in the path :: It worked in an empty room :: Clear the space between the two {mv-wmicro}
+see: mv-unall mv-wnoise
+
+@mv-steal
+why: On the W-DMX Micro T-1, every receiver that is on and unlinked can link when a transmitter calls. In a building with two shows that can be the wrong one. {mv-wmicro}
+fix: Turn off the receivers you do not mean to link, then press. {mv-wmicro}
+
+@mv-somew
+also: Two lights share an address by mistake :: They copy each other :: Give each its own {mv-apucrmx}
+also: They need a second antenna :: Only the far ones are quiet :: Add one nearer to them {mv-apucrmx}
+see: ln-addr
+
+@mv-dfi
+why: The hub, the controller and every D-Fi light must be on the same channel. The light on the hub blinks when signal passes. {mv-dfi2}
+fix: Press Mode until the light shows the direction you need. At the desk, the controller goes into the hub's DMX input. At a light, the hub's DMX output goes to the light. {mv-dfi2}
+
+@mv-wnoise
+why: SoundSwitch says a room with heavy radio noise in one range may need another frequency. Test the light on a cable first, so you know it is the radio. {lw2-ss3}
+also: The signal is weak :: Amber on a CRMX Outdoor is 20% quality :: Clear the path between the antennas {mv-crmx mv-wmicro}
+see: mv-lostlink
+
+@mv-bflat
+why: Chauvet says a fully flat battery needs a few minutes on the charger before the light turns on. {mv-q9}
+stop: Do not run it below 10% or leave it charging for more than 24 hours. {mv-q9}
+
+@mv-bhot
+stop: Chauvet says never go on charging a battery that is hot, smoking, swollen or smells. Do not put it back in a closed case. {mv-q9}
+fix: Fit only the maker's own battery and use only the maker's charger. Dispose of the old one by local rules. {mv-q9}
+stop: ADJ says of the WiFly Par QA5: do not use a battery with a smell or a leak, and keep it away from fire. {mv-qa5}
+
+@mv-bshort
+fix: Charge it between 0 and 35 C. {mv-q9}
+also: It is at the end of its life :: It charges right and still will not hold :: New battery through the maker {mv-qa5}
+
+@mv-d1ch
+why: On the Chauvet DMX-4 each channel has its own fuse. So does the Leviton DDS 6000. One can blow while the rest work. {mv-dmx4 mv-dds}
+also: The lamp is dead :: It is dark on a good channel too :: New lamp, fitted by the technician {mv-dds}
+also: A power cube in the pack has failed :: ETC SmartPack: the channel is dead in the pack's own test too :: Service {mv-spout}
+stop: Never a bigger fuse. Leviton calls the wrong fuse dangerous. {mv-dds}
+see: mv-dlampblow
+
+@mv-dled
+why: Chauvet says dimmer packs are mainly for lamp pars. A light with an electronic supply, such as an LED, can be damaged or act up on one. {mv-dmx4}
+fix: The Chauvet DMX-4 can switch instead of dim, one channel at a time. Set it before you plug the light in. {mv-dmx4}
+stop: Robe says outright not to put the Esprite on a dimmer pack. {mv-resp}
+see: fl-wrongdim
+
+@mv-dstuck
+why: ETC's order for a SmartPack: run the test menu first. If the lamps come up, the pack is fine and the fault is in the DMX. {mv-spout}
+also: The signal is bad :: The DMX light on a SmartPack is solid green when it is good :: Check the cable and the desk {mv-spout}
+also: The control card failed :: Desk output is proven and the light still flashes :: Call ETC {mv-spout}
+see: ln-cable1
+
+@mv-dot
+why: The dimmer module sends the heat signal, not the control unit. The signal is shared, so the modules next to it can show it too. {mv-sensot}
+also: The channel is only quiet, not cured :: The message only shows above 0% :: Keep that channel down tonight {mv-sensot}
+stop: These racks cannot be turned off at the rack itself. Pulling modules live can damage the rack, and an open slot can arc. Only a qualified person, with the feed off. {mv-sensot}
+
+@mv-dair
+why: The pack turns off all its dimmers when no air is moving over them. Only the pack with the fault lights up. {mv-topaz}
+stop: Do not try to keep it running. Leave the pack alone until air moves again. {mv-topaz}
+
+@mv-ohbad
+why: Makers ask for a second attachment on anything overhead, so nothing falls if the first one fails. {mv-resp mv-mball}
+fix: Robe says to block off the area below while lights are rigged, taken down or serviced. {mv-resp}
+stop: This is not a job for a DJ or a bar. If you cannot reach the person in charge of the rigging, keep the floor under it empty. {mv-plb420 mv-resp}
+
+@mv-ohbond
+why: Doughty's list for taking one out of service: label you cannot read, kinks or loose strands, a bent thimble, a hook that will not open and close, a split ferrule. {mv-bond}
+fix: The venue's competent person inspects bonds at least once a year and writes it down. {mv-bond}
+stop: The bond's rating must cover the weight, and the drop must be under 300 mm. {mv-bond}
+
+@mv-ballload
+why: Limits differ a lot. An AVSL motor takes 3 kg, the ADJ HD MB40KG 40 kg (89 lb), a large rotator with a safety eye 180 kg, with chain and fixings counted. {mv-mball3 mv-mball mv-mball2}
+also: The label is the limit, not the target :: AVSL tells you to stay at a tenth of its 3 kg rating :: Pick a bigger motor {mv-mball3}
+stop: The safety chain joins the safety eye on the ball to the safety eye on the motor. The ball never hangs from that eye. A competent person does this. {mv-mball2}
+
+@lw2-nodev
+why: One program at a time can hold a USB box. A setup tool such as ENTTEC Pro Manager left open counts too. {lw2-enwin}
+also: Drivers clash :: It worked until you installed something :: Remove the device and the FTDI driver, restart, then put the current D2XX driver on {lw2-enwin}
+also: The program does not support that box :: ENTTEC's own EMU sees it :: Ask the program's maker {lw2-enwin}
+fix: ENTTEC suggests its EMU or QLC+ as a second opinion. If one of them drives a light, the box is good. {lw2-enwin}
+see: ln-usb ln-one-app
+
+@lw2-devmgr
+why: It can show up as USB Serial Converter, USB Serial Device or under Other Devices. Unplug and replug while you watch and see what changes. {lw2-enwin}
+fix: Changing the COM port number is the last step, after drivers. Write down the old number first. {lw2-enwin}
+
+@lw2-sysrep
+why: ENTTEC says Apple's built-in driver is all a USB Pro needs, and that extra FTDI drivers can clash. {lw2-enmac}
+also: Your program wants its own driver :: rekordbox asks for the FTDI D2XX driver on a Mac :: Follow the program's page {lw2-rb}
+
+@lw2-portled
+why: On most nodes the port light blinks or changes color when good data arrives, before you touch a setting. {ent-sacn}
+fix: Strip it down: one computer, one node, one light, one cable, no switch and no Wi-Fi. If that works, add things back one at a time. {ent-sacn}
+see: ln-node-ip ln-node-uni ln-proto
+
+@lw2-fire
+also: The app can see the node but nothing comes out :: Finding nodes and sending are different things :: Look at the address range {ent-sacn}
+fix: ENTTEC suggests turning the firewall off for a moment to prove it. Turn it back on after. {ent-sacn}
+see: ln-wifi
+
+@lw2-cheapflick
+why: A box with its own chip keeps sending the last levels if the computer is late. One without has nothing to send, so the lights drop out. {lw2-lk2}
+see: fl-opendmx lw2-qflick
+
+@lw2-qout
+why: Each universe takes one output. Ticking another line moves the tick, so you can turn off an output by accident. {lw2-qlc-io}
+also: The plugin wants setting up first :: No lines are listed for it :: Use its settings button {lw2-qlc-io}
+fix: The mapping is saved in the project. After a new box, set it once and save. {lw2-qlc-io}
+stop: Do not remove a universe to clean up. QLC+ cannot undo it. {lw2-qlc-io}
+
+@lw2-qeuro
+fix: The other types in that list: Open TX for the ENTTEC Open and its copies, Pro RX/TX for the USB Pro and most DMXking boxes, Pro Mk2 for the Mk2, Ultra Pro for the ultraDMX Pro. {lw2-qlc-usb}
+
+@lw2-quni
+why: Universe 1 in QLC+ is 0 on the wire, 2 is 1, and so on. That suits nodes that count from 0. {lw2-qlc-artnet}
+also: The node is not in the Nodes list :: Some nodes do not answer the search :: It may still work. Send to it anyway {lw2-qlc-artnet}
+also: Partial mode is on :: The node acts oddly on low channel counts :: Use Standard unless the node supports it {lw2-qlc-artnet}
+see: ln-node-uni
+
+@lw2-qmidi
+why: The MIDI standard treats Note On with velocity 0 as Note Off. QLC+ has seen this with ProPresenter. {lw2-qlc-midi}
+also: X axis on a Korg nanoPAD is dead :: The X axis is not mapped out of the box :: Set it to CC2 in Korg's utility {lw2-qlc-midi}
+
+@lw2-qaudio
+why: For cue lists and speed dials, the level must fall below the disable line before the next hit counts. {lw2-qlc-audio}
+fix: The divisor passes on every second, fourth or later beat. Set it to 1 for every beat. {lw2-qlc-audio}
+
+@lw2-l24
+why: A light past the limit shows zero no matter what you press. It is the license, not the light. {lw2-lk2}
+also: The license ran out :: It lasts a year or a month :: Renew, or fit the show into the free channels {lw2-lk2}
+also: Output to that light is disabled :: It is within the limit and still zero :: Turn it back on in the fixture settings {lw2-lk2}
+see: lw2-x1
+
+@lw2-lbox
+why: The first three output options cannot be on together. The wrong one can tie your box to the wrong driver. {lw2-lk2}
+fix: Open DMX USB and the plain Eurolite use Open DMX Interfaces. Eurolite Pro uses Eurolite PRO. Other USB boxes use Serial USB Interfaces. {lw2-lk2}
+also: The box is not on Lightkey's list :: It shows up and does nothing :: Use a listed one, or Art-Net or sACN {lw2-lk2}
+
+@lw2-lnet
+why: The Mac asks once. If someone clicked Don't Allow, it never asks again. {lw2-lk2}
+fix: Quit Lightkey before you change the switch, then open it. {lw2-lk2}
+see: ds-ss-mac
+
+@lw2-lnode
+also: The node counts universes from 1 :: DMXking eDMX does :: Add 1 to Lightkey's number when you set the node {lw2-lk2}
+fix: The Mac's address must differ from the node's and sit in the same range. Some nodes want one that starts with 2 or 10. {lw2-lk2}
+see: ln-node-ip
+
+@lw2-lpreview
+why: The Preview shows what Lightkey thinks. If the Preview is wrong too, the fault is in a cue. If only the rig is wrong, it is address, mode or profile. {lw2-lk2}
+fix: Use the profile for the exact model. One for a near neighbor often will not work. {lw2-lk2}
+
+@lw2-ofree
+why: You can patch and program all universes in FREE mode. Only the output is limited, so the show looks complete on screen. {lw2-ox-pc}
+fix: The NX DMX box adds two sockets. It does not raise the limit on a system with a bigger license. {lw2-ox-nx}
+see: lw2-x2 lw2-x3
+
+@lw2-omidi
+also: You bought a key and it is still off :: Only one license is active at a time :: Check which one ONYX is using {lw2-ox-lic}
+
+@lw2-ekey
+also: Mac :: Eos does not see the dongle on macOS :: ETC has a separate page on checking it {lw2-nom1}
+stop: No dongle, no output from Nomad tonight. Look for a spare or another program. {lw2-nom1}
+
+@lw2-emode
+why: Only Primary puts out DMX. A Backup does it only when the Primary is down and it has taken over. {lw2-eosoff}
+fix: To get out: open the browser, choose Exit and confirm. If it will not open, tap the padlock at the bottom right first. {lw2-eosoff}
+
+@lw2-eboot
+why: The console reaches Primary before the network port is awake, so it has nowhere to send. Going out and back in gives it a second look. {lw2-eosshell}
+fix: Only tick the ports you use. Before 3.3.0 the box is called Required. If it is not there, update to 2.6.4 or later. {lw2-eosshell}
+
+@lw2-eup
+fix: If you cannot update, install Eos 2.9 next to version 3 and upgrade the dongle from there. {lw2-eosdong}
+
+@lw2-ddet
+also: 64-bit computer with an old box :: SIUDI 1, 2 and 5 only work on 32-bit systems :: Use another box {lw2-das}
+also: An old USB hub :: It works plugged straight in :: The hub must be USB 2.0 or newer {lw2-das}
+fix: Interface Not Detected during a firmware update is normal for a few seconds. The box is restarting. {lw2-das}
+
+@lw2-dno
+why: Daslight says to test in Hardware Manager to see if the software is the problem. A light that moves there proves the box, cable and light. {lw2-das}
+also: Both programs are open :: ADJ staff say to close the lighting program first :: Check it is not still running {lw2-my1}
+fix: Set the test light to address 1, on one short cable. {lw2-my1}
+
+@lw2-dpulse
+why: The slider sets how loud a beat must be. At 90% only big peaks count. At 10% almost anything does. {lw2-das5m}
+also: The scene is not set to follow sound :: Others pulse, this one does not :: Set its driving mode to Pulse or BPM {lw2-das5m}
+
+@lw2-dbpm
+fix: MIDI Clock and Ableton Link are there too, if your decks or laptop can send them. {lw2-das5m}
+
+@lw2-dsnap
+stop: Save Adjusted Live Values writes over the scene. In a show, a new scene is the safe one. {lw2-das5m}
+
+@lw2-myblock
+why: ADJ staff ask this on their forum when the box and computer both look fine. {lw2-mydng}
+also: The box has failed :: Its tester in Hardware Manager moves nothing on a good light :: ADJ service {lw2-mydng lw2-my1}
+also: Something in the line :: A splitter or a long run is in the way :: One light, one short cable {lw2-mydng}
+
+@lw2-mygo
+fix: There are two default Wi-Fi passwords. They depend on the serial number and are printed in the manual. {lw2-mygo}
+also: An iPad with a USB box :: iOS only takes interfaces with an Ethernet port or the GO itself :: Use Android with an OTG cable for USB {lw2-mygo}
+
+@lw2-sled
+why: Chauvet has two lights on it. PWR means it has power. USB flashes when ShowXpress is talking to it. {lw2-xpf}
+fix: Its manual lists Windows 10 and no other Windows version. {lw2-xpf}
+stop: If a fresh driver does not help, Chauvet says call them. {lw2-xpf}
+
+@lw2-sart
+fix: For Chauvet's DMX-AN node, give the computer an address that starts 2.0.0 and mask 255.0.0.0. The node itself is 2.0.0.1. {lw2-sxan}
+fix: Set the node's first port to universe 0 and the second to 1. {lw2-sxan}
+see: ln-node-ip
+
+@lw2-mfree
+fix: The old DMXIS box works in free EMU, one universe, as it did before. {lw2-emfree}
+also: Your Premium lapsed :: Paid features vanished after a missed month :: They come back when you pay again. A perpetual license does not expire {lw2-emlic}
+
+@lw2-mdead
+fix: The key is tied to the new computer's Hardware ID. Find it in EMU under Settings, License. {lw2-emdead}
+stop: Once updates have lapsed, each of the two slots can move only once. If both are used, write to ENTTEC. {lw2-emdead}
+also: The site says suspended or inactive :: ENTTEC says that can show during maintenance :: Ask support before you panic {lw2-emdead}
+
+@lw2-mmidi
+fix: MIDI from another program on the same Mac needs the IAC Driver turned on in Audio MIDI Setup. Windows needs a virtual MIDI tool. {lw2-emmidi}
+also: You use the MIDI port on a USB Pro Mk2 :: EMU does not support it :: Use another MIDI interface {lw2-emmidi}
+
+@lw2-rusb
+why: Resolume dropped USB boxes because each maker does it a different way. {lw2-resin}
+
+@lw2-rnode
+why: Resolume can listen on Wi-Fi while the node is on the cable. {lw2-resin}
+fix: Pick a node by name when you can. Resolume then follows it if its address changes. A typed address stays put. {lw2-resin}
+also: A home-made node does not answer the search :: It is not listed but works :: Type its IP, universe and subnet. Most start at 0 and 0 {lw2-resin}
+see: ln-node-ip ln-wifi
+
+@lw2-brphrase
+why: The light show is built on the phrases in the track. No phrases, no sync. {lw2-rb}
+fix: DMX Direct Control sends to channels you preset, apart from the automatic lighting. {lw2-rb}
+
+@lw2-brdeck
+fix: In Internal mixer mode it works if the gear supports that mode. In External it depends on the model. The DJM-V10-LF does not support it, as of November 2026. {lw2-rb}
+
+@lw2-brlost
+why: Changing the Bank is saved with the track. Changes inside a Macro are not, once you change Scene or Bank. {lw2-rb}
+
+@lw2-ssdet
+also: It is another maker's box with old firmware :: It works in other programs :: Update the box's firmware {lw2-ss1}
+see: lw2-sslist lw2-nodev
+
+@lw2-ssedit
+why: Edit Mode drives the lights by hand, with no DJ program in the way. If they move there, look at the DJ program. {lw2-ss2}
+also: Dead in Edit Mode too :: Nothing moves :: Check mode, address, profile and cable {lw2-ss2}
+see: ds-ss-serato ds-ss-onedeck
+
+@lw2-sseffect
+also: The laser is in the wrong DMX mode :: The cue is there and it still does nothing :: Match the mode to its manual {lw2-sslaser}
+see: ls-crowd
+
+@lw2-ssbpm
+also: The USB sound box keeps dropping out :: It comes and goes in the list :: Another cable and port. A hub needs its own power {lw2-ssbpm}
+
+@lw2-sssave
+why: Autoscripts are written into the details stored in the audio files. The project holds the venue, lights and cues. You need both. {lw2-ssmove}
+
+@lw2-ssmove
+fix: Do not zip the project and the audio together. Copy them as they are. {lw2-ssmove}
+fix: Put the project in the SoundSwitch folder inside Music. Put the tracks where the DJ program expects them. {lw2-ssmove}
+also: Old copies of the tracks are on the new laptop :: Some have scripts, some do not :: Remove or rename the duplicates {lw2-ssmove}
+
+@lw2-cdark
+why: Capture tries to link universes by itself. With more than one desk on the network you may want to choose. {lw2-capman}
+fix: Click your universe, then double-click the outside one on the right. That also stops it from changing by itself. {lw2-capman}
+also: The desk sends MA-Net :: It is not listed :: Right-click the External Universes list to turn it on. Windows only {lw2-capman}
+
+@lw2-cnet
+also: Old video driver :: The picture is broken, not the signal :: Update the graphics driver {lw2-capman}

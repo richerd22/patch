@@ -1,0 +1,120 @@
+[
+ {
+  "id": "vs-led-black",
+  "url": "https://patch.cold.fyi/video-software/#vs-led-black",
+  "symptom": "Whole wall is blank, Colorlight X4e is on",
+  "likely_cause": "The Black key on the front",
+  "first_try": "Press Black again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Colorlight: X4e user manual",
+    "url": "https://led-mall.com/specifications/X4e-User_Manual_V1.1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "No lights on the processor at all",
+    "how_to_tell": "-",
+    "what_to_do": "Power lead and power button"
+   }
+  ],
+  "see_rows": [
+   "vs-led-freeze"
+  ],
+  "more_sources": [
+   "https://eagerledscreen.com/wp-content/uploads/2025/03/X8mX12m-Quick-Start-Guide-V1.0.pdf"
+  ]
+ },
+ {
+  "id": "vs-led-freeze",
+  "url": "https://patch.cold.fyi/video-software/#vs-led-freeze",
+  "symptom": "Wall is stuck on one picture",
+  "likely_cause": "The Freeze key",
+  "first_try": "Press Freeze again",
+  "next_try": "Keys do nothing: look at Lock",
+  "sources": [
+   {
+    "title": "Colorlight: X4e user manual",
+    "url": "https://led-mall.com/specifications/X4e-User_Manual_V1.1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-led-double",
+  "url": "https://patch.cold.fyi/video-software/#vs-led-double",
+  "symptom": "Ghost or double image, Colorlight X8m",
+  "likely_cause": "HDMI cable is poor or too long",
+  "first_try": "Shorter or better cable",
+  "next_try": "Lower the resolution",
+  "sources": [
+   {
+    "title": "Colorlight: X8m and X12m quick start guide",
+    "url": "https://eagerledscreen.com/wp-content/uploads/2025/03/X8mX12m-Quick-Start-Guide-V1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker blames an HDMI cable that is too long. A lower resolution is its other answer."
+  ],
+  "see_rows": [
+   "vs-mx-spark"
+  ],
+  "more_sources": [
+   "https://eagerledscreen.com/wp-content/uploads/2025/03/X8mX12m-Quick-Start-Guide-V1.0.pdf"
+  ]
+ },
+ {
+  "id": "vs-led-src",
+  "url": "https://patch.cold.fyi/video-software/#vs-led-src",
+  "symptom": "Blank after changing source, Colorlight X8m",
+  "likely_cause": "Nothing is coming in on that input",
+  "first_try": "Check the source and its cable",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Colorlight: X8m and X12m quick start guide",
+    "url": "https://eagerledscreen.com/wp-content/uploads/2025/03/X8mX12m-Quick-Start-Guide-V1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-led-green",
+  "url": "https://patch.cold.fyi/video-software/#vs-led-green",
+  "symptom": "Linsn TS952D: no green light",
+  "likely_cause": "Red is power, green is signal",
+  "first_try": "Check the picture going into it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Linsn: TS952 manual",
+    "url": "https://cdn.shopify.com/s/files/1/0556/0126/6762/files/linsn-ts952.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-led-dim",
+  "url": "https://patch.cold.fyi/video-software/#vs-led-dim",
+  "symptom": "Wall changes brightness by itself",
+  "likely_cause": "A light sensor is setting it",
+  "first_try": "Look for a sensor on the sending box",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Linsn: TS952 manual",
+    "url": "https://cdn.shopify.com/s/files/1/0556/0126/6762/files/linsn-ts952.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,252 @@
+[
+ {
+  "id": "vs-vm-screen",
+  "url": "https://patch.cold.fyi/video-software/#vs-vm-screen",
+  "symptom": "vMix fullscreen lands on the wrong display",
+  "likely_cause": "vMix numbers displays its own way. 1 is always the main one",
+  "first_try": "Settings, Display, pick the number. 2 to 4 run left to right, then top to bottom",
+  "next_try": "Connect displays before you open vMix, set to extend",
+  "sources": [
+   {
+    "title": "vMix help: Display",
+    "url": "https://www.vmix.com/help28/Display.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "vMix help: Fullscreen",
+    "url": "https://www.vmix.com/help28/Fullscreen.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "vMix counts from the main display, whatever numbers Windows shows."
+  ],
+  "other_causes": [
+   {
+    "cause": "The displays are on two different graphics cards",
+    "how_to_tell": "One works, one stutters",
+    "what_to_do": "vMix wants them all on the same card"
+   }
+  ],
+  "see_rows": [
+   "vs-cursor",
+   "vs-vm-black"
+  ],
+  "more_sources": [
+   "https://www.vmix.com/help28/Display.html"
+  ]
+ },
+ {
+  "id": "vs-vm-black",
+  "url": "https://patch.cold.fyi/video-software/#vs-vm-black",
+  "symptom": "Output window in vMix looks fine, the screen is black",
+  "likely_cause": "FTB is on. It does not touch the window inside the app",
+  "first_try": "Turn FTB off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "vMix help: Fade to black",
+    "url": "https://www.vmix.com/help28/FadeToBlack.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "FTB is for the people watching. The window in the app is left alone so you can line up the next thing."
+  ],
+  "other_causes": [
+   {
+    "cause": "The recording has a black gap too",
+    "how_to_tell": "It matches the time",
+    "what_to_do": "FTB fades recordings as well"
+   }
+  ],
+  "see_rows": [
+   "vs-ftb"
+  ],
+  "more_sources": [
+   "https://www.vmix.com/help28/FadeToBlack.html"
+  ]
+ },
+ {
+  "id": "vs-vm-frozen",
+  "url": "https://patch.cold.fyi/video-software/#vs-vm-frozen",
+  "symptom": "Camera is stuck on one frame in vMix",
+  "likely_cause": "Live Pause on that input",
+  "first_try": "Click the button under the input",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "vMix help: Live, pause",
+    "url": "https://www.vmix.com/help28/LivePause.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-vm-tear",
+  "url": "https://patch.cold.fyi/video-software/#vs-vm-tear",
+  "symptom": "Flickering lines across the middle of moving video",
+  "likely_cause": "Fullscreen is out of step with the display",
+  "first_try": "Settings, Performance, Display Method on Smooth or Auto. Never Legacy",
+  "next_try": "Ask vMix support before you touch the advanced settings",
+  "sources": [
+   {
+    "title": "vMix help: Performance",
+    "url": "https://www.vmix.com/help28/Performance.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "vMix help: Advanced settings",
+    "url": "https://www.vmix.com/help28/AdvancedSettings.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop has two graphics chips",
+    "how_to_tell": "The card vMix names is not the one its screen is on",
+    "what_to_do": "The choice is made in the Nvidia control panel, not in vMix"
+   }
+  ],
+  "more_to_try": [
+   "Smooth may add a couple of frames of delay. That matters if people can see the band and the screen at once."
+  ],
+  "more_sources": [
+   "https://www.vmix.com/help28/Performance.html"
+  ]
+ },
+ {
+  "id": "vs-vm-alert",
+  "url": "https://patch.cold.fyi/video-software/#vs-vm-alert",
+  "symptom": "vMix warns about GPU or CPU",
+  "likely_cause": "Render time over 30 ms or processor over 75 percent, for five seconds",
+  "first_try": "Turn off Low Latency Capture",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "vMix help: Performance",
+    "url": "https://www.vmix.com/help28/Performance.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Pause Windows updates before a show. vMix has a setting that holds them off while it is running."
+  ],
+  "more_sources": [
+   "https://www.vmix.com/help28/Performance.html"
+  ]
+ },
+ {
+  "id": "vs-vm-slides",
+  "url": "https://patch.cold.fyi/video-software/#vs-vm-slides",
+  "symptom": "vMix will not add a PowerPoint",
+  "likely_cause": "PowerPoint is not installed on that computer",
+  "first_try": "Install it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "vMix help: PowerPoint",
+    "url": "https://www.vmix.com/help28/PowerPoint.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-pro-layer",
+  "url": "https://patch.cold.fyi/video-software/#vs-pro-layer",
+  "symptom": "Words show on one ProPresenter screen and not the other",
+  "likely_cause": "The Look has that layer off for that screen",
+  "first_try": "Open Looks and tick the layer",
+  "next_try": "Text looks different: an alternate theme is set there",
+  "sources": [
+   {
+    "title": "Renewed Vision: Using Looks",
+    "url": "https://support.renewedvision.com/hc/en-us/articles/360041407174",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A Look decides which layers go to which screen. Changing the Look changes every screen at once."
+  ],
+  "see_rows": [
+   "vs-pro-key"
+  ],
+  "more_to_try": [
+   "Turn on Enable Identify to see which is which."
+  ],
+  "more_sources": [
+   "https://support.renewedvision.com/hc/en-us/articles/360041407174"
+  ]
+ },
+ {
+  "id": "vs-pro-key",
+  "url": "https://patch.cold.fyi/video-software/#vs-pro-key",
+  "symptom": "Lyrics arrive at the switcher on a solid black box",
+  "likely_cause": "The alpha key is off, or the switcher is not using the key signal",
+  "first_try": "Screen Configuration, Alpha tab. Most people want Premultiplied and External Key",
+  "next_try": "Check both cables. Then check the switcher knows which one is key and which is fill",
+  "sources": [
+   {
+    "title": "Renewed Vision: Alpha keying in ProPresenter",
+    "url": "https://support.renewedvision.com/hc/en-us/articles/18435523006739-Alpha-Keying-in-ProPresenter",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Key and fill are two signals. One is the picture, the other says which parts are see-through."
+  ],
+  "other_causes": [
+   {
+    "cause": "The letters have a rim round them",
+    "how_to_tell": "The key itself works",
+    "what_to_do": "Straight and Premultiplied may not match at the two ends"
+   }
+  ],
+  "see_rows": [
+   "vs-halo"
+  ],
+  "more_sources": [
+   "https://support.renewedvision.com/hc/en-us/articles/18435523006739-Alpha-Keying-in-ProPresenter",
+   "https://resolume.com/support/en/clips"
+  ]
+ },
+ {
+  "id": "vs-pro-card",
+  "url": "https://patch.cold.fyi/video-software/#vs-pro-card",
+  "symptom": "Blackmagic output missing on a Mac after an update",
+  "likely_cause": "macOS is blocking the driver",
+  "first_try": "System Settings, General, Login Items & Extensions. Turn on the Blackmagic items in Allow in Background and in Driver Extensions, then restart",
+  "next_try": "Quit ProPresenter, disconnect and power-cycle the device. If System Report does not list it, it is the cable, power or port",
+  "sources": [
+   {
+    "title": "Renewed Vision: updating Desktop Video on macOS",
+    "url": "https://support.renewedvision.com/hc/en-us/articles/43976720114323-Updating-Blackmagic-Desktop-Video-on-macOS",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The device is not seen by its own setup app either",
+    "how_to_tell": "Desktop Video Setup does not list it",
+    "what_to_do": "Quit ProPresenter, power the device off and on, then reinstall the driver"
+   }
+  ],
+  "more_to_try": [
+   "The driver does not update itself."
+  ],
+  "more_sources": [
+   "https://support.renewedvision.com/hc/en-us/articles/43976720114323-Updating-Blackmagic-Desktop-Video-on-macOS"
+  ]
+ }
+]

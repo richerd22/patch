@@ -1,0 +1,400 @@
+[
+ {
+  "id": "md-silent",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-silent",
+  "symptom": "All channels meter, the room is silent",
+  "likely_cause": "Main muted, main fader down, or the console set to turn its main down when it starts",
+  "first_try": "Check the main mute, then bring the main fader up slowly",
+  "next_try": "On an X32 with Safe Main Levels switched on, this happens at every start",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With the X32's Safe Main Levels option on, the main is down each time the console boots, and a scene cannot turn it up. It is a protection, not a fault"
+  ],
+  "other_causes": [
+   {
+    "cause": "PA is on the wrong sockets",
+    "how_to_tell": "The main meter moves and the amp shows no signal",
+    "what_to_do": "On an X32 Compact the main left and right normally leave on XLR outputs 7 and 8"
+   },
+   {
+    "cause": "A solo is on with solo in place active",
+    "how_to_tell": "A solo light is lit",
+    "what_to_do": "Clear the solo"
+   }
+  ],
+  "see_rows": [
+   "master-down",
+   "pa-signal-nosound",
+   "md-sip"
+  ],
+  "more_to_try": [
+   "Check the output patch of the main as well as its fader"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-nolr",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-nolr",
+  "symptom": "Channel meters, solo works, not in the main",
+  "likely_cause": "Channel is not assigned to the main mix",
+  "first_try": "Select the channel and turn Main LR on",
+  "next_try": "Check pan, in case only one side is patched",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PreSonus StudioLive Series III owner's manual",
+    "url": "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each input has its own switch into the main mix. A channel can be up, open and metering and still go nowhere"
+  ],
+  "other_causes": [
+   {
+    "cause": "Panned to a side that is not connected",
+    "how_to_tell": "It comes back with pan in the middle",
+    "what_to_do": "Leave pan centered and check the other output"
+   },
+   {
+    "cause": "The signal is meant to go through a group",
+    "how_to_tell": "The group fader is down",
+    "what_to_do": "Check the output channel the same way you checked the input"
+   }
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-sip",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-sip",
+  "symptom": "You pressed solo and the room lost everything else",
+  "likely_cause": "Solo in place is on",
+  "first_try": "Press the solo clear button",
+  "next_try": "Turn solo in place off in the solo settings and leave it off for the show",
+  "sources": [
+   {
+    "title": "PreSonus StudioLive Series III owner's manual",
+    "url": "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A normal solo only goes to headphones and the desk's monitor output. Solo in place mutes every channel you did not solo, in the main mix. Both makers say to keep it off during a show"
+  ],
+  "other_causes": [
+   {
+    "cause": "Soundcraft Si Impact",
+    "how_to_tell": "An SIP logo sits at the top of the touch screen",
+    "what_to_do": "Switch it off in the solo menu"
+   },
+   {
+    "cause": "Soundcraft Ui24R",
+    "how_to_tell": "A solo changes the main only when the MASTER + HP solo mode is on in SETTINGS",
+    "what_to_do": "Use CLEAR SOLO in the dashboard, then change the mode"
+   }
+  ],
+  "see_rows": [
+   "md-qlsolo",
+   "md-solostuck"
+  ],
+  "more_sources": [
+   "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+   "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf"
+  ]
+ },
+ {
+  "id": "md-qlsolo",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-qlsolo",
+  "symptom": "Yamaha QL: a CUE key muted the rest of the show",
+  "likely_cause": "Solo mode is on",
+  "first_try": "Press the lit CUE key off, then SOLO ON off",
+  "next_try": "The MONITOR button flashes while this mode is on",
+  "sources": [
+   {
+    "title": "Yamaha QL reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Solo mode on a QL sends only the cued channel to the buses and output sockets and mutes the rest. The desk asks you to confirm before it goes on"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf"
+  ]
+ },
+ {
+  "id": "md-gate",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-gate",
+  "symptom": "One channel cuts in and out, or never opens",
+  "likely_cause": "Gate threshold too high",
+  "first_try": "Switch the channel's gate off",
+  "next_try": "Lower the threshold",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Ui24R user manual",
+    "url": "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With the threshold set too high the signal never gets loud enough to open the gate"
+  ],
+  "other_causes": [
+   {
+    "cause": "The preamp gain was lowered after the gate was set",
+    "how_to_tell": "The input meter is lower than it was",
+    "what_to_do": "Put the gain back first"
+   }
+  ],
+  "see_rows": [
+   "nu-gate"
+  ],
+  "more_to_try": [
+   "On a Ui24R the gate bypass is in the DYN tab of the channel's edit page"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+   "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+   "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf"
+  ]
+ },
+ {
+  "id": "md-comp",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-comp",
+  "symptom": "One channel is up and still far too quiet",
+  "likely_cause": "Gain low, or the gate or compressor is set too hard",
+  "first_try": "Raise gain, then bypass gate and compressor in turn",
+  "next_try": "Check the EQ is not cut, and any attenuator in it",
+  "sources": [
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Input patched right, source weak",
+    "how_to_tell": "The input meter hardly moves with gain up",
+    "what_to_do": "Turn the source up"
+   }
+  ],
+  "see_rows": [
+   "sw-too-quiet"
+  ],
+  "more_to_try": [
+   "Follow the meters along the channel. The point where the level drops is the point to fix"
+  ],
+  "more_sources": [
+   "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+   "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-insert",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-insert",
+  "symptom": "Channel meters at the input and dies after it",
+  "likely_cause": "An insert is switched on with nothing coming back",
+  "first_try": "Switch the insert off",
+  "next_try": "Check both the send and the return patch",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An insert sends the channel out of one socket and waits for it to come back on another. If nothing returns, the signal ends there"
+  ],
+  "more_to_try": [
+   "Check the insert patch for another person's rack unit that is not in the building tonight"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-phase",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-phase",
+  "symptom": "Two mics or two copies of one source nearly cancel",
+  "likely_cause": "One is upside down in phase",
+  "first_try": "Flip phase on one of the two channels only",
+  "next_try": "If that cures it, look for a badly wired balanced lead",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Ui24R user manual",
+    "url": "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "One source reaches two channels by two paths",
+    "how_to_tell": "It changes tone when you mute either one",
+    "what_to_do": "Use only one of them"
+   }
+  ],
+  "see_rows": [
+   "sw-vocals-gone",
+   "la-3to1"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-pump",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-pump",
+  "symptom": "One channel goes up and down by itself",
+  "likely_cause": "A ducker or an extreme dynamics setting",
+  "first_try": "Switch that channel's dynamics off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-dist",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-dist",
+  "symptom": "One channel is distorted",
+  "likely_cause": "Gain or the source is too hot",
+  "first_try": "Lower the gain, then the source",
+  "next_try": "On a Yamaha QL, turn Gain Compensation off, set the gain, turn it back on",
+  "sources": [
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "EQ boost pushed too far",
+    "how_to_tell": "Distortion goes when EQ is bypassed",
+    "what_to_do": "Cut instead of boosting"
+   },
+   {
+    "cause": "Word clock is wrong",
+    "how_to_tell": "Every channel has it",
+    "what_to_do": "Go to the clock rows"
+   },
+   {
+    "cause": "Dante latency set too low",
+    "how_to_tell": "Only the Dante sources have it",
+    "what_to_do": "Raise the latency on the DANTE SETUP screen"
+   }
+  ],
+  "see_rows": [
+   "md-click",
+   "sw-channel-red"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf"
+  ]
+ },
+ {
+  "id": "md-break",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-break",
+  "symptom": "Mackie ProFXv3+: mics and lines dead, power on",
+  "likely_cause": "Main mute or break switch is in",
+  "first_try": "Press it out",
+  "next_try": "It sits above the main level control",
+  "sources": [
+   {
+    "title": "Mackie ProFXv3+ owner's manual",
+    "url": "https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The switch mutes the mics and line inputs in the main, control room and phones outputs. Monitor and effects sends carry on. Mackie says to check it first when there is no sound"
+  ],
+  "more_sources": [
+   "https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf"
+  ]
+ }
+]

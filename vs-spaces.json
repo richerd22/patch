@@ -1,0 +1,72 @@
+[
+ {
+  "id": "vs-sp-syn",
+  "url": "https://patch.cold.fyi/video-software/#vs-sp-syn",
+  "app": "Synesthesia",
+  "set_it_to": "On",
+  "sources": [
+   {
+    "title": "Synesthesia: Troubleshooting",
+    "url": "https://app.synesthesia.live/docs/faq/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-sp-mil",
+  "url": "https://patch.cold.fyi/video-software/#vs-sp-mil",
+  "app": "Millumin, with its window maximised",
+  "set_it_to": "On",
+  "sources": [
+   {
+    "title": "Millumin: FAQ",
+    "url": "https://help.millumin.com/docs/general/faq/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-sp-vdmx",
+  "url": "https://patch.cold.fyi/video-software/#vs-sp-vdmx",
+  "app": "VDMX",
+  "set_it_to": "Off, or on with the Dock icon set to All Desktops",
+  "sources": [
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-sp-td",
+  "url": "https://patch.cold.fyi/video-software/#vs-sp-td",
+  "app": "TouchDesigner, one window over all monitors",
+  "set_it_to": "Off",
+  "sources": [
+   {
+    "title": "Derivative: Window COMP",
+    "url": "https://docs.derivative.ca/Window_COMP",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-sp-mad",
+  "url": "https://patch.cold.fyi/video-software/#vs-sp-mad",
+  "app": "MadMapper",
+  "set_it_to": "On, or do not maximise its window",
+  "sources": [
+   {
+    "title": "MadMapper: Troubleshooting",
+    "url": "https://docs.madmapper.com/madmapper/6/15.-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

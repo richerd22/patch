@@ -1,0 +1,452 @@
+[
+ {
+  "id": "ct2-linein",
+  "url": "https://patch.cold.fyi/controllers/#ct2-linein",
+  "symptom": "One PRIME 4 or 4+ deck is dark, dead, and says \"Line In\"",
+  "likely_cause": "Its source switch on the front is on Line",
+  "first_try": "Move the switch left, to Engine",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ Prime 4 or Prime 4+ - Unable to load tracks on one or both decks",
+    "url": "https://support.denondj.com/en/support/solutions/articles/69000858267",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each deck has a switch on the front, Engine to the left and Line to the right. On Line all deck controls and lights are off"
+  ],
+  "more_sources": [
+   "https://support.denondj.com/en/support/solutions/articles/69000858267"
+  ]
+ },
+ {
+  "id": "ct2-inputsw",
+  "url": "https://patch.cold.fyi/controllers/#ct2-inputsw",
+  "symptom": "DDJ-FLX10 or DDJ-REV7 channel is silent, the software is playing",
+  "likely_cause": "The channel's input switch is on LINE or PHONO/LINE",
+  "first_try": "Set it to A or B",
+  "next_try": "Try the other letter. On a DDJ-REV7 the letters are the two computer ports",
+  "sources": [
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-REV7 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Two computers are connected",
+    "how_to_tell": "One of them is silent on this channel",
+    "what_to_do": "Move the switch to the other letter"
+   }
+  ],
+  "more_to_try": [
+   "On a DDJ-FLX10, channels 1 and 2 have LINE only. Channels 3 and 4 have PHONO/LINE"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-filterkill",
+  "url": "https://patch.cold.fyi/controllers/#ct2-filterkill",
+  "symptom": "One channel is silent and its fader is up",
+  "likely_cause": "The filter knob is turned all the way",
+  "first_try": "Center the filter",
+  "next_try": "Center the EQ and gain too",
+  "sources": [
+   {
+    "title": "How do I get sound from my controller?",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000829471",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "eq-killed"
+  ],
+  "more_to_try": [
+   "Go channel by channel: fader, filter, EQ, gain. All to a normal position"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000829471"
+  ]
+ },
+ {
+  "id": "ct2-btphone",
+  "url": "https://patch.cold.fyi/controllers/#ct2-btphone",
+  "symptom": "DDJ-FLX4 on Bluetooth. Sound comes from the phone",
+  "likely_cause": "That is how it works. Bluetooth carries no sound to the controller",
+  "first_try": "Connect the phone by USB cable",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On Bluetooth the sound comes from the phone or tablet. The master, headphones and mic on the unit are silent"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-usbphone",
+  "url": "https://patch.cold.fyi/controllers/#ct2-usbphone",
+  "symptom": "DDJ-FLX4 on a USB cable. The phone is silent",
+  "likely_cause": "On USB the sound comes out of the controller",
+  "first_try": "Plug speakers into the controller",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-btnumark",
+  "url": "https://patch.cold.fyi/controllers/#ct2-btnumark",
+  "symptom": "Party Mix III or MixTrack Go plays nothing over Bluetooth",
+  "likely_cause": "In Bluetooth mode its audio outputs are off",
+  "first_try": "Connect by USB",
+  "next_try": "Or take the sound from the phone",
+  "sources": [
+   {
+    "title": "Party Mix III - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000880584",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Numark MixTrack Go - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000880702",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-btpair",
+  "url": "https://patch.cold.fyi/controllers/#ct2-btpair",
+  "symptom": "Party Mix III or MixTrack Go is paired, the DJ app does not see it",
+  "likely_cause": "It was paired in the phone's Bluetooth settings",
+  "first_try": "Pick it in the app's own Bluetooth MIDI settings",
+  "next_try": "Do it again every time Bluetooth was off",
+  "sources": [
+   {
+    "title": "Party Mix III - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000880584",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Numark MixTrack Go - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000880702",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The DJ app talks to it as a MIDI device. The phone's own pairing list does not do that"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000880584",
+   "https://support.numark.com/en/support/solutions/articles/69000880702"
+  ]
+ },
+ {
+  "id": "ct2-android",
+  "url": "https://patch.cold.fyi/controllers/#ct2-android",
+  "symptom": "Android phone on a DDJ-FLX4. Distorted, or the headphones are silent",
+  "likely_cause": "The phone's stereo does not come across right",
+  "first_try": "Rear panel, set Android MONO/STEREO to MONO",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-double",
+  "url": "https://patch.cold.fyi/controllers/#ct2-double",
+  "symptom": "Everything sounds doubled or has an echo. Serato",
+  "likely_cause": "The app plays to the controller twice",
+  "first_try": "Serato setup, Audio, untick Use Laptop Speakers",
+  "next_try": "Make something other than the controller the computer's sound output",
+  "sources": [
+   {
+    "title": "Audio output from my controller sounds doubled, or has an echo effect. What do I do?",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000836280",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Serato can play to the controller and to the computer's own output at the same time. If the controller is also the computer's output you hear both"
+  ],
+  "see_rows": [
+   "ns-laptop-itself"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000836280"
+  ]
+ },
+ {
+  "id": "ct2-weakphones",
+  "url": "https://patch.cold.fyi/controllers/#ct2-weakphones",
+  "symptom": "Headphones too quiet on a DDJ-FLX4 or DDJ-REV1",
+  "likely_cause": "Weak USB power. The unit turns the headphones down to cope",
+  "first_try": "Unplug everything else from the computer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-REV1 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV1_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Low impedance headphones",
+    "how_to_tell": "Another pair is louder",
+    "what_to_do": "Use a pair of 32 ohms or more"
+   }
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV1_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ct2-micoff",
+  "url": "https://patch.cold.fyi/controllers/#ct2-micoff",
+  "symptom": "Mic is dead. DDJ-FLX10, Rane FOUR or Rane ONE MKII",
+  "likely_cause": "It has its own switch",
+  "first_try": "DDJ-FLX10, MIC switch to ON. Rane, Mic 1 or Mic 2 to On",
+  "next_try": "Then raise the mic level knob",
+  "sources": [
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: FOUR user guide",
+    "url": "https://www.la-bs.com/ObjetsMultimedia/69394/FR/FOUR_RANE_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: ONE MKII user guide",
+    "url": "https://www.adorama.com/col/productManuals/RAONEMKIIXUS.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-micbooth",
+  "url": "https://patch.cold.fyi/controllers/#ct2-micbooth",
+  "symptom": "Mic is in the room, not in the booth. DDJ-REV7, DDJ-FLX6-GT, Rane FOUR or PRIME 4",
+  "likely_cause": "A setting sends it there or not",
+  "first_try": "Look in the settings table below for the mic to booth line",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-REV7 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DDJ-FLX6-GT manual",
+    "url": "https://cdn.teufelaudio.com/products/PIONEER/DDJ-FLX6-GT/DDJ-FLX6-GT_manual_EN",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: FOUR user guide",
+    "url": "https://www.la-bs.com/ObjetsMultimedia/69394/FR/FOUR_RANE_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-micphones",
+  "url": "https://patch.cold.fyi/controllers/#ct2-micphones",
+  "symptom": "Mic is not in the headphones. Denon DJ",
+  "likely_cause": "The cue does not carry the mic",
+  "first_try": "Turn Cue Mix toward Main",
+  "next_try": "Settings, Mic, Send to Headphones on units that have it",
+  "sources": [
+   {
+    "title": "Denon DJ - Why can't I hear the microphone through the headphone cue?",
+    "url": "https://support.denondj.com/en/support/solutions/articles/69000868409",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-zone",
+  "url": "https://patch.cold.fyi/controllers/#ct2-zone",
+  "symptom": "PRIME 4 Zone output plays something else, or channel 4 has no control",
+  "likely_cause": "Deck 4 is set as a Zone playlist",
+  "first_try": "Press Zone Channel Assign",
+  "next_try": "Zone has its own level and EQ. Channel 4's are bypassed",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In that mode deck 4 plays a list for another room. Its sound skips channel 4 of the mixer"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "ct2-eqstems",
+  "url": "https://patch.cold.fyi/controllers/#ct2-eqstems",
+  "symptom": "Rane ONE MKII EQ knobs take out the voice or drums",
+  "likely_cause": "Stem Level mode is on",
+  "first_try": "Press SHIFT + CUE",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane: ONE MKII user guide",
+    "url": "https://www.adorama.com/col/productManuals/RAONEMKIIXUS.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-cfx",
+  "url": "https://patch.cold.fyi/controllers/#ct2-cfx",
+  "symptom": "Rane ONE MKII Channel FX knob does nothing",
+  "likely_cause": "It is not switched on",
+  "first_try": "Press CFX ON on that deck",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RANE ONE MKII - Frequently Asked Questions",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000867558",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The channel is on a line input",
+    "how_to_tell": "An outside player is the source",
+    "what_to_do": "Only the filter works there"
+   }
+  ],
+  "more_sources": [
+   "https://support.rane.com/en/support/solutions/articles/69000867558"
+  ]
+ },
+ {
+  "id": "ct2-linefx",
+  "url": "https://patch.cold.fyi/controllers/#ct2-linefx",
+  "symptom": "PRIME 4 effects do nothing on a line input",
+  "likely_cause": "On Line, only Filter Sweep works",
+  "first_try": "Use Filter",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-lowout",
+  "url": "https://patch.cold.fyi/controllers/#ct2-lowout",
+  "symptom": "Main output is low with the knob up. DDJ-FLX10 or DDJ-REV7",
+  "likely_cause": "MASTER ATT is set to -6 or -12 dB",
+  "first_try": "Ask who set it, then change it in the settings",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-REV7 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-REV7_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-clicks",
+  "url": "https://patch.cold.fyi/controllers/#ct2-clicks",
+  "symptom": "Clicks and pops on an NS7II with Serato",
+  "likely_cause": "The maker gives no cause, only two settings that help",
+  "first_try": "Serato setup, Library + Display, lower the maximum screen updates to 20 or 30",
+  "next_try": "On a Mac, unplug it, then Audio MIDI Setup, MIDI Studio, Remove Device",
+  "sources": [
+   {
+    "title": "Numark NS7II - Frequently Asked Questions",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000835552",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "co-rate"
+  ]
+ }
+]

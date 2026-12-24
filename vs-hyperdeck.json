@@ -1,0 +1,94 @@
+[
+ {
+  "id": "vs-hy-noplay",
+  "url": "https://patch.cold.fyi/video-software/#vs-hy-noplay",
+  "symptom": "Shuttle will not play the files on the card",
+  "likely_cause": "Its codec setting does not match the files",
+  "first_try": "Set the codec in the menu to match",
+  "next_try": "Check the card is HFS+ or exFAT",
+  "sources": [
+   {
+    "title": "Blackmagic Design: HyperDeck Shuttle HD manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/HyperDeckShuttleHDManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Blackmagic Design: HyperDeck manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/HyperDeckManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The card came from a computer",
+    "how_to_tell": "The deck shows no clips",
+    "what_to_do": "It has to be HFS+ or exFAT"
+   }
+  ],
+  "see_rows": [
+   "vs-hy-play"
+  ],
+  "more_sources": [
+   "https://documents.blackmagicdesign.com/UserManuals/HyperDeckManual.pdf"
+  ]
+ },
+ {
+  "id": "vs-hy-play",
+  "url": "https://patch.cold.fyi/video-software/#vs-hy-play",
+  "symptom": "Play button flashes on an SSD deck",
+  "likely_cause": "The disk is too slow",
+  "first_try": "Use a faster disk",
+  "next_try": "Record in ProRes or DNxHD",
+  "sources": [
+   {
+    "title": "Blackmagic Design: HyperDeck manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/HyperDeckManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-hy-rec",
+  "url": "https://patch.cold.fyi/video-software/#vs-hy-rec",
+  "symptom": "Record button flashes fast",
+  "likely_cause": "Same, while recording",
+  "first_try": "Same",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Blackmagic Design: HyperDeck manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/HyperDeckManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-hy-full",
+  "url": "https://patch.cold.fyi/video-software/#vs-hy-full",
+  "symptom": "Timecode is red, stop flashes slowly",
+  "likely_cause": "Under three minutes left and no spare disk",
+  "first_try": "Put a blank disk in the other slot",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Blackmagic Design: HyperDeck manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/HyperDeckManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "vs-hy-rec"
+  ],
+  "more_to_try": [
+   "Once a second disk is in, it carries on without stopping and the flashing ends."
+  ],
+  "more_sources": [
+   "https://documents.blackmagicdesign.com/UserManuals/HyperDeckManual.pdf"
+  ]
+ }
+]

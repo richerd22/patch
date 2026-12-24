@@ -1,0 +1,64 @@
+[
+ {
+  "id": "on-cl-amps",
+  "url": "https://patch.cold.fyi/odd-nights/#on-cl-amps",
+  "step": "Amps and powered speakers off first",
+  "why": "Last on, first off. It protects the speakers",
+  "sources": [
+   {
+    "title": "Formula Sound: Sentry manual, hosted by RS",
+    "url": "https://nonprod.docs.rs-online.com/54f3/0900766b80dbbf10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Stage Supply: sound check",
+    "url": "https://stagesupply.co.uk/?p=183112",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-cl-stick",
+  "url": "https://patch.cold.fyi/odd-nights/#on-cl-stick",
+  "step": "Hold USB STOP until the light stops blinking, then pull each stick",
+  "why": "That is how Pioneer DJ says to take one out of a CDJ-3000",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-cl-decks",
+  "url": "https://patch.cold.fyi/odd-nights/#on-cl-decks",
+  "step": "Then the mixer and decks",
+  "why": "The thump of switching off has no live amp to go through",
+  "sources": [
+   {
+    "title": "Stage Supply: sound check",
+    "url": "https://stagesupply.co.uk/?p=183112",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-cl-mics",
+  "url": "https://patch.cold.fyi/odd-nights/#on-cl-mics",
+  "step": "Mics off. Batteries out of any that will sit unused for a long time",
+  "why": "Sony says they drain with the unit off, and they can leak",
+  "sources": [
+   {
+    "title": "Sony UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

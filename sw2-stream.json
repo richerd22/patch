@@ -1,0 +1,167 @@
+[
+ {
+  "id": "sw2-wifi",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-wifi",
+  "symptom": "Streaming tracks load slowly or break up in Traktor",
+  "likely_cause": "The Wi-Fi comes and goes",
+  "first_try": "Turn Wi-Fi off and play offline tracks",
+  "next_try": "A loaded track is stored in full and keeps playing",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A laptop that keeps losing and finding a network can make Traktor behave oddly"
+  ],
+  "more_sources": [
+   "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf"
+  ]
+ },
+ {
+  "id": "sw2-rb-noexport",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-rb-noexport",
+  "symptom": "rekordbox streaming tracks cannot go to a stick, a sampler or EXPORT mode",
+  "likely_cause": "Not allowed for streaming",
+  "first_try": "Buy the file",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox Streaming Service Usage Guide",
+    "url": "https://cdn.rekordbox.com/files/20240910072120/rekordbox7.0.3_streaming_service_usage_guide_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-beatport",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-beatport",
+  "symptom": "Beatport in Traktor crashes, fails or loads nothing",
+  "likely_cause": "Connection, account or the app's stored data",
+  "first_try": "Play your own files",
+  "next_try": "Later, clear its folder. See the details",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro Beatport Integration Issues",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879393",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "cr-tr-start"
+  ],
+  "more_to_try": [
+   "Close Traktor. Find the Streaming folder under Native Instruments, Traktor in the app data. Copy the Beatport folder somewhere safe, then delete the original. Empty the trash on a Mac. Restart the computer, open Traktor and sign in to Beatport"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879393"
+  ]
+ },
+ {
+  "id": "sw2-tidal-dl",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-tidal-dl",
+  "symptom": "Engine DJ player says \"Track Download Failed. Please sign in to TIDAL\"",
+  "likely_cause": "The maker gives no cause. A fresh login fixes it",
+  "first_try": "OK, gear icon, LOG OUT, YES",
+  "next_try": "Source, TIDAL, then type the 5-digit code at link.tidal.com",
+  "sources": [
+   {
+    "title": "Engine DJ - Tidal Track Download Failed",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000820403",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-tidal-login",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-tidal-login",
+  "symptom": "Engine DJ player says TIDAL Login Failed after you changed the plan",
+  "likely_cause": "It holds the old plan",
+  "first_try": "Disconnect TIDAL in your Engine DJ profile on the web",
+  "next_try": "Connect it again there",
+  "sources": [
+   {
+    "title": "Engine DJ - TIDAL Login Failed dialog",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000854091",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-tidal-gray",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-tidal-gray",
+  "symptom": "Downloaded TIDAL tracks are gray on an Engine DJ player",
+  "likely_cause": "They were not checked online in time",
+  "first_try": "Connect to the internet",
+  "next_try": "Do it within 30 days or they are deleted",
+  "sources": [
+   {
+    "title": "Engine OS - TIDAL Offline Library FAQ",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000885642",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each device has to check in online from time to time"
+  ],
+  "other_causes": [
+   {
+    "cause": "Signed in with another account",
+    "how_to_tell": "The downloads are gone, not gray",
+    "what_to_do": "A new account deletes them"
+   }
+  ],
+  "more_to_try": [
+   "An account can hold downloads on 5 devices"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000885642"
+  ]
+ },
+ {
+  "id": "sw2-tidal-plan",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-tidal-plan",
+  "symptom": "TIDAL does not work in djay or DJUCED",
+  "likely_cause": "Wrong plan",
+  "first_try": "It needs an Individual plan with the DJ Extension",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Algoriddim: What streaming service options are available in djay",
+    "url": "https://help.algoriddim.com/topic/music-streaming/streaming-services",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: TIDAL information and troubleshooting",
+    "url": "https://www.djuced.com/kb/tidal-information-and-troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-streamwave",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-streamwave",
+  "symptom": "Streaming waveform does not match the sound. Engine DJ player",
+  "likely_cause": "Its stored analysis does not fit your quality setting",
+  "first_try": "Mix by ear",
+  "next_try": "Quick Source menu, three dots by the service, Re-analyze streaming track on deck",
+  "sources": [
+   {
+    "title": "Engine OS - Streaming Track Waveforms Out of Sync?",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000885643",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

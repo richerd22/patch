@@ -1,0 +1,178 @@
+[
+ {
+  "id": "sw2-layout",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-layout",
+  "symptom": "Decks, mixer or waveforms vanished",
+  "likely_cause": "A different layout",
+  "first_try": "rekordbox, View menu. Traktor, the layout menu at the top",
+  "next_try": "Mixxx, Skin Settings buttons. VirtualDJ, the layout menu",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixxx manual: User interface",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/user_interface",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Mixxx has buttons for waveforms, four decks and the mixer in Skin Settings"
+  ],
+  "more_sources": [
+   "https://manual.mixxx.org/2.5/en/chapters/user_interface"
+  ]
+ },
+ {
+  "id": "sw2-space",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-space",
+  "symptom": "Whole screen turned into the track list. rekordbox or Mixxx",
+  "likely_cause": "Space was hit",
+  "first_try": "Press Space again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox 7.0.5 Default Keyboard Shortcut Reference",
+    "url": "https://cdn.rekordbox.com/files/20241203185020/rekordbox7.0.5_default_keyboard_shortcut_reference_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixxx manual 2.4: Keyboard mapping table",
+    "url": "https://manual.mixxx.org/2.4/en/chapters/appendix/keyboard_mapping_table",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-keysdead",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-keysdead",
+  "symptom": "Keyboard shortcuts do nothing",
+  "likely_cause": "Caps Lock, or the wrong mode",
+  "first_try": "djay on Windows, turn Caps Lock off. rekordbox, use PERFORMANCE mode",
+  "next_try": "Serato, Playback Keys Use Shift is on, in an older manual",
+  "sources": [
+   {
+    "title": "djay Pro for Windows manual: Keyboard shortcuts",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-windows/settings/keyboard-mouse",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.0.5 Default Keyboard Shortcut Reference",
+    "url": "https://cdn.rekordbox.com/files/20241203185020/rekordbox7.0.5_default_keyboard_shortcut_reference_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "With that Serato option on, hold Shift or turn Caps Lock on. From the older manual"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "sw2-hidename",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-hidename",
+  "symptom": "VirtualDJ hides the title and artist",
+  "likely_cause": "hideSongInfo is on",
+  "first_try": "Turn it off in the options",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-map",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-map",
+  "symptom": "Buttons on the controller do the wrong thing",
+  "likely_cause": "Changed or wrong mapping",
+  "first_try": "VirtualDJ, Settings, Controllers, Factory default",
+  "next_try": "DJUCED, Settings, Mapping, pick the one you want, restart",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: Use a secondary controller mapping",
+    "url": "https://www.djuced.com/kb/how-to-install-and-or-use-a-secondary-controller-mapping-in-djuced/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "lc-ni-agent"
+  ]
+ },
+ {
+  "id": "sw2-trsettings",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-trsettings",
+  "symptom": "Traktor lost its look, mappings or audio setup",
+  "likely_cause": "Settings were changed or reset",
+  "first_try": "Preferences, Import, in the Traktor Pro 2 guide",
+  "next_try": "Pick a file from the Backup, Settings folder",
+  "sources": [
+   {
+    "title": "Native Instruments: How to Restore the TRAKTOR Layout and Settings from a Backup",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879522",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "If the file came from another computer, do not import the load and write folders",
+   "This does not bring back tracks and playlists. That is the collection"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879522"
+  ]
+ },
+ {
+  "id": "sw2-djuced-offline",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-djuced-offline",
+  "symptom": "DJUCED mixing features are limited",
+  "likely_cause": "No controller connected. The controller is the key",
+  "first_try": "Connect the controller, then start DJUCED",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DJUCED unlocks mode explained",
+    "url": "https://www.djuced.com/kb/djuced-unlocks-mode-explained/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

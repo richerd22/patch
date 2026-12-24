@@ -1,0 +1,150 @@
+[
+ {
+  "id": "ct2-export",
+  "url": "https://patch.cold.fyi/controllers/#ct2-export",
+  "symptom": "DDJ-FLX10 cannot control rekordbox",
+  "likely_cause": "rekordbox is in EXPORT mode",
+  "first_try": "Switch it to PERFORMANCE",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-practice",
+  "url": "https://patch.cold.fyi/controllers/#ct2-practice",
+  "symptom": "Serato is open with the controller plugged in, but shows no decks for it",
+  "likely_cause": "Serato does not see it. DJ Lite shows Practice mode, DJ Pro the offline player",
+  "first_try": "Check the USB cable",
+  "next_try": "Update Serato",
+  "sources": [
+   {
+    "title": "DDJ-FLX4 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX4_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DDJ-FLX10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DDJ-FLX10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-compmode",
+  "url": "https://patch.cold.fyi/controllers/#ct2-compmode",
+  "symptom": "All-in-one is plugged into the laptop and nothing happens. Mixstream Pro Go",
+  "likely_cause": "It is not in Computer Mode",
+  "first_try": "Swipe down, SOURCE, Computer Mode",
+  "next_try": "Windows needs its driver first",
+  "sources": [
+   {
+    "title": "Numark Mixstream Pro Go - Serato and Virtual DJ support",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000839982",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-s4standalone",
+  "url": "https://patch.cold.fyi/controllers/#ct2-s4standalone",
+  "symptom": "Kontrol S4 MK3 stops mixing outside gear once a laptop is on it",
+  "likely_cause": "It cannot be a standalone mixer and a Traktor controller at once",
+  "first_try": "Take the laptop off",
+  "next_try": "Or play the outside gear as Live Input in Traktor",
+  "sources": [
+   {
+    "title": "Native Instruments: My TRAKTOR KONTROL S4 MK3 No Longer Works in Standalone Mixer Mode",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879431",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-fwstuck",
+  "url": "https://patch.cold.fyi/controllers/#ct2-fwstuck",
+  "symptom": "PRIME 4 ignores the update from the computer",
+  "likely_cause": "It reads an update file on a stick first",
+  "first_try": "Take out every stick, then restart update mode",
+  "next_try": "Do not power it off while it says Updating",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME 4 firmware update instructions",
+    "url": "https://cdn.inmusicbrands.com/denondj/Prime4/Denon-DJ-PRIME-4-FW-Update-Instructions.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "After it restarts by itself, switch it off and on once more before use"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/denondj/Prime4/Denon-DJ-PRIME-4-FW-Update-Instructions.pdf"
+  ]
+ },
+ {
+  "id": "ct2-ns7fw",
+  "url": "https://patch.cold.fyi/controllers/#ct2-ns7fw",
+  "symptom": "NS7II died in the middle of an update",
+  "likely_cause": "The update did not finish",
+  "first_try": "Use another controller tonight",
+  "next_try": "There is a recovery start. See the details",
+  "sources": [
+   {
+    "title": "Numark NS7II - Firmware Update Procedure",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000835547",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The signs are no USB light when it is on and connected, and no computer sees it",
+   "Off, USB connected. Hold LOAD A, LOAD B and FWD and turn it on. When CUE on deck B flashes, press it. Then start the updater. Leave it alone until the updater says OK"
+  ],
+  "when_to_stop": [
+   "The maker says to update this one only if you need the DVS or the three-screen display"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000835547"
+  ]
+ },
+ {
+  "id": "ct2-rane-win",
+  "url": "https://patch.cold.fyi/controllers/#ct2-rane-win",
+  "symptom": "Rane driver will not finish installing on Windows",
+  "likely_cause": "Old Microsoft Visual C++ packages in the way",
+  "first_try": "Use another laptop tonight",
+  "next_try": "Remove them, then run the installer again. See the details",
+  "sources": [
+   {
+    "title": "Rane DJ FOUR, PERFORMER, ONE & ONE MKII - Windows Driver Issues",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000858209",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane One and Seventy-Two & Seventy-Two MKII - Driver Will Not Install",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000858210",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "ONE, ONE MKII, PERFORMER and FOUR. In Windows Apps, uninstall both Microsoft Visual C++ 2015-2022 Redistributable entries, x64 and x86. The Rane installer puts them back",
+   "Rane ONE, Seventy-Two and Seventy-Two MKII. The ones to remove are both Microsoft Visual C++ 2012 Redistributable entries, x64 and x86. The Rane installer puts them back"
+  ],
+  "more_sources": [
+   "https://support.rane.com/en/support/solutions/articles/69000858209",
+   "https://support.rane.com/en/support/solutions/articles/69000858210"
+  ]
+ }
+]

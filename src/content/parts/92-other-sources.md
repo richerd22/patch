@@ -16,5 +16,10 @@ When a row here is not enough, go to the maker. When the maker is silent, ask th
 | el-dmx | DMX, Art-Net and sACN, any make | [ENTTEC troubleshooting](https://support.enttec.com/) | [ControlBooth](https://www.controlbooth.com/) | fo-ent fo-cb |
 | el-ndi | NDI | [NDI network troubleshooting](https://docs.ndi.video/all/faq/troubleshooting-guides/networking-troubleshooting) | [Vizrt forums](https://forum.vizrt.com/index.php) | ndi-net fo-ndi |
 | el-obs | OBS and streaming | [YouTube: Troubleshoot your live stream](https://support.google.com/youtube/answer/2853835) | [OBS forum](https://obsproject.com/forum/) | yt-ts fo-obs |
+| el-live | Ableton Live | [Live manual, mixing](https://www.ableton.com/en/manual/mixing/) | - | la-lvmix |
+| el-qlab | QLab | [QLab manual, preparing your Mac](https://qlab.app/docs/v5/general/preparing-your-mac/) | - | la-q-mac |
+| el-mixxx | Mixxx | [Mixxx manual](https://manual.mixxx.org/2.5/en/chapters/user_interface) | - | sw2-mx-ui |
+| el-qlc | QLC+ | [QLC+ inputs and outputs](https://docs.qlcplus.org/v4/input-output) | [ControlBooth](https://www.controlbooth.com/) | lw2-qlc-io fo-cb |
+| el-mm | MadMapper | [MadMapper FAQ](https://docs.madmapper.com/madmapper/6/faqs) | - | vs-mm-fq |
 
 Some well known forums refused our reader, so they are not in the table. That says nothing about how good they are.

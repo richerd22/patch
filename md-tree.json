@@ -1,0 +1,134 @@
+[
+ {
+  "id": "md-t-in",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-t-in",
+  "ask": "Does the channel's input meter move?",
+  "yes": "go to md-t-solo: The signal reaches the desk",
+  "no": "Wrong socket, wrong patch, gain down, or a mic with no phantom. See the patch rows",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Ui24R user manual",
+    "url": "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-t-solo",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-t-solo",
+  "ask": "Is a solo or cue light on anywhere?",
+  "yes": "Clear all solos, then look again",
+  "no": "go to md-t-mute: Solos are clear",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Ui24R user manual",
+    "url": "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-t-mute",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-t-mute",
+  "ask": "Is the channel on, and are its mute group and DCA open?",
+  "yes": "go to md-t-fader: Not muted",
+  "no": "Open them. See the mute rows",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-t-fader",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-t-fader",
+  "ask": "Is the channel fader up, and is the channel sent to the main mix?",
+  "yes": "go to md-t-gate: It should pass",
+  "no": "Raise it, or switch the main LR assign on",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-t-gate",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-t-gate",
+  "ask": "Does it come back with the gate and insert off?",
+  "yes": "One of them was holding it. Set it again before you switch it on",
+  "no": "go to md-t-out: The channel is fine",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-t-out",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-t-out",
+  "ask": "Does the main output meter move?",
+  "yes": "The desk is sending. Look at the cable, amp and speakers",
+  "no": "The main is muted, down or patched to another socket",
+  "sources": [
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Ui24R user manual",
+    "url": "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

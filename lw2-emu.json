@@ -1,0 +1,157 @@
+[
+ {
+  "id": "lw2-mout",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-mout",
+  "symptom": "Output Error",
+  "likely_cause": "Another program is using the box or the network port",
+  "first_try": "Close the others. Rescan for devices",
+  "next_try": "Turn each output off and on again",
+  "sources": [
+   {
+    "title": "ENTTEC: EMU, DMX USB Pro and Art-Net troubleshooting",
+    "url": "https://support.enttec.com/dmx-software/emu/dmx-usb-proart-net-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-mopen",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-mopen",
+  "symptom": "EMU does not find an Open DMX USB",
+  "likely_cause": "EMU does not support that box",
+  "first_try": "Use QLC+ with it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "ENTTEC: EMU does not detect Open DMX USB",
+    "url": "https://support.enttec.com/dmx-software/emu/emu-does-not-detect-open-dmx-usb",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-mfree",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-mfree",
+  "symptom": "Second universe or MIDI control does not work",
+  "likely_cause": "Those are Premium. The free version has one universe",
+  "first_try": "Put tonight's lights on one universe",
+  "next_try": "Check your license under Settings",
+  "sources": [
+   {
+    "title": "ENTTEC EMU: free to download",
+    "url": "https://support.enttec.com/dmx-software/emu/emu-free-to-download-premium-is-optional",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Your Premium lapsed",
+    "how_to_tell": "Paid features vanished after a missed month",
+    "what_to_do": "They come back when you pay again. A perpetual license does not expire"
+   }
+  ],
+  "more_to_try": [
+   "The old DMXIS box works in free EMU, one universe, as it did before."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx-software/emu/emu-licensing",
+   "https://support.enttec.com/dmx-software/emu/emu-free-to-download-premium-is-optional"
+  ]
+ },
+ {
+  "id": "lw2-mdead",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-mdead",
+  "symptom": "The laptop with the license died",
+  "likely_cause": "Each license covers two computers",
+  "first_try": "Run the free version tonight",
+  "next_try": "Log in to ENTTEC, deactivate the old one, make an offline key for the new one",
+  "sources": [
+   {
+    "title": "ENTTEC EMU: licence on a dead laptop",
+    "url": "https://support.enttec.com/dmx-software/emu/how-to-transfer-emu-license-if-the-old-laptop-is-dead",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The site says suspended or inactive",
+    "how_to_tell": "ENTTEC says that can show during maintenance",
+    "what_to_do": "Ask support before you panic"
+   }
+  ],
+  "more_to_try": [
+   "The key is tied to the new computer's Hardware ID. Find it in EMU under Settings, License."
+  ],
+  "when_to_stop": [
+   "Once updates have lapsed, each of the two slots can move only once. If both are used, write to ENTTEC."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx-software/emu/how-to-transfer-emu-license-if-the-old-laptop-is-dead"
+  ]
+ },
+ {
+  "id": "lw2-mmidi",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-mmidi",
+  "symptom": "EMU hears only one of two MIDI controllers",
+  "likely_cause": "It takes one MIDI input and one channel at a time",
+  "first_try": "Pick the one you need",
+  "next_try": "Merge them in a MIDI utility",
+  "sources": [
+   {
+    "title": "ENTTEC EMU: MIDI",
+    "url": "https://support.enttec.com/dmx-software/emu/midi",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "You use the MIDI port on a USB Pro Mk2",
+    "how_to_tell": "EMU does not support it",
+    "what_to_do": "Use another MIDI interface"
+   }
+  ],
+  "more_to_try": [
+   "MIDI from another program on the same Mac needs the IAC Driver turned on in Audio MIDI Setup. Windows needs a virtual MIDI tool."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx-software/emu/midi"
+  ]
+ },
+ {
+  "id": "lw2-mmac",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-mmac",
+  "symptom": "EMU v26 acts strangely on an older Mac",
+  "likely_cause": "It is not tested on macOS 13 or earlier. Intel Macs on 14 have had trouble",
+  "first_try": "Use another computer tonight",
+  "next_try": "macOS 15 is fully supported",
+  "sources": [
+   {
+    "title": "ENTTEC EMU v26: supported macOS versions",
+    "url": "https://support.enttec.com/dmx-software/emu/emu-v26-supported-macos-versions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-maudio",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-maudio",
+  "symptom": "EMU does not react to music playing on the same computer",
+  "likely_cause": "It needs the sound routed to an input",
+  "first_try": "Loop a cable from a spare output to an input on your audio interface",
+  "next_try": "Or use a virtual audio driver and pick it in Preferences, Audio",
+  "sources": [
+   {
+    "title": "ENTTEC EMU: audio input",
+    "url": "https://support.enttec.com/dmx-software/emu/audio-input",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

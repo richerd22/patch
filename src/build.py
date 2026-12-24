@@ -17,7 +17,7 @@ content/deep/*.txt puts a tap-to-open section under a fault row. One block per r
     see: other-row other-row          (cause and first try are pulled from those rows)
 {=} means the same sources as the row. A line with no {} fails the strict build.
 """
-import datetime, glob, html, json, os, re, sys
+import datetime, glob, hashlib, html, json, os, re, sys
 import markdown
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import meta_pixel  # noqa: E402
@@ -36,6 +36,12 @@ STRICT = os.environ.get("STRICT") == "1"
 MAIL = "hello@thirdpolararch.com"
 E = lambda s: html.escape(str(s), quote=True)
 problems = []
+
+
+def cap(t):
+    """Capital first letter, except for names that are written small."""
+    w = re.split(r"[ ,.:]", t)[0]
+    return t if w != w.lower() or w in ("rekordbox", "djay", "disguise") else t[:1].upper() + t[1:]
 
 
 def J(p, default=None):
@@ -141,7 +147,7 @@ for f in sorted(glob.glob(f"{R}/deep/*.txt")):
         if not g:
             problems.append(f"{at} no source: {v[:60]}")
             continue
-        parts = [x.strip() for x in g.group(1).split("::")] if k == "also" else [g.group(1)]
+        parts = [cap(x.strip()) for x in g.group(1).split("::")] if k == "also" else [g.group(1)]
         if k == "also" and len(parts) != 3:
             problems.append(f"{at} also: needs cause :: how to tell :: what to do")
             continue
@@ -232,6 +238,8 @@ def table(kind, tid, title, lines, slug, refs):
             if i == 0:
                 inner = f'<span class="sym">{inner}</span><a class="rl" href="/{slug}/#{rid}" aria-label="Link to this row">link</a>'
             tds += f'<td data-h="{E(h)}"{" class=nm" if i == 0 else ""}>{inner}</td>'
+        if kind != "TREE":  # a bare dash is for wide tables; the phone layout leaves the line out
+            tds = re.sub(r'<td data-h="([^"]*)">-</td>', r'<td data-h="\1" class="nil">-</td>', tds)
         tds += f'<td data-h="Source" class="sc">{"".join(fn(k, refs) for k in good)}{note}</td>'
         dh, do = deep_html(rid, keys, refs)
         body += f'<tr id="{rid}"{' class="hasdeep"' if dh else ""}>{tds}</tr>{dh}'
@@ -243,7 +251,7 @@ def table(kind, tid, title, lines, slug, refs):
         pv = [plain(v) for v in vals]
         fault = cols[:4] == FAULT
         if kind != "TREE":
-            allrows.append({"i": rid, "c": slug, "s": pv[0], "w": pv[1] if len(pv) > 1 else "", "f": pv[2] if len(pv) > 2 else "", "n": " - ".join(pv[3:]), "k": 0 if fault else 1,
+            allrows.append({"i": rid, "z": [num(k) for k in good], "c": slug, "s": pv[0], "w": pv[1] if len(pv) > 1 else "", "f": pv[2] if len(pv) > 2 else "", "n": " - ".join(pv[3:]), "k": 0 if fault else 1,
                             "h": [] if fault else cols, **({"d": " ".join(x["cause"] for x in do["other_causes"])} if "other_causes" in do else {})})
     tables.append({"id": tid, "title": title, "slug": slug, "kind": kind.lower(), "rows": out, "columns": cols})
     cls = "tree" if kind == "TREE" else "rows"
@@ -267,8 +275,10 @@ def render(md, slug, refs):
             continue
         flush()
         i += 1
-        while not lines[i].strip():
+        while i < len(lines) and not lines[i].lstrip().startswith("|"):  # a line or two of intro may sit above the table
+            buf.append(lines[i])
             i += 1
+        flush()
         t = []
         while i < len(lines) and lines[i].lstrip().startswith("|"):
             t.append(lines[i])
@@ -358,7 +368,7 @@ def head(title, desc, path, ld=None, robots="index, follow, max-image-preview:la
 <meta name="theme-color" content="#101010"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}">
 <meta property="og:image" content="{SITE}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{{var t=localStorage.getItem('patch-theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 {lds}<style>{FONT_CSS}{CSS}</style></head><body><a class="skip" href="#main">Skip to the text</a>
@@ -390,12 +400,16 @@ def article_ld(title, desc, path):
             "image": SITE + "/og.png", "author": org, "publisher": org, "isPartOf": {"@type": "CreativeWork", "name": NAME, "url": SITE + "/"}}
 
 
+WRITTEN = {}
+
+
 def write(rel, text):
     p = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(p) or OUT, exist_ok=True)
     if rel.endswith(".html"):
         text = re.sub(r'</sup>(\s*)<sup class="fn">', r'</sup>\1<sup class="fn"><span class="fc" aria-hidden="true">,</span>', text)
         text = meta_pixel.inject(text, META_PIXEL)[0]
+    WRITTEN[rel] = text
     open(p, "w", encoding="utf-8").write(text)
 
 
@@ -450,19 +464,19 @@ def hub():
     used = {b for s in sections for b in s["buttons"]}
     btn = "".join(f'<button type="button" data-b="{E(b)}" aria-pressed="false">{E(b)}</button>' for b in cfg["buttons"] if b in used)
     chap = {s["slug"]: {"t": s["title"], "b": s["buttons"]} for s in sections}
-    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "description": d, "inLanguage": "en"}, article_ld(t, d, "/")]
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "description": d, "inLanguage": "en", "potentialAction": {"@type": "SearchAction", "target": SITE + "/?q={q}", "query-input": "required name=q"}}, article_ld(t, d, "/")]
     first = sections[0]
     body = f"""<main id="main" class="hub">
 <section class="hero"><h1 class="title">The <span>Patch</span></h1>
 <p class="dek">Something in the club just stopped working. Say what it is doing.</p>
 <div class="finder"><label class="sr" for="q">What is it doing?</label><input id="q" type="search" placeholder="no sound in headphones" autocomplete="off" enterkeyhint="search">
 <div class="btns" role="group" aria-label="Common symptoms">{btn}</div>
-<p class="cnt" id="cnt" aria-live="polite"></p><div id="res"></div>
+<p class="cnt" id="cnt" aria-live="polite"></p><div id="res"></div><div id="recent"></div>
 <noscript><p>Search needs JavaScript. The chapters below do not.</p></noscript></div>
-<p class="start"><a href="/{first['slug']}/">No idea where to look? {E(first['title'])}.</a></p></section>
+<p class="start"><a href="/{first['slug']}/">No idea where to look? {E(first['title'])}.</a></p><p class="off" id="off" hidden>Saved on this device. It opens with no signal.</p></section>
 <section class="back">{tracklist()}
 <p class="stats"><b>{NROWS}</b> rows · <b>{len(tables)}</b> tables · <b>{len(sections)}</b> pages · <b>{len(nsrc)}</b> sources, each opened before it was cited · as of {ASOF}</p></section>
-<script type="application/json" id="rows-data">{js_json({"r": allrows, "c": chap})}</script>
+<script type="application/json" id="rows-data">{js_json({"r": allrows, "c": chap, "z": {n: x["title"] for n, x in nsrc.items()}})}</script>
 </main>"""
     write("index.html", head(t, d, "/", ld) + body + foot())
 
@@ -507,6 +521,14 @@ def main():
     os.makedirs(f"{OUT}/fonts", exist_ok=True)
     for f in glob.glob(f"{HERE}/fonts/*.woff2"):
         open(f"{OUT}/fonts/{os.path.basename(f)}", "wb").write(open(f, "rb").read())
+    # offline: every page and font, under a name that changes when any page does
+    fonts = [f"/fonts/{n}.woff2" for *_, n in FONTS]
+    pages = ["/" + re.sub(r"index\.html$", "", k) for k in WRITTEN if k.endswith(".html")]
+    ver = "patch-" + hashlib.sha256("".join(WRITTEN[k] for k in sorted(WRITTEN) if k.endswith(".html")).encode()).hexdigest()[:12]
+    sw = open(os.path.join(HERE, "sw.js"), encoding="utf-8").read()
+    write("sw.js", sw.replace("__V__", ver).replace("__CORE__", js_json(["/", "/404.html"] + fonts[:2])).replace("__ALL__", js_json(sorted(pages) + fonts + ["/favicon.svg"])))
+    write("manifest.webmanifest", dump({"name": NAME, "short_name": NAME, "description": seo["description"], "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#101010", "theme_color": "#101010",
+                                        "icons": [{"src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}))
     # source keys into STATE.md, between markers
     sp = os.path.join(R, "STATE.md")
     if os.path.exists(sp):

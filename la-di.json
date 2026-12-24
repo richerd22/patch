@@ -1,0 +1,207 @@
+[
+ {
+  "id": "la-dibuzz",
+  "url": "https://patch.cold.fyi/live-acts/#la-dibuzz",
+  "symptom": "Buzz on a DI channel",
+  "likely_cause": "Ground loop",
+  "first_try": "Flip the ground lift on the DI",
+  "next_try": "Look for a power supply or transformer near the cable",
+  "sources": [
+   {
+    "title": "Radial ProDI user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Radial JDI Stereo user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2018/03/jdi-stereo-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A power supply or transformer is close to the cable",
+    "how_to_tell": "The ground lift does not cure it all",
+    "what_to_do": "Keep the two apart"
+   }
+  ],
+  "see_rows": [
+   "hb-find"
+  ],
+  "more_to_try": [
+   "A J48 has the same switch, and its transformer already isolates most loops"
+  ],
+  "more_sources": [
+   "https://www.radialeng.com/wp-content/uploads/2018/03/jdi-stereo-manual.pdf",
+   "https://www.radialeng.com/wp-content/uploads/2018/03/manual-j48.pdf"
+  ]
+ },
+ {
+  "id": "la-active",
+  "url": "https://patch.cold.fyi/live-acts/#la-active",
+  "symptom": "Active DI is dead, thin or scratchy",
+  "likely_cause": "No phantom, or not enough of it",
+  "first_try": "Phantom on at the desk",
+  "next_try": "On a J48, press the low-cut switch. The light comes on for a moment if 48 V is there",
+  "sources": [
+   {
+    "title": "Radial J48 user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2018/03/manual-j48.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some consoles can only give a few milliamps on phantom. Many active DIs run short on that and distort or sound thin"
+  ],
+  "more_to_try": [
+   "A passive DI needs no power and ignores phantom, so it is the quick swap"
+  ],
+  "more_sources": [
+   "https://www.radialeng.com/wp-content/uploads/2018/03/manual-j48.pdf",
+   "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf"
+  ]
+ },
+ {
+  "id": "la-hot",
+  "url": "https://patch.cold.fyi/live-acts/#la-hot",
+  "symptom": "Digital piano, sampler or active bass distorts",
+  "likely_cause": "Output is too strong for the DI",
+  "first_try": "Lower the desk gain, then press the -15 dB pad",
+  "next_try": "Set the gain again after the pad",
+  "sources": [
+   {
+    "title": "Radial J48 user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2018/03/manual-j48.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Radial ProDI user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk input is already clipping",
+    "how_to_tell": "The pad on the DI makes no difference",
+    "what_to_do": "Lower the gain first"
+   }
+  ],
+  "more_sources": [
+   "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf"
+  ]
+ },
+ {
+  "id": "la-dull",
+  "url": "https://patch.cold.fyi/live-acts/#la-dull",
+  "symptom": "Bass or guitar is dull through a laptop DI",
+  "likely_cause": "Passive pickup loaded by the wrong kind of box",
+  "first_try": "Use an instrument DI",
+  "next_try": "A piezo pickup with no preamp needs a DI with very high input impedance",
+  "sources": [
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Radial ProDI user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-nodi",
+  "url": "https://patch.cold.fyi/live-acts/#la-nodi",
+  "symptom": "No DI in the building",
+  "likely_cause": "Guitar straight into the desk",
+  "first_try": "A guitar cable straight into the mixer works up to about 6 m (20 ft)",
+  "next_try": "Any longer run needs a DI",
+  "sources": [
+   {
+    "title": "Radial ProDI user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-line",
+  "url": "https://patch.cold.fyi/live-acts/#la-line",
+  "symptom": "DI plugged into a line input is very quiet",
+  "likely_cause": "A DI puts out mic level",
+  "first_try": "Move it to a mic input",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Radial ProDI user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-boom",
+  "url": "https://patch.cold.fyi/live-acts/#la-boom",
+  "symptom": "Acoustic guitar booms or howls",
+  "likely_cause": "Body resonance in the lows",
+  "first_try": "Low-cut on, at the DI or the desk",
+  "next_try": "Roll off more bass on the channel",
+  "sources": [
+   {
+    "title": "Radial J48 user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2018/03/manual-j48.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: Microphone techniques for live sound",
+    "url": "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "la-acmic",
+   "mi-feedback"
+  ],
+  "more_to_try": [
+   "The J48 low-cut starts rolling off at 80 Hz"
+  ],
+  "more_sources": [
+   "https://www.radialeng.com/wp-content/uploads/2018/03/manual-j48.pdf"
+  ]
+ },
+ {
+  "id": "la-twice",
+  "url": "https://patch.cold.fyi/live-acts/#la-twice",
+  "symptom": "DI and mic on one instrument sound hollow together",
+  "likely_cause": "They are out of phase",
+  "first_try": "Flip polarity on one",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Radial J48 user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2018/03/manual-j48.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

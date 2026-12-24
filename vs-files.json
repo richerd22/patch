@@ -1,0 +1,353 @@
+[
+ {
+  "id": "vs-choppy",
+  "url": "https://patch.cold.fyi/video-software/#vs-choppy",
+  "symptom": "Clip stutters in Resolume",
+  "likely_cause": "It is not DXV, so the processor is doing the work",
+  "first_try": "Convert it to DXV with Alley",
+  "next_try": "Shut virus checkers and desktop utilities. Resolume says you do not need them running in a show",
+  "sources": [
+   {
+    "title": "Resolume: Preparing media",
+    "url": "https://resolume.com/support/en/preparing-media",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: DXV",
+    "url": "https://resolume.com/software/codec",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DXV is unpacked by the graphics card. Most other files are unpacked by the processor, which has other work to do."
+  ],
+  "other_causes": [
+   {
+    "cause": "You already converted, from an old DXV file",
+    "how_to_tell": "No better than before",
+    "what_to_do": "Making DXV2 into DXV3 High Quality gains nothing. Go back to the original"
+   }
+  ],
+  "see_rows": [
+   "vs-res-heavy",
+   "vs-disk"
+  ],
+  "more_to_try": [
+   "Resolume suggests a separate user account for shows, with less software starting up.",
+   "Keep sound separate, as WAV."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/preparing-media",
+   "https://resolume.com/support/en/rendering-to-dxv"
+  ]
+ },
+ {
+  "id": "vs-many",
+  "url": "https://patch.cold.fyi/video-software/#vs-many",
+  "symptom": "One H.264 clip is fine, three layers stutter",
+  "likely_cause": "H.264 is made for small files, not several big layers",
+  "first_try": "Keep H.264 to one or two layers",
+  "next_try": "Convert to HAP or the app's own codec",
+  "sources": [
+   {
+    "title": "VDMX: About Video Codecs",
+    "url": "https://docs.vidvox.net/vdmx/vdmx_video_codecs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Millumin: Recommendations",
+    "url": "https://help.millumin.com/docs/general/recommendations/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "H.264 gives the smallest files and the fewest movies at once. HAP files are bigger and made for real-time playback."
+  ],
+  "see_rows": [
+   "vs-choppy"
+  ],
+  "more_to_try": [
+   "VDMX's own page is happy with H.264 for one or two layers. From three HD layers up it says HAP."
+  ],
+  "more_sources": [
+   "https://docs.vidvox.net/vdmx/vdmx_video_codecs"
+  ]
+ },
+ {
+  "id": "vs-disk",
+  "url": "https://patch.cold.fyi/video-software/#vs-disk",
+  "symptom": "Large HAP files stutter",
+  "likely_cause": "The drive cannot read fast enough",
+  "first_try": "Play from the internal SSD, or a fast external RAID",
+  "next_try": "Play fewer at once",
+  "sources": [
+   {
+    "title": "Derivative: Hap",
+    "url": "https://docs.derivative.ca/Hap",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Millumin: Recommendations",
+    "url": "https://help.millumin.com/docs/general/recommendations/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: About Video Codecs",
+    "url": "https://docs.vidvox.net/vdmx/vdmx_video_codecs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The graphics card unpacks HAP. The files have a high data rate, so the usual limit is how fast the SSD can read."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a very high resolution or frame rate file",
+    "how_to_tell": "Smaller ones are smooth",
+    "what_to_do": "Ask for the file to be made with chunked encoding"
+   }
+  ],
+  "more_sources": [
+   "https://docs.derivative.ca/Hap"
+  ]
+ },
+ {
+  "id": "vs-alpha",
+  "url": "https://patch.cold.fyi/video-software/#vs-alpha",
+  "symptom": "Logo has a black box behind it",
+  "likely_cause": "The file has no transparency. Millumin's page says H.264 and HEVC do not support it",
+  "first_try": "Ask for ProRes 4444, HAP Alpha or DXV with alpha",
+  "next_try": "In Resolume, the Auto Mask effect turns black see-through. Adjust its Contrast",
+  "sources": [
+   {
+    "title": "Millumin: Recommendations",
+    "url": "https://help.millumin.com/docs/general/recommendations/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Rendering to DXV",
+    "url": "https://resolume.com/support/en/rendering-to-dxv",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Layers",
+    "url": "https://resolume.com/support/en/layers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The file has alpha but Resolume ignores it",
+    "how_to_tell": "Black box, and the clip's A toggle is off",
+    "what_to_do": "Turn it on"
+   },
+   {
+    "cause": "The file was converted to DXV without it",
+    "how_to_tell": "The original is fine",
+    "what_to_do": "Render again as With Alpha"
+   }
+  ],
+  "see_rows": [
+   "vs-halo"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/clips",
+   "https://resolume.com/support/en/rendering-to-dxv"
+  ]
+ },
+ {
+  "id": "vs-halo",
+  "url": "https://patch.cold.fyi/video-software/#vs-halo",
+  "symptom": "Dark or light edge round a cut-out",
+  "likely_cause": "The app is reading the transparency the wrong way",
+  "first_try": "In Resolume, change the clip's Alpha Type from Premultiplied to Straight",
+  "next_try": "Look at the clip's A toggle. Off means no transparency at all",
+  "sources": [
+   {
+    "title": "Resolume: Clips",
+    "url": "https://resolume.com/support/en/clips",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Transparent pictures are saved in two ways. Read one as the other and you get a halo at the edges."
+  ],
+  "more_to_try": [
+   "Going to a switcher, ProPresenter has the same choice, Straight or Premultiplied."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/clips",
+   "https://support.renewedvision.com/hc/en-us/articles/18435523006739-Alpha-Keying-in-ProPresenter"
+  ]
+ },
+ {
+  "id": "vs-codecpack",
+  "url": "https://patch.cold.fyi/video-software/#vs-codecpack",
+  "symptom": "Video apps misbehave after a codec pack went on",
+  "likely_cause": "Resolume says packs can do more harm than good",
+  "first_try": "Take the pack off. Resolume says do not install them",
+  "next_try": "Install only the codecs you use",
+  "sources": [
+   {
+    "title": "Resolume: Preparing media",
+    "url": "https://resolume.com/support/en/preparing-media",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-band",
+  "url": "https://patch.cold.fyi/video-software/#vs-band",
+  "symptom": "Stripes in a smooth fade",
+  "likely_cause": "Compression",
+  "first_try": "Render that one clip in DXV High Quality",
+  "next_try": "Leave the rest on Normal. High Quality doubles the file",
+  "sources": [
+   {
+    "title": "Resolume: Rendering to DXV",
+    "url": "https://resolume.com/support/en/rendering-to-dxv",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-skip",
+  "url": "https://patch.cold.fyi/video-software/#vs-skip",
+  "symptom": "Clip skips slightly as it plays",
+  "likely_cause": "Its frame rate does not match the project",
+  "first_try": "Render all clips at the project's rate",
+  "next_try": "Set the project to match the clips",
+  "sources": [
+   {
+    "title": "Notch: Importing videos",
+    "url": "https://manual.notch.one/2026.2/en/docs/learning/working-with-video/importing-videos/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Composition",
+    "url": "https://resolume.com/support/en/composition",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Rates that do not match can play back unevenly, with skips you can see."
+  ],
+  "more_to_try": [
+   "If most of your clips are 30, a 30 composition looks smoother than a struggling 60."
+  ],
+  "more_sources": [
+   "https://manual.notch.one/2026.2/en/docs/learning/working-with-video/importing-videos/",
+   "https://resolume.com/support/en/composition"
+  ]
+ },
+ {
+  "id": "vs-red",
+  "url": "https://patch.cold.fyi/video-software/#vs-red",
+  "symptom": "Clips are red and will not play in Resolume",
+  "likely_cause": "The files moved, or you changed laptop",
+  "first_try": "Click Relocate on the clip. It opens the Media Manager and saves the composition",
+  "next_try": "Point it at one missing file, then choose Fix All",
+  "sources": [
+   {
+    "title": "Resolume: Media manager",
+    "url": "https://resolume.com/support/en/media-manager",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The composition stores where each file was, not the file."
+  ],
+  "more_to_try": [
+   "Before you change laptop, use Collect Media. It copies the clips. It does not copy Advanced Output or presets, so copy the Resolume folder in Documents too."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/media-manager"
+  ]
+ },
+ {
+  "id": "vs-mac-perm",
+  "url": "https://patch.cold.fyi/video-software/#vs-mac-perm",
+  "symptom": "Files will not load in VDMX or cannot be relinked",
+  "likely_cause": "macOS has not given it access to that folder or drive",
+  "first_try": "Help menu, Check App Permissions",
+  "next_try": "Full Disk Access in Privacy and Security",
+  "sources": [
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-qt",
+  "url": "https://patch.cold.fyi/video-software/#vs-qt",
+  "symptom": "Video will not play in PowerPoint",
+  "likely_cause": "Format or codec",
+  "first_try": "Convert it to .mp4 with H.264 video and AAC sound",
+  "next_try": "Or add the missing codec. Microsoft says converting is easier",
+  "sources": [
+   {
+    "title": "Microsoft: PowerPoint cannot insert a video",
+    "url": "https://support.microsoft.com/article/acd46430-9e0c-4dca-9484-19cf0afdde7c",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "PowerPoint uses what the computer can already play. A file that works on the laptop it was made on may not work on this one."
+  ],
+  "see_rows": [
+   "vs-pp-swap"
+  ],
+  "more_to_try": [
+   "Microsoft says converting is easier than hunting for the missing codec."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/article/acd46430-9e0c-4dca-9484-19cf0afdde7c"
+  ]
+ },
+ {
+  "id": "vs-avg",
+  "url": "https://patch.cold.fyi/video-software/#vs-avg",
+  "symptom": "Media imports do nothing in ProPresenter, or give a blank slide",
+  "likely_cause": "AVG antivirus has blocked it as ransomware",
+  "first_try": "Allow ProPresenter in AVG",
+  "next_try": "Take it off the blocked list and import again",
+  "sources": [
+   {
+    "title": "Renewed Vision: AVG blocks media imports",
+    "url": "https://support.renewedvision.com/hc/en-us/articles/360053031553-AVG-blocks-media-imports-to-ProPresenter-7-on-Windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The import did work before",
+    "how_to_tell": "It stopped with no message",
+    "what_to_do": "AVG may have added it to the blocked list by itself"
+   }
+  ],
+  "more_sources": [
+   "https://support.renewedvision.com/hc/en-us/articles/360053031553-AVG-blocks-media-imports-to-ProPresenter-7-on-Windows"
+  ]
+ }
+]

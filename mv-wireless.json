@@ -1,0 +1,286 @@
+[
+ {
+  "id": "mv-wtest",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-wtest",
+  "symptom": "Wireless lights do nothing",
+  "likely_cause": "It could be the radio or the light",
+  "first_try": "Run one DMX cable to a light you can reach from the floor. If it works, the radio is the fault",
+  "next_try": "Read the link light, table below",
+  "sources": [
+   {
+    "title": "SoundSwitch: wireless DMX setup and troubleshooting",
+    "url": "https://support.inmusicstore.com/en/support/solutions/articles/69000865489-soundswitch-wireless-dmx-setup-and-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-nolink",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-nolink",
+  "symptom": "LumenRadio CRMX Outdoor receiver will not link",
+  "likely_cause": "It still belongs to another transmitter",
+  "first_try": "Hold the receiver's link button over 3 seconds until its RF Link light goes out",
+  "next_try": "Press the transmitter's link button once. It searches for 10 seconds",
+  "sources": [
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Aputure says a linked CRMX light listens only to that transmitter until it is unlinked or linked to another."
+  ],
+  "other_causes": [
+   {
+    "cause": "Two transmitters are linking in the same room",
+    "how_to_tell": "It links and then follows the wrong desk",
+    "what_to_do": "Link one at a time"
+   },
+   {
+    "cause": "Old W-DMX gear in the mix",
+    "how_to_tell": "CRMX Outdoor links with W-DMX G2, G3 and G4 transmitters on 2.4 GHz only",
+    "what_to_do": "Set the transmitter to 2.4 GHz"
+   }
+  ],
+  "more_to_try": [
+   "Aputure's order for its own lights: unlink in the CRMX menu, then power off and on and link again."
+  ],
+  "more_sources": [
+   "https://help.aputure.com/en/sidus-link-pro/troubleshooting-crmx-pairing",
+   "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf"
+  ]
+ },
+ {
+  "id": "mv-lostlink",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lostlink",
+  "symptom": "CRMX Outdoor receiver was linked, now RF Link is flashing fast",
+  "likely_cause": "It lost the signal",
+  "first_try": "Check the transmitter is on and its antenna is fitted",
+  "next_try": "Clear the path between them. People, water and snow all block it",
+  "sources": [
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet Professional W-DMX Micro: user manual",
+    "url": "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Fast flashing on the CRMX Outdoor covers two cases: linking now, or linked with the signal lost. If nobody is linking, it is lost."
+  ],
+  "other_causes": [
+   {
+    "cause": "The transmitter was power-cycled and sends a new key",
+    "how_to_tell": "Aputure's Sidus units can do this",
+    "what_to_do": "Link again"
+   },
+   {
+    "cause": "People, water or snow in the path",
+    "how_to_tell": "It worked in an empty room",
+    "what_to_do": "Clear the space between the two"
+   }
+  ],
+  "see_rows": [
+   "mv-unall",
+   "mv-wnoise"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+   "https://help.aputure.com/en/sidus-link-pro/troubleshooting-crmx-pairing",
+   "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf"
+  ]
+ },
+ {
+  "id": "mv-unall",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-unall",
+  "symptom": "Every wireless light dropped at once",
+  "likely_cause": "Someone may have held the transmitter's button. That unlinks all receivers that are on",
+  "first_try": "Power them all on and link them again",
+  "next_try": "It takes 3 seconds on CRMX Outdoor, 5 on the Chauvet W-DMX Micro T-1",
+  "sources": [
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet Professional W-DMX Micro: user manual",
+    "url": "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-steal",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-steal",
+  "symptom": "Your lights follow someone else's desk",
+  "likely_cause": "They linked to another transmitter while unlinked",
+  "first_try": "Unlink them, then link to yours",
+  "next_try": "Turn on only the ones you mean to link",
+  "sources": [
+   {
+    "title": "Chauvet Professional W-DMX Micro: user manual",
+    "url": "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Aputure: troubleshooting CRMX pairing",
+    "url": "https://help.aputure.com/en/sidus-link-pro/troubleshooting-crmx-pairing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the W-DMX Micro T-1, every receiver that is on and unlinked can link when a transmitter calls. In a building with two shows that can be the wrong one."
+  ],
+  "more_to_try": [
+   "Turn off the receivers you do not mean to link, then press."
+  ],
+  "more_sources": [
+   "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf"
+  ]
+ },
+ {
+  "id": "mv-somew",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-somew",
+  "symptom": "Some wireless lights answer, some do not",
+  "likely_cause": "The quiet ones may be out of range",
+  "first_try": "Move them closer or clear the line of sight",
+  "next_try": "Check each address",
+  "sources": [
+   {
+    "title": "Aputure: troubleshooting CRMX pairing",
+    "url": "https://help.aputure.com/en/sidus-link-pro/troubleshooting-crmx-pairing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Two lights share an address by mistake",
+    "how_to_tell": "They copy each other",
+    "what_to_do": "Give each its own"
+   },
+   {
+    "cause": "They need a second antenna",
+    "how_to_tell": "Only the far ones are quiet",
+    "what_to_do": "Add one nearer to them"
+   }
+  ],
+  "see_rows": [
+   "ln-addr"
+  ],
+  "more_sources": [
+   "https://help.aputure.com/en/sidus-link-pro/troubleshooting-crmx-pairing"
+  ]
+ },
+ {
+  "id": "mv-dfi",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dfi",
+  "symptom": "Chauvet D-Fi lights do nothing",
+  "likely_cause": "Channel or direction is wrong",
+  "first_try": "Set hub and lights to the same channel, 1 to 16",
+  "next_try": "Hub at the desk shows green to transmit. Hub at a light shows red to receive",
+  "sources": [
+   {
+    "title": "Chauvet DJ D-Fi Hub 2: user manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2025/10/D-Fi_Hub_2_UM_Rev3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The hub, the controller and every D-Fi light must be on the same channel. The light on the hub blinks when signal passes."
+  ],
+  "more_to_try": [
+   "Press Mode until the light shows the direction you need. At the desk, the controller goes into the hub's DMX input. At a light, the hub's DMX output goes to the light."
+  ],
+  "more_sources": [
+   "https://www.chauvetdj.com/wp-content/uploads/2025/10/D-Fi_Hub_2_UM_Rev3.pdf"
+  ]
+ },
+ {
+  "id": "mv-wifly",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-wifly",
+  "symptom": "ADJ WiFly receiver light is not green",
+  "likely_cause": "Its channel does not match the sender",
+  "first_try": "Set the same switches on both",
+  "next_try": "Keep it inside 500 feet with a clear view",
+  "sources": [
+   {
+    "title": "ADJ WiFly TransCeiver: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/wifly-transceiver.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-wnoise",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-wnoise",
+  "symptom": "Wireless works, then drops in and out",
+  "likely_cause": "Other radio gear, or things in the way",
+  "first_try": "Change the frequency or channel if yours allows it",
+  "next_try": "Go to a cable for the lights that matter",
+  "sources": [
+   {
+    "title": "SoundSwitch: wireless DMX setup and troubleshooting",
+    "url": "https://support.inmusicstore.com/en/support/solutions/articles/69000865489-soundswitch-wireless-dmx-setup-and-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "SoundSwitch says a room with heavy radio noise in one range may need another frequency. Test the light on a cable first, so you know it is the radio."
+  ],
+  "other_causes": [
+   {
+    "cause": "The signal is weak",
+    "how_to_tell": "Amber on a CRMX Outdoor is 20% quality",
+    "what_to_do": "Clear the path between the antennas"
+   }
+  ],
+  "see_rows": [
+   "mv-lostlink"
+  ],
+  "more_sources": [
+   "https://support.inmusicstore.com/en/support/solutions/articles/69000865489-soundswitch-wireless-dmx-setup-and-troubleshooting",
+   "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+   "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf"
+  ]
+ },
+ {
+  "id": "mv-linkdata",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-linkdata",
+  "symptom": "Link light is good, no control",
+  "likely_cause": "No DMX is reaching the transmitter",
+  "first_try": "Look at its DATA or DMX light. If off, check the cable into it",
+  "next_try": "Then the address on the light",
+  "sources": [
+   {
+    "title": "Chauvet Professional W-DMX Micro: user manual",
+    "url": "https://www.chauvetprofessional.com/wp-content/uploads/2018/01/W-DMX-Micro_UM_Rev1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "LumenRadio CRMX Outdoor: quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/LRONRFX1CRMX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

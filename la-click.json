@@ -1,0 +1,94 @@
+[
+ {
+  "id": "la-clickpa",
+  "url": "https://patch.cold.fyi/live-acts/#la-clickpa",
+  "symptom": "The room hears the click",
+  "likely_cause": "Click and tracks share one output",
+  "first_try": "Ableton: turn off the click track's Track Activator",
+  "next_try": "Send it to another output with the track's output chooser, if the interface has one",
+  "sources": [
+   {
+    "title": "Ableton manual: routing",
+    "url": "https://www.ableton.com/en/manual/routing-and-i-o/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ableton manual: mixing",
+    "url": "https://www.ableton.com/en/manual/mixing/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Outputs 3 and 4 are not in the chooser",
+    "how_to_tell": "The Audio Settings decide which outputs Live can use",
+    "what_to_do": "Open Configure from the chooser"
+   }
+  ],
+  "see_rows": [
+   "la-lchooser"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/manual/routing-and-i-o/"
+  ]
+ },
+ {
+  "id": "la-clickmet",
+  "url": "https://patch.cold.fyi/live-acts/#la-clickmet",
+  "symptom": "Ableton: the metronome is in the PA",
+  "likely_cause": "It is switched on",
+  "first_try": "Turn the metronome off in the control bar",
+  "next_try": "The Preview Volume knob sets how loud it is",
+  "sources": [
+   {
+    "title": "Ableton manual: recording",
+    "url": "https://www.ableton.com/en/manual/recording-new-clips/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-clickgone",
+  "url": "https://patch.cold.fyi/live-acts/#la-clickgone",
+  "symptom": "Ableton: no metronome",
+  "likely_cause": "It is off, or set to sound only while recording",
+  "first_try": "Switch it on and turn up the preview volume",
+  "next_try": "Untick Enable Only While Recording",
+  "sources": [
+   {
+    "title": "Ableton manual: recording",
+    "url": "https://www.ableton.com/en/manual/recording-new-clips/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-ltcpa",
+  "url": "https://patch.cold.fyi/live-acts/#la-ltcpa",
+  "symptom": "A harsh screech when a track starts",
+  "likely_cause": "Timecode audio is routed to speakers",
+  "first_try": "Mute that channel",
+  "next_try": "See timecode in the room",
+  "sources": [
+   {
+    "title": "QLab timecode cues",
+    "url": "https://qlab.app/docs/v5/networking/timecode-cues/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "LTC is a loud signal with a lot of high end. The QLab manual warns it can hurt hearing if it reaches speakers"
+  ],
+  "see_rows": [
+   "tc-pa"
+  ],
+  "more_sources": [
+   "https://qlab.app/docs/v5/networking/timecode-cues/"
+  ]
+ }
+]

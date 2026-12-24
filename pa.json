@@ -952,6 +952,235 @@
   ]
  },
  {
+  "id": "gf-bose-asleep",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-bose-asleep",
+  "symptom": "Bose L1 Pro is dead after a quiet spell",
+  "likely_cause": "AutoOff. It shuts down after four hours without use",
+  "first_try": "Press Standby",
+  "next_try": "Check the Mute button. White means muted",
+  "sources": [
+   {
+    "title": "Bose L1 Pro8 and L1 Pro16 owner's guide",
+    "url": "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-bose-fault",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-bose-fault",
+  "symptom": "Bose L1 Pro: Standby light flashes red",
+  "likely_cause": "Too hot",
+  "first_try": "Turn it off for 30 minutes",
+  "next_try": "Move it somewhere cooler with air around it. Steady red is a fault. Contact Bose",
+  "sources": [
+   {
+    "title": "Bose L1 Pro8 and L1 Pro16 owner's guide",
+    "url": "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The unit has shut itself down to cool. Thirty minutes is Bose's own figure."
+  ],
+  "other_causes": [
+   {
+    "cause": "It went to sleep",
+    "how_to_tell": "No light, no flashing",
+    "what_to_do": "Press Standby"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal-mute"
+  ],
+  "when_to_stop": [
+   "Hold Standby for ten seconds and it goes back to factory settings. Short press only."
+  ],
+  "more_sources": [
+   "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf"
+  ]
+ },
+ {
+  "id": "gf-ev-hot",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-ev-hot",
+  "symptom": "Electro-Voice EKX says AMP HOT!",
+  "likely_cause": "It is about to cut out or shut down",
+  "first_try": "Get it out of the sun and clear the back",
+  "next_try": "Switch it off to cool if you can. Still there once cool: contact Electro-Voice",
+  "sources": [
+   {
+    "title": "Electro-Voice EKX powered user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/Electro-Voice_EKX-12P_EKX-15P_EKX-15SP_EKX-18SP_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp has heated to the point where the speaker will cut out or shut down."
+  ],
+  "see_rows": [
+   "on-sun-speaker"
+  ],
+  "more_to_try": [
+   "A large LIMIT sign on the same screen is a different warning. Turn the master volume down."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/Electro-Voice_EKX-12P_EKX-15P_EKX-15SP_EKX-18SP_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "gf-db-prot",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-db-prot",
+  "symptom": "dBTechnologies DVA: yellow MUTE/PROT light stays on",
+  "likely_cause": "It has muted itself after a fault",
+  "first_try": "Turn it off at the mains for a few minutes and try again",
+  "next_try": "Still on: an authorized service center. Five seconds of it at switch-on is normal",
+  "sources": [
+   {
+    "title": "dBTechnologies DVA MS12 manual, lights and protection",
+    "url": "https://www.manualsdir.com/manuals/557429/db-technologies-dva-ms12.html?page=11",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Flashing means it is hot and has pulled the level down. Steady means it has muted itself."
+  ],
+  "other_causes": [
+   {
+    "cause": "Wrong mains voltage",
+    "how_to_tell": "The supply does not match the speaker",
+    "what_to_do": "Have the supply checked"
+   },
+   {
+    "cause": "READY lit with MUTE/PROT flashing fast",
+    "how_to_tell": "It still plays",
+    "what_to_do": "A smaller fault. It runs with less. Get it looked at if it is still there next time"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/557429/db-technologies-dva-ms12.html?page=11"
+  ]
+ },
+ {
+  "id": "gf-k-prot",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-k-prot",
+  "symptom": "Powersoft K amp shows PROT",
+  "likely_cause": "A short on that output is one cause",
+  "first_try": "Amp off. Check the speaker cable and connector",
+  "next_try": "It tries again every two seconds. After 50 tries it stays off until it is switched off and on",
+  "sources": [
+   {
+    "title": "Powersoft K Series user guide",
+    "url": "https://www.fullcompass.com/common/files/24274-PowersoftKSeriesUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp mutes that channel when the load draws too much current, waits two seconds and checks again."
+  ],
+  "other_causes": [
+   {
+    "cause": "The speaker load on that channel is too low in ohms",
+    "how_to_tell": "There is no short",
+    "what_to_do": "Whoever wired the rack works out the load"
+   }
+  ],
+  "see_rows": [
+   "pa-clip-flash",
+   "pa-restart"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/24274-PowersoftKSeriesUserGuide.pdf"
+  ]
+ },
+ {
+  "id": "gf-k-mute4",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-k-mute4",
+  "symptom": "Powersoft K amp is silent for a few seconds after switch-on",
+  "likely_cause": "Normal. It mutes for about four seconds",
+  "first_try": "Wait",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Powersoft K Series user guide",
+    "url": "https://www.fullcompass.com/common/files/24274-PowersoftKSeriesUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-lg-speakon",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-lg-speakon",
+  "symptom": "Lab.gruppen fP 6400: output bar moves, no sound",
+  "likely_cause": "A Speakon plug that is not locked",
+  "first_try": "Amp off, then push the plug in and lock it",
+  "next_try": "See whether the VHF protection is active",
+  "sources": [
+   {
+    "title": "Lab.gruppen fP 6400 manual, troubleshooting",
+    "url": "https://www.manualsdir.com/manuals/738593/labgruppen-fp-6400.html?page=18",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If the bar lights, Lab.gruppen says nothing is wrong with the amp."
+  ],
+  "other_causes": [
+   {
+    "cause": "The VHF protection is on",
+    "how_to_tell": "The amp shows it",
+    "what_to_do": "Something is sending very high frequencies into that input. Take it away"
+   }
+  ],
+  "see_rows": [
+   "pa-signal-nosound"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/738593/labgruppen-fp-6400.html?page=18"
+  ]
+ },
+ {
+  "id": "gf-lg-lowtherm",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-lg-lowtherm",
+  "symptom": "Lab.gruppen fP 6400 goes into thermal protection at a low level",
+  "likely_cause": "A short on the output",
+  "first_try": "Amp off. Check the speaker line for a short",
+  "next_try": "The short can be inside the speaker, when its coil gets hot",
+  "sources": [
+   {
+    "title": "Lab.gruppen fP 6400 manual, troubleshooting",
+    "url": "https://www.manualsdir.com/manuals/738593/labgruppen-fp-6400.html?page=18",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-lg-off",
+  "url": "https://patch.cold.fyi/pa-and-amps/#gf-lg-off",
+  "symptom": "Lab.gruppen fP 6400 is in protection with its power lights off",
+  "likely_cause": "Mains voltage is outside its range",
+  "first_try": "Tell whoever runs the power",
+  "next_try": "If it was put on three-phase by mistake it goes back to the supplier",
+  "sources": [
+   {
+    "title": "Lab.gruppen fP 6400 manual, troubleshooting",
+    "url": "https://www.manualsdir.com/manuals/738593/labgruppen-fp-6400.html?page=18",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
   "id": "pa-booth-only",
   "url": "https://patch.cold.fyi/pa-and-amps/#pa-booth-only",
   "symptom": "Room is fine, booth monitor is silent",

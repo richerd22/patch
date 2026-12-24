@@ -1,0 +1,327 @@
+[
+ {
+  "id": "vs-mad-bpm",
+  "url": "https://patch.cold.fyi/video-software/#vs-mad-bpm",
+  "symptom": "MadMapper animations have stopped",
+  "likely_cause": "The BPM is at zero",
+  "first_try": "Master tab, Global BPM to manual, 120",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "MadMapper: Troubleshooting",
+    "url": "https://docs.madmapper.com/madmapper/6/15.-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-mad-bg",
+  "url": "https://patch.cold.fyi/video-software/#vs-mad-bg",
+  "symptom": "MadMapper shows your photo in the editor, output is black",
+  "likely_cause": "The background image is only a guide",
+  "first_try": "Load real content on the surfaces",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "MadMapper: Troubleshooting",
+    "url": "https://docs.madmapper.com/madmapper/6/15.-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The background image is only for the preview. With no content loaded the output stays black."
+  ],
+  "more_to_try": [
+   "Guide lines not showing on the wall: turn on Show Info in the Output menu."
+  ],
+  "more_sources": [
+   "https://docs.madmapper.com/madmapper/6/15.-troubleshooting"
+  ]
+ },
+ {
+  "id": "vs-mad-cam",
+  "url": "https://patch.cold.fyi/video-software/#vs-mad-cam",
+  "symptom": "MadMapper stopped opening a camera",
+  "likely_cause": "It crashed once on that camera and will not try again",
+  "first_try": "Clear it with the Terminal command on MadMapper's help page, then restart MadMapper",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "MadMapper: Troubleshooting",
+    "url": "https://docs.madmapper.com/madmapper/6/15.-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-mad-obs",
+  "url": "https://patch.cold.fyi/video-software/#vs-mad-obs",
+  "symptom": "MadMapper crashes on opening, on Windows with OBS installed",
+  "likely_cause": "OBS Game Capture hook",
+  "first_try": "Uninstall OBS and restart",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "MadMapper: Troubleshooting",
+    "url": "https://docs.madmapper.com/madmapper/6/15.-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-mac-full",
+  "url": "https://patch.cold.fyi/video-software/#vs-mac-full",
+  "symptom": "Fullscreen goes wrong on a Mac with two screens",
+  "likely_cause": "Displays have separate Spaces is set the wrong way for that app",
+  "first_try": "Check the setting for your app in the table below",
+  "next_try": "Log out and in after changing it",
+  "sources": [
+   {
+    "title": "Synesthesia: Troubleshooting",
+    "url": "https://app.synesthesia.live/docs/faq/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Derivative: Window COMP",
+    "url": "https://docs.derivative.ca/Window_COMP",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VDMX: troubleshooting",
+    "url": "https://docs.vidvox.net/vdmx_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Millumin: FAQ",
+    "url": "https://help.millumin.com/docs/general/faq/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With separate Spaces on, each screen is its own desktop with its own menu bar. Some apps want that and some want one big desktop."
+  ],
+  "other_causes": [
+   {
+    "cause": "The app's own window was maximised",
+    "how_to_tell": "The other screen goes black at that moment",
+    "what_to_do": "Do not maximise it, or turn the setting on"
+   }
+  ],
+  "see_rows": [
+   "vs-res-pile"
+  ],
+  "more_sources": [
+   "https://docs.vidvox.net/vdmx_troubleshooting.html",
+   "https://docs.madmapper.com/madmapper/6/15.-troubleshooting"
+  ]
+ },
+ {
+  "id": "vs-td-perf",
+  "url": "https://patch.cold.fyi/video-software/#vs-td-perf",
+  "symptom": "TouchDesigner shows its network on the big screen",
+  "likely_cause": "It is not in Perform Mode",
+  "first_try": "F1",
+  "next_try": "Esc leaves it. If it does not, Shift and Esc",
+  "sources": [
+   {
+    "title": "Derivative: Perform Mode",
+    "url": "https://docs.derivative.ca/Perform_Mode",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Perform Mode opens on the laptop",
+    "how_to_tell": "Right window, wrong screen",
+    "what_to_do": "Check the monitor setting in the Window COMP"
+   }
+  ],
+  "see_rows": [
+   "vs-td-slow"
+  ],
+  "more_to_try": [
+   "Set which window opens in Perform Mode under Edit, Window Placement."
+  ],
+  "more_sources": [
+   "https://docs.derivative.ca/Window_COMP",
+   "https://docs.derivative.ca/Perform_Mode"
+  ]
+ },
+ {
+  "id": "vs-td-grey",
+  "url": "https://patch.cold.fyi/video-software/#vs-td-grey",
+  "symptom": "Black picture with a gray square, bottom right, in TouchDesigner",
+  "likely_cause": "The movie did not open in time",
+  "first_try": "Raise File Open Timeout",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Derivative: Movie File In TOP",
+    "url": "https://docs.derivative.ca/Movie_File_In_TOP",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-td-slow",
+  "url": "https://patch.cold.fyi/video-software/#vs-td-slow",
+  "symptom": "TouchDesigner drops frames",
+  "likely_cause": "Graphics card or processor",
+  "first_try": "Drop the render resolution to something tiny. If it speeds up, it is the graphics card",
+  "next_try": "Raise Pre-Read Frames if only movies stutter",
+  "sources": [
+   {
+    "title": "Derivative: Optimize",
+    "url": "https://docs.derivative.ca/Optimize",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Derivative: Movie File In TOP",
+    "url": "https://docs.derivative.ca/Movie_File_In_TOP",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The two processors fail in different ways, so find out which one first. The Performance Monitor lists what takes longest."
+  ],
+  "see_rows": [
+   "vs-disk"
+  ],
+  "more_sources": [
+   "https://docs.derivative.ca/Optimize"
+  ]
+ },
+ {
+  "id": "vs-syn-black",
+  "url": "https://patch.cold.fyi/video-software/#vs-syn-black",
+  "symptom": "Some Synesthesia scenes are black",
+  "likely_cause": "No sound coming in, or no media picked",
+  "first_try": "Check the audio input. The whole indicator glowing red means no signal",
+  "next_try": "Pick a clip for the scene",
+  "sources": [
+   {
+    "title": "Synesthesia: Troubleshooting",
+    "url": "https://app.synesthesia.live/docs/faq/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Synesthesia: Audio",
+    "url": "https://app.synesthesia.live/docs/faq/audio.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Scenes there are drawn from sound. In silence some of them have nothing to draw."
+  ],
+  "other_causes": [
+   {
+    "cause": "One scene only",
+    "how_to_tell": "Red lines in its console, at the bottom of the edit panel",
+    "what_to_do": "The scene has an error. It is not your sound or media"
+   }
+  ],
+  "more_to_try": [
+   "A green line shows the incoming level. Under 1 percent is too quiet. Stuck at 100 is too loud."
+  ],
+  "more_sources": [
+   "https://app.synesthesia.live/docs/faq/troubleshooting.html",
+   "https://app.synesthesia.live/docs/faq/audio.html"
+  ]
+ },
+ {
+  "id": "vs-syn-slow",
+  "url": "https://patch.cold.fyi/video-software/#vs-syn-slow",
+  "symptom": "Synesthesia looks choppy",
+  "likely_cause": "The scene is too heavy for the graphics chip",
+  "first_try": "Lower the resolution in Settings",
+  "next_try": "Pick a simpler scene. Cool the laptop",
+  "sources": [
+   {
+    "title": "Synesthesia: Troubleshooting",
+    "url": "https://app.synesthesia.live/docs/faq/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "vs-res-heavy"
+  ],
+  "more_to_try": [
+   "Close other apps that use the graphics chip."
+  ],
+  "more_sources": [
+   "https://app.synesthesia.live/docs/faq/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "vs-notch-load",
+  "url": "https://patch.cold.fyi/video-software/#vs-notch-load",
+  "symptom": "Output pauses when a Notch block loads in Resolume",
+  "likely_cause": "Loading holds everything up",
+  "first_try": "Show each block once before doors",
+  "next_try": "The Resolume plugin is unofficial",
+  "sources": [
+   {
+    "title": "Notch: Using Notch in Resolume",
+    "url": "https://manual.notch.one/2026.2/en/docs/workflows/working-with-media-servers/blocks/using-notch-in-resolume/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A block loads the first time it is shown, not when you open the project."
+  ],
+  "more_to_try": [
+   "Do it again each time the project is reopened."
+  ],
+  "more_sources": [
+   "https://manual.notch.one/2026.2/en/docs/workflows/working-with-media-servers/blocks/using-notch-in-resolume/"
+  ]
+ },
+ {
+  "id": "vs-mil-once",
+  "url": "https://patch.cold.fyi/video-software/#vs-mil-once",
+  "symptom": "Millumin clip ends and the screen goes black",
+  "likely_cause": "Loop mode is Once (stop)",
+  "first_try": "Set it to Once (freeze) or Infinite",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Millumin: Medias",
+    "url": "https://help.millumin.com/docs/playback/medias/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-mil-exit",
+  "url": "https://patch.cold.fyi/video-software/#vs-mil-exit",
+  "symptom": "Millumin output vanished after a key press",
+  "likely_cause": "Cmd and F leaves fullscreen",
+  "first_try": "Turn the output back on in the Output panel. Cmd and ; opens it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Millumin: Outputs",
+    "url": "https://help.millumin.com/docs/display/outputs/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

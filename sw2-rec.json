@@ -1,0 +1,175 @@
+[
+ {
+  "id": "sw2-norec",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-norec",
+  "symptom": "Record is gray or refused. djay, rekordbox or DJUCED",
+  "likely_cause": "A streaming track is loaded",
+  "first_try": "Load only your own files",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "djay Pro for Mac manual: Recording a mix",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/mixing/recording/recording",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox Streaming Service Usage Guide",
+    "url": "https://cdn.rekordbox.com/files/20240910072120/rekordbox7.0.3_streaming_service_usage_guide_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: TIDAL information and troubleshooting",
+    "url": "https://www.djuced.com/kb/tidal-information-and-troubleshooting/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DJUCED says its contract with TIDAL does not let it record the service"
+  ],
+  "see_rows": [
+   "sw2-rb-rec"
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/tidal-information-and-troubleshooting/"
+  ]
+ },
+ {
+  "id": "sw2-rb-rec",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-rb-rec",
+  "symptom": "rekordbox will not record the mix",
+  "likely_cause": "Your plan or gear does not allow it, or it is in EXPORT mode",
+  "first_try": "Switch to PERFORMANCE mode with the controller connected",
+  "next_try": "EXPORT mode records only an outside input",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The rekordbox website lists which plans and gear can record"
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "sw2-tr-recsil",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-tr-recsil",
+  "symptom": "Traktor recording is silent",
+  "likely_cause": "The recorder listens to the wrong source",
+  "first_try": "Preferences, Mix Recorder, Source, Internal",
+  "next_try": "That is for mixing inside Traktor. With an outside mixer use External",
+  "sources": [
+   {
+    "title": "Native Instruments: Recording in Internal Mixer Mode in TRAKTOR",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879501",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-dc-recgone",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-dc-recgone",
+  "symptom": "DJUCED on Windows recorded and there is no file",
+  "likely_cause": "Antivirus blocked it",
+  "first_try": "Look in Music, DJUCED, Records, Mix",
+  "next_try": "Let DJUCED through the antivirus",
+  "sources": [
+   {
+    "title": "DJUCED: My recording files are not saved",
+    "url": "https://www.djuced.com/kb/my-recordings-files-are-not-saved-what-can-i-do/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The maker names Avast and NOD32. It says DJUCED also needs to be installed on an administrator account"
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/my-recordings-files-are-not-saved-what-can-i-do/"
+  ]
+ },
+ {
+  "id": "sw2-analyzing",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-analyzing",
+  "symptom": "Traktor skips while you play",
+  "likely_cause": "It is analyzing tracks",
+  "first_try": "Stop the analysis",
+  "next_try": "Analyze before the gig",
+  "sources": [
+   {
+    "title": "Native Instruments: Playback Skips While Analyzing Tracks",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879506",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-stemslow",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-stemslow",
+  "symptom": "Stems take a long time in Traktor",
+  "likely_cause": "It makes a stem file first. That takes one to two thirds of the track's length",
+  "first_try": "Do it before the set",
+  "next_try": "Right-click the status bar to cancel",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-rbstems",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-rbstems",
+  "symptom": "Stems take a long time in rekordbox 7.3",
+  "likely_cause": "It is set to favor sound quality",
+  "first_try": "Preferences, STEMS Analysis Process, Prioritize speed",
+  "next_try": "Do it before the set",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-enstems",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-enstems",
+  "symptom": "Stems do nothing on an Engine DJ player",
+  "likely_cause": "No license, or the track was not rendered",
+  "first_try": "Play without them",
+  "next_try": "Render in Engine DJ 4.2 or later on a computer. Only the PRIME 4+ has the license free",
+  "sources": [
+   {
+    "title": "Engine DJ - 4.2 Stems FAQ",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000862792",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The license is bought once and follows your Engine DJ profile. Sign in on the player"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000862792"
+  ]
+ }
+]

@@ -36,6 +36,12 @@ This chapter tells you what happened and who fixes it. It does not tell you how 
 | up-noon | UPS will not turn on | It is not getting mains, or the battery is worn out | Check it is plugged into a socket that works | Wait ten seconds between off and on. The switch is built to stop fast switching | cyb2 |
 | up-half | Half of what is on the UPS died | Those plugs were in the surge-only sockets | Look at the labels by the sockets | Move what matters to the battery side | cyb2 |
 | up-beep | UPS beeps | It is on battery, overloaded, or the battery is nearly empty | Read its screen | On battery, save your work and turn gear off. On overload, unplug something | cyb2 |
+| gf-tl-beep | Tripp Lite UPS gives four short beeps, a pause, then again | It is running on battery | Save your work and turn off what you can | MUTE/TEST silences it. A beep that never stops means the battery is nearly out, and that one cannot be silenced | gf-fa1 |
+| gf-tl-fault | Tripp Lite UPS shows FAULT after its self-test and beeps once a minute | Too much is plugged into its battery sockets | Unplug something from the battery sockets and run the test again | Hold MUTE/TEST two seconds to run it | gf-fa1 |
+| gf-tl-replace | Tripp Lite UPS shows REPLACE after its self-test | Battery is flat or worn out | Leave it charging for 24 hours and test again | Still there: a new battery, fitted by qualified service | gf-fa1 |
+| gf-tl-online | Tripp Lite SmartOnline: OVERLOAD red and a steady alarm | Too much load | Unplug something at once | If you leave it, it goes to bypass. In bypass there is no battery behind you | gf-fa2 |
+| gf-tl-short | Tripp Lite SmartOnline: OVERLOAD is flashing | A short in something plugged into it | Take what caused the short off the UPS | - | gf-fa2 |
+| gf-tl-bypass | Tripp Lite SmartOnline: BYPASS keeps flashing | Internal fault, overload or heat | Take load off. Clear the vents and check the fan turns | Restart it. If it comes back, the maker | gf-fa2 |
 
 [[TABLE:generator|Generators]]
 
@@ -47,6 +53,21 @@ This chapter tells you what happened and who fixes it. It does not tell you how 
 | gn-indoors | Someone wants it in a doorway or under the stage | Exhaust has carbon monoxide. You cannot see it or smell it | Outside only. This one's manual says at least 20 feet (about 6 m) from people and structures, exhaust pointed away | It can kill in minutes, even with doors and windows open | hf-gen |
 | gn-parallel | Someone wants to feed the building from it | It can feed back into the street and electrocute people working on the lines | Do not | Only a qualified electrician, with the generator isolated from the mains | hf-gen iet-temp |
 | gn-earth | Tingle from metal on generator power | It may not be earthed as it should be | Stop using it | A licensed electrician. What is needed depends on the set and the local rules | hf-gen iet-temp hse-inde |
+| gf-hon-over | Honda EU2200i: red overload light on, green output light off, engine still running | Too much load, or a short in something plugged in. It cuts the output after about four seconds | The operator checks the load, stops the engine and starts it again | Check the cooling air inlet. Keep the load under 2.2 kVA | gf-heu |
+| gf-hon-blink | Honda EU2200i: red overload light keeps blinking | A fault in its inverter | It goes to a Honda dealer | - | gf-heu |
+| gf-hon-oil | Honda EU2200i stops with the Oil Alert light on | Low oil | Operator checks the oil first | The same light comes on after a carbon monoxide stop | gf-heu |
+| gf-hon-co | Honda EU2200i stops and CO ALARM flashes | Carbon monoxide built up around it | Everyone out of that area at once, into fresh air. Anyone who feels ill needs medical help now | It goes to a well-ventilated spot outdoors before it runs again. Do not tent or cover it | gf-heu |
+| gf-hon-rain | It starts to rain on the generator | Honda says not to use it in rain or snow. Wet, it can electrocute someone | Operator shuts it down | Do not put a tent or boards over it to keep it running | gf-heu |
+
+[[TABLE:gf-station|Battery power stations]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| gf-eco-over | EcoFlow DELTA Pro: overload icon flashing, sockets dead | Too much plugged in | Take off what overloaded it and restart the unit | Stay within its rated power | gf-ecodp |
+| gf-eco-hot | EcoFlow DELTA Pro: high temperature icon flashing | It is too hot to carry on | Check nothing blocks the fan inlet and outlet | It comes back by itself when it has cooled | gf-ecodp |
+| gf-eco-cold | EcoFlow DELTA Pro will not charge on a cold night | Battery is too cold | Get it somewhere warmer | Charging comes back above 5 C (41 F), output above -12 C (10 F) | gf-ecodp |
+| gf-eco-stays | EcoFlow DELTA Pro alarm is still there after a restart | A fault inside | Stop using it. Do not charge it or run anything from it | EcoFlow | gf-ecodp |
+| gf-eco-rain | EcoFlow DELTA 2 Max at an outdoor party and it starts to rain | It is not for use in the rain | Stop using it and get it somewhere dry | If there is water inside, do not use it or turn it on again. Call EcoFlow | gf-ecod2 |
 
 ### Who does what
 

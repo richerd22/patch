@@ -1,0 +1,271 @@
+@ct2-nopower
+also: The unit is fine but the supply is too small :: lights come on, then IN and OUT flash :: use a 9 V 3 A supply {=}
+
+@ct2-inout
+why: The controller has power, but not enough to run. It says so with those buttons {=}
+
+@ct2-sleep
+why: The unit goes to standby after a set time. A DDJ-GRV6 and DDJ-REV7 count time without sound, a DDJ-FLX10 time without sound or controls {=}
+
+@ct2-btpop
+why: USB power from a phone is too small for the unit and its lights {=}
+
+@ct2-linein
+why: Each deck has a switch on the front, Engine to the left and Line to the right. On Line all deck controls and lights are off {=}
+
+@ct2-inputsw
+also: Two computers are connected :: one of them is silent on this channel :: move the switch to the other letter {=}
+fix: On a DDJ-FLX10, channels 1 and 2 have LINE only. Channels 3 and 4 have PHONO/LINE {ct2-ddj-flx10}
+
+@ct2-filterkill
+fix: Go channel by channel: fader, filter, EQ, gain. All to a normal position {=}
+see: eq-killed
+
+@ct2-btphone
+why: On Bluetooth the sound comes from the phone or tablet. The master, headphones and mic on the unit are silent {=}
+
+@ct2-btpair
+why: The DJ app talks to it as a MIDI device. The phone's own pairing list does not do that {=}
+
+@ct2-double
+why: Serato can play to the controller and to the computer's own output at the same time. If the controller is also the computer's output you hear both {=}
+see: ns-laptop-itself
+
+@ct2-weakphones
+also: Low impedance headphones :: another pair is louder :: use a pair of 32 ohms or more {ct2-ddj-rev1}
+
+@ct2-zone
+why: In that mode deck 4 plays a list for another room. Its sound skips channel 4 of the mixer {=}
+
+@ct2-cfx
+also: The channel is on a line input :: an outside player is the source :: only the filter works there {=}
+
+@ct2-clicks
+see: co-rate
+
+@ct2-hover
+why: The wheel is a touch sensor. A hand very close counts as a touch {=}
+
+@ct2-s3sens
+why: Level 6 is the factory setting. 0 is the least sensitive, 9 the most {=}
+fix: Put the latest firmware on it first, at home {=}
+fix: Close Traktor and unplug USB. Hold SYNC and KEYLOCK on the right deck and plug it in. Turn the BROWSE knob of the wheel you want {=}
+fix: To save on an S2 MK3 press MIC. On an S3 hold PLAY for 5 seconds {=}
+
+@ct2-oldjog
+also: The top plate came loose :: it rocks or lifts :: play with sync and the buttons, and have it reseated after the show {=}
+
+@ct2-cutout
+fix: To rule out extension cords and surge protectors, plug straight into the wall outlet {=}
+fix: Update the firmware on another day {=}
+see: co-hub
+
+@ct2-slowstart
+why: Moving every control makes sure the unit and Serato are talking properly {=}
+
+@ct2-12pitch
+fix: TWELVE. Hold all three pitch range buttons while you switch it on. Move the slider fully down, fully up, then to the center. Press the three buttons again. Switch it off and on {=}
+fix: TWELVE MKII. Hold the 8% and 16% buttons while you switch it on, until the screen says Test Mode. Slide left, right, center. Press 8% and 50%. Switch it off and on {=}
+
+@ct2-12usb
+fix: The button stops flashing and the small screen goes dark when the choice is taken {=}
+
+@ct2-xfprime2
+why: From version 2.1.0 the switch in the menu was removed, because there is a real one on the front {=}
+also: Both assign switches on the front are on Thru :: version 2.1.0 or later :: that is how you turn the crossfader off there. Set them to left and right {=}
+
+@ct2-cutlag
+why: It is the small distance at each end where the deck stays silent {ct2-ddj-rev1}
+fix: Rane FOUR has one for each side, CUT IN LEFT and CUT IN RIGHT, 0 to 10. The factory setting is 3 {ct2-rane-four}
+
+@ct2-one2dead
+fix: The tool comes with the Mac driver. Serato must stay closed or the calibration fails {=}
+
+@ct2-scratchcal
+stop: The mixer has to be opened to reach the button. Not at the gig, and not with power on {=}
+
+@ct2-takeover
+why: The app waits so the speed or level does not jump. This is normal {=}
+see: mx-xfader
+
+@ct2-knobdrift
+fix: S2 MK3 and S3 cannot be recalibrated. On an S4 MK3 only the EQ and FX knobs can {=}
+
+@ct2-crackle
+why: Dirt between the contacts. Cleaning needs the faceplate off {=}
+stop: Not during a show. The power has to be off and unplugged first. If you are not used to it, give it to a repairer {=}
+
+@ct2-midimode
+why: In this mode the unit stays a general MIDI controller even when the DJ app is running {=}
+fix: On a DDJ-XP2 the setting is under PAD MODE 3 in its Utilities mode. Pad 3 is automatic, pad 7 is always general MIDI {ct2-ddj-xp2}
+
+@ct2-lightshow
+fix: On a DDJ-FLX4 the choices are off, 1, 5 and 10 minutes. It ships on 10 {ct2-ddj-flx4}
+
+@ct2-mixdemo
+fix: Hold PROG. Turn PARAMETER until PWR ON DEMO shows, and press PARAMETER so the text flashes. Turn it to OFF and press again. Release PROG. Do the same on the other deck {=}
+fix: PWR ON PLAY is in the same menu. It plays a disc left in the deck at the next power on {=}
+
+@ct2-triangle
+fix: On an S4 MK3 the main and headphone reason does not apply {=}
+see: co-rate
+
+@ct2-ns7fw
+fix: The signs are no USB light when it is on and connected, and no computer sees it {=}
+fix: Off, USB connected. Hold LOAD A, LOAD B and FWD and turn it on. When CUE on deck B flashes, press it. Then start the updater. Leave it alone until the updater says OK {=}
+stop: The maker says to update this one only if you need the DVS or the three-screen display {=}
+
+@ct2-fwstuck
+fix: After it restarts by itself, switch it off and on once more before use {=}
+
+@ct2-rane-win
+fix: ONE, ONE MKII, PERFORMER and FOUR. In Windows Apps, uninstall both Microsoft Visual C++ 2015-2022 Redistributable entries, x64 and x86. The Rane installer puts them back {ct2-a858209}
+fix: Rane ONE, Seventy-Two and Seventy-Two MKII. The ones to remove are both Microsoft Visual C++ 2012 Redistributable entries, x64 and x86. The Rane installer puts them back {ct2-a858210}
+
+@ct2-ig-usb
+why: The unit takes sound from one place only. The USB link to the mixer wins {=}
+
+@ct2-rmx-bpm
+fix: Press TAP at least twice in time with the kick {=}
+
+@ct2-w8-late
+why: Bluetooth adds a delay. The maker's own link is built to avoid it {=}
+fix: Only one of the two works at a time. Green light is SonicLink, blue is Bluetooth {=}
+
+@ct2-w8-pair
+fix: Transmitter: hold power for 5 seconds. Speaker: hold SonicLink for 3 seconds {=}
+
+@ct2-w8-off
+fix: One light blinking on the battery scale means nearly empty. Run it on the power cable {=}
+
+@sw2-rb-miss
+also: A drive letter changed on Windows :: every track from one drive is marked :: put the letter back {rb-faq5}
+fix: Auto Relocate looks in the folders set under Preferences, Advanced, Database {=}
+see: nu-lib
+
+@sw2-se-miss
+fix: In the older Serato DJ Pro manual, clicking the button without a folder searches every drive. It can take very long, so not mid-set {=}
+
+@sw2-tr-miss
+also: The file is damaged :: it is there, but it will not load :: get a fresh copy {=}
+also: The format is not supported :: other tracks from the same folder play :: convert it {=}
+fix: You can pick a whole folder or drive and Traktor will scan it. Slow with many files {=}
+
+@sw2-en-miss
+fix: Auto Relocate All in the same menu tries every missing track at once {sw2-a836209}
+
+@sw2-dj-miss
+fix: The window lists what it found. Check the list before you press Apply Changes, because Delete is one of the choices {=}
+
+@sw2-dc-miss
+fix: The maker advises against library maintenance during a live set {sw2-djuced-lib}
+
+@sw2-m4a
+fix: DJUCED 6.0.1 and later can take an extra decoder file from its support page {sw2-dc-m4a}
+
+@sw2-searchtext
+fix: The older Serato manual also gives Esc to clear the box, but lists Esc as the key that quits the app. Use the X {sw2-serato-g4m}
+
+@sw2-double
+why: A 130 track can be read as 65 or 260. Traktor counted half or twice the beats {sw2-n523}
+fix: Traktor, Analyze Options, BPM Range {sw2-n523}
+fix: The older Serato DJ Pro manual has a BPM Range in its analysis settings too {sw2-serato-g4m}
+
+@sw2-gridlock
+why: The lock is there so a new analysis does not overwrite your own work {=}
+
+@sw2-syncmaster
+see: sw2-bothmove
+
+@sw2-bothmove
+why: Synced decks share one tempo. In Mixxx that counts even for a stopped deck {sw2-mx-dj}
+
+@sw2-synclost
+why: Sync needs the grid, and the grid is made by the analysis {=}
+
+@sw2-chipmunk
+fix: djay Pro for Mac ships with it on. The icon is blue when it is {sw2-dy-key}
+see: dk-key
+
+@sw2-undo
+fix: Serato with turntables or CDJs in REL or ABS puts the old track back and plays on from its place, says the 2014 page {sw2-serato-keys}
+fix: Mixxx, one click on Eject on an empty deck brings back the last track you ejected {sw2-mx-ui}
+
+@sw2-noloadplay
+why: Someone set it to stop the playing track from being replaced. Leave it on if you can {=}
+
+@sw2-xf-off
+see: ct2-assign
+
+@sw2-limred
+why: The limiter is pushing the level down to stop clipping. An older Serato manual says it can make the sound worse {sw2-serato-g4m}
+stop: Do not turn a limiter off to get more level. Traktor's manual advises leaving it on {sw2-tp4}
+
+@sw2-safety
+why: INT is Internal Mode. The deck keeps the tempo it had {=}
+fix: Ctrl + F3 or F8 is called Safety Mode there. It also turns sync off, resets the tempo to 0 and presses play {=}
+
+@sw2-layout
+fix: Mixxx has buttons for waveforms, four decks and the mixer in Skin Settings {sw2-mx-ui}
+
+@sw2-keysdead
+fix: With that Serato option on, hold Shift or turn Caps Lock on. From the older manual {sw2-serato-g4m}
+
+@sw2-map
+see: lc-ni-agent
+
+@sw2-trsettings
+fix: If the file came from another computer, do not import the load and write folders {=}
+fix: This does not bring back tracks and playlists. That is the collection {=}
+
+@sw2-tr-restore
+fix: It is in Documents, Native Instruments, the Traktor folder with the version number. Each version has its own folder, so look in the older one after an update {=}
+
+@sw2-tr-root
+also: Settings were copied from another computer :: the path in the message does not exist here :: set the right folder as below {=}
+fix: Traktor Pro 2 and 3. Connect the drive. Preferences, File Management, Directories, Root Dir, and choose the old folder {=}
+
+@sw2-en-restore
+fix: To copy by hand, close Engine DJ. Copy the contents of Engine Library Backup into the Engine Library folder in Music {sw2-a815206}
+fix: The backup does not include external drives {=}
+fix: A backup is offered every 7 days when you quit {=}
+
+@sw2-en-drive
+fix: Copy the Engine Library folder from the stick to the laptop first. Close Engine DJ. On the stick, open Engine Library and delete Database2. Open Engine DJ and use Sync Manager {=}
+why: The maker lists forced ejecting, other tools writing to the database, and leaving computer mode before the drive was ejected {=}
+
+@sw2-en-music
+stop: It is a security setting. On a laptop that is not yours, leave it to the owner {=}
+
+@sw2-dj-db
+fix: Quit djay. In Music, djay, rename djay Media Library. Open Backups, pick a day, and copy that file back into the djay folder {=}
+fix: Up to 10 daily backups are kept. If one fails, try an older one {=}
+fix: iPhone and iPad keep them in Files, On My iPhone or iPad, djay, User Data, Backups {=}
+
+@sw2-dc-db
+fix: The old file stays in Documents, DJUCED as DJUCED.back. Rename it to end in .db to get the old library back {=}
+
+@sw2-beatport
+fix: Close Traktor. Find the Streaming folder under Native Instruments, Traktor in the app data. Copy the Beatport folder somewhere safe, then delete the original. Empty the trash on a Mac. Restart the computer, open Traktor and sign in to Beatport {=}
+see: cr-tr-start
+
+@sw2-wifi
+why: A laptop that keeps losing and finding a network can make Traktor behave oddly {=}
+
+@sw2-tidal-gray
+why: Each device has to check in online from time to time {=}
+also: Signed in with another account :: the downloads are gone, not gray :: a new account deletes them {=}
+fix: An account can hold downloads on 5 devices {=}
+
+@sw2-norec
+why: DJUCED says its contract with TIDAL does not let it record the service {sw2-dc-tidal}
+see: sw2-rb-rec
+
+@sw2-rb-rec
+fix: The rekordbox website lists which plans and gear can record {=}
+
+@sw2-dc-recgone
+fix: The maker names Avast and NOD32. It says DJUCED also needs to be installed on an administrator account {=}
+
+@sw2-enstems
+fix: The license is bought once and follows your Engine DJ profile. Sign in on the player {=}

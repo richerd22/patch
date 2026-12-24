@@ -1,0 +1,241 @@
+[
+ {
+  "id": "sw2-rb-restore",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-rb-restore",
+  "symptom": "rekordbox library is empty or wrong",
+  "likely_cause": "Damage, or a new computer",
+  "first_try": "Play from an exported stick tonight",
+  "next_try": "File, Library, Restore Library, if you made a backup. It replaces the present library",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-tr-restore",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-tr-restore",
+  "symptom": "Traktor collection or playlists are gone",
+  "likely_cause": "A new version, or an overwritten collection",
+  "first_try": "Right-click Track Collection, Import another Collection",
+  "next_try": "Use the newest file in Backup, Collection. Traktor saves one each time it closes",
+  "sources": [
+   {
+    "title": "Native Instruments: How to Restore the TRAKTOR Track Collection from a Backup",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879494",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "It is in Documents, Native Instruments, the Traktor folder with the version number. Each version has its own folder, so look in the older one after an update"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879494"
+  ]
+ },
+ {
+  "id": "sw2-tr-root",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-tr-root",
+  "symptom": "Traktor \"Could not initialize Traktor with root directory\"",
+  "likely_cause": "Its folder is on a drive that is not plugged in",
+  "first_try": "Plug in the drive before you press OK",
+  "next_try": "OK makes a new empty setup. Then choose the old folder as shown in the details",
+  "sources": [
+   {
+    "title": "Native Instruments: Error Message: \"Could not initialize Traktor with root directory set to\"",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879521",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Settings were copied from another computer",
+    "how_to_tell": "The path in the message does not exist here",
+    "what_to_do": "Set the right folder as below"
+   }
+  ],
+  "more_to_try": [
+   "Traktor Pro 2 and 3. Connect the drive. Preferences, File Management, Directories, Root Dir, and choose the old folder"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879521"
+  ]
+ },
+ {
+  "id": "sw2-vdj-restore",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-vdj-restore",
+  "symptom": "VirtualDJ library or settings are wrong",
+  "likely_cause": "Damaged or changed database",
+  "first_try": "Browser Options, Database, Restore Database Backup",
+  "next_try": "Tick only what you want back",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-en-restore",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-en-restore",
+  "symptom": "Engine DJ library is empty or corrupt",
+  "likely_cause": "Damaged database. Force ejecting a drive is one cause",
+  "first_try": "Preferences, Library, System, Restore. It overwrites the current library",
+  "next_try": "Copy the files from the Engine Library Backup folder back",
+  "sources": [
+   {
+    "title": "Engine DJ - Fixing and Preventing Engine Library Corruption",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000815206",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "To copy by hand, close Engine DJ. Copy the contents of Engine Library Backup into the Engine Library folder in Music",
+   "The backup does not include external drives",
+   "A backup is offered every 7 days when you quit"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000815206",
+   "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "sw2-en-drive",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-en-drive",
+  "symptom": "Engine DJ says the library on the stick is corrupt",
+  "likely_cause": "The stick was pulled without ejecting, or written by another tool",
+  "first_try": "Use another stick tonight",
+  "next_try": "Later, sync it again from the computer. See the details",
+  "sources": [
+   {
+    "title": "Engine DJ - Fixing and Preventing Engine Library Corruption",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000815206",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker lists forced ejecting, other tools writing to the database, and leaving computer mode before the drive was ejected"
+  ],
+  "more_to_try": [
+   "Copy the Engine Library folder from the stick to the laptop first. Close Engine DJ. On the stick, open Engine Library and delete Database2. Open Engine DJ and use Sync Manager"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000815206"
+  ]
+ },
+ {
+  "id": "sw2-en-playlist",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-en-playlist",
+  "symptom": "Playlists vanished from an Engine DJ stick",
+  "likely_cause": "They were unticked in Sync Manager. That removes them",
+  "first_try": "Load from another list",
+  "next_try": "Tick them and sync again",
+  "sources": [
+   {
+    "title": "Playlists missing after using Sync Manager",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000812570",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sw2-en-music",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-en-music",
+  "symptom": "Engine DJ \"Your Music folder can't be accessed\" on Windows",
+  "likely_cause": "Windows Controlled Folder Access, or a folder it cannot write to",
+  "first_try": "Use another laptop or a stick",
+  "next_try": "Have the laptop's owner give Engine DJ access to the Music folder",
+  "sources": [
+   {
+    "title": "I receive the following message, 'Your Music folder can't be accessed' and I am unable to open Engine DJ v2.0",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000797869",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "when_to_stop": [
+   "It is a security setting. On a laptop that is not yours, leave it to the owner"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000797869"
+  ]
+ },
+ {
+  "id": "sw2-dj-db",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-dj-db",
+  "symptom": "djay \"Error reading djay Media Library database\" or \"Version mismatch\"",
+  "likely_cause": "Damaged, or opened by a different version",
+  "first_try": "Continue. It starts empty and keeps the old one",
+  "next_try": "Put back a daily backup. See the details",
+  "sources": [
+   {
+    "title": "Algoriddim: What to do if djay reports an error with the Media Library database",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/djay-media-library-database-error",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Quit djay. In Music, djay, rename djay Media Library. Open Backups, pick a day, and copy that file back into the djay folder",
+   "Up to 10 daily backups are kept. If one fails, try an older one",
+   "iPhone and iPad keep them in Files, On My iPhone or iPad, djay, User Data, Backups"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/djay-media-library-database-error"
+  ]
+ },
+ {
+  "id": "sw2-dc-db",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-dc-db",
+  "symptom": "DJUCED library misbehaves",
+  "likely_cause": "Damaged audio files in its database",
+  "first_try": "Play from folders tonight",
+  "next_try": "Settings, About, Delete Audio Database. All playlists go",
+  "sources": [
+   {
+    "title": "DJUCED: How to reset the audio library and playlists",
+    "url": "https://www.djuced.com/kb/how-to-reset-the-audio-library-and-playlists/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The old file stays in Documents, DJUCED as DJUCED.back. Rename it to end in .db to get the old library back"
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/how-to-reset-the-audio-library-and-playlists/"
+  ]
+ },
+ {
+  "id": "sw2-dc-unsaved",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-dc-unsaved",
+  "symptom": "DJUCED on Windows forgets grids and cues",
+  "likely_cause": "Antivirus, account rights, or a read-only drive",
+  "first_try": "Copy the tracks to the laptop",
+  "next_try": "Let DJUCED through the antivirus",
+  "sources": [
+   {
+    "title": "DJUCED: My analysis, grid, BPM, hot cues are not saved",
+    "url": "https://www.djuced.com/kb/my-analysis-grid-bpm-hot-cue-are-not-saved-why/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

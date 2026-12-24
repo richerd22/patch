@@ -269,7 +269,7 @@
  {
   "id": "ds-avo-grey",
   "url": "https://patch.cold.fyi/lights-not-responding/#ds-avo-grey",
-  "symptom": "Avolites Titan on a PC stays on the pulsing grey screen",
+  "symptom": "Avolites Titan on a PC stays on the pulsing gray screen",
   "likely_cause": "Antivirus, firewall, the wrong key for the app, or another program using its ports",
   "first_try": "Close other programs and try again",
   "next_try": "Turn off the Intel Graphics Command Center service and restart",

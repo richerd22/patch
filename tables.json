@@ -99,7 +99,7 @@
    "First try",
    "Next try"
   ],
-  "rows": 15,
+  "rows": 18,
   "json": "https://patch.cold.fyi/hum.json",
   "url": "https://patch.cold.fyi/hum-and-buzz/#hum"
  },
@@ -114,9 +114,23 @@
    "First try",
    "Next try"
   ],
-  "rows": 26,
+  "rows": 43,
   "json": "https://patch.cold.fyi/mics.json",
   "url": "https://patch.cold.fyi/mics/#mics"
+ },
+ {
+  "id": "gf-mic-battery",
+  "title": "How long a set of batteries lasts, says the maker",
+  "kind": "table",
+  "chapter": "mics",
+  "columns": [
+   "Transmitter",
+   "Batteries",
+   "Time"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/gf-mic-battery.json",
+  "url": "https://patch.cold.fyi/mics/#gf-mic-battery"
  },
  {
   "id": "mic-frequencies",
@@ -126,7 +140,7 @@
   "columns": [
    "Region",
    "Band",
-   "Licence",
+   "License",
    "What shares it"
   ],
   "rows": 21,
@@ -144,7 +158,7 @@
    "First try",
    "Next try"
   ],
-  "rows": 21,
+  "rows": 30,
   "json": "https://patch.cold.fyi/pa.json",
   "url": "https://patch.cold.fyi/pa-and-amps/#pa"
  },
@@ -159,7 +173,7 @@
    "Color or pattern",
    "Meaning"
   ],
-  "rows": 35,
+  "rows": 56,
   "json": "https://patch.cold.fyi/panel-lights.json",
   "url": "https://patch.cold.fyi/pa-and-amps/#panel-lights"
  },
@@ -765,7 +779,7 @@
    "First try",
    "Next try"
   ],
-  "rows": 5,
+  "rows": 11,
   "json": "https://patch.cold.fyi/ups.json",
   "url": "https://patch.cold.fyi/power/#ups"
  },
@@ -780,9 +794,24 @@
    "First try",
    "Next try"
   ],
-  "rows": 6,
+  "rows": 11,
   "json": "https://patch.cold.fyi/generator.json",
   "url": "https://patch.cold.fyi/power/#generator"
+ },
+ {
+  "id": "gf-station",
+  "title": "Battery power stations",
+  "kind": "table",
+  "chapter": "power",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/gf-station.json",
+  "url": "https://patch.cold.fyi/power/#gf-station"
  },
  {
   "id": "timecode",
@@ -795,7 +824,7 @@
    "First try",
    "Next try"
   ],
-  "rows": 11,
+  "rows": 18,
   "json": "https://patch.cold.fyi/timecode.json",
   "url": "https://patch.cold.fyi/sync-and-timecode/#timecode"
  },
@@ -810,7 +839,7 @@
    "First try",
    "Next try"
   ],
-  "rows": 13,
+  "rows": 23,
   "json": "https://patch.cold.fyi/sync.json",
   "url": "https://patch.cold.fyi/sync-and-timecode/#sync"
  },
@@ -928,6 +957,1525 @@
   "url": "https://patch.cold.fyi/before-doors/#kit"
  },
  {
+  "id": "md-tree",
+  "title": "Nothing comes out of a digital desk",
+  "kind": "tree",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/md-tree.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-tree"
+ },
+ {
+  "id": "md-main",
+  "title": "No sound, or the wrong sound, from the main",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/md-main.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-main"
+ },
+ {
+  "id": "md-fader",
+  "title": "The fader does nothing, or does the wrong thing",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/md-fader.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-fader"
+ },
+ {
+  "id": "md-patch",
+  "title": "Patching and stage boxes",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/md-patch.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-patch"
+ },
+ {
+  "id": "md-scene",
+  "title": "Scenes, shows and safes",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/md-scene.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-scene"
+ },
+ {
+  "id": "md-solo",
+  "title": "Headphones, solo and talkback",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/md-solo.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-solo"
+ },
+ {
+  "id": "md-usb",
+  "title": "USB recording and playback",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/md-usb.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-usb"
+ },
+ {
+  "id": "md-clock",
+  "title": "Clicks, noise and clock",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/md-clock.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-clock"
+ },
+ {
+  "id": "md-tablet",
+  "title": "Tablet and app",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/md-tablet.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-tablet"
+ },
+ {
+  "id": "md-locked",
+  "title": "Locked, frozen or will not start",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/md-locked.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-locked"
+ },
+ {
+  "id": "md-where",
+  "title": "Where it lives, desk by desk",
+  "kind": "table",
+  "chapter": "mixing-desks",
+  "columns": [
+   "Desk",
+   "Clear solo",
+   "Main mute",
+   "Protect a channel from scenes",
+   "Lock"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/md-where.json",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-where"
+ },
+ {
+  "id": "la-tree",
+  "title": "The act is on stage and one source is silent",
+  "kind": "tree",
+  "chapter": "live-acts",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/la-tree.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-tree"
+ },
+ {
+  "id": "la-track",
+  "title": "Singer with a track on a phone or laptop",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/la-track.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-track"
+ },
+ {
+  "id": "la-di",
+  "title": "DI boxes, guitars and bass",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/la-di.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-di"
+ },
+ {
+  "id": "la-mon",
+  "title": "Feedback, wedges and mics",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/la-mon.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-mon"
+ },
+ {
+  "id": "la-iem",
+  "title": "In-ear monitors",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/la-iem.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-iem"
+ },
+ {
+  "id": "la-click",
+  "title": "Click track and playback",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/la-click.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-click"
+ },
+ {
+  "id": "la-live",
+  "title": "Ableton Live",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/la-live.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-live"
+ },
+ {
+  "id": "la-qlab",
+  "title": "QLab",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/la-qlab.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-qlab"
+ },
+ {
+  "id": "la-ms",
+  "title": "MainStage",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/la-ms.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-ms"
+ },
+ {
+  "id": "la-keys",
+  "title": "Keyboards and synths",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/la-keys.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-keys"
+ },
+ {
+  "id": "la-boxes",
+  "title": "Drum machines, samplers and loopers",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/la-boxes.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-boxes"
+ },
+ {
+  "id": "la-change",
+  "title": "Between the DJ and the band",
+  "kind": "table",
+  "chapter": "live-acts",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/la-change.json",
+  "url": "https://patch.cold.fyi/live-acts/#la-change"
+ },
+ {
+  "id": "ct2-power",
+  "title": "No power, or it keeps going off",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/ct2-power.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-power"
+ },
+ {
+  "id": "ct2-sound",
+  "title": "It plays, but the sound is missing or wrong",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 19,
+  "json": "https://patch.cold.fyi/ct2-sound.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-sound"
+ },
+ {
+  "id": "ct2-jogs",
+  "title": "Jog wheels and platters",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 17,
+  "json": "https://patch.cold.fyi/ct2-jogs.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-jogs"
+ },
+ {
+  "id": "ct2-twelve",
+  "title": "Rane TWELVE",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/ct2-twelve.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-twelve"
+ },
+ {
+  "id": "ct2-faders",
+  "title": "Faders, buttons and pads",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 19,
+  "json": "https://patch.cold.fyi/ct2-faders.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-faders"
+ },
+ {
+  "id": "ct2-demo",
+  "title": "Lights, screens and demo mode",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/ct2-demo.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-demo"
+ },
+ {
+  "id": "ct2-modes",
+  "title": "Laptop and standalone modes, firmware, drivers",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/ct2-modes.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-modes"
+ },
+ {
+  "id": "ct2-fx",
+  "title": "Effects boxes",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/ct2-fx.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-fx"
+ },
+ {
+  "id": "ct2-spk",
+  "title": "Battery and wireless speakers: WAVE-EIGHT",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/ct2-spk.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-spk"
+ },
+ {
+  "id": "ct2-settings",
+  "title": "Where the settings are",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Model",
+   "Open the settings",
+   "Demo mode",
+   "Standby",
+   "Factory reset"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/ct2-settings.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-settings"
+ },
+ {
+  "id": "ct2-outs",
+  "title": "Sockets on the back",
+  "kind": "table",
+  "chapter": "controllers",
+  "columns": [
+   "Model",
+   "Main out",
+   "Booth out",
+   "Opens these apps while plugged in"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/ct2-outs.json",
+  "url": "https://patch.cold.fyi/controllers/#ct2-outs"
+ },
+ {
+  "id": "sw2-missing",
+  "title": "Tracks missing, gray, red or marked",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/sw2-missing.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-missing"
+ },
+ {
+  "id": "sw2-search",
+  "title": "The library looks empty",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/sw2-search.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-search"
+ },
+ {
+  "id": "sw2-grid",
+  "title": "Tempo, beatgrid, sync, key",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/sw2-grid.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-grid"
+ },
+ {
+  "id": "sw2-decks",
+  "title": "Decks, loops and mixer in the app",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/sw2-decks.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-decks"
+ },
+ {
+  "id": "sw2-screen",
+  "title": "Screen, keys and mapping",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/sw2-screen.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-screen"
+ },
+ {
+  "id": "sw2-library",
+  "title": "The whole library is gone or damaged",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/sw2-library.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-library"
+ },
+ {
+  "id": "sw2-stream",
+  "title": "Streaming and offline tracks",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/sw2-stream.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-stream"
+ },
+ {
+  "id": "sw2-rec",
+  "title": "Recording and stems",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/sw2-rec.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-rec"
+ },
+ {
+  "id": "sw2-keys",
+  "title": "Default keyboard shortcuts",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "App",
+   "Play left / right",
+   "Load left / right",
+   "Sync left / right",
+   "Find a track",
+   "Undo a wrong load"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/sw2-keys.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-keys"
+ },
+ {
+  "id": "sw2-places",
+  "title": "Where things are in each app",
+  "kind": "table",
+  "chapter": "dj-software",
+  "columns": [
+   "App",
+   "Find missing tracks",
+   "Backup or restore",
+   "Halve or double the tempo"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/sw2-places.json",
+  "url": "https://patch.cold.fyi/dj-software/#sw2-places"
+ },
+ {
+  "id": "mv-tree",
+  "title": "One light is misbehaving",
+  "kind": "tree",
+  "chapter": "moving-lights",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/mv-tree.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-tree"
+ },
+ {
+  "id": "mv-moves",
+  "title": "Moving heads: movement and resets",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/mv-moves.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-moves"
+ },
+ {
+  "id": "mv-lamp",
+  "title": "Lamps, heat and brightness",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/mv-lamp.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lamp"
+ },
+ {
+  "id": "mv-led",
+  "title": "Color, gobos and LED fixtures",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/mv-led.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-led"
+ },
+ {
+  "id": "mv-panel",
+  "title": "The display and power",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/mv-panel.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-panel"
+ },
+ {
+  "id": "mv-wireless",
+  "title": "Wireless DMX",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/mv-wireless.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-wireless"
+ },
+ {
+  "id": "mv-links",
+  "title": "What the wireless lights mean",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Unit",
+   "Light",
+   "Meaning"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/mv-links.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-links"
+ },
+ {
+  "id": "mv-batt",
+  "title": "Battery lights",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/mv-batt.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-batt"
+ },
+ {
+  "id": "mv-dimmers",
+  "title": "Dimmer packs and racks",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/mv-dimmers.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dimmers"
+ },
+ {
+  "id": "mv-over",
+  "title": "Overhead: mirror balls, clamps and safety bonds",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/mv-over.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-over"
+ },
+ {
+  "id": "mv-codes",
+  "title": "Messages on the display",
+  "kind": "table",
+  "chapter": "moving-lights",
+  "columns": [
+   "Maker and model",
+   "Message",
+   "What the maker says",
+   "What to do"
+  ],
+  "rows": 50,
+  "json": "https://patch.cold.fyi/mv-codes.json",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-codes"
+ },
+ {
+  "id": "lw2-tree",
+  "title": "The program runs and no light answers",
+  "kind": "tree",
+  "chapter": "lighting-software",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/lw2-tree.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-tree"
+ },
+ {
+  "id": "lw2-boxes",
+  "title": "USB boxes and nodes, any program",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/lw2-boxes.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-boxes"
+ },
+ {
+  "id": "lw2-qlc",
+  "title": "QLC+",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/lw2-qlc.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-qlc"
+ },
+ {
+  "id": "lw2-lk",
+  "title": "Lightkey",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/lw2-lk.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-lk"
+ },
+ {
+  "id": "lw2-ox",
+  "title": "Obsidian ONYX on a PC",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/lw2-ox.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ox"
+ },
+ {
+  "id": "lw2-eos",
+  "title": "ETC Eos and ETCnomad",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/lw2-eos.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-eos"
+ },
+ {
+  "id": "lw2-dl",
+  "title": "Daslight and ADJ myDMX",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/lw2-dl.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dl"
+ },
+ {
+  "id": "lw2-sx",
+  "title": "Chauvet ShowXpress",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/lw2-sx.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-sx"
+ },
+ {
+  "id": "lw2-emu",
+  "title": "ENTTEC EMU",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/lw2-emu.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-emu"
+ },
+ {
+  "id": "lw2-res",
+  "title": "Resolume to lights",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/lw2-res.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-res"
+ },
+ {
+  "id": "lw2-rbx",
+  "title": "rekordbox lighting mode",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/lw2-rbx.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-rbx"
+ },
+ {
+  "id": "lw2-ss",
+  "title": "SoundSwitch, beyond Serato",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/lw2-ss.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ss"
+ },
+ {
+  "id": "lw2-cap",
+  "title": "Capture visualizer",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/lw2-cap.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-cap"
+ },
+ {
+  "id": "lw2-limits",
+  "title": "What the free and small versions leave out",
+  "kind": "table",
+  "chapter": "lighting-software",
+  "columns": [
+   "Program",
+   "Free or basic version",
+   "What it leaves out"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/lw2-limits.json",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-limits"
+ },
+ {
+  "id": "vs-tree",
+  "title": "Laptop looks right, screen does not",
+  "kind": "tree",
+  "chapter": "video-software",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/vs-tree.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-tree"
+ },
+ {
+  "id": "vs-extra",
+  "title": "Things the crowd should not see",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/vs-extra.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-extra"
+ },
+ {
+  "id": "vs-licence",
+  "title": "Logo, lines or watermark over the picture",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/vs-licence.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-licence"
+ },
+ {
+  "id": "vs-files",
+  "title": "The clip is the problem",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/vs-files.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-files"
+ },
+ {
+  "id": "vs-codecs",
+  "title": "What each app plays best",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "App",
+   "Plays best",
+   "Transparency",
+   "Note"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/vs-codecs.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-codecs"
+ },
+ {
+  "id": "vs-resolume",
+  "title": "Resolume, clips and layers",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/vs-resolume.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-resolume"
+ },
+ {
+  "id": "vs-advanced",
+  "title": "Resolume Advanced Output",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/vs-advanced.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-advanced"
+ },
+ {
+  "id": "vs-apps",
+  "title": "MadMapper, VDMX, TouchDesigner, Synesthesia, Notch, Millumin",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/vs-apps.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-apps"
+ },
+ {
+  "id": "vs-spaces",
+  "title": "Mac: Displays have separate Spaces",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "App",
+   "Set it to"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/vs-spaces.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-spaces"
+ },
+ {
+  "id": "vs-vmix",
+  "title": "vMix and ProPresenter",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/vs-vmix.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-vmix"
+ },
+ {
+  "id": "vs-slides",
+  "title": "PowerPoint, Keynote, Google Slides",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/vs-slides.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-slides"
+ },
+ {
+  "id": "vs-cast",
+  "title": "AirPlay and Chromecast",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/vs-cast.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-cast"
+ },
+ {
+  "id": "vs-switch",
+  "title": "Switchers and presentation scalers",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/vs-switch.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-switch"
+ },
+ {
+  "id": "vs-hyperdeck",
+  "title": "HyperDeck",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/vs-hyperdeck.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-hyperdeck"
+ },
+ {
+  "id": "vs-matrix",
+  "title": "HDMI matrix and extenders",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/vs-matrix.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-matrix"
+ },
+ {
+  "id": "vs-led",
+  "title": "LED processors",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/vs-led.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-led"
+ },
+ {
+  "id": "vs-ptz",
+  "title": "PTZ cameras",
+  "kind": "table",
+  "chapter": "video-software",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/vs-ptz.json",
+  "url": "https://patch.cold.fyi/video-software/#vs-ptz"
+ },
+ {
+  "id": "fx-now",
+  "title": "Stop the effect now",
+  "kind": "table",
+  "chapter": "special-effects",
+  "columns": [
+   "What you see",
+   "Risk",
+   "Do this",
+   "Then"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/fx-now.json",
+  "url": "https://patch.cold.fyi/special-effects/#fx-now"
+ },
+ {
+  "id": "fx-who",
+  "title": "Who may run it, and what is agreed first",
+  "kind": "table",
+  "chapter": "special-effects",
+  "columns": [
+   "Effect",
+   "Who may run it",
+   "Agree this first"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/fx-who.json",
+  "url": "https://patch.cold.fyi/special-effects/#fx-who"
+ },
+ {
+  "id": "fx-co2",
+  "title": "CO2 faults",
+  "kind": "table",
+  "chapter": "special-effects",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/fx-co2.json",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co2"
+ },
+ {
+  "id": "fx-confetti",
+  "title": "Confetti faults and risks",
+  "kind": "table",
+  "chapter": "special-effects",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/fx-confetti.json",
+  "url": "https://patch.cold.fyi/special-effects/#fx-confetti"
+ },
+ {
+  "id": "fx-heat",
+  "title": "Cold spark and flame faults",
+  "kind": "table",
+  "chapter": "special-effects",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/fx-heat.json",
+  "url": "https://patch.cold.fyi/special-effects/#fx-heat"
+ },
+ {
+  "id": "fx-wet",
+  "title": "Wet effects and fans",
+  "kind": "table",
+  "chapter": "special-effects",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/fx-wet.json",
+  "url": "https://patch.cold.fyi/special-effects/#fx-wet"
+ },
+ {
+  "id": "on-wet",
+  "title": "Spills, rain, heat, cold and dust",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/on-wet.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-wet"
+ },
+ {
+  "id": "on-people",
+  "title": "Somebody is hurt or unwell",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/on-people.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-people"
+ },
+ {
+  "id": "on-hearing",
+  "title": "Your ears",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/on-hearing.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-hearing"
+ },
+ {
+  "id": "on-ear-time",
+  "title": "How long is safe in a week, says WHO",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Average level",
+   "Safe time in 7 days"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/on-ear-time.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ear-time"
+ },
+ {
+  "id": "on-phone",
+  "title": "One song off a phone",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/on-phone.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-phone"
+ },
+ {
+  "id": "on-gone",
+  "title": "No DJ, no music, no mic, no internet",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/on-gone.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-gone"
+ },
+ {
+  "id": "on-lost",
+  "title": "Left behind, lost or stolen",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/on-lost.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-lost"
+ },
+ {
+  "id": "on-crowd",
+  "title": "Neighbors, crowd and stacks",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/on-crowd.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-crowd"
+ },
+ {
+  "id": "on-stop",
+  "title": "Stopping the show and clearing the room",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Moment",
+   "What the booth does",
+   "What the booth does not do"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/on-stop.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-stop"
+ },
+ {
+  "id": "on-close",
+  "title": "Closing down, in order",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Step",
+   "Why"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/on-close.json",
+  "url": "https://patch.cold.fyi/odd-nights/#on-close"
+ },
+ {
   "id": "suspects",
   "title": "25 things to check first",
   "kind": "table",
@@ -951,7 +2499,7 @@
    "Best maker page",
    "Best forum we could open"
   ],
-  "rows": 10,
+  "rows": 15,
   "json": "https://patch.cold.fyi/elsewhere.json",
   "url": "https://patch.cold.fyi/other-sources/#elsewhere"
  },

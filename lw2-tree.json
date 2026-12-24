@@ -1,0 +1,80 @@
+[
+ {
+  "id": "lw2-t1",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-t1",
+  "ask": "Is any other lighting program open?",
+  "yes": "Close it, then rescan for the box",
+  "no": "go to lw2-t2: Look at the levels",
+  "sources": [
+   {
+    "title": "ENTTEC: EMU, DMX USB Pro and Art-Net troubleshooting",
+    "url": "https://support.enttec.com/dmx-software/emu/dmx-usb-proart-net-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-t2",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-t2",
+  "ask": "Does the program's own DMX view show levels moving?",
+  "yes": "go to lw2-t3: Follow it out",
+  "no": "Look at the master, blackout, and the free channel limit in the limits table",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-t3",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-t3",
+  "ask": "Is the box or node listed and switched on for that universe?",
+  "yes": "go to lw2-t4: Test one light",
+  "no": "Patch the universe to it. If it is not listed, try another cable and port",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QLC+ documentation: input and output",
+    "url": "https://docs.qlcplus.org/v4/input-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-t4",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-t4",
+  "ask": "Does one light on one short cable from the box work?",
+  "yes": "The fault is down the line. Lights not responding",
+  "no": "Check that light's address and mode, then suspect the box",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "SoundSwitch: fixtures are not responding",
+    "url": "https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000848635",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

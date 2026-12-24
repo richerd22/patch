@@ -1,0 +1,95 @@
+[
+ {
+  "id": "ct2-12flash",
+  "url": "https://patch.cold.fyi/controllers/#ct2-12flash",
+  "symptom": "Deck buttons keep flashing",
+  "likely_cause": "It is waiting to be given a deck",
+  "first_try": "Press one of the Deck Select buttons",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane DJ Twelve - Frequently Asked Questions",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000814170",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-12wrong",
+  "url": "https://patch.cold.fyi/controllers/#ct2-12wrong",
+  "symptom": "It controls the wrong deck",
+  "likely_cause": "Wrong deck picked",
+  "first_try": "Hold a Deck Select button 3 to 5 seconds, then pick",
+  "next_try": "All connected TWELVEs start over. Pick for each",
+  "sources": [
+   {
+    "title": "Rane DJ Twelve - Frequently Asked Questions",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000814170",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-12warp",
+  "url": "https://patch.cold.fyi/controllers/#ct2-12warp",
+  "symptom": "The record looks warped",
+  "likely_cause": "It is not seated on the spindle",
+  "first_try": "Lift it off and line up the hex screw on the 45 adapter with the slot in the spindle",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane DJ Twelve - Frequently Asked Questions",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000814170",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct2-12usb",
+  "url": "https://patch.cold.fyi/controllers/#ct2-12usb",
+  "symptom": "TWELVE MKII is not seen by Serato",
+  "likely_cause": "It is in another mode",
+  "first_try": "Hold DVS MODE until it flashes, press it until it says Serato USB",
+  "next_try": "Wait 3 seconds without touching it",
+  "sources": [
+   {
+    "title": "Rane Twelve MKII - USB Connection Intermittent or Not Functioning",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000858292",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The button stops flashing and the small screen goes dark when the choice is taken"
+  ],
+  "more_sources": [
+   "https://support.rane.com/en/support/solutions/articles/69000858292"
+  ]
+ },
+ {
+  "id": "ct2-12pitch",
+  "url": "https://patch.cold.fyi/controllers/#ct2-12pitch",
+  "symptom": "Pitch fader does not reach full range, or 0 is off center",
+  "likely_cause": "It needs calibration",
+  "first_try": "Use sync or another deck tonight",
+  "next_try": "Calibrate with the deck switched off first. See the details",
+  "sources": [
+   {
+    "title": "Rane: TWELVE and TWELVE MKII, calibrating the pitch fader",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000814143-rane-dj-twelve-and-twelve-mkii-calibrating-the-pitch-fader",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "TWELVE. Hold all three pitch range buttons while you switch it on. Move the slider fully down, fully up, then to the center. Press the three buttons again. Switch it off and on",
+   "TWELVE MKII. Hold the 8% and 16% buttons while you switch it on, until the screen says Test Mode. Slide left, right, center. Press 8% and 50%. Switch it off and on"
+  ],
+  "more_sources": [
+   "https://support.rane.com/en/support/solutions/articles/69000814143-rane-dj-twelve-and-twelve-mkii-calibrating-the-pitch-fader"
+  ]
+ }
+]

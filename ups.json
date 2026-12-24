@@ -103,5 +103,123 @@
     "opened": "2026-12-24"
    }
   ]
+ },
+ {
+  "id": "gf-tl-beep",
+  "url": "https://patch.cold.fyi/power/#gf-tl-beep",
+  "symptom": "Tripp Lite UPS gives four short beeps, a pause, then again",
+  "likely_cause": "It is running on battery",
+  "first_try": "Save your work and turn off what you can",
+  "next_try": "MUTE/TEST silences it. A beep that never stops means the battery is nearly out, and that one cannot be silenced",
+  "sources": [
+   {
+    "title": "Tripp Lite digital UPS owner's manual, hosted by Farnell",
+    "url": "https://www.farnell.com/datasheets/2923392.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The alarm tells you which stage you are at. Four beeps and a pause is time to act. One long tone means it is about to switch off."
+  ],
+  "see_rows": [
+   "up-beep",
+   "up-half"
+  ],
+  "when_to_stop": [
+   "Do not pull its plug to test the battery. Use the self-test."
+  ],
+  "more_sources": [
+   "https://www.farnell.com/datasheets/2923392.pdf"
+  ]
+ },
+ {
+  "id": "gf-tl-fault",
+  "url": "https://patch.cold.fyi/power/#gf-tl-fault",
+  "symptom": "Tripp Lite UPS shows FAULT after its self-test and beeps once a minute",
+  "likely_cause": "Too much is plugged into its battery sockets",
+  "first_try": "Unplug something from the battery sockets and run the test again",
+  "next_try": "Hold MUTE/TEST two seconds to run it",
+  "sources": [
+   {
+    "title": "Tripp Lite digital UPS owner's manual, hosted by Farnell",
+    "url": "https://www.farnell.com/datasheets/2923392.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-tl-replace",
+  "url": "https://patch.cold.fyi/power/#gf-tl-replace",
+  "symptom": "Tripp Lite UPS shows REPLACE after its self-test",
+  "likely_cause": "Battery is flat or worn out",
+  "first_try": "Leave it charging for 24 hours and test again",
+  "next_try": "Still there: a new battery, fitted by qualified service",
+  "sources": [
+   {
+    "title": "Tripp Lite digital UPS owner's manual, hosted by Farnell",
+    "url": "https://www.farnell.com/datasheets/2923392.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-tl-online",
+  "url": "https://patch.cold.fyi/power/#gf-tl-online",
+  "symptom": "Tripp Lite SmartOnline: OVERLOAD red and a steady alarm",
+  "likely_cause": "Too much load",
+  "first_try": "Unplug something at once",
+  "next_try": "If you leave it, it goes to bypass. In bypass there is no battery behind you",
+  "sources": [
+   {
+    "title": "Tripp Lite SmartOnline UPS owner's manual, hosted by Farnell",
+    "url": "https://www.farnell.com/datasheets/2949114.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In bypass the gear gets filtered wall power. It gets nothing from the battery in a power cut."
+  ],
+  "see_rows": [
+   "up-over"
+  ],
+  "more_sources": [
+   "https://www.farnell.com/datasheets/2949114.pdf"
+  ]
+ },
+ {
+  "id": "gf-tl-short",
+  "url": "https://patch.cold.fyi/power/#gf-tl-short",
+  "symptom": "Tripp Lite SmartOnline: OVERLOAD is flashing",
+  "likely_cause": "A short in something plugged into it",
+  "first_try": "Take what caused the short off the UPS",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Tripp Lite SmartOnline UPS owner's manual, hosted by Farnell",
+    "url": "https://www.farnell.com/datasheets/2949114.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-tl-bypass",
+  "url": "https://patch.cold.fyi/power/#gf-tl-bypass",
+  "symptom": "Tripp Lite SmartOnline: BYPASS keeps flashing",
+  "likely_cause": "Internal fault, overload or heat",
+  "first_try": "Take load off. Clear the vents and check the fan turns",
+  "next_try": "Restart it. If it comes back, the maker",
+  "sources": [
+   {
+    "title": "Tripp Lite SmartOnline UPS owner's manual, hosted by Farnell",
+    "url": "https://www.farnell.com/datasheets/2949114.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
  }
 ]

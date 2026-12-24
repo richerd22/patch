@@ -1,0 +1,86 @@
+[
+ {
+  "id": "vs-t1",
+  "url": "https://patch.cold.fyi/video-software/#vs-t1",
+  "ask": "Does the app's own preview show the picture?",
+  "yes": "go to vs-t2:",
+  "no": "Content, layer or license. Start with clips and layers",
+  "sources": [
+   {
+    "title": "Resolume: Composition",
+    "url": "https://resolume.com/support/en/composition",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Layers",
+    "url": "https://resolume.com/support/en/layers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-t2",
+  "url": "https://patch.cold.fyi/video-software/#vs-t2",
+  "ask": "Does the computer list the screen as a second display?",
+  "yes": "go to vs-t3:",
+  "no": "Cable, adapter or mirroring. Go to black screen",
+  "sources": [
+   {
+    "title": "Resolume: Output setup",
+    "url": "https://resolume.com/support/en/output-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Screens",
+    "url": "https://resolume.com/support/en/screens",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-t3",
+  "url": "https://patch.cold.fyi/video-software/#vs-t3",
+  "ask": "Is there a switcher or processor between the computer and the screen?",
+  "yes": "go to vs-t4:",
+  "no": "The app is sending to the wrong display. See output number",
+  "sources": [
+   {
+    "title": "vMix help: Display",
+    "url": "https://www.vmix.com/help28/Display.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-t4",
+  "url": "https://patch.cold.fyi/video-software/#vs-t4",
+  "ask": "Is a FREEZE, BLACK or FTB button lit or flashing on it?",
+  "yes": "Someone pressed it. See switchers",
+  "no": "Check which input is selected, then no picture on one input",
+  "sources": [
+   {
+    "title": "Blackmagic Design: ATEM Mini manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEM_Mini_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Barco: PDS quick start",
+    "url": "https://archive.org/download/manualsonline-id-4933bccf-c4ca-4153-bfe1-3245bfd65ddc/4933bccf-c4ca-4153-bfe1-3245bfd65ddc.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Colorlight: X4e user manual",
+    "url": "https://led-mall.com/specifications/X4e-User_Manual_V1.1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

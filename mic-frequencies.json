@@ -4,7 +4,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-uhf",
   "region": "USA",
   "band": "470-608 MHz",
-  "licence": "No licence up to 50 mW. Part 74 licence holders can use it too",
+  "license": "No license up to 50 mW. Part 74 license holders can use it too",
   "what_shares_it": "TV stations",
   "sources": [
    {
@@ -26,7 +26,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-vhf",
   "region": "USA",
   "band": "54-72, 76-88 and 174-216 MHz",
-  "licence": "No licence up to 50 mW",
+  "license": "No license up to 50 mW",
   "what_shares_it": "TV stations",
   "sources": [
    {
@@ -42,7 +42,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-614",
   "region": "USA",
   "band": "614-616 MHz",
-  "licence": "No licence, 20 mW",
+  "license": "No license, 20 mW",
   "what_shares_it": "Guard band below the 600 MHz wireless service",
   "sources": [
    {
@@ -58,7 +58,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-657",
   "region": "USA",
   "band": "657-663 MHz",
-  "licence": "No licence, 20 mW",
+  "license": "No license, 20 mW",
   "what_shares_it": "Gap between the two halves of the 600 MHz wireless service",
   "sources": [
    {
@@ -74,7 +74,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-653",
   "region": "USA",
   "band": "653-657 MHz",
-  "licence": "Part 74 licence only",
+  "license": "Part 74 license only",
   "what_shares_it": "Gap between the two halves of the 600 MHz wireless service",
   "sources": [
    {
@@ -96,7 +96,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-900",
   "region": "USA",
   "band": "941.5-944, 944-952, 952.85-956.25 and 956.45-959.85 MHz",
-  "licence": "Part 74 licence only",
+  "license": "Part 74 license only",
   "what_shares_it": "Links between studios and transmitters, in 944-952 MHz",
   "sources": [
    {
@@ -118,7 +118,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-1435",
   "region": "USA",
   "band": "1435-1525 MHz",
-  "licence": "Part 74 licence only",
+  "license": "Part 74 license only",
   "what_shares_it": "Nobody gets a frequency to themselves",
   "sources": [
    {
@@ -134,7 +134,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-600",
   "region": "USA",
   "band": "617-652 and 663-698 MHz",
-  "licence": "Not allowed since July 2020",
+  "license": "Not allowed since July 2020",
   "what_shares_it": "The 600 MHz wireless service",
   "sources": [
    {
@@ -150,7 +150,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-us-24",
   "region": "USA",
   "band": "2400-2483.5 MHz",
-  "licence": "No licence",
+  "license": "No license",
   "what_shares_it": "Wi-Fi, among others",
   "sources": [
    {
@@ -172,7 +172,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-ca-tv",
   "region": "Canada",
   "band": "54-72, 76-88, 174-216 and 470-608 MHz",
-  "licence": "No licence. 50 mW in the lower three, 250 mW in 470-608",
+  "license": "No license. 50 mW in the lower three, 250 mW in 470-608",
   "what_shares_it": "TV stations",
   "sources": [
    {
@@ -188,7 +188,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-ca-gap",
   "region": "Canada",
   "band": "614-616 and 653-663 MHz",
-  "licence": "No licence, 20 mW",
+  "license": "No license, 20 mW",
   "what_shares_it": "The standard gives you no protection from other users",
   "sources": [
    {
@@ -204,7 +204,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-eu-823",
   "region": "European Union",
   "band": "823-832 MHz",
-  "licence": "Set aside for audio gear in every member state. The decision does not say whether you need a licence. Ask the national regulator",
+  "license": "Set aside for audio gear in every member state. The decision does not say whether you need a license. Ask the national regulator",
   "what_shares_it": "Mobile phones on both sides",
   "sources": [
    {
@@ -220,7 +220,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-eu-1785",
   "region": "European Union",
   "band": "1785-1805 MHz",
-  "licence": "Same as above",
+  "license": "Same as above",
   "what_shares_it": "Mobile phones on both sides",
   "sources": [
    {
@@ -236,7 +236,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-eu-more",
   "region": "European Union",
   "band": "At least 30 MHz more, chosen by each state",
-  "licence": "Differs by country. Ask the national regulator",
+  "license": "Differs by country. Ask the national regulator",
   "what_shares_it": "TV, where the state picked 470-790 MHz",
   "sources": [
    {
@@ -252,7 +252,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-uk-ch38",
   "region": "UK",
   "band": "606-614 MHz, channel 38",
-  "licence": "Shared licence, for a fee",
+  "license": "Shared license, for a fee",
   "what_shares_it": "Other mic users. Nobody coordinates it for you",
   "sources": [
    {
@@ -274,7 +274,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-uk-uhf",
   "region": "UK",
   "band": "470-694 MHz except channel 38, between TV channels",
-  "licence": "Licence per frequency, per place, per day",
+  "license": "License per frequency, per place, per day",
   "what_shares_it": "TV stations",
   "sources": [
    {
@@ -296,7 +296,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-uk-863",
   "region": "UK",
   "band": "863-865 MHz",
-  "licence": "No licence. Room for 3 or 4 mics",
+  "license": "No license. Room for 3 or 4 mics",
   "what_shares_it": "Any other licence-free audio",
   "sources": [
    {
@@ -312,7 +312,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-uk-173",
   "region": "UK",
   "band": "173.7-175.1 MHz",
-  "licence": "No licence",
+  "license": "No license",
   "what_shares_it": "The source does not say. Room for 3 or 4 mics",
   "sources": [
    {
@@ -328,7 +328,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-uk-823",
   "region": "UK",
   "band": "823-832 and 1785-1805 MHz",
-  "licence": "No licence since May 2026, per Wikipedia. Not checked with the regulator",
+  "license": "No license since May 2026, per Wikipedia. Not checked with the regulator",
   "what_shares_it": "Mobile phones on both sides",
   "sources": [
    {
@@ -350,7 +350,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-au",
   "region": "Australia",
   "band": "520-694 MHz on unused TV channels",
-  "licence": "Class licence, up to 100 mW, per Wikipedia. Not checked with the regulator",
+  "license": "Class license, up to 100 mW, per Wikipedia. Not checked with the regulator",
   "what_shares_it": "TV stations",
   "sources": [
    {
@@ -366,7 +366,7 @@
   "url": "https://patch.cold.fyi/mics/#mf-24-all",
   "region": "Most of the world",
   "band": "2.4 GHz",
-  "licence": "No licence, says Shure",
+  "license": "No license, says Shure",
   "what_shares_it": "Wi-Fi. About eight systems at most",
   "sources": [
    {

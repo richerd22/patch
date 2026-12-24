@@ -1,0 +1,190 @@
+[
+ {
+  "id": "la-thin",
+  "url": "https://patch.cold.fyi/live-acts/#la-thin",
+  "symptom": "Only half of the track arrives",
+  "likely_cause": "A stereo jack is going into one mono socket",
+  "first_try": "Use a stereo DI, or a cable that splits stereo into two mono plugs",
+  "next_try": "See mono and one side",
+  "sources": [
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Laptop and phone sockets carry left and right in one jack. A mono input is not made for that"
+  ],
+  "see_rows": [
+   "co-cable",
+   "sw-vocals-gone",
+   "ns-one-side"
+  ],
+  "more_to_try": [
+   "If the DI has a pad, start with it in and bring the level up"
+  ],
+  "more_sources": [
+   "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf"
+  ]
+ },
+ {
+  "id": "la-hum",
+  "url": "https://patch.cold.fyi/live-acts/#la-hum",
+  "symptom": "Track hums only when the laptop is plugged in",
+  "likely_cause": "Ground loop between laptop and desk",
+  "first_try": "Put a transformer DI in the line, ground lifted",
+  "next_try": "See hum",
+  "sources": [
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Radial ProDI user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The laptop and the desk each have their own path to ground, and the difference is heard as hum. A transformer passes the sound without joining the grounds"
+  ],
+  "see_rows": [
+   "hb-charger",
+   "hb-adaptor",
+   "hb-loop"
+  ],
+  "more_to_try": [
+   "The lift switch on a DI only opens pin 1 of the audio plug"
+  ],
+  "when_to_stop": [
+   "Never remove the earth from a power plug to stop a hum"
+  ],
+  "more_sources": [
+   "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+   "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf",
+   "https://audioxpress.com/assets/upload/files/EST016_Ground_Loops_handout.pdf"
+  ]
+ },
+ {
+  "id": "la-jpcdead",
+  "url": "https://patch.cold.fyi/live-acts/#la-jpcdead",
+  "symptom": "Laptop DI passes nothing",
+  "likely_cause": "It has no phantom, and it needs it",
+  "first_try": "Channels down, phantom on for both. Look for two lights on a JPC",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The box has no battery and no power supply of its own"
+  ],
+  "see_rows": [
+   "mi-phantom-needed"
+  ],
+  "when_to_stop": [
+   "Phantom coming on can bang hard enough to damage a speaker. Channels down first"
+  ],
+  "more_sources": [
+   "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf"
+  ]
+ },
+ {
+  "id": "la-tdist",
+  "url": "https://patch.cold.fyi/live-acts/#la-tdist",
+  "symptom": "Track is distorted at the desk",
+  "likely_cause": "Headphone output is overloading the DI",
+  "first_try": "Turn the laptop or phone right down, press the pad on the DI",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk input is clipping, not the DI",
+    "how_to_tell": "Channel shows red with the DI pad in",
+    "what_to_do": "Lower the gain"
+   }
+  ],
+  "see_rows": [
+   "sw-channel-red"
+  ],
+  "more_sources": [
+   "https://www.radialeng.com/wp-content/uploads/2026/02/ProDI-ProD2-Manual-WEB-02-2026.pdf"
+  ]
+ },
+ {
+  "id": "la-tweak",
+  "url": "https://patch.cold.fyi/live-acts/#la-tweak",
+  "symptom": "Track is weak into a wireless transmitter or mixer input",
+  "likely_cause": "Consumer level into a pro input",
+  "first_try": "Turn the player up close to full, short of distortion",
+  "next_try": "Set the input to the lower level, often marked Aux or -10",
+  "sources": [
+   {
+    "title": "Shure PSM300 user guide",
+    "url": "https://pubs.shure.com/guide/PSM300/en-US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "sw-too-quiet"
+  ]
+ },
+ {
+  "id": "la-btdrop",
+  "url": "https://patch.cold.fyi/live-acts/#la-btdrop",
+  "symptom": "Track is on Bluetooth and drops",
+  "likely_cause": "Shared radio space or a disconnect",
+  "first_try": "Use a cable",
+  "next_try": "Connect the phone again by hand",
+  "sources": [
+   {
+    "title": "Mackie ProFXv3+ owner's manual",
+    "url": "https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath CQ user guide",
+    "url": "https://r2.gear4music.com/media/140/1401054/download_1401054.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A CQ on 2.4 GHz Wi-Fi",
+    "how_to_tell": "Bluetooth and Wi-Fi share the band",
+    "what_to_do": "Move the desk's Wi-Fi to 5 GHz if it has it"
+   },
+   {
+    "cause": "Static shock at the mixer",
+    "how_to_tell": "It dropped when somebody touched it",
+    "what_to_do": "Connect it again by hand"
+   }
+  ],
+  "see_rows": [
+   "co-bluetooth"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/140/1401054/download_1401054.pdf",
+   "https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf"
+  ]
+ }
+]

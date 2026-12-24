@@ -1,0 +1,361 @@
+[
+ {
+  "id": "md-sof",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-sof",
+  "symptom": "Faders jumped, and moving them does not change the room",
+  "likely_cause": "Sends on fader is on. You are mixing somebody's monitor",
+  "first_try": "On an X32, press the lit Sends on Faders button. On an SQ, press LR",
+  "next_try": "Check nobody's wedge or in-ears got loud while you were in there",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "While sends on fader is active, the same faders show how much of each channel goes to one monitor mix. The room mix has not changed"
+  ],
+  "other_causes": [
+   {
+    "cause": "The graphic EQ is on the faders",
+    "how_to_tell": "On a Si Impact the faders glow red",
+    "what_to_do": "Leave the GEQ mode"
+   },
+   {
+    "cause": "Mixing Station has its own sends on fader mode",
+    "how_to_tell": "The desk looks normal and the app does not",
+    "what_to_do": "Turn sends on fader off in the app"
+   }
+  ],
+  "see_rows": [
+   "md-slfader"
+  ],
+  "more_to_try": [
+   "On an SQ, press LR to get the main mix back",
+   "On a DM3, touch Exit in the sends area or press HOME"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+   "https://mixingstation.app/ms-docs/sends-on-faders/",
+   "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+   "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/6210298251.html"
+  ]
+ },
+ {
+  "id": "md-layer",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-layer",
+  "symptom": "Right fader, wrong sound",
+  "likely_cause": "Another layer or bank is up",
+  "first_try": "Press the layer button for the inputs and read the name strip",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A desk has more channels than faders, so the same fader is several channels. The layer button that is lit tells you which set you have"
+  ],
+  "other_causes": [
+   {
+    "cause": "A custom layer built by the last engineer",
+    "how_to_tell": "Name strips are in an odd order",
+    "what_to_do": "On a Si Impact, layers A and B hold the inputs unless somebody changed them"
+   }
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+   "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf"
+  ]
+ },
+ {
+  "id": "md-dca",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-dca",
+  "symptom": "Channel fader is up, channel is silent or low",
+  "likely_cause": "Its DCA or VCA fader is down or muted",
+  "first_try": "Find the DCA and bring it to 0",
+  "next_try": "On an X32, press a DCA's Select button. The Select buttons of its channels light",
+  "sources": [
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/1/798481/ql5_1_en_om_d1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A DCA carries no sound of its own. It moves the level of the channels assigned to it"
+  ],
+  "other_causes": [
+   {
+    "cause": "Its mute is on, not its fader",
+    "how_to_tell": "Channel mute lights flash on an SQ",
+    "what_to_do": "Unmute the DCA"
+   }
+  ],
+  "see_rows": [
+   "md-mutegroup"
+  ],
+  "more_to_try": [
+   "On a Yamaha QL, a channel whose DCA is muted shows a flashing ON key. Pressing that key opens the one channel for now"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+   "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+   "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf"
+  ]
+ },
+ {
+  "id": "md-dcamon",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-dcamon",
+  "symptom": "Pulling the DCA down does not quiet the monitors",
+  "likely_cause": "Pre-fader sends do not follow the DCA fader",
+  "first_try": "Turn the monitor send or the monitor master down",
+  "next_try": "The DCA's mute does cut them on a Qu",
+  "sources": [
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Qu applies the DCA level at the channel fader. Sends taken before the fader are not touched by it"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf"
+  ]
+ },
+ {
+  "id": "md-mutegroup",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-mutegroup",
+  "symptom": "Channel looks on but is silent, or its mute light flashes",
+  "likely_cause": "A mute group or a DCA mute is holding it",
+  "first_try": "Turn off the mute group, not the channel",
+  "next_try": "On a Soundcraft Si Impact, hold the MUTE setup button. The name screens of the member channels glow red",
+  "sources": [
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Soundcraft Si Impact user manual",
+    "url": "https://www.adorama.com/col/productManuals/SCSIIMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Channel muted twice, once by itself and once by the group",
+    "how_to_tell": "The SQ changes how long its light stays on",
+    "what_to_do": "Clear both"
+   },
+   {
+    "cause": "A foot pedal set to Mute All on a Ui24R",
+    "how_to_tell": "Everything mutes when somebody steps on it",
+    "what_to_do": "Unplug the pedal"
+   }
+  ],
+  "see_rows": [
+   "la-chopen"
+  ],
+  "more_to_try": [
+   "On a Yamaha QL or TF, take the DJ channels out of mute groups with Mute Safe"
+  ],
+  "more_sources": [
+   "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+   "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf",
+   "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf",
+   "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf"
+  ]
+ },
+ {
+  "id": "md-nomove",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-nomove",
+  "symptom": "Motor faders stop in the wrong place or do not respond",
+  "likely_cause": "They need calibrating",
+  "first_try": "Mix from the screen or tablet until there is a break",
+  "next_try": "Yamaha TF and DM3: start with the Home key held, then run fader calibration",
+  "sources": [
+   {
+    "title": "Yamaha TF quick guide",
+    "url": "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha DM3 troubleshooting",
+    "url": "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/7398934539.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker calls it a mismatch in the movement of the motor faders. The sound follows the desk's number, not where the cap sits"
+  ],
+  "when_to_stop": [
+   "Calibration means a restart of the desk. Do not do it with a crowd in the room"
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/7398934539.html",
+   "https://www.hhb.co.uk/wp-content/uploads/tf5_en_qg_e0.pdf"
+  ]
+ },
+ {
+  "id": "md-oneknob",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-oneknob",
+  "symptom": "Yamaha TF: a setting will not move",
+  "likely_cause": "1-knob mode is on",
+  "first_try": "Turn 1-knob mode off for that channel",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-slfader",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-slfader",
+  "symptom": "StudioLive: faders do nothing to the room",
+  "likely_cause": "Another mix is selected",
+  "first_try": "Press Main Mix, then move a fader",
+  "next_try": "Check the channels are assigned to the main",
+  "sources": [
+   {
+    "title": "PreSonus StudioLive Series III owner's manual",
+    "url": "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Channels not assigned to the main",
+    "how_to_tell": "They do not move the main meter even with Main Mix lit",
+    "what_to_do": "Assign them to Main"
+   }
+  ],
+  "more_sources": [
+   "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf"
+  ]
+ },
+ {
+  "id": "md-slmaster",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-slmaster",
+  "symptom": "StudioLive: the master fader does not change the room",
+  "likely_cause": "The PA is plugged into the Control Room outputs",
+  "first_try": "Check the PA is on the Main outputs",
+  "next_try": "The master fader also follows the selected mix, unless locked to the main",
+  "sources": [
+   {
+    "title": "PreSonus StudioLive Series III owner's manual",
+    "url": "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The opposite patch fault",
+    "how_to_tell": "The monitor controls do nothing",
+    "what_to_do": "The monitors are on the Main outputs, and belong on Control Room"
+   }
+  ],
+  "more_to_try": [
+   "Hold the master Select button to lock the master fader to the main mix. Its light goes out. Hold again to undo"
+  ],
+  "more_sources": [
+   "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf"
+  ]
+ },
+ {
+  "id": "md-xmaster",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-xmaster",
+  "symptom": "X32 or M32: master fader changes your headphones, not the room",
+  "likely_cause": "The solo option Use Master Fader is on, and a solo is up",
+  "first_try": "Clear solo",
+  "next_try": "Turn the option off in the monitor preferences",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Midas M32R LIVE user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/M32R_LIVE_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With that option on, the master fader sets the solo level in the monitor output, and the main output cannot be changed from it while a solo is up"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf"
+  ]
+ }
+]

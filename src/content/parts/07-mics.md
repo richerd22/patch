@@ -30,6 +30,32 @@
 | mi-wl-locked | Transmitter will not switch off or change channel | Controls are locked | Look for a padlock on the screen, or lights that flash quickly | Unlock it as that model's guide says | shure-qlxd shure-blx |
 | mi-wl-fail | Shure QLX-D receiver shows FAIL | Encryption keys do not match | Do an IR sync | Sync again after any change to the encryption setting | shure-qlxd |
 | mi-wl-level | Wireless mic is far too loud or too quiet at the mixer | The receiver's mic/line switch does not match the input | Set the switch on the back to match the mixer input | Then set gain on the receiver | shure-qlxd |
+| gf-sen-red | Sennheiser EW-D receiver: LINK is steady red | No link to a transmitter | Press SYNC briefly on both | They have to be the same frequency range | gf-sewd-em gf-sen-ewdf |
+| gf-sen-redfl | Sennheiser EW-D receiver: LINK flashes red | Transmitter battery is low | New battery | - | gf-sewd-em |
+| gf-sen-yellow | Sennheiser EW-D receiver: LINK is steady yellow, no sound | The mic is muted | Unmute it at the transmitter | On the handheld, check the mic head is screwed on | gf-sewd-em |
+| gf-sen-yelfl | Sennheiser EW-D receiver: LINK flashes yellow | The sound is clipping | Bring the level down | - | gf-sewd-em |
+| gf-sen-6000 | Sennheiser Digital 6000 shows Low Signal | Weak radio | Look at where the antennas are | Change frequency | gf-sen-d6 |
+| gf-sen-6bat | Sennheiser Digital 6000 shows Low Battery | Less than 30 minutes left | Swap the batteries now | - | gf-sen-d6 |
+| gf-at-none | Audio-Technica 3000 Series: mic is on, no sound | Muted, on another channel, or its radio output is set to off | Check both are on the same channel | Check mute and RF Power on the transmitter. Then the antennas and the mic head | gf-at3k |
+| gf-at-dark | Audio-Technica 2000 Series: battery light does not come on | Batteries are in wrong or dead | Check which way round they are | New batteries. Red is normal here. It should turn red when you switch on | gf-at2k |
+| gf-sony-none | Sony UWP-D: no sound | Different channel, muted, or set to line level | Same channel on both. Press POWER/MUTE to unmute | Set it to microphone input. Then match the compander mode | gf-sony |
+| gf-sony-bat | Sony UWP-D battery light flashes green | Battery is low | Change both batteries | Alkaline. Manganese ones last less than half as long | gf-sony |
+| gf-sony-chan | Sony UWP-D channel will not change | It is transmitting | Turn it off. Hold SET and turn it on again | - | gf-sony |
+| gf-akg-red | AKG WMS 470 transmitter light is red | Under an hour of battery, or it is muted | Slide the switch to ON | New battery. Flashing red is an error, shown on its screen | gf-akg470 |
+| gf-akg-none | AKG WMS 40: no sound | On that set the color codes of the two halves have to match | Check the colors, then the ON switch | Turn SQUELCH down and VOLUME up on the receiver | gf-akg40z |
+| gf-lav-place | Lapel mic sounds thin, boomy or far away | It is in the wrong place on the chest | Start about 8 inches (20 cm) below the chin, in the middle | Move it up or down until it sounds right | gf-vmlav gf-shlav |
+| gf-lav-rustle | Lapel mic rustles | Clothes rubbing on it, or the cable pulling | Clip it where nothing moves over it | Tape a small loop in the cable under the clip. Silk and synthetics are the worst | gf-rodelav gf-vmlav |
+| gf-lav-tshirt | Nothing to clip a lapel mic to | A plain clip needs an edge | The neck of the shirt | A clip with small teeth holds on to flat fabric | gf-shlav gf-rodelav |
+| gf-pack-drop | Belt pack cuts out | Body or hand over the antenna | Clip it on the clothes, antenna straight and away from skin | Keep a clear line from the pack to the receiver | gf-sen-ewdf gf-akg40 |
+
+[[TABLE:gf-mic-battery|How long a set of batteries lasts, says the maker]]
+
+| id | Transmitter | Batteries | Time | Source |
+|---|---|---|---|---|
+| gf-mb-at3k | Audio-Technica 3000 Series, high power | 2 AA alkaline | 8 hours. 9 on low power | gf-at3k |
+| gf-mb-at2k | Audio-Technica 2000 Series, high power | 2 AA alkaline | 7 hours. 9 on low power | gf-at2k |
+| gf-mb-sony | Sony UWP-D transmitters | 2 AA alkaline | 6 to 10 hours. It depends on the model and the output power | gf-sony gf-sony2 |
+| gf-mb-akg | AKG WMS 470 | 1 AA lithium | Up to 14 hours | gf-akg470 |
 
 ### Which half is broken
 
@@ -45,28 +71,28 @@ Phantom is 48 V that the mixer puts on the mic's XLR socket for a condenser mic.
 
 [[TABLE:mic-frequencies|Wireless mic frequencies, as of December 2026]]
 
-| id | Region | Band | Licence | What shares it | Source |
+| id | Region | Band | License | What shares it | Source |
 |---|---|---|---|---|---|
-| mf-us-uhf | USA | 470-608 MHz | No licence up to 50 mW. Part 74 licence holders can use it too | TV stations | cfr-15236 cfr-74802 |
-| mf-us-vhf | USA | 54-72, 76-88 and 174-216 MHz | No licence up to 50 mW | TV stations | cfr-15236 |
-| mf-us-614 | USA | 614-616 MHz | No licence, 20 mW | Guard band below the 600 MHz wireless service | cfr-15236 |
-| mf-us-657 | USA | 657-663 MHz | No licence, 20 mW | Gap between the two halves of the 600 MHz wireless service | cfr-15236 |
-| mf-us-653 | USA | 653-657 MHz | Part 74 licence only | Gap between the two halves of the 600 MHz wireless service | cfr-74802 cfr-15236 |
-| mf-us-900 | USA | 941.5-944, 944-952, 952.85-956.25 and 956.45-959.85 MHz | Part 74 licence only | Links between studios and transmitters, in 944-952 MHz | cfr-74802 wiki-wmic |
-| mf-us-1435 | USA | 1435-1525 MHz | Part 74 licence only | Nobody gets a frequency to themselves | cfr-74802 |
+| mf-us-uhf | USA | 470-608 MHz | No license up to 50 mW. Part 74 license holders can use it too | TV stations | cfr-15236 cfr-74802 |
+| mf-us-vhf | USA | 54-72, 76-88 and 174-216 MHz | No license up to 50 mW | TV stations | cfr-15236 |
+| mf-us-614 | USA | 614-616 MHz | No license, 20 mW | Guard band below the 600 MHz wireless service | cfr-15236 |
+| mf-us-657 | USA | 657-663 MHz | No license, 20 mW | Gap between the two halves of the 600 MHz wireless service | cfr-15236 |
+| mf-us-653 | USA | 653-657 MHz | Part 74 license only | Gap between the two halves of the 600 MHz wireless service | cfr-74802 cfr-15236 |
+| mf-us-900 | USA | 941.5-944, 944-952, 952.85-956.25 and 956.45-959.85 MHz | Part 74 license only | Links between studios and transmitters, in 944-952 MHz | cfr-74802 wiki-wmic |
+| mf-us-1435 | USA | 1435-1525 MHz | Part 74 license only | Nobody gets a frequency to themselves | cfr-74802 |
 | mf-us-600 | USA | 617-652 and 663-698 MHz | Not allowed since July 2020 | The 600 MHz wireless service | wiki-wmic |
-| mf-us-24 | USA | 2400-2483.5 MHz | No licence | Wi-Fi, among others | cfr-15247 shure-uklic |
-| mf-ca-tv | Canada | 54-72, 76-88, 174-216 and 470-608 MHz | No licence. 50 mW in the lower three, 250 mW in 470-608 | TV stations | ised-rss210 |
-| mf-ca-gap | Canada | 614-616 and 653-663 MHz | No licence, 20 mW | The standard gives you no protection from other users | ised-rss210 |
-| mf-eu-823 | European Union | 823-832 MHz | Set aside for audio gear in every member state. The decision does not say whether you need a licence. Ask the national regulator | Mobile phones on both sides | eu-2014641 |
+| mf-us-24 | USA | 2400-2483.5 MHz | No license | Wi-Fi, among others | cfr-15247 shure-uklic |
+| mf-ca-tv | Canada | 54-72, 76-88, 174-216 and 470-608 MHz | No license. 50 mW in the lower three, 250 mW in 470-608 | TV stations | ised-rss210 |
+| mf-ca-gap | Canada | 614-616 and 653-663 MHz | No license, 20 mW | The standard gives you no protection from other users | ised-rss210 |
+| mf-eu-823 | European Union | 823-832 MHz | Set aside for audio gear in every member state. The decision does not say whether you need a license. Ask the national regulator | Mobile phones on both sides | eu-2014641 |
 | mf-eu-1785 | European Union | 1785-1805 MHz | Same as above | Mobile phones on both sides | eu-2014641 |
 | mf-eu-more | European Union | At least 30 MHz more, chosen by each state | Differs by country. Ask the national regulator | TV, where the state picked 470-790 MHz | eu-2014641 |
-| mf-uk-ch38 | UK | 606-614 MHz, channel 38 | Shared licence, for a fee | Other mic users. Nobody coordinates it for you | shure-uklic wiki-wmic |
-| mf-uk-uhf | UK | 470-694 MHz except channel 38, between TV channels | Licence per frequency, per place, per day | TV stations | shure-uklic wiki-wmic |
-| mf-uk-863 | UK | 863-865 MHz | No licence. Room for 3 or 4 mics | Any other licence-free audio | shure-uklic |
-| mf-uk-173 | UK | 173.7-175.1 MHz | No licence | The source does not say. Room for 3 or 4 mics | wiki-wmic |
-| mf-uk-823 | UK | 823-832 and 1785-1805 MHz | No licence since May 2026, per Wikipedia. Not checked with the regulator | Mobile phones on both sides | wiki-wmic eu-2014641 |
-| mf-au | Australia | 520-694 MHz on unused TV channels | Class licence, up to 100 mW, per Wikipedia. Not checked with the regulator | TV stations | wiki-wmic |
-| mf-24-all | Most of the world | 2.4 GHz | No licence, says Shure | Wi-Fi. About eight systems at most | shure-uklic |
+| mf-uk-ch38 | UK | 606-614 MHz, channel 38 | Shared license, for a fee | Other mic users. Nobody coordinates it for you | shure-uklic wiki-wmic |
+| mf-uk-uhf | UK | 470-694 MHz except channel 38, between TV channels | License per frequency, per place, per day | TV stations | shure-uklic wiki-wmic |
+| mf-uk-863 | UK | 863-865 MHz | No license. Room for 3 or 4 mics | Any other licence-free audio | shure-uklic |
+| mf-uk-173 | UK | 173.7-175.1 MHz | No license | The source does not say. Room for 3 or 4 mics | wiki-wmic |
+| mf-uk-823 | UK | 823-832 and 1785-1805 MHz | No license since May 2026, per Wikipedia. Not checked with the regulator | Mobile phones on both sides | wiki-wmic eu-2014641 |
+| mf-au | Australia | 520-694 MHz on unused TV channels | Class license, up to 100 mW, per Wikipedia. Not checked with the regulator | TV stations | wiki-wmic |
+| mf-24-all | Most of the world | 2.4 GHz | No license, says Shure | Wi-Fi. About eight systems at most | shure-uklic |
 
 The law is per country, and a wireless mic may be able to tune to frequencies that are not allowed where you are.[^shure-blx] The band is on the label of the transmitter and the receiver.[^shure-qlxd] 2.4 GHz is shared with Wi-Fi and does not reach as far as the lower bands.[^shure-uklic] If the regulator's own page and this table disagree, the regulator is right.

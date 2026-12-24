@@ -228,5 +228,176 @@
     "opened": "2026-12-24"
    }
   ]
+ },
+ {
+  "id": "gf-wo-none",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-wo-none",
+  "symptom": "WATCHOUT: volume bar is red or empty",
+  "likely_cause": "Level too low, cable too long, or the wrong input",
+  "first_try": "Raise the level at the source, or use a shorter cable",
+  "next_try": "Check device type, device and channel. Channel 1 is the first input",
+  "sources": [
+   {
+    "title": "Dataton WATCHOUT: timecode (LTC) issues",
+    "url": "https://docs.dataton.com/guide/watchout/troubleshooting/timecode-ltc-issues.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-wo-invalid",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-wo-invalid",
+  "symptom": "WATCHOUT: signal is there, timecode reads INVALID",
+  "likely_cause": "The sound of the timecode is damaged",
+  "first_try": "Take out anything that filters or resamples it",
+  "next_try": "Watch the Bi-phase mark and Invalid frame counters",
+  "sources": [
+   {
+    "title": "Dataton WATCHOUT: timecode (LTC) issues",
+    "url": "https://docs.dataton.com/guide/watchout/troubleshooting/timecode-ltc-issues.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Timecode is a digital signal dressed as sound. Noise, distortion, filtering or resampling spoils it."
+  ],
+  "other_causes": [
+   {
+    "cause": "No signal at all",
+    "how_to_tell": "The volume bar is red or empty",
+    "what_to_do": "Look at the row above"
+   }
+  ],
+  "see_rows": [
+   "tc-none",
+   "tc-pa"
+  ],
+  "more_sources": [
+   "https://docs.dataton.com/guide/watchout/troubleshooting/timecode-ltc-issues.html"
+  ]
+ },
+ {
+  "id": "gf-wo-nostart",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-wo-nostart",
+  "symptom": "WATCHOUT: timecode is good and nothing plays",
+  "likely_cause": "No timeline is set to follow it",
+  "first_try": "Add one under Timelines to Lead",
+  "next_try": "Check Target Director points at a Director it can reach",
+  "sources": [
+   {
+    "title": "Dataton WATCHOUT: timecode (LTC) issues",
+    "url": "https://docs.dataton.com/guide/watchout/troubleshooting/timecode-ltc-issues.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-wo-offset",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-wo-offset",
+  "symptom": "WATCHOUT: runs a steady bit early or late",
+  "likely_cause": "A fixed delay, not drift",
+  "first_try": "Set the offset on that timeline",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Dataton WATCHOUT: timecode (LTC) issues",
+    "url": "https://docs.dataton.com/guide/watchout/troubleshooting/timecode-ltc-issues.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-mif-dark",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-mif-dark",
+  "symptom": "Rosendahl mif 4: no FPS light is lit",
+  "likely_cause": "No timecode is coming in",
+  "first_try": "Check the cable into LTC IN",
+  "next_try": "Short presses on the left key step through LTC, MTC, USB and GEN. Pick the one you are using",
+  "sources": [
+   {
+    "title": "Rosendahl MIF4 manual, LTC input",
+    "url": "https://www.manualsdir.com/manuals/407499/rosendahl-mif-4.html?page=5",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rosendahl MIF4 manual, source selection",
+    "url": "https://www.manualsdir.com/manuals/407499/rosendahl-mif-4.html?page=4",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The FPS lights double as a signal light. None lit means nothing is arriving."
+  ],
+  "other_causes": [
+   {
+    "cause": "Timecode is running backward or far off speed",
+    "how_to_tell": "The display moves, the software only jumps to spots",
+    "what_to_do": "The box sends locate messages, not running timecode, when it is more than 6 percent off or in reverse"
+   }
+  ],
+  "see_rows": [
+   "tc-none"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/407499/rosendahl-mif-4.html?page=5",
+   "https://www.manualsdir.com/manuals/407499/rosendahl-mif-4.html?page=6"
+  ]
+ },
+ {
+  "id": "gf-mif-err",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-mif-err",
+  "symptom": "Rosendahl mif 4 shows ERROR 01 or ERROR 02",
+  "likely_cause": "Incoming MIDI timecode jumps or drifts too much to follow. 01 is the MIDI input, 02 is USB",
+  "first_try": "It stops and starts again by itself. Look at the computer that sends it",
+  "next_try": "Computers can send unsteady MIDI timecode, says Rosendahl",
+  "sources": [
+   {
+    "title": "Rosendahl MIF4 manual, generator",
+    "url": "https://www.manualsdir.com/manuals/407499/rosendahl-mif-4.html?page=7",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rosendahl MIF4 manual, MTC and USB input",
+    "url": "https://www.manualsdir.com/manuals/407499/rosendahl-mif-4.html?page=6",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "MIDI timecode from a computer arrives unevenly. The box smooths it, up to a point."
+  ],
+  "see_rows": [
+   "tc-late"
+  ],
+  "more_to_try": [
+   "When the dot at the far right of the display is lit, it is locked and sending good timecode."
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/407499/rosendahl-mif-4.html?page=6",
+   "https://www.manualsdir.com/manuals/407499/rosendahl-mif-4.html?page=7"
+  ]
+ },
+ {
+  "id": "gf-mif-2997",
+  "url": "https://patch.cold.fyi/sync-and-timecode/#gf-mif-2997",
+  "symptom": "Rosendahl mif 4 lights 30 and your show is 29.97",
+  "likely_cause": "It shows 29.97 as 30 running a little slow",
+  "first_try": "Look at the CAL display. 0.9990 means 29.97",
+  "next_try": "With the DF light on as well, it is drop frame",
+  "sources": [
+   {
+    "title": "Rosendahl MIF4 manual, LTC input",
+    "url": "https://www.manualsdir.com/manuals/407499/rosendahl-mif-4.html?page=5",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
  }
 ]

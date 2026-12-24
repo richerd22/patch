@@ -1,0 +1,122 @@
+[
+ {
+  "id": "lw2-ofree",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ofree",
+  "symptom": "Only universe 1 comes out",
+  "likely_cause": "With no ONYX hardware it runs in FREE mode",
+  "first_try": "Move what you need to universe 1",
+  "next_try": "A NETRON node or NX-DMX opens universes 1 to 4",
+  "sources": [
+   {
+    "title": "Obsidian: ONYX PC modes",
+    "url": "https://support.obsidiancontrol.com/Content/License_Information/Onyx_PC_Modes.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "You can patch and program all universes in FREE mode. Only the output is limited, so the show looks complete on screen."
+  ],
+  "see_rows": [
+   "lw2-x2",
+   "lw2-x3"
+  ],
+  "more_to_try": [
+   "The NX DMX box adds two sockets. It does not raise the limit on a system with a bigger license."
+  ],
+  "more_sources": [
+   "https://support.obsidiancontrol.com/Content/License_Information/Onyx_PC_Modes.htm",
+   "https://support.obsidiancontrol.com/Content/Device_Overview/NX_DMX/NX_DMX.htm"
+  ]
+ },
+ {
+  "id": "lw2-ousb",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ousb",
+  "symptom": "Your USB DMX box is not offered",
+  "likely_cause": "ONYX does not support other makers' USB boxes",
+  "first_try": "Use Art-Net or sACN with a node",
+  "next_try": "Or an Obsidian NX DMX",
+  "sources": [
+   {
+    "title": "Obsidian: ONYX PC modes",
+    "url": "https://support.obsidiancontrol.com/Content/License_Information/Onyx_PC_Modes.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-omidi",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-omidi",
+  "symptom": "MIDI, OSC or timecode stopped",
+  "likely_cause": "In FREE and NOVA mode they are only on for a short trial",
+  "first_try": "Restart ONYX to get another trial",
+  "next_try": "An NX-Touch, NX-K, NX-P or a key turns them on for good",
+  "sources": [
+   {
+    "title": "Obsidian: ONYX PC modes",
+    "url": "https://support.obsidiancontrol.com/Content/License_Information/Onyx_PC_Modes.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "You bought a key and it is still off",
+    "how_to_tell": "Only one license is active at a time",
+    "what_to_do": "Check which one ONYX is using"
+   }
+  ],
+  "more_sources": [
+   "https://support.obsidiancontrol.com/Content/License_Information/Onyx_Licenses.htm"
+  ]
+ },
+ {
+  "id": "lw2-owater",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-owater",
+  "symptom": "A watermark shows on DyLOS pixels",
+  "likely_cause": "You use more zones than the license has",
+  "first_try": "FREE, NOVA and ONYX 8 have 2 zones. Go back to 2",
+  "next_try": "ONYX 16 and larger keys have 5",
+  "sources": [
+   {
+    "title": "Obsidian: ONYX PC modes",
+    "url": "https://support.obsidiancontrol.com/Content/License_Information/Onyx_PC_Modes.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-otwo",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-otwo",
+  "symptom": "Two ONYX keys in, no more universes",
+  "likely_cause": "Only one license counts, the highest",
+  "first_try": "Take the lower one out, it adds nothing",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Obsidian: ONYX licensing",
+    "url": "https://support.obsidiancontrol.com/Content/License_Information/Onyx_Licenses.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-onx",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-onx",
+  "symptom": "NX DMX plugged in, wrong lights move",
+  "likely_cause": "It sends universes 1 and 2 until told otherwise",
+  "first_try": "Change it in DMX Settings",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Obsidian: NX DMX",
+    "url": "https://support.obsidiancontrol.com/Content/Device_Overview/NX_DMX/NX_DMX.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

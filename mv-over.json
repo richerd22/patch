@@ -1,0 +1,122 @@
+[
+ {
+  "id": "mv-ohbad",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-ohbad",
+  "symptom": "A light hangs crooked, a clamp looks loose, or a safety bond is off",
+  "likely_cause": "It may fall",
+  "first_try": "Clear the floor under it. Stop the head moving and turn it off",
+  "next_try": "Get the rigger or venue tech. Nobody goes up during the show",
+  "sources": [
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Futurelight IP PLB-420: user manual",
+    "url": "https://www.steinigke.de/download/51838830-Anleitung-144521-1.000-futurelight-ip-plb-420-moving-head-beam-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Makers ask for a second attachment on anything overhead, so nothing falls if the first one fails."
+  ],
+  "more_to_try": [
+   "Robe says to block off the area below while lights are rigged, taken down or serviced."
+  ],
+  "when_to_stop": [
+   "This is not a job for a DJ or a bar. If you cannot reach the person in charge of the rigging, keep the floor under it empty."
+  ],
+  "more_sources": [
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+   "https://r2.gear4music.com/media/70/707404/download_707404.pdf",
+   "https://www.steinigke.de/download/51838830-Anleitung-144521-1.000-futurelight-ip-plb-420-moving-head-beam-de_en.pdf"
+  ]
+ },
+ {
+  "id": "mv-ohbond",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-ohbond",
+  "symptom": "A safety bond is kinked, frayed or its hook will not close",
+  "likely_cause": "It is worn out",
+  "first_try": "Keep people out from under that light",
+  "next_try": "Take the bond out of service. Doughty says one that has caught a load is thrown away",
+  "sources": [
+   {
+    "title": "Doughty Engineering: safety bonds, user manual",
+    "url": "https://doughty-engineering.co.uk/wp-content/uploads/2025/10/Safety-Bonds-User-Manual-Rev10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Doughty's list for taking one out of service: label you cannot read, kinks or loose strands, a bent thimble, a hook that will not open and close, a split ferrule."
+  ],
+  "more_to_try": [
+   "The venue's competent person inspects bonds at least once a year and writes it down."
+  ],
+  "when_to_stop": [
+   "The bond's rating must cover the weight, and the drop must be under 300 mm."
+  ],
+  "more_sources": [
+   "https://doughty-engineering.co.uk/wp-content/uploads/2025/10/Safety-Bonds-User-Manual-Rev10.pdf"
+  ]
+ },
+ {
+  "id": "mv-ballstop",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-ballstop",
+  "symptom": "Mirror ball stopped turning",
+  "likely_cause": "It may be the motor. AVSL says its small one is not for users to open or repair",
+  "first_try": "Leave it up and light it still",
+  "next_try": "Hand the motor to a qualified repairer after the show",
+  "sources": [
+   {
+    "title": "AVSL MBM-2 mirror ball motor: user manual",
+    "url": "https://www.avsl.com/assets/manuals/1/5/151611UK.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-ballload",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-ballload",
+  "symptom": "Bigger mirror ball going up",
+  "likely_cause": "The motor has a weight limit",
+  "first_try": "Read the limit on the motor. It includes chain and fixings on some",
+  "next_try": "It also needs a separate safety attachment",
+  "sources": [
+   {
+    "title": "ADJ HD MB40KG mirror ball motor: user manual",
+    "url": "https://r2.gear4music.com/media/70/707404/download_707404.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Prolight MIRR22 mirror ball rotator: user manual",
+    "url": "https://prolight.co.uk/product_manual/MIRR22_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Limits differ a lot. An AVSL motor takes 3 kg, the ADJ HD MB40KG 40 kg (89 lb), a large rotator with a safety eye 180 kg, with chain and fixings counted."
+  ],
+  "other_causes": [
+   {
+    "cause": "The label is the limit, not the target",
+    "how_to_tell": "AVSL tells you to stay at a tenth of its 3 kg rating",
+    "what_to_do": "Pick a bigger motor"
+   }
+  ],
+  "when_to_stop": [
+   "The safety chain joins the safety eye on the ball to the safety eye on the motor. The ball never hangs from that eye. A competent person does this."
+  ],
+  "more_sources": [
+   "https://www.avsl.com/assets/manuals/1/5/151611UK.pdf",
+   "https://r2.gear4music.com/media/70/707404/download_707404.pdf",
+   "https://prolight.co.uk/product_manual/MIRR22_Manual.pdf"
+  ]
+ }
+]

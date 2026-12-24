@@ -1,0 +1,304 @@
+[
+ {
+  "id": "fx-co-noplume",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-noplume",
+  "symptom": "The jet fires but there is hardly any white",
+  "likely_cause": "Wrong type of bottle, or the liquid has run out. The gauge can still show pressure",
+  "first_try": "Tell the operator. It has to be a siphon, or dip tube, bottle",
+  "next_try": "The right one is marked, with words such as dip tube or siphon tube",
+  "sources": [
+   {
+    "title": "CryoFX: why is my CO2 cannon not working",
+    "url": "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The white needs liquid CO2. An ordinary bottle gives gas only, and gas shows almost nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "The air is hot and dry",
+    "how_to_tell": "Everything else checks out",
+    "what_to_do": "The cloud is harder to see in dry heat, even when all is right"
+   }
+  ],
+  "see_rows": [
+   "fx-co-weak"
+  ],
+  "when_to_stop": [
+   "Only trained people change bottles."
+  ],
+  "more_sources": [
+   "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+   "https://shropshire.gov.uk/media/28607/cellar-safety-safe-method.pdf"
+  ]
+ },
+ {
+  "id": "fx-co-none",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-none",
+  "symptom": "The jet does nothing",
+  "likely_cause": "No power, no DMX, the bottle is shut or the valve has frozen",
+  "first_try": "Look, do not touch. Is anything lit on it? If not, it has no power",
+  "next_try": "Tell the operator what you saw. The rest is their job",
+  "sources": [
+   {
+    "title": "CryoFX: why is my CO2 cannon not working",
+    "url": "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The unit is lit and its button does nothing",
+    "how_to_tell": "The operator has tried it",
+    "what_to_do": "The bottle is shut, or the valve is frozen. Operator only"
+   }
+  ],
+  "see_rows": [
+   "fx-co-dmx",
+   "fx-co-frozen"
+  ],
+  "more_sources": [
+   "https://www.cryofx.com/why-is-my-co2-cannon-not-working"
+  ]
+ },
+ {
+  "id": "fx-co-dmx",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-dmx",
+  "symptom": "The operator can fire it at the unit, the desk cannot",
+  "likely_cause": "Wrong address, or a dimmer curve on that channel",
+  "first_try": "Keep the area clear. The operator checks address and curve",
+  "next_try": "Then the operator checks the cable and any adapters",
+  "sources": [
+   {
+    "title": "CryoFX: why is my CO2 cannon not working",
+    "url": "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These jets are on or off. On a dimmer channel, one may not fire below full, or not at all."
+  ],
+  "other_causes": [
+   {
+    "cause": "Some models have a safety channel",
+    "how_to_tell": "The effect channel is up and nothing happens",
+    "what_to_do": "That channel has to be set as well. The operator knows it"
+   }
+  ],
+  "more_to_try": [
+   "One maker wants effects on their own DMX universe, so nothing else can set them off."
+  ],
+  "when_to_stop": [
+   "Keep people at the full distance while it is tested."
+  ],
+  "more_sources": [
+   "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+   "https://www.theconfettimaker.com/wp-content/uploads/2023/03/CO2-LED-TCM-FX-Manual.pdf",
+   "https://www.cryofx.com/co2-cannon-safety-guide"
+  ]
+ },
+ {
+  "id": "fx-co-all",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-all",
+  "symptom": "Every jet stopped answering at once",
+  "likely_cause": "Something they share: the desk's output, the first cable or an adapter",
+  "first_try": "Tell the operator they all stopped together",
+  "next_try": "The operator checks the shared parts, with the area clear",
+  "sources": [
+   {
+    "title": "CryoFX: why is my CO2 cannon not working",
+    "url": "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-co-frozen",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-frozen",
+  "symptom": "It fired many times in a row, then stopped or would not shut",
+  "likely_cause": "The valve has frozen",
+  "first_try": "Keep back. The operator lets it warm up. Time, not force",
+  "next_try": "If gas keeps coming, the operator shuts the bottle",
+  "sources": [
+   {
+    "title": "CryoFX: why is my CO2 cannon not working",
+    "url": "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "CryoFX: CO2 cannon safety guide",
+    "url": "https://www.cryofx.com/co2-cannon-safety-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many blasts in quick succession freeze the valve. It can stick shut or stick open."
+  ],
+  "see_rows": [
+   "fx-air"
+  ],
+  "when_to_stop": [
+   "If it is stuck open, everyone moves back and the operator shuts the bottle."
+  ],
+  "more_sources": [
+   "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+   "https://www.cryofx.com/co2-cannon-safety-guide"
+  ]
+ },
+ {
+  "id": "fx-co-weak",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-weak",
+  "symptom": "First blast is good, later ones are weak",
+  "likely_cause": "Bottle is nearly empty, or it was fired too often",
+  "first_try": "Tell the operator. A short rest brings the pressure back",
+  "next_try": "A kinked hose does it too. Also for the operator",
+  "sources": [
+   {
+    "title": "CryoFX: why is my CO2 cannon not working",
+    "url": "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-co-first",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-first",
+  "symptom": "First blast is thin, the next ones are fine",
+  "likely_cause": "Gas in the hose after it sat still",
+  "first_try": "Nothing to fix. It is not a defect",
+  "next_try": "Long hoses and warm rooms make it more likely",
+  "sources": [
+   {
+    "title": "CryoFX: why is my CO2 cannon not working",
+    "url": "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-co-leak",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-leak",
+  "symptom": "Gas leaking at a joint or the nozzle when nothing is firing",
+  "likely_cause": "A seal or the valve",
+  "first_try": "Keep back. The operator shuts the bottle",
+  "next_try": "It stays off until the operator has dealt with the leak",
+  "sources": [
+   {
+    "title": "CryoFX: why is my CO2 cannon not working",
+    "url": "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "At the bottle it is most often a missing or worn washer. At the nozzle it is most often dirt in the valve."
+  ],
+  "when_to_stop": [
+   "A joint undone under pressure flies off with force. Nobody but the operator touches it."
+  ],
+  "more_sources": [
+   "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+   "https://www.cryofx.com/co2-cannon-safety-guide"
+  ]
+ },
+ {
+  "id": "fx-co-smell",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-smell",
+  "symptom": "The hose smells or has bubbles in its skin",
+  "likely_cause": "The hose is not made for CO2",
+  "first_try": "Do not squeeze it. A bubble can burst loud enough to damage your hearing",
+  "next_try": "The operator shuts it down. That hose is not used again",
+  "sources": [
+   {
+    "title": "CryoFX: why is my CO2 cannon not working",
+    "url": "https://www.cryofx.com/why-is-my-co2-cannon-not-working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fx-co-meter",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-meter",
+  "symptom": "The CO2 meter goes off",
+  "likely_cause": "Gas is building up",
+  "first_try": "Say stop. Follow the venue's emergency plan",
+  "next_try": "Clear the room first. Do not wait to see if the reading drops",
+  "sources": [
+   {
+    "title": "CryoFX: CO2 cannon safety guide",
+    "url": "https://www.cryofx.com/co2-cannon-safety-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "WorkSafe Victoria: beverage gas safety",
+    "url": "https://www.worksafe.vic.gov.au/cellar-and-cool-rooms-beverage-gas-safety",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Meters belong near the floor. One at chest height can read safe while the floor is not."
+  ],
+  "see_rows": [
+   "fx-air"
+  ],
+  "when_to_stop": [
+   "Meter going off in a cellar or cold room: nobody goes in except trained and protected emergency staff."
+  ],
+  "more_sources": [
+   "https://www.cryofx.com/co2-cannon-safety-guide",
+   "https://www.worksafe.vic.gov.au/cellar-and-cool-rooms-beverage-gas-safety",
+   "https://www.safework.nsw.gov.au/safety-alerts/safety-alerts/gases-in-cellars-and-cool-rooms"
+  ]
+ },
+ {
+  "id": "fx-co-low",
+  "url": "https://patch.cold.fyi/special-effects/#fx-co-low",
+  "symptom": "Bottles are kept in a cellar, cupboard or behind a wall",
+  "likely_cause": "A leak collects low down. That can happen outdoors too",
+  "first_try": "Nobody goes in if the alarm is on",
+  "next_try": "Ask the venue for open air storage, or a gas alarm you can see before you go in",
+  "sources": [
+   {
+    "title": "SafeWork NSW: Gases in cellars and cool rooms",
+    "url": "https://www.safework.nsw.gov.au/safety-alerts/safety-alerts/gases-in-cellars-and-cool-rooms",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "WorkSafe Victoria: beverage gas safety",
+    "url": "https://www.worksafe.vic.gov.au/cellar-and-cool-rooms-beverage-gas-safety",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "CryoFX: CO2 cannon safety guide",
+    "url": "https://www.cryofx.com/co2-cannon-safety-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Wind does not fully clear it. British guidance warns of trenches and dips outdoors as well."
+  ],
+  "see_rows": [
+   "fx-co-meter"
+  ],
+  "more_sources": [
+   "https://www.cryofx.com/co2-cannon-safety-guide",
+   "https://www.hse.gov.uk/coshh/basics/carbondioxide.htm"
+  ]
+ }
+]

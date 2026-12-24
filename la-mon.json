@@ -1,0 +1,171 @@
+[
+ {
+  "id": "la-howl",
+  "url": "https://patch.cold.fyi/live-acts/#la-howl",
+  "symptom": "Howl as soon as the band's mics are open",
+  "likely_cause": "Too many open mics, too far from the source",
+  "first_try": "Turn off every mic nobody is using",
+  "next_try": "Get each mic closer. Halving the distance buys about 6 dB",
+  "sources": [
+   {
+    "title": "Shure: Microphone techniques for live sound",
+    "url": "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each time the number of open mics doubles, the level you can reach before feedback drops 3 dB"
+  ],
+  "see_rows": [
+   "mi-feedback",
+   "mi-cup"
+  ],
+  "more_to_try": [
+   "Point the back of a cardioid mic at the thing you do not want to hear"
+  ],
+  "more_sources": [
+   "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf"
+  ]
+ },
+ {
+  "id": "la-wedge",
+  "url": "https://patch.cold.fyi/live-acts/#la-wedge",
+  "symptom": "Howl from one wedge",
+  "likely_cause": "It points at the live side of the mic",
+  "first_try": "Cardioid mic: wedge straight behind it. Supercardioid: off to one side",
+  "next_try": "Turn that send down",
+  "sources": [
+   {
+    "title": "Shure: Microphone techniques for live sound",
+    "url": "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A cardioid mic is deafest straight behind. A supercardioid hears a little from behind and is deafest about 55 degrees off the rear line"
+  ],
+  "see_rows": [
+   "mi-monitor"
+  ],
+  "more_sources": [
+   "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf"
+  ]
+ },
+ {
+  "id": "la-pa",
+  "url": "https://patch.cold.fyi/live-acts/#la-pa",
+  "symptom": "Mic is in front of the PA",
+  "likely_cause": "The mic hears the speakers",
+  "first_try": "Get the mic as far from the speaker as you can, and close to the mouth",
+  "next_try": "Speaker closer to the audience, back of the mic toward the speaker",
+  "sources": [
+   {
+    "title": "Shure: Microphone techniques for live sound",
+    "url": "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-3to1",
+  "url": "https://patch.cold.fyi/live-acts/#la-3to1",
+  "symptom": "Two mics near each other sound hollow",
+  "likely_cause": "The same sound reaches both",
+  "first_try": "Space them three times as far apart as each is from its source",
+  "next_try": "Turn one off",
+  "sources": [
+   {
+    "title": "Shure: Microphone techniques for live sound",
+    "url": "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "md-phase"
+  ],
+  "more_to_try": [
+   "Two mics each 30 cm (1 ft) from a singer should be at least 90 cm (3 ft) apart"
+  ],
+  "more_sources": [
+   "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf"
+  ]
+ },
+ {
+  "id": "la-acmic",
+  "url": "https://patch.cold.fyi/live-acts/#la-acmic",
+  "symptom": "Mic on an acoustic guitar feeds back",
+  "likely_cause": "Too far, or pointed at a speaker",
+  "first_try": "About 20 cm (8 in) from the sound hole, lows rolled off",
+  "next_try": "A clip mic inside the hole resists it better",
+  "sources": [
+   {
+    "title": "Shure: Microphone techniques for live sound",
+    "url": "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "About 15 cm (6 in) above the side, over the bridge",
+    "how_to_tell": "Natural sound with less room and leakage",
+    "what_to_do": "Use it when feedback is under control"
+   }
+  ],
+  "see_rows": [
+   "la-boom"
+  ],
+  "more_to_try": [
+   "Use the guitar's own pickup and a DI on a loud stage"
+  ],
+  "more_sources": [
+   "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+   "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf"
+  ]
+ },
+ {
+  "id": "la-pop",
+  "url": "https://patch.cold.fyi/live-acts/#la-pop",
+  "symptom": "Pops and thumps on p and b",
+  "likely_cause": "Air is hitting the capsule",
+  "first_try": "Mic a little to the side, pop filter on",
+  "next_try": "Move closer or further. About 8 cm (3 in) is the worst distance",
+  "sources": [
+   {
+    "title": "Shure: Microphone techniques for live sound",
+    "url": "https://content-files.shure.com/Pubs/microphone-techniques-for-live-sound-reinforcement/microphone_techniques_for_live_sound_reinforcement_english.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-suppress",
+  "url": "https://patch.cold.fyi/live-acts/#la-suppress",
+  "symptom": "Allen & Heath CQ: the Feedback Assistant cuts a flute, a synth or guitar feedback",
+  "likely_cause": "It can take those sounds for feedback",
+  "first_try": "Turn HOLD on",
+  "next_try": "Leave it in Live mode if nobody is watching it",
+  "sources": [
+   {
+    "title": "Allen & Heath CQ user guide",
+    "url": "https://r2.gear4music.com/media/140/1401054/download_1401054.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The CQ manual names guitar feedback, synths, flute and operatic singing as things its detector takes for feedback"
+  ],
+  "more_to_try": [
+   "Fixed filters stay until somebody deletes them. Check for old ones from the last act"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/140/1401054/download_1401054.pdf"
+  ]
+ }
+]

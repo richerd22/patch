@@ -455,6 +455,68 @@
   ]
  },
  {
+  "id": "gf-bose-hum",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#gf-bose-hum",
+  "symptom": "Bose L1 Pro hums with nothing plugged into it",
+  "likely_cause": "The outlet may be wired wrong, or it is on an extension lead",
+  "first_try": "Plug it straight into the wall, no extension",
+  "next_try": "Have the outlet tested. A bad one is a job for an electrician",
+  "sources": [
+   {
+    "title": "Bose L1 Pro8 and L1 Pro16 owner's guide",
+    "url": "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Bose tells you to check the outlet first, for reversed or open contacts, when it hums with nothing plugged into it."
+  ],
+  "see_rows": [
+   "hb-bad-psu",
+   "po-tingle"
+  ],
+  "when_to_stop": [
+   "A badly wired outlet is a job for a competent person. An audio expert may not be one."
+  ],
+  "more_sources": [
+   "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
+  ]
+ },
+ {
+  "id": "gf-bose-chain",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#gf-bose-chain",
+  "symptom": "Two Bose L1 Pro units linked, and they hum",
+  "likely_cause": "The second one is turned up too far",
+  "first_try": "Turn the linked unit down",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Bose L1 Pro8 and L1 Pro16 owner's guide",
+    "url": "https://static.pcrichard.com/docs/L1PRO8_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "gf-at-noise",
+  "url": "https://patch.cold.fyi/hum-and-buzz/#gf-at-noise",
+  "symptom": "Wireless receiver buzzes",
+  "likely_cause": "It shares an outlet with something noisy, or sits near a tube light",
+  "first_try": "Move its power to another outlet",
+  "next_try": "Move the receiver away from the light. LED lamps near the transmitter count too",
+  "sources": [
+   {
+    "title": "Audio-Technica 3000 Series manual",
+    "url": "https://ollitest.gmu.edu/olliav/at3k_4gen_userman.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
   "id": "hb-tv",
   "url": "https://patch.cold.fyi/hum-and-buzz/#hb-tv",
   "symptom": "Hum starts when a video feed is connected",

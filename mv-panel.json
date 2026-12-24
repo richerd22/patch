@@ -1,0 +1,228 @@
+[
+ {
+  "id": "mv-dark",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dark",
+  "symptom": "Martin ERA 800 display is black but the light works",
+  "likely_cause": "It sleeps after 60 seconds with no activity",
+  "first_try": "Press a button",
+  "next_try": "Hanging: send Display ON on its control channel",
+  "sources": [
+   {
+    "title": "Martin ERA 800 Performance and Profile: user guide",
+    "url": "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It goes dark after 60 seconds. The red error triangle can be waiting behind it."
+  ],
+  "more_to_try": [
+   "On Martin MAC lights an error shows even when the display is asleep."
+  ],
+  "more_sources": [
+   "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+   "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained"
+  ]
+ },
+ {
+  "id": "mv-flash",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-flash",
+  "symptom": "Display is flashing, with no error",
+  "likely_cause": "On the Martin ERA 800 and Futurelight PLB-420 it means no DMX. ADJ staff say the same of most ADJ lights",
+  "first_try": "Check the cable into that light",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Martin ERA 800 Performance and Profile: user guide",
+    "url": "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Futurelight IP PLB-420: user manual",
+    "url": "https://www.steinigke.de/download/51838830-Anleitung-144521-1.000-futurelight-ip-plb-420-moving-head-beam-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ forum: myDMX 3.0 dongle not working",
+    "url": "https://forums.adj.com/topic/mydmx-3-0-dongle-not-working",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-locked",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-locked",
+  "symptom": "Menu asks for a passcode",
+  "likely_cause": "Somebody locked the panel",
+  "first_try": "Look in the manual for that model's code",
+  "next_try": "Chauvet Maverick Storm 2 BeamWash: 0920",
+  "sources": [
+   {
+    "title": "Chauvet Professional Maverick Storm 2 BeamWash: user manual",
+    "url": "https://chauvetprofessional.com/wp-content/uploads/2022/07/Maverick_Storm_2_BeamWash_UM_Rev-10-2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-nopower",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-nopower",
+  "symptom": "Light is completely dead",
+  "likely_cause": "No power, a loose plug, or a blown fuse",
+  "first_try": "Try another outlet, then another power cable",
+  "next_try": "The fuse is for the venue's technician, unplugged. Same type and rating",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet DJ Intimidator Spot LED 150: user manual",
+    "url": "https://c3.zzounds.com/media/CVTISPOTLED150_Manual-bc2f78c25fdb3267aafc8654e7709b24.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Elation's order is outlet, cable, plug, fuse. Its TRUE1 and powerCON plugs must be fully seated and locked."
+  ],
+  "other_causes": [
+   {
+    "cause": "The board is alive but the supply is not",
+    "how_to_tell": "On a Fuze Max Profile or Fuze SFX a button wakes the display from a battery",
+    "what_to_do": "Power supply or start-up fault. Service"
+   },
+   {
+    "cause": "It hangs on a logo or on Homing",
+    "how_to_tell": "Fans run and it stops there",
+    "what_to_do": "A blocked motor, a sensor or its software"
+   }
+  ],
+  "see_rows": [
+   "mv-fuse2",
+   "mv-breaker"
+  ],
+  "when_to_stop": [
+   "Elation puts no sign of life at all down to the power supply. That is for service."
+  ],
+  "more_sources": [
+   "https://www.elationlighting.com/pages/faq-troubleshooting"
+  ]
+ },
+ {
+  "id": "mv-fuse2",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-fuse2",
+  "symptom": "Elation fixture blows its replacement fuse straight away",
+  "likely_cause": "A deeper fault",
+  "first_try": "Stop. Do not fit another",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-breaker",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-breaker",
+  "symptom": "Breaker trips when the lights come on",
+  "likely_cause": "Too much on one circuit, or a short in a cable",
+  "first_try": "Move some lights to another circuit",
+  "next_try": "Stay at or under 80% of the breaker's rating",
+  "sources": [
+   {
+    "title": "Chauvet DJ Intimidator Spot LED 150: user manual",
+    "url": "https://c3.zzounds.com/media/CVTISPOTLED150_Manual-bc2f78c25fdb3267aafc8654e7709b24.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Chauvet says keep the total under 80% of the breaker or fuse."
+  ],
+  "other_causes": [
+   {
+    "cause": "A cable is shorted",
+    "how_to_tell": "It still trips with less on the circuit",
+    "what_to_do": "Take the damaged cable out of use"
+   }
+  ],
+  "when_to_stop": [
+   "If it trips again, leave it off and get the person in charge of the power."
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/CVTISPOTLED150_Manual-bc2f78c25fdb3267aafc8654e7709b24.pdf"
+  ]
+ },
+ {
+  "id": "mv-offmenu",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-offmenu",
+  "symptom": "You need to set an address with no power",
+  "likely_cause": "Some fixtures have a battery for the display",
+  "first_try": "Maverick Storm 2 BeamWash: hold MENU for about 15 seconds",
+  "next_try": "Some Elation Fuze heads wake their display at a button press",
+  "sources": [
+   {
+    "title": "Chauvet Professional Maverick Storm 2 BeamWash: user manual",
+    "url": "https://chauvetprofessional.com/wp-content/uploads/2022/07/Maverick_Storm_2_BeamWash_UM_Rev-10-2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Elation: FAQ, troubleshooting",
+    "url": "https://www.elationlighting.com/pages/faq-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-battmsg",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-battmsg",
+  "symptom": "Robe Esprite says Recharge The battery",
+  "likely_cause": "The small display battery is low",
+  "first_try": "Leave the fixture powered for about 6 hours",
+  "next_try": "Battery Faulty is one for service",
+  "sources": [
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-support",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-support",
+  "symptom": "You are about to call Chauvet or another maker",
+  "likely_cause": "They will ask for the basics first",
+  "first_try": "Have the serial number, the controller and how many are on the DMX line",
+  "next_try": "Say how many share the power, and what you already swapped",
+  "sources": [
+   {
+    "title": "Chauvet Professional: troubleshooting made easy",
+    "url": "https://chauvetprofessional.com/tech-talk-troubleshooting-made-easy/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Chauvet's order: cut the line down to the simplest part that works, then swap the cable, then suspect the light. They will ask if you did.",
+   "Also have the lot number, the voltage, whether you are on a generator, and how long it has been installed."
+  ],
+  "more_sources": [
+   "https://chauvetprofessional.com/tech-talk-troubleshooting-made-easy/"
+  ]
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "id": "lw2-sled",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-sled",
+  "symptom": "USB light on the XPRESS box is not flashing",
+  "likely_cause": "It is not talking to ShowXpress",
+  "first_try": "Close ShowXpress, unplug the box, wait 10 seconds, plug it in, open ShowXpress",
+  "next_try": "Install the driver again by hand",
+  "sources": [
+   {
+    "title": "Chauvet DJ XPRESS-512S and XPRESS-1024: user manual",
+    "url": "https://www.farnell.com/datasheets/3689310.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Chauvet has two lights on it. PWR means it has power. USB flashes when ShowXpress is talking to it."
+  ],
+  "more_to_try": [
+   "Its manual lists Windows 10 and no other Windows version."
+  ],
+  "when_to_stop": [
+   "If a fresh driver does not help, Chauvet says call them."
+  ],
+  "more_sources": [
+   "https://www.farnell.com/datasheets/3689310.pdf"
+  ]
+ },
+ {
+  "id": "lw2-sart",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-sart",
+  "symptom": "Art-Net node gets nothing from ShowXpress",
+  "likely_cause": "Art-Net is off, or the fixtures have no address",
+  "first_try": "Preferences, Network. Turn on Art-Net, then restart the program",
+  "next_try": "Right-click the fixture, Artnet IP Address, and enter the node's",
+  "sources": [
+   {
+    "title": "Chauvet DMX-AN ShowXpress guide",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2016/12/DMX-AN_ShowXpress_Guide_Rev1_ML6_WO.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ln-node-ip"
+  ],
+  "more_to_try": [
+   "For Chauvet's DMX-AN node, give the computer an address that starts 2.0.0 and mask 255.0.0.0. The node itself is 2.0.0.1.",
+   "Set the node's first port to universe 0 and the second to 1."
+  ],
+  "more_sources": [
+   "https://www.chauvetdj.com/wp-content/uploads/2016/12/DMX-AN_ShowXpress_Guide_Rev1_ML6_WO.pdf"
+  ]
+ },
+ {
+  "id": "lw2-suni",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-suni",
+  "symptom": "Second universe is missing",
+  "likely_cause": "The program is set for one",
+  "first_try": "Preferences, Main, Quantity of Universes. Restart it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Chauvet DMX-AN ShowXpress guide",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2016/12/DMX-AN_ShowXpress_Guide_Rev1_ML6_WO.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-slost",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-slost",
+  "symptom": "An Art-Net universe stopped when the XPRESS box came out",
+  "likely_cause": "Each box unlocks one extra universe, while it is plugged in",
+  "first_try": "Plug the box back in",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Chauvet DJ XPRESS-512S and XPRESS-1024: user manual",
+    "url": "https://www.farnell.com/datasheets/3689310.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

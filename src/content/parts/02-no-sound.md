@@ -23,7 +23,7 @@
 
 ### One side only
 
-Test with something playing in the centre at a low master level. Swap one thing, listen, then decide. If the dead side moves when you swap left and right at the mixer, it is probably the cable from mixer to amp. If it stays, look at the amp, the speaker cable and the speaker on that side.[^yam-live1]
+Test with something playing in the center at a low master level. Swap one thing, listen, then decide. If the dead side moves when you swap left and right at the mixer, it is probably the cable from mixer to amp. If it stays, look at the amp, the speaker cable and the speaker on that side.[^yam-live1]
 
 ### When it is the whole room
 

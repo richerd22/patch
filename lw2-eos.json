@@ -1,0 +1,135 @@
+[
+ {
+  "id": "lw2-ekey",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ekey",
+  "symptom": "Nomad only offers Offline w/ Viz, Mirror, Offline and Settings",
+  "likely_cause": "It does not see its dongle",
+  "first_try": "Check the dongle is plugged in",
+  "next_try": "Windows: Device Manager should show a Sentinel entry under USB. If not, contact ETC",
+  "sources": [
+   {
+    "title": "ETC: ETCnomad cannot launch into Primary, Backup or Client",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/ETCnomad_and_ETCnomad_Puck/ETCnomad_Cannot_Launch_Into_Primary_Backup_or_Client",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Mac",
+    "how_to_tell": "Eos does not see the dongle on macOS",
+    "what_to_do": "ETC has a separate page on checking it"
+   }
+  ],
+  "when_to_stop": [
+   "No dongle, no output from Nomad tonight. Look for a spare or another program."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/ETCnomad_and_ETCnomad_Puck/ETCnomad_Cannot_Launch_Into_Primary_Backup_or_Client"
+  ]
+ },
+ {
+  "id": "lw2-egate",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-egate",
+  "symptom": "Nomad is in Primary with the dongle, no light",
+  "likely_cause": "The dongle alone sends nothing",
+  "first_try": "Use an sACN or Art-Net gateway",
+  "next_try": "Or a Gadget I, Gadget II or Eos Programming Wing over USB",
+  "sources": [
+   {
+    "title": "ETC: equipment needed to output DMX from ETCnomad",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/ETCnomad_and_ETCnomad_Puck/Equipment_Needed_to_Output_DMX_from_ETCnomad_or_ETCnomad_Puck",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-emode",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-emode",
+  "symptom": "Eos console does not output",
+  "likely_cause": "It is running as Client, Backup or Offline",
+  "first_try": "Press About. Look at Assigned As",
+  "next_try": "Exit to the Welcome Screen and pick Primary",
+  "sources": [
+   {
+    "title": "ETC: Eos console does not output and says offline, client or backup",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_does_not_output_and_says_offline_client_or_backup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Only Primary puts out DMX. A Backup does it only when the Primary is down and it has taken over."
+  ],
+  "more_to_try": [
+   "To get out: open the browser, choose Exit and confirm. If it will not open, tap the padlock at the bottom right first."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_does_not_output_and_says_offline_client_or_backup"
+  ]
+ },
+ {
+  "id": "lw2-eboot",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-eboot",
+  "symptom": "No output after every cold start. Fine once you exit and pick Primary again",
+  "likely_cause": "It starts before its network is up",
+  "first_try": "Exit to the shell, pick Primary again",
+  "next_try": "Shell, Settings, Network. Tick Delay Eos launch until interface is online",
+  "sources": [
+   {
+    "title": "ETC: console does not output until exit to shell",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Console_Does_not_Output_Until_Exit_to_Shell_and_Back_to_Primary",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The console reaches Primary before the network port is awake, so it has nowhere to send. Going out and back in gives it a second look."
+  ],
+  "more_to_try": [
+   "Only tick the ports you use. Before 3.3.0 the box is called Required. If it is not there, update to 2.6.4 or later."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Console_Does_not_Output_Until_Exit_to_Shell_and_Back_to_Primary"
+  ]
+ },
+ {
+  "id": "lw2-ewait",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ewait",
+  "symptom": "Screen says Waiting for networks to initialize",
+  "likely_cause": "A network port it was told to wait for is not up",
+  "first_try": "Check the cable and switch on that port",
+  "next_try": "Start Anyway opens it without waiting",
+  "sources": [
+   {
+    "title": "ETC: console does not output until exit to shell",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Console_Does_not_Output_Until_Exit_to_Shell_and_Back_to_Primary",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-eup",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-eup",
+  "symptom": "Upgrade Dongle does nothing in Eos 3.0",
+  "likely_cause": "A fault in that version",
+  "first_try": "Update to 3.1.0 or later",
+  "next_try": "A Mac has no such option. Plug the dongle into a Windows PC",
+  "sources": [
+   {
+    "title": "ETC: ETCnomad v3 unable to upgrade dongle",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_ETCnomad_v3x_Unable_to_Upgrade_Dongle",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "If you cannot update, install Eos 2.9 next to version 3 and upgrade the dongle from there."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_ETCnomad_v3x_Unable_to_Upgrade_Dongle"
+  ]
+ }
+]

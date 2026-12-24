@@ -1,0 +1,262 @@
+[
+ {
+  "id": "mv-d1ch",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-d1ch",
+  "symptom": "One channel of a dimmer pack is dead",
+  "likely_cause": "Its fuse, or the lamp on it",
+  "first_try": "Use a light on a channel that works",
+  "next_try": "The venue's technician checks the fuse after the show, unplugged. Same type and rating",
+  "sources": [
+   {
+    "title": "Chauvet DJ DMX-4 dimmer pack: user manual",
+    "url": "https://www.fullcompass.com/common/files/37630-DMX4UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Leviton DDS 6000 dimmer pack: user guide",
+    "url": "https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/instruction_sheet/DDS-6000-6000+-Satellite-Dimmer-Packs-N6000-N600P-EN-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the Chauvet DMX-4 each channel has its own fuse. So does the Leviton DDS 6000. One can blow while the rest work."
+  ],
+  "other_causes": [
+   {
+    "cause": "The lamp is dead",
+    "how_to_tell": "It is dark on a good channel too",
+    "what_to_do": "New lamp, fitted by the technician"
+   },
+   {
+    "cause": "A power cube in the pack has failed",
+    "how_to_tell": "ETC SmartPack: the channel is dead in the pack's own test too",
+    "what_to_do": "Service"
+   }
+  ],
+  "see_rows": [
+   "mv-dlampblow"
+  ],
+  "when_to_stop": [
+   "Never a bigger fuse. Leviton calls the wrong fuse dangerous."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/37630-DMX4UserManual.pdf",
+   "https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/instruction_sheet/DDS-6000-6000+-Satellite-Dimmer-Packs-N6000-N600P-EN-User-Guide.pdf",
+   "https://support.etcconnect.com/ETC/Power_Controls/Smart_Family/SmartPack_and_SmartSwitch/SmartPack_and_SmartSwitch_Support/SmartPack_Dimmer_Output_will_not_Turn_On_or_Off"
+  ]
+ },
+ {
+  "id": "mv-dlampblow",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dlampblow",
+  "symptom": "A lamp blew and took a Leviton DDS 6000 channel fuse with it",
+  "likely_cause": "Leviton says a dying lamp can do that. It is normal",
+  "first_try": "Leave that channel off for the show",
+  "next_try": "The venue's technician fits both, unplugged. If it blows again, look for a short or too much load",
+  "sources": [
+   {
+    "title": "Leviton DDS 6000 dimmer pack: user guide",
+    "url": "https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/instruction_sheet/DDS-6000-6000+-Satellite-Dimmer-Packs-N6000-N600P-EN-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-dled",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dled",
+  "symptom": "LED or moving light flickers or acts odd on a dimmer pack",
+  "likely_cause": "It has an electronic power supply. A dimmer can damage it",
+  "first_try": "Take it off the pack and give it plain power",
+  "next_try": "Chauvet DMX-4: set that channel to switch mode first",
+  "sources": [
+   {
+    "title": "Chauvet DJ DMX-4 dimmer pack: user manual",
+    "url": "https://www.fullcompass.com/common/files/37630-DMX4UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Chauvet says dimmer packs are mainly for lamp pars. A light with an electronic supply, such as an LED, can be damaged or act up on one."
+  ],
+  "see_rows": [
+   "fl-wrongdim"
+  ],
+  "more_to_try": [
+   "The Chauvet DMX-4 can switch instead of dim, one channel at a time. Set it before you plug the light in."
+  ],
+  "when_to_stop": [
+   "Robe says outright not to put the Esprite on a dimmer pack."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/37630-DMX4UserManual.pdf",
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf"
+  ]
+ },
+ {
+  "id": "mv-dstuck",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dstuck",
+  "symptom": "ETC SmartPack does nothing the desk asks",
+  "likely_cause": "No DMX, or a fault in the pack",
+  "first_try": "Run the lamps from its own test menu",
+  "next_try": "Lamps work in test: look at the DMX",
+  "sources": [
+   {
+    "title": "ETC: SmartPack dimmer output will not turn on or off",
+    "url": "https://support.etcconnect.com/ETC/Power_Controls/Smart_Family/SmartPack_and_SmartSwitch/SmartPack_and_SmartSwitch_Support/SmartPack_Dimmer_Output_will_not_Turn_On_or_Off",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ETC's order for a SmartPack: run the test menu first. If the lamps come up, the pack is fine and the fault is in the DMX."
+  ],
+  "other_causes": [
+   {
+    "cause": "The signal is bad",
+    "how_to_tell": "The DMX light on a SmartPack is solid green when it is good",
+    "what_to_do": "Check the cable and the desk"
+   },
+   {
+    "cause": "The control card failed",
+    "how_to_tell": "Desk output is proven and the light still flashes",
+    "what_to_do": "Call ETC"
+   }
+  ],
+  "see_rows": [
+   "ln-cable1"
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Power_Controls/Smart_Family/SmartPack_and_SmartSwitch/SmartPack_and_SmartSwitch_Support/SmartPack_Dimmer_Output_will_not_Turn_On_or_Off"
+  ]
+ },
+ {
+  "id": "mv-dfull",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dfull",
+  "symptom": "All channels came up full on a Leviton DDS 6000",
+  "likely_cause": "Its lamp test. It runs when no signal is found and switch 8 is down",
+  "first_try": "Get the DMX back",
+  "next_try": "The manual has the switch settings",
+  "sources": [
+   {
+    "title": "Leviton DDS 6000 dimmer pack: user guide",
+    "url": "https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/instruction_sheet/DDS-6000-6000+-Satellite-Dimmer-Packs-N6000-N600P-EN-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-dair",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dair",
+  "symptom": "Leviton Topaz pack shut down, amber airflow light on",
+  "likely_cause": "Fan stopped, airflow blocked or a module missing",
+  "first_try": "See if something outside the pack is blocking the air",
+  "next_try": "It resets itself once air moves. If not, the venue's technician looks at the fan and modules",
+  "sources": [
+   {
+    "title": "Leviton Topaz 12 dimmer pack: user guide",
+    "url": "https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/instruction_sheet/Topaz-12-Portable-Dimmer-Pack-TZ12P-English-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The pack turns off all its dimmers when no air is moving over them. Only the pack with the fault lights up."
+  ],
+  "when_to_stop": [
+   "Do not try to keep it running. Leave the pack alone until air moves again."
+  ],
+  "more_sources": [
+   "https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/instruction_sheet/Topaz-12-Portable-Dimmer-Pack-TZ12P-English-User-Guide.pdf"
+  ]
+ },
+ {
+  "id": "mv-dc",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dc",
+  "symptom": "Flashing C on an ETC SmartPack",
+  "likely_cause": "A power cube went over 90 C",
+  "first_try": "Turn the pack off and let it cool",
+  "next_try": "Dust in the fan is cleaned by the venue's technician, with the feed breaker off",
+  "sources": [
+   {
+    "title": "ETC: what does a C on my SmartPack display indicate",
+    "url": "https://support.etcconnect.com/ETC/Power_Controls/Smart_Family/SmartPack_and_SmartSwitch/SmartPack_and_SmartSwitch_Support/What_Does_A_%22C%22_On_My_SmartPack's_LCD_Indicate%3F",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-dot",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dot",
+  "symptom": "Overtemp on an ETC Sensor rack",
+  "likely_cause": "A dimmer module is too hot",
+  "first_try": "Turn that channel down and leave the rack closed",
+  "next_try": "Call a qualified technician. Modules can burn you and an open slot can be deadly",
+  "sources": [
+   {
+    "title": "ETC: Sensor 3 overtemp operation",
+    "url": "https://support.etcconnect.com/ETC/Power_Controls/Sensor/Sensor3/Hardware/Sensor_3_Overtemp_Operation",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The dimmer module sends the heat signal, not the control unit. The signal is shared, so the modules next to it can show it too."
+  ],
+  "other_causes": [
+   {
+    "cause": "The channel is only quiet, not cured",
+    "how_to_tell": "The message only shows above 0%",
+    "what_to_do": "Keep that channel down tonight"
+   }
+  ],
+  "when_to_stop": [
+   "These racks cannot be turned off at the rack itself. Pulling modules live can damage the rack, and an open slot can arc. Only a qualified person, with the feed off."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Power_Controls/Sensor/Sensor3/Hardware/Sensor_3_Overtemp_Operation"
+  ]
+ },
+ {
+  "id": "mv-dphase",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dphase",
+  "symptom": "ETC rack shows Phase Off",
+  "likely_cause": "One leg of its power is missing",
+  "first_try": "Find who looks after the building's power",
+  "next_try": "See Power",
+  "sources": [
+   {
+    "title": "ETC: CEM3 error states",
+    "url": "https://support.etcconnect.com/ETC/Power_Controls/Sensor/Sensor3/Software/CEM3_Error_States",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-dnodmx",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dnodmx",
+  "symptom": "ETC rack shows No DMX Port A or B",
+  "likely_cause": "No signal on that port",
+  "first_try": "Check the DMX cable into the rack",
+  "next_try": "Check the line is terminated",
+  "sources": [
+   {
+    "title": "ETC: CEM3 error states",
+    "url": "https://support.etcconnect.com/ETC/Power_Controls/Sensor/Sensor3/Software/CEM3_Error_States",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

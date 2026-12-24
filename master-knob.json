@@ -227,7 +227,7 @@
   "url": "https://patch.cold.fyi/master-knob/#crossfader-side",
   "symptom": "Channel meter moves, the master meter does not",
   "likely_cause": "Crossfader is over on the other side",
-  "first_try": "Move the crossfader to the centre",
+  "first_try": "Move the crossfader to the center",
   "next_try": "Set the crossfader assign switch for the channel to THRU",
   "sources": [
    {
@@ -271,7 +271,7 @@
   "url": "https://patch.cold.fyi/master-knob/#eq-killed",
   "symptom": "Channel plays, very faint or missing a whole band",
   "likely_cause": "EQ knobs left all the way down",
-  "first_try": "Put the EQ knobs in the centre",
+  "first_try": "Put the EQ knobs in the center",
   "next_try": "Check the filter or color knob is centred too",
   "sources": [
    {

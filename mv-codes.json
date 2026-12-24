@@ -1,0 +1,802 @@
+[
+ {
+  "id": "mv-e1",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e1",
+  "maker_and_model": "Martin MAC series",
+  "message": "LER, LAER or LAMP ERROR",
+  "what_the_maker_says": "No light seen after lamp on, or it went out suddenly",
+  "what_to_do": "Leave it dark. Service",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e2",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e2",
+  "maker_and_model": "Martin MAC series",
+  "message": "SLER or SAFETY LOOP",
+  "what_the_maker_says": "A lamp hatch is open, or the heat cutout has opened",
+  "what_to_do": "Leave it off and let it cool. Service if it stays",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e3",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e3",
+  "maker_and_model": "Martin MAC series",
+  "message": "FBEP or FBET",
+  "what_the_maker_says": "Pan or tilt has not matched its sensor for over 10 seconds",
+  "what_to_do": "Check nothing blocks the head. Reset",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e4",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e4",
+  "maker_and_model": "Martin MAC series",
+  "message": "PAER or TIER",
+  "what_the_maker_says": "The pan or tilt alignment circuit is not working and timed out",
+  "what_to_do": "Reset it once, then service",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e5",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e5",
+  "maker_and_model": "Martin MAC series",
+  "message": "C1ER, G1ER, FG1E, R1ER",
+  "what_the_maker_says": "A color or gobo wheel's magnetic sensing failed and it timed out",
+  "what_to_do": "Reset. Stop using that wheel",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e6",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e6",
+  "maker_and_model": "Martin MAC series",
+  "message": "DRER or DRIVER CURR ERR",
+  "what_the_maker_says": "A driver shut down because the current was too high",
+  "what_to_do": "Service",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e7",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e7",
+  "maker_and_model": "Martin MAC series",
+  "message": "MALE or MAINS LOW",
+  "what_the_maker_says": "The mains voltage is too low",
+  "what_to_do": "Look at the power, not the light",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e8",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e8",
+  "maker_and_model": "Martin MAC series",
+  "message": "VOLT or MAIN VOLT ERROR",
+  "what_the_maker_says": "Mains voltage is out of range",
+  "what_to_do": "Turn it off. Get the power checked",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e9",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e9",
+  "maker_and_model": "Martin MAC series",
+  "message": "NCPT, NCUI, NCPU and others starting NC",
+  "what_the_maker_says": "One board cannot reach another",
+  "what_to_do": "Service",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e10",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e10",
+  "maker_and_model": "Martin MAC series",
+  "message": "CSER or CHECKSUM ERROR",
+  "what_the_maker_says": "The software is not working right and must be loaded again",
+  "what_to_do": "Load it after the show",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e11",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e11",
+  "maker_and_model": "Martin MAC series",
+  "message": "EFHA",
+  "what_the_maker_says": "Effect hatch open",
+  "what_to_do": "Turn it off. The venue's technician deals with it",
+  "sources": [
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e12",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e12",
+  "maker_and_model": "Martin MAC 500",
+  "message": "Hot",
+  "what_the_maker_says": "Lamp on was sent within 8 minutes of lamp off",
+  "what_to_do": "Wait. It strikes by itself",
+  "sources": [
+   {
+    "title": "Martin MAC 500 manual: messages",
+    "url": "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=31",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e13",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e13",
+  "maker_and_model": "Martin MAC 500",
+  "message": "LERR",
+  "what_the_maker_says": "Lamp did not light within 10 minutes",
+  "what_to_do": "Leave it dark. The venue's technician checks the lamp and voltage setting",
+  "sources": [
+   {
+    "title": "Martin MAC 500 manual: messages",
+    "url": "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=31",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e14",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e14",
+  "maker_and_model": "Martin MAC 500",
+  "message": "AUTO",
+  "what_the_maker_says": "It cannot tell which protocol is in use, as no data arrives",
+  "what_to_do": "Check the desk is sending and the cable is in",
+  "sources": [
+   {
+    "title": "Martin MAC 500 manual: messages",
+    "url": "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=31",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e15",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e15",
+  "maker_and_model": "Martin MAC One",
+  "message": "LDTW",
+  "what_the_maker_says": "The LED driver is warm. A warning, and it still works",
+  "what_to_do": "Carry on. The venue's technician checks for dirt or a slow fan after the show",
+  "sources": [
+   {
+    "title": "Martin: MAC One LDTW error message",
+    "url": "https://harman.helpjuice.com/mac-one-one/mac-one-ldtw-error-message",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e16",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e16",
+  "maker_and_model": "Martin Atomic 3000 LED",
+  "message": "BETW, PUTW, UITW",
+  "what_the_maker_says": "Above its normal operating temperature",
+  "what_to_do": "Use it less. The warning clears as it cools",
+  "sources": [
+   {
+    "title": "Martin Atomic 3000 LED: user manual",
+    "url": "https://goknight.com/content/documentation/UM_AtomicLED_EN_C.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e17",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e17",
+  "maker_and_model": "Martin Atomic 3000 LED",
+  "message": "BETC, PUTC, UITC",
+  "what_the_maker_says": "Too hot. Light shut down and fans at full",
+  "what_to_do": "Let the fans run until it is cool, then reset",
+  "sources": [
+   {
+    "title": "Martin Atomic 3000 LED: user manual",
+    "url": "https://goknight.com/content/documentation/UM_AtomicLED_EN_C.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e18",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e18",
+  "maker_and_model": "Martin ERA 800",
+  "message": "Red triangle",
+  "what_the_maker_says": "It has a message waiting",
+  "what_to_do": "Press Enter to read it",
+  "sources": [
+   {
+    "title": "Martin ERA 800 Performance and Profile: user guide",
+    "url": "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e19",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e19",
+  "maker_and_model": "Martin ERA 800",
+  "message": "Temp",
+  "what_the_maker_says": "LED temperature error",
+  "what_to_do": "Rest it",
+  "sources": [
+   {
+    "title": "Martin ERA 800 Performance and Profile: user guide",
+    "url": "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e20",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e20",
+  "maker_and_model": "Martin ERA 800",
+  "message": "CPU1 to CPU8",
+  "what_the_maker_says": "One control board has an error. CPU1 is the display, CPU2 is pan and tilt",
+  "what_to_do": "Service",
+  "sources": [
+   {
+    "title": "Martin ERA 800 Performance and Profile: user guide",
+    "url": "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e21",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e21",
+  "maker_and_model": "Robe Pointe",
+  "message": "Lamp Error",
+  "what_the_maker_says": "Three tries to light the lamp failed",
+  "what_to_do": "Leave it dark. Lamp or its driver",
+  "sources": [
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e22",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e22",
+  "maker_and_model": "Robe Pointe",
+  "message": "Overheated",
+  "what_the_maker_says": "The head got too hot and the lamp was switched off",
+  "what_to_do": "Let it cool",
+  "sources": [
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e23",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e23",
+  "maker_and_model": "Robe Pointe",
+  "message": "Temper.Sensor Error",
+  "what_the_maker_says": "It lost its head temperature sensor, so the lamp is off",
+  "what_to_do": "Service",
+  "sources": [
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e24",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e24",
+  "maker_and_model": "Robe Pointe",
+  "message": "Pan Error 1 or 2, Tilt Error 1 or 2",
+  "what_the_maker_says": "Head is not at home after a reset",
+  "what_to_do": "Check from the floor for an obstruction. Reset, then service",
+  "sources": [
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e25",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e25",
+  "maker_and_model": "Robe Pointe",
+  "message": "Lamp Fan 1 or 2 Error, Front Fan 1 or 2 Error",
+  "what_the_maker_says": "A fan is faulty and the lamp is off",
+  "what_to_do": "Service",
+  "sources": [
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e26",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e26",
+  "maker_and_model": "Robe Esprite",
+  "message": "Overheated",
+  "what_the_maker_says": "The LED engine is too hot and the light is closed",
+  "what_to_do": "Let it cool. The venue's technician checks the air filters later",
+  "sources": [
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e27",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e27",
+  "maker_and_model": "Robe Esprite",
+  "message": "Pan/Tilt EMS Cal. Error",
+  "what_the_maker_says": "The motion stabilizer is not calibrated",
+  "what_to_do": "Calibrate it from the menu, off show",
+  "sources": [
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e28",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e28",
+  "maker_and_model": "Robe Esprite",
+  "message": "Internal Error 1 or 2",
+  "what_the_maker_says": "Boards are not talking to each other",
+  "what_to_do": "In Information, Software versions, a failed board shows N/A. Tell service",
+  "sources": [
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e29",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e29",
+  "maker_and_model": "Robe Esprite",
+  "message": "White 1 Short Error, up to White 8",
+  "what_the_maker_says": "Some white LEDs are shorted or disconnected",
+  "what_to_do": "Service",
+  "sources": [
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e30",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e30",
+  "maker_and_model": "Elation Proteus Hybrid",
+  "message": "PAN Er or TILT Er",
+  "what_the_maker_says": "Not at home after a reset. Also shown if the head was blocked",
+  "what_to_do": "Clear the way and reset",
+  "sources": [
+   {
+    "title": "Elation Proteus Hybrid: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e31",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e31",
+  "maker_and_model": "Elation Proteus Hybrid",
+  "message": "Ballast Fault_ and a number",
+  "what_the_maker_says": "Lamp or input voltage, heat, or a sensor",
+  "what_to_do": "Lamp off 3 to 5 minutes",
+  "sources": [
+   {
+    "title": "Elation Proteus Hybrid: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e32",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e32",
+  "maker_and_model": "Elation Proteus Hybrid",
+  "message": "Humidity Warning or Excess Humidity",
+  "what_the_maker_says": "Humidity at 70%, or over 85%",
+  "what_to_do": "Tell the technician",
+  "sources": [
+   {
+    "title": "Elation Proteus Hybrid: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e33",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e33",
+  "maker_and_model": "ADJ Vizi Beam Hybrid 2R",
+  "message": "01Er, 03Er, 05Er, 06Er",
+  "what_the_maker_says": "Pan, tilt, color wheel, fixed gobos",
+  "what_to_do": "Reset once. Under three errors it keeps working",
+  "sources": [
+   {
+    "title": "ADJ Vizi Beam Hybrid 2R: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_Vizi_Beam_Hybrid_2R_-_User_Manual_2023-08-07.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e34",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e34",
+  "maker_and_model": "ADJ Vizi Beam CMY",
+  "message": "CPU-B, CPU-C, CPU-D, CPU-E Error",
+  "what_the_maker_says": "Lost contact with pan/tilt, effects, color or fans",
+  "what_to_do": "Service",
+  "sources": [
+   {
+    "title": "ADJ Vizi Beam CMY: user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/ADJ_Vizi_Beam_CMY_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e35",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e35",
+  "maker_and_model": "ADJ Vizi Beam CMY",
+  "message": "Lamp Ignite Error",
+  "what_the_maker_says": "The lamp did not light",
+  "what_to_do": "Leave it dark. Service",
+  "sources": [
+   {
+    "title": "ADJ Vizi Beam CMY: user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/ADJ_Vizi_Beam_CMY_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e36",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e36",
+  "maker_and_model": "ADJ Vizi Beam CMY",
+  "message": "Lamp Life Error",
+  "what_the_maker_says": "End of lamp life",
+  "what_to_do": "Leave it dark. The venue's technician fits a new lamp",
+  "sources": [
+   {
+    "title": "ADJ Vizi Beam CMY: user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/ADJ_Vizi_Beam_CMY_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e37",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e37",
+  "maker_and_model": "ADJ Hydro Beam X2",
+  "message": "Replace The Lamp Soon",
+  "what_the_maker_says": "15% or 10% of lamp life is left",
+  "what_to_do": "Press ENTER to go on. Order a lamp",
+  "sources": [
+   {
+    "title": "ADJ Hydro Beam X2: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_Hydro_Beam_X2_-_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e38",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e38",
+  "maker_and_model": "ADJ Hydro Beam X2",
+  "message": "Replace The Lamp Immediately",
+  "what_the_maker_says": "5% or less left. It stops taking DMX",
+  "what_to_do": "Leave it out until the lamp is changed",
+  "sources": [
+   {
+    "title": "ADJ Hydro Beam X2: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_Hydro_Beam_X2_-_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e39",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e39",
+  "maker_and_model": "Chauvet Legend 300E Spot",
+  "message": "Lamp Startup Fail",
+  "what_the_maker_says": "Lamp did not start",
+  "what_to_do": "Leave it dark. Service checks lamp, socket and ballast",
+  "sources": [
+   {
+    "title": "Chauvet Legend 300E Spot manual: error messages",
+    "url": "https://www.manualsdir.com/manuals/60512/chauvet-300e.html?page=30",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e40",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e40",
+  "maker_and_model": "Chauvet Legend 300E Spot",
+  "message": "Lamp too Hot Low Power",
+  "what_the_maker_says": "Over 105 C around the lamp. Running at low power for safety",
+  "what_to_do": "Use it less. Service checks the fans",
+  "sources": [
+   {
+    "title": "Chauvet Legend 300E Spot manual: error messages",
+    "url": "https://www.manualsdir.com/manuals/60512/chauvet-300e.html?page=30",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e41",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e41",
+  "maker_and_model": "Chauvet Legend 300E Spot",
+  "message": "Lamp Too Hot Power Off",
+  "what_the_maker_says": "Over 110 C around the lamp. Lamp off for safety",
+  "what_to_do": "Leave it off. Service checks the fans",
+  "sources": [
+   {
+    "title": "Chauvet Legend 300E Spot manual: error messages",
+    "url": "https://www.manualsdir.com/manuals/60512/chauvet-300e.html?page=30",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e42",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e42",
+  "maker_and_model": "Chauvet Legend 300E Spot",
+  "message": "Pan Reset Error or Tilt Reset Error",
+  "what_the_maker_says": "Head did not get home",
+  "what_to_do": "Look from the floor for something in its way. Then service",
+  "sources": [
+   {
+    "title": "Chauvet Legend 300E Spot manual: error messages",
+    "url": "https://www.manualsdir.com/manuals/60512/chauvet-300e.html?page=30",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e43",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e43",
+  "maker_and_model": "Chauvet Maverick Storm 2 BeamWash",
+  "message": "LED_HOT",
+  "what_the_maker_says": "The LEDs are too hot",
+  "what_to_do": "Turn it off. Service checks the fans",
+  "sources": [
+   {
+    "title": "Chauvet Professional Maverick Storm 2 BeamWash: user manual",
+    "url": "https://chauvetprofessional.com/wp-content/uploads/2022/07/Maverick_Storm_2_BeamWash_UM_Rev-10-2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e44",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e44",
+  "maker_and_model": "Chauvet Maverick Storm 2 BeamWash",
+  "message": "X_cm, X_op, Y_cm, Y_op",
+  "what_the_maker_says": "A pan (X) or tilt (Y) position sensor board, or its driver",
+  "what_to_do": "Service",
+  "sources": [
+   {
+    "title": "Chauvet Professional Maverick Storm 2 BeamWash: user manual",
+    "url": "https://chauvetprofessional.com/wp-content/uploads/2022/07/Maverick_Storm_2_BeamWash_UM_Rev-10-2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e45",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e45",
+  "maker_and_model": "Chauvet Maverick Storm 2 BeamWash",
+  "message": "CPU-A, CPU-B, CPU-C",
+  "what_the_maker_says": "Display board, pan/tilt driver or zoom driver damaged, or its software did not load",
+  "what_to_do": "Load the software again off show, then service",
+  "sources": [
+   {
+    "title": "Chauvet Professional Maverick Storm 2 BeamWash: user manual",
+    "url": "https://chauvetprofessional.com/wp-content/uploads/2022/07/Maverick_Storm_2_BeamWash_UM_Rev-10-2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e46",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e46",
+  "maker_and_model": "Chauvet Rogue Outcast 1 BeamWash",
+  "message": "Thermistor Open or Short",
+  "what_the_maker_says": "A temperature sensor is bad or not connected",
+  "what_to_do": "Factory reset, update, then service",
+  "sources": [
+   {
+    "title": "Chauvet Professional Rogue Outcast 1 BeamWash: user manual",
+    "url": "https://chauvetprofessional.com/wp-content/uploads/2021/06/Rogue_Outcast_1_Beam_Wash_UM_Rev9.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e47",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e47",
+  "maker_and_model": "Ayrton Cobra",
+  "message": "Err channel is, then a part name",
+  "what_the_maker_says": "That part has an error",
+  "what_to_do": "Others can work as usual. Contact the dealer, Ayrton does not allow self repair",
+  "sources": [
+   {
+    "title": "Ayrton Cobra: user manual",
+    "url": "https://www.ayrton.eu/wp-content/uploads/2020/03/Cobra-User-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e48",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e48",
+  "maker_and_model": "Futurelight PLB-420",
+  "message": "Err channel, then a part name such as PAN",
+  "what_the_maker_says": "That part's sensor, magnet or motor has a fault",
+  "what_to_do": "Only that part is lost. Service",
+  "sources": [
+   {
+    "title": "Futurelight IP PLB-420: user manual",
+    "url": "https://www.steinigke.de/download/51838830-Anleitung-144521-1.000-futurelight-ip-plb-420-moving-head-beam-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e49",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e49",
+  "maker_and_model": "ETC CEM3 dimmer rack",
+  "message": "DMX Error Port A or B",
+  "what_the_maker_says": "The DMX is damaged or invalid",
+  "what_to_do": "Check wiring and termination",
+  "sources": [
+   {
+    "title": "ETC: CEM3 error states",
+    "url": "https://support.etcconnect.com/ETC/Power_Controls/Sensor/Sensor3/Software/CEM3_Error_States",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-e50",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-e50",
+  "maker_and_model": "ETC CEM3 dimmer rack",
+  "message": "Fan Fail",
+  "what_the_maker_says": "The rack fan is not drawing the current it should",
+  "what_to_do": "Technician",
+  "sources": [
+   {
+    "title": "ETC: CEM3 error states",
+    "url": "https://support.etcconnect.com/ETC/Power_Controls/Sensor/Sensor3/Software/CEM3_Error_States",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

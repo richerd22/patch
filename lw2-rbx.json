@@ -1,0 +1,151 @@
+[
+ {
+  "id": "lw2-brphrase",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-brphrase",
+  "symptom": "Lights ignore some tracks",
+  "likely_cause": "Those tracks have no phrase analysis",
+  "first_try": "Analyze phrase for them",
+  "next_try": "Use Ambient mode for the gap. It can run at any time",
+  "sources": [
+   {
+    "title": "rekordbox: FAQ, lighting",
+    "url": "https://rekordbox.com/en/support/faq/lighting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light show is built on the phrases in the track. No phrases, no sync."
+  ],
+  "more_to_try": [
+   "DMX Direct Control sends to channels you preset, apart from the automatic lighting."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/lighting-7/"
+  ]
+ },
+ {
+  "id": "lw2-brent",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-brent",
+  "symptom": "ENTTEC box does nothing",
+  "likely_cause": "It needs a Creative or Professional plan",
+  "first_try": "Check your plan, and that the box is Open DMX, USB Pro or Pro Mk2",
+  "next_try": "Mac: install the FTDI D2XX driver. Again after a macOS update",
+  "sources": [
+   {
+    "title": "rekordbox: FAQ, lighting",
+    "url": "https://rekordbox.com/en/support/faq/lighting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-brfix",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-brfix",
+  "symptom": "Some features of a light do nothing",
+  "likely_cause": "It drives things like dimmer, strobe, color and pan/tilt. Others may not work",
+  "first_try": "Use DMX Direct Control for the rest",
+  "next_try": "Lasers, foggers, effect lights and all-in-one systems are not supported",
+  "sources": [
+   {
+    "title": "rekordbox: FAQ, lighting",
+    "url": "https://rekordbox.com/en/support/faq/lighting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-brvenue",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-brvenue",
+  "symptom": "Lights answer to the wrong channels in this room",
+  "likely_cause": "Another venue is chosen",
+  "first_try": "Preferences, Lighting. Pick the Venue",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: FAQ, lighting",
+    "url": "https://rekordbox.com/en/support/faq/lighting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-brdeck",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-brdeck",
+  "symptom": "Lighting follows the wrong deck",
+  "likely_cause": "Auto deck selection does not work with every mixer in External mode",
+  "first_try": "Pick the deck by hand",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: FAQ, lighting",
+    "url": "https://rekordbox.com/en/support/faq/lighting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "In Internal mixer mode it works if the gear supports that mode. In External it depends on the model. The DJM-V10-LF does not support it, as of November 2026."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/lighting-7/"
+  ]
+ },
+ {
+  "id": "lw2-brlost",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-brlost",
+  "symptom": "Your Macro edits vanished",
+  "likely_cause": "Changing the Scene or Bank threw them away",
+  "first_try": "Pick the Bank first, then edit",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: FAQ, lighting",
+    "url": "https://rekordbox.com/en/support/faq/lighting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Changing the Bank is saved with the track. Changes inside a Macro are not, once you change Scene or Bank."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/lighting-7/"
+  ]
+ },
+ {
+  "id": "lw2-brmove",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-brmove",
+  "symptom": "New laptop has no lighting settings",
+  "likely_cause": "They do not move by themselves",
+  "first_try": "Old one: LIGHTING mode, File, Library, Export lighting settings",
+  "next_try": "Import them on the new one. Needs 6.5.4 or later",
+  "sources": [
+   {
+    "title": "rekordbox: FAQ, lighting",
+    "url": "https://rekordbox.com/en/support/faq/lighting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-broff",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-broff",
+  "symptom": "Fixture Library or preset scenes will not load at the venue",
+  "likely_cause": "They download from the internet",
+  "first_try": "Get online for a moment",
+  "next_try": "Add your lights before you travel",
+  "sources": [
+   {
+    "title": "rekordbox: FAQ, lighting",
+    "url": "https://rekordbox.com/en/support/faq/lighting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

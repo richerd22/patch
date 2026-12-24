@@ -1,0 +1,352 @@
+[
+ {
+  "id": "vs-res-bypass",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-bypass",
+  "symptom": "Clip is playing, nothing comes out",
+  "likely_cause": "A B button or a pulled-down fader on the layer, the group or the whole composition",
+  "first_try": "Look for a lit B. Look at the M slider, which goes red when it is not full",
+  "next_try": "Solo and Bypass both on also gives nothing",
+  "sources": [
+   {
+    "title": "Resolume: Composition",
+    "url": "https://resolume.com/support/en/composition",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Layers",
+    "url": "https://resolume.com/support/en/layers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "There are three places to turn picture off: layer, group and composition. Any one of them is enough."
+  ],
+  "other_causes": [
+   {
+    "cause": "The Composition preview shows a picture but the screen does not",
+    "how_to_tell": "It shows it even when the output is faded down",
+    "what_to_do": "Look at the M slider, not the preview"
+   },
+   {
+    "cause": "The clip was ejected",
+    "how_to_tell": "Nothing is lit in that layer",
+    "what_to_do": "Trigger it again"
+   }
+  ],
+  "see_rows": [
+   "vs-res-over",
+   "vs-res-xfade"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/composition",
+   "https://resolume.com/support/en/layers"
+  ]
+ },
+ {
+  "id": "vs-res-over",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-over",
+  "symptom": "Clip on a lower layer will not show",
+  "likely_cause": "The layer above covers it. Layer 1 is the bottom",
+  "first_try": "Press X on the upper layer",
+  "next_try": "Look for a Mask layer",
+  "sources": [
+   {
+    "title": "Resolume: Layers",
+    "url": "https://resolume.com/support/en/layers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Layers stack from the bottom. A full-frame clip on layer 3 hides 1 and 2."
+  ],
+  "see_rows": [
+   "vs-res-white",
+   "vs-alpha"
+  ],
+  "more_to_try": [
+   "If you want both, give the upper clip transparency or change its blend."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/layers"
+  ]
+ },
+ {
+  "id": "vs-res-white",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-white",
+  "symptom": "Three clips together turn into white soup",
+  "likely_cause": "Add blend on every layer",
+  "first_try": "Pick another blend on the top layers",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Resolume: Layers",
+    "url": "https://resolume.com/support/en/layers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Add puts light on top of light. With three bright layers nothing is left but white."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/layers"
+  ]
+ },
+ {
+  "id": "vs-res-xfade",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-xfade",
+  "symptom": "Half the layers vanish",
+  "likely_cause": "The crossfader is at one end and they sit on the other side",
+  "first_try": "Move it to the middle",
+  "next_try": "Take the layers off A and B",
+  "sources": [
+   {
+    "title": "Resolume: Composition",
+    "url": "https://resolume.com/support/en/composition",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-res-piano",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-piano",
+  "symptom": "Clip stops the moment you let go",
+  "likely_cause": "Trigger style is Piano",
+  "first_try": "Set it to Normal",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Resolume: Clips",
+    "url": "https://resolume.com/support/en/clips",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-res-wait",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-wait",
+  "symptom": "Clip starts late",
+  "likely_cause": "Beat Snap makes it wait for the beat",
+  "first_try": "Turn Beat Snap off for that clip",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Resolume: Clips",
+    "url": "https://resolume.com/support/en/clips",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-res-locked",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-locked",
+  "symptom": "Layer ignores every clip",
+  "likely_cause": "Lock Content is on",
+  "first_try": "Unlock the layer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Resolume: Layers",
+    "url": "https://resolume.com/support/en/layers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-res-shape",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-shape",
+  "symptom": "Black bars or cropped heads",
+  "likely_cause": "Clip and composition are different shapes",
+  "first_try": "Change the clip's resize mode. Fill crops, Fit leaves bars, Stretch distorts",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Resolume: Clips",
+    "url": "https://resolume.com/support/en/clips",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Fill cuts off the sides or the top and bottom, so a logo can lose its edges. Fit shows all of it, with bars."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/clips"
+  ]
+ },
+ {
+  "id": "vs-res-heavy",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-heavy",
+  "symptom": "Frame rate drops as layers go on",
+  "likely_cause": "More than the graphics card can draw",
+  "first_try": "Turn the layer's Width and Height down",
+  "next_try": "If it sits between 40 and 60, limit the composition to 30",
+  "sources": [
+   {
+    "title": "Resolume: Composition",
+    "url": "https://resolume.com/support/en/composition",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resolume: Layers",
+    "url": "https://resolume.com/support/en/layers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A big layer costs more than a small one, whatever is on it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Someone set the composition to 16 bit",
+    "how_to_tell": "It is slow even when nearly empty",
+    "what_to_do": "Set it back to 8"
+   },
+   {
+    "cause": "Lots of virtual outputs in Advanced Output",
+    "how_to_tell": "Slow only with outputs on",
+    "what_to_do": "Remove the ones you do not use"
+   }
+  ],
+  "see_rows": [
+   "vs-choppy",
+   "vs-res-optimus"
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/layers",
+   "https://resolume.com/support/en/composition",
+   "https://resolume.com/support/en/screens"
+  ]
+ },
+ {
+  "id": "vs-res-hang",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-hang",
+  "symptom": "Resolume freezes the moment you go fullscreen, on an ASUS or MSI laptop",
+  "likely_cause": "Sonic Suite, Nahimic or DTS Sound Unbound",
+  "first_try": "Uninstall or disable it",
+  "next_try": "Windowed output works meanwhile",
+  "sources": [
+   {
+    "title": "Resolume: Freeze when enabling output",
+    "url": "https://resolume.com/support/en/freeze-when-enabling-output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These sound tools hook into anything that looks like a game. Resolume draws the same way games do."
+  ],
+  "more_to_try": [
+   "Removing it does not change the laptop's own sound."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/freeze-when-enabling-output"
+  ]
+ },
+ {
+  "id": "vs-res-optimus",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-optimus",
+  "symptom": "Frame rate falls a lot when output goes to an external screen, on an Nvidia laptop",
+  "likely_cause": "An Nvidia preset for another program also called Arena.exe",
+  "first_try": "Update to 7.0.5 or later, which places its own profile",
+  "next_try": "Make the external screen the primary one in Windows, start Resolume, then move its window to the laptop screen",
+  "sources": [
+   {
+    "title": "Resolume: Optimus workaround",
+    "url": "https://resolume.com/support/en/optimus-workaround",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Nvidia's driver has a preset for the game Total War: Arena. It goes by the file name Arena.exe, which Resolume Arena uses too, so Resolume gets the game's settings."
+  ],
+  "see_rows": [
+   "vs-vm-tear"
+  ],
+  "more_to_try": [
+   "In the Nvidia control panel, 3D settings, look for the Resolume Software preset."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/optimus-workaround"
+  ]
+ },
+ {
+  "id": "vs-res-block",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-block",
+  "symptom": "Short blocky flashes with an Nvidia card",
+  "likely_cause": "The Nvidia profile, if the hardware checks out",
+  "first_try": "Check the whole signal chain for a broken part",
+  "next_try": "Preferences, Video, untick Use Custom Nvidia Profile, restart",
+  "sources": [
+   {
+    "title": "Resolume: Glitches with NVIDIA graphics cards",
+    "url": "https://resolume.com/support/en/glitches-with-nvidia-graphics-cards",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "vs-res-optimus"
+  ],
+  "more_to_try": [
+   "Still there: in the Nvidia control panel set power management to maximum performance and turn triple buffering on."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/glitches-with-nvidia-graphics-cards"
+  ]
+ },
+ {
+  "id": "vs-res-pile",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-pile",
+  "symptom": "Several outputs piled on one screen on a Mac",
+  "likely_cause": "The app is tied to one desktop",
+  "first_try": "Open Mission Control and add a second desktop",
+  "next_try": "Right-click Resolume in the Dock, Options, Assign To, All Desktops",
+  "sources": [
+   {
+    "title": "Resolume: macOS outputs are overlapping",
+    "url": "https://resolume.com/support/en/osx-outputs-are-overlapping",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If Resolume is assigned to one desktop, it puts everything on that one. macOS only lets you change it when there is more than one desktop."
+  ],
+  "see_rows": [
+   "vs-mac-full"
+  ],
+  "more_to_try": [
+   "You can delete the extra desktop afterwards."
+  ],
+  "more_sources": [
+   "https://resolume.com/support/en/osx-outputs-are-overlapping"
+  ]
+ },
+ {
+  "id": "vs-res-fx",
+  "url": "https://patch.cold.fyi/video-software/#vs-res-fx",
+  "symptom": "Effects from the old laptop are missing",
+  "likely_cause": "Windows: a Microsoft package is missing. Mac: the plugins are built for Intel",
+  "first_try": "Windows: install the VS2013 redistributables from Microsoft",
+  "next_try": "M1 and later: get a Universal or ARM build of the plugin, or turn on Run Using Rosetta for Resolume",
+  "sources": [
+   {
+    "title": "Resolume: Missing effects",
+    "url": "https://resolume.com/support/en/missing-effects",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

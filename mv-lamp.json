@@ -1,0 +1,453 @@
+[
+ {
+  "id": "mv-hot",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-hot",
+  "symptom": "Lamp was turned off by mistake and will not come back",
+  "likely_cause": "It is too hot to light again",
+  "first_try": "Wait. The MAC 500 needs 8 minutes and then strikes by itself",
+  "next_try": "Do not keep sending lamp on and off",
+  "sources": [
+   {
+    "title": "Martin MAC 500 manual: messages",
+    "url": "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=31",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Clay Paky Sharpy: instruction manual",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f5c462860457ff.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Sharpy manual says it has no hot restrike. The MAC 500 stores your lamp-on and fires when 8 minutes are up."
+  ],
+  "see_rows": [
+   "mv-manual",
+   "mv-500e"
+  ],
+  "more_to_try": [
+   "For a short blackout, close the dimmer and leave the lamp lit. Clay Paky says fast cycles, such as 10 minutes on and 10 off, shorten the lamp's life."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f5c462860457ff.pdf",
+   "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=31"
+  ]
+ },
+ {
+  "id": "mv-noignite",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-noignite",
+  "symptom": "Lamp never lights and an error shows",
+  "likely_cause": "The lamp is worn out or missing, or its supply has failed",
+  "first_try": "Leave it dark. The Robe Pointe has already tried three times",
+  "next_try": "The venue's technician checks the lamp, with the light down, unplugged and cold",
+  "sources": [
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet Legend 300E Spot manual: error messages",
+    "url": "https://www.manualsdir.com/manuals/60512/chauvet-300e.html?page=30",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Robe's Pointe tries three times, then shows Lamp Error. The lamp may be bad or missing, or its driver has failed."
+  ],
+  "other_causes": [
+   {
+    "cause": "The lamp is still hot",
+    "how_to_tell": "MAC 500: it was on less than 8 minutes ago",
+    "what_to_do": "Wait. It strikes by itself"
+   }
+  ],
+  "when_to_stop": [
+   "Lamps are under pressure and very hot. Changing one is for a trained person with the light unplugged and cool."
+  ],
+  "more_sources": [
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+   "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=31",
+   "https://leisuretec.co.uk/cdn/shop/files/ADJ_Vizi_Beam_CMY_User_Manual.pdf",
+   "https://www.adj.com/cdn/shop/files/ADJ_Hydro_Beam_X2_-_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mv-500e",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-500e",
+  "symptom": "MAC 500 E lamp will not strike after a power cut",
+  "likely_cause": "The ballast has not registered that the lamp is off",
+  "first_try": "Send lamp off, then lamp on. It strikes after 8 minutes",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Martin MAC 500 manual: troubleshooting",
+    "url": "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=32",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-ballast",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-ballast",
+  "symptom": "Elation Proteus Hybrid shows Ballast Fault",
+  "likely_cause": "Heat, voltage or the lamp",
+  "first_try": "Lamp off for 3 to 5 minutes",
+  "next_try": "Still there: turn the fixture off to reset the ballast, then call support",
+  "sources": [
+   {
+    "title": "Elation Proteus Hybrid: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the Proteus Hybrid, 1 is lamp voltage too high, 2 is input voltage too high, 3 is heat, 5 is lamp voltage too low, 6 is input voltage too low."
+  ],
+  "other_causes": [
+   {
+    "cause": "The power is bad",
+    "how_to_tell": "Fault 2 or 6",
+    "what_to_do": "Get the supply checked"
+   }
+  ],
+  "when_to_stop": [
+   "If it comes back after the fixture has been fully off, Elation says call support."
+  ],
+  "more_sources": [
+   "https://www.elationlighting.eu/mwdownloads/download/link/id/9254"
+  ]
+ },
+ {
+  "id": "mv-lampoff",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lampoff",
+  "symptom": "Lamp goes out in the middle of the show",
+  "likely_cause": "On these two lights, too much heat turns the lamp off",
+  "first_try": "Let it cool with the lamp off",
+  "next_try": "The venue's technician checks the fans and vents after the show",
+  "sources": [
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet Legend 300E Spot manual: error messages",
+    "url": "https://www.manualsdir.com/manuals/60512/chauvet-300e.html?page=30",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Robe Pointe turns its lamp off when the head overheats. The Chauvet Legend 300E Spot drops to low power over 105 C and turns the lamp off over 110 C."
+  ],
+  "other_causes": [
+   {
+    "cause": "A fan has stopped",
+    "how_to_tell": "Robe Pointe shows a fan error",
+    "what_to_do": "Leave the light off"
+   },
+   {
+    "cause": "The voltage setting is wrong",
+    "how_to_tell": "MAC 500: ballast and transformer settings do not match the power",
+    "what_to_do": "Service"
+   }
+  ],
+  "see_rows": [
+   "mv-fan",
+   "mv-filter"
+  ],
+  "when_to_stop": [
+   "The Vizi Beam Hybrid 2R lets you set the cutoff temperature. ADJ recommends 130 C. Do not raise it to get through a show."
+  ],
+  "more_sources": [
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+   "https://www.manualsdir.com/manuals/60512/chauvet-300e.html?page=30",
+   "https://www.manualsdir.com/manuals/114173/martinlogan-mac-500_e.html?page=32",
+   "https://www.adj.com/cdn/shop/files/ADJ_Vizi_Beam_Hybrid_2R_-_User_Manual_2023-08-07.pdf"
+  ]
+ },
+ {
+  "id": "mv-manual",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-manual",
+  "symptom": "ADJ Vizi Beam Hybrid 2R cooled down and the lamp stayed off",
+  "likely_cause": "After a heat shutdown it will not restrike by itself",
+  "first_try": "Turn the lamp on again by hand",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "ADJ Vizi Beam Hybrid 2R: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_Vizi_Beam_Hybrid_2R_-_User_Manual_2023-08-07.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-lamplife",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-lamplife",
+  "symptom": "Elation Proteus Hybrid flashes Replace The Lamp",
+  "likely_cause": "The lamp has run 1,500 hours, its limit",
+  "first_try": "Note which light it is and tell the venue's technician",
+  "next_try": "It shuts down after about 300 more hours. For the ADJ Hydro Beam X2 see messages",
+  "sources": [
+   {
+    "title": "Elation Proteus Hybrid: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Elation wants the lamp changed at 1,500 hours or sooner. An old lamp can burst inside a sealed head. After about 300 more hours the light shuts itself down."
+  ],
+  "other_causes": [
+   {
+    "cause": "It flickers for the first five minutes",
+    "how_to_tell": "Past 1,500 hours",
+    "what_to_do": "That is part of the warning. It settles"
+   }
+  ],
+  "more_to_try": [
+   "On the Hydro Beam X2, ENTER clears the 15% and 10% messages. Near zero it stops taking DMX."
+  ],
+  "when_to_stop": [
+   "The lamp change is for the venue's technician, with the light down, off and cold. The hours are reset only after a new lamp is in."
+  ],
+  "more_sources": [
+   "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+   "https://www.adj.com/cdn/shop/files/ADJ_Hydro_Beam_X2_-_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mv-dead1800",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dead1800",
+  "symptom": "Proteus Hybrid or Hydro Beam X2 ignores DMX and only a few menus work",
+  "likely_cause": "Lamp hours ran out and it put itself to sleep",
+  "first_try": "Leave it dark",
+  "next_try": "The venue's technician fits a new lamp and resets the lamp hours",
+  "sources": [
+   {
+    "title": "Elation Proteus Hybrid: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ Hydro Beam X2: user manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_Hydro_Beam_X2_-_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-dimheat",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dimheat",
+  "symptom": "Martin ERA 800 gets dimmer as the night goes on",
+  "likely_cause": "It is hot and cutting its own output",
+  "first_try": "Use it less. Turn down what you can",
+  "next_try": "Full output returns by itself when it cools",
+  "sources": [
+   {
+    "title": "Martin ERA 800 Performance and Profile: user guide",
+    "url": "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Martin's ERA 800 cuts its own light when it passes its temperature range. If it still climbs, the light goes off. It comes back when the heat goes."
+  ],
+  "other_causes": [
+   {
+    "cause": "Dirt inside or a slow fan",
+    "how_to_tell": "Martin MAC One: warm when it should not be",
+    "what_to_do": "A technician compares its fan speed with another fixture"
+   }
+  ],
+  "see_rows": [
+   "mv-filter",
+   "mv-e19"
+  ],
+  "more_sources": [
+   "https://inquirecontent2.ingrammicro.com/User-Manual/1074144432.pdf",
+   "https://harman.helpjuice.com/mac-one-one/mac-one-ldtw-error-message"
+  ]
+ },
+ {
+  "id": "mv-dim",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-dim",
+  "symptom": "One light is dimmer than its twins",
+  "likely_cause": "Dirty lens or optics, or a dimmer setting in its menu",
+  "first_try": "Check the dimmer setting on its panel",
+  "next_try": "Cleaning is for the venue's technician, with the light down, off and cool",
+  "sources": [
+   {
+    "title": "Chauvet Q-Spot 160-LED manual: troubleshooting",
+    "url": "https://audio.manualsonline.com/manuals/mfg/chauvet/160led.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet COLORado 1-Tri IP manual: troubleshooting",
+    "url": "https://www.manualsdir.com/manuals/59729/chauvet-colorado-1-tri-ip.html?page=23",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Robe says of its Esprite that dust and smoke fluid residue cut the light output if they build up."
+  ],
+  "other_causes": [
+   {
+    "cause": "The dimmer is set low on its own panel",
+    "how_to_tell": "Q-Spot 160-LED: the desk says full and it is not",
+    "what_to_do": "Check the dimmer setting in the menu"
+   },
+   {
+    "cause": "A lens assembly is out of line",
+    "how_to_tell": "COLORado 1-Tri IP: cleaning changes nothing",
+    "what_to_do": "Service"
+   }
+  ],
+  "more_sources": [
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+   "https://audio.manualsonline.com/manuals/mfg/chauvet/160led.html?p=21",
+   "https://www.manualsdir.com/manuals/59729/chauvet-colorado-1-tri-ip.html?page=23"
+  ]
+ },
+ {
+  "id": "mv-filter",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-filter",
+  "symptom": "Robe Esprite or Pointe says the air filters need cleaning",
+  "likely_cause": "A timer ran out. It counts hours, it does not measure dirt",
+  "first_try": "Carry on tonight",
+  "next_try": "The venue's technician cleans the filters, then resets the counter",
+  "sources": [
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Robe's Spiider starts with a 300 hour alert. Robe says no fixed time suits every room, so look sooner where there is haze."
+  ],
+  "more_to_try": [
+   "Cleaning is a power-off job for the venue's technician. After that the counter is set back in Fixture Information."
+  ],
+  "more_sources": [
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Spiider.pdf",
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf"
+  ]
+ },
+ {
+  "id": "mv-fan",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-fan",
+  "symptom": "A fan error is showing",
+  "likely_cause": "A fan has failed. On the Chauvet Maverick Storm 2 a loose fan wire shows the same",
+  "first_try": "Turn that light off",
+  "next_try": "On the Robe Pointe the lamp shuts off by itself",
+  "sources": [
+   {
+    "title": "Chauvet Professional Maverick Storm 2 BeamWash: user manual",
+    "url": "https://chauvetprofessional.com/wp-content/uploads/2022/07/Maverick_Storm_2_BeamWash_UM_Rev-10-2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Chauvet's list for the Maverick Storm 2 gives two causes for each fan message: a dead fan or a loose fan wire. Both are inside."
+  ],
+  "other_causes": [
+   {
+    "cause": "The fan is slow or fast, not dead",
+    "how_to_tell": "ADJ's Hydro Beam X2 has its own Too Low and Too High messages",
+    "what_to_do": "Service"
+   }
+  ],
+  "when_to_stop": [
+   "Robe's Pointe turns its own lamp off when a lamp fan or front fan fails."
+  ],
+  "more_sources": [
+   "https://chauvetprofessional.com/wp-content/uploads/2022/07/Maverick_Storm_2_BeamWash_UM_Rev-10-2.pdf",
+   "https://www.adj.com/cdn/shop/files/ADJ_Hydro_Beam_X2_-_User_Manual.pdf",
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf"
+  ]
+ },
+ {
+  "id": "mv-cold",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-cold",
+  "symptom": "FIXTURE COLD on a Martin Atomic 3000 LED",
+  "likely_cause": "Its boards are below -20 C. Effects may act oddly or be disabled",
+  "first_try": "Tell the technician and plan without it",
+  "next_try": "Some Martin MAC heads show COLD while they heat themselves up",
+  "sources": [
+   {
+    "title": "Martin Atomic 3000 LED: user manual",
+    "url": "https://goknight.com/content/documentation/UM_AtomicLED_EN_C.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Martin: MAC display error messages explained",
+    "url": "https://harman.helpjuice.com/general-mac-inquiries/martin-mac-fixture-display-error-messages-explained",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-smell",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-smell",
+  "symptom": "First time on, a new Robe Esprite smells or smokes a little",
+  "likely_cause": "Robe says some smoke or smell is normal at first start-up",
+  "first_try": "Watch it",
+  "next_try": "If it keeps going, power off and call the dealer",
+  "sources": [
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mv-condens",
+  "url": "https://patch.cold.fyi/moving-lights/#mv-condens",
+  "symptom": "Lights just came in from the cold",
+  "likely_cause": "Damp inside can cause damage",
+  "first_try": "Robe says leave them off until they reach room temperature",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Robe Robin Esprite: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

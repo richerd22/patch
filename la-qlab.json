@@ -1,0 +1,433 @@
+[
+ {
+  "id": "la-qx",
+  "url": "https://patch.cold.fyi/live-acts/#la-qx",
+  "symptom": "A cue has a red X",
+  "likely_cause": "It is broken and will not play",
+  "first_try": "Hover on the X and read the reason",
+  "next_try": "Window, Workspace Status, Warnings lists them all",
+  "sources": [
+   {
+    "title": "QLab workspace",
+    "url": "https://qlab.app/docs/v5/fundamentals/workspace/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QLab workspace status",
+    "url": "https://qlab.app/docs/v5/tools/workspace-status-window/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A broken cue is missing something it needs. In a sequence QLab still counts its waits so the cues after it run"
+  ],
+  "more_to_try": [
+   "Select the warning and press Inspect Cue. Open Help goes to the page about that fault"
+  ],
+  "more_sources": [
+   "https://qlab.app/docs/v5/tools/workspace-status-window/"
+  ]
+ },
+ {
+  "id": "la-qgroup",
+  "url": "https://patch.cold.fyi/live-acts/#la-qgroup",
+  "symptom": "A group has a red X and looks fine",
+  "likely_cause": "One cue inside it is broken",
+  "first_try": "Open the group and find the red X inside",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Gareth Fry: QLab troubleshooting",
+    "url": "https://www.garethfry.co.uk/qlab-troubleshooting",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-qpatch",
+  "url": "https://patch.cold.fyi/live-acts/#la-qpatch",
+  "symptom": "All audio cues are broken at once",
+  "likely_cause": "The interface in the output patch is off or unplugged",
+  "first_try": "Reconnect it and turn it on",
+  "next_try": "Workspace Settings, Audio, pick the device again",
+  "sources": [
+   {
+    "title": "QLab audio output patch editor",
+    "url": "https://qlab.app/docs/v5/audio/audio-output-patch-editor/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Gareth Fry: QLab troubleshooting",
+    "url": "https://www.garethfry.co.uk/qlab-troubleshooting",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The Mac does not see the interface either",
+    "how_to_tell": "It is not in the Mac's sound output list",
+    "what_to_do": "Cable, power or driver"
+   },
+   {
+    "cause": "Dante Virtual Soundcard is stopped",
+    "how_to_tell": "Its window shows Start",
+    "what_to_do": "Press Start"
+   }
+  ],
+  "see_rows": [
+   "co-cable"
+  ],
+  "more_to_try": [
+   "If nothing else works, shut the Mac and everything plugged into it down, then start them again"
+  ],
+  "more_sources": [
+   "https://www.garethfry.co.uk/qlab-troubleshooting"
+  ]
+ },
+ {
+  "id": "la-qfile",
+  "url": "https://patch.cold.fyi/live-acts/#la-qfile",
+  "symptom": "Cue says Missing audio file",
+  "likely_cause": "File moved, or its drive is not connected",
+  "first_try": "Connect the drive, or set the file again",
+  "next_try": "Move whole shows by copying the project folder",
+  "sources": [
+   {
+    "title": "QLab audio cues",
+    "url": "https://qlab.app/docs/v5/audio/audio-cues/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QLab managing workspaces",
+    "url": "https://qlab.app/docs/v5/fundamentals/managing-workspaces/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "File is in the Trash",
+    "how_to_tell": "The warning says so",
+    "what_to_do": "Put it back"
+   }
+  ],
+  "see_rows": [
+   "la-loffline"
+  ],
+  "more_to_try": [
+   "Look at the target path in the Basics tab. It shows where QLab expects the file"
+  ],
+  "more_sources": [
+   "https://qlab.app/docs/v5/audio/audio-cues/",
+   "https://www.garethfry.co.uk/qlab-troubleshooting"
+  ]
+ },
+ {
+  "id": "la-qgrey",
+  "url": "https://patch.cold.fyi/live-acts/#la-qgrey",
+  "symptom": "Cue runs, no sound",
+  "likely_cause": "Its outputs go nowhere",
+  "first_try": "Open the Levels tab. A gray handle means that output is not connected",
+  "next_try": "Set the routing in the output patch",
+  "sources": [
+   {
+    "title": "QLab audio cues",
+    "url": "https://qlab.app/docs/v5/audio/audio-cues/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QLab audio output patch editor",
+    "url": "https://qlab.app/docs/v5/audio/audio-output-patch-editor/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Cue level or trim is right down",
+    "how_to_tell": "Handle is yellow but low",
+    "what_to_do": "Raise it a little at a time"
+   }
+  ],
+  "when_to_stop": [
+   "A small mouse move there is a big jump in level. Pull the desk down first"
+  ],
+  "more_sources": [
+   "https://qlab.app/docs/v5/audio/audio-cues/"
+  ]
+ },
+ {
+  "id": "la-qslash",
+  "url": "https://patch.cold.fyi/live-acts/#la-qslash",
+  "symptom": "Cue runs and sends nothing, with a red slashed circle",
+  "likely_cause": "Output override is on",
+  "first_try": "Window, Override Controls, turn it off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "QLab override controls",
+    "url": "https://qlab.app/docs/v5/tools/override-controls/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QLab workspace",
+    "url": "https://qlab.app/docs/v5/fundamentals/workspace/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Overrides stop QLab from sending one kind of signal, for every open workspace. With an input override on, the footer shows a red message"
+  ],
+  "more_sources": [
+   "https://qlab.app/docs/v5/tools/override-controls/"
+  ]
+ },
+ {
+  "id": "la-qred",
+  "url": "https://patch.cold.fyi/live-acts/#la-qred",
+  "symptom": "GO does nothing for a moment, red border",
+  "likely_cause": "Double-GO protection",
+  "first_try": "Wait for the red to clear and press once",
+  "next_try": "The time is in Workspace Settings",
+  "sources": [
+   {
+    "title": "QLab workspace",
+    "url": "https://qlab.app/docs/v5/fundamentals/workspace/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QLab workspace settings",
+    "url": "https://qlab.app/docs/v5/fundamentals/workspace-settings/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-qesc",
+  "url": "https://patch.cold.fyi/live-acts/#la-qesc",
+  "symptom": "Everything faded out and stopped",
+  "likely_cause": "Somebody pressed Escape, the panic key",
+  "first_try": "Pick the cue, then GO",
+  "next_try": "A second press while it fades stops everything at once",
+  "sources": [
+   {
+    "title": "QLab workspace settings",
+    "url": "https://qlab.app/docs/v5/fundamentals/workspace-settings/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-qlic",
+  "url": "https://patch.cold.fyi/live-acts/#la-qlic",
+  "symptom": "A cue that worked elsewhere is broken here with License required",
+  "likely_cause": "This Mac has no license, or a rental ended",
+  "first_try": "Install the license on this Mac. That needs internet",
+  "next_try": "Free QLab plays to two outputs. Mic cues and audio effects need the audio license",
+  "sources": [
+   {
+    "title": "QLab audio cues",
+    "url": "https://qlab.app/docs/v5/audio/audio-cues/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QLab features by license",
+    "url": "https://qlab.app/docs/v5/general/features/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QLab licenses",
+    "url": "https://qlab.app/docs/v5/general/licenses/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A rental passed midnight on its last day",
+    "how_to_tell": "It worked yesterday",
+    "what_to_do": "The features lock at the next launch"
+   },
+   {
+    "cause": "Demo mode ran out",
+    "how_to_tell": "It lasts 60 minutes",
+    "what_to_do": "The paid features stop again"
+   }
+  ],
+  "more_to_try": [
+   "Once installed, QLab does not need the internet. Do it before you travel",
+   "For a Mac with no internet there is a USB license or remote activation. Both need another computer online"
+  ],
+  "more_sources": [
+   "https://qlab.app/docs/v5/general/licenses/",
+   "https://qlab.app/docs/v5/general/features/"
+  ]
+ },
+ {
+  "id": "la-qseat",
+  "url": "https://patch.cold.fyi/live-acts/#la-qseat",
+  "symptom": "License button is gray",
+  "likely_cause": "It is already on two Macs",
+  "first_try": "Remove it from one of them",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "QLab licenses",
+    "url": "https://qlab.app/docs/v5/general/licenses/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-qmic",
+  "url": "https://patch.cold.fyi/live-acts/#la-qmic",
+  "symptom": "Mic cue is silent",
+  "likely_cause": "macOS has not given QLab the mic",
+  "first_try": "Allow QLab under Microphone in the Mac's Security & Privacy settings",
+  "next_try": "Check the cue's input patch",
+  "sources": [
+   {
+    "title": "QLab mic cues",
+    "url": "https://qlab.app/docs/v5/audio/mic-cues/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-qtcin",
+  "url": "https://patch.cold.fyi/live-acts/#la-qtcin",
+  "symptom": "Timecode comes in, cues do not fire",
+  "likely_cause": "The cue list is not set to listen, or the format differs",
+  "first_try": "Select the list, Timecode tab, tick the sync box",
+  "next_try": "Match source, channel and frame rate, then look at the Timecode window",
+  "sources": [
+   {
+    "title": "QLab using timecode",
+    "url": "https://qlab.app/docs/v5/networking/using-timecode/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QLab timecode status window",
+    "url": "https://qlab.app/docs/v5/tools/timecode-status-window/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Short gaps in the timecode stop the cues",
+    "how_to_tell": "Display hops",
+    "what_to_do": "Raise the freewheel time, up to 2 seconds"
+   },
+   {
+    "cause": "No trigger time on the cues",
+    "how_to_tell": "List is running, nothing starts",
+    "what_to_do": "Tick Timecode on each cue's Triggers tab"
+   },
+   {
+    "cause": "A timecode override is on",
+    "how_to_tell": "Red text in the footer",
+    "what_to_do": "Clear it in Override Controls"
+   }
+  ],
+  "see_rows": [
+   "tc-none",
+   "tc-jump"
+  ],
+  "more_sources": [
+   "https://qlab.app/docs/v5/networking/using-timecode/",
+   "https://qlab.app/docs/v5/tools/override-controls/"
+  ]
+ },
+ {
+  "id": "la-qtcout",
+  "url": "https://patch.cold.fyi/live-acts/#la-qtcout",
+  "symptom": "Timecode cue runs, the other end sees nothing",
+  "likely_cause": "LTC output channel is still 0",
+  "first_try": "Type the real channel number",
+  "next_try": "Match the frame rate exactly. For MTC use a good MIDI interface, not a network",
+  "sources": [
+   {
+    "title": "QLab timecode cues",
+    "url": "https://qlab.app/docs/v5/networking/timecode-cues/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "QLab leaves the LTC channel at 0 on purpose, so timecode does not reach a speaker by accident"
+  ],
+  "other_causes": [
+   {
+    "cause": "It locks and then drifts",
+    "how_to_tell": "Rates like 29.97 and 30 look the same at first",
+    "what_to_do": "Set the same rate at both ends"
+   }
+  ],
+  "more_to_try": [
+   "Start timecode a few frames early. Some devices need a few before they lock"
+  ],
+  "more_sources": [
+   "https://qlab.app/docs/v5/networking/timecode-cues/"
+  ]
+ },
+ {
+  "id": "la-qremote",
+  "url": "https://patch.cold.fyi/live-acts/#la-qremote",
+  "symptom": "QLab Remote does not find the Mac",
+  "likely_cause": "Different network, or OSC access is off",
+  "first_try": "Same network, then check OSC Access in Workspace Settings",
+  "next_try": "Tap Other and type the Mac's address, or use the USB cable",
+  "sources": [
+   {
+    "title": "QLab Remote",
+    "url": "https://qlab.app/docs/v5/networking/qlab-remote/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "nw-public"
+  ],
+  "more_to_try": [
+   "A firewall has to let ports 53000 and 53001 through",
+   "The padlock in the list is normal for QLab 5. Tap No passcode if the show allows it"
+  ],
+  "more_sources": [
+   "https://qlab.app/docs/v5/networking/qlab-remote/"
+  ]
+ },
+ {
+  "id": "la-qstutter",
+  "url": "https://patch.cold.fyi/live-acts/#la-qstutter",
+  "symptom": "Late cues or stuttering playback",
+  "likely_cause": "The Mac is busy with something else",
+  "first_try": "Keep Spotlight off the show drives",
+  "next_try": "Stop it sleeping. See the freeze list",
+  "sources": [
+   {
+    "title": "QLab preparing your Mac",
+    "url": "https://qlab.app/docs/v5/general/preparing-your-mac/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,330 @@
+[
+ {
+  "id": "lw2-ddet",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-ddet",
+  "symptom": "Daslight does not detect the interface",
+  "likely_cause": "Old software or firmware, or the USB path",
+  "first_try": "Another cable and another socket",
+  "next_try": "Update the program, then the firmware in Hardware Manager",
+  "sources": [
+   {
+    "title": "Daslight: FAQ",
+    "url": "https://www.daslight.com/faqs.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "64-bit computer with an old box",
+    "how_to_tell": "SIUDI 1, 2 and 5 only work on 32-bit systems",
+    "what_to_do": "Use another box"
+   },
+   {
+    "cause": "An old USB hub",
+    "how_to_tell": "It works plugged straight in",
+    "what_to_do": "The hub must be USB 2.0 or newer"
+   }
+  ],
+  "more_to_try": [
+   "Interface Not Detected during a firmware update is normal for a few seconds. The box is restarting."
+  ],
+  "more_sources": [
+   "https://www.daslight.com/faqs.htm"
+  ]
+ },
+ {
+  "id": "lw2-dgzm",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dgzm",
+  "symptom": "A GZM interface is not detected",
+  "likely_cause": "Its memory card may not be read",
+  "first_try": "Take the miniSD card out and put it back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Daslight: FAQ",
+    "url": "https://www.daslight.com/faqs.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-dno",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dno",
+  "symptom": "Detected, no DMX",
+  "likely_cause": "You need to know if it is the box or the program",
+  "first_try": "Close the program. Test the output in Hardware Manager",
+  "next_try": "Works there: look in the show. Dead there: suspect the box",
+  "sources": [
+   {
+    "title": "Daslight: FAQ",
+    "url": "https://www.daslight.com/faqs.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ forum: dongle not working",
+    "url": "https://forums.adj.com/topic/dongle-not-working",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Daslight says to test in Hardware Manager to see if the software is the problem. A light that moves there proves the box, cable and light."
+  ],
+  "other_causes": [
+   {
+    "cause": "Both programs are open",
+    "how_to_tell": "ADJ staff say to close the lighting program first",
+    "what_to_do": "Check it is not still running"
+   }
+  ],
+  "more_to_try": [
+   "Set the test light to address 1, on one short cable."
+  ],
+  "more_sources": [
+   "https://www.daslight.com/faqs.htm",
+   "https://forums.adj.com/topic/dongle-not-working"
+  ]
+ },
+ {
+  "id": "lw2-dold",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dold",
+  "symptom": "An older interface will not work in Daslight 5",
+  "likely_cause": "Daslight 5 needs a box with SUT",
+  "first_try": "DVC4 Gold and DVC4 GZM work in Daslight 4, not in 5",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Daslight: FAQ",
+    "url": "https://www.daslight.com/faqs.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-dfour",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dfour",
+  "symptom": "A fifth scene will not run, or Super Scenes are missing",
+  "likely_cause": "You are in Express mode",
+  "first_try": "Run four scenes or fewer",
+  "next_try": "Upgrade the interface to the full version",
+  "sources": [
+   {
+    "title": "Daslight: FAQ",
+    "url": "https://www.daslight.com/faqs.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-dpulse",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dpulse",
+  "symptom": "Scenes do not follow the music",
+  "likely_cause": "Wrong audio input, or the Pulse level is too high",
+  "first_try": "Settings, MIDI / Audio / BPM. Pick the input",
+  "next_try": "Lower the Pulse slider at the top right",
+  "sources": [
+   {
+    "title": "Daslight 5: user manual",
+    "url": "https://cf3.zzounds.com/media/JMAZ-Regulator-Daslight-5-User-Manual-dc8500a4b7c43ed663e3eb157daa30f5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The slider sets how loud a beat must be. At 90% only big peaks count. At 10% almost anything does."
+  ],
+  "other_causes": [
+   {
+    "cause": "The scene is not set to follow sound",
+    "how_to_tell": "Others pulse, this one does not",
+    "what_to_do": "Set its driving mode to Pulse or BPM"
+   }
+  ],
+  "more_sources": [
+   "https://cf3.zzounds.com/media/JMAZ-Regulator-Daslight-5-User-Manual-dc8500a4b7c43ed663e3eb157daa30f5.pdf"
+  ]
+ },
+ {
+  "id": "lw2-dbpm",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dbpm",
+  "symptom": "BPM jumps around or sits still",
+  "likely_cause": "It listens to the wrong source",
+  "first_try": "Set the BPM source to Tap Tempo and tap it",
+  "next_try": "Audio Sync wants a strong, steady beat",
+  "sources": [
+   {
+    "title": "Daslight 5: user manual",
+    "url": "https://cf3.zzounds.com/media/JMAZ-Regulator-Daslight-5-User-Manual-dc8500a4b7c43ed663e3eb157daa30f5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "MIDI Clock and Ableton Link are there too, if your decks or laptop can send them."
+  ],
+  "more_sources": [
+   "https://cf3.zzounds.com/media/JMAZ-Regulator-Daslight-5-User-Manual-dc8500a4b7c43ed663e3eb157daa30f5.pdf"
+  ]
+ },
+ {
+  "id": "lw2-dsnap",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dsnap",
+  "symptom": "Live changes are gone when you run the scene again",
+  "likely_cause": "Live edits are not part of the scene until saved",
+  "first_try": "Save Adjusted Live Values into the scene",
+  "next_try": "Or take a snapshot into a new scene and keep the old one",
+  "sources": [
+   {
+    "title": "Daslight 5: user manual",
+    "url": "https://cf3.zzounds.com/media/JMAZ-Regulator-Daslight-5-User-Manual-dc8500a4b7c43ed663e3eb157daa30f5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "when_to_stop": [
+   "Save Adjusted Live Values writes over the scene. In a show, a new scene is the safe one."
+  ],
+  "more_sources": [
+   "https://cf3.zzounds.com/media/JMAZ-Regulator-Daslight-5-User-Manual-dc8500a4b7c43ed663e3eb157daa30f5.pdf"
+  ]
+ },
+ {
+  "id": "lw2-dmidi",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dmidi",
+  "symptom": "MIDI controller does nothing",
+  "likely_cause": "Its input is not turned on",
+  "first_try": "Turn on MIDI Input for it in Settings",
+  "next_try": "Open the MIDI watcher. If nothing shows, the fault is before Daslight",
+  "sources": [
+   {
+    "title": "Daslight 5: user manual",
+    "url": "https://cf3.zzounds.com/media/JMAZ-Regulator-Daslight-5-User-Manual-dc8500a4b7c43ed663e3eb157daa30f5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-dremote",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-dremote",
+  "symptom": "Daslight Remote shows an empty page",
+  "likely_cause": "It is not connected to the computer yet",
+  "first_try": "Same Wi-Fi on both. Tap Software Instances and pick the computer",
+  "next_try": "Refresh the list",
+  "sources": [
+   {
+    "title": "Daslight 5: user manual",
+    "url": "https://cf3.zzounds.com/media/JMAZ-Regulator-Daslight-5-User-Manual-dc8500a4b7c43ed663e3eb157daa30f5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-myblock",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-myblock",
+  "symptom": "myDMX 3 box looks fine, lights show no signal",
+  "likely_cause": "ADJ forum staff say the program may be holding the output down",
+  "first_try": "Check the master dimmer and the blackout button",
+  "next_try": "Close it, then use the DMX tester in Hardware Manager",
+  "sources": [
+   {
+    "title": "ADJ forum: myDMX 3.0 dongle not working",
+    "url": "https://forums.adj.com/topic/mydmx-3-0-dongle-not-working",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ forum: dongle not working",
+    "url": "https://forums.adj.com/topic/dongle-not-working",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ADJ staff ask this on their forum when the box and computer both look fine."
+  ],
+  "other_causes": [
+   {
+    "cause": "The box has failed",
+    "how_to_tell": "Its tester in Hardware Manager moves nothing on a good light",
+    "what_to_do": "ADJ service"
+   },
+   {
+    "cause": "Something in the line",
+    "how_to_tell": "A splitter or a long run is in the way",
+    "what_to_do": "One light, one short cable"
+   }
+  ],
+  "more_sources": [
+   "https://forums.adj.com/topic/mydmx-3-0-dongle-not-working",
+   "https://forums.adj.com/topic/dongle-not-working"
+  ]
+ },
+ {
+  "id": "lw2-mygo",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-mygo",
+  "symptom": "myDMX GO box is not in the app",
+  "likely_cause": "The tablet is on another network",
+  "first_try": "Join the Wi-Fi named Smart DMX Interface and its serial number",
+  "next_try": "Wait 20 seconds, then refresh Controllers in Settings",
+  "sources": [
+   {
+    "title": "ADJ myDMX GO: user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/ADJ_MY_DMX_Go_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "An iPad with a USB box",
+    "how_to_tell": "iOS only takes interfaces with an Ethernet port or the GO itself",
+    "what_to_do": "Use Android with an OTG cable for USB"
+   }
+  ],
+  "more_to_try": [
+   "There are two default Wi-Fi passwords. They depend on the serial number and are printed in the manual."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/ADJ_MY_DMX_Go_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "lw2-mygo1",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-mygo1",
+  "symptom": "myDMX GO is connected to one thing and refuses another",
+  "likely_cause": "It takes one connection at a time",
+  "first_try": "Disconnect the app or Hardware Manager",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "ADJ myDMX GO: user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/ADJ_MY_DMX_Go_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-mygonet",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-mygonet",
+  "symptom": "The tablet has no internet while on myDMX GO",
+  "likely_cause": "Normal when it is joined to the box itself",
+  "first_try": "Leave it for the show",
+  "next_try": "Later, use Hardware Manager on a computer to put the box on your own network in Station mode",
+  "sources": [
+   {
+    "title": "ADJ myDMX GO: user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/ADJ_MY_DMX_Go_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,198 @@
+[
+ {
+  "id": "md-xlock",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-xlock",
+  "symptom": "X32 screen shows a big X",
+  "likely_cause": "Console is locked",
+  "first_try": "Hold HOME for about 5 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-lock",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-lock",
+  "symptom": "Every control is dead, a lock screen is up",
+  "likely_cause": "Somebody locked it",
+  "first_try": "Touch and hold the lock screen, or touch it on a QL",
+  "next_try": "If it wants a password, the user's or the administrator's opens a Yamaha",
+  "sources": [
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha DM3 Reference Manual: CONSOLE LOCK screen",
+    "url": "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/6296325259.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha QL reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A Qu",
+    "how_to_tell": "Lock Surface is on the Home screen",
+    "what_to_do": "It asks for a password if the user has one"
+   }
+  ],
+  "more_to_try": [
+   "On a TF the administrator can release a lock that another user set",
+   "A locked QL can still be run by MIDI or from QL Editor"
+  ],
+  "when_to_stop": [
+   "Do not reset the desk to get past a password. Find the person who has it"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+   "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+   "https://data.yamaha.com/files/download/other_assets/2/1506322/ql5_1_en_rm_e0.pdf"
+  ]
+ },
+ {
+  "id": "md-denied",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-denied",
+  "symptom": "Permission Denied!, or a padlock on one function",
+  "likely_cause": "Your login is not allowed to do that",
+  "first_try": "Ask the house engineer to log in or do it for you",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PreSonus StudioLive Series III owner's manual",
+    "url": "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "On a StudioLive each user can be blocked from the preamps, the output EQ, the scenes and more. An administrator profile can change that"
+  ],
+  "more_sources": [
+   "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf"
+  ]
+ },
+ {
+  "id": "md-update",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-update",
+  "symptom": "X32 sits in update mode and never boots",
+  "likely_cause": "USB View was held at power-on with no good update file",
+  "first_try": "Turn it off, then on without touching that button",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "md-off",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-off",
+  "symptom": "You have to turn a digital desk off",
+  "likely_cause": "It may still be writing",
+  "first_try": "Amps off first, then the desk's own shutdown, then the switch",
+  "next_try": "Do not cut the power while it saves",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath Qu Mixer Reference Guide V1.9",
+    "url": "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An X32 can lose data if power goes while it stores. Its Safe Shutdown and the Shut Down button on SQ and Qu finish the writing first"
+  ],
+  "more_to_try": [
+   "On a StudioLive wait for the AutoStore icon in the top left to flash. It saves every 3 seconds"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+   "https://www.adorama.com/col/productManuals/AHQUPAC32.pdf",
+   "https://shop.ccisolutions.com/StoreFront/jsp/pdf/studioLive_seriesIII_ownersManual.pdf"
+  ]
+ },
+ {
+  "id": "md-unknown",
+  "url": "https://patch.cold.fyi/mixing-desks/#md-unknown",
+  "symptom": "Hired desk is full of somebody's settings",
+  "likely_cause": "Old scene",
+  "first_try": "Save theirs first, then reset the mix settings",
+  "next_try": "X32: Setup, Config, Initialize keeps their show and scenes. SQ: Mixer Config, Role. On a Yamaha TF, Initialize Current Memory keeps the scenes and Initialize All Memory wipes them",
+  "sources": [
+   {
+    "title": "Behringer X32 Compact user manual",
+    "url": "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath SQ reference guide",
+    "url": "https://www.markertek.com/Attachments/Manuals/ALLEN%20&%20HEATH/AH-SQ-5-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha TF reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/392718/tf5_en_rm_v45_j0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "X32: hold the Scenes/Undo button while it boots to load factory settings. Press the same button afterward to get the old state back"
+  ],
+  "when_to_stop": [
+   "On a Ui24R the full reset removes the firmware updates as well. Do not do it on a show day"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEX32COMPACT.pdf",
+   "https://www.markertek.com/Attachments/Manuals/Soundcraft/5076585-Manual.pdf"
+  ]
+ }
+]

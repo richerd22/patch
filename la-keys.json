@@ -1,0 +1,136 @@
+[
+ {
+  "id": "la-ksilent",
+  "url": "https://patch.cold.fyi/live-acts/#la-ksilent",
+  "symptom": "Workstation is silent",
+  "likely_cause": "Master volume, a muted part, or a pedal at zero",
+  "first_try": "Master volume up, then move the foot pedal",
+  "next_try": "Pick another sound. On a Yamaha MONTAGE M check Local Control is on",
+  "sources": [
+   {
+    "title": "Yamaha MONTAGE M: troubleshooting",
+    "url": "https://manual.yamaha.com/mi/synth/montage_m/en/om02screenparameters0480.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Keyboard control or part mute is off for one layer",
+    "how_to_tell": "Other sounds play",
+    "what_to_do": "Turn the part back on"
+   },
+   {
+    "cause": "Local Control is off",
+    "how_to_tell": "Keys are silent, the laptop can still play it",
+    "what_to_do": "Turn Local Control on"
+   },
+   {
+    "cause": "Filter is closed",
+    "how_to_tell": "It comes back when you raise the cutoff",
+    "what_to_do": "Raise the cutoff"
+   }
+  ],
+  "more_to_try": [
+   "It has no built-in speakers. Try headphones in it before you blame the DI"
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/mi/synth/montage_m/en/om02screenparameters0480.html"
+  ]
+ },
+ {
+  "id": "la-koff",
+  "url": "https://patch.cold.fyi/live-acts/#la-koff",
+  "symptom": "Keyboard switches itself off",
+  "likely_cause": "Auto off",
+  "first_try": "Turn it back on, then turn auto off to Off",
+  "next_try": "A Roland GO:PIANO88PX goes after 20 minutes idle",
+  "sources": [
+   {
+    "title": "Roland GO:PIANO88PX: troubleshooting",
+    "url": "https://static.roland.com/manuals/go-88px_reference/en-US/219634571.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-kpedal",
+  "url": "https://patch.cold.fyi/live-acts/#la-kpedal",
+  "symptom": "Sustain works backwards or sticks",
+  "likely_cause": "Pedal was down when it was switched on",
+  "first_try": "Foot off, power off and on",
+  "next_try": "Check the plug is fully in",
+  "sources": [
+   {
+    "title": "Roland GO:PIANO88PX: troubleshooting",
+    "url": "https://static.roland.com/manuals/go-88px_reference/en-US/219634571.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some keyboards work out which way round the pedal is while they start"
+  ],
+  "more_sources": [
+   "https://static.roland.com/manuals/go-88px_reference/en-US/219634571.html"
+  ]
+ },
+ {
+  "id": "la-kkey",
+  "url": "https://patch.cold.fyi/live-acts/#la-kkey",
+  "symptom": "Keyboard is in the wrong key",
+  "likely_cause": "Transpose or tuning is set",
+  "first_try": "Set transpose to 0",
+  "next_try": "Check the master tuning",
+  "sources": [
+   {
+    "title": "Roland GO:PIANO88PX: troubleshooting",
+    "url": "https://static.roland.com/manuals/go-88px_reference/en-US/219634571.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha MONTAGE M: troubleshooting",
+    "url": "https://manual.yamaha.com/mi/synth/montage_m/en/om02screenparameters0480.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "la-kdouble"
+  ]
+ },
+ {
+  "id": "la-kdouble",
+  "url": "https://patch.cold.fyi/live-acts/#la-kdouble",
+  "symptom": "Every note sounds twice",
+  "likely_cause": "Two tones are layered",
+  "first_try": "Turn dual mode off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland GO:PIANO88PX: troubleshooting",
+    "url": "https://static.roland.com/manuals/go-88px_reference/en-US/219634571.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-khp",
+  "url": "https://patch.cold.fyi/live-acts/#la-khp",
+  "symptom": "Built-in speakers went silent",
+  "likely_cause": "Something is in the headphone socket",
+  "first_try": "Pull the plug out",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland GO:PIANO88PX: troubleshooting",
+    "url": "https://static.roland.com/manuals/go-88px_reference/en-US/219634571.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

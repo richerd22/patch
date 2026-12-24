@@ -1,0 +1,104 @@
+[
+ {
+  "id": "vs-air-none",
+  "url": "https://patch.cold.fyi/video-software/#vs-air-none",
+  "symptom": "Apple TV does not appear",
+  "likely_cause": "Different Wi-Fi networks, or AirPlay is off or limited",
+  "first_try": "Put both on one network",
+  "next_try": "Apple TV: Settings, General, AirPlay. Then restart both",
+  "sources": [
+   {
+    "title": "Apple: If screen mirroring or streaming isn't working",
+    "url": "https://support.apple.com/en-us/102587",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "vs-cc-guest"
+  ],
+  "more_to_try": [
+   "Check both ends have the latest software."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102587"
+  ]
+ },
+ {
+  "id": "vs-air-pass",
+  "url": "https://patch.cold.fyi/video-software/#vs-air-pass",
+  "symptom": "Apple TV asks for a password",
+  "likely_cause": "It is set in the Apple TV's AirPlay settings, or by its content restrictions",
+  "first_try": "Check both of those on the Apple TV",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Apple: If screen mirroring or streaming isn't working",
+    "url": "https://support.apple.com/en-us/102587",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-air-mute",
+  "url": "https://patch.cold.fyi/video-software/#vs-air-mute",
+  "symptom": "AirPlay picture, no sound",
+  "likely_cause": "Volume down or muted at one end",
+  "first_try": "Check the phone or laptop, then the TV or receiver",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Apple: If screen mirroring or streaming isn't working",
+    "url": "https://support.apple.com/en-us/102587",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "vs-cc-guest",
+  "url": "https://patch.cold.fyi/video-software/#vs-cc-guest",
+  "symptom": "Chromecast will not set up on venue Wi-Fi",
+  "likely_cause": "Guest networks stop devices talking to each other",
+  "first_try": "Ask whoever runs the network to turn off AP isolation. With it on, Chromecast will not set up",
+  "next_try": "On your own router, turn it off yourself",
+  "sources": [
+   {
+    "title": "Google: AP isolation is enabled",
+    "url": "https://support.google.com/chromecast/answer/3213084?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Hotel, guest and public Wi-Fi keep every device apart. It is a safety setting, not a fault, and only the network's owner can change it."
+  ],
+  "other_causes": [
+   {
+    "cause": "You use a Wi-Fi extender",
+    "how_to_tell": "Fine on the main network, not on the extender",
+    "what_to_do": "The extender has its own isolation setting"
+   }
+  ],
+  "more_sources": [
+   "https://support.google.com/chromecast/answer/3213084?hl=en"
+  ]
+ },
+ {
+  "id": "vs-cc-weak",
+  "url": "https://patch.cold.fyi/video-software/#vs-cc-weak",
+  "symptom": "Chromecast will not stay on the Wi-Fi",
+  "likely_cause": "Weak signal. The TV itself can block it",
+  "first_try": "Move it out on the HDMI extender, if it came with one",
+  "next_try": "Bring the router closer. Google says within 20 feet",
+  "sources": [
+   {
+    "title": "Google: Can't establish a Wi-Fi connection to Chromecast",
+    "url": "https://support.google.com/chromecast/answer/7566322?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

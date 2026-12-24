@@ -1,0 +1,127 @@
+[
+ {
+  "id": "on-ring",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ring",
+  "symptom": "Ears ring or sound dull after a set",
+  "likely_cause": "Tired hearing cells. It often passes",
+  "first_try": "Get away from the noise. Rest them",
+  "next_try": "See a professional if the ringing stays. Regular loud noise can do damage that does not heal",
+  "sources": [
+   {
+    "title": "WHO: safe listening",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Loud sound tires the cells that hear. They often recover. With regular loud noise the damage can be permanent, and so can the ringing."
+  ],
+  "other_causes": [
+   {
+    "cause": "It never goes away, or it gets worse",
+    "how_to_tell": "It is there on quiet days",
+    "what_to_do": "See a doctor"
+   }
+  ],
+  "see_rows": [
+   "on-loudbooth",
+   "on-ring-urgent"
+  ],
+  "more_to_try": [
+   "HSE counts muffled hearing at the end of a working day as a sign you are at risk, even when it is better by morning."
+  ],
+  "more_sources": [
+   "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+   "https://www.nhs.uk/conditions/tinnitus/",
+   "https://www.hse.gov.uk/noise/worried.htm"
+  ]
+ },
+ {
+  "id": "on-ring-urgent",
+  "url": "https://patch.cold.fyi/odd-nights/#on-ring-urgent",
+  "symptom": "Ringing with sudden hearing loss, weakness in the face or spinning, or after a head injury",
+  "likely_cause": "Not something to wait on",
+  "first_try": "Emergency care now, or call your local emergency number. Do not drive yourself",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "NHS: tinnitus",
+    "url": "https://www.nhs.uk/conditions/tinnitus/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-loudbooth",
+  "url": "https://patch.cold.fyi/odd-nights/#on-loudbooth",
+  "symptom": "You have to raise your voice to someone at arm's length",
+  "likely_cause": "It is too loud, says WHO",
+  "first_try": "Turn the booth down",
+  "next_try": "Earplugs, and a break of 10 minutes in a quiet place every hour",
+  "sources": [
+   {
+    "title": "WHO: safe listening",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "10 dB more cuts the safe time from 40 hours a week to 4. At 100 dB it is 20 minutes."
+  ],
+  "see_rows": [
+   "ho-booth"
+  ],
+  "more_to_try": [
+   "Free meter apps show the level. WHO names one, NIOSH SLM.",
+   "HSE's rule of thumb at work is having to raise your voice to someone 2 m (6 ft) away."
+  ],
+  "more_sources": [
+   "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+   "https://www.hse.gov.uk/noise/worried.htm"
+  ]
+ },
+ {
+  "id": "on-plugs",
+  "url": "https://patch.cold.fyi/odd-nights/#on-plugs",
+  "symptom": "Foam plugs do nothing",
+  "likely_cause": "They may not be in properly",
+  "first_try": "Roll it thin between thumb and finger. With the other hand, pull your ear up and back, then put it in",
+  "next_try": "Hold it with a finger until it has swollen and sits firmly",
+  "sources": [
+   {
+    "title": "WHO: safe listening",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "on-subs-close",
+  "url": "https://patch.cold.fyi/odd-nights/#on-subs-close",
+  "symptom": "Guests are dancing right against the speakers",
+  "likely_cause": "It can be much louder at the front of the stage than at the mixing desk",
+  "first_try": "Move people back. HSE says 3 m (10 ft) where that is practical",
+  "next_try": "Never closer than 1 m (3 ft)",
+  "sources": [
+   {
+    "title": "HSE: Noise at events",
+    "url": "https://www.hse.gov.uk/event-safety/noise.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HSE strongly recommends that no part of the audience gets more than an average of 107 dB over the event, or peaks over 140 dB(C). In big venues the front of the stage can be much louder than the mixing desk."
+  ],
+  "more_to_try": [
+   "If the average is likely to pass 96 dB, HSE says to warn people on tickets or at the door."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/noise.htm"
+  ]
+ }
+]

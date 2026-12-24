@@ -1,0 +1,309 @@
+[
+ {
+  "id": "la-bmute",
+  "url": "https://patch.cold.fyi/live-acts/#la-bmute",
+  "symptom": "Digitakt II runs, tracks are silent",
+  "likely_cause": "Tracks are muted",
+  "first_try": "FUNC and TRK, then press the unlit TRIG keys",
+  "next_try": "It has global mutes and pattern mutes. Check both",
+  "sources": [
+   {
+    "title": "Elektron Digitakt II manual",
+    "url": "https://www.analoguehaven.com/elektron/digitakt-ii/manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "In mute mode a lit TRIG key is a track that plays and an unlit one is muted. Green track keys mean global, magenta means this pattern"
+  ],
+  "more_sources": [
+   "https://www.analoguehaven.com/elektron/digitakt-ii/manual.pdf"
+  ]
+ },
+ {
+  "id": "la-bsync",
+  "url": "https://patch.cold.fyi/live-acts/#la-bsync",
+  "symptom": "Digitakt II ignores clock",
+  "likely_cause": "Clock receive is off",
+  "first_try": "Settings, MIDI CONFIG, SYNC, turn CLOCK RECEIVE on",
+  "next_try": "TRANSPORT RECEIVE is a separate switch for start and stop",
+  "sources": [
+   {
+    "title": "Elektron Digitakt II manual",
+    "url": "https://www.analoguehaven.com/elektron/digitakt-ii/manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Tempo is set per pattern",
+    "how_to_tell": "It jumps when the pattern changes",
+    "what_to_do": "Set one tempo for the project"
+   }
+  ],
+  "see_rows": [
+   "sy-midi",
+   "sy-beat"
+  ],
+  "more_to_try": [
+   "To match a deck by ear, hold an arrow key to nudge the tempo, then let go"
+  ],
+  "more_sources": [
+   "https://www.analoguehaven.com/elektron/digitakt-ii/manual.pdf"
+  ]
+ },
+ {
+  "id": "la-busb",
+  "url": "https://patch.cold.fyi/live-acts/#la-busb",
+  "symptom": "Digitakt II has no audio over USB",
+  "likely_cause": "USB is set to MIDI only",
+  "first_try": "Settings, System, USB CONFIG, USB AUDIO/MIDI",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Elektron Digitakt II manual",
+    "url": "https://www.analoguehaven.com/elektron/digitakt-ii/manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-belek",
+  "url": "https://patch.cold.fyi/live-acts/#la-belek",
+  "symptom": "Elektron box behaves strangely",
+  "likely_cause": "Data coming in by MIDI or USB",
+  "first_try": "Unplug every MIDI and USB cable",
+  "next_try": "Try a new project. Factory reset only with a backup",
+  "sources": [
+   {
+    "title": "Elektron: troubleshooting your device",
+    "url": "https://support.elektron.se/support/solutions/articles/43000568024",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Hardware fault",
+    "how_to_tell": "The self test logs errors",
+    "what_to_do": "Call Elektron or the shop"
+   }
+  ],
+  "when_to_stop": [
+   "The self test plays a loud beep from all outputs. Channels down, headphones off"
+  ],
+  "more_sources": [
+   "https://support.elektron.se/support/solutions/articles/43000568024",
+   "https://www.analoguehaven.com/elektron/digitakt-ii/manual.pdf"
+  ]
+ },
+ {
+  "id": "la-btr",
+  "url": "https://patch.cold.fyi/live-acts/#la-btr",
+  "symptom": "TR-8S tempo is not the one you set",
+  "likely_cause": "It is following clock from MIDI or USB",
+  "first_try": "Utility, SYNC/TEMPO, set TempoSync to INT",
+  "next_try": "On AUTO, USB wins over the MIDI socket",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "sy-midi"
+  ],
+  "more_to_try": [
+   "To lock it to a laptop on USB, set TempoSync to AUTO or USB"
+  ],
+  "more_sources": [
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "la-bdjs",
+  "url": "https://patch.cold.fyi/live-acts/#la-bdjs",
+  "symptom": "Pioneer DJ DJS-1000 does not read the stick",
+  "likely_cause": "Hub, loose stick or a type it does not take",
+  "first_try": "Plug it in directly, all the way",
+  "next_try": "Turn the unit off, wait 1 minute, turn it on",
+  "sources": [
+   {
+    "title": "Pioneer DJ DJS-1000 manual",
+    "url": "https://downloads.support.alphatheta.com/manuals/dj-sampler/DJS-1000/DJS-1000_DRI1489A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A stick full of folders and other files",
+    "how_to_tell": "It gets there after a long wait",
+    "what_to_do": "Keep only music files on it"
+   },
+   {
+    "cause": "File is copy protected or damaged",
+    "how_to_tell": "Other files play",
+    "what_to_do": "Use another copy"
+   }
+  ],
+  "see_rows": [
+   "us-hub"
+  ],
+  "more_sources": [
+   "https://downloads.support.alphatheta.com/manuals/dj-sampler/DJS-1000/DJS-1000_DRI1489A_manual.pdf"
+  ]
+ },
+ {
+  "id": "la-bdjsoff",
+  "url": "https://patch.cold.fyi/live-acts/#la-bdjsoff",
+  "symptom": "DJS-1000 screen is blank",
+  "likely_cause": "Auto standby",
+  "first_try": "Wake it, then set AUTO STANDBY to OFF in Utility",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ DJS-1000 manual",
+    "url": "https://downloads.support.alphatheta.com/manuals/dj-sampler/DJS-1000/DJS-1000_DRI1489A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-bquiet",
+  "url": "https://patch.cold.fyi/live-acts/#la-bquiet",
+  "symptom": "Synth into a sampler is weak or distorted",
+  "likely_cause": "Input level is wrong",
+  "first_try": "Set INPUT LEVEL while you watch the input meter",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ DJS-1000 manual",
+    "url": "https://downloads.support.alphatheta.com/manuals/dj-sampler/DJS-1000/DJS-1000_DRI1489A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-lpnone",
+  "url": "https://patch.cold.fyi/live-acts/#la-lpnone",
+  "symptom": "Looper plays nothing back",
+  "likely_cause": "Level down, or nothing was recorded",
+  "first_try": "Look at the track light. RC-500 EDIT is blue on an empty track. RC-505mkII button is unlit",
+  "next_try": "Track level, then the expression pedal, then the output routing",
+  "sources": [
+   {
+    "title": "Boss RC-500 manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC500.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Track output is sent to another socket",
+    "how_to_tell": "Level meter moves on the looper",
+    "what_to_do": "Check its output routing"
+   },
+   {
+    "cause": "Rhythm is silent and loops play",
+    "how_to_tell": "Rhythm has its own level and routing",
+    "what_to_do": "Raise the rhythm level"
+   }
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BSRC500.pdf",
+   "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf"
+  ]
+ },
+ {
+  "id": "la-lptempo",
+  "url": "https://patch.cold.fyi/live-acts/#la-lptempo",
+  "symptom": "Looper runs at the wrong tempo",
+  "likely_cause": "It follows MIDI clock",
+  "first_try": "Set SYNC to INTERNAL",
+  "next_try": "For loops to follow the tempo, turn TEMPO SYNC on for the track",
+  "sources": [
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Boss RC-500 manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC500.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "sy-midi"
+  ],
+  "more_to_try": [
+   "The tempo cannot be changed while you record or overdub",
+   "The clock may come over USB as well as the MIDI socket. Unplug both to test"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+   "https://www.adorama.com/col/productManuals/BSRC500.pdf"
+  ]
+ },
+ {
+  "id": "la-lpstop",
+  "url": "https://patch.cold.fyi/live-acts/#la-lpstop",
+  "symptom": "Looper stops recording early",
+  "likely_cause": "Memory is full, or Loop Sync is on",
+  "first_try": "Clear loops you do not need",
+  "next_try": "With Loop Sync on it goes to overdub at the end of the longest track",
+  "sources": [
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Boss RC-500 manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC500.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "la-lpmem",
+  "url": "https://patch.cold.fyi/live-acts/#la-lpmem",
+  "symptom": "Looper will not change memory",
+  "likely_cause": "It is not on the play screen",
+  "first_try": "Press EXIT",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Boss RC-500 manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC500.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

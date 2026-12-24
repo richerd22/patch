@@ -1,0 +1,230 @@
+[
+ {
+  "id": "lw2-nodev",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-nodev",
+  "symptom": "USB box is not in the program's list",
+  "likely_cause": "Another program has it, or the cable or driver is bad",
+  "first_try": "Close every other lighting program. Unplug the box and plug it back in",
+  "next_try": "Try another USB cable, under 1 meter",
+  "sources": [
+   {
+    "title": "ENTTEC: Windows software not recognizing DMX USB Pro",
+    "url": "https://support.enttec.com/dmx/usbdmx-dmx-usb-pro-70304/windows-software-not-recognizing-dmx-usb-pro",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: macOS software not recognizing DMX USB Pro",
+    "url": "https://support.enttec.com/dmx/usbdmx-dmx-usb-pro-70304/macos-software-not-recognizing-dmx-usb-pro",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One program at a time can hold a USB box. A setup tool such as ENTTEC Pro Manager left open counts too."
+  ],
+  "other_causes": [
+   {
+    "cause": "Drivers clash",
+    "how_to_tell": "It worked until you installed something",
+    "what_to_do": "Remove the device and the FTDI driver, restart, then put the current D2XX driver on"
+   },
+   {
+    "cause": "The program does not support that box",
+    "how_to_tell": "ENTTEC's own EMU sees it",
+    "what_to_do": "Ask the program's maker"
+   }
+  ],
+  "see_rows": [
+   "ln-usb",
+   "ln-one-app"
+  ],
+  "more_to_try": [
+   "ENTTEC suggests its EMU or QLC+ as a second opinion. If one of them drives a light, the box is good."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/usbdmx-dmx-usb-pro-70304/windows-software-not-recognizing-dmx-usb-pro"
+  ]
+ },
+ {
+  "id": "lw2-devmgr",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-devmgr",
+  "symptom": "ENTTEC USB Pro is still not found, Windows",
+  "likely_cause": "Windows itself may not see it",
+  "first_try": "Look in Device Manager for USB Serial Converter, USB Serial Device or Other Devices",
+  "next_try": "Not there with any cable: try another computer",
+  "sources": [
+   {
+    "title": "ENTTEC: Windows software not recognizing DMX USB Pro",
+    "url": "https://support.enttec.com/dmx/usbdmx-dmx-usb-pro-70304/windows-software-not-recognizing-dmx-usb-pro",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It can show up as USB Serial Converter, USB Serial Device or under Other Devices. Unplug and replug while you watch and see what changes."
+  ],
+  "more_to_try": [
+   "Changing the COM port number is the last step, after drivers. Write down the old number first."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/usbdmx-dmx-usb-pro-70304/windows-software-not-recognizing-dmx-usb-pro"
+  ]
+ },
+ {
+  "id": "lw2-sysrep",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-sysrep",
+  "symptom": "ENTTEC USB Pro is still not found, Mac",
+  "likely_cause": "macOS may have blocked the driver, or two drivers clash",
+  "first_try": "System Settings, Privacy & Security. Click Allow if something was blocked, then restart",
+  "next_try": "Look for it under USB in System Report",
+  "sources": [
+   {
+    "title": "ENTTEC: macOS software not recognizing DMX USB Pro",
+    "url": "https://support.enttec.com/dmx/usbdmx-dmx-usb-pro-70304/macos-software-not-recognizing-dmx-usb-pro",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ENTTEC says Apple's built-in driver is all a USB Pro needs, and that extra FTDI drivers can clash."
+  ],
+  "other_causes": [
+   {
+    "cause": "Your program wants its own driver",
+    "how_to_tell": "rekordbox asks for the FTDI D2XX driver on a Mac",
+    "what_to_do": "Follow the program's page"
+   }
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/usbdmx-dmx-usb-pro-70304/macos-software-not-recognizing-dmx-usb-pro",
+   "https://rekordbox.com/en/support/faq/lighting-7/"
+  ]
+ },
+ {
+  "id": "lw2-proled",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-proled",
+  "symptom": "ENTTEC USB Pro light stays on and never blinks",
+  "likely_cause": "The box is in error mode and has to be restored",
+  "first_try": "Use another box tonight",
+  "next_try": "Contact ENTTEC",
+  "sources": [
+   {
+    "title": "ENTTEC DMX USB Pro: LED status indicator",
+    "url": "https://support.enttec.com/dmx/usbdmx-dmx-usb-pro-70304/dmx-usb-pro-led-status-indicator",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-prooff",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-prooff",
+  "symptom": "ENTTEC USB Pro light stays off",
+  "likely_cause": "Normal. It is waiting for a program to send",
+  "first_try": "Turn the output on in the program",
+  "next_try": "Replug it. One blink means it has power",
+  "sources": [
+   {
+    "title": "ENTTEC DMX USB Pro: LED status indicator",
+    "url": "https://support.enttec.com/dmx/usbdmx-dmx-usb-pro-70304/dmx-usb-pro-led-status-indicator",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lw2-cheapflick",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-cheapflick",
+  "symptom": "Lights flicker on a cheap USB box when the laptop is busy",
+  "likely_cause": "It has no processor of its own, so late data goes out as zeros",
+  "first_try": "Close other programs",
+  "next_try": "Use a box with its own processor, or a network node",
+  "sources": [
+   {
+    "title": "Lightkey: help",
+    "url": "https://lightkeyapp.com/en/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A box with its own chip keeps sending the last levels if the computer is late. One without has nothing to send, so the lights drop out."
+  ],
+  "see_rows": [
+   "fl-opendmx",
+   "lw2-qflick"
+  ],
+  "more_sources": [
+   "https://lightkeyapp.com/en/help"
+  ]
+ },
+ {
+  "id": "lw2-portled",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-portled",
+  "symptom": "Art-Net or sACN node, no light",
+  "likely_cause": "You need to know which side is broken",
+  "first_try": "Look at the node's port light. On most nodes it reacts to data. If so, the fault is on the DMX side",
+  "next_try": "No reaction: look at the network and the universe",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On most nodes the port light blinks or changes color when good data arrives, before you touch a setting."
+  ],
+  "see_rows": [
+   "ln-node-ip",
+   "ln-node-uni",
+   "ln-proto"
+  ],
+  "more_to_try": [
+   "Strip it down: one computer, one node, one light, one cable, no switch and no Wi-Fi. If that works, add things back one at a time."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting"
+  ]
+ },
+ {
+  "id": "lw2-fire",
+  "url": "https://patch.cold.fyi/lighting-software/#lw2-fire",
+  "symptom": "Program finds no node, or sends and nothing arrives",
+  "likely_cause": "A firewall is blocking it",
+  "first_try": "Allow the program through the firewall",
+  "next_try": "Art-Net uses UDP port 6454. sACN uses 5568",
+  "sources": [
+   {
+    "title": "ENTTEC: Art-Net and sACN troubleshooting",
+    "url": "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: EMU, DMX USB Pro and Art-Net troubleshooting",
+    "url": "https://support.enttec.com/dmx-software/emu/dmx-usb-proart-net-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The app can see the node but nothing comes out",
+    "how_to_tell": "Finding nodes and sending are different things",
+    "what_to_do": "Look at the address range"
+   }
+  ],
+  "see_rows": [
+   "ln-wifi"
+  ],
+  "more_to_try": [
+   "ENTTEC suggests turning the firewall off for a moment to prove it. Turn it back on after."
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/edmx-art-net-sacn-networking/edmx-art-net-sacn-art-netsacn-troubleshooting"
+  ]
+ }
+]
