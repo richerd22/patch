@@ -186,5 +186,84 @@
    58,
    59
   ]
+ },
+ {
+  "n": 10,
+  "slug": "usb-not-reading",
+  "title": "The deck will not read the USB",
+  "part": "Decks and laptops",
+  "description": "CDJ or XDJ not reading a USB stick: format, library type, corrupt export, the stick, and the error on screen.",
+  "url": "https://patch.cold.fyi/usb-not-reading/",
+  "sources": [
+   6,
+   24,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69
+  ]
+ },
+ {
+  "n": 11,
+  "slug": "decks-not-linked",
+  "title": "The decks are not linked",
+  "part": "Decks and laptops",
+  "description": "CDJs not linking: Ethernet cable, player numbers, the switch, the security prompt, network settings.",
+  "url": "https://patch.cold.fyi/decks-not-linked/",
+  "sources": [
+   6,
+   60,
+   61,
+   63,
+   64,
+   65,
+   66
+  ]
+ },
+ {
+  "n": 12,
+  "slug": "deck-acting-up",
+  "title": "The deck is acting up",
+  "part": "Decks and laptops",
+  "description": "CDJ error codes, emergency loop, jog and tempo faults, frozen or blank screens.",
+  "url": "https://patch.cold.fyi/deck-acting-up/",
+  "sources": [
+   6,
+   24,
+   60,
+   61,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73
+  ]
+ },
+ {
+  "n": 13,
+  "slug": "mixer-button",
+  "title": "A mixer button does nothing",
+  "part": "Decks and laptops",
+  "description": "DJ mixer effects, send/return, crossfader or EQ doing nothing, and the switch that is usually the reason.",
+  "url": "https://patch.cold.fyi/mixer-button/",
+  "sources": [
+   1,
+   2,
+   4,
+   70,
+   71
+  ]
  }
 ]

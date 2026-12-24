@@ -1,0 +1,392 @@
+[
+ {
+  "id": "us-nothing",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-nothing",
+  "symptom": "Stick is in, deck does not see it",
+  "likely_cause": "Not seated, or the deck needs a restart",
+  "first_try": "Take it out and put it back",
+  "next_try": "Turn the deck off and on with the stick out. Then put it in",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-hub",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-hub",
+  "symptom": "Stick is in a hub or an adapter with several ports",
+  "likely_cause": "Decks do not support hubs",
+  "first_try": "Plug the stick straight into the deck",
+  "next_try": "Use another stick",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-exfat",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-exfat",
+  "symptom": "Fine on new decks, invisible on older ones",
+  "likely_cause": "The stick is exFAT. Older Pioneer DJ decks cannot read that",
+  "first_try": "Play it in a deck on the exFAT list and use link to share it",
+  "next_try": "Later, format a stick as FAT32 and export again. Formatting wipes it",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-ntfs",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-ntfs",
+  "symptom": "Works on a Windows laptop, no deck sees it",
+  "likely_cause": "It is NTFS. None of the Pioneer DJ manuals checked here list it as readable",
+  "first_try": "Play from the laptop, or from someone else's stick",
+  "next_try": "Later, format as FAT32 or exFAT and export again",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-denon-fs",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-denon-fs",
+  "symptom": "Denon DJ player will not read a Mac stick",
+  "likely_cause": "SC5000 reads exFAT and FAT32. HFS+ is SC6000 only",
+  "first_try": "Use an exFAT stick",
+  "next_try": "Export again from Engine DJ",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-onelib",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-onelib",
+  "symptom": "\"rekordbox OneLibrary (Device Library Plus) not found!\" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN",
+  "likely_cause": "These read only the newer library format. The stick has only the old one",
+  "first_try": "On a laptop with rekordbox, right-click OneLibrary under the stick's name and choose Convert from Device Library",
+  "next_try": "No laptop: play from another deck in the booth",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-noplaylist",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-noplaylist",
+  "symptom": "Folders and file names, no playlists",
+  "likely_cause": "The stick was filled by dragging files, not exported from rekordbox",
+  "first_try": "Browse by folder and play",
+  "next_try": "Export from rekordbox next time",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-old-nolib",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-old-nolib",
+  "symptom": "New OneLibrary stick shows no playlists on an older deck",
+  "likely_cause": "Only OneLibrary was exported. The older decks use Device Library",
+  "first_try": "Use a newer deck in the booth",
+  "next_try": "Export both. rekordbox writes both when both exist",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-cannotplay",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-cannotplay",
+  "symptom": "E-8302 CANNOT PLAY TRACK",
+  "likely_cause": "That file is damaged or cannot be read",
+  "first_try": "Load another track",
+  "next_try": "Try the same track in another deck. If it fails there, the file is bad",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-unsupported",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-unsupported",
+  "symptom": "E-8304 or E-8305 UNSUPPORTED FILE FORMAT",
+  "likely_cause": "The deck cannot play that type of file",
+  "first_try": "Load another track",
+  "next_try": "Check the formats table. FLAC and Apple Lossless are the usual ones",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-drm",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-drm",
+  "symptom": "One track will not play, others do",
+  "likely_cause": "Copy protection",
+  "first_try": "Load another track",
+  "next_try": "Buy or export an unprotected copy",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-slow",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-slow",
+  "symptom": "Stick takes minutes to load",
+  "likely_cause": "Too many folders, or things on it that are not music",
+  "first_try": "Wait. Do not pull it",
+  "next_try": "Keep only music on the stick",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-blink",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-blink",
+  "symptom": "USB light blinks and the deck ignores the stick",
+  "likely_cause": "The stick drew too much current. The deck cut it off",
+  "first_try": "Take it out",
+  "next_try": "Do not use that stick again. That is the maker's instruction",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-readonly",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-readonly",
+  "symptom": "Cues will not save to the card",
+  "likely_cause": "The lock switch on the SD card is on, or it is full",
+  "first_try": "Slide the lock off",
+  "next_try": "Delete something. Ten cues per track is the limit",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-cuegone",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-cuegone",
+  "symptom": "Cues saved last night are gone",
+  "likely_cause": "The stick was pulled without stopping it, or the deck was turned off while the light blinked",
+  "first_try": "Set them again",
+  "next_try": "Press USB STOP, wait for the light, then pull",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-engine-eject",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-engine-eject",
+  "symptom": "Denon DJ player warns when you eject",
+  "likely_cause": "A track from that stick is still playing somewhere",
+  "first_try": "Load something else first",
+  "next_try": "Press Media Eject, then tap the drive",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-cloud",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-cloud",
+  "symptom": "CloudDirectPlay shows no tracks",
+  "likely_cause": "The library has not finished syncing, or the tracks never uploaded",
+  "first_try": "Wait for the sync",
+  "next_try": "Use a stick. Do not depend on this for a set",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-cloud-space",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-cloud-space",
+  "symptom": "CloudDirectPlay says there is not enough space",
+  "likely_cause": "It stores the tracks on the stick you have plugged in",
+  "first_try": "Use a stick with 1 GB free or more",
+  "next_try": "Delete something",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-stream",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-stream",
+  "symptom": "Beatport or TIDAL shows nothing",
+  "likely_cause": "No internet, or the subscription does not cover it",
+  "first_try": "Check the network on the deck",
+  "next_try": "Play from a stick",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-names",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-names",
+  "symptom": "Track names are garbage characters",
+  "likely_cause": "Language setting",
+  "first_try": "Set the language on the deck",
+  "next_try": "Play by position. The audio is fine",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "us-wholelib",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-wholelib",
+  "symptom": "Old rekordbox stick is a mess after moving to version 6",
+  "likely_cause": "Sync settings for the device reset",
+  "first_try": "Set the device up again in SYNC MANAGER",
+  "next_try": "Export again from scratch",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

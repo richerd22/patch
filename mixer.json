@@ -1,0 +1,472 @@
+[
+ {
+  "id": "mx-rmx",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-rmx",
+  "symptom": "The RMX or other effects unit is on and does nothing",
+  "likely_cause": "The mixer is not sending to it. Nobody pressed the button on the mixer",
+  "first_try": "DJM-A9: press INSERT so it blinks. DJM-V5: press ON/OFF in MULTI I/O. DJM-750MK2: press SEND/RETURN ON/OFF",
+  "next_try": "Set the channel selector next to it to the channel that is playing",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-sendch",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-sendch",
+  "symptom": "Effects unit works on one channel only",
+  "likely_cause": "The send is set to that channel",
+  "first_try": "Turn the SEND CH or CH SELECT switch to the channel you want, or to MASTER",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-source",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-source",
+  "symptom": "Effects unit is in, INSERT is on, still nothing",
+  "likely_cause": "The source switch is set to USB, for a phone",
+  "first_try": "DJM-A9: set INSERT SOURCE to RETURN",
+  "next_try": "DJM-V5: check SOURCE. DJM-750MK2: set the 1/4\" JACK or USB switch",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-sendlevel",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-sendlevel",
+  "symptom": "Effects unit's meter does not move",
+  "likely_cause": "Send level is down",
+  "first_try": "Turn SEND LEVEL up",
+  "next_try": "Check the cables. SEND goes to the unit's input, RETURN to its output",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-return-cut",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-return-cut",
+  "symptom": "Turn INSERT on and the channel goes silent",
+  "likely_cause": "Signal goes out and does not come back",
+  "first_try": "Turn INSERT off. The music returns",
+  "next_try": "Check the unit has power and its output is in RETURN",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-returntype",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-returntype",
+  "symptom": "On a DJM-750MK2, the effect only works through a channel",
+  "likely_cause": "RETURN TYPE is on AUX",
+  "first_try": "Set RETURN TYPE to INSERT",
+  "next_try": "Or put a channel's input switch on the return",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-aux-loop",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-aux-loop",
+  "symptom": "MULTI I/O turns itself off",
+  "likely_cause": "A channel is set to RETURN and to send at once. The mixer refuses that",
+  "first_try": "Set the channel's input switch back to the deck",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-fxdist",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-fxdist",
+  "symptom": "Effects unit sounds distorted",
+  "likely_cause": "Its own output is too high",
+  "first_try": "Turn the unit's output down",
+  "next_try": "Lower the send",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-xone-ext",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-xone-ext",
+  "symptom": "External effect not heard on a Xone:23",
+  "likely_cause": "EXT is off, or the channel's FILTER switch is",
+  "first_try": "EXT ON lit red, and the channel FILTER lit blue",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-xone-extcut",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-xone-extcut",
+  "symptom": "Xone:23 loses sound when FILTER is pressed",
+  "likely_cause": "EXT is on with nothing connected to it",
+  "first_try": "Turn EXT off",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-beatfx",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-beatfx",
+  "symptom": "Beat FX does nothing",
+  "likely_cause": "It is set to another channel, or the band buttons are all off",
+  "first_try": "Set the effect's channel selector to the channel that is playing",
+  "next_try": "Press HI, MID and LOW under FX FREQUENCY so they light",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-colorfx",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-colorfx",
+  "symptom": "Color FX does nothing",
+  "likely_cause": "COLOR knob is in the middle",
+  "first_try": "Turn the COLOR knob on that channel",
+  "next_try": "Check PARAMETER is not at minimum",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-micfx",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-micfx",
+  "symptom": "Mic effect does nothing",
+  "likely_cause": "Its parameter is at zero",
+  "first_try": "Turn the MIC FX PARAMETER knob",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-v5send",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-v5send",
+  "symptom": "DJM-V5 send effect is not heard",
+  "likely_cause": "SEND knob or MASTER MIX LEVEL is down",
+  "first_try": "Turn SEND up on the channel",
+  "next_try": "Raise MASTER MIX LEVEL in the SEND section",
+  "sources": [
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-xfader",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-xfader",
+  "symptom": "Crossfader does nothing",
+  "likely_cause": "Channels are set to THRU",
+  "first_try": "Set CROSSFADER ASSIGN to A and B",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-xfadercut",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-xfadercut",
+  "symptom": "A channel is silent for no reason",
+  "likely_cause": "It is assigned to the far side of the crossfader",
+  "first_try": "Set its assign switch to THRU",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-input",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-input",
+  "symptom": "Channel is dead, deck is playing",
+  "likely_cause": "Input switch on the wrong source",
+  "first_try": "Turn it to the socket the deck is in",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-bpm",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-bpm",
+  "symptom": "Echo and delay are out of time",
+  "likely_cause": "The mixer read the wrong tempo",
+  "first_try": "Tap TAP in time",
+  "next_try": "Trim the channel so it peaks near 0 dB. It reads better",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-midi",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-midi",
+  "symptom": "Buttons do nothing in the software",
+  "likely_cause": "MIDI is off, or not mapped",
+  "first_try": "Press MIDI ON/OFF",
+  "next_try": "Map it in the software",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-phone",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-phone",
+  "symptom": "Effects app on the phone does nothing",
+  "likely_cause": "Phone not supported, or the app is not open",
+  "first_try": "Open the app. A blinking light on the port means the phone is not compatible",
+  "next_try": "DJM-V5 needs a USB-C phone. Lightning will not work",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-quiet",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-quiet",
+  "symptom": "Whole mixer is quieter than it should be",
+  "likely_cause": "MASTER OUT ATT. is set to cut the level",
+  "first_try": "Utility, MASTER OUT, ATT.",
+  "next_try": "Ask first. Someone may have set it on purpose",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-dirty",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-dirty",
+  "symptom": "A socket crackles",
+  "likely_cause": "Dirt",
+  "first_try": "Power down. Wipe the plug and socket dry",
+  "next_try": "Use another channel",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mx-digital",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-digital",
+  "symptom": "Digital output gives nothing",
+  "likely_cause": "Sample rate does not suit the other box",
+  "first_try": "Utility, DIGITAL MASTER OUT, SAMPLING RATE",
+  "next_try": "Use the analog output",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

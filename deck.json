@@ -1,0 +1,508 @@
+[
+ {
+  "id": "dk-loop",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-loop",
+  "symptom": "Deck repeats a few beats and will not respond",
+  "likely_cause": "Emergency Loop. It lost its source",
+  "first_try": "Bring in another deck",
+  "next_try": "Load any track to clear it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-noload",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-noload",
+  "symptom": "Cannot load a track onto a playing deck",
+  "likely_cause": "Load lock is on",
+  "first_try": "Pause it, then load",
+  "next_try": "Set LOAD LOCK to UNLOCK in the Utility settings",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-noeject",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-noeject",
+  "symptom": "CDJ-3000X will not let go of a track",
+  "likely_cause": "Eject lock is on",
+  "first_try": "Pause it",
+  "next_try": "Eject/Load Lock in the Utility settings",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-reverse",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-reverse",
+  "symptom": "Track plays backward",
+  "likely_cause": "The direction lever is on REV",
+  "first_try": "Flip it to FWD",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-slip",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-slip",
+  "symptom": "Track jumps ahead when you let go of a loop or scratch",
+  "likely_cause": "Slip mode is on",
+  "first_try": "Press SLIP so it goes off",
+  "next_try": "Loading a track also turns it off",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-touch",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-touch",
+  "symptom": "Touching the top of the wheel does not stop the track",
+  "likely_cause": "Deck is in CDJ mode, not Vinyl",
+  "first_try": "Press JOG MODE",
+  "next_try": "On Denon DJ, press Vinyl",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-stops",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-stops",
+  "symptom": "Track stops when you brush the wheel",
+  "likely_cause": "Vinyl mode. That is what it does",
+  "first_try": "Press JOG MODE",
+  "next_try": "Touch the side of the wheel, not the top",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-brake",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-brake",
+  "symptom": "Track winds down slowly after pause",
+  "likely_cause": "VINYL SPEED ADJ. is turned up",
+  "first_try": "Turn the TOUCH/BRAKE knob down",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-tempo-dead",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-tempo-dead",
+  "symptom": "Tempo slider does nothing",
+  "likely_cause": "Tempo Reset is on, or Beat Sync has the tempo",
+  "first_try": "Press TEMPO RESET so its light goes off",
+  "next_try": "Press BEAT SYNC so it goes off, then move the slider until it catches",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-tempo-wild",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-tempo-wild",
+  "symptom": "A tiny move of the slider changes the speed a lot",
+  "likely_cause": "Tempo range is on WIDE",
+  "first_try": "Press the range button until it says 6 or 10",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-tempo-stop",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-tempo-stop",
+  "symptom": "Track stops when the slider is at the end",
+  "likely_cause": "On WIDE, the end is minus 100 per cent",
+  "first_try": "Move the slider back",
+  "next_try": "Change the range",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-pitch",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-pitch",
+  "symptom": "Voices go high or low with tempo",
+  "likely_cause": "Master Tempo is off",
+  "first_try": "Press MASTER TEMPO",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-key",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-key",
+  "symptom": "Song plays in the wrong key",
+  "likely_cause": "Key Sync or Key Shift is on",
+  "first_try": "Press KEY SYNC so it goes off",
+  "next_try": "Load the track again",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-latecue",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-latecue",
+  "symptom": "Hot cue fires late",
+  "likely_cause": "Quantize is waiting for the beat",
+  "first_try": "Press QUANTIZE so it goes off",
+  "next_try": "Fix the beat grid in rekordbox later",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-noquant",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-noquant",
+  "symptom": "Quantize, sync or beat loops do nothing",
+  "likely_cause": "The track was not analyzed",
+  "first_try": "Do it by hand",
+  "next_try": "Analyze it in rekordbox",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-cue",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-cue",
+  "symptom": "Track will not go back to the cue",
+  "likely_cause": "No cue point set",
+  "first_try": "Pause where you want it and press CUE",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-screen-dark",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-screen-dark",
+  "symptom": "Screen is dark",
+  "likely_cause": "Standby. It sleeps after four hours alone",
+  "first_try": "Press anything",
+  "next_try": "Set AUTO STANDBY to OFF",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-touchscreen",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-touchscreen",
+  "symptom": "Touch screen presses the wrong thing",
+  "likely_cause": "Calibration is off",
+  "first_try": "Use the buttons and the browse knob",
+  "next_try": "TOUCH DISPLAY CALIBRATION in the Utility settings",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-touch-start",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-touch-start",
+  "symptom": "Touch screen is so far off you cannot reach the menu",
+  "likely_cause": "Same",
+  "first_try": "On an XDJ-1000MK2, hold OUT while switching on. It goes straight to calibration",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-settings",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-settings",
+  "symptom": "Settings go back every night",
+  "likely_cause": "The deck was turned off too soon after the change",
+  "first_try": "Change them, then wait 10 seconds before power off",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-weird",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-weird",
+  "symptom": "Deck is stuck or doing something odd",
+  "likely_cause": "It needs a restart. The maker says this first",
+  "first_try": "Take the stick out properly. Power off. Power on",
+  "next_try": "Load from another stick. Then service",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-static",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-static",
+  "symptom": "Deck or mixer froze after a static shock",
+  "likely_cause": "Static",
+  "first_try": "Unplug the power lead and plug it in again",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-noise",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-noise",
+  "symptom": "Noise or distortion from one deck",
+  "likely_cause": "Bad cable, or a TV too close",
+  "first_try": "Swap its audio cable",
+  "next_try": "Move the TV or turn it off",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-wave",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-wave",
+  "symptom": "No waveform scale on a very long track",
+  "likely_cause": "It is over 15 minutes. That is normal",
+  "first_try": "Play it",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-sizemode",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-sizemode",
+  "symptom": "Search takes for ever to reach the next track",
+  "likely_cause": "Auto Cue is looking through long silence",
+  "first_try": "Wait 10 seconds. It gives up by itself",
+  "next_try": "Turn Auto Cue off",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-disc",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-disc",
+  "symptom": "CD will not read",
+  "likely_cause": "Dirty or cracked disc",
+  "first_try": "Clean it. Try another",
+  "next_try": "If all discs fail, service",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer CDJ-2000 manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/26153/pioneer-cdj-2000.html?page=27",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-disc-stuck",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-disc-stuck",
+  "symptom": "Disc will not load or come out, E-9101",
+  "likely_cause": "Mechanical fault",
+  "first_try": "Turn the deck off and on",
+  "next_try": "Service. Play from USB meanwhile",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-motor",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-motor",
+  "symptom": "SC6000M platter does not turn",
+  "likely_cause": "Motor button is off",
+  "first_try": "Press Motor",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dk-bt",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-bt",
+  "symptom": "Bluetooth audio to an all-in-one drops out",
+  "likely_cause": "Distance, something in the way, or its own Wi-Fi",
+  "first_try": "Move the phone closer",
+  "next_try": "On an XDJ-AN, turn Wi-Fi off or set it to 5 GHz",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,272 @@
+[
+ {
+  "id": "fs-3000x",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-3000x",
+  "deck": "CDJ-3000X",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-1500x",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-1500x",
+  "deck": "CDJ-1500X",
+  "fat32": "Not checked",
+  "exfat": "Yes",
+  "hfs": "Not checked",
+  "ntfs": "Not checked",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-3000",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-3000",
+  "deck": "CDJ-3000",
+  "fat32": "Yes",
+  "exfat": "Sources differ. Pioneer DJ's list says yes. The first manual leaves it out. Update the firmware before relying on it",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-nxs2",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-nxs2",
+  "deck": "CDJ-2000NXS2 and older CDJs",
+  "fat32": "Yes",
+  "exfat": "No. Not on the list",
+  "hfs": "Not checked",
+  "ntfs": "No",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-1000",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-1000",
+  "deck": "XDJ-1000MK2",
+  "fat32": "Yes",
+  "exfat": "No",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-opus",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-opus",
+  "deck": "OPUS-QUAD",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-omnis",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-omnis",
+  "deck": "OMNIS-DUO",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-az",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-az",
+  "deck": "XDJ-AZ",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-an",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-an",
+  "deck": "XDJ-AN",
+  "fat32": "Not checked",
+  "exfat": "Yes",
+  "hfs": "Not checked",
+  "ntfs": "Not checked",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-rx3",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-rx3",
+  "deck": "XDJ-RX3",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-xz",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-xz",
+  "deck": "XDJ-XZ",
+  "fat32": "Not checked",
+  "exfat": "Yes",
+  "hfs": "Not checked",
+  "ntfs": "Not checked",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-sc6",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-sc6",
+  "deck": "Denon DJ SC6000, SC6000M",
+  "fat32": "Yes",
+  "exfat": "Yes, and preferred",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "Engine DJ",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "fs-sc5",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-sc5",
+  "deck": "Denon DJ SC5000, SC5000M",
+  "fat32": "Yes",
+  "exfat": "Yes, and preferred",
+  "hfs": "No",
+  "ntfs": "No",
+  "library": "Engine DJ",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -4685,5 +4685,2748 @@
     "opened": "2026-12-24"
    }
   ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-nothing",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-nothing",
+  "symptom": "Stick is in, deck does not see it",
+  "likely_cause": "Not seated, or the deck needs a restart",
+  "first_try": "Take it out and put it back",
+  "next_try": "Turn the deck off and on with the stick out. Then put it in",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-hub",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-hub",
+  "symptom": "Stick is in a hub or an adapter with several ports",
+  "likely_cause": "Decks do not support hubs",
+  "first_try": "Plug the stick straight into the deck",
+  "next_try": "Use another stick",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-exfat",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-exfat",
+  "symptom": "Fine on new decks, invisible on older ones",
+  "likely_cause": "The stick is exFAT. Older Pioneer DJ decks cannot read that",
+  "first_try": "Play it in a deck on the exFAT list and use link to share it",
+  "next_try": "Later, format a stick as FAT32 and export again. Formatting wipes it",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-ntfs",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-ntfs",
+  "symptom": "Works on a Windows laptop, no deck sees it",
+  "likely_cause": "It is NTFS. None of the Pioneer DJ manuals checked here list it as readable",
+  "first_try": "Play from the laptop, or from someone else's stick",
+  "next_try": "Later, format as FAT32 or exFAT and export again",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-denon-fs",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-denon-fs",
+  "symptom": "Denon DJ player will not read a Mac stick",
+  "likely_cause": "SC5000 reads exFAT and FAT32. HFS+ is SC6000 only",
+  "first_try": "Use an exFAT stick",
+  "next_try": "Export again from Engine DJ",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-onelib",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-onelib",
+  "symptom": "\"rekordbox OneLibrary (Device Library Plus) not found!\" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN",
+  "likely_cause": "These read only the newer library format. The stick has only the old one",
+  "first_try": "On a laptop with rekordbox, right-click OneLibrary under the stick's name and choose Convert from Device Library",
+  "next_try": "No laptop: play from another deck in the booth",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-noplaylist",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-noplaylist",
+  "symptom": "Folders and file names, no playlists",
+  "likely_cause": "The stick was filled by dragging files, not exported from rekordbox",
+  "first_try": "Browse by folder and play",
+  "next_try": "Export from rekordbox next time",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-old-nolib",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-old-nolib",
+  "symptom": "New OneLibrary stick shows no playlists on an older deck",
+  "likely_cause": "Only OneLibrary was exported. The older decks use Device Library",
+  "first_try": "Use a newer deck in the booth",
+  "next_try": "Export both. rekordbox writes both when both exist",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-cannotplay",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-cannotplay",
+  "symptom": "E-8302 CANNOT PLAY TRACK",
+  "likely_cause": "That file is damaged or cannot be read",
+  "first_try": "Load another track",
+  "next_try": "Try the same track in another deck. If it fails there, the file is bad",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-unsupported",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-unsupported",
+  "symptom": "E-8304 or E-8305 UNSUPPORTED FILE FORMAT",
+  "likely_cause": "The deck cannot play that type of file",
+  "first_try": "Load another track",
+  "next_try": "Check the formats table. FLAC and Apple Lossless are the usual ones",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-drm",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-drm",
+  "symptom": "One track will not play, others do",
+  "likely_cause": "Copy protection",
+  "first_try": "Load another track",
+  "next_try": "Buy or export an unprotected copy",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-slow",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-slow",
+  "symptom": "Stick takes minutes to load",
+  "likely_cause": "Too many folders, or things on it that are not music",
+  "first_try": "Wait. Do not pull it",
+  "next_try": "Keep only music on the stick",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-blink",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-blink",
+  "symptom": "USB light blinks and the deck ignores the stick",
+  "likely_cause": "The stick drew too much current. The deck cut it off",
+  "first_try": "Take it out",
+  "next_try": "Do not use that stick again. That is the maker's instruction",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-readonly",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-readonly",
+  "symptom": "Cues will not save to the card",
+  "likely_cause": "The lock switch on the SD card is on, or it is full",
+  "first_try": "Slide the lock off",
+  "next_try": "Delete something. Ten cues per track is the limit",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-cuegone",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-cuegone",
+  "symptom": "Cues saved last night are gone",
+  "likely_cause": "The stick was pulled without stopping it, or the deck was turned off while the light blinked",
+  "first_try": "Set them again",
+  "next_try": "Press USB STOP, wait for the light, then pull",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-engine-eject",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-engine-eject",
+  "symptom": "Denon DJ player warns when you eject",
+  "likely_cause": "A track from that stick is still playing somewhere",
+  "first_try": "Load something else first",
+  "next_try": "Press Media Eject, then tap the drive",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-cloud",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-cloud",
+  "symptom": "CloudDirectPlay shows no tracks",
+  "likely_cause": "The library has not finished syncing, or the tracks never uploaded",
+  "first_try": "Wait for the sync",
+  "next_try": "Use a stick. Do not depend on this for a set",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-cloud-space",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-cloud-space",
+  "symptom": "CloudDirectPlay says there is not enough space",
+  "likely_cause": "It stores the tracks on the stick you have plugged in",
+  "first_try": "Use a stick with 1 GB free or more",
+  "next_try": "Delete something",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-stream",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-stream",
+  "symptom": "Beatport or TIDAL shows nothing",
+  "likely_cause": "No internet, or the subscription does not cover it",
+  "first_try": "Check the network on the deck",
+  "next_try": "Play from a stick",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-names",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-names",
+  "symptom": "Track names are garbage characters",
+  "likely_cause": "Language setting",
+  "first_try": "Set the language on the deck",
+  "next_try": "Play by position. The audio is fine",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb",
+  "chapter": "usb-not-reading",
+  "id": "us-wholelib",
+  "url": "https://patch.cold.fyi/usb-not-reading/#us-wholelib",
+  "symptom": "Old rekordbox stick is a mess after moving to version 6",
+  "likely_cause": "Sync settings for the device reset",
+  "first_try": "Set the device up again in SYNC MANAGER",
+  "next_try": "Export again from scratch",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-3000x",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-3000x",
+  "deck": "CDJ-3000X",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-1500x",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-1500x",
+  "deck": "CDJ-1500X",
+  "fat32": "Not checked",
+  "exfat": "Yes",
+  "hfs": "Not checked",
+  "ntfs": "Not checked",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-3000",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-3000",
+  "deck": "CDJ-3000",
+  "fat32": "Yes",
+  "exfat": "Sources differ. Pioneer DJ's list says yes. The first manual leaves it out. Update the firmware before relying on it",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-nxs2",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-nxs2",
+  "deck": "CDJ-2000NXS2 and older CDJs",
+  "fat32": "Yes",
+  "exfat": "No. Not on the list",
+  "hfs": "Not checked",
+  "ntfs": "No",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-1000",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-1000",
+  "deck": "XDJ-1000MK2",
+  "fat32": "Yes",
+  "exfat": "No",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-opus",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-opus",
+  "deck": "OPUS-QUAD",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-omnis",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-omnis",
+  "deck": "OMNIS-DUO",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-az",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-az",
+  "deck": "XDJ-AZ",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-an",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-an",
+  "deck": "XDJ-AN",
+  "fat32": "Not checked",
+  "exfat": "Yes",
+  "hfs": "Not checked",
+  "ntfs": "Not checked",
+  "library": "OneLibrary only",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-rx3",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-rx3",
+  "deck": "XDJ-RX3",
+  "fat32": "Yes",
+  "exfat": "Yes",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-xz",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-xz",
+  "deck": "XDJ-XZ",
+  "fat32": "Not checked",
+  "exfat": "Yes",
+  "hfs": "Not checked",
+  "ntfs": "Not checked",
+  "library": "Device Library",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-sc6",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-sc6",
+  "deck": "Denon DJ SC6000, SC6000M",
+  "fat32": "Yes",
+  "exfat": "Yes, and preferred",
+  "hfs": "Yes",
+  "ntfs": "No",
+  "library": "Engine DJ",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "usb-formats",
+  "chapter": "usb-not-reading",
+  "id": "fs-sc5",
+  "url": "https://patch.cold.fyi/usb-not-reading/#fs-sc5",
+  "deck": "Denon DJ SC5000, SC5000M",
+  "fat32": "Yes",
+  "exfat": "Yes, and preferred",
+  "hfs": "No",
+  "ntfs": "No",
+  "library": "Engine DJ",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "file-formats",
+  "chapter": "usb-not-reading",
+  "id": "ff-top",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-top",
+  "decks": "CDJ-3000X, CDJ-3000, CDJ-TOUR1, CDJ-2000NXS2, OPUS-QUAD, XDJ-AZ",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "Yes",
+  "apple_lossless": "Yes",
+  "88_2_and_96_khz_files": "Yes, except AAC",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "file-formats",
+  "chapter": "usb-not-reading",
+  "id": "ff-mid",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-mid",
+  "decks": "CDJ-1500X, XDJ-1000MK2, OMNIS-DUO, XDJ-AN",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "Yes",
+  "apple_lossless": "Yes",
+  "88_2_and_96_khz_files": "No",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "file-formats",
+  "chapter": "usb-not-reading",
+  "id": "ff-xz",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-xz",
+  "decks": "XDJ-XZ, XDJ-RX3",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "Yes",
+  "apple_lossless": "No",
+  "88_2_and_96_khz_files": "No",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "file-formats",
+  "chapter": "usb-not-reading",
+  "id": "ff-other",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-other",
+  "decks": "Everything else from Pioneer DJ",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "No",
+  "apple_lossless": "No",
+  "88_2_and_96_khz_files": "No",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "file-formats",
+  "chapter": "usb-not-reading",
+  "id": "ff-denon",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-denon",
+  "decks": "Denon DJ SC5000 and SC6000",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "Yes",
+  "apple_lossless": "Yes",
+  "88_2_and_96_khz_files": "Yes, WAV and AIFF up to 192 kHz",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-cable",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-cable",
+  "symptom": "One deck cannot see the others",
+  "likely_cause": "The ethernet cable is not in that deck, or not all the way in",
+  "first_try": "Push the cable into LINK until it clicks",
+  "next_try": "Swap the cable",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-hub-off",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-hub-off",
+  "symptom": "No deck can see any other",
+  "likely_cause": "The network switch has no power",
+  "first_try": "Look for lights on the switch. Plug it in",
+  "next_try": "Wait for the decks to find each other again",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-number",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-number",
+  "symptom": "Two decks show the same player number",
+  "likely_cause": "Set by hand to the same number",
+  "first_try": "Set PLAYER No. to AUTO, or to a different number",
+  "next_try": "Match the number to the mixer channel its audio goes to",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-wrongdeck",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-wrongdeck",
+  "symptom": "Mixer shows the wrong deck's waveform or cue on a channel",
+  "likely_cause": "Player number does not match the mixer channel",
+  "first_try": "Change the player number to match the channel",
+  "next_try": "Or swap the audio cables",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-junk",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-junk",
+  "symptom": "Link comes and goes",
+  "likely_cause": "Something else is on the switch",
+  "first_try": "Unplug everything that is not a deck, the mixer or the DJ's laptop",
+  "next_try": "Use a separate switch for the decks only",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-toomany",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-toomany",
+  "symptom": "A fifth deck will not join",
+  "likely_cause": "Four is the limit when any deck is a model from before 2020. Six when all are newer",
+  "first_try": "Unplug one",
+  "next_try": "Play that deck from its own stick. It does not need link for that",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-slowswitch",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-slowswitch",
+  "symptom": "Link is flaky with many decks",
+  "likely_cause": "An old slow switch, or poor cable",
+  "first_try": "Use a 1 Gbps switch or faster",
+  "next_try": "Use shielded CAT5e cable, or the ones that came with the decks",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-pulled",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-pulled",
+  "symptom": "Deck plays the same few beats over and over",
+  "likely_cause": "Emergency Loop. The deck lost the stick or the cable the track came from",
+  "first_try": "Play from another deck",
+  "next_try": "Put the cable or stick back, then load a new track to clear it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-laptop",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-laptop",
+  "symptom": "rekordbox shows no LINK button",
+  "likely_cause": "It is in PERFORMANCE mode",
+  "first_try": "Switch to EXPORT mode",
+  "next_try": "Turn off the laptop's Wi-Fi so only the cable is left",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-firewall",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-firewall",
+  "symptom": "LINK button is there, decks are not",
+  "likely_cause": "A firewall or security program is blocking it",
+  "first_try": "Allow rekordbox, ProDJ Link System Manager, ProDJ Link NFS Server and edb_streamd",
+  "next_try": "Turn off Internet Sharing",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-usbdriver",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-usbdriver",
+  "symptom": "Laptop on USB does not link",
+  "likely_cause": "The Link Export driver is not installed",
+  "first_try": "Use an ethernet cable instead",
+  "next_try": "Install the driver",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-router",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-router",
+  "symptom": "Link fails when there is a router on the network",
+  "likely_cause": "Things were switched on in the wrong order",
+  "first_try": "Turn the router on first, then the decks",
+  "next_try": "Take the router out",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-nonsecure",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-nonsecure",
+  "symptom": "rekordbox shows a \"Non-secure connection\" screen",
+  "likely_cause": "A deck on the network has not had the 2026 security fix",
+  "first_try": "Check the model and player number shown are really in your booth. If they are, OK carries on",
+  "next_try": "If you see one you do not know, Cancel and find what is plugged in",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-az",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-az",
+  "symptom": "XDJ-AZ will not link to a player",
+  "likely_cause": "PRO DJ LINK has to be switched on in its settings. It takes two players at most",
+  "first_try": "Turn it on in the Utility settings",
+  "next_try": "Use the CAT5e cable straight to the LINK port",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-mixeds",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-mixeds",
+  "symptom": "CDJ-3000X cannot see an old stick in another deck",
+  "likely_cause": "It reads only OneLibrary, over link too",
+  "first_try": "Convert the stick in rekordbox",
+  "next_try": "Play it from the deck it is in",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-denon",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-denon",
+  "symptom": "Denon DJ players do not see each other",
+  "likely_cause": "Link port not connected",
+  "first_try": "Look at the Link light. Off means no network",
+  "next_try": "Two players: cable straight between them. More: all into a Denon DJ mixer or a router",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-denon4",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-denon4",
+  "symptom": "A fifth Denon DJ player will not join",
+  "likely_cause": "Four is the limit",
+  "first_try": "Play it from its own drive",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-brands",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-brands",
+  "symptom": "Pioneer DJ and Denon DJ decks do not share tracks",
+  "likely_cause": "Two different systems. Each maker's manual covers only its own",
+  "first_try": "A stick in each deck",
+  "next_try": "Sync by ear",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "link",
+  "chapter": "decks-not-linked",
+  "id": "ln-sync",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-sync",
+  "symptom": "SYNC does nothing",
+  "likely_cause": "The track was never analyzed, or no deck is the master",
+  "first_try": "Press MASTER on the deck to follow",
+  "next_try": "Beatmatch by hand. Analyze it in rekordbox later",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-loop",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-loop",
+  "symptom": "Deck repeats a few beats and will not respond",
+  "likely_cause": "Emergency Loop. It lost its source",
+  "first_try": "Bring in another deck",
+  "next_try": "Load any track to clear it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-noload",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-noload",
+  "symptom": "Cannot load a track onto a playing deck",
+  "likely_cause": "Load lock is on",
+  "first_try": "Pause it, then load",
+  "next_try": "Set LOAD LOCK to UNLOCK in the Utility settings",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-noeject",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-noeject",
+  "symptom": "CDJ-3000X will not let go of a track",
+  "likely_cause": "Eject lock is on",
+  "first_try": "Pause it",
+  "next_try": "Eject/Load Lock in the Utility settings",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-reverse",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-reverse",
+  "symptom": "Track plays backward",
+  "likely_cause": "The direction lever is on REV",
+  "first_try": "Flip it to FWD",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-slip",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-slip",
+  "symptom": "Track jumps ahead when you let go of a loop or scratch",
+  "likely_cause": "Slip mode is on",
+  "first_try": "Press SLIP so it goes off",
+  "next_try": "Loading a track also turns it off",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-touch",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-touch",
+  "symptom": "Touching the top of the wheel does not stop the track",
+  "likely_cause": "Deck is in CDJ mode, not Vinyl",
+  "first_try": "Press JOG MODE",
+  "next_try": "On Denon DJ, press Vinyl",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-stops",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-stops",
+  "symptom": "Track stops when you brush the wheel",
+  "likely_cause": "Vinyl mode. That is what it does",
+  "first_try": "Press JOG MODE",
+  "next_try": "Touch the side of the wheel, not the top",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-brake",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-brake",
+  "symptom": "Track winds down slowly after pause",
+  "likely_cause": "VINYL SPEED ADJ. is turned up",
+  "first_try": "Turn the TOUCH/BRAKE knob down",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-tempo-dead",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-tempo-dead",
+  "symptom": "Tempo slider does nothing",
+  "likely_cause": "Tempo Reset is on, or Beat Sync has the tempo",
+  "first_try": "Press TEMPO RESET so its light goes off",
+  "next_try": "Press BEAT SYNC so it goes off, then move the slider until it catches",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-tempo-wild",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-tempo-wild",
+  "symptom": "A tiny move of the slider changes the speed a lot",
+  "likely_cause": "Tempo range is on WIDE",
+  "first_try": "Press the range button until it says 6 or 10",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-tempo-stop",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-tempo-stop",
+  "symptom": "Track stops when the slider is at the end",
+  "likely_cause": "On WIDE, the end is minus 100 per cent",
+  "first_try": "Move the slider back",
+  "next_try": "Change the range",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-pitch",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-pitch",
+  "symptom": "Voices go high or low with tempo",
+  "likely_cause": "Master Tempo is off",
+  "first_try": "Press MASTER TEMPO",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-key",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-key",
+  "symptom": "Song plays in the wrong key",
+  "likely_cause": "Key Sync or Key Shift is on",
+  "first_try": "Press KEY SYNC so it goes off",
+  "next_try": "Load the track again",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-latecue",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-latecue",
+  "symptom": "Hot cue fires late",
+  "likely_cause": "Quantize is waiting for the beat",
+  "first_try": "Press QUANTIZE so it goes off",
+  "next_try": "Fix the beat grid in rekordbox later",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-noquant",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-noquant",
+  "symptom": "Quantize, sync or beat loops do nothing",
+  "likely_cause": "The track was not analyzed",
+  "first_try": "Do it by hand",
+  "next_try": "Analyze it in rekordbox",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-cue",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-cue",
+  "symptom": "Track will not go back to the cue",
+  "likely_cause": "No cue point set",
+  "first_try": "Pause where you want it and press CUE",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-screen-dark",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-screen-dark",
+  "symptom": "Screen is dark",
+  "likely_cause": "Standby. It sleeps after four hours alone",
+  "first_try": "Press anything",
+  "next_try": "Set AUTO STANDBY to OFF",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-touchscreen",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-touchscreen",
+  "symptom": "Touch screen presses the wrong thing",
+  "likely_cause": "Calibration is off",
+  "first_try": "Use the buttons and the browse knob",
+  "next_try": "TOUCH DISPLAY CALIBRATION in the Utility settings",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-touch-start",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-touch-start",
+  "symptom": "Touch screen is so far off you cannot reach the menu",
+  "likely_cause": "Same",
+  "first_try": "On an XDJ-1000MK2, hold OUT while switching on. It goes straight to calibration",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-settings",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-settings",
+  "symptom": "Settings go back every night",
+  "likely_cause": "The deck was turned off too soon after the change",
+  "first_try": "Change them, then wait 10 seconds before power off",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-weird",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-weird",
+  "symptom": "Deck is stuck or doing something odd",
+  "likely_cause": "It needs a restart. The maker says this first",
+  "first_try": "Take the stick out properly. Power off. Power on",
+  "next_try": "Load from another stick. Then service",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-static",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-static",
+  "symptom": "Deck or mixer froze after a static shock",
+  "likely_cause": "Static",
+  "first_try": "Unplug the power lead and plug it in again",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-noise",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-noise",
+  "symptom": "Noise or distortion from one deck",
+  "likely_cause": "Bad cable, or a TV too close",
+  "first_try": "Swap its audio cable",
+  "next_try": "Move the TV or turn it off",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-wave",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-wave",
+  "symptom": "No waveform scale on a very long track",
+  "likely_cause": "It is over 15 minutes. That is normal",
+  "first_try": "Play it",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-sizemode",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-sizemode",
+  "symptom": "Search takes for ever to reach the next track",
+  "likely_cause": "Auto Cue is looking through long silence",
+  "first_try": "Wait 10 seconds. It gives up by itself",
+  "next_try": "Turn Auto Cue off",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-disc",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-disc",
+  "symptom": "CD will not read",
+  "likely_cause": "Dirty or cracked disc",
+  "first_try": "Clean it. Try another",
+  "next_try": "If all discs fail, service",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer CDJ-2000 manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/26153/pioneer-cdj-2000.html?page=27",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-disc-stuck",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-disc-stuck",
+  "symptom": "Disc will not load or come out, E-9101",
+  "likely_cause": "Mechanical fault",
+  "first_try": "Turn the deck off and on",
+  "next_try": "Service. Play from USB meanwhile",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-motor",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-motor",
+  "symptom": "SC6000M platter does not turn",
+  "likely_cause": "Motor button is off",
+  "first_try": "Press Motor",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "deck",
+  "chapter": "deck-acting-up",
+  "id": "dk-bt",
+  "url": "https://patch.cold.fyi/deck-acting-up/#dk-bt",
+  "symptom": "Bluetooth audio to an all-in-one drops out",
+  "likely_cause": "Distance, something in the way, or its own Wi-Fi",
+  "first_try": "Move the phone closer",
+  "next_try": "On an XDJ-AN, turn Wi-Fi off or set it to 5 GHz",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8302-3000x",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8302-3000x",
+  "exact_text": "E-8302 CANNOT PLAY TRACK",
+  "product": "CDJ-3000X",
+  "what_it_means": "The audio file cannot be read. It may be damaged",
+  "what_to_do": "Try it in another player",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8302-az",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8302-az",
+  "exact_text": "E-8302 CANNOT PLAY TRACK",
+  "product": "XDJ-AZ, XDJ-AN, XDJ-RX3, OPUS-QUAD, OMNIS-DUO",
+  "what_it_means": "Same",
+  "what_to_do": "Same",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8302-1000",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8302-1000",
+  "exact_text": "E-8302 CANNOT PLAY TRACK(\\*\\*\\*\\*)",
+  "product": "XDJ-1000MK2",
+  "what_it_means": "Same. The brackets hold an extra code the manual does not explain",
+  "what_to_do": "Same",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8304-new",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8304-new",
+  "exact_text": "E-8304 or E-8305 UNSUPPORTED FILE FORMAT",
+  "product": "CDJ-3000X, XDJ-AZ, XDJ-AN, XDJ-RX3, OPUS-QUAD, OMNIS-DUO, XDJ-1000MK2",
+  "what_it_means": "The deck does not play that kind of file",
+  "what_to_do": "Load something else",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-7201-nxs",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-7201-nxs",
+  "exact_text": "E-7201 CANNOT READ DISC",
+  "product": "CDJ-2000NXS",
+  "what_it_means": "The disc's contents list cannot be read",
+  "what_to_do": "Clean or change the disc",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-7201-2000",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-7201-2000",
+  "exact_text": "E-7201 TOC READ ERROR",
+  "product": "CDJ-2000",
+  "what_it_means": "Same",
+  "what_to_do": "Same",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000 manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/26153/pioneer-cdj-2000.html?page=27",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8301-nxs",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8301-nxs",
+  "exact_text": "E-8301 CANNOT READ DISC",
+  "product": "CDJ-2000NXS",
+  "what_it_means": "A disc that cannot be played",
+  "what_to_do": "Change the disc",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8302-nxs",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8302-nxs",
+  "exact_text": "E-8302 CANNOT PLAY TRACK(\\*\\*\\*\\*)",
+  "product": "CDJ-2000NXS",
+  "what_it_means": "A file on disc, SD or USB cannot be read",
+  "what_to_do": "Try it in another player",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8303-nxs",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8303-nxs",
+  "exact_text": "E-8303 CANNOT PLAY TRACK",
+  "product": "CDJ-2000NXS",
+  "what_it_means": "Same",
+  "what_to_do": "Same",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8304-nxs",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8304-nxs",
+  "exact_text": "E-8304 or E-8305 UNSUPPORTED FILE FORMAT",
+  "product": "CDJ-2000NXS",
+  "what_it_means": "Wrong format",
+  "what_to_do": "Replace the file",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-83-2000",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-83-2000",
+  "exact_text": "E-8301, E-8302 or E-8303 PLAYER ERROR",
+  "product": "CDJ-2000",
+  "what_it_means": "A disc that cannot be played",
+  "what_to_do": "Clean or change the disc",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000 manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/26153/pioneer-cdj-2000.html?page=27",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8304-2000",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8304-2000",
+  "exact_text": "E-8304 DECODE ERROR",
+  "product": "CDJ-2000",
+  "what_it_means": "A file that cannot be played",
+  "what_to_do": "Replace the file",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000 manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/26153/pioneer-cdj-2000.html?page=27",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8305-2000",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8305-2000",
+  "exact_text": "E-8305 DATA FORMAT ERROR",
+  "product": "CDJ-2000",
+  "what_it_means": "Wrong format",
+  "what_to_do": "Replace the file",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000 manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/26153/pioneer-cdj-2000.html?page=27",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-8306-2000",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-8306-2000",
+  "exact_text": "E-8306 NO FILE",
+  "product": "CDJ-2000",
+  "what_it_means": "The track is in the playlist and not on the stick",
+  "what_to_do": "Load another. Export the stick again later",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000 manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/26153/pioneer-cdj-2000.html?page=27",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-9101",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-9101",
+  "exact_text": "E-9101 MECHANICAL TIMEOUT",
+  "product": "CDJ-2000NXS",
+  "what_it_means": "The disc drive did not finish loading or ejecting",
+  "what_to_do": "Power off and on. Then service",
+  "sources": [
+   {
+    "title": "Pioneer CDJ-2000NXS manual, error messages, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/485322/pioneer-cdj-2000nxs.html?page=14",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-onelib",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-onelib",
+  "exact_text": "rekordbox OneLibrary (Device Library Plus) not found!",
+  "product": "XDJ-AN",
+  "what_it_means": "The stick has only the old library",
+  "what_to_do": "Convert it in rekordbox",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-dlp",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-dlp",
+  "exact_text": "rekordbox Device Library Plus not found!",
+  "product": "OMNIS-DUO",
+  "what_it_means": "Same",
+  "what_to_do": "Same",
+  "sources": [
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-agent",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-agent",
+  "exact_text": "Communication with rekordboxAgent failed.",
+  "product": "rekordbox 6",
+  "what_it_means": "An anti-virus or VPN program is blocking part of rekordbox",
+  "what_to_do": "Turn the VPN off. Allow rekordbox and rekordboxAgent",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-memory",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-memory",
+  "exact_text": "Analysis Failed. There is not enough memory available.",
+  "product": "rekordbox 6 and 7",
+  "what_it_means": "The laptop is out of memory",
+  "what_to_do": "Close the browser and everything else. Load again",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-nonsecure",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-nonsecure",
+  "exact_text": "Non-secure connection",
+  "product": "rekordbox 7.2.20 and 6.8.8 on",
+  "what_it_means": "A deck without the security fix is on the link network",
+  "what_to_do": "Check it is one of yours, then OK",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-smartscreen",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-smartscreen",
+  "exact_text": "Windows protected your PC",
+  "product": "rekordbox installer",
+  "what_it_means": "Windows does not know the file yet",
+  "what_to_do": "More info. Check the publisher is AlphaTheta Corporation. Then Run anyway",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "error-codes",
+  "chapter": "deck-acting-up",
+  "id": "ec-copying",
+  "url": "https://patch.cold.fyi/deck-acting-up/#ec-copying",
+  "exact_text": "Copying music files",
+  "product": "rekordbox 7",
+  "what_it_means": "50 or more files are missing from where they were",
+  "what_to_do": "File, Display All Missing Files, relocate or delete",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-rmx",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-rmx",
+  "symptom": "The RMX or other effects unit is on and does nothing",
+  "likely_cause": "The mixer is not sending to it. Nobody pressed the button on the mixer",
+  "first_try": "DJM-A9: press INSERT so it blinks. DJM-V5: press ON/OFF in MULTI I/O. DJM-750MK2: press SEND/RETURN ON/OFF",
+  "next_try": "Set the channel selector next to it to the channel that is playing",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-sendch",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-sendch",
+  "symptom": "Effects unit works on one channel only",
+  "likely_cause": "The send is set to that channel",
+  "first_try": "Turn the SEND CH or CH SELECT switch to the channel you want, or to MASTER",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-source",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-source",
+  "symptom": "Effects unit is in, INSERT is on, still nothing",
+  "likely_cause": "The source switch is set to USB, for a phone",
+  "first_try": "DJM-A9: set INSERT SOURCE to RETURN",
+  "next_try": "DJM-V5: check SOURCE. DJM-750MK2: set the 1/4\" JACK or USB switch",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-sendlevel",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-sendlevel",
+  "symptom": "Effects unit's meter does not move",
+  "likely_cause": "Send level is down",
+  "first_try": "Turn SEND LEVEL up",
+  "next_try": "Check the cables. SEND goes to the unit's input, RETURN to its output",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-return-cut",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-return-cut",
+  "symptom": "Turn INSERT on and the channel goes silent",
+  "likely_cause": "Signal goes out and does not come back",
+  "first_try": "Turn INSERT off. The music returns",
+  "next_try": "Check the unit has power and its output is in RETURN",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-returntype",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-returntype",
+  "symptom": "On a DJM-750MK2, the effect only works through a channel",
+  "likely_cause": "RETURN TYPE is on AUX",
+  "first_try": "Set RETURN TYPE to INSERT",
+  "next_try": "Or put a channel's input switch on the return",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-aux-loop",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-aux-loop",
+  "symptom": "MULTI I/O turns itself off",
+  "likely_cause": "A channel is set to RETURN and to send at once. The mixer refuses that",
+  "first_try": "Set the channel's input switch back to the deck",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-fxdist",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-fxdist",
+  "symptom": "Effects unit sounds distorted",
+  "likely_cause": "Its own output is too high",
+  "first_try": "Turn the unit's output down",
+  "next_try": "Lower the send",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-xone-ext",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-xone-ext",
+  "symptom": "External effect not heard on a Xone:23",
+  "likely_cause": "EXT is off, or the channel's FILTER switch is",
+  "first_try": "EXT ON lit red, and the channel FILTER lit blue",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-xone-extcut",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-xone-extcut",
+  "symptom": "Xone:23 loses sound when FILTER is pressed",
+  "likely_cause": "EXT is on with nothing connected to it",
+  "first_try": "Turn EXT off",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-beatfx",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-beatfx",
+  "symptom": "Beat FX does nothing",
+  "likely_cause": "It is set to another channel, or the band buttons are all off",
+  "first_try": "Set the effect's channel selector to the channel that is playing",
+  "next_try": "Press HI, MID and LOW under FX FREQUENCY so they light",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-colorfx",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-colorfx",
+  "symptom": "Color FX does nothing",
+  "likely_cause": "COLOR knob is in the middle",
+  "first_try": "Turn the COLOR knob on that channel",
+  "next_try": "Check PARAMETER is not at minimum",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-micfx",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-micfx",
+  "symptom": "Mic effect does nothing",
+  "likely_cause": "Its parameter is at zero",
+  "first_try": "Turn the MIC FX PARAMETER knob",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-v5send",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-v5send",
+  "symptom": "DJM-V5 send effect is not heard",
+  "likely_cause": "SEND knob or MASTER MIX LEVEL is down",
+  "first_try": "Turn SEND up on the channel",
+  "next_try": "Raise MASTER MIX LEVEL in the SEND section",
+  "sources": [
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-xfader",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-xfader",
+  "symptom": "Crossfader does nothing",
+  "likely_cause": "Channels are set to THRU",
+  "first_try": "Set CROSSFADER ASSIGN to A and B",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-xfadercut",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-xfadercut",
+  "symptom": "A channel is silent for no reason",
+  "likely_cause": "It is assigned to the far side of the crossfader",
+  "first_try": "Set its assign switch to THRU",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-input",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-input",
+  "symptom": "Channel is dead, deck is playing",
+  "likely_cause": "Input switch on the wrong source",
+  "first_try": "Turn it to the socket the deck is in",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-bpm",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-bpm",
+  "symptom": "Echo and delay are out of time",
+  "likely_cause": "The mixer read the wrong tempo",
+  "first_try": "Tap TAP in time",
+  "next_try": "Trim the channel so it peaks near 0 dB. It reads better",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-midi",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-midi",
+  "symptom": "Buttons do nothing in the software",
+  "likely_cause": "MIDI is off, or not mapped",
+  "first_try": "Press MIDI ON/OFF",
+  "next_try": "Map it in the software",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-phone",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-phone",
+  "symptom": "Effects app on the phone does nothing",
+  "likely_cause": "Phone not supported, or the app is not open",
+  "first_try": "Open the app. A blinking light on the port means the phone is not compatible",
+  "next_try": "DJM-V5 needs a USB-C phone. Lightning will not work",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-quiet",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-quiet",
+  "symptom": "Whole mixer is quieter than it should be",
+  "likely_cause": "MASTER OUT ATT. is set to cut the level",
+  "first_try": "Utility, MASTER OUT, ATT.",
+  "next_try": "Ask first. Someone may have set it on purpose",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-dirty",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-dirty",
+  "symptom": "A socket crackles",
+  "likely_cause": "Dirt",
+  "first_try": "Power down. Wipe the plug and socket dry",
+  "next_try": "Use another channel",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "mixer",
+  "chapter": "mixer-button",
+  "id": "mx-digital",
+  "url": "https://patch.cold.fyi/mixer-button/#mx-digital",
+  "symptom": "Digital output gives nothing",
+  "likely_cause": "Sample rate does not suit the other box",
+  "first_try": "Utility, DIGITAL MASTER OUT, SAMPLING RATE",
+  "next_try": "Use the analog output",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJM-900NXS2 manual, troubleshooting, on Manuals Online",
+    "url": "https://manualsonline.com/manuals/mfg/pioneer/djm900nxs2.html?p=21",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
  }
 ]

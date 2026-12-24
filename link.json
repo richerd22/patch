@@ -1,0 +1,342 @@
+[
+ {
+  "id": "ln-cable",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-cable",
+  "symptom": "One deck cannot see the others",
+  "likely_cause": "The ethernet cable is not in that deck, or not all the way in",
+  "first_try": "Push the cable into LINK until it clicks",
+  "next_try": "Swap the cable",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-hub-off",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-hub-off",
+  "symptom": "No deck can see any other",
+  "likely_cause": "The network switch has no power",
+  "first_try": "Look for lights on the switch. Plug it in",
+  "next_try": "Wait for the decks to find each other again",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-number",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-number",
+  "symptom": "Two decks show the same player number",
+  "likely_cause": "Set by hand to the same number",
+  "first_try": "Set PLAYER No. to AUTO, or to a different number",
+  "next_try": "Match the number to the mixer channel its audio goes to",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-wrongdeck",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-wrongdeck",
+  "symptom": "Mixer shows the wrong deck's waveform or cue on a channel",
+  "likely_cause": "Player number does not match the mixer channel",
+  "first_try": "Change the player number to match the channel",
+  "next_try": "Or swap the audio cables",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-junk",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-junk",
+  "symptom": "Link comes and goes",
+  "likely_cause": "Something else is on the switch",
+  "first_try": "Unplug everything that is not a deck, the mixer or the DJ's laptop",
+  "next_try": "Use a separate switch for the decks only",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-toomany",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-toomany",
+  "symptom": "A fifth deck will not join",
+  "likely_cause": "Four is the limit when any deck is a model from before 2020. Six when all are newer",
+  "first_try": "Unplug one",
+  "next_try": "Play that deck from its own stick. It does not need link for that",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-slowswitch",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-slowswitch",
+  "symptom": "Link is flaky with many decks",
+  "likely_cause": "An old slow switch, or poor cable",
+  "first_try": "Use a 1 Gbps switch or faster",
+  "next_try": "Use shielded CAT5e cable, or the ones that came with the decks",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-pulled",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-pulled",
+  "symptom": "Deck plays the same few beats over and over",
+  "likely_cause": "Emergency Loop. The deck lost the stick or the cable the track came from",
+  "first_try": "Play from another deck",
+  "next_try": "Put the cable or stick back, then load a new track to clear it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-laptop",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-laptop",
+  "symptom": "rekordbox shows no LINK button",
+  "likely_cause": "It is in PERFORMANCE mode",
+  "first_try": "Switch to EXPORT mode",
+  "next_try": "Turn off the laptop's Wi-Fi so only the cable is left",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-firewall",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-firewall",
+  "symptom": "LINK button is there, decks are not",
+  "likely_cause": "A firewall or security program is blocking it",
+  "first_try": "Allow rekordbox, ProDJ Link System Manager, ProDJ Link NFS Server and edb_streamd",
+  "next_try": "Turn off Internet Sharing",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-usbdriver",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-usbdriver",
+  "symptom": "Laptop on USB does not link",
+  "likely_cause": "The Link Export driver is not installed",
+  "first_try": "Use an ethernet cable instead",
+  "next_try": "Install the driver",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-router",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-router",
+  "symptom": "Link fails when there is a router on the network",
+  "likely_cause": "Things were switched on in the wrong order",
+  "first_try": "Turn the router on first, then the decks",
+  "next_try": "Take the router out",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-nonsecure",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-nonsecure",
+  "symptom": "rekordbox shows a \"Non-secure connection\" screen",
+  "likely_cause": "A deck on the network has not had the 2026 security fix",
+  "first_try": "Check the model and player number shown are really in your booth. If they are, OK carries on",
+  "next_try": "If you see one you do not know, Cancel and find what is plugged in",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-az",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-az",
+  "symptom": "XDJ-AZ will not link to a player",
+  "likely_cause": "PRO DJ LINK has to be switched on in its settings. It takes two players at most",
+  "first_try": "Turn it on in the Utility settings",
+  "next_try": "Use the CAT5e cable straight to the LINK port",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-mixeds",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-mixeds",
+  "symptom": "CDJ-3000X cannot see an old stick in another deck",
+  "likely_cause": "It reads only OneLibrary, over link too",
+  "first_try": "Convert the stick in rekordbox",
+  "next_try": "Play it from the deck it is in",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-denon",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-denon",
+  "symptom": "Denon DJ players do not see each other",
+  "likely_cause": "Link port not connected",
+  "first_try": "Look at the Link light. Off means no network",
+  "next_try": "Two players: cable straight between them. More: all into a Denon DJ mixer or a router",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-denon4",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-denon4",
+  "symptom": "A fifth Denon DJ player will not join",
+  "likely_cause": "Four is the limit",
+  "first_try": "Play it from its own drive",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-brands",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-brands",
+  "symptom": "Pioneer DJ and Denon DJ decks do not share tracks",
+  "likely_cause": "Two different systems. Each maker's manual covers only its own",
+  "first_try": "A stick in each deck",
+  "next_try": "Sync by ear",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ln-sync",
+  "url": "https://patch.cold.fyi/decks-not-linked/#ln-sync",
+  "symptom": "SYNC does nothing",
+  "likely_cause": "The track was never analyzed, or no deck is the master",
+  "first_try": "Press MASTER on the deck to follow",
+  "next_try": "Beatmatch by hand. Analyze it in rekordbox later",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

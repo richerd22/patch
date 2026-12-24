@@ -1,0 +1,87 @@
+[
+ {
+  "id": "ff-top",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-top",
+  "decks": "CDJ-3000X, CDJ-3000, CDJ-TOUR1, CDJ-2000NXS2, OPUS-QUAD, XDJ-AZ",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "Yes",
+  "apple_lossless": "Yes",
+  "88_2_and_96_khz_files": "Yes, except AAC",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ff-mid",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-mid",
+  "decks": "CDJ-1500X, XDJ-1000MK2, OMNIS-DUO, XDJ-AN",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "Yes",
+  "apple_lossless": "Yes",
+  "88_2_and_96_khz_files": "No",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ff-xz",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-xz",
+  "decks": "XDJ-XZ, XDJ-RX3",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "Yes",
+  "apple_lossless": "No",
+  "88_2_and_96_khz_files": "No",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ff-other",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-other",
+  "decks": "Everything else from Pioneer DJ",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "No",
+  "apple_lossless": "No",
+  "88_2_and_96_khz_files": "No",
+  "sources": [
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ff-denon",
+  "url": "https://patch.cold.fyi/usb-not-reading/#ff-denon",
+  "decks": "Denon DJ SC5000 and SC6000",
+  "mp3_aac_wav_aiff": "Yes",
+  "flac": "Yes",
+  "apple_lossless": "Yes",
+  "88_2_and_96_khz_files": "Yes, WAV and AIFF up to 192 kHz",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]
