@@ -117,11 +117,11 @@
   var q = $("q"), rd = $("rows-data");
   if (!q || !rd) return;
   var data = JSON.parse(rd.textContent), rows = data.r, ch = data.c, btn = "", shown = 25;
-  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has didnt didn't isnt isn't cant can't dont don't up ";
+  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has didnt didn't isnt isn't cant can't dont don't up working work works worked broken broke problem issue issues help please fix ";
   var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
     lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl",
     beamer: "projector", static: "crackl", popping: "crackl", frozen: "froze", freezing: "froze", freeze: "froze", squeal: "howl", feedback: "howl", screech: "howl", movers: "moving", cord: "cable", lead: "cable", wire: "cable", pc: "laptop", iphone: "phone", android: "phone", thumbdrive: "usb", flashdrive: "usb", karaoke: "backing", breakers: "breaker", fuse: "breaker", wall: "led",
-    beatgrid: "grid", grid: "beatgrid", grids: "grid", iem: "in-ear", ears: "in-ear", inears: "in-ear", spilled: "drink", spill: "drink", beer: "drink", fainted: "faint", collapsed: "faint", passed: "faint", noshow: "arrived", powerpoint: "powerpoint", ppt: "powerpoint", keynote: "keynote", singer: "sing", movinghead: "moving", spark: "spark", sparkular: "spark", generator: "generator", genny: "generator", stolen: "lost", evacuate: "evacuat", police: "officer", neighbor: "neighbour", neighbour: "neighbor", quieter: "noise" };
+    beatgrid: "grid", grid: "beatgrid", grids: "grid", sub: "bass", subs: "sub", subwoofer: "sub", woofer: "sub", eject: "remove", bluescreen: "restart", dongle: "adapter", karaoke: "words", police: "officer", neighbors: "neighbor", neighbours: "neighbor", vocalist: "sing", mc: "mic", overheating: "hot", overheat: "hot", smell: "smoke", upside: "flip", wallpaper: "desktop picture", background: "desktop", crashed: "crash", iem: "in-ear", ears: "in-ear", inears: "in-ear", spilled: "drink", spill: "drink", beer: "drink", fainted: "faint", collapsed: "faint", passed: "faint", noshow: "arrived", powerpoint: "powerpoint", ppt: "powerpoint", keynote: "keynote", singer: "sing", movinghead: "moving", spark: "spark", sparkular: "spark", generator: "generator", genny: "generator", stolen: "lost", evacuate: "evacuat", police: "officer", neighbor: "neighbour", neighbour: "neighbor", quieter: "noise" };
   rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
   /* a word counts for more when few rows have it, and when it starts a word */
   function at(hay, w) { var i = hay.indexOf(w); if (i < 0) return 0; while (i > -1) { if (!i || !/[a-z0-9]/.test(hay[i - 1])) return 1; i = hay.indexOf(w, i + 1); } return 0.4; }
@@ -168,7 +168,7 @@
         if (s || a || c || z) { sc += (s ? 5 * s : a ? a * (model ? 4 : 1) : 0) * wt[j] + 2 * c + z * (model ? 4 / Math.max(1, r.z.length / 2) : 1); n++; }
       });
       if (n < need) return;
-      pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; });
+      pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; else if (r.A.indexOf(x) > -1) sc += 8 * (words.length === 2) + 1; });
       out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.S ? 20 : 0) - r.k * 2, r]);
     });
     return out.sort(function (a, b) { return b[0] - a[0]; }).map(function (x) { return x[1]; });

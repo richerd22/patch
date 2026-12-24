@@ -34,13 +34,14 @@ Two questions split this in half. Does the screen or projector show its own menu
 | bs-ledall | Whole LED wall is black | Sender box has no power, no source, or it has hung | Look at the sender box. Power cycle it and wait two to three minutes | Put up the sender's own test pattern | dak-led |
 | bs-ledpart | Part of the LED wall is black | Power or data stops at the first dark panel | Find the first dark panel in the chain. Swap the network cable into it | The wall's technician checks its power supply and receiver card | dak-led vs-led |
 | bs-res-full | Resolume is running, output screen shows the desktop | Output is Disabled, or on the wrong screen | Output menu, Identify Displays, then Fullscreen on the right one | Quit Resolume, set up the screens in the system, start it again | res-out |
+| bs-wallpaper | Resolume crashed or quit, and your desktop picture is on the big screen | With Resolume's output gone, the desktop behind it shows | Open Resolume again | For the next show, on a Mac: [Safety Curtain](https://curtain.cold.fyi/) keeps the desktop black through a crash. Free, and made by us | sc-site |
 | bs-res-ui | Resolume's output has covered the controls | Fullscreen went to the main screen | Ctrl Shift D. On a Mac, Cmd Shift D | Pick the other screen in the Output menu | res-out |
 | bs-vdmx | VDMX: output does not show on the second screen | It is held to one desktop space | Right-click its Dock icon and choose All Desktops | Windows menu, Full-Screen Options, switch the display on | vdmx |
 | bs-content | Everything says it has a signal, still black | The content is black | Put up a test card | Trigger another clip | res-out eps-noimg |
 | bs-sleep | It was fine and went dark by itself | Laptop or projector went to sleep | Press the projector's power button once to wake it | Wake the laptop. Check for a blank screen saver | eps-noimg |
 | bs-prot | Everything works except one film or streaming site | Copy protection. HDCP needs a compatible screen | Play a file that is not protected | On a Mac that went to sleep, quit the app that plays it and open it again | apple-hdmi eps-noimg |
 
-Safety Curtain, by the same maker as this guide, is meant for the moment a video app fails and the desktop shows on the big screen. Its page would not open on the day this was written, so nothing more is said about it here.
+Safety Curtain is made by the same people as this guide, so weigh that. It is a free Mac plugin for Resolume Arena and Avenue 7 that covers the desktop picture with black, or your logo, while Resolume is open. It stays black for an hour after Resolume quits or crashes, or until you open Curtain Up. It does not hide desktop icons, the Dock, the menu bar or system messages. It is new, and its own page says big rigs with many screens still need testing, so run it at home first. There is no Windows version.[^sc-site] [curtain.cold.fyi](https://curtain.cold.fyi/)
 
 [[TABLE:cables|Cables and adapters]]
 

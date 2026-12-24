@@ -60,6 +60,12 @@ also: Displays are mirrored :: Both show the same desktop :: Set them to Extend 
 see: bs-res-ui bs-dock pw-swap
 fix: Turn on Show Test Card. If it is on the wall, the path is good and only the content is left. {res-out}
 
+@bs-wallpaper
+why: Resolume's picture sits on top of the desktop. When the app goes, the desktop is what is left. {sc-site}
+fix: Installing Safety Curtain takes about a minute, but Resolume has to be closed. Do it before the show, not during. {sc-site}
+fix: Keep the wall off your main display. After a restart the Mac's login screen shows there, and nothing you install can cover it. {sc-site}
+see: bs-res-full
+
 @bs-prot
 why: Some films and streaming sites are protected with HDCP. They only play on an outside screen that supports it. {apple-hdmi}
 also: It is not protection :: Your own files are black too :: Go back to the top of this table {eps-noimg}

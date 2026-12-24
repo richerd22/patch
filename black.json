@@ -504,6 +504,35 @@
   ]
  },
  {
+  "id": "bs-wallpaper",
+  "url": "https://patch.cold.fyi/black-screen/#bs-wallpaper",
+  "symptom": "Resolume crashed or quit, and your desktop picture is on the big screen",
+  "likely_cause": "With Resolume's output gone, the desktop behind it shows",
+  "first_try": "Open Resolume again",
+  "next_try": "For the next show, on a Mac: Safety Curtain keeps the desktop black through a crash. Free, and made by us",
+  "sources": [
+   {
+    "title": "Safety Curtain, made by the people behind this guide",
+    "url": "https://curtain.cold.fyi/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Resolume's picture sits on top of the desktop. When the app goes, the desktop is what is left."
+  ],
+  "see_rows": [
+   "bs-res-full"
+  ],
+  "more_to_try": [
+   "Installing Safety Curtain takes about a minute, but Resolume has to be closed. Do it before the show, not during.",
+   "Keep the wall off your main display. After a restart the Mac's login screen shows there, and nothing you install can cover it."
+  ],
+  "more_sources": [
+   "https://curtain.cold.fyi/"
+  ]
+ },
+ {
   "id": "bs-res-ui",
   "url": "https://patch.cold.fyi/black-screen/#bs-res-ui",
   "symptom": "Resolume's output has covered the controls",
