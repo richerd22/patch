@@ -1,0 +1,100 @@
+[
+ {
+  "id": "lib-rbmem",
+  "url": "https://patch.cold.fyi/music-files/#lib-rbmem",
+  "symptom": "rekordbox: \"Analysis Failed. There is not enough memory available\"",
+  "likely_cause": "The computer is short of memory",
+  "first_try": "Close other apps",
+  "next_try": "Load the track again",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This is the text and the advice from the rekordbox help."
+  ],
+  "see_rows": [
+   "nu-analyze",
+   "lib-mxslow"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-7/"
+  ]
+ },
+ {
+  "id": "lib-mxslow",
+  "url": "https://patch.cold.fyi/music-files/#lib-mxslow",
+  "symptom": "Mixxx takes very long to analyze",
+  "likely_cause": "It reads the whole of each track",
+  "first_try": "Turn on Fast Analysis. It reads the first minute only",
+  "next_try": "Analyze at home before the gig",
+  "sources": [
+   {
+    "title": "Mixxx manual 2.5: Beat detection",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/preferences/beat_detection",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixxx manual: key detection",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/preferences/key_detection",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mixxx says the time depends on the computer and on the length and bit rate of the tracks."
+  ],
+  "other_causes": [
+   {
+    "cause": "Fast Analysis gives a wrong BPM on some",
+    "how_to_tell": "The song starts without drums",
+    "what_to_do": "Turn it off for those"
+   }
+  ],
+  "see_rows": [
+   "nu-analyze",
+   "sw2-analyzing"
+  ],
+  "more_sources": [
+   "https://manual.mixxx.org/2.5/en/chapters/preferences/beat_detection",
+   "https://manual.mixxx.org/2.5/en/chapters/preferences/key_detection"
+  ]
+ },
+ {
+  "id": "lib-dyagain",
+  "url": "https://patch.cold.fyi/music-files/#lib-dyagain",
+  "symptom": "djay Pro 6 analyzes the whole library again",
+  "likely_cause": "It looks for sections, key changes and loudness. Your cues and grids stay",
+  "first_try": "Let it finish at home",
+  "next_try": "Analyze your set playlists first",
+  "sources": [
+   {
+    "title": "djay Pro for Mac: analyze",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/track-analysis/analyze",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It happens once, after you go from djay Pro 5 to 6."
+  ],
+  "other_causes": [
+   {
+    "cause": "You are short of time",
+    "how_to_tell": "The set is tonight",
+    "what_to_do": "Open the playlist and click Analyze next to the song count"
+   }
+  ],
+  "see_rows": [
+   "nu-analyze"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/track-analysis/analyze"
+  ]
+ }
+]

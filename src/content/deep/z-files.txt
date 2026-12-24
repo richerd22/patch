@@ -1,0 +1,811 @@
+# chapter: music-files
+
+@lib-flac-old
+why: The format list in each of those manuals has MP3, AAC, WAV and AIFF, and no FLAC. {=}
+also: The file is 88.2 or 96 kHz as well :: Look at the sample rate in your program :: Make a 44.1 kHz copy, because these decks stop at 48 kHz {=}
+fix: Turning FLAC into WAV or AIFF loses no sound. {lib-ddt-fmt}
+see: lib-hires lib-which us-unsupported
+
+@lib-alac-rx3
+why: Both manuals list MP3, AAC, WAV, AIFF and FLAC. {=}
+also: The .m4a is AAC, not Apple Lossless :: The program shows the type :: AAC is on their list. Look for another cause {=}
+see: lib-flac-old us-unsupported
+
+@lib-hires
+why: The makers print the highest rate for each deck, and it differs inside one brand. {=}
+also: The file is fine and the deck is an older one :: The same stick plays it on a CDJ-3000 :: Use that deck for the track {cdj3k-man}
+fix: 44.1 kHz and 16 bits is CD quality and fine for DJing, says Digital DJ Tips. {lib-ddt-fmt}
+see: lib-flac-old lib-float
+
+@lib-float
+why: Audacity's manual says 32-bit float WAV will not play on many players. {lib-aud-clip}
+also: It is a normal 24-bit WAV at 96 kHz :: Your program shows 24-bit :: See the row on high sample rates {cdj3k-man}
+see: lib-hires lib-wavext
+
+@lib-wavext
+why: A repair tool for this fault changes two bytes in the file header, and nothing in the sound. We found it on the tool's page only, not from the maker. {lib-wavgo}
+also: It is 24-bit at 96 kHz :: Check the rate :: Older decks stop at 48 kHz {mdl-c900n}
+fix: Bandcamp lets you download the same purchase again in another format, AIFF included. {lib-bc-fmt}
+see: us-unsupported lib-hires
+
+@lib-drmitunes
+why: Mixxx's manual says .m4p files bought from iTunes in 2009 or earlier are protected. Traktor's says protected files will not play. {sw2-mx-lib sw2-tp4}
+also: It is an .m4a and still fails :: The ending is .m4a, not .m4p :: It is not the old protection. Try the deck table {sw2-mx-lib}
+see: us-drm lib-st-ap
+
+@lib-streamfile
+why: You pay for the right to play it in that app. There is no file for you to copy. {lib-am2}
+also: You did buy it, in the same app :: It is listed under Purchased :: Download it from there {lib-am2}
+see: lib-st-am trv-streamout us-stream
+
+@lib-notmp3
+why: Windows says that changing the ending changes the name only. {lib-ext}
+also: The disk has bad sectors :: Other files near it fail too :: Copy off what you can and check the drive {sw2-serato-g4m lib-ms-chk}
+fix: In Windows 11, turn on View, Show, File name extensions, so you can see the real ending. {lib-ext}
+see: lib-zero lib-wmaogg
+
+@lib-zero
+why: Lexicon counts 0-byte files as corrupt, along with damaged downloads. {=}
+also: A cloud app has not finished with it :: There is a cloud icon next to the file :: Wait for the download, or make it available offline {lib-ms-ondemand}
+see: lib-cloudonly lib-zipbad
+
+@lib-cloudonly
+why: Files with the blue cloud are not on your computer, and will not open without internet. {=}
+also: Dropbox did it, on a paid account :: The folder is in Dropbox :: Make the folder available offline {sw2-a836210}
+fix: Files marked Always keep on this device have a green circle with a white check. {=}
+see: lib-iclouddl us-cloud lib-cl-enbox
+
+@lib-iclouddl
+why: The Mac can keep some iCloud files online only, to save room. {=}
+see: lib-cloudonly
+
+@lib-wmaogg
+why: Each program has its own list. {=}
+also: The file is copy protected :: It will not play in a normal player either :: Buy the track again as a plain file {sw2-tp4}
+see: lib-notmp3 us-unsupported
+
+@lib-seratohi
+why: The manual we could open is for an older Serato DJ Pro. The present help site did not let us in. {=}
+also: The WAV is not PCM :: Serato says the data is not in PCM format :: Export it again as a normal WAV {sw2-serato-g4m}
+see: lib-2gb
+
+@lib-2gb
+why: Serato gives this as an unsupported file, not a damaged one. {=}
+also: The recording is damaged :: A shorter file from the same recorder fails as well :: Read the message on the corrupt icon {sw2-serato-g4m}
+see: lib-secorrupt lib-bigfat
+
+@lib-bigfat
+why: 4 GB is the limit of the format, whatever the size of the stick. {=}
+see: us-exfat lib-2gb
+
+@lib-longpath
+why: The rekordbox help gives 256 characters as the limit for the whole path on a Mac. {=}
+also: The drive or its letter changed :: Every track from that drive fails :: Fix the drive name or letter {rb-faq5}
+see: lib-longname nu-lib
+
+@lib-longname
+why: The path counts the drive, every folder and the file name together. {lib-ms-path}
+also: The zip is not complete :: The size is smaller than on the shop's page :: Download it again {lib-bc-trouble}
+fix: Move the zip to C:\temp and open it there. Then give the files short names. {lib-bc-trouble}
+see: lib-badchars
+
+@lib-badchars
+why: These are kept for Windows itself: < > : " / \ and also the pipe, the question mark and the asterisk. {=}
+also: The name ends in a space or a period :: Look at the end of the name :: Take it off {=}
+see: lib-longname us-names
+
+@lib-stophalf
+why: Lexicon names FLAC files that miss part of their audio and stop partway. {=}
+also: The stick is a fake and files are written over each other :: Many tracks break on a stick that is nearly full :: Test the stick {lib-getusb}
+fix: MP3val is a free tool that finds cut-off MP3 files and can fix most of them. Work on a copy. {lib-mp3v}
+see: lib-dr-fake lib-clicksame
+
+@lib-clicksame
+why: Serato swaps damaged frames for silence. Two or more in a row can be heard. {=}
+also: The track was cut out of a longer MP3 :: The click is right at the start :: It is often harmless. Listen to the start {sw2-serato-g4m}
+fix: MP3val can check and repair MP3 files. Work on a copy. {lib-mp3v}
+see: lib-stophalf
+
+@lib-secorrupt
+why: The message names the damage. Some of these files still play. {=}
+also: "More than 2 GB in size" :: The message says unsupported, not corrupt :: Split the file {=}
+also: "Contains no valid frames" :: There is no sound in it at all :: Make sure it really is an audio file {=}
+see: lib-notmp3 lib-2gb
+
+@lib-hdsleep
+why: VirtualDJ loads whole songs into memory, so the drive has nothing to do between songs and falls asleep. {=}
+also: The computer puts its own drive to sleep :: It happens with internal songs too :: Change the sleep setting in the power options {=}
+stop: If a drive that was fine begins to delay, copy the music off it now. VirtualDJ calls it a sign of possible failure. {=}
+see: us-slow lib-dr-worn
+
+@lib-zipbad
+why: Bandcamp says all of these messages mean the same thing, an incomplete file. {=}
+also: An old Windows cannot open long or odd names :: The size is right and it still fails :: Rename the zip to something short, or use 7-Zip {=}
+fix: Compare the size of the file with the size on the download page. {=}
+see: lib-longname lib-st-bc
+
+@lib-uptoflac
+why: Mixxx's manual says there is no gain in turning a lossy file into a lossless one. {sw2-mx-lib}
+also: The shop sold you a file made from an MP3 :: The spectrum stops low :: See how to check for a fake file {lib-losselot}
+see: lib-fake lib-lossylossy
+
+@lib-lossylossy
+why: Digital DJ Tips says going from one lossy format to another will make it worse, for no gain. {=}
+also: The first file was poor :: It sounds dull before you convert :: Get a better copy {lib-losselot}
+see: lib-uptoflac
+
+@lib-which
+why: MP3, AAC, WAV and AIFF are on the list of every deck in our table. {=}
+also: You want tags and full quality :: You sort by artist and see covers :: AIFF rather than WAV {lib-ddt-fmt}
+see: lib-flac-old lib-wavtags
+
+@lib-wavtags
+why: Lexicon says WAV has no official album art. Some players use an unofficial way, and rekordbox does not. {lib-lx-rb}
+also: The tags are there and rekordbox has not read them :: Other players show them :: Right-click, Reload Tag {sw2-rb-730}
+fix: Digital DJ Tips says there is no harm in converting between lossless formats to get tags. {lib-ddt-fmt}
+see: lib-art800 lib-tagold
+
+@lib-art800
+why: The manuals give JPEG and 800 x 800 pixels as the limit. {=}
+also: It is a WAV file :: Only WAV files have no cover :: Convert them to AIFF {lib-lx-rb}
+see: lib-wavtags
+
+@lib-tagold
+why: rekordbox keeps its own database. {=}
+also: You changed a copy of the file :: The path in rekordbox points somewhere else :: Look at the location of the track, then relocate it {=}
+see: lib-tagoldvdj lib-wavtags
+
+@lib-tagoldmx
+why: Serato saves its cues inside the file. Mixxx reads them when it reads the tags again. {=}
+also: The file was swapped for another with the same name :: The waveform is wrong too :: Clear the saved waveform of that track {sw2-mx-lib}
+see: lib-tagold
+
+@lib-dywrite
+why: djay Pro saves edits in the file, so it needs the right to change it. {=}
+also: The drive is a Windows NTFS drive on a Mac :: Nothing can be copied to that drive :: Format it as exFAT after a backup {lib-vdj-hd}
+see: lib-goldlock
+
+@lib-goldlock
+why: Serato writes cues, loops and grids to the file. With a gold lock it cannot. {=}
+also: Only that file is locked :: Control + R shows where it is. Look at Get Info or Properties :: Turn off Read Only {=}
+see: lib-dr-both lib-dywrite us-readonly
+
+@lib-louddiff
+why: Spotify plays songs at about -14 LUFS in its Normal setting and does not change the files. {lib-sp-loud}
+also: You compare it with Spotify in a browser or on a TV :: The jumps are there too :: The web player and some devices do not even the level {lib-sp-loud}
+see: lib-rbaacvol sw2-gain
+
+@lib-rbaacvol
+why: The rekordbox help gives the change to AIFF or WAV as the way out. {=}
+also: Windows 11 plays M4A at the wrong level :: Other apps do it too :: See the row on M4A in the software chapter {sw2-n403}
+see: sw2-m4a sw2-gain
+
+@lib-fake
+why: The label of a converted file shows its new bit rate and not the old one. {lib-tne}
+also: It is an old or badly made recording :: A bought copy sounds the same :: Keep it. A good master in a small file can beat a bad transfer {lib-ddt-fmt}
+see: lib-fakecut lib-fakenot
+
+@lib-fakecut
+why: A 128 kbps MP3 usually drops everything above about 16 kHz. {=}
+also: The music itself has nothing up there :: The edge is soft and moves with the music :: That is not proof {lib-losselot lib-aud-lim}
+see: lib-fake
+
+@lib-dbl-vdj
+why: VirtualDJ says no program gets every song right. {=}
+also: The tempo changes in the song :: Tapping gives a new number each time :: Use the BPM Editor {=}
+see: sw2-double lib-dbl-mx
+
+@lib-dbl-mx
+why: Change BPM also has 66, 75, 133 and 150 percent, for other wrong counts. {=}
+also: Many songs are wrong :: It is not one track :: Change the analyzer settings and analyze again {=}
+fix: Lock the BPM once it is right, so nobody changes it. {=}
+see: sw2-double lib-smalldrift
+
+@lib-dbl-dy
+why: djay Pro keeps the number you typed if you analyze the track again. {=}
+also: You tapped it and nothing changed :: You did not press Apply :: Tap it, then Apply {=}
+see: sw2-double
+
+@lib-live-mx
+why: With that setting on, Mixxx takes every beat to be the same distance apart. {=}
+also: The grid is moved by a fixed amount all through :: It is off by the same amount at the start and the end :: Cue on a real beat and click the beat grid adjust button {=}
+see: sw2-livedrum lib-smalldrift
+
+@lib-live-tr
+why: Traktor lets you set a grid marker at the current play position, and more than one. {=}
+also: The tempo is steady and the BPM a little off :: It slips slowly and evenly :: Correct the BPM {lib-x-sw2-mx-beat}
+see: sw2-livedrum sw2-gridlock
+
+@lib-smalldrift
+why: A small error adds up over a long track. {=}
+also: The drummer is live :: It drifts one way, then the other :: See the rows on live drums {lib-dy-grids}
+see: sw2-livedrum lib-live-mx
+
+@lib-26ms
+why: The reason is a small tag that the encoder puts at the start of some MP3 files. Programs disagree on whether it is music. {lib-kb-conv}
+also: The file is a WAV, FLAC or M4A :: Look at the ending :: The Beatshift Fixer skips those. Move the cues by hand {lib-lx-cue}
+fix: Lexicon's Beatshift Fixer makes new 320 kbps copies of files the scan missed, and replaces the originals. With no tracks selected it does the whole library. Back up first. {lib-lx-cue}
+see: lib-mxcues lib-encues
+
+@lib-mxcues
+why: Mixxx says different decoders read the timing of some MP3 and AAC files in different ways. {=}
+also: The grid is off too :: The beat lines miss as well :: Shift the cues, go to one, then press the beat grid shift button {=}
+see: lib-26ms
+
+@lib-encues
+why: The posts compare the same cue in both programs and find it about 50 ms early. It is one user's test. {=}
+also: The file has the MP3 start tag problem :: Only some MP3 files are off :: See the 26 ms row {lib-kb-conv}
+see: lib-26ms lib-enover
+
+@lib-enover
+fix: To bring the old cues in again, remove the track from the Engine DJ collection and import it again. Your Engine DJ cues on it go. {=}
+why: The Engine DJ manual says cues and loops made in Engine DJ take the place of imported ones. {=}
+also: You changed a list in the old program after the import :: The songs are there and new ones are not :: Click Reimport next to the list. It overwrites the list in Engine DJ {=}
+see: lib-c-seen lib-encues
+
+@lib-keynames
+why: Mixed In Key's wheel has A for minor and B for major. 8B is C major. {lib-mik}
+also: The keys really differ :: 8A and 9A are not one key under two names :: Neighbors on the wheel often mix well, so test by ear {lib-mik}
+see: sw2-double
+
+@lib-rbmem
+why: This is the text and the advice from the rekordbox help. {=}
+see: nu-analyze lib-mxslow
+
+@lib-mxslow
+why: Mixxx says the time depends on the computer and on the length and bit rate of the tracks. {=}
+also: Fast Analysis gives a wrong BPM on some :: The song starts without drums :: Turn it off for those {lib-x-sw2-mx-beat}
+see: nu-analyze sw2-analyzing
+
+@lib-dyagain
+why: It happens once, after you go from djay Pro 5 to 6. {=}
+also: You are short of time :: The set is tonight :: Open the playlist and click Analyze next to the song count {=}
+see: nu-analyze
+
+@lib-rbauto
+why: Files that are really gone stay on the list after the search. {=}
+also: The drive is not plugged in :: Every missing track is from the same drive :: Plug it in {=}
+fix: You can also right-click a track with [!] and pick Auto Relocate. {=}
+see: sw2-rb-miss lib-rbwrong
+
+@lib-rbwrong
+why: With several tracks marked, rekordbox sends them all to the place of the first one. {=}
+stop: If hundreds are wrong, restore the last library backup and begin again. It replaces the present library. {=}
+see: lib-rbauto lib-rbbak
+
+@lib-ituneslost
+why: iTunes changes the place and name of the file, and rekordbox still looks in the old place. {=}
+also: The song was never downloaded :: rekordbox shows a diagonal line :: Download it in iTunes {=}
+see: sw2-rb-miss lib-itunesline
+
+@lib-seslow
+why: The time depends on the size of the library and how the drives are laid out. {=}
+also: The files were renamed, not moved :: Even the right folder finds nothing :: Give them the old names back {sw2-serato-g4m}
+see: sw2-se-miss
+
+@lib-trmany
+why: Traktor will search every folder under the one you choose. {=}
+fix: Traktor can check at every start. The box is called Show Consistency Check Report on Startup, and it makes the start slower. {=}
+see: sw2-tr-miss
+
+@lib-vdjcross
+why: VirtualDJ gives this mark when a file was deleted or moved, or when its external drive is not connected. {=}
+see: sw2-vdj-restore
+
+@lib-mxpurge
+why: Mixxx keeps missing tracks on purpose, so cues and grids are there when the file comes back. {sw2-mx-lib}
+also: You only hid them :: They are under Hidden Tracks :: Use Unhide {sw2-mx-lib}
+see: sw2-mx-miss lib-w-mx
+
+@lib-duprb
+why: The kept file's information replaces that of all the others. {rb-faqlist}
+also: They are two versions with the same title and artist :: The lengths differ :: Do not merge them {rb-faqlist}
+stop: Back up the library first. Merged tracks leave the library. {rb-faqlist}
+see: lib-dupcloud lib-dupformat
+
+@lib-dupcloud
+why: The same song added on each device counts as two. {=}
+also: They are doubles on one computer :: The Cloud column shows the same place for both :: See the row on merging {sw2-rb-730}
+see: lib-duprb
+
+@lib-dupformat
+why: It compares the sound first, then artist and title. Clean tags help. {=}
+see: lib-duprb
+
+@lib-endel
+why: It takes the file only off the drive you picked. Copies on other drives stay. {=}
+also: The track is only out of the collection :: The file is still in the folder :: Drag it back in {=}
+see: lib-trdel nd-st-format
+
+@lib-rbbak
+why: Backup asks about music files in a separate question. {=}
+also: The backup is from another kind of computer :: It came from a Mac and this is Windows :: That is fine. It works both ways {=}
+stop: Restore replaces the library you have now. Back that up first. {=}
+see: sw2-rb-restore lib-w-rb
+
+@lib-rbtool
+why: The maker says it takes no responsibility for damage from tools it has not approved. {lib-x-rb-c-library-7}
+see: sw2-rb-restore lib-26ms
+
+@lib-enimp
+why: Engine DJ keeps the imported library apart from its own. {=}
+also: Your own Engine library is the broken one :: Your own lists are gone :: Preferences, Library, Restore {=}
+see: sw2-en-restore
+
+@lib-enext
+why: For a broken library on an external drive, Engine DJ says to close the app, delete the Database2 folder inside Engine Library on that drive, and sync again. Copy the folder somewhere first. That copy is our advice, not theirs. {sw2-a815206}
+also: The drive's library is fine and the player shows an old one :: It was not synced :: Run Sync Manager {sw2-engine-man}
+see: sw2-en-drive sw2-en-restore
+
+@lib-seone
+why: Serato asks to back up on exit if the last one is over a week old. If the library is already broken, say no. {=}
+also: An external drive has its own copy :: Look for Serato_Backup on it :: Use that one {=}
+see: lib-w-se sw2-se-miss
+
+@lib-trold
+why: The folder name has the version number, for example Traktor 3.5.3. {lib-ni-move}
+also: The music moved as well :: The list is there and the tracks are missing :: Relocate them {sw2-tp4}
+see: sw2-tr-restore sw2-tr-root
+
+@lib-mv-rb
+why: The backup holds the lists, cues and grids, and the music if you say Yes. {=}
+also: The music is on an external drive :: Tracks show [!] on the new computer :: Plug the drive in, then relocate {=}
+see: lib-rbbak sw2-rb-miss
+
+@lib-mv-tr
+why: Native Instruments says this works between Mac and Windows as well. {=}
+also: Traktor starts to import music by itself :: It fills up with tracks before you are ready :: Turn off Import Music-Folders at Startup first {=}
+see: lib-trmany sw2-tr-restore
+
+@lib-mv-en
+why: Engine DJ says it is very important that the user name is the same on both. {lib-x-sw2-a822782}
+also: You are going from Windows to Mac or back :: The paths can never match :: Engine DJ says this is not as smooth. Relocate the files or build it again {lib-x-sw2-a822782}
+see: sw2-en-miss
+
+@lib-mv-vdj
+why: Paths must match exactly if you copy by hand. {=}
+also: The external drive is Windows NTFS and the new one is a Mac :: You cannot save to it :: Format it as exFAT after a backup {lib-vdj-hd}
+fix: By hand, copy the VirtualDJ folder, but not settings.xml. {=}
+stop: Take VirtualDJ off the old computer before you sell it. {=}
+see: sw2-vdj-restore
+
+@lib-mv-dy
+why: djay calls this drive library OneLibrary. The drive must be exFAT, FAT32 or HFS+. {lib-dy-move}
+also: You cannot edit the list on the iPhone :: It opens and will not change :: On iOS it can only be read. Add it to My Collection {lib-dy-move}
+see: lib-cl-dy
+
+@lib-c-rben
+why: Without the XML file Engine DJ has nothing to read. {sw2-engine-man}
+also: rekordbox integration is off in Engine DJ :: The library is not in the list :: Turn it on in Preferences {sw2-engine-man}
+see: lib-enover lib-encues
+
+@lib-c-xmlold
+why: Lexicon says the fault is in rekordbox 5, 6 and 7, and that 5.6.0 was the last version without it. {=}
+also: The XML file is old :: New songs are missing as well :: Export it again and press the reload button {=}
+see: lib-c-noxml
+
+@lib-c-noxml
+why: The view and the file are set in two different places. {=}
+also: You set both and it is still not there :: You did not restart :: Restart rekordbox {lib-lx-rb}
+see: lib-c-xmlold
+
+@lib-c-lost
+why: No program has every feature of the others. {=}
+also: A live-drum grid was cut down :: Serato keeps up to 128 grid markers for each track :: Check long songs by ear {=}
+see: lib-26ms lib-c-seen
+
+@lib-cl-acct
+why: rekordbox checks one account and the Dropbox app may use another. {=}
+also: The files are bigger than your cloud plan :: Compare the size of the music with the plan :: Pick a bigger plan {lib-rb-cloudg}
+see: cr-rb-cloud us-cloud-space
+
+@lib-cl-apple
+why: With Move, the file goes into the Dropbox folder. {=}
+also: Other songs are missing that you never uploaded :: They are not in Dropbox :: See the row on iTunes moving files {rb-faq5}
+see: lib-ituneslost
+
+@lib-cl-dy
+why: djay matches the song by title, artist and length. {=}
+also: You want your lists on the phone :: Cues come across and lists do not :: Use a USB library {lib-dy-move}
+see: lib-mv-dy
+
+@lib-st-bs
+why: Engine DJ says the old Beatsource account closes for good after the move. {=}
+also: You only want the lists :: You streamed and did not buy :: Playlists move over {=}
+see: nd-sm-bsource
+
+@lib-st-aphid
+why: Buys from another Apple Account are not shown. {=}
+also: The computer is not allowed to play them :: The button is missing or gray :: Authorize the computer with your Apple Account {=}
+see: lib-st-ap
+
+@lib-sm-mp4
+why: The file holds one stereo mix and four parts. A player that does not know stems plays the mix. {lib-dtt-stems}
+also: The program makes its own stems from any song :: It has a stems button :: It does not need this file {lib-dy-stem2}
+see: lib-sm-tr
+
+@lib-sm-dy
+why: djay names Apple Music and Spotify as the two that do not work with it. {=}
+also: It works and sounds rough :: It is an Intel Mac :: Those Macs get the High setting, 80 percent {=}
+see: sw2-stemslow
+
+@lib-sm-enexp
+why: Engine DJ says to make stems either on the desktop or on the player, not both. {=}
+also: You want to keep both :: Some were made on the player :: Drag the tracks to the drive in place of Sync Manager. That does not remove any {=}
+see: sw2-enstems sw2-stemslow
+
+@lib-vd-rb
+why: rekordbox lists MPG, MP4, M4V and MOV, and AVI on Windows. {=}
+also: The picture plays and the sound does not :: The sound track is another type :: Use AAC, MP3 or LPCM sound {=}
+see: lib-vd-dy
+
+@lib-dr-both
+why: Cues, BPM and notes are lost each time you close VirtualDJ if the drive cannot be written to. {lib-vdj-hd}
+also: You also use the drive in club decks :: It is not only a backup :: Check which formats the decks read {cdj3k-man}
+stop: Formatting wipes everything on the drive. Make a backup first. {lib-vdj-hd}
+see: us-exfat nd-lt-drvro lib-goldlock
+
+@lib-dr-fake
+why: The chip tells the computer a false size. Nothing looks wrong until you pass the real one. {lib-getusb}
+also: The stick is real and worn :: It has been used hard for years :: Copy it off and stop using it {lib-kin2}
+fix: f3write fills the stick with test files and f3read checks them. Do not use f3probe with --destructive on a stick you need. It wipes it. {lib-f3}
+see: lib-stophalf lib-dr-worn
+
+@lib-dr-worn
+why: Each part of a flash chip can be written only so many times. Kingston gives up to 1,000 for common TLC chips. {lib-kin2}
+see: us-slow aft-bk-tmsize
+
+@lib-dr-chk
+why: Without /f, chkdsk only reports and changes nothing. Microsoft says repairs on FAT drives sometimes lose data, and advises against interrupting it. {=}
+also: It says the drive is in use :: A program has a file open on it :: Close it, or let Windows check it at the next start {=}
+stop: If the drive is dying, copy the music off before you run a long repair. {lib-vdj-delay}
+see: nd-st-repair
+
+@lib-dr-pulled
+why: Engine DJ puts force ejecting first on its list of causes of a broken library. {sw2-a815206}
+also: Another tool wrote to the library :: You ran a converter just before :: Restore a backup {sw2-a815206}
+see: nd-st-yank sw2-en-drive
+
+# chapter: travel-and-home
+
+@trv-decksize
+why: The size on IATA's page is a guide. The airline's own page decides. {trv-iata-inst}
+also: The aircraft is small :: It is a short hop on a regional plane :: Expect the bag to be taken at the gate {trv-iata-inst}
+see: pp-bag pp-fly-batt
+
+@trv-gate
+why: When the cabin is full, bags can be moved to the hold at the gate. {trv-iata-inst}
+also: The bag has spare batteries in it :: Power banks or loose cells :: They must stay with you in the cabin {pp-iata}
+see: pp-fly-gate
+
+@trv-laptopbin
+why: In the US, TSA asks for this in the normal lane and not in PreCheck. {=}
+also: The officer wants to see more :: They ask you to open the bag :: The officer has the last word, says TSA {=}
+see: trv-flatdevice
+
+@trv-mixerscreen
+why: Canada's airport security names audio interfaces, loop stations and compact mixers as allowed. {=}
+also: There are liquids in the case :: Valve oil or string cleaner :: 100 mL or less for each, in the clear bag {=}
+see: trv-bigcase
+
+@trv-flatdevice
+why: The UK page says you will not be allowed to take it aboard. {=}
+see: trv-laptopbin
+
+@trv-instcabin
+why: The US rule covers US airlines. In Canada the airlines set the size limits. {pp-us-instr trv-catsa}
+see: trv-instseat
+
+@trv-hardcase
+why: ATA 300 is a standard for cases. Category I cases are meant for at least 100 trips. {trv-delta}
+see: trv-bagbroke
+
+@trv-wood
+why: The US Fish and Wildlife Service says a permit can be needed even for personal use. {=}
+see: trv-custask
+
+@trv-bagnone
+why: Germany's consumer center says the PIR is the only way to show the airline is responsible. {=}
+also: You already left the airport :: No report was made :: Contact the airline in writing at once {=}
+see: trv-bag21 trv-baglimit
+
+@trv-bagbroke
+why: The payment is based on what the gear is worth now, not on the price of a new one. {trv-evz}
+also: The bag itself was weak :: Only the bag broke :: The airline does not have to pay if the bag was poor {trv-cta-lost}
+see: trv-hardcase trv-baglimit
+
+@trv-baglate
+why: The airline must pay for things you may need until the bag comes. {trv-cta-lost}
+also: It was a flight inside one country :: No border was crossed :: The airline's own terms decide, in Canada at least {trv-cta-lost}
+fix: You must show receipts, and the payout is often lower than the claim. {trv-evz}
+see: trv-bag21
+
+@trv-baglimit
+why: The treaty is called the Montreal Convention. SDR is a unit whose value moves. {trv-cta-lost}
+also: The airline did all it could to avoid the delay :: It was a delay, not a loss :: Then it may not have to pay {trv-cta-lost}
+stop: If the airline will not pay, the German center says a claim in court must be made within 2 years. Ask a consumer center near you. {trv-evz}
+see: trv-homeins
+
+@trv-custask
+why: With a carnet, the UK says you pay any charges that fall due if the goods are not taken out again. {trv-uk-carnet}
+also: The list is not clear :: They cannot match an item to it :: Customs may refuse the carnet or hold the goods {trv-uk-carnet}
+see: pp-carnet trv-carnetlist
+
+@trv-carnetlist
+why: The UK page asks for descriptions detailed enough for customs to know each item. {trv-uk-carnet}
+also: Your country has moved to digital carnets :: The office sends you a PIN :: Load the carnet in the ATA Carnet app {trv-uk-carnet}
+see: pp-carnet
+
+@trv-homeduty
+why: The UK relief for returned goods needs them back unaltered and within 3 years. {trv-uk-dup}
+also: You bought it on the trip :: There is a new receipt :: Then it is an import. Declare it {trv-uk-goods}
+see: pp-carnet
+
+@trv-visa
+why: The UK lists what a visitor may do and says no to other paid or unpaid work. {trv-uk-perf}
+stop: This is not legal advice. Ask the embassy or consulate of the country. {trv-eu-visa}
+
+@trv-onevolt
+why: 100 to 120 V is used in the US, Canada, Mexico, Japan and some others. Most other places have 220 to 240 V. {trv-aaa}
+stop: If it was plugged into the wrong voltage, leave it off until service has checked it. {trv-krk}
+see: trv-monselect trv-turntable
+
+@trv-adapteronly
+why: The adapter has no parts that change voltage. {trv-ws}
+also: Only the fuse blew :: No smell, no smoke :: A technician can check it. If it blows again, it needs repair {trv-krk}
+stop: Do not open it. {mdl-mk7}
+see: trv-onevolt
+
+@trv-convmusic
+why: The page says converters are for simple heaters and motors, and transformers are for anything with a chip. {=}
+also: Your charger already says 100-240 V :: Read the small print on it :: Then you need only the plug adapter {=}
+see: trv-transize
+
+@trv-transize
+why: The extra 25 percent leaves room for heat. {=}
+also: The transformer is right and the frequency is wrong :: A motor runs at the wrong speed :: A transformer does not change 50 or 60 Hz {=}
+see: trv-onevolt
+
+@trv-monselect
+why: KRK says a fuse can blow when the wall voltage is higher than the one selected. {=}
+also: It is only in standby :: The logo pulses :: Play something through it {trv-krk-g4}
+stop: If the new fuse blows too, stop. KRK wants it back at the dealer or in service. {=}
+see: trv-krkpulse
+
+@trv-badadapter
+why: The UK recalled one universal adapter because its shutters did not cover live parts. {trv-opss1}
+also: Too much is plugged into it :: It is hot with a big load :: Adapters are for small loads and short use {trv-ccpc}
+stop: Do not touch it if it is broken or bare metal shows. {trv-opss1}
+see: trv-adstrip
+
+@trv-adstrip
+why: Ireland's product safety office says no to always-on gear and extension leads on an adapter. {=}
+see: trv-badadapter
+
+@trv-unkdeck
+why: Digital DJ Tips says to plan for old, simple, half-broken gear. {trv-ddt-5t}
+also: They have the newest decks only :: The CDJ-3000X or CDJ-1500X :: The stick needs OneLibrary on it {rb-c-trouble-shooting-7}
+see: us-onelib us-exfat lib-which
+
+@trv-nolink
+why: The link cable carries the stick's tracks, the tempo and the waveforms from one deck to the other. {=}
+see: us-noplaylist
+
+@trv-nudge
+why: Most controllers react the same however fast you turn the wheel. On a CDJ you have to move it faster than the track plays, as on a turntable. {=}
+see: ct2-practice
+
+@trv-hotgo
+why: The button does not wait at the point. It starts to play from it. {=}
+also: Tracks take longer to find :: The screen is smaller and you turn a knob :: Make short lists before the gig {=}
+see: us-cuegone
+
+@trv-roam
+why: Within the EU you should get a text when you cross a border, with the prices and the fair use rule. {=}
+see: tab-lowq
+
+@trv-jet
+why: Your body still runs on the time at home. {=}
+fix: The NHS says melatonin is not recommended for jet lag because there is not enough evidence that it works. The CDC says to ask a doctor about sleep aids. {=}
+see: trv-jetnap aft-bo-sleep
+
+@trv-drivetired
+why: California's traffic safety office lists yawning, drifting out of the lane and not remembering the last few miles as warning signs. {trv-ots}
+also: You took a medicine that makes you sleepy :: The label warns about driving :: Do not drive {trv-ots}
+stop: Do not drive on if you are fighting sleep. {trv-ots}
+see: aft-dr-tired aft-dr-long
+
+@trv-overnight
+why: The UK's business crime center says hotel car parks are a target. {trv-nbcc}
+also: There is no room for it inside :: It will not go up the stairs :: Fix a lockable steel box to the vehicle floor {trv-nbcc}
+see: aft-dm-car pp-stolen
+
+@trv-fob
+why: The center also warns of signal jammers that stop the lock from working. {=}
+also: The lock itself is faulty :: It fails at home too :: Get it repaired now {=}
+see: trv-overnight
+
+@trv-serials
+why: Police often find stolen gear and cannot tell whose it is. {trv-nbcc}
+see: trv-insproof pp-stolen
+
+@trv-nobass
+why: At some spots the direct sound and the reflected sound cancel each other. {trv-gen-place}
+also: The speakers stand far from the wall behind them :: There is a gap you could walk through :: Move them close to the wall, says Genelec {trv-gen-home}
+see: trv-boomy trv-mixwrong
+
+@trv-boomy
+why: Bass is loudest at the walls and in the corners. {trv-gen-place trv-mixd}
+also: The desk is ringing :: A hand on the desk feels it :: Put the speakers on stands {trv-mixd}
+see: trv-nobass ms-nextdoor
+
+@trv-mixwrong
+why: Genelec says very small rooms make it hard to judge the lows. {trv-gen-home}
+fix: Room EQ Wizard is free and measures the room with a microphone. {trv-mixd}
+see: trv-nobass co-home-fine
+
+@trv-monplace
+why: Even sides give an even picture from left to right. {=}
+also: The speakers are higher than your ears :: You look up at them :: Tilt them down, but by no more than 15 degrees {=}
+fix: Do not sit in the exact center of the room. {=}
+see: trv-monwall
+
+@trv-echo
+why: Sound goes off the side walls and reaches you just after the speaker. {trv-mixd}
+also: The ceiling is bare and low :: It rings above your head :: Hang a panel over your seat {trv-mixd}
+fix: Sit still and let a friend move a mirror along the wall. Mark each place where you see a speaker. {trv-mixd}
+see: trv-boomy
+
+@trv-krkpulse
+why: KRK says to bring the volume up slowly after standby, so the first sound is not a jump. {=}
+also: The power is off at the wall :: The logo is dark :: Check the mains lead {trv-krk}
+see: trv-krkhot
+
+@trv-krkhot
+why: Feel the back plate. If it is hot, the protection has shut it down. {=}
+also: The fuse has blown :: The light stays dark when it is cool :: A technician or the dealer {=}
+stop: If it still does not play after it cools, send it to the dealer or KRK. {=}
+see: trv-monselect
+
+@trv-monhiss
+why: KRK says to listen to the source on headphones, to see if the noise is there already. {=}
+also: It is a hum, not a hiss :: A low note :: Look for dimmers, neon signs and screens on the same power {=}
+see: hb-hiss
+
+@trv-noiface
+why: Native Instruments goes in this order: cable, port, other computer, driver, firmware. {=}
+also: It needs its own power supply :: No light at all :: Plug that in {=}
+also: The Mac is newer than the driver :: It worked before the update :: Look for the maker's page on that macOS {=}
+see: lc-hub trv-macout
+
+@trv-late
+why: The buffer is the slice of sound the computer works on at one time. A smaller one means less delay. {djuced-lat2}
+fix: Hercules advises 44.1 kHz for DJ work. Higher rates use more of the computer. {djuced-lat2}
+see: trv-crackle sw2-analyzing
+
+@trv-crackle
+why: If the computer does not finish a slice in time, you hear a crackle. {djuced-lat2}
+also: Only streamed songs do it :: Files on the computer are clean :: It is the internet {djay-drop}
+see: trv-late co-latencymon
+
+@trv-tapusb
+why: Loud bass can shake a worn plug loose for a split second. {=}
+also: It happens only with the speakers on :: Fine on headphones :: Power leads or a ground loop can do this too {=}
+see: co-home-fine
+
+@trv-obslow
+why: In OBS the red zone is close to clipping. {=}
+see: trv-obsleft
+
+@trv-obsleft
+why: The top meter is left and the one under it is right. {=}
+also: You did it on purpose, with a microphone in one side :: One meter is the voice :: Set that source to mono {=}
+see: trv-obslow
+
+@trv-ytblock
+why: YouTube says it can happen even with a license, if your channel is not on the owner's list. {=}
+also: The whole channel is blocked from going live :: The dashboard shows a strike :: Read it there and fix what it lists {=}
+see: aft-dn-mx aft-dn-sc
+
+@trv-ctrltoclub
+why: Basic club decks give you the BPM and little more. You match by ear. {=}
+also: You always lean on one trick of your controller :: You cannot mix without it :: Practice a set without it {trv-ddt-help}
+see: ct2-practice trv-hotgo trv-nudge
+
+@trv-neighbass
+why: Low notes travel further than high ones and pass through walls. {=}
+also: Things on the shelves rattle :: It is in your own room :: Hold them with putty {=}
+see: ms-nextdoor trv-night
+
+@trv-night
+why: The warning can be sent even if the noise is not a legal nuisance. {=}
+see: trv-neightalk
+
+@trv-pads
+why: The foam gets softer and loses its shape, so the pads stop sealing. Air gets out, and the bass goes with it. {trv-bey-pads}
+see: kt-hpad
+
+@trv-loudhp
+why: WHO gives 80 dB for up to 40 hours a week, and four hours a week at 90 dB. {=}
+also: It was the club, not the headphones :: It began after a night out :: Wear earplugs next time {=}
+stop: WHO says to contact a professional if you have persistent ringing in the ears. {=}
+see: aft-hi-en
+
+@trv-back
+why: The UK's safety office says elbows a little above the keyboard and the screen straight in front of you. {trv-hse-chair}
+also: You stand for hours :: Your feet and lower back hurt :: Put one foot on a low rest, and change feet {trv-ccohs}
+see: trv-backdoc
+
+@trv-backdoc
+why: The NHS also lists chest pain, new trouble with your bladder or bowels, loss of feeling around the genitals or anus, and pain that began after a serious accident. {=}
+stop: With any of those, call your local emergency number. {=}
+see: trv-back
+
+@trv-wobble
+why: People walking, a loose floor and bass all reach the needle. {on-djt-jump}
+also: The needle is worn or set too light :: It jumps on a still desk as well :: Check the stylus and the weight {trv-nedcc}
+see: aft-dm-wear
+
+@trv-warp
+why: The US National Archives says to stand them upright and not to stack them. {trv-nara}
+also: They stood in sunlight or a hot attic :: The place gets warm :: Move them somewhere cool and dark {trv-nara}
+see: trv-mold trv-shelf
+
+@trv-mold
+why: The US National Archives says to be very cautious with moldy items. They can be a serious health risk. {=}
+also: The room is damp, such as a basement :: The walls smell too :: Use a dehumidifier or another room {=}
+see: trv-store
+
+@trv-kidcell
+why: The National Capital Poison Center in the US says do not wait for symptoms, because there may be none at first. {=}
+fix: It says "Do not induce vomiting." {=}
+fix: It says to give honey on the way to the hospital only if the child is 12 months or older, can swallow, and swallowed the battery within the last 12 hours. 10 mL (2 teaspoons) every 10 minutes, for up to 6 doses. {=}
+stop: Honey is not a substitute for removing the battery, it says. Do not delay going to an ER. Give nothing else by mouth until an X-ray has shown where the battery is. In the US its battery hotline is 800-498-8666. {=}
+
+@trv-testcdj
+why: The CD slot is the part that often dies first. Play and cue wear most. {=}
+also: It smells of smoke or beer :: You notice it up close :: Something may have been spilled in it. Be careful {=}
+see: trv-adphoto trv-wipedeck
+
+@trv-testtt
+why: If the dots stutter, the pitch fader is dirty or worn. {=}
+also: Somebody changed the cables :: They come out of a bare hole and pull on the board :: Look underneath for the plastic clamp {=}
+fix: Put a cartridge on and look for sound in both channels. One side quiet may only be the cartridge. {=}
+see: trv-turntable
+
+@trv-testmix
+why: Some gear is too old for the newest software. {=}
+also: The software license does not come with it :: The seller has the account :: Add the price of a new one {=}
+see: trv-oldsw
+
+@trv-fake
+why: d&b, a speaker maker, says no single sign proves it either way. {=}
+see: trv-fakeyam pp-stolen
+
+@trv-fakeyam
+why: On the fakes Yamaha shows, the channel displays are partly hidden under the faders and a metal cover is missing at the bottom. {=}
+also: You can test it on a Windows computer :: Install Yamaha's USB driver and plug it in :: A real MG-XU shows its name there {=}
+stop: Leave it off until you know. Yamaha says fakes may heat up or catch fire. {=}
+see: trv-fake
+
+@trv-wipemac
+why: This puts the Mac back to factory settings for the new owner. {=}
+also: The Mac is older :: The option is not there :: Sign out of iCloud and follow Apple's steps {=}
+stop: This erases everything on it. Check that the backup opens first. {=}
+see: trv-wipepc
+
+@trv-wipepc
+why: Microsoft says Clean data makes the old files harder to get back. {trv-ms-reset}
+also: It asks for a BitLocker key :: The disk is encrypted :: Find the recovery key before you begin {trv-ms-reset}
+stop: Remove everything deletes your files, apps and settings. Back up first. {trv-ms-reset}
+see: trv-wipemac lib-mv-vdj
+
+@trv-homeins
+why: One US insurer says gear that earns you money needs business cover. {trv-lemon}
+also: You only play for fun at home :: You are never paid :: Home cover may pay for fire or theft, but not for drops {trv-lemon}
+fix: Tell the insurer before a claim, not after. Some insurers will add it for a price. {trv-sos-ins}
+see: trv-vanins aft-dm-car
+
+@trv-vanins
+why: One studio found it was covered on the road and at the gig, but not while the car was empty. {=}
+see: trv-overnight aft-dm-car

@@ -34,6 +34,19 @@ Nights when the gear is not the only problem and someone in the booth has to act
 | ffb-tip | Headphone plug broke off in the socket | - | Use the other headphone socket, if there is one | Sticks out: pull it with small pliers. Flush: leave it for a repairer, who has a tool for it | ffb-9to5 ffb-grip |
 | ffb-smell | Mic stinks, or there is lipstick on it | The grille and the foam hold on to it | Swap the mic, or put a spare grille on | Later: unscrew the grille, foam out, soft toothbrush and water. All of it dry before it goes back. Nothing wet on the mic itself | ffb-shcl |
 
+[[TABLE:em-now|Life in danger, until the ambulance comes]]
+
+For adults. Call your local emergency number first and put the phone on speaker. The operator talks you through it. No training is needed to use a defibrillator (AED).
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| em-cpr | Not breathing, or only gasping, and will not wake up | The heart may have stopped. Gasps now and then are not normal breathing | Call your local emergency number on speaker and send somebody for the defibrillator (AED). Start CPR now | Heel of one hand on the middle of the chest, other hand on top. Push 5 to 6 cm (about 2 inches) deep, 100 to 120 times a minute. Do not stop to look for the AED yourself | em-sjacpr em-hdau |
+| em-aed | The defibrillator (AED) is here. How do I use it? | It talks you through it | Switch it on and do what the voice says. You do not need training | Somebody keeps pushing on the chest until it tells you to stop | em-hdau em-rcuk em-sjacpr |
+| em-heart | Chest pain that is tight or squeezing, or spreads to the arm, neck or jaw | It may be a heart attack | Call your local emergency number. Sit them on the floor, knees bent, back supported | NHS: 300 mg of aspirin if they have it, never with an aspirin allergy. If they stop responding and stop breathing, start CPR | em-nhsha |
+| em-stroke | Face droops on one side, one arm will not stay up, or speech is slurred | It may be a stroke. Speech can sound slurred or confused | Call your local emergency number at once and say you suspect a stroke | Nothing to eat or drink. Call even if it has passed | em-nhsstsym em-sjast |
+| em-heatstroke | Very hot, confused, and the skin is hot and not sweating | Heatstroke. Heat can do it, and so can drugs such as ecstasy | Call your local emergency number. Get them somewhere cool, outer clothes off | Wrap them in a cool wet sheet, or sponge them with cold water and fan them | on-nhs-heat em-sjahs |
+| em-hypo | Someone with diabetes is shaky, sweating or confused | Low blood sugar | Awake and able to swallow: a small glass of fruit juice or a sugary fizzy drink | Passed out: no food or drink, on their side, and call your local emergency number | em-nhshypo |
+
 [[TABLE:on-people|Somebody is hurt or unwell]]
 
 | id | Symptom | Likely cause | First try | Next try | Source |
@@ -67,6 +80,14 @@ The steps are the health services' own, in their order. They are for adults. Cal
 | pp-asthma | Someone cannot get their breath and has an inhaler | An asthma attack | Their own reliever inhaler, usually blue. Slow, deep breaths. Sit them down | No inhaler, a first attack, or getting worse: call your local emergency number | pp-sja-asthma |
 | pp-allergy | Lips, mouth or throat swell up after food or a sting | A severe allergic reaction, anaphylaxis | Use their adrenaline auto-injector if they have one. Then call your local emergency number | Lie them down. No standing or walking, even if they feel better | pp-nhs-anaph |
 | pp-cold-ill | Someone is soaked, shivering and slurring after hours outdoors | Hypothermia, body temperature under 35 C | Call your local emergency number. Get them indoors or into shelter | Wet clothes off, blanket on, head covered. Keep them awake | pp-nhs-cold |
+
+[[TABLE:em-minor|Knocks, twists and nosebleeds]]
+
+| id | Symptom | Likely cause | First try | Next try | Source |
+|---|---|---|---|---|---|
+| em-nose | Nosebleed | A dry or knocked nose, most often | Sit down, lean forward, mouth open. Pinch above the nostrils for 10 to 15 minutes | Still bleeding after that, a lot of blood, or it followed a blow to the head: hospital | em-nhsnose |
+| em-ankle | Twisted an ankle, or pulled something loading in | A sprain or a strain | Rest it, raise it. Ice in a towel for up to 20 minutes | Wrap a bandage round it. No heat, alcohol or massage for the first couple of days | em-nhssprain |
+| em-break | Arm or wrist may be broken | - | Keep it still, with a towel as a sling. Rings and watch off before it swells | Get it seen as soon as possible. Bone showing, an odd angle, numb, or heavy bleeding: hospital now, and do not drive yourself | em-nhsbone |
 
 [[TABLE:on-hearing|Your ears]]
 

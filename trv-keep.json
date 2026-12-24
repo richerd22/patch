@@ -1,0 +1,146 @@
+[
+ {
+  "id": "trv-warp",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-warp",
+  "symptom": "Records are warping on the shelf",
+  "likely_cause": "Short dividers and mixed sizes side by side can warp them",
+  "first_try": "Stand them upright in their sleeves. Do not stack them",
+  "next_try": "Keep them at 55 to 70 F (13 to 21 C), and out of the attic and garage",
+  "sources": [
+   {
+    "title": "US National Archives: audio guidance, condition and storage",
+    "url": "https://www.archives.gov/preservation/formats/audio-storage.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NEDCC: cylinders and discs",
+    "url": "https://www.nedcc.org/assets/media/documents/Pres101/6_media_loc_c-cylinder_disc.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The US National Archives says to stand them upright and not to stack them."
+  ],
+  "other_causes": [
+   {
+    "cause": "They stood in sunlight or a hot attic",
+    "how_to_tell": "The place gets warm",
+    "what_to_do": "Move them somewhere cool and dark"
+   }
+  ],
+  "see_rows": [
+   "trv-mold",
+   "trv-shelf"
+  ],
+  "more_sources": [
+   "https://www.archives.gov/preservation/formats/audio-storage.html"
+  ]
+ },
+ {
+  "id": "trv-shelf",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-shelf",
+  "symptom": "The record shelf sags",
+  "likely_cause": "Records weigh about 35 to 45 pounds per foot of shelf",
+  "first_try": "Take some off now",
+  "next_try": "Use a solid shelf with uprights every 4 to 6 inches",
+  "sources": [
+   {
+    "title": "NEDCC: cylinders and discs",
+    "url": "https://www.nedcc.org/assets/media/documents/Pres101/6_media_loc_c-cylinder_disc.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-mold",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-mold",
+  "symptom": "Records or sleeves smell or have mold",
+  "likely_cause": "Damp",
+  "first_try": "Handle them as little as you can. Mold can harm your health",
+  "next_try": "Store the rest at 30 to 55% humidity, off the floor",
+  "sources": [
+   {
+    "title": "US National Archives: audio guidance, condition and storage",
+    "url": "https://www.archives.gov/preservation/formats/audio-storage.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The US National Archives says to be very cautious with moldy items. They can be a serious health risk."
+  ],
+  "other_causes": [
+   {
+    "cause": "The room is damp, such as a basement",
+    "how_to_tell": "The walls smell too",
+    "what_to_do": "Use a dehumidifier or another room"
+   }
+  ],
+  "see_rows": [
+   "trv-store"
+  ],
+  "more_sources": [
+   "https://www.archives.gov/preservation/formats/audio-storage.html"
+  ]
+ },
+ {
+  "id": "trv-store",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-store",
+  "symptom": "You will not use the decks for months",
+  "likely_cause": "-",
+  "first_try": "A dry room indoors. Not the attic, garage or van",
+  "next_try": "Use it again only when it is between +5 and +35 C",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "US National Archives: audio guidance, condition and storage",
+    "url": "https://www.archives.gov/preservation/formats/audio-storage.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-kidcell",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-kidcell",
+  "symptom": "A child may have swallowed a button battery",
+  "likely_cause": "A battery stuck in the throat may cause serious burns in as little as 2 hours",
+  "first_try": "Call your local emergency number now. Do not wait for symptoms",
+  "next_try": "Do not induce vomiting. See the details",
+  "sources": [
+   {
+    "title": "Poison Control: button batteries",
+    "url": "https://www.poison.org/battery/guideline",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The National Capital Poison Center in the US says do not wait for symptoms, because there may be none at first."
+  ],
+  "more_to_try": [
+   "It says \"Do not induce vomiting.\"",
+   "It says to give honey on the way to the hospital only if the child is 12 months or older, can swallow, and swallowed the battery within the last 12 hours. 10 mL (2 teaspoons) every 10 minutes, for up to 6 doses."
+  ],
+  "when_to_stop": [
+   "Honey is not a substitute for removing the battery, it says. Do not delay going to an ER. Give nothing else by mouth until an X-ray has shown where the battery is. In the US its battery hotline is 800-498-8666."
+  ],
+  "more_sources": [
+   "https://www.poison.org/battery/guideline"
+  ]
+ }
+]

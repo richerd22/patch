@@ -1,0 +1,389 @@
+[
+ {
+  "id": "lib-rbauto",
+  "url": "https://patch.cold.fyi/music-files/#lib-rbauto",
+  "symptom": "rekordbox Auto Relocate finds nothing",
+  "likely_cause": "It only looks in the folders you chose",
+  "first_try": "Preferences, Advanced, Database, Auto Relocate Search Folders. Add the folder or drive",
+  "next_try": "Then File, Display All Missing Files, Auto Relocate",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Files that are really gone stay on the list after the search."
+  ],
+  "other_causes": [
+   {
+    "cause": "The drive is not plugged in",
+    "how_to_tell": "Every missing track is from the same drive",
+    "what_to_do": "Plug it in"
+   }
+  ],
+  "see_rows": [
+   "sw2-rb-miss",
+   "lib-rbwrong"
+  ],
+  "more_to_try": [
+   "You can also right-click a track with [!] and pick Auto Relocate."
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "lib-rbwrong",
+  "url": "https://patch.cold.fyi/music-files/#lib-rbwrong",
+  "symptom": "After Relocate in rekordbox, wrong songs play",
+  "likely_cause": "Relocating several tracks at once sends them all to the path of the first one. Or the wrong file was picked",
+  "first_try": "Relocate that track again and pick the right file",
+  "next_try": "Pick files one at a time",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With several tracks marked, rekordbox sends them all to the place of the first one."
+  ],
+  "see_rows": [
+   "lib-rbauto",
+   "lib-rbbak"
+  ],
+  "when_to_stop": [
+   "If hundreds are wrong, restore the last library backup and begin again. It replaces the present library."
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "lib-ituneslost",
+  "url": "https://patch.cold.fyi/music-files/#lib-ituneslost",
+  "symptom": "rekordbox lost songs after you tidied iTunes or Apple Music",
+  "likely_cause": "With \"Keep iTunes Media folder organized\" on, a change to a title can move and rename the file",
+  "first_try": "Relocate them in rekordbox",
+  "next_try": "Turn that option off",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "iTunes changes the place and name of the file, and rekordbox still looks in the old place."
+  ],
+  "other_causes": [
+   {
+    "cause": "The song was never downloaded",
+    "how_to_tell": "rekordbox shows a diagonal line",
+    "what_to_do": "Download it in iTunes"
+   }
+  ],
+  "see_rows": [
+   "sw2-rb-miss",
+   "lib-itunesline"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
+  ]
+ },
+ {
+  "id": "lib-itunesline",
+  "url": "https://patch.cold.fyi/music-files/#lib-itunesline",
+  "symptom": "rekordbox shows iTunes tracks with a diagonal line",
+  "likely_cause": "The file is not on the computer",
+  "first_try": "Download the song in iTunes, then restart rekordbox",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-seslow",
+  "url": "https://patch.cold.fyi/music-files/#lib-seslow",
+  "symptom": "Serato Relocate Lost Files runs for a very long time",
+  "likely_cause": "Clicking the button searches every drive",
+  "first_try": "Drag the right folder onto the button",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The time depends on the size of the library and how the drives are laid out."
+  ],
+  "other_causes": [
+   {
+    "cause": "The files were renamed, not moved",
+    "how_to_tell": "Even the right folder finds nothing",
+    "what_to_do": "Give them the old names back"
+   }
+  ],
+  "see_rows": [
+   "sw2-se-miss"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "lib-trmany",
+  "url": "https://patch.cold.fyi/music-files/#lib-trmany",
+  "symptom": "Traktor has hundreds of missing tracks",
+  "likely_cause": "The music folder was moved",
+  "first_try": "Select them, right-click, Relocate, and pick the top folder",
+  "next_try": "Check Consistency lists every missing track",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Traktor will search every folder under the one you choose."
+  ],
+  "see_rows": [
+   "sw2-tr-miss"
+  ],
+  "more_to_try": [
+   "Traktor can check at every start. The box is called Show Consistency Check Report on Startup, and it makes the start slower."
+  ],
+  "more_sources": [
+   "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf"
+  ]
+ },
+ {
+  "id": "lib-vdjcross",
+  "url": "https://patch.cold.fyi/music-files/#lib-vdjcross",
+  "symptom": "VirtualDJ shows a red cross and Missing",
+  "likely_cause": "The file is not where it was",
+  "first_try": "Plug the drive in",
+  "next_try": "Remove missing files from Search DB cleans old entries out. Do that only when all drives are in",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "VirtualDJ gives this mark when a file was deleted or moved, or when its external drive is not connected."
+  ],
+  "see_rows": [
+   "sw2-vdj-restore"
+  ],
+  "more_sources": [
+   "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "lib-mxpurge",
+  "url": "https://patch.cold.fyi/music-files/#lib-mxpurge",
+  "symptom": "Mixxx: you purged missing tracks and the cues are gone",
+  "likely_cause": "Purge deletes everything Mixxx knew about them",
+  "first_try": "Put back a copy of the settings folder",
+  "next_try": "Rescan the library first next time, and purge last",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixxx manual: library backup",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/appendix/settings_directory",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mixxx keeps missing tracks on purpose, so cues and grids are there when the file comes back."
+  ],
+  "other_causes": [
+   {
+    "cause": "You only hid them",
+    "how_to_tell": "They are under Hidden Tracks",
+    "what_to_do": "Use Unhide"
+   }
+  ],
+  "see_rows": [
+   "sw2-mx-miss",
+   "lib-w-mx"
+  ],
+  "more_sources": [
+   "https://manual.mixxx.org/2.5/en/chapters/library"
+  ]
+ },
+ {
+  "id": "lib-duprb",
+  "url": "https://patch.cold.fyi/music-files/#lib-duprb",
+  "symptom": "The same song is in rekordbox twice",
+  "likely_cause": "rekordbox lists tracks with the same title and artist as doubles",
+  "first_try": "File, Display All Duplicated Files",
+  "next_try": "Back up, then Merge Duplicate Files. It keeps one track's cues and data and takes the others out of the library. The files stay on the disk",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox FAQ",
+    "url": "https://rekordbox.com/en/support/faq/v7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The kept file's information replaces that of all the others."
+  ],
+  "other_causes": [
+   {
+    "cause": "They are two versions with the same title and artist",
+    "how_to_tell": "The lengths differ",
+    "what_to_do": "Do not merge them"
+   }
+  ],
+  "see_rows": [
+   "lib-dupcloud",
+   "lib-dupformat"
+  ],
+  "when_to_stop": [
+   "Back up the library first. Merged tracks leave the library."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/v7/"
+  ]
+ },
+ {
+  "id": "lib-dupcloud",
+  "url": "https://patch.cold.fyi/music-files/#lib-dupcloud",
+  "symptom": "rekordbox shows everything twice after cloud sync",
+  "likely_cause": "The song was added on two devices",
+  "first_try": "Filter the Cloud column by where the track is stored",
+  "next_try": "Delete the one you do not want",
+  "sources": [
+   {
+    "title": "rekordbox: library sync FAQ",
+    "url": "https://rekordbox.com/en/support/faq/library-sync-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The same song added on each device counts as two."
+  ],
+  "other_causes": [
+   {
+    "cause": "They are doubles on one computer",
+    "how_to_tell": "The Cloud column shows the same place for both",
+    "what_to_do": "See the row on merging"
+   }
+  ],
+  "see_rows": [
+   "lib-duprb"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/library-sync-7/",
+   "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "lib-dupformat",
+  "url": "https://patch.cold.fyi/music-files/#lib-dupformat",
+  "symptom": "You have the MP3 and the WAV of the same song",
+  "likely_cause": "Programs that compare names may miss it",
+  "first_try": "Lexicon compares the sound itself, on its Ultimate plan",
+  "next_try": "It skips tracks over 25 minutes and under 15 seconds",
+  "sources": [
+   {
+    "title": "Lexicon manual: duplicate scanner",
+    "url": "https://www.lexicondj.com/manual/find-duplicates",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It compares the sound first, then artist and title. Clean tags help."
+  ],
+  "see_rows": [
+   "lib-duprb"
+  ],
+  "more_sources": [
+   "https://www.lexicondj.com/manual/find-duplicates"
+  ]
+ },
+ {
+  "id": "lib-endel",
+  "url": "https://patch.cold.fyi/music-files/#lib-endel",
+  "symptom": "You removed a track in Engine DJ and the file is gone",
+  "likely_cause": "Remove from Drive deletes the music file as well",
+  "first_try": "Copy it back from your backup",
+  "next_try": "Use Remove from Collection or Remove from Playlist",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It takes the file only off the drive you picked. Copies on other drives stay."
+  ],
+  "other_causes": [
+   {
+    "cause": "The track is only out of the collection",
+    "how_to_tell": "The file is still in the folder",
+    "what_to_do": "Drag it back in"
+   }
+  ],
+  "see_rows": [
+   "lib-trdel",
+   "nd-st-format"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "lib-trdel",
+  "url": "https://patch.cold.fyi/music-files/#lib-trdel",
+  "symptom": "You deleted a track in Traktor and the file is gone",
+  "likely_cause": "\"Additionally delete file(s) from hard drive\" was chosen",
+  "first_try": "Copy it back from your backup",
+  "next_try": "Choose the plain delete from collection",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

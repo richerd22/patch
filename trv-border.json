@@ -1,0 +1,166 @@
+[
+ {
+  "id": "trv-custask",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-custask",
+  "symptom": "Customs wants to know why you carry so much gear",
+  "likely_cause": "Goods that stay in the country can be charged duty. Gear on a visit can be let in without it",
+  "first_try": "Show the carnet if you have one",
+  "next_try": "See the row on carnets",
+  "sources": [
+   {
+    "title": "GOV.UK: apply for an ATA Carnet",
+    "url": "https://www.gov.uk/guidance/apply-for-an-ata-carnet",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ICC: ATA Carnet",
+    "url": "https://iccwbo.org/business-solutions/ata-carnet/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With a carnet, the UK says you pay any charges that fall due if the goods are not taken out again."
+  ],
+  "other_causes": [
+   {
+    "cause": "The list is not clear",
+    "how_to_tell": "They cannot match an item to it",
+    "what_to_do": "Customs may refuse the carnet or hold the goods"
+   }
+  ],
+  "see_rows": [
+   "pp-carnet",
+   "trv-carnetlist"
+  ],
+  "more_sources": [
+   "https://www.gov.uk/guidance/apply-for-an-ata-carnet"
+  ]
+ },
+ {
+  "id": "trv-carnetlist",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-carnetlist",
+  "symptom": "You need a carnet for the first time",
+  "likely_cause": "-",
+  "first_try": "Ask the body that issues them in your country. The ICC page lists them",
+  "next_try": "Write a clear list of every item. Photos help",
+  "sources": [
+   {
+    "title": "ICC: ATA Carnet",
+    "url": "https://iccwbo.org/business-solutions/ata-carnet/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: apply for an ATA Carnet",
+    "url": "https://www.gov.uk/guidance/apply-for-an-ata-carnet",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK page asks for descriptions detailed enough for customs to know each item."
+  ],
+  "other_causes": [
+   {
+    "cause": "Your country has moved to digital carnets",
+    "how_to_tell": "The office sends you a PIN",
+    "what_to_do": "Load the carnet in the ATA Carnet app"
+   }
+  ],
+  "see_rows": [
+   "pp-carnet"
+  ],
+  "more_sources": [
+   "https://www.gov.uk/guidance/apply-for-an-ata-carnet"
+  ]
+ },
+ {
+  "id": "trv-nocarnet",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-nocarnet",
+  "symptom": "The country does not take ATA carnets",
+  "likely_cause": "About 80 countries do. The rest do not",
+  "first_try": "Ask a customs broker about a temporary import bond",
+  "next_try": "Ask about duty drawback too",
+  "sources": [
+   {
+    "title": "US International Trade Administration: ATA Carnet",
+    "url": "https://www.trade.gov/ata-carnet",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-homeduty",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-homeduty",
+  "symptom": "You are asked for duty on your own gear coming home",
+  "likely_cause": "You cannot show that it left with you",
+  "first_try": "Show receipts and the export papers. The UK can accept other proof, such as a copy of the export invoice",
+  "next_try": "US travelers can register personal effects on CBP Form 4457 before they go",
+  "sources": [
+   {
+    "title": "US CBP: certificate of registration form 4457",
+    "url": "https://www.cbp.gov/document/forms/form-4457-certificate-registration-personal-effects-taken-abroad",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: bringing goods back, duplicate list",
+    "url": "https://www.gov.uk/guidance/pay-less-import-duty-and-vat-when-re-importing-goods-to-the-uk-and-eu",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK relief for returned goods needs them back unaltered and within 3 years."
+  ],
+  "other_causes": [
+   {
+    "cause": "You bought it on the trip",
+    "how_to_tell": "There is a new receipt",
+    "what_to_do": "Then it is an import. Declare it"
+   }
+  ],
+  "see_rows": [
+   "pp-carnet"
+  ],
+  "more_sources": [
+   "https://www.gov.uk/guidance/pay-less-import-duty-and-vat-when-re-importing-goods-to-the-uk-and-eu",
+   "https://www.gov.uk/taking-goods-out-uk-temporarily"
+  ]
+ },
+ {
+  "id": "trv-visa",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-visa",
+  "symptom": "You have a gig abroad and only a tourist stamp or entry",
+  "likely_cause": "Playing can count as work. The UK counts unpaid work too",
+  "first_try": "Ask the promoter which visa it needs, then check the embassy page",
+  "next_try": "Start early. Official pages are in the table below",
+  "sources": [
+   {
+    "title": "GOV.UK: standard visitor visa, paid engagement event",
+    "url": "https://www.gov.uk/standard-visitor/visit-for-a-paid-engagement-or-event",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: work in the UK as a creative",
+    "url": "https://www.gov.uk/creative-worker-visa",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK lists what a visitor may do and says no to other paid or unpaid work."
+  ],
+  "when_to_stop": [
+   "This is not legal advice. Ask the embassy or consulate of the country."
+  ],
+  "more_sources": [
+   "https://www.gov.uk/standard-visitor/visit-for-a-paid-engagement-or-event",
+   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en"
+  ]
+ }
+]

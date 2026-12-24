@@ -213,6 +213,14 @@ What the screen says or the light does. Type the words into the box to cut the l
 - [Engine DJ player says "Track Download Failed. Please sign in to TIDAL"](/dj-software/#sw2-tidal-dl) OK, gear icon, LOG OUT, YES
 - [Traktor "Could not initialize Traktor with root directory"](/dj-software/#sw2-tr-root) Plug in the drive before you press OK
 
+### Music files and libraries
+
+- [A "320" or lossless file sounds dull](/music-files/#lib-fake) Play another copy
+- [Bandcamp WAV gives "unsupported file type" on an older Pioneer deck](/music-files/#lib-wavext) Download it as AIFF or MP3
+- [djay Pro says "Failed to write changes"](/music-files/#lib-dywrite) Go on. Your edit shows only in djay Pro
+- ["File name too long" when you copy or unzip in Windows](/music-files/#lib-longname) Unzip to a short folder such as C:\temp
+- [rekordbox: "Analysis Failed. There is not enough memory available"](/music-files/#lib-rbmem) Close other apps
+
 ### The lights are not responding
 
 - [Eos says "unable to save to persistent storage"](/lights-not-responding/#ov-eos-save) Save to a USB stick before anything else

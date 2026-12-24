@@ -2940,6 +2940,21 @@
   "url": "https://patch.cold.fyi/odd-nights/#ffb-broke"
  },
  {
+  "id": "em-now",
+  "title": "Life in danger, until the ambulance comes",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/em-now.json",
+  "url": "https://patch.cold.fyi/odd-nights/#em-now"
+ },
+ {
   "id": "on-people",
   "title": "Somebody is hurt or unwell",
   "kind": "table",
@@ -2968,6 +2983,21 @@
   "rows": 13,
   "json": "https://patch.cold.fyi/pp-hurt.json",
   "url": "https://patch.cold.fyi/odd-nights/#pp-hurt"
+ },
+ {
+  "id": "em-minor",
+  "title": "Knocks, twists and nosebleeds",
+  "kind": "table",
+  "chapter": "odd-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/em-minor.json",
+  "url": "https://patch.cold.fyi/odd-nights/#em-minor"
  },
  {
   "id": "on-hearing",
@@ -5884,6 +5914,498 @@
   "rows": 8,
   "json": "https://patch.cold.fyi/acc-staff.json",
   "url": "https://patch.cold.fyi/guests-and-access/#acc-staff"
+ },
+ {
+  "id": "lib-oneway",
+  "title": "A track will not load on this deck",
+  "kind": "tree",
+  "chapter": "music-files",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/lib-oneway.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-oneway"
+ },
+ {
+  "id": "lib-noload",
+  "title": "A track will not load",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/lib-noload.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-noload"
+ },
+ {
+  "id": "lib-clicks",
+  "title": "Clicks, gaps, or it stops halfway",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/lib-clicks.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-clicks"
+ },
+ {
+  "id": "lib-decks",
+  "title": "What each deck plays, from its manual",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Deck",
+   "MP3 and AAC",
+   "WAV and AIFF",
+   "FLAC",
+   "Apple Lossless",
+   "Highest rate for WAV and AIFF"
+  ],
+  "rows": 17,
+  "json": "https://patch.cold.fyi/lib-decks.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-decks"
+ },
+ {
+  "id": "lib-apps",
+  "title": "What each program plays, from its maker",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Program",
+   "Plays",
+   "Will not play, or limits"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/lib-apps.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-apps"
+ },
+ {
+  "id": "lib-convert",
+  "title": "Converting and choosing a format",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/lib-convert.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-convert"
+ },
+ {
+  "id": "lib-tags",
+  "title": "Names, tags and cover art",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/lib-tags.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-tags"
+ },
+ {
+  "id": "lib-loud",
+  "title": "Loudness and fake quality",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/lib-loud.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-loud"
+ },
+ {
+  "id": "lib-grid",
+  "title": "Tempo, grids, keys and cues",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/lib-grid.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-grid"
+ },
+ {
+  "id": "lib-keys",
+  "title": "Where the key display is changed",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Program",
+   "Setting",
+   "Shows"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/lib-keys.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-keys"
+ },
+ {
+  "id": "lib-analysis",
+  "title": "Analysis fails or never ends",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/lib-analysis.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-analysis"
+ },
+ {
+  "id": "lib-missing",
+  "title": "Missing, moved and double files",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/lib-missing.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-missing"
+ },
+ {
+  "id": "lib-db",
+  "title": "Broken library and restoring",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/lib-db.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-db"
+ },
+ {
+  "id": "lib-where",
+  "title": "What to copy for a backup",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Program",
+   "Copy this",
+   "It leaves out"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/lib-where.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-where"
+ },
+ {
+  "id": "lib-move",
+  "title": "New computer, new drive, new program",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/lib-move.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-move"
+ },
+ {
+  "id": "lib-cloud",
+  "title": "Cloud libraries",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/lib-cloud.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-cloud"
+ },
+ {
+  "id": "lib-stores",
+  "title": "Get a bought track again",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/lib-stores.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-stores"
+ },
+ {
+  "id": "lib-stems",
+  "title": "Stems, acapellas and video",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/lib-stems.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-stems"
+ },
+ {
+  "id": "lib-drives",
+  "title": "Drives and sticks for music",
+  "kind": "table",
+  "chapter": "music-files",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/lib-drives.json",
+  "url": "https://patch.cold.fyi/music-files/#lib-drives"
+ },
+ {
+  "id": "trv-fly",
+  "title": "Flying with gear",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/trv-fly.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-fly"
+ },
+ {
+  "id": "trv-bags",
+  "title": "Lost, late and broken bags",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/trv-bags.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-bags"
+ },
+ {
+  "id": "trv-border",
+  "title": "Customs and visas",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/trv-border.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-border"
+ },
+ {
+  "id": "trv-visapages",
+  "title": "Official visa pages",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Going to",
+   "What the page covers",
+   "Page"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/trv-visapages.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-visapages"
+ },
+ {
+  "id": "trv-power",
+  "title": "Plugs and voltage",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/trv-power.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-power"
+ },
+ {
+  "id": "trv-gig",
+  "title": "At a club you do not know",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/trv-gig.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-gig"
+ },
+ {
+  "id": "trv-sleep",
+  "title": "Jet lag and long drives",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/trv-sleep.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-sleep"
+ },
+ {
+  "id": "trv-van",
+  "title": "Vans, cars and tours",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/trv-van.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-van"
+ },
+ {
+  "id": "trv-room",
+  "title": "Sound in a small room",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/trv-room.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-room"
+ },
+ {
+  "id": "trv-iface",
+  "title": "Audio interface, latency and recording at home",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/trv-iface.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-iface"
+ },
+ {
+  "id": "trv-practice",
+  "title": "Practice, neighbors and your body",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/trv-practice.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-practice"
+ },
+ {
+  "id": "trv-keep",
+  "title": "Keeping gear and records",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/trv-keep.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-keep"
+ },
+ {
+  "id": "trv-buy",
+  "title": "Buying and selling used gear",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/trv-buy.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-buy"
+ },
+ {
+  "id": "trv-ins",
+  "title": "Insurance",
+  "kind": "table",
+  "chapter": "travel-and-home",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/trv-ins.json",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-ins"
  },
  {
   "id": "suspects",

@@ -1,0 +1,304 @@
+[
+ {
+  "id": "trv-adphoto",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-adphoto",
+  "symptom": "The ad has only maker photos",
+  "likely_cause": "The seller may not have it, or not know it",
+  "first_try": "Ask for real photos with the unit switched on",
+  "next_try": "Ask for a video of it playing",
+  "sources": [
+   {
+    "title": "DJ TechTools: guide to buying used CDJs",
+    "url": "https://djtechtools.com/2016/02/08/guide-to-buying-used-cdjs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-testcdj",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-testcdj",
+  "symptom": "You are looking at a used CDJ",
+  "likely_cause": "-",
+  "first_try": "Bring a stick, a laptop with a USB cable, and a CD. Play a few tracks",
+  "next_try": "Spin the jog wheel both ways and listen for grit. Press every button with sound on",
+  "sources": [
+   {
+    "title": "DJ TechTools: guide to buying used CDJs",
+    "url": "https://djtechtools.com/2016/02/08/guide-to-buying-used-cdjs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The CD slot is the part that often dies first. Play and cue wear most."
+  ],
+  "other_causes": [
+   {
+    "cause": "It smells of smoke or beer",
+    "how_to_tell": "You notice it up close",
+    "what_to_do": "Something may have been spilled in it. Be careful"
+   }
+  ],
+  "see_rows": [
+   "trv-adphoto",
+   "trv-wipedeck"
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2016/02/08/guide-to-buying-used-cdjs/"
+  ]
+ },
+ {
+  "id": "trv-testtt",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-testtt",
+  "symptom": "You are looking at a used Technics turntable",
+  "likely_cause": "-",
+  "first_try": "Run the pitch fader slowly through its range at 33 and 45. The dots by the strobe should not stutter",
+  "next_try": "Tonearm straight, sound on both sides, cables held firmly",
+  "sources": [
+   {
+    "title": "DJ TechTools: buying second hand Technics 1200s",
+    "url": "https://djtechtools.com/2013/03/24/xonetaculars-guide-to-buying-second-hand-technics-1200s/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If the dots stutter, the pitch fader is dirty or worn."
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody changed the cables",
+    "how_to_tell": "They come out of a bare hole and pull on the board",
+    "what_to_do": "Look underneath for the plastic clamp"
+   }
+  ],
+  "see_rows": [
+   "trv-turntable"
+  ],
+  "more_to_try": [
+   "Put a cartridge on and look for sound in both channels. One side quiet may only be the cartridge."
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2013/03/24/xonetaculars-guide-to-buying-second-hand-technics-1200s/"
+  ]
+ },
+ {
+  "id": "trv-testmix",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-testmix",
+  "symptom": "You are looking at a used mixer or controller",
+  "likely_cause": "-",
+  "first_try": "Move every knob and fader with sound on",
+  "next_try": "Check that the software for it still runs on your computer",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: buying secondhand DJ gear",
+    "url": "https://www.digitaldjtips.com/a-quick-guide-to-buying-secondhand-dj-gear/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some gear is too old for the newest software."
+  ],
+  "other_causes": [
+   {
+    "cause": "The software license does not come with it",
+    "how_to_tell": "The seller has the account",
+    "what_to_do": "Add the price of a new one"
+   }
+  ],
+  "see_rows": [
+   "trv-oldsw"
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/a-quick-guide-to-buying-secondhand-dj-gear/"
+  ]
+ },
+ {
+  "id": "trv-oldsw",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-oldsw",
+  "symptom": "A used controller does nothing with your program",
+  "likely_cause": "Support for old models ends",
+  "first_try": "Look for the model on the program's list before you pay",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: buying secondhand DJ gear",
+    "url": "https://www.digitaldjtips.com/a-quick-guide-to-buying-secondhand-dj-gear/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-fake",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-fake",
+  "symptom": "The price is far too good",
+  "likely_cause": "It may be a fake or stolen",
+  "first_try": "Ask the maker or a dealer with the serial number",
+  "next_try": "A matching serial number proves little. It can be copied",
+  "sources": [
+   {
+    "title": "d&b audiotechnik: counterfeit products",
+    "url": "https://www.dbaudio.com/global/en/service-and-support/counterfeit-products/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "d&b, a speaker maker, says no single sign proves it either way."
+  ],
+  "see_rows": [
+   "trv-fakeyam",
+   "pp-stolen"
+  ],
+  "more_sources": [
+   "https://www.dbaudio.com/global/en/service-and-support/counterfeit-products/"
+  ]
+ },
+ {
+  "id": "trv-fakeyam",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-fakeyam",
+  "symptom": "A Yamaha MG mixer looks a little wrong",
+  "likely_cause": "Yamaha says fakes are sold, and that they can heat up or catch fire",
+  "first_try": "Compare it with Yamaha's page of real and fake",
+  "next_try": "Ask Yamaha or an authorized dealer. Yamaha does not service fakes",
+  "sources": [
+   {
+    "title": "Yamaha: telling genuine and counterfeit products apart",
+    "url": "https://au.yamaha.com/en/audio/portable-pa/explore/counterfeit/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the fakes Yamaha shows, the channel displays are partly hidden under the faders and a metal cover is missing at the bottom."
+  ],
+  "other_causes": [
+   {
+    "cause": "You can test it on a Windows computer",
+    "how_to_tell": "Install Yamaha's USB driver and plug it in",
+    "what_to_do": "A real MG-XU shows its name there"
+   }
+  ],
+  "see_rows": [
+   "trv-fake"
+  ],
+  "when_to_stop": [
+   "Leave it off until you know. Yamaha says fakes may heat up or catch fire."
+  ],
+  "more_sources": [
+   "https://au.yamaha.com/en/audio/portable-pa/explore/counterfeit/"
+  ]
+ },
+ {
+  "id": "trv-wipemac",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-wipemac",
+  "symptom": "You are selling a Mac",
+  "likely_cause": "Your files and accounts are on it",
+  "first_try": "Back it up. Then use Erase All Content and Settings",
+  "next_try": "It needs macOS 12 and Apple silicon or a T2 chip. Older Macs have other steps on Apple's page",
+  "sources": [
+   {
+    "title": "Apple: before you sell, give away or trade in your Mac",
+    "url": "https://support.apple.com/en-us/102773",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This puts the Mac back to factory settings for the new owner."
+  ],
+  "other_causes": [
+   {
+    "cause": "The Mac is older",
+    "how_to_tell": "The option is not there",
+    "what_to_do": "Sign out of iCloud and follow Apple's steps"
+   }
+  ],
+  "see_rows": [
+   "trv-wipepc"
+  ],
+  "when_to_stop": [
+   "This erases everything on it. Check that the backup opens first."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/102773"
+  ]
+ },
+ {
+  "id": "trv-wipepc",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-wipepc",
+  "symptom": "You are selling a Windows laptop",
+  "likely_cause": "Your files and accounts are on it",
+  "first_try": "Back it up. Then Reset this PC, Remove everything",
+  "next_try": "Turn on Clean data. Take VirtualDJ off first if you use it",
+  "sources": [
+   {
+    "title": "Microsoft: reset your PC",
+    "url": "https://support.microsoft.com/en-us/windows/reset-your-pc-0ef73740-b927-549b-b7c9-e6f2b48d275e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ wiki: how to transfer to a new computer",
+    "url": "https://virtualdj.com/wiki/How%20to%20Transfer%20To%20A%20New%20Computer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Microsoft says Clean data makes the old files harder to get back."
+  ],
+  "other_causes": [
+   {
+    "cause": "It asks for a BitLocker key",
+    "how_to_tell": "The disk is encrypted",
+    "what_to_do": "Find the recovery key before you begin"
+   }
+  ],
+  "see_rows": [
+   "trv-wipemac",
+   "lib-mv-vdj"
+  ],
+  "when_to_stop": [
+   "Remove everything deletes your files, apps and settings. Back up first."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/reset-your-pc-0ef73740-b927-549b-b7c9-e6f2b48d275e"
+  ]
+ },
+ {
+  "id": "trv-wipedeck",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-wipedeck",
+  "symptom": "You are selling a deck",
+  "likely_cause": "Your settings are still on it",
+  "first_try": "Look for a factory reset in the utility menu. The XDJ-AN calls it Restore Defaults",
+  "next_try": "It wipes every setting. See resets by model",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-warranty",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-warranty",
+  "symptom": "The repair shop asks for proof of purchase",
+  "likely_cause": "KRK, for one, needs it for any warranty repair",
+  "first_try": "Look for the receipt or the order email",
+  "next_try": "Photograph the receipt the day you buy",
+  "sources": [
+   {
+    "title": "KRK: FAQ and troubleshooting",
+    "url": "https://www.krkmusic.com/Support/Troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

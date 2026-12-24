@@ -1,0 +1,293 @@
+[
+ {
+  "id": "lib-wavtags",
+  "url": "https://patch.cold.fyi/music-files/#lib-wavtags",
+  "symptom": "WAV files show no artist, title or cover",
+  "likely_cause": "WAV has no official place for cover art, and rekordbox may not show the tags of a WAV file",
+  "first_try": "Search by file name",
+  "next_try": "Convert to AIFF. It is the same size and keeps the tags",
+  "sources": [
+   {
+    "title": "Lexicon manual: sync to rekordbox",
+    "url": "https://www.lexicondj.com/manual/sync-rekordbox-xml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Digital DJ Tips: music file formats for DJs",
+    "url": "https://www.digitaldjtips.com/music-file-formats-for-djs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Lexicon says WAV has no official album art. Some players use an unofficial way, and rekordbox does not."
+  ],
+  "other_causes": [
+   {
+    "cause": "The tags are there and rekordbox has not read them",
+    "how_to_tell": "Other players show them",
+    "what_to_do": "Right-click, Reload Tag"
+   }
+  ],
+  "see_rows": [
+   "lib-art800",
+   "lib-tagold"
+  ],
+  "more_to_try": [
+   "Digital DJ Tips says there is no harm in converting between lossless formats to get tags."
+  ],
+  "more_sources": [
+   "https://www.lexicondj.com/manual/sync-rekordbox-xml",
+   "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+   "https://www.digitaldjtips.com/music-file-formats-for-djs/"
+  ]
+ },
+ {
+  "id": "lib-amp",
+  "url": "https://patch.cold.fyi/music-files/#lib-amp",
+  "symptom": "Titles show &amp; where an & should be",
+  "likely_cause": "A web code was saved in the tag",
+  "first_try": "It is only the name. Play it",
+  "next_try": "Fix the text. Lexicon has a tool for it, Fix Encoded Characters",
+  "sources": [
+   {
+    "title": "Lexicon manual: fix encoded characters",
+    "url": "https://www.lexicondj.com/manual/smartfix-fix-encoded-characters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-art800",
+  "url": "https://patch.cold.fyi/music-files/#lib-art800",
+  "symptom": "Cover art is missing on an XDJ-AZ, OPUS-QUAD, CDJ-2000NXS2, XDJ-RX2 or XDJ-RR",
+  "likely_cause": "The picture is over 800 x 800 pixels, or not a JPEG",
+  "first_try": "It plays without it",
+  "next_try": "Put in a smaller JPEG and export again",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-2000NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_RX2_DRI1479A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "XDJ-RR manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RR_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manuals give JPEG and 800 x 800 pixels as the limit."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a WAV file",
+    "how_to_tell": "Only WAV files have no cover",
+    "what_to_do": "Convert them to AIFF"
+   }
+  ],
+  "see_rows": [
+   "lib-wavtags"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+   "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+   "https://docs.pioneerdj.com/Manuals/XDJ_RX2_DRI1479A_manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RR_User_Manual.pdf",
+   "https://www.lexicondj.com/manual/sync-rekordbox-xml"
+  ]
+ },
+ {
+  "id": "lib-tagold",
+  "url": "https://patch.cold.fyi/music-files/#lib-tagold",
+  "symptom": "You fixed the tags in another app and rekordbox shows the old ones",
+  "likely_cause": "rekordbox does not read the file again by itself",
+  "first_try": "Right-click the track, Reload Tag. It replaces what you typed in rekordbox",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "rekordbox keeps its own database."
+  ],
+  "other_causes": [
+   {
+    "cause": "You changed a copy of the file",
+    "how_to_tell": "The path in rekordbox points somewhere else",
+    "what_to_do": "Look at the location of the track, then relocate it"
+   }
+  ],
+  "see_rows": [
+   "lib-tagoldvdj",
+   "lib-wavtags"
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "lib-tagoldvdj",
+  "url": "https://patch.cold.fyi/music-files/#lib-tagoldvdj",
+  "symptom": "VirtualDJ shows old tags after you edit files elsewhere",
+  "likely_cause": "It reads the tags only the first time it sees a file",
+  "first_try": "Right-click the folder, Batch Reload tags",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: update tags",
+    "url": "https://virtualdj.com/wiki/Update%20Tags.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-tagoldse",
+  "url": "https://patch.cold.fyi/music-files/#lib-tagoldse",
+  "symptom": "Serato shows old tags after you edit files elsewhere",
+  "likely_cause": "It has not read them again",
+  "first_try": "Files panel, Rescan ID3 Tags",
+  "next_try": "It also turns lost files red, so you find them",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-tagoldmx",
+  "url": "https://patch.cold.fyi/music-files/#lib-tagoldmx",
+  "symptom": "Mixxx shows old tags",
+  "likely_cause": "It keeps its own copy",
+  "first_try": "If the file has Serato cues, stop. The next step wipes your cues in Mixxx",
+  "next_try": "Right-click, Metadata, Import From File Tags",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Serato saves its cues inside the file. Mixxx reads them when it reads the tags again."
+  ],
+  "other_causes": [
+   {
+    "cause": "The file was swapped for another with the same name",
+    "how_to_tell": "The waveform is wrong too",
+    "what_to_do": "Clear the saved waveform of that track"
+   }
+  ],
+  "see_rows": [
+   "lib-tagold"
+  ],
+  "more_sources": [
+   "https://manual.mixxx.org/2.5/en/chapters/library"
+  ]
+ },
+ {
+  "id": "lib-dywrite",
+  "url": "https://patch.cold.fyi/music-files/#lib-dywrite",
+  "symptom": "djay Pro says \"Failed to write changes\"",
+  "likely_cause": "It cannot save into that file or folder",
+  "first_try": "Go on. Your edit shows only in djay Pro",
+  "next_try": "Copy the file to a folder you can change",
+  "sources": [
+   {
+    "title": "djay Pro for Mac: editing metadata",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/your-collection/editing-metadata",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "djay Pro saves edits in the file, so it needs the right to change it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The drive is a Windows NTFS drive on a Mac",
+    "how_to_tell": "Nothing can be copied to that drive",
+    "what_to_do": "Format it as exFAT after a backup"
+   }
+  ],
+  "see_rows": [
+   "lib-goldlock"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/your-collection/editing-metadata",
+   "https://virtualdj.com/wiki/External%20HD%20on%20Windows%20and%20Mac.html"
+  ]
+ },
+ {
+  "id": "lib-goldlock",
+  "url": "https://patch.cold.fyi/music-files/#lib-goldlock",
+  "symptom": "Serato track has a gold lock and cues will not save",
+  "likely_cause": "The file or drive is read-only. A Windows NTFS drive on a Mac does this",
+  "first_try": "Play it. Changes last for this session only",
+  "next_try": "Check the file is not set to Read Only. For the drive, see the drive table",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Serato writes cues, loops and grids to the file. With a gold lock it cannot."
+  ],
+  "other_causes": [
+   {
+    "cause": "Only that file is locked",
+    "how_to_tell": "Control + R shows where it is. Look at Get Info or Properties",
+    "what_to_do": "Turn off Read Only"
+   }
+  ],
+  "see_rows": [
+   "lib-dr-both",
+   "lib-dywrite",
+   "us-readonly"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ }
+]

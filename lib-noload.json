@@ -1,0 +1,778 @@
+[
+ {
+  "id": "lib-flac-old",
+  "url": "https://patch.cold.fyi/music-files/#lib-flac-old",
+  "symptom": "FLAC plays on the new deck and not on the older one",
+  "likely_cause": "Older decks do not list FLAC. The CDJ-900NXS, CDJ-850, XDJ-700, XDJ-RX2 and XDJ-RR do not",
+  "first_try": "Play it on the deck that can",
+  "next_try": "Later, convert it to AIFF or WAV and export again",
+  "sources": [
+   {
+    "title": "Pioneer: CDJ-900NXS operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer: CDJ-850 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_850_DRB1645A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-700 operating instructions",
+    "url": "https://cdn.teufelaudio.com/products/PIONEER/XDJ-700/XDJ-700_manual_EN",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_RX2_DRI1479A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "XDJ-RR manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RR_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The format list in each of those manuals has MP3, AAC, WAV and AIFF, and no FLAC."
+  ],
+  "other_causes": [
+   {
+    "cause": "The file is 88.2 or 96 kHz as well",
+    "how_to_tell": "Look at the sample rate in your program",
+    "what_to_do": "Make a 44.1 kHz copy, because these decks stop at 48 kHz"
+   }
+  ],
+  "see_rows": [
+   "lib-hires",
+   "lib-which",
+   "us-unsupported"
+  ],
+  "more_to_try": [
+   "Turning FLAC into WAV or AIFF loses no sound."
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+   "https://docs.pioneerdj.com/Manuals/CDJ_850_DRB1645A_manual.pdf",
+   "https://cdn.teufelaudio.com/products/PIONEER/XDJ-700/XDJ-700_manual_EN",
+   "https://docs.pioneerdj.com/Manuals/XDJ_RX2_DRI1479A_manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RR_User_Manual.pdf",
+   "https://www.digitaldjtips.com/music-file-formats-for-djs/"
+  ]
+ },
+ {
+  "id": "lib-alac-rx3",
+  "url": "https://patch.cold.fyi/music-files/#lib-alac-rx3",
+  "symptom": "Apple Lossless (ALAC) will not play on an XDJ-RX3 or XDJ-XZ",
+  "likely_cause": "Their format lists have FLAC but not Apple Lossless",
+  "first_try": "Play another version",
+  "next_try": "Convert to AIFF, WAV or FLAC. All are lossless",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-XZ operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Both manuals list MP3, AAC, WAV, AIFF and FLAC."
+  ],
+  "other_causes": [
+   {
+    "cause": "The .m4a is AAC, not Apple Lossless",
+    "how_to_tell": "The program shows the type",
+    "what_to_do": "AAC is on their list. Look for another cause"
+   }
+  ],
+  "see_rows": [
+   "lib-flac-old",
+   "us-unsupported"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+   "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf"
+  ]
+ },
+ {
+  "id": "lib-hires",
+  "url": "https://patch.cold.fyi/music-files/#lib-hires",
+  "symptom": "A 96 kHz or 88.2 kHz file is refused",
+  "likely_cause": "Many decks stop at 48 kHz. The XDJ-RX3, XDJ-XZ, XDJ-1000MK2, OMNIS-DUO and XDJ-AN do",
+  "first_try": "Use a CDJ-2000NXS2, CDJ-3000, CDJ-3000X, XDJ-AZ or OPUS-QUAD if there is one",
+  "next_try": "Make a 44.1 or 48 kHz copy for club sticks",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-XZ operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-1000MK2 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-2000NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The makers print the highest rate for each deck, and it differs inside one brand."
+  ],
+  "other_causes": [
+   {
+    "cause": "The file is fine and the deck is an older one",
+    "how_to_tell": "The same stick plays it on a CDJ-3000",
+    "what_to_do": "Use that deck for the track"
+   }
+  ],
+  "see_rows": [
+   "lib-flac-old",
+   "lib-float"
+  ],
+  "more_to_try": [
+   "44.1 kHz and 16 bits is CD quality and fine for DJing, says Digital DJ Tips."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+   "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-1000MK2_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+   "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+   "https://www.digitaldjtips.com/music-file-formats-for-djs/"
+  ]
+ },
+ {
+  "id": "lib-float",
+  "url": "https://patch.cold.fyi/music-files/#lib-float",
+  "symptom": "A WAV you exported yourself will not play on the deck",
+  "likely_cause": "It may be 32-bit float. Many players cannot play that",
+  "first_try": "Export it again as 16 or 24-bit",
+  "next_try": "The Pioneer DJ decks in the table list only 16 and 24-bit",
+  "sources": [
+   {
+    "title": "Audacity manual: click removal",
+    "url": "https://manual.audacityteam.org/man/export_formats_supported_by_audacity.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Audacity's manual says 32-bit float WAV will not play on many players."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a normal 24-bit WAV at 96 kHz",
+    "how_to_tell": "Your program shows 24-bit",
+    "what_to_do": "See the row on high sample rates"
+   }
+  ],
+  "see_rows": [
+   "lib-hires",
+   "lib-wavext"
+  ],
+  "more_sources": [
+   "https://manual.audacityteam.org/man/export_formats_supported_by_audacity.html",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
+  ]
+ },
+ {
+  "id": "lib-wavext",
+  "url": "https://patch.cold.fyi/music-files/#lib-wavext",
+  "symptom": "Bandcamp WAV gives \"unsupported file type\" on an older Pioneer deck",
+  "likely_cause": "The author of a repair tool says some WAV files carry an extended flag that old decks refuse",
+  "first_try": "Download it as AIFF or MP3",
+  "next_try": "Convert the WAV to AIFF. The sound data stays the same",
+  "sources": [
+   {
+    "title": "pioneer-wav-fixer, package page",
+    "url": "https://pkg.go.dev/github.com/7olstoy/pioneer-wav-fixer",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bandcamp: download formats",
+    "url": "https://get.bandcamp.help/en/articles/15263234-in-which-formats-can-i-download-my-purchases",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Digital DJ Tips: music file formats for DJs",
+    "url": "https://www.digitaldjtips.com/music-file-formats-for-djs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A repair tool for this fault changes two bytes in the file header, and nothing in the sound. We found it on the tool's page only, not from the maker."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is 24-bit at 96 kHz",
+    "how_to_tell": "Check the rate",
+    "what_to_do": "Older decks stop at 48 kHz"
+   }
+  ],
+  "see_rows": [
+   "us-unsupported",
+   "lib-hires"
+  ],
+  "more_to_try": [
+   "Bandcamp lets you download the same purchase again in another format, AIFF included."
+  ],
+  "more_sources": [
+   "https://pkg.go.dev/github.com/7olstoy/pioneer-wav-fixer",
+   "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+   "https://get.bandcamp.help/en/articles/15263234-in-which-formats-can-i-download-my-purchases"
+  ]
+ },
+ {
+  "id": "lib-drmitunes",
+  "url": "https://patch.cold.fyi/music-files/#lib-drmitunes",
+  "symptom": "Old iTunes Store purchase will not play, .m4p",
+  "likely_cause": "It is copy protected. The apps cannot open it",
+  "first_try": "Play another copy",
+  "next_try": "Apple lets you download bought songs again. Its page does not say whether the new copy is unprotected",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: redownload music on a Mac",
+    "url": "https://support.apple.com/120552",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mixxx's manual says .m4p files bought from iTunes in 2009 or earlier are protected. Traktor's says protected files will not play."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is an .m4a and still fails",
+    "how_to_tell": "The ending is .m4a, not .m4p",
+    "what_to_do": "It is not the old protection. Try the deck table"
+   }
+  ],
+  "see_rows": [
+   "us-drm",
+   "lib-st-ap"
+  ],
+  "more_sources": [
+   "https://manual.mixxx.org/2.5/en/chapters/library",
+   "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf"
+  ]
+ },
+ {
+  "id": "lib-streamfile",
+  "url": "https://patch.cold.fyi/music-files/#lib-streamfile",
+  "symptom": "A track from a streaming app will not go on the stick",
+  "likely_cause": "It is a licensed stream or a locked file, not a file you own",
+  "first_try": "Buy the track",
+  "next_try": "Amazon says Prime and Unlimited titles cannot be copied or played in another app",
+  "sources": [
+   {
+    "title": "Amazon Music: download purchased music",
+    "url": "https://digprjsurvey.amazon.com/csad/help/node/TxcdyxNx57vuxx8B7Q",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Crossfader: differences between controllers and CDJs",
+    "url": "https://wearecrossfader.co.uk/blog/cdjs-vs-controllers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "You pay for the right to play it in that app. There is no file for you to copy."
+  ],
+  "other_causes": [
+   {
+    "cause": "You did buy it, in the same app",
+    "how_to_tell": "It is listed under Purchased",
+    "what_to_do": "Download it from there"
+   }
+  ],
+  "see_rows": [
+   "lib-st-am",
+   "trv-streamout",
+   "us-stream"
+  ],
+  "more_sources": [
+   "https://digprjsurvey.amazon.com/csad/help/node/TxcdyxNx57vuxx8B7Q"
+  ]
+ },
+ {
+  "id": "lib-notmp3",
+  "url": "https://patch.cold.fyi/music-files/#lib-notmp3",
+  "symptom": "The file ends in .mp3 and will not play anywhere",
+  "likely_cause": "It may not be an MP3. Changing the ending does not convert a file",
+  "first_try": "Play another copy",
+  "next_try": "Serato reports this kind of file as completely invalid. Download or export it again",
+  "sources": [
+   {
+    "title": "Microsoft: show file extensions",
+    "url": "https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Windows says that changing the ending changes the name only."
+  ],
+  "other_causes": [
+   {
+    "cause": "The disk has bad sectors",
+    "how_to_tell": "Other files near it fail too",
+    "what_to_do": "Copy off what you can and check the drive"
+   }
+  ],
+  "see_rows": [
+   "lib-zero",
+   "lib-wmaogg"
+  ],
+  "more_to_try": [
+   "In Windows 11, turn on View, Show, File name extensions, so you can see the real ending."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+   "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk"
+  ]
+ },
+ {
+  "id": "lib-zero",
+  "url": "https://patch.cold.fyi/music-files/#lib-zero",
+  "symptom": "File is there, size is 0 bytes, nothing plays",
+  "likely_cause": "The copy or download never finished",
+  "first_try": "Copy or download it again",
+  "next_try": "Lexicon's broken track scan lists 0-byte files",
+  "sources": [
+   {
+    "title": "Lexicon manual: find broken tracks",
+    "url": "https://www.lexicondj.com/manual/find-broken-tracks",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Lexicon counts 0-byte files as corrupt, along with damaged downloads."
+  ],
+  "other_causes": [
+   {
+    "cause": "A cloud app has not finished with it",
+    "how_to_tell": "There is a cloud icon next to the file",
+    "what_to_do": "Wait for the download, or make it available offline"
+   }
+  ],
+  "see_rows": [
+   "lib-cloudonly",
+   "lib-zipbad"
+  ],
+  "more_sources": [
+   "https://www.lexicondj.com/manual/find-broken-tracks",
+   "https://support.microsoft.com/en-us/office/save-disk-space-with-onedrive-files-on-demand-for-windows-0e6860d3-d9f3-4971-b321-7092438fb38e"
+  ]
+ },
+ {
+  "id": "lib-cloudonly",
+  "url": "https://patch.cold.fyi/music-files/#lib-cloudonly",
+  "symptom": "Tracks will not load with no internet. They have a blue cloud icon in Windows",
+  "likely_cause": "OneDrive keeps them online only",
+  "first_try": "Get online and open the file. It downloads then",
+  "next_try": "Before the gig, right-click the music folder and pick Always keep on this device",
+  "sources": [
+   {
+    "title": "Microsoft: OneDrive Files On-Demand",
+    "url": "https://support.microsoft.com/en-us/office/save-disk-space-with-onedrive-files-on-demand-for-windows-0e6860d3-d9f3-4971-b321-7092438fb38e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Files with the blue cloud are not on your computer, and will not open without internet."
+  ],
+  "other_causes": [
+   {
+    "cause": "Dropbox did it, on a paid account",
+    "how_to_tell": "The folder is in Dropbox",
+    "what_to_do": "Make the folder available offline"
+   }
+  ],
+  "see_rows": [
+   "lib-iclouddl",
+   "us-cloud",
+   "lib-cl-enbox"
+  ],
+  "more_to_try": [
+   "Files marked Always keep on this device have a green circle with a white check."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/save-disk-space-with-onedrive-files-on-demand-for-windows-0e6860d3-d9f3-4971-b321-7092438fb38e",
+   "https://support.numark.com/en/support/solutions/articles/69000836210"
+  ]
+ },
+ {
+  "id": "lib-iclouddl",
+  "url": "https://patch.cold.fyi/music-files/#lib-iclouddl",
+  "symptom": "Mac music files have a cloud icon and will not open",
+  "likely_cause": "They are in iCloud and not on the Mac",
+  "first_try": "Select the file and click Download Now",
+  "next_try": "Set the folder to Keep Downloaded",
+  "sources": [
+   {
+    "title": "Apple: Optimize Mac storage",
+    "url": "https://support.apple.com/guide/mac-help/work-with-folders-and-files-in-icloud-drive-mchl1a02d711/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Mac can keep some iCloud files online only, to save room."
+  ],
+  "see_rows": [
+   "lib-cloudonly"
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/work-with-folders-and-files-in-icloud-drive-mchl1a02d711/mac"
+  ]
+ },
+ {
+  "id": "lib-wmaogg",
+  "url": "https://patch.cold.fyi/music-files/#lib-wmaogg",
+  "symptom": "WMA or Ogg file will not load",
+  "likely_cause": "VirtualDJ plays both. Traktor plays Ogg and not WMA. No Pioneer DJ deck below lists either",
+  "first_try": "Convert it to MP3 or AIFF",
+  "next_try": "Get a better copy. Turning one lossy file into another loses quality",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Digital DJ Tips: music file formats for DJs",
+    "url": "https://www.digitaldjtips.com/music-file-formats-for-djs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each program has its own list."
+  ],
+  "other_causes": [
+   {
+    "cause": "The file is copy protected",
+    "how_to_tell": "It will not play in a normal player either",
+    "what_to_do": "Buy the track again as a plain file"
+   }
+  ],
+  "see_rows": [
+   "lib-notmp3",
+   "us-unsupported"
+  ],
+  "more_sources": [
+   "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+   "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+   "https://www.digitaldjtips.com/music-file-formats-for-djs/"
+  ]
+ },
+ {
+  "id": "lib-seratohi",
+  "url": "https://patch.cold.fyi/music-files/#lib-seratohi",
+  "symptom": "88.2 or 96 kHz file is refused in Serato",
+  "likely_cause": "An older Serato DJ Pro manual says files over 48 kHz are not supported",
+  "first_try": "Make a 44.1 or 48 kHz copy",
+  "next_try": "Check the notes for your version",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual we could open is for an older Serato DJ Pro. The present help site did not let us in."
+  ],
+  "other_causes": [
+   {
+    "cause": "The WAV is not PCM",
+    "how_to_tell": "Serato says the data is not in PCM format",
+    "what_to_do": "Export it again as a normal WAV"
+   }
+  ],
+  "see_rows": [
+   "lib-2gb"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "lib-2gb",
+  "url": "https://patch.cold.fyi/music-files/#lib-2gb",
+  "symptom": "A very long WAV or recording will not load in Serato",
+  "likely_cause": "Files of 2 GB or more are not supported in the older Serato DJ Pro manual",
+  "first_try": "Split it, or export it as MP3 or FLAC",
+  "next_try": "WAV and AIFF themselves stop at 4 GB",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audacity manual: click removal",
+    "url": "https://manual.audacityteam.org/man/export_formats_supported_by_audacity.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Serato gives this as an unsupported file, not a damaged one."
+  ],
+  "other_causes": [
+   {
+    "cause": "The recording is damaged",
+    "how_to_tell": "A shorter file from the same recorder fails as well",
+    "what_to_do": "Read the message on the corrupt icon"
+   }
+  ],
+  "see_rows": [
+   "lib-secorrupt",
+   "lib-bigfat"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+   "https://manual.audacityteam.org/man/export_formats_supported_by_audacity.html"
+  ]
+ },
+ {
+  "id": "lib-bigfat",
+  "url": "https://patch.cold.fyi/music-files/#lib-bigfat",
+  "symptom": "A file over 4 GB will not copy to the stick",
+  "likely_cause": "FAT32 cannot hold a file of 4 GB or more",
+  "first_try": "Split the file, or use an exFAT stick",
+  "next_try": "Check that the decks read exFAT. See the formats table",
+  "sources": [
+   {
+    "title": "Microsoft: file system functionality comparison",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "4 GB is the limit of the format, whatever the size of the stick."
+  ],
+  "see_rows": [
+   "us-exfat",
+   "lib-2gb"
+  ],
+  "more_sources": [
+   "https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison"
+  ]
+ },
+ {
+  "id": "lib-longpath",
+  "url": "https://patch.cold.fyi/music-files/#lib-longpath",
+  "symptom": "rekordbox on a Mac: some tracks will not play over PRO DJ LINK",
+  "likely_cause": "The path to the file is longer than 256 characters. This is from the help for an older rekordbox",
+  "first_try": "Play it from an exported stick",
+  "next_try": "Move the file to a folder nearer the top of the drive, then relocate it",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The rekordbox help gives 256 characters as the limit for the whole path on a Mac."
+  ],
+  "other_causes": [
+   {
+    "cause": "The drive or its letter changed",
+    "how_to_tell": "Every track from that drive fails",
+    "what_to_do": "Fix the drive name or letter"
+   }
+  ],
+  "see_rows": [
+   "lib-longname",
+   "nu-lib"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
+  ]
+ },
+ {
+  "id": "lib-longname",
+  "url": "https://patch.cold.fyi/music-files/#lib-longname",
+  "symptom": "\"File name too long\" when you copy or unzip in Windows",
+  "likely_cause": "Windows limits a full path to 260 characters in many programs",
+  "first_try": "Unzip to a short folder such as C:\\temp",
+  "next_try": "Shorten the folder names",
+  "sources": [
+   {
+    "title": "Microsoft: maximum path length",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bandcamp: download troubleshooting",
+    "url": "https://get.bandcamp.help/en/articles/15263158-download-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The path counts the drive, every folder and the file name together."
+  ],
+  "other_causes": [
+   {
+    "cause": "The zip is not complete",
+    "how_to_tell": "The size is smaller than on the shop's page",
+    "what_to_do": "Download it again"
+   }
+  ],
+  "see_rows": [
+   "lib-badchars"
+  ],
+  "more_to_try": [
+   "Move the zip to C:\\temp and open it there. Then give the files short names."
+  ],
+  "more_sources": [
+   "https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation",
+   "https://get.bandcamp.help/en/articles/15263158-download-troubleshooting"
+  ]
+ },
+ {
+  "id": "lib-badchars",
+  "url": "https://patch.cold.fyi/music-files/#lib-badchars",
+  "symptom": "Files copy from a Mac but not to Windows or the stick",
+  "likely_cause": "Windows does not allow some characters in a name, such as a colon, question mark, asterisk or quotation mark",
+  "first_try": "Rename the file",
+  "next_try": "Also take out a space or period at the end of the name",
+  "sources": [
+   {
+    "title": "Microsoft: naming files, paths and namespaces",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These are kept for Windows itself: < > : \" / \\ and also the pipe, the question mark and the asterisk."
+  ],
+  "other_causes": [
+   {
+    "cause": "The name ends in a space or a period",
+    "how_to_tell": "Look at the end of the name",
+    "what_to_do": "Take it off"
+   }
+  ],
+  "see_rows": [
+   "lib-longname",
+   "us-names"
+  ],
+  "more_sources": [
+   "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file"
+  ]
+ }
+]

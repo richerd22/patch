@@ -1,0 +1,101 @@
+[
+ {
+  "id": "lib-o1",
+  "url": "https://patch.cold.fyi/music-files/#lib-o1",
+  "ask": "Do other tracks on the same stick load?",
+  "yes": "go to lib-o2:",
+  "no": "The stick is the problem, not the track. Go to USB not reading",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-o2",
+  "url": "https://patch.cold.fyi/music-files/#lib-o2",
+  "ask": "Does the same track load on another deck?",
+  "yes": "go to lib-o3:",
+  "no": "go to lib-o4:",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-2000NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-o3",
+  "url": "https://patch.cold.fyi/music-files/#lib-o3",
+  "ask": "Is the file FLAC, ALAC, or 88.2 or 96 kHz?",
+  "yes": "The first deck may not play that format. Check the deck table. Play it on the deck that can",
+  "no": "The file may be marked or damaged in a way only some decks refuse. See the row on Bandcamp WAV files",
+  "sources": [
+   {
+    "title": "Pioneer: CDJ-900NXS operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-XZ operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "pioneer-wav-fixer, package page",
+    "url": "https://pkg.go.dev/github.com/7olstoy/pioneer-wav-fixer",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-o4",
+  "url": "https://patch.cold.fyi/music-files/#lib-o4",
+  "ask": "Is the file size zero, or far smaller than tracks of the same length?",
+  "yes": "The download or copy did not finish. Get the file again",
+  "no": "go to lib-o5:",
+  "sources": [
+   {
+    "title": "Lexicon manual: find broken tracks",
+    "url": "https://www.lexicondj.com/manual/find-broken-tracks",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bandcamp: download troubleshooting",
+    "url": "https://get.bandcamp.help/en/articles/15263158-download-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-o5",
+  "url": "https://patch.cold.fyi/music-files/#lib-o5",
+  "ask": "Does it play in a normal music player on a computer?",
+  "yes": "Convert it to 16-bit WAV or AIFF at 44.1 kHz and export it again",
+  "no": "Treat it as damaged. Download it again",
+  "sources": [
+   {
+    "title": "Pioneer: CDJ-850 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_850_DRB1645A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Lexicon manual: find broken tracks",
+    "url": "https://www.lexicondj.com/manual/find-broken-tracks",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

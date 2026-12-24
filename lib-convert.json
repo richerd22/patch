@@ -1,0 +1,144 @@
+[
+ {
+  "id": "lib-uptoflac",
+  "url": "https://patch.cold.fyi/music-files/#lib-uptoflac",
+  "symptom": "You turned an MP3 into WAV or FLAC and it sounds no better",
+  "likely_cause": "What the MP3 left out cannot come back",
+  "first_try": "Buy or download the lossless version",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Digital DJ Tips: music file formats for DJs",
+    "url": "https://www.digitaldjtips.com/music-file-formats-for-djs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mixxx's manual says there is no gain in turning a lossy file into a lossless one."
+  ],
+  "other_causes": [
+   {
+    "cause": "The shop sold you a file made from an MP3",
+    "how_to_tell": "The spectrum stops low",
+    "what_to_do": "See how to check for a fake file"
+   }
+  ],
+  "see_rows": [
+   "lib-fake",
+   "lib-lossylossy"
+  ],
+  "more_sources": [
+   "https://manual.mixxx.org/2.5/en/chapters/library",
+   "https://notactuallytreyanastasio.github.io/losselot/audio-analysis"
+  ]
+ },
+ {
+  "id": "lib-lossylossy",
+  "url": "https://patch.cold.fyi/music-files/#lib-lossylossy",
+  "symptom": "An AAC turned into MP3 sounds worse",
+  "likely_cause": "Each trip through a lossy format loses more",
+  "first_try": "Go back to the first file",
+  "next_try": "If a deck refuses the file, make a WAV or AIFF from it. It gets bigger and will not sound better",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: music file formats for DJs",
+    "url": "https://www.digitaldjtips.com/music-file-formats-for-djs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Digital DJ Tips says going from one lossy format to another will make it worse, for no gain."
+  ],
+  "other_causes": [
+   {
+    "cause": "The first file was poor",
+    "how_to_tell": "It sounds dull before you convert",
+    "what_to_do": "Get a better copy"
+   }
+  ],
+  "see_rows": [
+   "lib-uptoflac"
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/music-file-formats-for-djs/",
+   "https://notactuallytreyanastasio.github.io/losselot/audio-analysis"
+  ]
+ },
+ {
+  "id": "lib-lossless",
+  "url": "https://patch.cold.fyi/music-files/#lib-lossless",
+  "symptom": "You need WAV files as AIFF or FLAC",
+  "likely_cause": "All are lossless, so no sound is lost between them",
+  "first_try": "Convert freely",
+  "next_try": "AIFF, FLAC and Apple Lossless keep tags better than WAV",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: music file formats for DJs",
+    "url": "https://www.digitaldjtips.com/music-file-formats-for-djs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Lexicon manual: sync to rekordbox",
+    "url": "https://www.lexicondj.com/manual/sync-rekordbox-xml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-which",
+  "url": "https://patch.cold.fyi/music-files/#lib-which",
+  "symptom": "You do not know which format to buy for clubs",
+  "likely_cause": "Decks and programs differ",
+  "first_try": "MP3 at 320 kbps, or AIFF for full quality. Every deck in the table above lists both",
+  "next_try": "FLAC saves room but several club decks refuse it",
+  "sources": [
+   {
+    "title": "Pioneer: CDJ-900NXS operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "XDJ-RR manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RR_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Digital DJ Tips: music file formats for DJs",
+    "url": "https://www.digitaldjtips.com/music-file-formats-for-djs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "MP3, AAC, WAV and AIFF are on the list of every deck in our table."
+  ],
+  "other_causes": [
+   {
+    "cause": "You want tags and full quality",
+    "how_to_tell": "You sort by artist and see covers",
+    "what_to_do": "AIFF rather than WAV"
+   }
+  ],
+  "see_rows": [
+   "lib-flac-old",
+   "lib-wavtags"
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RR_User_Manual.pdf",
+   "https://www.digitaldjtips.com/music-file-formats-for-djs/"
+  ]
+ }
+]

@@ -349,6 +349,9 @@ Find the name on the box. Each link goes to the row.
 - [CDJ-2000NXS2 or CDJ-3000: the player number will not change](/gear-by-model/#mdl-2k-num)
 - [CDJ-2000NXS2: a cue or loop will not store on a disc track](/gear-by-model/#mdl-2k-full)
 - [CDJ-2000NXS2 or CDJ-900NXS: frozen](/gear-by-model/#mdl-2k-frz)
+- [FLAC plays on the new deck and not on the older one](/music-files/#lib-flac-old)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
+- [Cover art is missing on an XDJ-AZ, OPUS-QUAD, CDJ-2000NXS2, XDJ-RX2 or XDJ-RR](/music-files/#lib-art800)
 
 ### CDJ-3000
 
@@ -422,6 +425,8 @@ Find the name on the box. Each link goes to the row.
 - [Played on CDJs, need the list from the stick](/after-the-night/#aft-hi-stick)
 - [rekordbox history has holes after an import](/after-the-night/#aft-hi-short)
 - [CDJ-3000: my set list is still on a stick I am giving back](/after-the-night/#aft-hi-borrow)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
+- [A WAV you exported yourself will not play on the deck](/music-files/#lib-float)
 
 ### CDJ-3000X
 
@@ -448,12 +453,15 @@ Find the name on the box. Each link goes to the row.
 - [The DJ's stick has nothing that plays](/odd-nights/#on-nostick)
 - [CDJ-3000X: you cannot take a track out, or load one, while it plays](/gear-by-model/#mdl-3x-lock)
 - [CDJ-3000 or 3000X: the music stops at the end of a track](/gear-by-model/#mdl-3k-single)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
+- [Will the club players run in any country?](/travel-and-home/#trv-playersok)
 
 ### CDJ-850 and CDJ-900
 
 - [CDJ-2000NXS2 or CDJ-900NXS: frozen](/gear-by-model/#mdl-2k-frz)
 - [CDJ-850: the track plays backwards](/gear-by-model/#mdl-850-rev)
 - [CDJ-850: a USB drive is not read](/gear-by-model/#mdl-850-usb)
+- [FLAC plays on the new deck and not on the older one](/music-files/#lib-flac-old)
 
 ### ChamSys MagicQ
 
@@ -626,6 +634,7 @@ Find the name on the box. Each link goes to the row.
 - [d&b D6 or D12: Unlock: Press knob 2s](/speaker-amp-lights/#spk-db-lock)
 - [d&b D6 or D12: digital sync? or 44kHz?](/speaker-amp-lights/#spk-db-sync)
 - [d&b D20: exclamation mark on a channel's mute button](/speaker-amp-lights/#spk-db-excl)
+- [The price is far too good](/travel-and-home/#trv-fake)
 
 ### Dante
 
@@ -752,6 +761,19 @@ Find the name on the box. Each link goes to the row.
 - [SC6000 or SC5000: a deck plays and its channel is silent](/gear-by-model/#mdl-sc-title)
 - [SC6000 or SC5000: the deck starts when somebody moves the crossfader](/gear-by-model/#mdl-sc-remote)
 - [Engine DJ desktop: played tracks from the drive are not in the list](/after-the-night/#aft-hi-en)
+- [Engine DJ: rekordbox grids and cues are slightly off after import](/music-files/#lib-encues)
+- [Your Serato, Traktor or rekordbox cues do not show in Engine DJ](/music-files/#lib-enover)
+- [You removed a track in Engine DJ and the file is gone](/music-files/#lib-endel)
+- [A Serato, rekordbox or Traktor library is broken inside Engine DJ](/music-files/#lib-enimp)
+- [Engine DJ backup does not have the external drive in it](/music-files/#lib-enext)
+- [Engine library is slow on the player](/music-files/#lib-enslow)
+- [Engine DJ on the new computer shows every track red](/music-files/#lib-mv-en)
+- [rekordbox library does not show in Engine DJ](/music-files/#lib-c-rben)
+- [Serato library in Engine DJ is missing some lists or stars](/music-files/#lib-c-seen)
+- [DJ Conversion Utility on a new Mac](/music-files/#lib-c-djcu)
+- [Engine DJ cannot use files in Dropbox](/music-files/#lib-cl-enbox)
+- [Stems are missing on the stick from Engine DJ](/music-files/#lib-sm-enexp)
+- [You renamed the drive and Engine DJ lost its tracks](/music-files/#lib-dr-rename)
 
 ### djay
 
@@ -781,6 +803,14 @@ Find the name on the box. Each link goes to the row.
 - [djay on Android does not see the controller](/phones-tablets/#tab-anodev)
 - [Blind DJ: does DJ software work with a screen reader?](/guests-and-access/#acc-dj-voice)
 - [djay Pro: VoiceOver reads images and not track names](/guests-and-access/#acc-dj-compact)
+- [djay Pro says "Failed to write changes"](/music-files/#lib-dywrite)
+- [djay Pro shows half or double BPM](/music-files/#lib-dbl-dy)
+- [djay Pro: grid moves around on a steady house track](/music-files/#lib-live-dy)
+- [djay Pro 6 analyzes the whole library again](/music-files/#lib-dyagain)
+- [Moving djay playlists to a phone, tablet or new computer](/music-files/#lib-mv-dy)
+- [djay cues do not show on the iPhone](/music-files/#lib-cl-dy)
+- [djay Neural Mix does nothing on a track](/music-files/#lib-sm-dy)
+- [Video will not play in djay Pro](/music-files/#lib-vd-dy)
 
 ### DJI Mic
 
@@ -1289,6 +1319,8 @@ Find the name on the box. Each link goes to the row.
 - [KaraFun: guests cannot find where to add songs](/hosted-nights/#kar-rt-qr)
 - [iPhone: deleted the video from tonight](/after-the-night/#aft-fi-iph)
 - [iPhone or iPad did not change with the clocks](/door-bar-building/#dbb-tm-phone)
+- [djay cues do not show on the iPhone](/music-files/#lib-cl-dy)
+- [Lost Amazon Music purchases](/music-files/#lib-st-am)
 
 ### JBL speakers
 
@@ -1566,6 +1598,17 @@ Find the name on the box. Each link goes to the row.
 - [OpenKJ install brings up a security warning](/hosted-nights/#kar-rt-okjwarn)
 - [Mac: stick or drive acts up, or files on it are corrupted](/after-the-night/#aft-fi-mac)
 - [Blind DJ: does DJ software work with a screen reader?](/guests-and-access/#acc-dj-voice)
+- [Mac music files have a cloud icon and will not open](/music-files/#lib-iclouddl)
+- [rekordbox on a Mac: some tracks will not play over PRO DJ LINK](/music-files/#lib-longpath)
+- [Files copy from a Mac but not to Windows or the stick](/music-files/#lib-badchars)
+- [Serato track has a gold lock and cues will not save](/music-files/#lib-goldlock)
+- [Moving rekordbox to a new computer](/music-files/#lib-mv-rb)
+- [DJ Conversion Utility on a new Mac](/music-files/#lib-c-djcu)
+- [djay cues do not show on the iPhone](/music-files/#lib-cl-dy)
+- [Lost iTunes Store purchases](/music-files/#lib-st-ap)
+- [You need one drive for Mac and Windows](/music-files/#lib-dr-both)
+- [Mac sees the interface and sound comes from the wrong place](/travel-and-home/#trv-macout)
+- [You are selling a Mac](/travel-and-home/#trv-wipemac)
 
 ### Mackie
 
@@ -1711,6 +1754,15 @@ Find the name on the box. Each link goes to the row.
 - [Decks, mixer or waveforms vanished](/dj-software/#sw2-layout)
 - [Whole screen turned into the track list. rekordbox or Mixxx](/dj-software/#sw2-space)
 - [Mixxx: one night is split into several histories](/after-the-night/#aft-hi-mx)
+- [You turned an MP3 into WAV or FLAC and it sounds no better](/music-files/#lib-uptoflac)
+- [Mixxx shows old tags](/music-files/#lib-tagoldmx)
+- [Mixxx shows half or double BPM](/music-files/#lib-dbl-mx)
+- [Mixxx: grid drifts on live drums](/music-files/#lib-live-mx)
+- [Grid fits at first and slips slowly by the end](/music-files/#lib-smalldrift)
+- [rekordbox stick in Mixxx: cues are a few milliseconds off](/music-files/#lib-mxcues)
+- [Mixxx takes very long to analyze](/music-files/#lib-mxslow)
+- [Mixxx: you purged missing tracks and the cues are gone](/music-files/#lib-mxpurge)
+- [Mixxx does not show your rekordbox collection](/music-files/#lib-c-mxrb)
 
 ### MODEL 1
 
@@ -1850,6 +1902,9 @@ Find the name on the box. Each link goes to the row.
 - [Stream sound is too low or distorts](/stream/#ov-li-loud)
 - [Sound comes before the picture on the stream](/stream/#ov-li-sync)
 - [MadMapper crashes on opening, on Windows with OBS installed](/video-software/#vs-mad-obs)
+- [Home stream is too loud or distorts](/travel-and-home/#trv-obslow)
+- [Viewers hear the stream on one side only](/travel-and-home/#trv-obsleft)
+- [OBS recording is broken after a crash](/travel-and-home/#trv-obslost)
 
 ### Obsidian Onyx
 
@@ -1874,6 +1929,7 @@ Find the name on the box. Each link goes to the row.
 - [OMNIS-DUO: the power button blinks red for 10 seconds and it will not start](/gear-by-model/#mdl-om-flat)
 - [OMNIS-DUO: the BOOTH level knob does nothing useful, or the booth plays the master](/gear-by-model/#mdl-om-booth)
 - [OMNIS-DUO or XDJ-AN: Bluetooth input will not turn on](/gear-by-model/#mdl-om-bt)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
 
 ### Optoma
 
@@ -1895,6 +1951,9 @@ Find the name on the box. Each link goes to the row.
 - [OPUS-QUAD: a turntable or player on channel 3 or 4 is silent after a restart](/gear-by-model/#mdl-op-mem)
 - [OPUS-QUAD: loud noise on channel 3 or 4 as it switches on](/gear-by-model/#mdl-op-loud)
 - [OPUS-QUAD: a recording on the laptop is very quiet](/gear-by-model/#mdl-op-usb)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
+- [Cover art is missing on an XDJ-AZ, OPUS-QUAD, CDJ-2000NXS2, XDJ-RX2 or XDJ-RR](/music-files/#lib-art800)
+- [Will the club players run in any country?](/travel-and-home/#trv-playersok)
 
 ### Panasonic projectors
 
@@ -2176,6 +2235,34 @@ Find the name on the box. Each link goes to the row.
 - [rekordbox: need the list of what I played on the laptop](/after-the-night/#aft-hi-rb)
 - [Played on CDJs, need the list from the stick](/after-the-night/#aft-hi-stick)
 - [rekordbox history has holes after an import](/after-the-night/#aft-hi-short)
+- [rekordbox on a Mac: some tracks will not play over PRO DJ LINK](/music-files/#lib-longpath)
+- [WAV files show no artist, title or cover](/music-files/#lib-wavtags)
+- [You fixed the tags in another app and rekordbox shows the old ones](/music-files/#lib-tagold)
+- [The volume suddenly drops while an iTunes track plays in rekordbox](/music-files/#lib-rbaacvol)
+- [All cues and grids are a hair early or late after moving to another program](/music-files/#lib-26ms)
+- [rekordbox stick in Mixxx: cues are a few milliseconds off](/music-files/#lib-mxcues)
+- [Engine DJ: rekordbox grids and cues are slightly off after import](/music-files/#lib-encues)
+- [Your Serato, Traktor or rekordbox cues do not show in Engine DJ](/music-files/#lib-enover)
+- [rekordbox: "Analysis Failed. There is not enough memory available"](/music-files/#lib-rbmem)
+- [rekordbox Auto Relocate finds nothing](/music-files/#lib-rbauto)
+- [After Relocate in rekordbox, wrong songs play](/music-files/#lib-rbwrong)
+- [rekordbox lost songs after you tidied iTunes or Apple Music](/music-files/#lib-ituneslost)
+- [rekordbox shows iTunes tracks with a diagonal line](/music-files/#lib-itunesline)
+- [The same song is in rekordbox twice](/music-files/#lib-duprb)
+- [rekordbox shows everything twice after cloud sync](/music-files/#lib-dupcloud)
+- [rekordbox restore brought back the lists and no music](/music-files/#lib-rbbak)
+- [rekordbox library broke after using another app on it](/music-files/#lib-rbtool)
+- [You want to go from rekordbox 7 back to 5](/music-files/#lib-rbback5)
+- [A Serato, rekordbox or Traktor library is broken inside Engine DJ](/music-files/#lib-enimp)
+- [Moving rekordbox to a new computer](/music-files/#lib-mv-rb)
+- [rekordbox library does not show in Engine DJ](/music-files/#lib-c-rben)
+- [rekordbox xml playlists import, but old tracks do not change](/music-files/#lib-c-xmlold)
+- [You cannot see rekordbox xml in rekordbox](/music-files/#lib-c-noxml)
+- [Mixxx does not show your rekordbox collection](/music-files/#lib-c-mxrb)
+- [rekordbox will not sync to Dropbox](/music-files/#lib-cl-acct)
+- [rekordbox cloud sync stops at 20 tracks](/music-files/#lib-cl-20)
+- [Songs will not play in iTunes or Apple Music after uploading in rekordbox](/music-files/#lib-cl-apple)
+- [Video file will not play in rekordbox](/music-files/#lib-vd-rb)
 
 ### Reloop
 
@@ -2388,6 +2475,20 @@ Find the name on the box. Each link goes to the row.
 - [Serato DJ on an iPad with no internet](/phones-tablets/#tab-seroff)
 - [Serato: a deck runs away or stops following the remote](/gear-by-model/#mdl-ph-fast)
 - [Serato DJ Pro: send the promoter my set list](/after-the-night/#aft-hi-se)
+- [The file ends in .mp3 and will not play anywhere](/music-files/#lib-notmp3)
+- [88.2 or 96 kHz file is refused in Serato](/music-files/#lib-seratohi)
+- [A very long WAV or recording will not load in Serato](/music-files/#lib-2gb)
+- [Clicks at the same spot every time, on every deck](/music-files/#lib-clicksame)
+- [Serato shows a corrupt file icon](/music-files/#lib-secorrupt)
+- [Serato shows old tags after you edit files elsewhere](/music-files/#lib-tagoldse)
+- [Mixxx shows old tags](/music-files/#lib-tagoldmx)
+- [Serato track has a gold lock and cues will not save](/music-files/#lib-goldlock)
+- [Your Serato, Traktor or rekordbox cues do not show in Engine DJ](/music-files/#lib-enover)
+- [Serato Relocate Lost Files runs for a very long time](/music-files/#lib-seslow)
+- [A Serato, rekordbox or Traktor library is broken inside Engine DJ](/music-files/#lib-enimp)
+- [You backed up Serato after it broke, and the good backup is gone](/music-files/#lib-seone)
+- [Serato library in Engine DJ is missing some lists or stars](/music-files/#lib-c-seen)
+- [Things vanished after converting](/music-files/#lib-c-lost)
 
 ### Shure wireless
 
@@ -2531,6 +2632,8 @@ Find the name on the box. Each link goes to the row.
 - [Reloop RP-8000 MK2: the pads work a different deck](/gear-by-model/#mdl-rp-ch)
 - [PLX-CRSS12: dead after a long break](/gear-by-model/#mdl-cr-sleep)
 - [PLX-500: no sound, or very little, from a mixer with no phono input](/gear-by-model/#mdl-p5-line)
+- [You want to take a turntable abroad](/travel-and-home/#trv-turntable)
+- [You are looking at a used Technics turntable](/travel-and-home/#trv-testtt)
 
 ### Teenage Engineering
 
@@ -2620,6 +2723,18 @@ Find the name on the box. Each link goes to the row.
 - [Traktor or djay will not run scripted tracks](/lighting-software/#lw2-ssapps)
 - [Traktor controller and an iPhone](/phones-tablets/#tab-nics)
 - [Traktor Pro 4: history is empty after a restart](/after-the-night/#aft-hi-tr)
+- [WMA or Ogg file will not load](/music-files/#lib-wmaogg)
+- [Traktor: grid is right at the start and wrong later](/music-files/#lib-live-tr)
+- [All cues and grids are a hair early or late after moving to another program](/music-files/#lib-26ms)
+- [Your Serato, Traktor or rekordbox cues do not show in Engine DJ](/music-files/#lib-enover)
+- [Traktor has hundreds of missing tracks](/music-files/#lib-trmany)
+- [You deleted a track in Traktor and the file is gone](/music-files/#lib-trdel)
+- [A Serato, rekordbox or Traktor library is broken inside Engine DJ](/music-files/#lib-enimp)
+- [Traktor opened empty after an update](/music-files/#lib-trold)
+- [Moving Traktor to a new computer](/music-files/#lib-mv-tr)
+- [Things vanished after converting](/music-files/#lib-c-lost)
+- [A .stem.mp4 file plays as one normal song](/music-files/#lib-sm-mp4)
+- [A bought stem file will not load as a stem in Traktor](/music-files/#lib-sm-tr)
 
 ### Turbosound
 
@@ -2687,6 +2802,13 @@ Find the name on the box. Each link goes to the row.
 - [VirtualDJ: where is last night's list?](/after-the-night/#aft-hi-vdj)
 - [VirtualDJ: my set list is online and I did not put it there](/after-the-night/#aft-hi-vdjweb)
 - [Blind DJ: does DJ software work with a screen reader?](/guests-and-access/#acc-dj-voice)
+- [WMA or Ogg file will not load](/music-files/#lib-wmaogg)
+- [VirtualDJ freezes for a moment when you load from an external drive](/music-files/#lib-hdsleep)
+- [VirtualDJ shows old tags after you edit files elsewhere](/music-files/#lib-tagoldvdj)
+- [VirtualDJ shows half or double BPM](/music-files/#lib-dbl-vdj)
+- [VirtualDJ shows a red cross and Missing](/music-files/#lib-vdjcross)
+- [Moving VirtualDJ to a new computer](/music-files/#lib-mv-vdj)
+- [You are selling a Windows laptop](/travel-and-home/#trv-wipepc)
 
 ### vMix
 
@@ -2794,6 +2916,16 @@ Find the name on the box. Each link goes to the row.
 - [Audacity will not open last night's project](/after-the-night/#aft-fi-aud)
 - [Windows laptop shows the wrong time after the clocks change](/door-bar-building/#dbb-tm-win)
 - [Windows clock shows no seconds for the countdown](/door-bar-building/#dbb-tm-secs)
+- [Tracks will not load with no internet. They have a blue cloud icon in Windows](/music-files/#lib-cloudonly)
+- ["File name too long" when you copy or unzip in Windows](/music-files/#lib-longname)
+- [Files copy from a Mac but not to Windows or the stick](/music-files/#lib-badchars)
+- [Serato track has a gold lock and cues will not save](/music-files/#lib-goldlock)
+- [Moving rekordbox to a new computer](/music-files/#lib-mv-rb)
+- [Lost iTunes Store purchases](/music-files/#lib-st-ap)
+- [You need one drive for Mac and Windows](/music-files/#lib-dr-both)
+- [Files on a Windows drive look damaged](/music-files/#lib-dr-chk)
+- [Sound comes late after you press a pad](/travel-and-home/#trv-late)
+- [You are selling a Windows laptop](/travel-and-home/#trv-wipepc)
 
 ### Wireless DMX
 
@@ -2813,11 +2945,13 @@ Find the name on the box. Each link goes to the row.
 - [Deck or mixer froze after a static shock](/deck-acting-up/#dk-static)
 - [Deck menus are in the wrong language](/deck-acting-up/#nd-dk-lang)
 - [Player number is wrong and will not change](/deck-acting-up/#nd-dk-number)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
 
 ### XDJ-700
 
 - [CDJ-2000NXS2, 900NXS or XDJ-700: you cannot load a track while one plays](/gear-by-model/#mdl-2k-lock)
 - [CDJ-2000NXS2, 900NXS or XDJ-700: settings you changed have gone after a restart](/gear-by-model/#mdl-2k-lost)
+- [FLAC plays on the new deck and not on the older one](/music-files/#lib-flac-old)
 
 ### XDJ-AN
 
@@ -2829,6 +2963,8 @@ Find the name on the box. Each link goes to the row.
 - [XDJ-AN or OMNIS-DUO: the crossfader does nothing](/gear-by-model/#mdl-an-xf)
 - [XDJ-AN: headphones have the cue in one ear and the mix in the other](/gear-by-model/#mdl-an-mono)
 - [OMNIS-DUO or XDJ-AN: Bluetooth input will not turn on](/gear-by-model/#mdl-om-bt)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
+- [You are selling a deck](/travel-and-home/#trv-wipedeck)
 
 ### XDJ-AZ
 
@@ -2848,10 +2984,15 @@ Find the name on the box. Each link goes to the row.
 - [Forgot the headphones](/before-doors/#ffb-hp)
 - [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 - [Deck screen cannot be read in the sun](/odd-nights/#on-sun-screen)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
+- [Cover art is missing on an XDJ-AZ, OPUS-QUAD, CDJ-2000NXS2, XDJ-RX2 or XDJ-RR](/music-files/#lib-art800)
+- [Will the club players run in any country?](/travel-and-home/#trv-playersok)
 
 ### XDJ-RR
 
 - [XDJ-RR: the crossfader does nothing](/gear-by-model/#mdl-rr-thru)
+- [FLAC plays on the new deck and not on the older one](/music-files/#lib-flac-old)
+- [Cover art is missing on an XDJ-AZ, OPUS-QUAD, CDJ-2000NXS2, XDJ-RX2 or XDJ-RR](/music-files/#lib-art800)
 
 ### XDJ-RX3 and XDJ-RX
 
@@ -2868,12 +3009,19 @@ Find the name on the box. Each link goes to the row.
 - [Forgot the headphones](/before-doors/#ffb-hp)
 - [XDJ-RX2: a deck plays and the channel is silent](/gear-by-model/#mdl-rx2-src)
 - [XDJ-RX2 or XDJ-XZ: touching the waveform does nothing during play](/gear-by-model/#mdl-rx2-needle)
+- [FLAC plays on the new deck and not on the older one](/music-files/#lib-flac-old)
+- [Apple Lossless (ALAC) will not play on an XDJ-RX3 or XDJ-XZ](/music-files/#lib-alac-rx3)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
+- [Cover art is missing on an XDJ-AZ, OPUS-QUAD, CDJ-2000NXS2, XDJ-RX2 or XDJ-RR](/music-files/#lib-art800)
+- [Will the club players run in any country?](/travel-and-home/#trv-playersok)
 
 ### XDJ-XZ
 
 - [XDJ-RX2 or XDJ-XZ: touching the waveform does nothing during play](/gear-by-model/#mdl-rx2-needle)
 - [XDJ-XZ: the master EQ changes the booth too](/gear-by-model/#mdl-xz-eq)
 - [XDJ-XZ: timecode on channel 3 or 4 is too loud or too thin in the laptop](/gear-by-model/#mdl-xz-ct)
+- [Apple Lossless (ALAC) will not play on an XDJ-RX3 or XDJ-XZ](/music-files/#lib-alac-rx3)
+- [A 96 kHz or 88.2 kHz file is refused](/music-files/#lib-hires)
 
 ### Yamaha digital desks
 

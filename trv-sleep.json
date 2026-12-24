@@ -1,0 +1,140 @@
+[
+ {
+  "id": "trv-jet",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-jet",
+  "symptom": "You cannot sleep, or cannot stay awake, after a long flight",
+  "likely_cause": "Jet lag. It mostly comes after more than three time zones",
+  "first_try": "Go outside in daylight and move your sleep to local time",
+  "next_try": "It usually gets better in a few days",
+  "sources": [
+   {
+    "title": "NHS: jet lag",
+    "url": "https://www.nhs.uk/conditions/jet-lag/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "CDC Travelers' Health: jet lag",
+    "url": "https://wwwnc.cdc.gov/travel/page/jet-lag",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Your body still runs on the time at home."
+  ],
+  "see_rows": [
+   "trv-jetnap",
+   "aft-bo-sleep"
+  ],
+  "more_to_try": [
+   "The NHS says melatonin is not recommended for jet lag because there is not enough evidence that it works. The CDC says to ask a doctor about sleep aids."
+  ],
+  "more_sources": [
+   "https://www.nhs.uk/conditions/jet-lag/",
+   "https://wwwnc.cdc.gov/travel/page/jet-lag"
+  ]
+ },
+ {
+  "id": "trv-jetnap",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-jetnap",
+  "symptom": "Should you nap before the set?",
+  "likely_cause": "Health services do not agree",
+  "first_try": "The CDC says a nap of no more than 15 to 20 minutes can help",
+  "next_try": "The NHS says do not sleep in the day",
+  "sources": [
+   {
+    "title": "CDC Travelers' Health: jet lag",
+    "url": "https://wwwnc.cdc.gov/travel/page/jet-lag",
+    "kind": "health",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NHS: jet lag",
+    "url": "https://www.nhs.uk/conditions/jet-lag/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-jetbefore",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-jetbefore",
+  "symptom": "A big show is right after a long flight",
+  "likely_cause": "-",
+  "first_try": "Arrive at least two days before, if you can",
+  "next_try": "Shift your bedtime an hour or two for a few days before. Later going west, earlier going east",
+  "sources": [
+   {
+    "title": "CDC Travelers' Health: jet lag",
+    "url": "https://wwwnc.cdc.gov/travel/page/jet-lag",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-jetdrink",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-jetdrink",
+  "symptom": "You want a drink or coffee to fix it",
+  "likely_cause": "Alcohol breaks up sleep. Late caffeine keeps you up",
+  "first_try": "Drink water",
+  "next_try": "Coffee is fine early, not in the evening",
+  "sources": [
+   {
+    "title": "CDC Travelers' Health: jet lag",
+    "url": "https://wwwnc.cdc.gov/travel/page/jet-lag",
+    "kind": "health",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NHS: jet lag",
+    "url": "https://www.nhs.uk/conditions/jet-lag/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-drivetired",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-drivetired",
+  "symptom": "You are sleepy at the wheel",
+  "likely_cause": "-",
+  "first_try": "Stop in a safe place",
+  "next_try": "Take a 15 to 20 minute nap. Better, do not drive alone. See too tired to drive",
+  "sources": [
+   {
+    "title": "California Office of Traffic Safety: drowsy driving",
+    "url": "https://www.ots.ca.gov/wp-content/uploads/sites/67/2019/02/OTS_Fact-Sheets_Drowsy-Driving_2019_Final.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: the Highway Code, rules for drivers",
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "California's traffic safety office lists yawning, drifting out of the lane and not remembering the last few miles as warning signs."
+  ],
+  "other_causes": [
+   {
+    "cause": "You took a medicine that makes you sleepy",
+    "how_to_tell": "The label warns about driving",
+    "what_to_do": "Do not drive"
+   }
+  ],
+  "see_rows": [
+   "aft-dr-tired",
+   "aft-dr-long"
+  ],
+  "when_to_stop": [
+   "Do not drive on if you are fighting sleep."
+  ],
+  "more_sources": [
+   "https://www.ots.ca.gov/wp-content/uploads/sites/67/2019/02/OTS_Fact-Sheets_Drowsy-Driving_2019_Final.pdf"
+  ]
+ }
+]

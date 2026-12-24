@@ -1,0 +1,269 @@
+[
+ {
+  "id": "trv-noiface",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-noiface",
+  "symptom": "The computer does not see the audio interface",
+  "likely_cause": "Cable, port or driver",
+  "first_try": "Another USB cable, plugged straight into the computer",
+  "next_try": "Another computer. If it fails there too, it is the interface",
+  "sources": [
+   {
+    "title": "Native Instruments: my hardware device is not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Native Instruments goes in this order: cable, port, other computer, driver, firmware."
+  ],
+  "other_causes": [
+   {
+    "cause": "It needs its own power supply",
+    "how_to_tell": "No light at all",
+    "what_to_do": "Plug that in"
+   },
+   {
+    "cause": "The Mac is newer than the driver",
+    "how_to_tell": "It worked before the update",
+    "what_to_do": "Look for the maker's page on that macOS"
+   }
+  ],
+  "see_rows": [
+   "lc-hub",
+   "trv-macout"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized"
+  ]
+ },
+ {
+  "id": "trv-macout",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-macout",
+  "symptom": "Mac sees the interface and sound comes from the wrong place",
+  "likely_cause": "It is not set as the output",
+  "first_try": "Audio MIDI Setup. Select it and choose Use This Device For Sound Output",
+  "next_try": "Set the sample rate to match the device",
+  "sources": [
+   {
+    "title": "Apple: set up audio devices in Audio MIDI Setup",
+    "url": "https://support.apple.com/guide/audio-midi-setup/set-up-audio-devices-ams59f301fda/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-late",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-late",
+  "symptom": "Sound comes late after you press a pad",
+  "likely_cause": "The buffer is large",
+  "first_try": "Make the buffer smaller",
+  "next_try": "On Windows use the maker's ASIO driver",
+  "sources": [
+   {
+    "title": "DJUCED: Audio latency or crackles on a PC",
+    "url": "https://www.djuced.com/kb/i-can-feel-latency-on-my-windows-pc-what-can-i-do/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Low latency audio",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/low-latency-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The buffer is the slice of sound the computer works on at one time. A smaller one means less delay."
+  ],
+  "see_rows": [
+   "trv-crackle",
+   "sw2-analyzing"
+  ],
+  "more_to_try": [
+   "Hercules advises 44.1 kHz for DJ work. Higher rates use more of the computer."
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/i-can-feel-latency-on-my-windows-pc-what-can-i-do/"
+  ]
+ },
+ {
+  "id": "trv-crackle",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-crackle",
+  "symptom": "Crackles at home when the buffer is small",
+  "likely_cause": "The computer cannot keep up",
+  "first_try": "Make the buffer one step larger",
+  "next_try": "Close other apps. Plug straight in, not through a hub",
+  "sources": [
+   {
+    "title": "DJUCED: Audio latency or crackles on a PC",
+    "url": "https://www.djuced.com/kb/i-can-feel-latency-on-my-windows-pc-what-can-i-do/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If the computer does not finish a slice in time, you hear a crackle."
+  ],
+  "other_causes": [
+   {
+    "cause": "Only streamed songs do it",
+    "how_to_tell": "Files on the computer are clean",
+    "what_to_do": "It is the internet"
+   }
+  ],
+  "see_rows": [
+   "trv-late",
+   "co-latencymon"
+  ],
+  "more_sources": [
+   "https://www.djuced.com/kb/i-can-feel-latency-on-my-windows-pc-what-can-i-do/",
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
+  ]
+ },
+ {
+  "id": "trv-tapusb",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-tapusb",
+  "symptom": "Sound drops out when the table shakes",
+  "likely_cause": "The USB plug is loose",
+  "first_try": "Tap the plug at both ends while music plays",
+  "next_try": "Change the cable or the port",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Loud bass can shake a worn plug loose for a split second."
+  ],
+  "other_causes": [
+   {
+    "cause": "It happens only with the speakers on",
+    "how_to_tell": "Fine on headphones",
+    "what_to_do": "Power leads or a ground loop can do this too"
+   }
+  ],
+  "see_rows": [
+   "co-home-fine"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
+  ]
+ },
+ {
+  "id": "trv-obslow",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-obslow",
+  "symptom": "Home stream is too loud or distorts",
+  "likely_cause": "The level is in the red",
+  "first_try": "Turn the source down in OBS until the peaks stay out of red",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "OBS: audio mixer guide",
+    "url": "https://obsproject.com/kb/audio-mixer-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In OBS the red zone is close to clipping."
+  ],
+  "see_rows": [
+   "trv-obsleft"
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/audio-mixer-guide"
+  ]
+ },
+ {
+  "id": "trv-obsleft",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-obsleft",
+  "symptom": "Viewers hear the stream on one side only",
+  "likely_cause": "Only one channel reaches OBS",
+  "first_try": "Look at the two meters of that source. Both should move",
+  "next_try": "Check the cable from the mixer. Both left and right are needed",
+  "sources": [
+   {
+    "title": "OBS: audio mixer guide",
+    "url": "https://obsproject.com/kb/audio-mixer-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The top meter is left and the one under it is right."
+  ],
+  "other_causes": [
+   {
+    "cause": "You did it on purpose, with a microphone in one side",
+    "how_to_tell": "One meter is the voice",
+    "what_to_do": "Set that source to mono"
+   }
+  ],
+  "see_rows": [
+   "trv-obslow"
+  ],
+  "more_sources": [
+   "https://obsproject.com/kb/audio-mixer-guide"
+  ]
+ },
+ {
+  "id": "trv-obslost",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-obslost",
+  "symptom": "OBS recording is broken after a crash",
+  "likely_cause": "Some file types are ruined if the recording does not stop properly",
+  "first_try": "Set the Recording Format to MKV before the next one",
+  "next_try": "OBS can remux the MKV to MP4 afterward",
+  "sources": [
+   {
+    "title": "OBS: standard recording output guide",
+    "url": "https://obsproject.com/kb/standard-recording-output-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-ytblock",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-ytblock",
+  "symptom": "YouTube swaps your live set for a still picture or stops it",
+  "likely_cause": "It found music owned by somebody else",
+  "first_try": "Stop playing that track",
+  "next_try": "If you have a license, ask the owner to put your channel on its allowlist",
+  "sources": [
+   {
+    "title": "YouTube: copyright issues with live streams",
+    "url": "https://support.google.com/youtube/answer/3367684",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "YouTube says it can happen even with a license, if your channel is not on the owner's list."
+  ],
+  "other_causes": [
+   {
+    "cause": "The whole channel is blocked from going live",
+    "how_to_tell": "The dashboard shows a strike",
+    "what_to_do": "Read it there and fix what it lists"
+   }
+  ],
+  "see_rows": [
+   "aft-dn-mx",
+   "aft-dn-sc"
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/3367684"
+  ]
+ }
+]

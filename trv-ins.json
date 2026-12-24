@@ -1,0 +1,87 @@
+[
+ {
+  "id": "trv-homeins",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-homeins",
+  "symptom": "Will home insurance pay for your DJ gear?",
+  "likely_cause": "Often not if you earn from it",
+  "first_try": "Read your policy for the words business or professional use",
+  "next_try": "Ask the insurer in writing",
+  "sources": [
+   {
+    "title": "Lemonade: does homeowners insurance cover musical instruments",
+    "url": "https://www.lemonade.com/homeowners/explained/musical-instrument-insurance-explained/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sound On Sound: insurance for studios and musicians",
+    "url": "https://www.soundonsound.com/music-business/insurance-studios-producers-engineers-musicians",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One US insurer says gear that earns you money needs business cover."
+  ],
+  "other_causes": [
+   {
+    "cause": "You only play for fun at home",
+    "how_to_tell": "You are never paid",
+    "what_to_do": "Home cover may pay for fire or theft, but not for drops"
+   }
+  ],
+  "see_rows": [
+   "trv-vanins",
+   "aft-dm-car"
+  ],
+  "more_to_try": [
+   "Tell the insurer before a claim, not after. Some insurers will add it for a price."
+  ],
+  "more_sources": [
+   "https://www.lemonade.com/homeowners/explained/musical-instrument-insurance-explained/",
+   "https://www.soundonsound.com/music-business/insurance-studios-producers-engineers-musicians"
+  ]
+ },
+ {
+  "id": "trv-vanins",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-vanins",
+  "symptom": "Gear stolen from a parked van was not covered",
+  "likely_cause": "Some policies leave out an unattended vehicle",
+  "first_try": "Read that line in your policy",
+  "next_try": "Ask for cover in transit and in the vehicle",
+  "sources": [
+   {
+    "title": "Sound On Sound: insurance for studios and musicians",
+    "url": "https://www.soundonsound.com/music-business/insurance-studios-producers-engineers-musicians",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One studio found it was covered on the road and at the gig, but not while the car was empty."
+  ],
+  "see_rows": [
+   "trv-overnight",
+   "aft-dm-car"
+  ],
+  "more_sources": [
+   "https://www.soundonsound.com/music-business/insurance-studios-producers-engineers-musicians"
+  ]
+ },
+ {
+  "id": "trv-insproof",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-insproof",
+  "symptom": "The insurer wants proof",
+  "likely_cause": "-",
+  "first_try": "Receipts, photos, serial numbers and the police report",
+  "next_try": "Keep them somewhere other than the laptop",
+  "sources": [
+   {
+    "title": "Marsh Australia: why consider musical instrument insurance",
+    "url": "https://www.au.marsh.com/business/entertainment/musical-instrument-equipment-insurance/insights/why-consider-musical-instrument-insurance.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

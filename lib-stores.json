@@ -1,0 +1,158 @@
+[
+ {
+  "id": "lib-st-bc",
+  "url": "https://patch.cold.fyi/music-files/#lib-st-bc",
+  "symptom": "Lost a Bandcamp purchase",
+  "likely_cause": "-",
+  "first_try": "Open the receipt email and use the download link",
+  "next_try": "You can pick another format each time",
+  "sources": [
+   {
+    "title": "Bandcamp: download troubleshooting",
+    "url": "https://get.bandcamp.help/en/articles/15263158-download-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bandcamp: download formats",
+    "url": "https://get.bandcamp.help/en/articles/15263234-in-which-formats-can-i-download-my-purchases",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-st-bs",
+  "url": "https://patch.cold.fyi/music-files/#lib-st-bs",
+  "symptom": "Beatsource purchases are not in Beatport",
+  "likely_cause": "Tracks bought there cannot be downloaded again after the account moves",
+  "first_try": "Download them all before you move",
+  "next_try": "After the move the list is there as a playlist, without the files",
+  "sources": [
+   {
+    "title": "Engine DJ: Beatsource has transferred to Beatport",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000878066-engine-dj-beatsource-has-transferred-to-beatport",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Engine DJ says the old Beatsource account closes for good after the move."
+  ],
+  "other_causes": [
+   {
+    "cause": "You only want the lists",
+    "how_to_tell": "You streamed and did not buy",
+    "what_to_do": "Playlists move over"
+   }
+  ],
+  "see_rows": [
+   "nd-sm-bsource"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000878066-engine-dj-beatsource-has-transferred-to-beatport"
+  ]
+ },
+ {
+  "id": "lib-st-tx",
+  "url": "https://patch.cold.fyi/music-files/#lib-st-tx",
+  "symptom": "Lost Traxsource purchases",
+  "likely_cause": "-",
+  "first_try": "Log in to the Traxsource Downloader. One click downloads all your orders",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Traxsource Downloader",
+    "url": "https://downloader.traxsource.com",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-st-ap",
+  "url": "https://patch.cold.fyi/music-files/#lib-st-ap",
+  "symptom": "Lost iTunes Store purchases",
+  "likely_cause": "-",
+  "first_try": "Mac. Music app, Account, Purchased",
+  "next_try": "Windows. Apple Music app, click your name, Purchased",
+  "sources": [
+   {
+    "title": "Apple: redownload music on a Mac",
+    "url": "https://support.apple.com/120552",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: redownload music on a PC",
+    "url": "https://support.apple.com/120553",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-st-aphid",
+  "url": "https://patch.cold.fyi/music-files/#lib-st-aphid",
+  "symptom": "An iTunes purchase is not in the list",
+  "likely_cause": "Wrong account, or it is hidden",
+  "first_try": "Check which Apple Account is signed in",
+  "next_try": "Account Settings, Hidden Items, Manage, Unhide",
+  "sources": [
+   {
+    "title": "Apple: redownload music on a Mac",
+    "url": "https://support.apple.com/120552",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Buys from another Apple Account are not shown."
+  ],
+  "other_causes": [
+   {
+    "cause": "The computer is not allowed to play them",
+    "how_to_tell": "The button is missing or gray",
+    "what_to_do": "Authorize the computer with your Apple Account"
+   }
+  ],
+  "see_rows": [
+   "lib-st-ap"
+  ],
+  "more_sources": [
+   "https://support.apple.com/120552"
+  ]
+ },
+ {
+  "id": "lib-st-am",
+  "url": "https://patch.cold.fyi/music-files/#lib-st-am",
+  "symptom": "Lost Amazon Music purchases",
+  "likely_cause": "-",
+  "first_try": "On an iPhone, Library, Purchased, then Download",
+  "next_try": "On a computer use the Amazon Music app",
+  "sources": [
+   {
+    "title": "Amazon Music: download purchased music",
+    "url": "https://digprjsurvey.amazon.com/csad/help/node/TxcdyxNx57vuxx8B7Q",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-st-qo",
+  "url": "https://patch.cold.fyi/music-files/#lib-st-qo",
+  "symptom": "Lost Qobuz purchases",
+  "likely_cause": "-",
+  "first_try": "Log in at qobuz.com, open Downloads in your profile",
+  "next_try": "It needs the Qobuz Downloader app",
+  "sources": [
+   {
+    "title": "Qobuz: re-download",
+    "url": "https://help.qobuz.com/en/articles/10168-how-to-download-collections-or-complete-works",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

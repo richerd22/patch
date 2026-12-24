@@ -1,0 +1,338 @@
+[
+ {
+  "id": "trv-nobass",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-nobass",
+  "symptom": "No bass where you sit, plenty by the wall",
+  "likely_cause": "You are in a dead spot of the room",
+  "first_try": "Move your chair forward or back",
+  "next_try": "Turning the bass up does not fix it",
+  "sources": [
+   {
+    "title": "Genelec: how to place studio monitors",
+    "url": "https://www.genelec.com/monitor-placement",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Genelec: how to build a home studio",
+    "url": "https://www.genelec.com/how-to-build-a-home-studio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "At some spots the direct sound and the reflected sound cancel each other."
+  ],
+  "other_causes": [
+   {
+    "cause": "The speakers stand far from the wall behind them",
+    "how_to_tell": "There is a gap you could walk through",
+    "what_to_do": "Move them close to the wall, says Genelec"
+   }
+  ],
+  "see_rows": [
+   "trv-boomy",
+   "trv-mixwrong"
+  ],
+  "more_sources": [
+   "https://www.genelec.com/monitor-placement",
+   "https://www.genelec.com/how-to-build-a-home-studio"
+  ]
+ },
+ {
+  "id": "trv-boomy",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-boomy",
+  "symptom": "Bass is boomy and some notes jump out",
+  "likely_cause": "You are close to a wall, or bass is building up in the corners",
+  "first_try": "Sit at least 1 m from the walls",
+  "next_try": "Put bass traps in the corners",
+  "sources": [
+   {
+    "title": "Genelec: how to place studio monitors",
+    "url": "https://www.genelec.com/monitor-placement",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Auralex: home studio",
+    "url": "https://auralex.com/home-studio/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixdown: acoustic treatment basics",
+    "url": "https://mixdownmag.com.au/features/mixdown-explains-acoustic-treatment-basics",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Bass is loudest at the walls and in the corners."
+  ],
+  "other_causes": [
+   {
+    "cause": "The desk is ringing",
+    "how_to_tell": "A hand on the desk feels it",
+    "what_to_do": "Put the speakers on stands"
+   }
+  ],
+  "see_rows": [
+   "trv-nobass",
+   "ms-nextdoor"
+  ],
+  "more_sources": [
+   "https://www.genelec.com/monitor-placement",
+   "https://mixdownmag.com.au/features/mixdown-explains-acoustic-treatment-basics"
+  ]
+ },
+ {
+  "id": "trv-mixwrong",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-mixwrong",
+  "symptom": "It sounds right at home and wrong in the club",
+  "likely_cause": "A small room gives a false picture of the bass",
+  "first_try": "Compare with a bought track you know in both places",
+  "next_try": "Fix the seat and speakers first. See the rows here",
+  "sources": [
+   {
+    "title": "Genelec: how to build a home studio",
+    "url": "https://www.genelec.com/how-to-build-a-home-studio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixdown: acoustic treatment basics",
+    "url": "https://mixdownmag.com.au/features/mixdown-explains-acoustic-treatment-basics",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Genelec says very small rooms make it hard to judge the lows."
+  ],
+  "see_rows": [
+   "trv-nobass",
+   "co-home-fine"
+  ],
+  "more_to_try": [
+   "Room EQ Wizard is free and measures the room with a microphone."
+  ],
+  "more_sources": [
+   "https://www.genelec.com/how-to-build-a-home-studio",
+   "https://mixdownmag.com.au/features/mixdown-explains-acoustic-treatment-basics"
+  ]
+ },
+ {
+  "id": "trv-smallroom",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-smallroom",
+  "symptom": "You can choose a room for the decks and speakers",
+  "likely_cause": "Tiny and square rooms are the worst for bass",
+  "first_try": "Pick a larger room that is longer than it is wide",
+  "next_try": "Set up in one end third of it",
+  "sources": [
+   {
+    "title": "Genelec: how to build a home studio",
+    "url": "https://www.genelec.com/how-to-build-a-home-studio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-monplace",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-monplace",
+  "symptom": "You do not know where to put the monitors",
+  "likely_cause": "-",
+  "first_try": "Make a triangle with equal sides. Speakers at ear height, both aimed at you",
+  "next_try": "Same distance to the wall on the left and on the right",
+  "sources": [
+   {
+    "title": "Genelec: how to place studio monitors",
+    "url": "https://www.genelec.com/monitor-placement",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Even sides give an even picture from left to right."
+  ],
+  "other_causes": [
+   {
+    "cause": "The speakers are higher than your ears",
+    "how_to_tell": "You look up at them",
+    "what_to_do": "Tilt them down, but by no more than 15 degrees"
+   }
+  ],
+  "see_rows": [
+   "trv-monwall"
+  ],
+  "more_to_try": [
+   "Do not sit in the exact center of the room."
+  ],
+  "more_sources": [
+   "https://www.genelec.com/monitor-placement"
+  ]
+ },
+ {
+  "id": "trv-monwall",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-monwall",
+  "symptom": "How far should monitors be from the wall behind them?",
+  "likely_cause": "Advice differs",
+  "first_try": "Genelec says close to the wall, under 60 cm, if you have no subwoofer",
+  "next_try": "Auralex says away from walls. Try both and listen",
+  "sources": [
+   {
+    "title": "Genelec: how to build a home studio",
+    "url": "https://www.genelec.com/how-to-build-a-home-studio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Auralex: home studio",
+    "url": "https://auralex.com/home-studio/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-echo",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-echo",
+  "symptom": "The room rings when you clap",
+  "likely_cause": "Hard, bare walls",
+  "first_try": "Rugs, curtains and panels",
+  "next_try": "Put panels where a mirror on the side wall would show you the speaker",
+  "sources": [
+   {
+    "title": "Genelec: how to build a home studio",
+    "url": "https://www.genelec.com/how-to-build-a-home-studio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixdown: acoustic treatment basics",
+    "url": "https://mixdownmag.com.au/features/mixdown-explains-acoustic-treatment-basics",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sound goes off the side walls and reaches you just after the speaker."
+  ],
+  "other_causes": [
+   {
+    "cause": "The ceiling is bare and low",
+    "how_to_tell": "It rings above your head",
+    "what_to_do": "Hang a panel over your seat"
+   }
+  ],
+  "see_rows": [
+   "trv-boomy"
+  ],
+  "more_to_try": [
+   "Sit still and let a friend move a mirror along the wall. Mark each place where you see a speaker."
+  ],
+  "more_sources": [
+   "https://mixdownmag.com.au/features/mixdown-explains-acoustic-treatment-basics"
+  ]
+ },
+ {
+  "id": "trv-krkpulse",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-krkpulse",
+  "symptom": "KRK Rokit G4 monitor is silent and the logo pulses",
+  "likely_cause": "It is in standby after 30 minutes of quiet",
+  "first_try": "Turn the source down, then play. It wakes up",
+  "next_try": "Turn standby off in the SETUP menu",
+  "sources": [
+   {
+    "title": "KRK ROKIT G4 user manual",
+    "url": "https://m.media-amazon.com/images/I/B1hS6d17eHL.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "KRK says to bring the volume up slowly after standby, so the first sound is not a jump."
+  ],
+  "other_causes": [
+   {
+    "cause": "The power is off at the wall",
+    "how_to_tell": "The logo is dark",
+    "what_to_do": "Check the mains lead"
+   }
+  ],
+  "see_rows": [
+   "trv-krkhot"
+  ],
+  "more_sources": [
+   "https://m.media-amazon.com/images/I/B1hS6d17eHL.pdf",
+   "https://www.krkmusic.com/Support/Troubleshooting"
+  ]
+ },
+ {
+  "id": "trv-krkhot",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-krkhot",
+  "symptom": "KRK monitor cut out after hours of loud playing",
+  "likely_cause": "It may have overheated",
+  "first_try": "Turn it off and leave it for 30 minutes",
+  "next_try": "Play quieter. If it does it again, service",
+  "sources": [
+   {
+    "title": "KRK: FAQ and troubleshooting",
+    "url": "https://www.krkmusic.com/Support/Troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Feel the back plate. If it is hot, the protection has shut it down."
+  ],
+  "other_causes": [
+   {
+    "cause": "The fuse has blown",
+    "how_to_tell": "The light stays dark when it is cool",
+    "what_to_do": "A technician or the dealer"
+   }
+  ],
+  "see_rows": [
+   "trv-monselect"
+  ],
+  "when_to_stop": [
+   "If it still does not play after it cools, send it to the dealer or KRK."
+  ],
+  "more_sources": [
+   "https://www.krkmusic.com/Support/Troubleshooting"
+  ]
+ },
+ {
+  "id": "trv-monhiss",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-monhiss",
+  "symptom": "Hiss from the monitors with no music",
+  "likely_cause": "The gain before the speaker is set wrong, or the source is noisy",
+  "first_try": "Unplug the signal cable from the monitor. If the hiss goes, it comes from the source",
+  "next_try": "See hiss",
+  "sources": [
+   {
+    "title": "KRK: FAQ and troubleshooting",
+    "url": "https://www.krkmusic.com/Support/Troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "KRK says to listen to the source on headphones, to see if the noise is there already."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a hum, not a hiss",
+    "how_to_tell": "A low note",
+    "what_to_do": "Look for dimmers, neon signs and screens on the same power"
+   }
+  ],
+  "see_rows": [
+   "hb-hiss"
+  ],
+  "more_sources": [
+   "https://www.krkmusic.com/Support/Troubleshooting"
+  ]
+ }
+]

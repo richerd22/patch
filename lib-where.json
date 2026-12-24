@@ -1,0 +1,128 @@
+[
+ {
+  "id": "lib-w-rb",
+  "url": "https://patch.cold.fyi/music-files/#lib-w-rb",
+  "program": "rekordbox",
+  "copy_this": "File, Library, Backup Library. Say Yes to music files if you want them in it",
+  "it_leaves_out": "The music, if you say No",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-w-se",
+  "url": "https://patch.cold.fyi/music-files/#lib-w-se",
+  "program": "Serato",
+  "copy_this": "The _Serato_ folder inside Music, and the one on each external drive",
+  "it_leaves_out": "The music files",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-w-tr",
+  "url": "https://patch.cold.fyi/music-files/#lib-w-tr",
+  "program": "Traktor",
+  "copy_this": "Documents, Native Instruments, the Traktor folder with the highest number",
+  "it_leaves_out": "The music files, and the samples, recordings and remix sets in Music, Traktor",
+  "sources": [
+   {
+    "title": "Traktor: transfer to another computer",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879391-how-to-transfer-traktor-collections-playlists-and-settings-to-another-computer",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-w-en",
+  "url": "https://patch.cold.fyi/music-files/#lib-w-en",
+  "program": "Engine DJ",
+  "copy_this": "Preferences, Library, Backup. Or the Engine Library folder inside Music",
+  "it_leaves_out": "Libraries on external drives",
+  "sources": [
+   {
+    "title": "Engine DJ - Fixing and Preventing Engine Library Corruption",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000815206",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-w-vdj",
+  "url": "https://patch.cold.fyi/music-files/#lib-w-vdj",
+  "program": "VirtualDJ",
+  "copy_this": "Browser Options, Database, Create Database Backup",
+  "it_leaves_out": "The music files",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ wiki: how to transfer to a new computer",
+    "url": "https://virtualdj.com/wiki/How%20to%20Transfer%20To%20A%20New%20Computer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-w-dy",
+  "url": "https://patch.cold.fyi/music-files/#lib-w-dy",
+  "program": "djay",
+  "copy_this": "Music, djay, Backups. It makes one a day and keeps ten",
+  "it_leaves_out": "The music files",
+  "sources": [
+   {
+    "title": "Algoriddim: What to do if djay reports an error with the Media Library database",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/djay-media-library-database-error",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-w-mx",
+  "url": "https://patch.cold.fyi/music-files/#lib-w-mx",
+  "program": "Mixxx",
+  "copy_this": "The whole settings folder. Preferences, Library, Open Mixxx Settings Directory",
+  "it_leaves_out": "The music files",
+  "sources": [
+   {
+    "title": "Mixxx manual: library backup",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/appendix/settings_directory",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-w-lx",
+  "url": "https://patch.cold.fyi/music-files/#lib-w-lx",
+  "program": "Lexicon",
+  "copy_this": "Backup, Database Backup, Create Database Backup",
+  "it_leaves_out": "The music files. Lexicon deletes its own backups after a month unless you move or rename them",
+  "sources": [
+   {
+    "title": "Lexicon manual: database backup",
+    "url": "https://www.lexicondj.com/manual/database-backup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

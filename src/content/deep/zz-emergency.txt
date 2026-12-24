@@ -1,0 +1,50 @@
+@em-cpr
+why: Check first. Shake their shoulders gently and ask loudly if they are ok. Head back, chin up, then look and listen for normal breathing for up to 10 seconds. {em-sjacpr}
+fix: Put them on their back on a firm floor. Kneel close, arms straight, shoulders over your hands. {em-hdau em-sjacpr}
+fix: Trained and willing: 30 pushes, then 2 breaths, and repeat. If not, keep pushing without a break. {em-sjacpr}
+fix: Swap with a helper every one to two minutes, with as short a gap as you can. {em-sjacpr}
+fix: Keep going until help takes over, they start to breathe normally, or you are too exhausted. {em-sjacpr}
+see: em-aed pp-nowake
+
+@em-aed
+fix: No AED to hand: the operator can tell a helper where the nearest one is. {em-sjacpr}
+stop: On your own, do not leave the person to go and look for one. {em-sjacpr em-hdau}
+see: em-cpr
+
+@em-heart
+why: It can also be short breath, feeling sick, sweating, something like indigestion, or pale, blue or gray skin. On brown or black skin, look at the palms. {em-nhsha}
+fix: They have angina and their own GTN spray: they take it. {em-nhsha}
+fix: Keep checking that they answer you and are breathing. {em-nhsha}
+stop: They do not drive themselves to hospital. {em-nhsha}
+see: em-cpr em-aed
+
+@em-stroke
+why: Remember FAST: face, arms, speech, time to call. Ask them to smile, raise both arms and say their name. {em-nhsstsym em-sjast}
+also: Other signs :: Sudden numbness down one side, blurred sight, a severe headache, dizziness or confusion :: Call for these too {em-nhsstsym}
+fix: Keep them comfortable and keep watching how well they respond. {em-sjast}
+see: em-cpr
+
+@em-heatstroke
+why: It can follow heat exhaustion, when the sweating stops. {em-sjahs}
+also: Heat exhaustion :: Dizzy, sick, sweating a lot, skin pale and clammy :: Cool them and give water. Not better after 30 minutes: call {on-nhs-heat}
+fix: Cold packs, wrapped in a cloth, under the armpits and on the neck. {on-nhs-heat}
+fix: They pass out: on their side, and tell the ambulance service. {on-nhs-heat}
+see: on-heat on-seizure pp-od
+
+@em-hypo
+why: Other signs are hunger, dizziness, tingling lips and blurred sight. {em-nhshypo}
+fix: They check their blood sugar after 10 to 15 minutes. Still low: the same again. Better: something like biscuits or a sandwich. {em-nhshypo}
+fix: Passed out, and there is a glucagon injection that you know how to use: give it. {em-nhshypo}
+fix: They have been drinking alcohol and are not responding normally: call. {em-nhshypo}
+see: pp-nowake on-seizure
+
+@em-nose
+fix: Breathe through the mouth. {em-nhsnose}
+stop: They feel weak or dizzy, have trouble breathing, or swallow so much blood that they are sick: hospital. {em-nhsnose}
+
+@em-ankle
+fix: Ice again every 2 to 3 hours. {em-nhssprain}
+
+@em-break
+fix: Ice in a towel for up to 20 minutes. Bleeding: press on it with a clean pad. {em-nhsbone}
+stop: No food or drink, in case they need an operation. {em-nhsbone}

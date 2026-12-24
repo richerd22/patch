@@ -1,0 +1,62 @@
+[
+ {
+  "id": "lib-k-rb",
+  "url": "https://patch.cold.fyi/music-files/#lib-k-rb",
+  "program": "rekordbox",
+  "setting": "Preferences, View, Display Type, Key display format",
+  "shows": "Classic, or Alphanumeric such as 1A",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-k-en",
+  "url": "https://patch.cold.fyi/music-files/#lib-k-en",
+  "program": "Engine DJ",
+  "setting": "Preferences, key notation",
+  "shows": "Sharps, Flats, Open Key, Camelot",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-k-mx",
+  "url": "https://patch.cold.fyi/music-files/#lib-k-mx",
+  "program": "Mixxx",
+  "setting": "Preferences, Key Detection, Key Notation",
+  "shows": "The names you choose",
+  "sources": [
+   {
+    "title": "Mixxx manual: key detection",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/preferences/key_detection",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-k-lx",
+  "url": "https://patch.cold.fyi/music-files/#lib-k-lx",
+  "program": "Lexicon",
+  "setting": "Settings, General, Key format",
+  "shows": "Alphanumeric, Open Key, musical key or your own",
+  "sources": [
+   {
+    "title": "Lexicon manual: key conversion",
+    "url": "https://www.lexicondj.com/manual/key-conversion",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

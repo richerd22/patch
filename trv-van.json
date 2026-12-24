@@ -1,0 +1,149 @@
+[
+ {
+  "id": "trv-overnight",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-overnight",
+  "symptom": "You want to leave the gear in the van overnight",
+  "likely_cause": "Police advice is not to",
+  "first_try": "Carry it into the room",
+  "next_try": "If you must, park with the doors against a wall, in the light and in view of a camera",
+  "sources": [
+   {
+    "title": "National Business Crime Centre (UK police): tool theft",
+    "url": "https://nbcc.police.uk/images/crime-prevention/pdfs/tool-theft-crime-prevention.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avon and Somerset Police: delivery vehicle or van",
+    "url": "https://www.avonandsomerset.police.uk/crime-prevention-advice/keep-your-vehicles-safe/delivery-vehicle-or-van/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK's business crime center says hotel car parks are a target."
+  ],
+  "other_causes": [
+   {
+    "cause": "There is no room for it inside",
+    "how_to_tell": "It will not go up the stairs",
+    "what_to_do": "Fix a lockable steel box to the vehicle floor"
+   }
+  ],
+  "see_rows": [
+   "aft-dm-car",
+   "pp-stolen"
+  ],
+  "more_sources": [
+   "https://nbcc.police.uk/images/crime-prevention/pdfs/tool-theft-crime-prevention.pdf"
+  ]
+ },
+ {
+  "id": "trv-fob",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-fob",
+  "symptom": "You press the lock button and walk away",
+  "likely_cause": "It may not have locked. Thieves can use a stolen locking signal",
+  "first_try": "Pull each door by hand",
+  "next_try": "Fit an extra lock and an alarm that does not use the same remote",
+  "sources": [
+   {
+    "title": "National Business Crime Centre (UK police): tool theft",
+    "url": "https://nbcc.police.uk/images/crime-prevention/pdfs/tool-theft-crime-prevention.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The center also warns of signal jammers that stop the lock from working."
+  ],
+  "other_causes": [
+   {
+    "cause": "The lock itself is faulty",
+    "how_to_tell": "It fails at home too",
+    "what_to_do": "Get it repaired now"
+   }
+  ],
+  "see_rows": [
+   "trv-overnight"
+  ],
+  "more_sources": [
+   "https://nbcc.police.uk/images/crime-prevention/pdfs/tool-theft-crime-prevention.pdf"
+  ]
+ },
+ {
+  "id": "trv-serials",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-serials",
+  "symptom": "Gear is stolen and you have no serial numbers",
+  "likely_cause": "-",
+  "first_try": "Look on receipts, boxes and old photos",
+  "next_try": "Tonight, write down and photograph every serial number. Mark and register the gear",
+  "sources": [
+   {
+    "title": "National Business Crime Centre (UK police): tool theft",
+    "url": "https://nbcc.police.uk/images/crime-prevention/pdfs/tool-theft-crime-prevention.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avon and Somerset Police: delivery vehicle or van",
+    "url": "https://www.avonandsomerset.police.uk/crime-prevention-advice/keep-your-vehicles-safe/delivery-vehicle-or-van/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Police often find stolen gear and cannot tell whose it is."
+  ],
+  "see_rows": [
+   "trv-insproof",
+   "pp-stolen"
+  ],
+  "more_sources": [
+   "https://nbcc.police.uk/images/crime-prevention/pdfs/tool-theft-crime-prevention.pdf"
+  ]
+ },
+ {
+  "id": "trv-coldvan",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-coldvan",
+  "symptom": "Gear sat in a freezing van",
+  "likely_cause": "AlphaTheta lists +5 to +35 C for its players, with no condensation",
+  "first_try": "Do not switch it on yet",
+  "next_try": "See cold gear in a warm room",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-tourcopy",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-tourcopy",
+  "symptom": "One laptop holds the whole show",
+  "likely_cause": "-",
+  "first_try": "Copy the show and music to a second drive each night",
+  "next_try": "Keep three copies, on two kinds of media, one away from the van",
+  "sources": [
+   {
+    "title": "US-CERT: data backup options",
+    "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

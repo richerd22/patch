@@ -1,0 +1,326 @@
+[
+ {
+  "id": "trv-plugfit",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-plugfit",
+  "symptom": "The plug does not fit the wall",
+  "likely_cause": "Plug shapes differ",
+  "first_try": "Read the label on the gear first. \"INPUT 100-240 V\" needs only a plug adapter",
+  "next_try": "If it shows one voltage, stop. See the next row",
+  "sources": [
+   {
+    "title": "World Standards: electricity information for travelers",
+    "url": "https://www.worldstandards.eu/electricity/information-for-travellers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-onevolt",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-onevolt",
+  "symptom": "The label shows one voltage only, such as 120 V, and the wall is 230 V",
+  "likely_cause": "It is not made for this voltage. It may be destroyed",
+  "first_try": "Do not plug it in",
+  "next_try": "Rent one made for this country, or use a transformer rated for it",
+  "sources": [
+   {
+    "title": "AAA: power abroad",
+    "url": "https://www.ace.aaa.com/content/ace-www/en/travel/advocacy/power-abroad.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "World Standards: electricity information for travelers",
+    "url": "https://www.worldstandards.eu/electricity/information-for-travellers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "100 to 120 V is used in the US, Canada, Mexico, Japan and some others. Most other places have 220 to 240 V."
+  ],
+  "see_rows": [
+   "trv-monselect",
+   "trv-turntable"
+  ],
+  "when_to_stop": [
+   "If it was plugged into the wrong voltage, leave it off until service has checked it."
+  ],
+  "more_sources": [
+   "https://www.ace.aaa.com/content/ace-www/en/travel/advocacy/power-abroad.html",
+   "https://www.krkmusic.com/Support/Troubleshooting"
+  ]
+ },
+ {
+  "id": "trv-adapteronly",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-adapteronly",
+  "symptom": "You used a travel adapter and the gear died",
+  "likely_cause": "An adapter changes the shape of the plug and not the voltage",
+  "first_try": "Unplug it and leave it off",
+  "next_try": "Have the maker's service check it before you use it again",
+  "sources": [
+   {
+    "title": "World Standards: electricity information for travelers",
+    "url": "https://www.worldstandards.eu/electricity/information-for-travellers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AAA: power abroad",
+    "url": "https://www.ace.aaa.com/content/ace-www/en/travel/advocacy/power-abroad.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "KRK: FAQ and troubleshooting",
+    "url": "https://www.krkmusic.com/Support/Troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The adapter has no parts that change voltage."
+  ],
+  "other_causes": [
+   {
+    "cause": "Only the fuse blew",
+    "how_to_tell": "No smell, no smoke",
+    "what_to_do": "A technician can check it. If it blows again, it needs repair"
+   }
+  ],
+  "see_rows": [
+   "trv-onevolt"
+  ],
+  "when_to_stop": [
+   "Do not open it."
+  ],
+  "more_sources": [
+   "https://www.worldstandards.eu/electricity/information-for-travellers/",
+   "https://www.krkmusic.com/Support/Troubleshooting",
+   "https://imagescdn.juno.co.uk/manual/825535-01U.pdf"
+  ]
+ },
+ {
+  "id": "trv-convmusic",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-convmusic",
+  "symptom": "A small travel converter came with your adapter. Can it run a mixer?",
+  "likely_cause": "Those are for hair dryers and the like, for an hour or two",
+  "first_try": "No. Do not use it",
+  "next_try": "Electronics need a transformer, unless the label says 100-240 V",
+  "sources": [
+   {
+    "title": "World Standards: electricity information for travelers",
+    "url": "https://www.worldstandards.eu/electricity/information-for-travellers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The page says converters are for simple heaters and motors, and transformers are for anything with a chip."
+  ],
+  "other_causes": [
+   {
+    "cause": "Your charger already says 100-240 V",
+    "how_to_tell": "Read the small print on it",
+    "what_to_do": "Then you need only the plug adapter"
+   }
+  ],
+  "see_rows": [
+   "trv-transize"
+  ],
+  "more_sources": [
+   "https://www.worldstandards.eu/electricity/information-for-travellers/"
+  ]
+ },
+ {
+  "id": "trv-transize",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-transize",
+  "symptom": "The transformer gets hot or cuts out",
+  "likely_cause": "It is too small",
+  "first_try": "Unplug it",
+  "next_try": "Add up the watts and choose one rated at least 25% higher",
+  "sources": [
+   {
+    "title": "World Standards: electricity information for travelers",
+    "url": "https://www.worldstandards.eu/electricity/information-for-travellers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The extra 25 percent leaves room for heat."
+  ],
+  "other_causes": [
+   {
+    "cause": "The transformer is right and the frequency is wrong",
+    "how_to_tell": "A motor runs at the wrong speed",
+    "what_to_do": "A transformer does not change 50 or 60 Hz"
+   }
+  ],
+  "see_rows": [
+   "trv-onevolt"
+  ],
+  "more_sources": [
+   "https://www.worldstandards.eu/electricity/information-for-travellers/"
+  ]
+ },
+ {
+  "id": "trv-monselect",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-monselect",
+  "symptom": "A powered speaker is dead after you moved country",
+  "likely_cause": "Its voltage selector may be set wrong, and the fuse may have blown",
+  "first_try": "Unplug it",
+  "next_try": "Have the maker's service or a qualified technician check the setting and the fuse. Never fit a bigger fuse",
+  "sources": [
+   {
+    "title": "KRK: FAQ and troubleshooting",
+    "url": "https://www.krkmusic.com/Support/Troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "KRK says a fuse can blow when the wall voltage is higher than the one selected."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is only in standby",
+    "how_to_tell": "The logo pulses",
+    "what_to_do": "Play something through it"
+   }
+  ],
+  "see_rows": [
+   "trv-krkpulse"
+  ],
+  "when_to_stop": [
+   "If the new fuse blows too, stop. KRK wants it back at the dealer or in service."
+  ],
+  "more_sources": [
+   "https://www.krkmusic.com/Support/Troubleshooting",
+   "https://m.media-amazon.com/images/I/B1hS6d17eHL.pdf"
+  ]
+ },
+ {
+  "id": "trv-turntable",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-turntable",
+  "symptom": "You want to take a turntable abroad",
+  "likely_cause": "The voltage must match the one printed on it",
+  "first_try": "Check the label. The Technics SL-1200MK7 manual lists 110 to 240 V",
+  "next_try": "If yours shows one voltage and it does not match, rent one there",
+  "sources": [
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-playersok",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-playersok",
+  "symptom": "Will the club players run in any country?",
+  "likely_cause": "-",
+  "first_try": "The CDJ-3000X, XDJ-AZ, XDJ-RX3 and OPUS-QUAD take 110 to 240 V",
+  "next_try": "You need the right mains lead, not a transformer",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AZ manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AZ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-RX3 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RX3_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-badadapter",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-badadapter",
+  "symptom": "A cheap adapter is loose, hot or sparks",
+  "likely_cause": "Unsafe adapters are sold. Some have been recalled for shock and fire",
+  "first_try": "Stop using it at once",
+  "next_try": "Take it back to the seller. Check your country's recall list",
+  "sources": [
+   {
+    "title": "CCPC (Ireland): summer safety warning on travel adaptors",
+    "url": "https://www.ccpc.ie/consumers/2023/05/16/a-summer-safety-warning-on-travel-adaptors/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "UK OPSS: product recall, universal travel adaptor 931E",
+    "url": "https://assets.publishing.service.gov.uk/media/6a3d29cb30b491f55b3c49e7/2601-0268-product-recall-universal-travel-adaptor-931E.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: recall, AU/UK/EU to US travel adaptor",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-au-slash-uk-slash-eu-to-us-travel-adaptor-2012-0206",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK recalled one universal adapter because its shutters did not cover live parts."
+  ],
+  "other_causes": [
+   {
+    "cause": "Too much is plugged into it",
+    "how_to_tell": "It is hot with a big load",
+    "what_to_do": "Adapters are for small loads and short use"
+   }
+  ],
+  "see_rows": [
+   "trv-adstrip"
+  ],
+  "when_to_stop": [
+   "Do not touch it if it is broken or bare metal shows."
+  ],
+  "more_sources": [
+   "https://assets.publishing.service.gov.uk/media/6a3d29cb30b491f55b3c49e7/2601-0268-product-recall-universal-travel-adaptor-931E.pdf",
+   "https://www.ccpc.ie/consumers/2023/05/16/a-summer-safety-warning-on-travel-adaptors/"
+  ]
+ },
+ {
+  "id": "trv-adstrip",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-adstrip",
+  "symptom": "You want to run a power strip from a travel adapter",
+  "likely_cause": "The adapter is for small loads and short use. This can start a fire",
+  "first_try": "Do not do it",
+  "next_try": "Ask the venue for a local power strip",
+  "sources": [
+   {
+    "title": "CCPC (Ireland): summer safety warning on travel adaptors",
+    "url": "https://www.ccpc.ie/consumers/2023/05/16/a-summer-safety-warning-on-travel-adaptors/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Ireland's product safety office says no to always-on gear and extension leads on an adapter."
+  ],
+  "see_rows": [
+   "trv-badadapter"
+  ],
+  "more_sources": [
+   "https://www.ccpc.ie/consumers/2023/05/16/a-summer-safety-warning-on-travel-adaptors/"
+  ]
+ }
+]

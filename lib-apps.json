@@ -1,0 +1,92 @@
+[
+ {
+  "id": "lib-p-rb",
+  "url": "https://patch.cold.fyi/music-files/#lib-p-rb",
+  "program": "rekordbox 7",
+  "plays": "MP3, AAC, WAV, AIFF, Apple Lossless, FLAC. Lossless up to 24-bit, 192 kHz",
+  "will_not_play_or_limits": "Copy protected files may not play",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-p-se",
+  "url": "https://patch.cold.fyi/music-files/#lib-p-se",
+  "program": "Serato DJ Pro, from an older manual",
+  "plays": "MP3, Ogg, M4A, FLAC, AIFF, WAV. AAC on Mac. Apple Lossless on Mac and Windows 10",
+  "will_not_play_or_limits": "DRM, over 48 kHz, 2 GB or more, WAV that is not PCM",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-p-tr",
+  "url": "https://patch.cold.fyi/music-files/#lib-p-tr",
+  "program": "Traktor Pro 4",
+  "plays": "MP3, M4A (AAC), WAV, AIFF, FLAC, Ogg Vorbis",
+  "will_not_play_or_limits": "DRM and WMA",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-p-en",
+  "url": "https://patch.cold.fyi/music-files/#lib-p-en",
+  "program": "Engine DJ",
+  "plays": "AAC, M4A, MP4, MP3 32 to 320 kbps, Ogg Vorbis, FLAC, Apple Lossless, WAV and AIFF up to 192 kHz",
+  "will_not_play_or_limits": "DRM files are not added",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-p-vdj",
+  "url": "https://patch.cold.fyi/music-files/#lib-p-vdj",
+  "program": "VirtualDJ",
+  "plays": "MP3, WAV, WMA, Ogg, M4A, AAC, AIFF, FLAC, MPC, APE and many video types",
+  "will_not_play_or_limits": "-",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-p-mx",
+  "url": "https://patch.cold.fyi/music-files/#lib-p-mx",
+  "program": "Mixxx",
+  "plays": "FLAC, WAV, AIFF, MP3, Ogg Vorbis, AAC, Opus",
+  "will_not_play_or_limits": "DRM files. AAC is off by default on Linux",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

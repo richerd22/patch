@@ -536,7 +536,7 @@ def hub():
 <div class="btns" role="group" aria-label="Common symptoms">{btn}</div>
 <p class="cnt" id="cnt" aria-live="polite"></p><div id="res"></div><div id="recent"></div>
 <noscript><p>Search needs JavaScript. The chapters below do not.</p></noscript></div>
-<p class="start"><a href="/{first['slug']}/">No idea where to look? {E(first['title'])}.</a></p><p class="own">You decide what to touch, and it is at your own risk. Somebody hurt or something burning: call your local emergency number first. <a href="/use/">Before you use this</a></p><p class="off" id="off" hidden>Saved on this device. It opens with no signal.</p></section>
+<p class="start"><a href="/{first['slug']}/">No idea where to look? {E(first['title'])}.</a></p><p class="own">You decide what to touch, and it is at your own risk. Somebody hurt or something burning: call your local emergency number first. <a href="/odd-nights/#em-now">Somebody is hurt</a> <a href="/use/">Before you use this</a></p><p class="off" id="off" hidden>Saved on this device. It opens with no signal.</p></section>
 <section class="back">{tracklist()}
 <p class="stats"><b>{NROWS}</b> rows · <b>{len(tables)}</b> tables · <b>{len(sections)}</b> pages · <b>{len(nsrc)}</b> sources, each opened before it was cited · as of {ASOF}</p></section>
 <script type="application/json" id="rows-data" data-src="/find.json?v={hashlib.sha256(idx.encode()).hexdigest()[:10]}">{js_json(chap)}</script>

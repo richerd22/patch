@@ -1,0 +1,200 @@
+[
+ {
+  "id": "trv-deadstick",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-deadstick",
+  "symptom": "Your stick is dead and you are far from home",
+  "likely_cause": "Sticks fail",
+  "first_try": "Use the second stick",
+  "next_try": "Get your music down again from the stores. See bought tracks",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: help, I need to play on CDJs",
+    "url": "https://www.digitaldjtips.com/help-i-need-to-play-on-cdjs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-unkdeck",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-unkdeck",
+  "symptom": "You do not know what decks they have",
+  "likely_cause": "-",
+  "first_try": "Ask for the model and look up what it plays",
+  "next_try": "Bring two sticks with the same music. FAT32 is on the list of every CDJ manual we read",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: using CDJs for the first time",
+    "url": "https://www.digitaldjtips.com/using-cdjs-for-the-first-time-5-tips-for-controller-djs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer: CDJ-850 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_850_DRB1645A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer: CDJ-900NXS operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-2000NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Digital DJ Tips says to plan for old, simple, half-broken gear."
+  ],
+  "other_causes": [
+   {
+    "cause": "They have the newest decks only",
+    "how_to_tell": "The CDJ-3000X or CDJ-1500X",
+    "what_to_do": "The stick needs OneLibrary on it"
+   }
+  ],
+  "see_rows": [
+   "us-onelib",
+   "us-exfat",
+   "lib-which"
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/using-cdjs-for-the-first-time-5-tips-for-controller-djs/",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-7/"
+  ]
+ },
+ {
+  "id": "trv-nolink",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-nolink",
+  "symptom": "Your stick shows on one deck and not on the other",
+  "likely_cause": "The link cable is missing. Decks can be used without it",
+  "first_try": "Put your second stick in the other deck",
+  "next_try": "Go to decks not linked if you want it fixed",
+  "sources": [
+   {
+    "title": "Crossfader: differences between controllers and CDJs",
+    "url": "https://wearecrossfader.co.uk/blog/cdjs-vs-controllers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The link cable carries the stick's tracks, the tempo and the waveforms from one deck to the other."
+  ],
+  "see_rows": [
+   "us-noplaylist"
+  ],
+  "more_sources": [
+   "https://wearecrossfader.co.uk/blog/cdjs-vs-controllers/"
+  ]
+ },
+ {
+  "id": "trv-nudge",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-nudge",
+  "symptom": "You nudge the jog wheel and it does not react the way your controller does",
+  "likely_cause": "The wheel on a CDJ works in another way",
+  "first_try": "Use short, sharp nudges",
+  "next_try": "Practice it on real decks if you can",
+  "sources": [
+   {
+    "title": "Crossfader: differences between controllers and CDJs",
+    "url": "https://wearecrossfader.co.uk/blog/cdjs-vs-controllers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Most controllers react the same however fast you turn the wheel. On a CDJ you have to move it faster than the track plays, as on a turntable."
+  ],
+  "see_rows": [
+   "ct2-practice"
+  ],
+  "more_sources": [
+   "https://wearecrossfader.co.uk/blog/cdjs-vs-controllers/"
+  ]
+ },
+ {
+  "id": "trv-hotgo",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-hotgo",
+  "symptom": "You press a hot cue on a club deck and it plays out loud",
+  "likely_cause": "On these decks a hot cue starts at once",
+  "first_try": "Practice this before the gig",
+  "next_try": "Bring the fader down first",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: help, I need to play on CDJs",
+    "url": "https://www.digitaldjtips.com/help-i-need-to-play-on-cdjs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The button does not wait at the point. It starts to play from it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Tracks take longer to find",
+    "how_to_tell": "The screen is smaller and you turn a knob",
+    "what_to_do": "Make short lists before the gig"
+   }
+  ],
+  "see_rows": [
+   "us-cuegone"
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/help-i-need-to-play-on-cdjs/"
+  ]
+ },
+ {
+  "id": "trv-streamout",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-streamout",
+  "symptom": "The tracks in your app are streams and will not export",
+  "likely_cause": "Streamed tracks cannot go on a stick",
+  "first_try": "Buy the ones you need",
+  "next_try": "Ask if the club decks have internet and your service",
+  "sources": [
+   {
+    "title": "Crossfader: differences between controllers and CDJs",
+    "url": "https://wearecrossfader.co.uk/blog/cdjs-vs-controllers/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-roam",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-roam",
+  "symptom": "Phone bill abroad, or no data",
+  "likely_cause": "Roaming may cost more or be off",
+  "first_try": "Read the text you get when you cross the border",
+  "next_try": "In the EU you pay what you pay at home, within fair use. Elsewhere ask your provider",
+  "sources": [
+   {
+    "title": "Your Europe: roaming",
+    "url": "https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_en.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Within the EU you should get a text when you cross a border, with the prices and the fair use rule."
+  ],
+  "see_rows": [
+   "tab-lowq"
+  ],
+  "more_sources": [
+   "https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_en.htm"
+  ]
+ }
+]

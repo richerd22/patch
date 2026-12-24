@@ -1,0 +1,409 @@
+[
+ {
+  "id": "lib-dbl-vdj",
+  "url": "https://patch.cold.fyi/music-files/#lib-dbl-vdj",
+  "symptom": "VirtualDJ shows half or double BPM",
+  "likely_cause": "It counted half or double",
+  "first_try": "Right-click TAP, then /2 or x2",
+  "next_try": "Tap TAP 4 times on the beat",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: incorrect BPM",
+    "url": "https://virtualdj.com/wiki/Incorrect%20BPM.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "VirtualDJ says no program gets every song right."
+  ],
+  "other_causes": [
+   {
+    "cause": "The tempo changes in the song",
+    "how_to_tell": "Tapping gives a new number each time",
+    "what_to_do": "Use the BPM Editor"
+   }
+  ],
+  "see_rows": [
+   "sw2-double",
+   "lib-dbl-mx"
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/Incorrect%20BPM.html"
+  ]
+ },
+ {
+  "id": "lib-dbl-mx",
+  "url": "https://patch.cold.fyi/music-files/#lib-dbl-mx",
+  "symptom": "Mixxx shows half or double BPM",
+  "likely_cause": "It counted half or double",
+  "first_try": "Right-click the track, Change BPM, 50% or 200%",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Change BPM also has 66, 75, 133 and 150 percent, for other wrong counts."
+  ],
+  "other_causes": [
+   {
+    "cause": "Many songs are wrong",
+    "how_to_tell": "It is not one track",
+    "what_to_do": "Change the analyzer settings and analyze again"
+   }
+  ],
+  "see_rows": [
+   "sw2-double",
+   "lib-smalldrift"
+  ],
+  "more_to_try": [
+   "Lock the BPM once it is right, so nobody changes it."
+  ],
+  "more_sources": [
+   "https://manual.mixxx.org/2.5/en/chapters/library"
+  ]
+ },
+ {
+  "id": "lib-dbl-dy",
+  "url": "https://patch.cold.fyi/music-files/#lib-dbl-dy",
+  "symptom": "djay Pro shows half or double BPM",
+  "likely_cause": "It counted half or double",
+  "first_try": "Click the BPM, Edit BPM, halve or double",
+  "next_try": "Set the Range in Settings, Library, BPM Analysis",
+  "sources": [
+   {
+    "title": "djay Pro for Mac: adjusting BPM",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/track-analysis/adjusting-bpm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "djay Pro keeps the number you typed if you analyze the track again."
+  ],
+  "other_causes": [
+   {
+    "cause": "You tapped it and nothing changed",
+    "how_to_tell": "You did not press Apply",
+    "what_to_do": "Tap it, then Apply"
+   }
+  ],
+  "see_rows": [
+   "sw2-double"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/track-analysis/adjusting-bpm"
+  ]
+ },
+ {
+  "id": "lib-live-mx",
+  "url": "https://patch.cold.fyi/music-files/#lib-live-mx",
+  "symptom": "Mixxx: grid drifts on live drums",
+  "likely_cause": "Assume constant tempo is on",
+  "first_try": "Mix it by ear",
+  "next_try": "Turn off Assume constant tempo in Beat Detection, then analyze it again",
+  "sources": [
+   {
+    "title": "Mixxx manual 2.5: Beat detection",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/preferences/beat_detection",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With that setting on, Mixxx takes every beat to be the same distance apart."
+  ],
+  "other_causes": [
+   {
+    "cause": "The grid is moved by a fixed amount all through",
+    "how_to_tell": "It is off by the same amount at the start and the end",
+    "what_to_do": "Cue on a real beat and click the beat grid adjust button"
+   }
+  ],
+  "see_rows": [
+   "sw2-livedrum",
+   "lib-smalldrift"
+  ],
+  "more_sources": [
+   "https://manual.mixxx.org/2.5/en/chapters/preferences/beat_detection"
+  ]
+ },
+ {
+  "id": "lib-live-dy",
+  "url": "https://patch.cold.fyi/music-files/#lib-live-dy",
+  "symptom": "djay Pro: grid moves around on a steady house track",
+  "likely_cause": "It chose a dynamic grid",
+  "first_try": "Change that track to a straight grid under Edit BPM",
+  "next_try": "Settings, Library, set Tempo change detection to Off (Straight Only)",
+  "sources": [
+   {
+    "title": "djay Pro for Mac: beatgrids",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/track-analysis/beatgrids",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "djay Pro for Mac: adjusting BPM",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/track-analysis/adjusting-bpm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-live-tr",
+  "url": "https://patch.cold.fyi/music-files/#lib-live-tr",
+  "symptom": "Traktor: grid is right at the start and wrong later",
+  "likely_cause": "One grid marker means one steady tempo",
+  "first_try": "Mix it by ear",
+  "next_try": "Add more grid markers where the tempo changes",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Traktor lets you set a grid marker at the current play position, and more than one."
+  ],
+  "other_causes": [
+   {
+    "cause": "The tempo is steady and the BPM a little off",
+    "how_to_tell": "It slips slowly and evenly",
+    "what_to_do": "Correct the BPM"
+   }
+  ],
+  "see_rows": [
+   "sw2-livedrum",
+   "sw2-gridlock"
+  ],
+  "more_sources": [
+   "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+   "https://manual.mixxx.org/2.5/en/chapters/preferences/beat_detection"
+  ]
+ },
+ {
+  "id": "lib-smalldrift",
+  "url": "https://patch.cold.fyi/music-files/#lib-smalldrift",
+  "symptom": "Grid fits at first and slips slowly by the end",
+  "likely_cause": "The BPM is a tiny bit off. Mixxx says 0.02 BPM shows on a long track",
+  "first_try": "Turn sync off and ride the pitch",
+  "next_try": "If it is very close to a whole number, type the whole number",
+  "sources": [
+   {
+    "title": "Mixxx manual 2.5: Beat detection",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/preferences/beat_detection",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A small error adds up over a long track."
+  ],
+  "other_causes": [
+   {
+    "cause": "The drummer is live",
+    "how_to_tell": "It drifts one way, then the other",
+    "what_to_do": "See the rows on live drums"
+   }
+  ],
+  "see_rows": [
+   "sw2-livedrum",
+   "lib-live-mx"
+  ],
+  "more_sources": [
+   "https://manual.mixxx.org/2.5/en/chapters/preferences/beat_detection",
+   "https://help.algoriddim.com/user-manual/djay-pro-mac/preparing-your-music/track-analysis/beatgrids"
+  ]
+ },
+ {
+  "id": "lib-26ms",
+  "url": "https://patch.cold.fyi/music-files/#lib-26ms",
+  "symptom": "All cues and grids are a hair early or late after moving to another program",
+  "likely_cause": "Programs read the start of some MP3 files in different ways. One test found a 26 ms shift in 6% of files from Traktor to rekordbox",
+  "first_try": "Turn quantize off for those tracks, or play them by ear",
+  "next_try": "Lexicon scans for this and corrects it when it imports and syncs. It can miss some",
+  "sources": [
+   {
+    "title": "DJ knowledge base: collection converters",
+    "url": "https://dj-kb.readthedocs.io/dj_collection_converters/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Lexicon: beatshift",
+    "url": "https://www.lexicondj.com/manual/beatshift-correction",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The reason is a small tag that the encoder puts at the start of some MP3 files. Programs disagree on whether it is music."
+  ],
+  "other_causes": [
+   {
+    "cause": "The file is a WAV, FLAC or M4A",
+    "how_to_tell": "Look at the ending",
+    "what_to_do": "The Beatshift Fixer skips those. Move the cues by hand"
+   }
+  ],
+  "see_rows": [
+   "lib-mxcues",
+   "lib-encues"
+  ],
+  "more_to_try": [
+   "Lexicon's Beatshift Fixer makes new 320 kbps copies of files the scan missed, and replaces the originals. With no tracks selected it does the whole library. Back up first."
+  ],
+  "more_sources": [
+   "https://dj-kb.readthedocs.io/dj_collection_converters/",
+   "https://www.lexicondj.com/manual/beatshift-correction"
+  ]
+ },
+ {
+  "id": "lib-mxcues",
+  "url": "https://patch.cold.fyi/music-files/#lib-mxcues",
+  "symptom": "rekordbox stick in Mixxx: cues are a few milliseconds off",
+  "likely_cause": "The two programs decode the file with a different start",
+  "first_try": "Shift all cues. Left click moves 10 ms, right click 1 ms",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mixxx: rekordbox USB import",
+    "url": "https://mixxx.org/news/2020-07-20-new-in-2-3-rekordbox-support",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mixxx says different decoders read the timing of some MP3 and AAC files in different ways."
+  ],
+  "other_causes": [
+   {
+    "cause": "The grid is off too",
+    "how_to_tell": "The beat lines miss as well",
+    "what_to_do": "Shift the cues, go to one, then press the beat grid shift button"
+   }
+  ],
+  "see_rows": [
+   "lib-26ms"
+  ],
+  "more_sources": [
+   "https://mixxx.org/news/2020-07-20-new-in-2-3-rekordbox-support"
+  ]
+ },
+ {
+  "id": "lib-encues",
+  "url": "https://patch.cold.fyi/music-files/#lib-encues",
+  "symptom": "Engine DJ: rekordbox grids and cues are slightly off after import",
+  "likely_cause": "Users on the Engine forum report it. We found no page from the maker",
+  "first_try": "Analyze the track again. For one user that moved the grid but not the cues. It overwrites the grid you have",
+  "next_try": "Lexicon has a scan for it",
+  "sources": [
+   {
+    "title": "Engine DJ community: misaligned grid from rekordbox",
+    "url": "https://community.enginedj.com/t/misaligned-grid-and-cues-when-importing-from-rekordbox/49057",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The posts compare the same cue in both programs and find it about 50 ms early. It is one user's test."
+  ],
+  "other_causes": [
+   {
+    "cause": "The file has the MP3 start tag problem",
+    "how_to_tell": "Only some MP3 files are off",
+    "what_to_do": "See the 26 ms row"
+   }
+  ],
+  "see_rows": [
+   "lib-26ms",
+   "lib-enover"
+  ],
+  "more_sources": [
+   "https://community.enginedj.com/t/misaligned-grid-and-cues-when-importing-from-rekordbox/49057",
+   "https://dj-kb.readthedocs.io/dj_collection_converters/"
+  ]
+ },
+ {
+  "id": "lib-enover",
+  "url": "https://patch.cold.fyi/music-files/#lib-enover",
+  "symptom": "Your Serato, Traktor or rekordbox cues do not show in Engine DJ",
+  "likely_cause": "Cues already made in Engine DJ win over imported ones",
+  "first_try": "Check in Engine DJ that the track had none",
+  "next_try": "For rekordbox, choose memory cues or hot cues when you import",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Engine DJ manual says cues and loops made in Engine DJ take the place of imported ones."
+  ],
+  "other_causes": [
+   {
+    "cause": "You changed a list in the old program after the import",
+    "how_to_tell": "The songs are there and new ones are not",
+    "what_to_do": "Click Reimport next to the list. It overwrites the list in Engine DJ"
+   }
+  ],
+  "see_rows": [
+   "lib-c-seen",
+   "lib-encues"
+  ],
+  "more_to_try": [
+   "To bring the old cues in again, remove the track from the Engine DJ collection and import it again. Your Engine DJ cues on it go."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "lib-keynames",
+  "url": "https://patch.cold.fyi/music-files/#lib-keynames",
+  "symptom": "One program says 8A, another says Am",
+  "likely_cause": "They are the same key in different systems. 8A is A minor",
+  "first_try": "Change the key display to one you know",
+  "next_try": "See the settings in the table below",
+  "sources": [
+   {
+    "title": "Lexicon manual: key conversion",
+    "url": "https://www.lexicondj.com/manual/key-conversion",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixed In Key: Camelot wheel",
+    "url": "https://mixedinkey.com/camelot-wheel/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mixed In Key's wheel has A for minor and B for major. 8B is C major."
+  ],
+  "other_causes": [
+   {
+    "cause": "The keys really differ",
+    "how_to_tell": "8A and 9A are not one key under two names",
+    "what_to_do": "Neighbors on the wheel often mix well, so test by ear"
+   }
+  ],
+  "see_rows": [
+   "sw2-double"
+  ],
+  "more_sources": [
+   "https://mixedinkey.com/camelot-wheel/"
+  ]
+ }
+]

@@ -1,0 +1,213 @@
+[
+ {
+  "id": "lib-dr-both",
+  "url": "https://patch.cold.fyi/music-files/#lib-dr-both",
+  "symptom": "You need one drive for Mac and Windows",
+  "likely_cause": "Windows cannot read Mac drives. A Mac can read a Windows NTFS drive but not write to it",
+  "first_try": "Format it as exFAT or FAT32 on day one",
+  "next_try": "Formatting wipes it. Copy the music off first",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: external drive on Windows and Mac",
+    "url": "https://virtualdj.com/wiki/External%20HD%20on%20Windows%20and%20Mac.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: file system formats in Disk Utility",
+    "url": "https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Cues, BPM and notes are lost each time you close VirtualDJ if the drive cannot be written to."
+  ],
+  "other_causes": [
+   {
+    "cause": "You also use the drive in club decks",
+    "how_to_tell": "It is not only a backup",
+    "what_to_do": "Check which formats the decks read"
+   }
+  ],
+  "see_rows": [
+   "us-exfat",
+   "nd-lt-drvro",
+   "lib-goldlock"
+  ],
+  "when_to_stop": [
+   "Formatting wipes everything on the drive. Make a backup first."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/External%20HD%20on%20Windows%20and%20Mac.html",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
+  ]
+ },
+ {
+  "id": "lib-dr-fake",
+  "url": "https://patch.cold.fyi/music-files/#lib-dr-fake",
+  "symptom": "Songs on a new stick are damaged after you filled it",
+  "likely_cause": "It may be a fake that reports more space than it has. New files write over old ones with no warning",
+  "first_try": "Use another stick",
+  "next_try": "Copy the music off, then test it. H2testw or f3 fills the stick and reads it all back",
+  "sources": [
+   {
+    "title": "What is H-testing",
+    "url": "https://www.getusb.info/?p=5113",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "F3: fight flash fraud",
+    "url": "https://fight-flash-fraud.readthedocs.io/en/latest/introduction.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The chip tells the computer a false size. Nothing looks wrong until you pass the real one."
+  ],
+  "other_causes": [
+   {
+    "cause": "The stick is real and worn",
+    "how_to_tell": "It has been used hard for years",
+    "what_to_do": "Copy it off and stop using it"
+   }
+  ],
+  "see_rows": [
+   "lib-stophalf",
+   "lib-dr-worn"
+  ],
+  "more_to_try": [
+   "f3write fills the stick with test files and f3read checks them. Do not use f3probe with --destructive on a stick you need. It wipes it."
+  ],
+  "more_sources": [
+   "https://www.getusb.info/?p=5113",
+   "https://media.kingston.com/pdfs/FlashMemGuide.pdf",
+   "https://fight-flash-fraud.readthedocs.io/en/latest/introduction.html"
+  ]
+ },
+ {
+  "id": "lib-dr-worn",
+  "url": "https://patch.cold.fyi/music-files/#lib-dr-worn",
+  "symptom": "An old stick starts losing files",
+  "likely_cause": "Flash memory wears out with writing",
+  "first_try": "Copy it all off now",
+  "next_try": "Use a new one, and keep a second copy of the music",
+  "sources": [
+   {
+    "title": "Kingston: flash memory guide",
+    "url": "https://media.kingston.com/pdfs/FlashMemGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "What is H-testing",
+    "url": "https://www.getusb.info/?p=5113",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each part of a flash chip can be written only so many times. Kingston gives up to 1,000 for common TLC chips."
+  ],
+  "see_rows": [
+   "us-slow",
+   "aft-bk-tmsize"
+  ],
+  "more_sources": [
+   "https://media.kingston.com/pdfs/FlashMemGuide.pdf"
+  ]
+ },
+ {
+  "id": "lib-dr-chk",
+  "url": "https://patch.cold.fyi/music-files/#lib-dr-chk",
+  "symptom": "Files on a Windows drive look damaged",
+  "likely_cause": "Errors in the file system",
+  "first_try": "Copy off what you can",
+  "next_try": "chkdsk with the drive letter shows the state. With /f it fixes errors, with /r it also looks for bad sectors. On FAT drives a repair can lose data",
+  "sources": [
+   {
+    "title": "Microsoft: chkdsk",
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Without /f, chkdsk only reports and changes nothing. Microsoft says repairs on FAT drives sometimes lose data, and advises against interrupting it."
+  ],
+  "other_causes": [
+   {
+    "cause": "It says the drive is in use",
+    "how_to_tell": "A program has a file open on it",
+    "what_to_do": "Close it, or let Windows check it at the next start"
+   }
+  ],
+  "see_rows": [
+   "nd-st-repair"
+  ],
+  "when_to_stop": [
+   "If the drive is dying, copy the music off before you run a long repair."
+  ],
+  "more_sources": [
+   "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk",
+   "https://virtualdj.com/wiki/Delay%20when%20using%20external%20HD.html"
+  ]
+ },
+ {
+  "id": "lib-dr-rename",
+  "url": "https://patch.cold.fyi/music-files/#lib-dr-rename",
+  "symptom": "You renamed the drive and Engine DJ lost its tracks",
+  "likely_cause": "The manual says not to rename a drive after you add tracks from it",
+  "first_try": "Give it exactly the old name back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-dr-pulled",
+  "url": "https://patch.cold.fyi/music-files/#lib-dr-pulled",
+  "symptom": "Library on an external drive broke after it was pulled out",
+  "likely_cause": "It was unplugged while the program was writing",
+  "first_try": "Play from another copy",
+  "next_try": "Always eject first. exFAT and FAT32 keep no journal to repair from",
+  "sources": [
+   {
+    "title": "Engine DJ - Fixing and Preventing Engine Library Corruption",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000815206",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: file system functionality comparison",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Engine DJ puts force ejecting first on its list of causes of a broken library."
+  ],
+  "other_causes": [
+   {
+    "cause": "Another tool wrote to the library",
+    "how_to_tell": "You ran a converter just before",
+    "what_to_do": "Restore a backup"
+   }
+  ],
+  "see_rows": [
+   "nd-st-yank",
+   "sw2-en-drive"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000815206"
+  ]
+ }
+]

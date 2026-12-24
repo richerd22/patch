@@ -1,0 +1,187 @@
+[
+ {
+  "id": "trv-bagnone",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-bagnone",
+  "symptom": "Your bag did not arrive",
+  "likely_cause": "-",
+  "first_try": "Go to the airline's bag desk before you leave the airport. Get a Property Irregularity Report (PIR)",
+  "next_try": "Keep the bag tag. Then write to the airline",
+  "sources": [
+   {
+    "title": "European Consumer Centre Germany: lost, delayed or damaged luggage",
+    "url": "https://www.evz.de/en/topics/transport/airplane/baggage/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Germany's consumer center says the PIR is the only way to show the airline is responsible."
+  ],
+  "other_causes": [
+   {
+    "cause": "You already left the airport",
+    "how_to_tell": "No report was made",
+    "what_to_do": "Contact the airline in writing at once"
+   }
+  ],
+  "see_rows": [
+   "trv-bag21",
+   "trv-baglimit"
+  ],
+  "more_sources": [
+   "https://www.evz.de/en/topics/transport/airplane/baggage/"
+  ]
+ },
+ {
+  "id": "trv-bagbroke",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-bagbroke",
+  "symptom": "Your checked gear came out broken",
+  "likely_cause": "-",
+  "first_try": "Report it at the airport and photograph it",
+  "next_try": "Claim in writing within 7 days of getting the bag",
+  "sources": [
+   {
+    "title": "European Consumer Centre Germany: lost, delayed or damaged luggage",
+    "url": "https://www.evz.de/en/topics/transport/airplane/baggage/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Canadian Transportation Agency: compensation for lost, damaged and delayed baggage",
+    "url": "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/compensation-for-lost-damaged-and-delayed-baggage",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The payment is based on what the gear is worth now, not on the price of a new one."
+  ],
+  "other_causes": [
+   {
+    "cause": "The bag itself was weak",
+    "how_to_tell": "Only the bag broke",
+    "what_to_do": "The airline does not have to pay if the bag was poor"
+   }
+  ],
+  "see_rows": [
+   "trv-hardcase",
+   "trv-baglimit"
+  ],
+  "more_sources": [
+   "https://www.evz.de/en/topics/transport/airplane/baggage/",
+   "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/compensation-for-lost-damaged-and-delayed-baggage"
+  ]
+ },
+ {
+  "id": "trv-baglate",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-baglate",
+  "symptom": "The bag came days later and you had to buy or rent things",
+  "likely_cause": "-",
+  "first_try": "Keep every receipt. Rent or buy used gear, not new",
+  "next_try": "On international trips, claim within 21 days of getting the bag",
+  "sources": [
+   {
+    "title": "European Consumer Centre Germany: lost, delayed or damaged luggage",
+    "url": "https://www.evz.de/en/topics/transport/airplane/baggage/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Canadian Transportation Agency: compensation for lost, damaged and delayed baggage",
+    "url": "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/compensation-for-lost-damaged-and-delayed-baggage",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The airline must pay for things you may need until the bag comes."
+  ],
+  "other_causes": [
+   {
+    "cause": "It was a flight inside one country",
+    "how_to_tell": "No border was crossed",
+    "what_to_do": "The airline's own terms decide, in Canada at least"
+   }
+  ],
+  "see_rows": [
+   "trv-bag21"
+  ],
+  "more_to_try": [
+   "You must show receipts, and the payout is often lower than the claim."
+  ],
+  "more_sources": [
+   "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/compensation-for-lost-damaged-and-delayed-baggage",
+   "https://www.evz.de/en/topics/transport/airplane/baggage/"
+  ]
+ },
+ {
+  "id": "trv-bag21",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-bag21",
+  "symptom": "The bag has been gone for 21 days",
+  "likely_cause": "It now counts as lost",
+  "first_try": "Claim for the bag and what was in it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Canadian Transportation Agency: compensation for lost, damaged and delayed baggage",
+    "url": "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/compensation-for-lost-damaged-and-delayed-baggage",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "European Consumer Centre Germany: lost, delayed or damaged luggage",
+    "url": "https://www.evz.de/en/topics/transport/airplane/baggage/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-baglimit",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-baglimit",
+  "symptom": "The airline offers far less than your gear is worth",
+  "likely_cause": "A treaty caps it at 1,519 SDR per person on most international flights since 28 December 2024",
+  "first_try": "Claim in writing with receipts for what was in the bag",
+  "next_try": "Next time insure the gear yourself. Read what the policy leaves out",
+  "sources": [
+   {
+    "title": "European Consumer Centre Germany: lost, delayed or damaged luggage",
+    "url": "https://www.evz.de/en/topics/transport/airplane/baggage/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Canadian Transportation Agency: compensation for lost, damaged and delayed baggage",
+    "url": "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/compensation-for-lost-damaged-and-delayed-baggage",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Your Europe: air passenger rights",
+    "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The treaty is called the Montreal Convention. SDR is a unit whose value moves."
+  ],
+  "other_causes": [
+   {
+    "cause": "The airline did all it could to avoid the delay",
+    "how_to_tell": "It was a delay, not a loss",
+    "what_to_do": "Then it may not have to pay"
+   }
+  ],
+  "see_rows": [
+   "trv-homeins"
+  ],
+  "when_to_stop": [
+   "If the airline will not pay, the German center says a claim in court must be made within 2 years. Ask a consumer center near you."
+  ],
+  "more_sources": [
+   "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/compensation-for-lost-damaged-and-delayed-baggage",
+   "https://www.evz.de/en/topics/transport/airplane/baggage/"
+  ]
+ }
+]

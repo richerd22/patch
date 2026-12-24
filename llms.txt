@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-4421 rows, 399 tables, 2280 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
+4684 rows, 434 tables, 2418 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -30,6 +30,7 @@
 - [The laptop will not connect](https://patch.cold.fyi/laptop-wont-connect/): DJ software not seeing the mixer, controller or decks: cable, port, driver, permission, mode.
 - [New laptop, or it updated last night](https://patch.cold.fyi/new-or-updated-laptop/): The laptop is new or was just updated and the DJ gear stopped working: permissions, drivers, Windows on Arm, macOS.
 - [The DJ app is doing something odd](https://patch.cold.fyi/dj-software/): Missing tracks, wrong grids, buttons pressed by accident. rekordbox, Serato, Traktor, VirtualDJ, Engine DJ, djay, Mixxx.
+- [Music files and libraries](https://patch.cold.fyi/music-files/): Tracks that will not load, damaged files, missing files, duplicates, tags, grids, playlists and backups.
 - [Turntables and timecode](https://patch.cold.fyi/turntables-dvs/): Turntable hum, one dead channel, skipping, and timecode that will not track.
 - [The lights are not responding](https://patch.cold.fyi/lights-not-responding/): Stage lights not responding to the desk: grand master, blackout, patch, output, universe, IP, node.
 - [Lights flickering or doing their own thing](https://patch.cold.fyi/lights-flickering/): DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers.
@@ -60,6 +61,7 @@
 - [Guests and access](https://patch.cold.fyi/guests-and-access/): Deaf and blind guests, wheelchair users, strobe-sensitive guests, quiet space, captions. What the booth and the door can do.
 - [After the night](https://patch.cold.fyi/after-the-night/): Packing down, lost files, damaged gear, unpaid fees, sore ears, tired drivers.
 - [By country](https://patch.cold.fyi/by-country/): Emergency numbers, mains plugs, noise limits and mic frequencies, country by country.
+- [Travel and home](https://patch.cold.fyi/travel-and-home/): Flying with gear, customs, other plugs, lost bags, and the setup at home: small rooms, monitors, latency, headphones.
 - [The usual suspects](https://patch.cold.fyi/usual-suspects/): 25 common faults in a club, with the first thing to try for each.
 - [By product](https://patch.cold.fyi/by-product/): Every fault in the guide, by the name on the box. Decks, mixers, software, desks and speakers.
 - [Not us, but a great source](https://patch.cold.fyi/other-sources/): The best maker page and the best forum for each area, for when this guide is not enough.
@@ -265,8 +267,10 @@
 - Wet effects and fans: https://patch.cold.fyi/fx-wet.json
 - Spills, rain, heat, cold and dust: https://patch.cold.fyi/on-wet.json
 - Snapped, stuck, chewed or burned: https://patch.cold.fyi/ffb-broke.json
+- Life in danger, until the ambulance comes: https://patch.cold.fyi/em-now.json
 - Somebody is hurt or unwell: https://patch.cold.fyi/on-people.json
 - Choking, bleeding, burns, drink and drugs: https://patch.cold.fyi/pp-hurt.json
+- Knocks, twists and nosebleeds: https://patch.cold.fyi/em-minor.json
 - Your ears: https://patch.cold.fyi/on-hearing.json
 - How long is safe in a week, says WHO: https://patch.cold.fyi/on-ear-time.json
 - One song off a phone: https://patch.cold.fyi/on-phone.json
@@ -463,6 +467,39 @@
 - Medicine, seats and tickets: https://patch.cold.fyi/acc-hidden.json
 - Getting everybody out: https://patch.cold.fyi/acc-out.json
 - DJs, performers and crew: https://patch.cold.fyi/acc-staff.json
+- A track will not load on this deck: https://patch.cold.fyi/lib-oneway.json
+- A track will not load: https://patch.cold.fyi/lib-noload.json
+- Clicks, gaps, or it stops halfway: https://patch.cold.fyi/lib-clicks.json
+- What each deck plays, from its manual: https://patch.cold.fyi/lib-decks.json
+- What each program plays, from its maker: https://patch.cold.fyi/lib-apps.json
+- Converting and choosing a format: https://patch.cold.fyi/lib-convert.json
+- Names, tags and cover art: https://patch.cold.fyi/lib-tags.json
+- Loudness and fake quality: https://patch.cold.fyi/lib-loud.json
+- Tempo, grids, keys and cues: https://patch.cold.fyi/lib-grid.json
+- Where the key display is changed: https://patch.cold.fyi/lib-keys.json
+- Analysis fails or never ends: https://patch.cold.fyi/lib-analysis.json
+- Missing, moved and double files: https://patch.cold.fyi/lib-missing.json
+- Broken library and restoring: https://patch.cold.fyi/lib-db.json
+- What to copy for a backup: https://patch.cold.fyi/lib-where.json
+- New computer, new drive, new program: https://patch.cold.fyi/lib-move.json
+- Cloud libraries: https://patch.cold.fyi/lib-cloud.json
+- Get a bought track again: https://patch.cold.fyi/lib-stores.json
+- Stems, acapellas and video: https://patch.cold.fyi/lib-stems.json
+- Drives and sticks for music: https://patch.cold.fyi/lib-drives.json
+- Flying with gear: https://patch.cold.fyi/trv-fly.json
+- Lost, late and broken bags: https://patch.cold.fyi/trv-bags.json
+- Customs and visas: https://patch.cold.fyi/trv-border.json
+- Official visa pages: https://patch.cold.fyi/trv-visapages.json
+- Plugs and voltage: https://patch.cold.fyi/trv-power.json
+- At a club you do not know: https://patch.cold.fyi/trv-gig.json
+- Jet lag and long drives: https://patch.cold.fyi/trv-sleep.json
+- Vans, cars and tours: https://patch.cold.fyi/trv-van.json
+- Sound in a small room: https://patch.cold.fyi/trv-room.json
+- Audio interface, latency and recording at home: https://patch.cold.fyi/trv-iface.json
+- Practice, neighbors and your body: https://patch.cold.fyi/trv-practice.json
+- Keeping gear and records: https://patch.cold.fyi/trv-keep.json
+- Buying and selling used gear: https://patch.cold.fyi/trv-buy.json
+- Insurance: https://patch.cold.fyi/trv-ins.json
 - 25 things to check first: https://patch.cold.fyi/suspects.json
 - Where to go next: https://patch.cold.fyi/elsewhere.json
 - Words used here: https://patch.cold.fyi/glossary.json

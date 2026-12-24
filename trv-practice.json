@@ -1,0 +1,293 @@
+[
+ {
+  "id": "trv-ctrltoclub",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-ctrltoclub",
+  "symptom": "You practice on a controller and the gig is on club decks",
+  "likely_cause": "-",
+  "first_try": "Practice with sync off and the waveforms covered",
+  "next_try": "Read the manual of the club's decks",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: using CDJs for the first time",
+    "url": "https://www.digitaldjtips.com/using-cdjs-for-the-first-time-5-tips-for-controller-djs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Basic club decks give you the BPM and little more. You match by ear."
+  ],
+  "other_causes": [
+   {
+    "cause": "You always lean on one trick of your controller",
+    "how_to_tell": "You cannot mix without it",
+    "what_to_do": "Practice a set without it"
+   }
+  ],
+  "see_rows": [
+   "ct2-practice",
+   "trv-hotgo",
+   "trv-nudge"
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/using-cdjs-for-the-first-time-5-tips-for-controller-djs/",
+   "https://www.digitaldjtips.com/help-i-need-to-play-on-cdjs/"
+  ]
+ },
+ {
+  "id": "trv-neighbass",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-neighbass",
+  "symptom": "Neighbors complain about bass",
+  "likely_cause": "Bass goes through walls and floors",
+  "first_try": "Turn down the lows and the subwoofer first",
+  "next_try": "Lift the subwoofer off the floor on an isolation pad",
+  "sources": [
+   {
+    "title": "SVS: how to reduce subwoofer room rattle",
+    "url": "https://www.svsound.com/blogs/svs/bad-vibrations-how-to-reduce-subwoofer-room-rattle-and-bass-bleed",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Low notes travel further than high ones and pass through walls."
+  ],
+  "other_causes": [
+   {
+    "cause": "Things on the shelves rattle",
+    "how_to_tell": "It is in your own room",
+    "what_to_do": "Hold them with putty"
+   }
+  ],
+  "see_rows": [
+   "ms-nextdoor",
+   "trv-night"
+  ],
+  "more_sources": [
+   "https://www.svsound.com/blogs/svs/bad-vibrations-how-to-reduce-subwoofer-room-rattle-and-bass-bleed"
+  ]
+ },
+ {
+  "id": "trv-neightalk",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-neightalk",
+  "symptom": "A neighbor is angry about the noise",
+  "likely_cause": "-",
+  "first_try": "Talk to them. Agree on hours",
+  "next_try": "Then the landlord, then mediation, then the council",
+  "sources": [
+   {
+    "title": "GOV.UK: resolving neighbour disputes",
+    "url": "https://www.gov.uk/how-to-resolve-neighbour-disputes/complaining-about-noise-to-the-council",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-night",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-night",
+  "symptom": "How late can you play at home?",
+  "likely_cause": "Rules are local",
+  "first_try": "Ask your local authority",
+  "next_try": "In England, councils can send a warning notice for noise over the limit from 11 pm to 7 am",
+  "sources": [
+   {
+    "title": "GOV.UK: noise nuisances, how councils deal with complaints",
+    "url": "https://www.gov.uk/guidance/noise-nuisances-how-councils-deal-with-complaints",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The warning can be sent even if the noise is not a legal nuisance."
+  ],
+  "see_rows": [
+   "trv-neightalk"
+  ],
+  "more_sources": [
+   "https://www.gov.uk/guidance/noise-nuisances-how-councils-deal-with-complaints"
+  ]
+ },
+ {
+  "id": "trv-pads",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-pads",
+  "symptom": "Headphones lost their bass",
+  "likely_cause": "Worn ear pads no longer seal",
+  "first_try": "Look at the pads. If the foam has lost its shape or gone soft, they are worn",
+  "next_try": "Fit new pads. Check that the maker sells them for your model",
+  "sources": [
+   {
+    "title": "beyerdynamic: replacing ear pads on PRO headphones",
+    "url": "https://blog-en.beyerdynamic.com/how-to-replacing-ear-pads-on-pro-headphones",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: headphone replacement parts",
+    "url": "https://www.pioneerdj.com/en/news/2016/headphone-replacement-parts/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The foam gets softer and loses its shape, so the pads stop sealing. Air gets out, and the bass goes with it."
+  ],
+  "see_rows": [
+   "kt-hpad"
+  ],
+  "more_sources": [
+   "https://blog-en.beyerdynamic.com/how-to-replacing-ear-pads-on-pro-headphones"
+  ]
+ },
+ {
+  "id": "trv-hpcable",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-hpcable",
+  "symptom": "Headphones cut in and out when you turn your head",
+  "likely_cause": "The cable may be damaged",
+  "first_try": "Swap the cable if it comes off",
+  "next_try": "Pioneer DJ sold cables and pads for the HDJ-2000MK2 and HDJ-C70",
+  "sources": [
+   {
+    "title": "Pioneer DJ: headphone replacement parts",
+    "url": "https://www.pioneerdj.com/en/news/2016/headphone-replacement-parts/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-loudhp",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-loudhp",
+  "symptom": "Your ears ring after practice",
+  "likely_cause": "It was too loud or too long",
+  "first_try": "Stop for today",
+  "next_try": "WHO says no more than 60% of full volume. See a professional if the ringing stays",
+  "sources": [
+   {
+    "title": "WHO: safe listening",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "WHO gives 80 dB for up to 40 hours a week, and four hours a week at 90 dB."
+  ],
+  "other_causes": [
+   {
+    "cause": "It was the club, not the headphones",
+    "how_to_tell": "It began after a night out",
+    "what_to_do": "Wear earplugs next time"
+   }
+  ],
+  "see_rows": [
+   "aft-hi-en"
+  ],
+  "when_to_stop": [
+   "WHO says to contact a professional if you have persistent ringing in the ears."
+  ],
+  "more_sources": [
+   "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+  ]
+ },
+ {
+  "id": "trv-back",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-back",
+  "symptom": "Your back or neck hurts after hours at the decks or laptop",
+  "likely_cause": "Bad working height",
+  "first_try": "Top of the screen at eye level. Raise the laptop and use a separate keyboard",
+  "next_try": "Sit down when you can and change your position often",
+  "sources": [
+   {
+    "title": "HSE: working safely with display screen equipment",
+    "url": "https://www.hse.gov.uk/msd/dse/good-posture.htm",
+    "kind": "health",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "CCOHS: office ergonomics, working in a standing position",
+    "url": "https://www.ccohs.ca/oshanswers/ergonomics/standing/standing_basic.html",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK's safety office says elbows a little above the keyboard and the screen straight in front of you."
+  ],
+  "other_causes": [
+   {
+    "cause": "You stand for hours",
+    "how_to_tell": "Your feet and lower back hurt",
+    "what_to_do": "Put one foot on a low rest, and change feet"
+   }
+  ],
+  "see_rows": [
+   "trv-backdoc"
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/msd/dse/good-posture.htm",
+   "https://www.ccohs.ca/oshanswers/ergonomics/standing/standing_basic.html"
+  ]
+ },
+ {
+  "id": "trv-backdoc",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-backdoc",
+  "symptom": "Back pain does not go away",
+  "likely_cause": "-",
+  "first_try": "The NHS says see a doctor if it does not improve after a few weeks",
+  "next_try": "Get help at once if you have pain, tingling, weakness or numbness in both legs",
+  "sources": [
+   {
+    "title": "NHS: back pain",
+    "url": "https://www.nhs.uk/conditions/back-pain/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The NHS also lists chest pain, new trouble with your bladder or bowels, loss of feeling around the genitals or anus, and pain that began after a serious accident."
+  ],
+  "see_rows": [
+   "trv-back"
+  ],
+  "when_to_stop": [
+   "With any of those, call your local emergency number."
+  ],
+  "more_sources": [
+   "https://www.nhs.uk/conditions/back-pain/"
+  ]
+ },
+ {
+  "id": "trv-wobble",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-wobble",
+  "symptom": "Needle jumps or the decks shake on your desk",
+  "likely_cause": "Vibration from the floor, the desk or the speakers",
+  "first_try": "Move the speakers and the decks away from each other",
+  "next_try": "Put foam or cushioning under the decks. A heavy, solid base works best",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: stop turntables jumping",
+    "url": "https://www.digitaldjtips.com/your-questions-best-way-to-stop-turntables-jumping/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "People walking, a loose floor and bass all reach the needle."
+  ],
+  "other_causes": [
+   {
+    "cause": "The needle is worn or set too light",
+    "how_to_tell": "It jumps on a still desk as well",
+    "what_to_do": "Check the stylus and the weight"
+   }
+  ],
+  "see_rows": [
+   "aft-dm-wear"
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/your-questions-best-way-to-stop-turntables-jumping/",
+   "https://www.nedcc.org/assets/media/documents/Pres101/6_media_loc_c-cylinder_disc.pdf"
+  ]
+ }
+]

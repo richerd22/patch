@@ -1,0 +1,186 @@
+[
+ {
+  "id": "lib-sm-mp4",
+  "url": "https://patch.cold.fyi/music-files/#lib-sm-mp4",
+  "symptom": "A .stem.mp4 file plays as one normal song",
+  "likely_cause": "That program or deck sees only the full mix in it",
+  "first_try": "Play it as a normal song",
+  "next_try": "Traktor plays the four parts. Load it on a Stem Deck",
+  "sources": [
+   {
+    "title": "DJ TechTools: Stems audio format",
+    "url": "https://djtechtools.com/2015/03/30/stems-a-new-multi-channel-audio-format-for-djing/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The file holds one stereo mix and four parts. A player that does not know stems plays the mix."
+  ],
+  "other_causes": [
+   {
+    "cause": "The program makes its own stems from any song",
+    "how_to_tell": "It has a stems button",
+    "what_to_do": "It does not need this file"
+   }
+  ],
+  "see_rows": [
+   "lib-sm-tr"
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2015/03/30/stems-a-new-multi-channel-audio-format-for-djing/",
+   "https://help.algoriddim.com/user-manual/djay-pro-mac/performance-tools/stems"
+  ]
+ },
+ {
+  "id": "lib-sm-tr",
+  "url": "https://patch.cold.fyi/music-files/#lib-sm-tr",
+  "symptom": "A bought stem file will not load as a stem in Traktor",
+  "likely_cause": "It has not been analyzed",
+  "first_try": "Analyze it, then load it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-sm-dy",
+  "url": "https://patch.cold.fyi/music-files/#lib-sm-dy",
+  "symptom": "djay Neural Mix does nothing on a track",
+  "likely_cause": "It is an Apple Music or Spotify track, or you have no PRO plan",
+  "first_try": "Use a file you own",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "djay Pro for Mac: stems",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/performance-tools/stems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "djay names Apple Music and Spotify as the two that do not work with it."
+  ],
+  "other_causes": [
+   {
+    "cause": "It works and sounds rough",
+    "how_to_tell": "It is an Intel Mac",
+    "what_to_do": "Those Macs get the High setting, 80 percent"
+   }
+  ],
+  "see_rows": [
+   "sw2-stemslow"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/user-manual/djay-pro-mac/performance-tools/stems"
+  ]
+ },
+ {
+  "id": "lib-sm-enexp",
+  "url": "https://patch.cold.fyi/music-files/#lib-sm-enexp",
+  "symptom": "Stems are missing on the stick from Engine DJ",
+  "likely_cause": "The Export Stems box in Sync Manager removes stems on the drive that the computer does not have",
+  "first_try": "Drag the tracks onto the drive. That brings the stems made on the computer and removes none",
+  "next_try": "Make stems in one place only, the computer or the player",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Engine DJ says to make stems either on the desktop or on the player, not both."
+  ],
+  "other_causes": [
+   {
+    "cause": "You want to keep both",
+    "how_to_tell": "Some were made on the player",
+    "what_to_do": "Drag the tracks to the drive in place of Sync Manager. That does not remove any"
+   }
+  ],
+  "see_rows": [
+   "sw2-enstems",
+   "sw2-stemslow"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "lib-vd-rb",
+  "url": "https://patch.cold.fyi/music-files/#lib-vd-rb",
+  "symptom": "Video file will not play in rekordbox",
+  "likely_cause": "Not a type it reads, or over 1920 x 1080",
+  "first_try": "Use an MP4 with H.264",
+  "next_try": "Video works in PERFORMANCE mode",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "rekordbox lists MPG, MP4, M4V and MOV, and AVI on Windows."
+  ],
+  "other_causes": [
+   {
+    "cause": "The picture plays and the sound does not",
+    "how_to_tell": "The sound track is another type",
+    "what_to_do": "Use AAC, MP3 or LPCM sound"
+   }
+  ],
+  "see_rows": [
+   "lib-vd-dy"
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "lib-vd-dy",
+  "url": "https://patch.cold.fyi/music-files/#lib-vd-dy",
+  "symptom": "Video will not play in djay Pro",
+  "likely_cause": "It plays H.264 and MPEG-4, up to 1080p at 30 frames",
+  "first_try": "Convert it to an H.264 .mp4",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "djay Pro for Mac: videos",
+    "url": "https://help.algoriddim.com/user-manual/djay-pro-mac/getting-started/videos",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-vd-audio",
+  "url": "https://patch.cold.fyi/music-files/#lib-vd-audio",
+  "symptom": "You need only the sound from a video file",
+  "likely_cause": "-",
+  "first_try": "Open it in Audacity with the FFmpeg library added, then export",
+  "next_try": "Copy protected video will not open",
+  "sources": [
+   {
+    "title": "Audacity manual: audio file formats",
+    "url": "https://manual.audacityteam.org/man/faq_opening_and_saving_files.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

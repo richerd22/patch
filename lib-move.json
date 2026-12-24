@@ -1,0 +1,386 @@
+[
+ {
+  "id": "lib-mv-rb",
+  "url": "https://patch.cold.fyi/music-files/#lib-mv-rb",
+  "symptom": "Moving rekordbox to a new computer",
+  "likely_cause": "-",
+  "first_try": "Backup Library with music files, then Restore Library on the new one",
+  "next_try": "It works between Mac and Windows. Restoring replaces what is there",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The backup holds the lists, cues and grids, and the music if you say Yes."
+  ],
+  "other_causes": [
+   {
+    "cause": "The music is on an external drive",
+    "how_to_tell": "Tracks show [!] on the new computer",
+    "what_to_do": "Plug the drive in, then relocate"
+   }
+  ],
+  "see_rows": [
+   "lib-rbbak",
+   "sw2-rb-miss"
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "lib-mv-tr",
+  "url": "https://patch.cold.fyi/music-files/#lib-mv-tr",
+  "symptom": "Moving Traktor to a new computer",
+  "likely_cause": "-",
+  "first_try": "Copy the music and the Traktor folder, then Import another Collection, collection.nml",
+  "next_try": "Choose Collection when it asks about tags. Then Check Consistency and Relocate",
+  "sources": [
+   {
+    "title": "Traktor: transfer to another computer",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879391-how-to-transfer-traktor-collections-playlists-and-settings-to-another-computer",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Native Instruments says this works between Mac and Windows as well."
+  ],
+  "other_causes": [
+   {
+    "cause": "Traktor starts to import music by itself",
+    "how_to_tell": "It fills up with tracks before you are ready",
+    "what_to_do": "Turn off Import Music-Folders at Startup first"
+   }
+  ],
+  "see_rows": [
+   "lib-trmany",
+   "sw2-tr-restore"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879391-how-to-transfer-traktor-collections-playlists-and-settings-to-another-computer"
+  ]
+ },
+ {
+  "id": "lib-mv-en",
+  "url": "https://patch.cold.fyi/music-files/#lib-mv-en",
+  "symptom": "Engine DJ on the new computer shows every track red",
+  "likely_cause": "The user name or folders are not the same as before",
+  "first_try": "Put the music in exactly the same path",
+  "next_try": "Or right-click, Auto Relocate All. Then export the sticks again with Sync Manager",
+  "sources": [
+   {
+    "title": "Engine DJ - How to move your library to a new computer",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000822782",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Engine DJ says it is very important that the user name is the same on both."
+  ],
+  "other_causes": [
+   {
+    "cause": "You are going from Windows to Mac or back",
+    "how_to_tell": "The paths can never match",
+    "what_to_do": "Engine DJ says this is not as smooth. Relocate the files or build it again"
+   }
+  ],
+  "see_rows": [
+   "sw2-en-miss"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000822782"
+  ]
+ },
+ {
+  "id": "lib-mv-vdj",
+  "url": "https://patch.cold.fyi/music-files/#lib-mv-vdj",
+  "symptom": "Moving VirtualDJ to a new computer",
+  "likely_cause": "-",
+  "first_try": "Make a backup in VirtualDJ and restore it there",
+  "next_try": "Keep the music in the same folders. Log in for the license",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: how to transfer to a new computer",
+    "url": "https://virtualdj.com/wiki/How%20to%20Transfer%20To%20A%20New%20Computer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Paths must match exactly if you copy by hand."
+  ],
+  "other_causes": [
+   {
+    "cause": "The external drive is Windows NTFS and the new one is a Mac",
+    "how_to_tell": "You cannot save to it",
+    "what_to_do": "Format it as exFAT after a backup"
+   }
+  ],
+  "see_rows": [
+   "sw2-vdj-restore"
+  ],
+  "more_to_try": [
+   "By hand, copy the VirtualDJ folder, but not settings.xml."
+  ],
+  "when_to_stop": [
+   "Take VirtualDJ off the old computer before you sell it."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/How%20to%20Transfer%20To%20A%20New%20Computer.html",
+   "https://virtualdj.com/wiki/External%20HD%20on%20Windows%20and%20Mac.html"
+  ]
+ },
+ {
+  "id": "lib-mv-dy",
+  "url": "https://patch.cold.fyi/music-files/#lib-mv-dy",
+  "symptom": "Moving djay playlists to a phone, tablet or new computer",
+  "likely_cause": "iCloud does not carry playlists or BPM",
+  "first_try": "Right-click the playlist, Add to USB Library",
+  "next_try": "On the new device, open USB Library, then Add to My Collection. It asks whether to overwrite cues you already have there",
+  "sources": [
+   {
+    "title": "djay: move playlists and cues between devices",
+    "url": "https://help.algoriddim.com/topic/using-djay/move-playlists-cues-between-devices",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "djay: iCloud syncing",
+    "url": "https://help.algoriddim.com/topic/using-djay/icloud",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "djay calls this drive library OneLibrary. The drive must be exFAT, FAT32 or HFS+."
+  ],
+  "other_causes": [
+   {
+    "cause": "You cannot edit the list on the iPhone",
+    "how_to_tell": "It opens and will not change",
+    "what_to_do": "On iOS it can only be read. Add it to My Collection"
+   }
+  ],
+  "see_rows": [
+   "lib-cl-dy"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/using-djay/move-playlists-cues-between-devices"
+  ]
+ },
+ {
+  "id": "lib-c-rben",
+  "url": "https://patch.cold.fyi/music-files/#lib-c-rben",
+  "symptom": "rekordbox library does not show in Engine DJ",
+  "likely_cause": "Engine DJ reads the rekordbox XML file",
+  "first_try": "rekordbox, File, Export Collection in xml format",
+  "next_try": "In rekordbox 6 this needs 6.3.0 or later. Then right-click the collection in Engine DJ, Import Collection",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine DJ: rekordbox 6",
+    "url": "https://support.enginedj.com/support/solutions/articles/69000793756",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Without the XML file Engine DJ has nothing to read."
+  ],
+  "other_causes": [
+   {
+    "cause": "rekordbox integration is off in Engine DJ",
+    "how_to_tell": "The library is not in the list",
+    "what_to_do": "Turn it on in Preferences"
+   }
+  ],
+  "see_rows": [
+   "lib-enover",
+   "lib-encues"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "lib-c-seen",
+  "url": "https://patch.cold.fyi/music-files/#lib-c-seen",
+  "symptom": "Serato library in Engine DJ is missing some lists or stars",
+  "likely_cause": "Smart crates and star ratings do not come across",
+  "first_try": "Make them again in Engine DJ",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine DJ - Serato 4.0 library update",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000874549",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-c-xmlold",
+  "url": "https://patch.cold.fyi/music-files/#lib-c-xmlold",
+  "symptom": "rekordbox xml playlists import, but old tracks do not change",
+  "likely_cause": "A known fault, says Lexicon. Importing a list does not update tracks already there",
+  "first_try": "Right-click the tracks themselves and import them",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Lexicon manual: sync to rekordbox",
+    "url": "https://www.lexicondj.com/manual/sync-rekordbox-xml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Lexicon says the fault is in rekordbox 5, 6 and 7, and that 5.6.0 was the last version without it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The XML file is old",
+    "how_to_tell": "New songs are missing as well",
+    "what_to_do": "Export it again and press the reload button"
+   }
+  ],
+  "see_rows": [
+   "lib-c-noxml"
+  ],
+  "more_sources": [
+   "https://www.lexicondj.com/manual/sync-rekordbox-xml"
+  ]
+ },
+ {
+  "id": "lib-c-noxml",
+  "url": "https://patch.cold.fyi/music-files/#lib-c-noxml",
+  "symptom": "You cannot see rekordbox xml in rekordbox",
+  "likely_cause": "It is hidden",
+  "first_try": "Preferences, View, Layout. Tick rekordbox xml",
+  "next_try": "Preferences, Advanced, Database. Set the Imported Library file, then restart",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Lexicon manual: sync to rekordbox",
+    "url": "https://www.lexicondj.com/manual/sync-rekordbox-xml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The view and the file are set in two different places."
+  ],
+  "other_causes": [
+   {
+    "cause": "You set both and it is still not there",
+    "how_to_tell": "You did not restart",
+    "what_to_do": "Restart rekordbox"
+   }
+  ],
+  "see_rows": [
+   "lib-c-xmlold"
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+   "https://www.lexicondj.com/manual/sync-rekordbox-xml"
+  ]
+ },
+ {
+  "id": "lib-c-lost",
+  "url": "https://patch.cold.fyi/music-files/#lib-c-lost",
+  "symptom": "Things vanished after converting",
+  "likely_cause": "Not every program has the same features",
+  "first_try": "Colored cues in Traktor, Serato FLIP and Traktor remix sets do not come through Lexicon",
+  "next_try": "Tracks lying directly in a Serato or Engine folder do not come across. Put them in a list first",
+  "sources": [
+   {
+    "title": "Lexicon manual: conversion limitations",
+    "url": "https://www.lexicondj.com/manual/library-conversion-limitations",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "No program has every feature of the others."
+  ],
+  "other_causes": [
+   {
+    "cause": "A live-drum grid was cut down",
+    "how_to_tell": "Serato keeps up to 128 grid markers for each track",
+    "what_to_do": "Check long songs by ear"
+   }
+  ],
+  "see_rows": [
+   "lib-26ms",
+   "lib-c-seen"
+  ],
+  "more_sources": [
+   "https://www.lexicondj.com/manual/library-conversion-limitations"
+  ]
+ },
+ {
+  "id": "lib-c-djcu",
+  "url": "https://patch.cold.fyi/music-files/#lib-c-djcu",
+  "symptom": "DJ Conversion Utility on a new Mac",
+  "likely_cause": "The old app is at the end of its life and needs Rosetta 2. Its maker says Apple stops giving that out with macOS 28",
+  "first_try": "Use DJ Conversion Utility TWO",
+  "next_try": "Engine DJ needs one more app from the same maker",
+  "sources": [
+   {
+    "title": "DJ Conversion Utility",
+    "url": "https://sellfy.com/p/emUY",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-c-mxrb",
+  "url": "https://patch.cold.fyi/music-files/#lib-c-mxrb",
+  "symptom": "Mixxx does not show your rekordbox collection",
+  "likely_cause": "It reads only sticks exported from rekordbox",
+  "first_try": "Export to a stick and plug it in while Mixxx runs",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mixxx: rekordbox USB import",
+    "url": "https://mixxx.org/news/2020-07-20-new-in-2-3-rekordbox-support",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

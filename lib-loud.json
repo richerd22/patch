@@ -1,0 +1,177 @@
+[
+ {
+  "id": "lib-louddiff",
+  "url": "https://patch.cold.fyi/music-files/#lib-louddiff",
+  "symptom": "Bought tracks jump up and down in volume, streams did not",
+  "likely_cause": "Spotify evens the level while it plays. Your files are as loud as they were made",
+  "first_try": "Set the gain on each track by the meter",
+  "next_try": "Turn on auto gain in the program. See the auto gain row",
+  "sources": [
+   {
+    "title": "Spotify: loudness normalization",
+    "url": "https://support.spotify.com/us/artists/article/loudness-normalization/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Spotify plays songs at about -14 LUFS in its Normal setting and does not change the files."
+  ],
+  "other_causes": [
+   {
+    "cause": "You compare it with Spotify in a browser or on a TV",
+    "how_to_tell": "The jumps are there too",
+    "what_to_do": "The web player and some devices do not even the level"
+   }
+  ],
+  "see_rows": [
+   "lib-rbaacvol",
+   "sw2-gain"
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/artists/article/loudness-normalization/"
+  ]
+ },
+ {
+  "id": "lib-rbaacvol",
+  "url": "https://patch.cold.fyi/music-files/#lib-rbaacvol",
+  "symptom": "The volume suddenly drops while an iTunes track plays in rekordbox",
+  "likely_cause": "The rekordbox help has reports of this with AAC files bought from iTunes",
+  "first_try": "Play another copy",
+  "next_try": "Convert those tracks to AIFF or WAV",
+  "sources": [
+   {
+    "title": "rekordbox FAQ trouble-shooting-7",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The rekordbox help gives the change to AIFF or WAV as the way out."
+  ],
+  "other_causes": [
+   {
+    "cause": "Windows 11 plays M4A at the wrong level",
+    "how_to_tell": "Other apps do it too",
+    "what_to_do": "See the row on M4A in the software chapter"
+   }
+  ],
+  "see_rows": [
+   "sw2-m4a",
+   "sw2-gain"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+   "https://support.native-instruments.com/support/solutions/articles/69000879403"
+  ]
+ },
+ {
+  "id": "lib-fake",
+  "url": "https://patch.cold.fyi/music-files/#lib-fake",
+  "symptom": "A \"320\" or lossless file sounds dull",
+  "likely_cause": "It may have been made from a low-quality file",
+  "first_try": "Play another copy",
+  "next_try": "Look at its spectrum. See how to check",
+  "sources": [
+   {
+    "title": "Detect fake high bitrate audio",
+    "url": "https://www.technetexperts.com/detect-fake-high-bitrate-audio/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audio analysis",
+    "url": "https://notactuallytreyanastasio.github.io/losselot/audio-analysis",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The label of a converted file shows its new bit rate and not the old one."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is an old or badly made recording",
+    "how_to_tell": "A bought copy sounds the same",
+    "what_to_do": "Keep it. A good master in a small file can beat a bad transfer"
+   }
+  ],
+  "see_rows": [
+   "lib-fakecut",
+   "lib-fakenot"
+  ],
+  "more_sources": [
+   "https://www.technetexperts.com/detect-fake-high-bitrate-audio/",
+   "https://www.digitaldjtips.com/music-file-formats-for-djs/"
+  ]
+ },
+ {
+  "id": "lib-fakecut",
+  "url": "https://patch.cold.fyi/music-files/#lib-fakecut",
+  "symptom": "The spectrum stops flat at about 16 kHz for the whole track",
+  "likely_cause": "A sign of a 128 kbps source",
+  "first_try": "Do not buy from there again. Get the track from a store",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Detect fake high bitrate audio",
+    "url": "https://www.technetexperts.com/detect-fake-high-bitrate-audio/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audio analysis",
+    "url": "https://notactuallytreyanastasio.github.io/losselot/audio-analysis",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A 128 kbps MP3 usually drops everything above about 16 kHz."
+  ],
+  "other_causes": [
+   {
+    "cause": "The music itself has nothing up there",
+    "how_to_tell": "The edge is soft and moves with the music",
+    "what_to_do": "That is not proof"
+   }
+  ],
+  "see_rows": [
+   "lib-fake"
+  ],
+  "more_sources": [
+   "https://www.technetexperts.com/detect-fake-high-bitrate-audio/",
+   "https://notactuallytreyanastasio.github.io/losselot/audio-analysis",
+   "https://forum.audacityteam.org/t/bitrate-hz/58774"
+  ]
+ },
+ {
+  "id": "lib-fakenot",
+  "url": "https://patch.cold.fyi/music-files/#lib-fakenot",
+  "symptom": "The spectrum stops at 18 or 20 kHz. Is it fake?",
+  "likely_cause": "Not proof. MP3 encoders cut there, and some music was filtered when it was made",
+  "first_try": "Compare it with a bought copy by ear",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Audacity forum: bitrate and Hz",
+    "url": "https://forum.audacityteam.org/t/bitrate-hz/58774",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audio analysis",
+    "url": "https://notactuallytreyanastasio.github.io/losselot/audio-analysis",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

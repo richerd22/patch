@@ -1,0 +1,186 @@
+[
+ {
+  "id": "lib-stophalf",
+  "url": "https://patch.cold.fyi/music-files/#lib-stophalf",
+  "symptom": "Track stops partway through, always at the same place",
+  "likely_cause": "The file is damaged or part of it is missing. FLAC can do this",
+  "first_try": "Mix out before that point",
+  "next_try": "Download it again. Lexicon's corrupt track scan finds these",
+  "sources": [
+   {
+    "title": "Lexicon manual: find broken tracks",
+    "url": "https://www.lexicondj.com/manual/find-broken-tracks",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Lexicon names FLAC files that miss part of their audio and stop partway."
+  ],
+  "other_causes": [
+   {
+    "cause": "The stick is a fake and files are written over each other",
+    "how_to_tell": "Many tracks break on a stick that is nearly full",
+    "what_to_do": "Test the stick"
+   }
+  ],
+  "see_rows": [
+   "lib-dr-fake",
+   "lib-clicksame"
+  ],
+  "more_to_try": [
+   "MP3val is a free tool that finds cut-off MP3 files and can fix most of them. Work on a copy."
+  ],
+  "more_sources": [
+   "https://www.lexicondj.com/manual/find-broken-tracks",
+   "https://www.getusb.info/?p=5113",
+   "https://mp3val.sourceforge.net/"
+  ]
+ },
+ {
+  "id": "lib-clicksame",
+  "url": "https://patch.cold.fyi/music-files/#lib-clicksame",
+  "symptom": "Clicks at the same spot every time, on every deck",
+  "likely_cause": "Damaged parts in the MP3. Serato plays them as silence, which sounds like a glitch",
+  "first_try": "Play another copy",
+  "next_try": "Get the file again",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Serato swaps damaged frames for silence. Two or more in a row can be heard."
+  ],
+  "other_causes": [
+   {
+    "cause": "The track was cut out of a longer MP3",
+    "how_to_tell": "The click is right at the start",
+    "what_to_do": "It is often harmless. Listen to the start"
+   }
+  ],
+  "see_rows": [
+   "lib-stophalf"
+  ],
+  "more_to_try": [
+   "MP3val can check and repair MP3 files. Work on a copy."
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+   "https://mp3val.sourceforge.net/"
+  ]
+ },
+ {
+  "id": "lib-secorrupt",
+  "url": "https://patch.cold.fyi/music-files/#lib-secorrupt",
+  "symptom": "Serato shows a corrupt file icon",
+  "likely_cause": "Serato found damage in the file",
+  "first_try": "Hold the mouse over the icon. The message shows in the bar at the bottom of the library",
+  "next_try": "Get a new copy or encode it again. If you cannot, take it out of the library",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The message names the damage. Some of these files still play."
+  ],
+  "other_causes": [
+   {
+    "cause": "\"More than 2 GB in size\"",
+    "how_to_tell": "The message says unsupported, not corrupt",
+    "what_to_do": "Split the file"
+   },
+   {
+    "cause": "\"Contains no valid frames\"",
+    "how_to_tell": "There is no sound in it at all",
+    "what_to_do": "Make sure it really is an audio file"
+   }
+  ],
+  "see_rows": [
+   "lib-notmp3",
+   "lib-2gb"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "lib-hdsleep",
+  "url": "https://patch.cold.fyi/music-files/#lib-hdsleep",
+  "symptom": "VirtualDJ freezes for a moment when you load from an external drive",
+  "likely_cause": "The drive went to sleep",
+  "first_try": "Load the next track early",
+  "next_try": "If the delay is new, back up the drive now. It may be failing. If it always takes more than a few seconds, the drive may be old and slow",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: delay when using an external drive",
+    "url": "https://virtualdj.com/wiki/Delay%20when%20using%20external%20HD.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "VirtualDJ loads whole songs into memory, so the drive has nothing to do between songs and falls asleep."
+  ],
+  "other_causes": [
+   {
+    "cause": "The computer puts its own drive to sleep",
+    "how_to_tell": "It happens with internal songs too",
+    "what_to_do": "Change the sleep setting in the power options"
+   }
+  ],
+  "see_rows": [
+   "us-slow",
+   "lib-dr-worn"
+  ],
+  "when_to_stop": [
+   "If a drive that was fine begins to delay, copy the music off it now. VirtualDJ calls it a sign of possible failure."
+  ],
+  "more_sources": [
+   "https://virtualdj.com/wiki/Delay%20when%20using%20external%20HD.html"
+  ]
+ },
+ {
+  "id": "lib-zipbad",
+  "url": "https://patch.cold.fyi/music-files/#lib-zipbad",
+  "symptom": "Bandcamp zip says it is empty, asks for a password, or tracks are missing",
+  "likely_cause": "The download is incomplete",
+  "first_try": "Download the album again from the link in your receipt",
+  "next_try": "Use a wired connection, or pick a smaller format",
+  "sources": [
+   {
+    "title": "Bandcamp: download troubleshooting",
+    "url": "https://get.bandcamp.help/en/articles/15263158-download-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Bandcamp says all of these messages mean the same thing, an incomplete file."
+  ],
+  "other_causes": [
+   {
+    "cause": "An old Windows cannot open long or odd names",
+    "how_to_tell": "The size is right and it still fails",
+    "what_to_do": "Rename the zip to something short, or use 7-Zip"
+   }
+  ],
+  "see_rows": [
+   "lib-longname",
+   "lib-st-bc"
+  ],
+  "more_to_try": [
+   "Compare the size of the file with the size on the download page."
+  ],
+  "more_sources": [
+   "https://get.bandcamp.help/en/articles/15263158-download-troubleshooting"
+  ]
+ }
+]

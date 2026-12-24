@@ -1,0 +1,345 @@
+[
+ {
+  "id": "trv-decksize",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-decksize",
+  "symptom": "A deck or controller does not fit as hand luggage",
+  "likely_cause": "Each airline sets its own size. IATA gives 56 x 45 x 25 cm as a common limit",
+  "first_try": "Measure the case, wheels and handles included",
+  "next_try": "Check it in a hard case, or ask the airline about buying a seat",
+  "sources": [
+   {
+    "title": "IATA: baggage",
+    "url": "https://www.iata.org/en/programs/ops-infra/baggage/check-bag/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Delta: musical instruments",
+    "url": "https://www.delta.com/us/en/baggage/special-items/musical-instruments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The size on IATA's page is a guide. The airline's own page decides."
+  ],
+  "other_causes": [
+   {
+    "cause": "The aircraft is small",
+    "how_to_tell": "It is a short hop on a regional plane",
+    "what_to_do": "Expect the bag to be taken at the gate"
+   }
+  ],
+  "see_rows": [
+   "pp-bag",
+   "pp-fly-batt"
+  ],
+  "more_sources": [
+   "https://www.iata.org/en/programs/ops-infra/baggage/check-bag/"
+  ]
+ },
+ {
+  "id": "trv-gate",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-gate",
+  "symptom": "Staff take your cabin bag at the gate",
+  "likely_cause": "The lockers are full",
+  "first_try": "Take out every device with a lithium battery, and all spare batteries and power banks, first",
+  "next_try": "Carry them on board yourself",
+  "sources": [
+   {
+    "title": "IATA: baggage",
+    "url": "https://www.iata.org/en/programs/ops-infra/baggage/check-bag/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "IATA: traveling with lithium batteries",
+    "url": "https://www.iata.org/en/youandiata/travelers/batteries/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "When the cabin is full, bags can be moved to the hold at the gate."
+  ],
+  "other_causes": [
+   {
+    "cause": "The bag has spare batteries in it",
+    "how_to_tell": "Power banks or loose cells",
+    "what_to_do": "They must stay with you in the cabin"
+   }
+  ],
+  "see_rows": [
+   "pp-fly-gate"
+  ],
+  "more_sources": [
+   "https://www.iata.org/en/programs/ops-infra/baggage/check-bag/",
+   "https://www.iata.org/en/youandiata/travelers/batteries/"
+  ]
+ },
+ {
+  "id": "trv-32kg",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-32kg",
+  "symptom": "The airline refuses a heavy flight case",
+  "likely_cause": "In many regions one checked bag may not be over 32 kg",
+  "first_try": "Split it into two cases",
+  "next_try": "Ask the airline. Delta takes instruments and equipment up to 75 kg (165 lb), within a size limit",
+  "sources": [
+   {
+    "title": "IATA: baggage",
+    "url": "https://www.iata.org/en/programs/ops-infra/baggage/check-bag/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Delta: musical instruments",
+    "url": "https://www.delta.com/us/en/baggage/special-items/musical-instruments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-laptopbin",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-laptopbin",
+  "symptom": "Screening stops you for the laptop",
+  "likely_cause": "Some airports want it in its own bin",
+  "first_try": "Take the laptop out",
+  "next_try": "Pack it at the top of the bag",
+  "sources": [
+   {
+    "title": "TSA: laptops",
+    "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/laptops",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In the US, TSA asks for this in the normal lane and not in PreCheck."
+  ],
+  "other_causes": [
+   {
+    "cause": "The officer wants to see more",
+    "how_to_tell": "They ask you to open the bag",
+    "what_to_do": "The officer has the last word, says TSA"
+   }
+  ],
+  "see_rows": [
+   "trv-flatdevice"
+  ],
+  "more_sources": [
+   "https://www.tsa.gov/travel/security-screening/whatcanibring/items/laptops"
+  ]
+ },
+ {
+  "id": "trv-mixerscreen",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-mixerscreen",
+  "symptom": "A mixer, audio interface or controller gets a second look at screening",
+  "likely_cause": "It is full of electronics and coiled cable",
+  "first_try": "Let them look. Tell them what it is",
+  "next_try": "Pack it so it comes out easily",
+  "sources": [
+   {
+    "title": "CATSA (Canada): a musician's guide to airport screening",
+    "url": "https://www.catsa-acsta.gc.ca/en/blog/2026/musician-guide-airport-screening",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Canada's airport security names audio interfaces, loop stations and compact mixers as allowed."
+  ],
+  "other_causes": [
+   {
+    "cause": "There are liquids in the case",
+    "how_to_tell": "Valve oil or string cleaner",
+    "what_to_do": "100 mL or less for each, in the clear bag"
+   }
+  ],
+  "see_rows": [
+   "trv-bigcase"
+  ],
+  "more_sources": [
+   "https://www.catsa-acsta.gc.ca/en/blog/2026/musician-guide-airport-screening"
+  ]
+ },
+ {
+  "id": "trv-flatdevice",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-flatdevice",
+  "symptom": "Staff ask you to switch a device on and it is flat",
+  "likely_cause": "Some airports refuse a device that will not switch on",
+  "first_try": "Find a charger before the checkpoint",
+  "next_try": "Charge everything the night before",
+  "sources": [
+   {
+    "title": "GOV.UK: hand luggage, electronic devices",
+    "url": "https://www.gov.uk/hand-luggage-restrictions/electronic-devices-and-electrical-items",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK page says you will not be allowed to take it aboard."
+  ],
+  "see_rows": [
+   "trv-laptopbin"
+  ],
+  "more_sources": [
+   "https://www.gov.uk/hand-luggage-restrictions/electronic-devices-and-electrical-items"
+  ]
+ },
+ {
+  "id": "trv-bigcase",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-bigcase",
+  "symptom": "Your case is too big for the X-ray",
+  "likely_cause": "-",
+  "first_try": "An officer opens it and checks it by hand",
+  "next_try": "Say so if it needs special care",
+  "sources": [
+   {
+    "title": "CATSA (Canada): a musician's guide to airport screening",
+    "url": "https://www.catsa-acsta.gc.ca/en/blog/2026/musician-guide-airport-screening",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "TSA: what steps are taken to screen musical instruments",
+    "url": "https://www.tsa.gov/travel/frequently-asked-questions/what-steps-are-taken-screen-musical-instruments",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-instcabin",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-instcabin",
+  "symptom": "The airline will not take your instrument in the cabin",
+  "likely_cause": "It is over that airline's size, or there is no room",
+  "first_try": "Show the airline's own instrument page",
+  "next_try": "On US airlines, a federal rule lets a small instrument in if there is safe room when you board",
+  "sources": [
+   {
+    "title": "US DOT: Carriage of Musical Instruments, 14 CFR 251",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2015-01-05/html/2014-30836.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cathay Pacific: musical instruments",
+    "url": "https://www.cathaypacific.com/cx/en_US/baggage/musical-instruments.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The US rule covers US airlines. In Canada the airlines set the size limits."
+  ],
+  "see_rows": [
+   "trv-instseat"
+  ],
+  "more_sources": [
+   "https://www.govinfo.gov/content/pkg/FR-2015-01-05/html/2014-30836.htm",
+   "https://www.catsa-acsta.gc.ca/en/blog/2026/musician-guide-airport-screening"
+  ]
+ },
+ {
+  "id": "trv-instseat",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-instseat",
+  "symptom": "An instrument is too large for the locker and too fragile to check",
+  "likely_cause": "-",
+  "first_try": "Ask the airline to sell you a seat for it",
+  "next_try": "Book early. One airline asks for three working days",
+  "sources": [
+   {
+    "title": "Delta: musical instruments",
+    "url": "https://www.delta.com/us/en/baggage/special-items/musical-instruments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cathay Pacific: musical instruments",
+    "url": "https://www.cathaypacific.com/cx/en_US/baggage/musical-instruments.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "trv-hardcase",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-hardcase",
+  "symptom": "Gear in a soft bag was damaged in the hold",
+  "likely_cause": "The bag did not protect it",
+  "first_try": "Report it before you leave the airport",
+  "next_try": "Next time use a case built to ATA 300. Delta asks for it for instruments",
+  "sources": [
+   {
+    "title": "Delta: musical instruments",
+    "url": "https://www.delta.com/us/en/baggage/special-items/musical-instruments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "European Consumer Centre Germany: lost, delayed or damaged luggage",
+    "url": "https://www.evz.de/en/topics/transport/airplane/baggage/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ATA 300 is a standard for cases. Category I cases are meant for at least 100 trips."
+  ],
+  "see_rows": [
+   "trv-bagbroke"
+  ],
+  "more_sources": [
+   "https://www.delta.com/us/en/baggage/special-items/musical-instruments"
+  ]
+ },
+ {
+  "id": "trv-wood",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-wood",
+  "symptom": "An old instrument with parts from a protected plant or animal is stopped at the border",
+  "likely_cause": "Listed species need papers, even for your own use",
+  "first_try": "Ask the officer what is needed",
+  "next_try": "Before you travel, ask your wildlife agency about a CITES permit",
+  "sources": [
+   {
+    "title": "US FWS: CITES and travel",
+    "url": "https://www.fws.gov/international-affairs/cites",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The US Fish and Wildlife Service says a permit can be needed even for personal use."
+  ],
+  "see_rows": [
+   "trv-custask"
+  ],
+  "more_sources": [
+   "https://www.fws.gov/international-affairs/cites"
+  ]
+ },
+ {
+  "id": "trv-devicehold",
+  "url": "https://patch.cold.fyi/travel-and-home/#trv-devicehold",
+  "symptom": "You must check a bag with a laptop or player in it",
+  "likely_cause": "Airlines want lithium batteries in the cabin",
+  "first_try": "Take the laptop out and carry it. IATA's advice to travelers is to keep battery devices in hand luggage",
+  "next_try": "If the airline lets one go in the hold, it must be fully off. Spare batteries never go there",
+  "sources": [
+   {
+    "title": "IATA: traveling with lithium batteries",
+    "url": "https://www.iata.org/en/youandiata/travelers/batteries/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "IATA: baggage",
+    "url": "https://www.iata.org/en/programs/ops-infra/baggage/check-bag/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

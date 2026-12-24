@@ -1,0 +1,134 @@
+[
+ {
+  "id": "lib-cl-acct",
+  "url": "https://patch.cold.fyi/music-files/#lib-cl-acct",
+  "symptom": "rekordbox will not sync to Dropbox",
+  "likely_cause": "rekordbox and the Dropbox app are signed in to different accounts",
+  "first_try": "Sign both in to the same one",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: library sync FAQ",
+    "url": "https://rekordbox.com/en/support/faq/library-sync-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "rekordbox checks one account and the Dropbox app may use another."
+  ],
+  "other_causes": [
+   {
+    "cause": "The files are bigger than your cloud plan",
+    "how_to_tell": "Compare the size of the music with the plan",
+    "what_to_do": "Pick a bigger plan"
+   }
+  ],
+  "see_rows": [
+   "cr-rb-cloud",
+   "us-cloud-space"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/library-sync-7/",
+   "https://cdn.rekordbox.com/files/20230119222358/rekordbox6.6.9_cloud_library_sync_operation_guide_EN.pdf"
+  ]
+ },
+ {
+  "id": "lib-cl-20",
+  "url": "https://patch.cold.fyi/music-files/#lib-cl-20",
+  "symptom": "rekordbox cloud sync stops at 20 tracks",
+  "likely_cause": "Free and Core plans sync only the Trial playlist, up to 20 tracks",
+  "first_try": "Use a stick for the rest",
+  "next_try": "The Creative or Professional plan, or the Cloud Option, syncs all of it",
+  "sources": [
+   {
+    "title": "rekordbox: library sync FAQ",
+    "url": "https://rekordbox.com/en/support/faq/library-sync-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-cl-apple",
+  "url": "https://patch.cold.fyi/music-files/#lib-cl-apple",
+  "symptom": "Songs will not play in iTunes or Apple Music after uploading in rekordbox",
+  "likely_cause": "Upload was set to Move, so the files left the old folder",
+  "first_try": "Right-click the track, Cloud Library Sync, Move to local storage",
+  "next_try": "Set Operation for uploading tracks to Copy",
+  "sources": [
+   {
+    "title": "rekordbox: library sync FAQ",
+    "url": "https://rekordbox.com/en/support/faq/library-sync-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With Move, the file goes into the Dropbox folder."
+  ],
+  "other_causes": [
+   {
+    "cause": "Other songs are missing that you never uploaded",
+    "how_to_tell": "They are not in Dropbox",
+    "what_to_do": "See the row on iTunes moving files"
+   }
+  ],
+  "see_rows": [
+   "lib-ituneslost"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/library-sync-7/",
+   "https://rekordbox.com/en/support/faq/trouble-shooting-5"
+  ]
+ },
+ {
+  "id": "lib-cl-enbox",
+  "url": "https://patch.cold.fyi/music-files/#lib-cl-enbox",
+  "symptom": "Engine DJ cannot use files in Dropbox",
+  "likely_cause": "Paid Dropbox accounts can turn files to online only",
+  "first_try": "Set the Engine Library folder to be available offline",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Engine Desktop 3.0 - Dropbox files & folders available Online Only",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000836210",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-cl-dy",
+  "url": "https://patch.cold.fyi/music-files/#lib-cl-dy",
+  "symptom": "djay cues do not show on the iPhone",
+  "likely_cause": "iCloud sync carries cues, loops and Automix points only, with the Mac App Store version",
+  "first_try": "Check iCloud Drive is on for djay on both",
+  "next_try": "The title, artist and length must match exactly",
+  "sources": [
+   {
+    "title": "djay: iCloud syncing",
+    "url": "https://help.algoriddim.com/topic/using-djay/icloud",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "djay matches the song by title, artist and length."
+  ],
+  "other_causes": [
+   {
+    "cause": "You want your lists on the phone",
+    "how_to_tell": "Cues come across and lists do not",
+    "what_to_do": "Use a USB library"
+   }
+  ],
+  "see_rows": [
+   "lib-mv-dy"
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/using-djay/icloud",
+   "https://help.algoriddim.com/topic/using-djay/move-playlists-cues-between-devices"
+  ]
+ }
+]

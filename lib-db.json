@@ -1,0 +1,253 @@
+[
+ {
+  "id": "lib-rbbak",
+  "url": "https://patch.cold.fyi/music-files/#lib-rbbak",
+  "symptom": "rekordbox restore brought back the lists and no music",
+  "likely_cause": "The music folder was not next to the backup, or was never saved",
+  "first_try": "Put the rekordbox_bak folder in the same place as the backup file, then restore again",
+  "next_try": "At the next backup, say Yes to music files",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Backup asks about music files in a separate question."
+  ],
+  "other_causes": [
+   {
+    "cause": "The backup is from another kind of computer",
+    "how_to_tell": "It came from a Mac and this is Windows",
+    "what_to_do": "That is fine. It works both ways"
+   }
+  ],
+  "see_rows": [
+   "sw2-rb-restore",
+   "lib-w-rb"
+  ],
+  "when_to_stop": [
+   "Restore replaces the library you have now. Back that up first."
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "lib-rbtool",
+  "url": "https://patch.cold.fyi/music-files/#lib-rbtool",
+  "symptom": "rekordbox library broke after using another app on it",
+  "likely_cause": "The maker says tools it has not approved have damaged libraries",
+  "first_try": "File, Library, Restore Library. It replaces the library you have now",
+  "next_try": "Back up before you run any such tool",
+  "sources": [
+   {
+    "title": "rekordbox FAQ library-7",
+    "url": "https://rekordbox.com/en/support/faq/library-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0 Instruction Manual",
+    "url": "https://cdn.rekordbox.com/files/20261125175011/rekordbox7.3.0_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker says it takes no responsibility for damage from tools it has not approved."
+  ],
+  "see_rows": [
+   "sw2-rb-restore",
+   "lib-26ms"
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/library-7/"
+  ]
+ },
+ {
+  "id": "lib-rbback5",
+  "url": "https://patch.cold.fyi/music-files/#lib-rbback5",
+  "symptom": "You want to go from rekordbox 7 back to 5",
+  "likely_cause": "The library cannot be turned back",
+  "first_try": "Open the old library in version 5 if you still have it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox FAQ library-7",
+    "url": "https://rekordbox.com/en/support/faq/library-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-enimp",
+  "url": "https://patch.cold.fyi/music-files/#lib-enimp",
+  "symptom": "A Serato, rekordbox or Traktor library is broken inside Engine DJ",
+  "likely_cause": "The imported copy is damaged",
+  "first_try": "Refresh that library",
+  "next_try": "Then import it again",
+  "sources": [
+   {
+    "title": "Engine DJ - Fixing and Preventing Engine Library Corruption",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000815206",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Engine DJ keeps the imported library apart from its own."
+  ],
+  "other_causes": [
+   {
+    "cause": "Your own Engine library is the broken one",
+    "how_to_tell": "Your own lists are gone",
+    "what_to_do": "Preferences, Library, Restore"
+   }
+  ],
+  "see_rows": [
+   "sw2-en-restore"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000815206"
+  ]
+ },
+ {
+  "id": "lib-enext",
+  "url": "https://patch.cold.fyi/music-files/#lib-enext",
+  "symptom": "Engine DJ backup does not have the external drive in it",
+  "likely_cause": "The backup is only of the computer's own library",
+  "first_try": "Copy the database files off that drive by hand",
+  "next_try": "Copy them to the computer or to another drive",
+  "sources": [
+   {
+    "title": "Engine DJ - Fixing and Preventing Engine Library Corruption",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000815206",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "For a broken library on an external drive, Engine DJ says to close the app, delete the Database2 folder inside Engine Library on that drive, and sync again. Copy the folder somewhere first. That copy is our advice, not theirs."
+  ],
+  "other_causes": [
+   {
+    "cause": "The drive's library is fine and the player shows an old one",
+    "how_to_tell": "It was not synced",
+    "what_to_do": "Run Sync Manager"
+   }
+  ],
+  "see_rows": [
+   "sw2-en-drive",
+   "sw2-en-restore"
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000815206",
+   "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "lib-enslow",
+  "url": "https://patch.cold.fyi/music-files/#lib-enslow",
+  "symptom": "Engine library is slow on the player",
+  "likely_cause": "Old data has built up, or it is very large",
+  "first_try": "Back up first. Then Preferences, Library, Library Optimization, Run Cleanup. Do not close the app while it runs",
+  "next_try": "Engine DJ suggests up to 50,000 tracks",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine DJ - Fixing and Preventing Engine Library Corruption",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000815206",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lib-seone",
+  "url": "https://patch.cold.fyi/music-files/#lib-seone",
+  "symptom": "You backed up Serato after it broke, and the good backup is gone",
+  "likely_cause": "The older Serato DJ Pro manual says it keeps one backup and writes over it",
+  "first_try": "Look for a copy on another drive or computer",
+  "next_try": "Copy the backup folder somewhere else each week",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Serato asks to back up on exit if the last one is over a week old. If the library is already broken, say no."
+  ],
+  "other_causes": [
+   {
+    "cause": "An external drive has its own copy",
+    "how_to_tell": "Look for Serato_Backup on it",
+    "what_to_do": "Use that one"
+   }
+  ],
+  "see_rows": [
+   "lib-w-se",
+   "sw2-se-miss"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "lib-trold",
+  "url": "https://patch.cold.fyi/music-files/#lib-trold",
+  "symptom": "Traktor opened empty after an update",
+  "likely_cause": "Each update makes a new folder with its number in the name",
+  "first_try": "Import another Collection, and pick collection.nml from the old folder",
+  "next_try": "The Backup folder inside has earlier days",
+  "sources": [
+   {
+    "title": "Traktor: transfer to another computer",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879391-how-to-transfer-traktor-collections-playlists-and-settings-to-another-computer",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The folder name has the version number, for example Traktor 3.5.3."
+  ],
+  "other_causes": [
+   {
+    "cause": "The music moved as well",
+    "how_to_tell": "The list is there and the tracks are missing",
+    "what_to_do": "Relocate them"
+   }
+  ],
+  "see_rows": [
+   "sw2-tr-restore",
+   "sw2-tr-root"
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879391-how-to-transfer-traktor-collections-playlists-and-settings-to-another-computer",
+   "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf"
+  ]
+ }
+]
