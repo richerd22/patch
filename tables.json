@@ -3692,6 +3692,319 @@
   "url": "https://patch.cold.fyi/phones-tablets/#tab-where"
  },
  {
+  "id": "mdl-ah",
+  "title": "Xone mixers",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/mdl-ah.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ah"
+ },
+ {
+  "id": "mdl-pdj",
+  "title": "DJM and euphonia",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 21,
+  "json": "https://patch.cold.fyi/mdl-pdj.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-pdj"
+ },
+ {
+  "id": "mdl-rd",
+  "title": "Rane and Denon DJ",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/mdl-rd.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-rd"
+ },
+ {
+  "id": "mdl-bq",
+  "title": "Rotary, boutique and older mixers",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 19,
+  "json": "https://patch.cold.fyi/mdl-bq.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-bq"
+ },
+ {
+  "id": "mdl-pl",
+  "title": "CDJ, XDJ and SC players",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/mdl-pl.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-pl"
+ },
+ {
+  "id": "mdl-aio",
+  "title": "XDJ, OPUS, OMNIS, PRIME and Mixstream",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 20,
+  "json": "https://patch.cold.fyi/mdl-aio.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-aio"
+ },
+ {
+  "id": "mdl-tt",
+  "title": "Technics, Reloop, Audio-Technica, Pioneer DJ and Stanton",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 19,
+  "json": "https://patch.cold.fyi/mdl-tt.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-tt"
+ },
+ {
+  "id": "mdl-ph",
+  "title": "Phase Essential",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/mdl-ph.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph"
+ },
+ {
+  "id": "mdl-cart",
+  "title": "Tracking force by cartridge",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Cartridge",
+   "Range",
+   "Set it to",
+   "Good to know"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/mdl-cart.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-cart"
+ },
+ {
+  "id": "mdl-reset",
+  "title": "Standby and factory reset",
+  "kind": "table",
+  "chapter": "gear-by-model",
+  "columns": [
+   "Model",
+   "Goes to sleep",
+   "Wake it with",
+   "Factory reset",
+   "What it wipes"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/mdl-reset.json",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-reset"
+ },
+ {
+  "id": "set-connect",
+  "title": "What plugs into what",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Set-up",
+   "The path",
+   "Set this",
+   "Watch for"
+  ],
+  "rows": 21,
+  "json": "https://patch.cold.fyi/set-connect.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-connect"
+ },
+ {
+  "id": "set-power",
+  "title": "The order",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Step",
+   "On",
+   "Off",
+   "Why"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/set-power.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-power"
+ },
+ {
+  "id": "set-gain",
+  "title": "Gain, one step at a time",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Where",
+   "Set it to",
+   "Too low",
+   "Too high"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/set-gain.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-gain"
+ },
+ {
+  "id": "set-halve",
+  "title": "One side, one mic or one channel is dead",
+  "kind": "tree",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/set-halve.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-halve"
+ },
+ {
+  "id": "set-cable",
+  "title": "Ways to test a cable",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "What you have",
+   "Do this",
+   "It tells you",
+   "It misses"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/set-cable.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-cable"
+ },
+ {
+  "id": "set-meter",
+  "title": "What the meter should say",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Cable",
+   "Should beep",
+   "Should stay silent",
+   "If not"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/set-meter.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-meter"
+ },
+ {
+  "id": "set-tone",
+  "title": "Which sound for what",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Play this",
+   "Listen for",
+   "It means"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/set-tone.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-tone"
+ },
+ {
+  "id": "set-speakers",
+  "title": "Speakers, subs and sides",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/set-speakers.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-speakers"
+ },
+ {
+  "id": "set-kit",
+  "title": "Sticks, lights and network",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/set-kit.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-kit"
+ },
+ {
+  "id": "set-label",
+  "title": "Cables that last",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Job",
+   "Do it like this",
+   "Why"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/set-label.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-label"
+ },
+ {
+  "id": "set-care",
+  "title": "How often, and with what",
+  "kind": "table",
+  "chapter": "set-up-and-test",
+  "columns": [
+   "Gear",
+   "How often",
+   "Do this",
+   "Not this"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/set-care.json",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-care"
+ },
+ {
   "id": "suspects",
   "title": "25 things to check first",
   "kind": "table",

@@ -84,6 +84,24 @@ Find the name on the box. Each link goes to the row.
 - [Turn INSERT on and the channel goes silent](/mixer-button/#mx-return-cut)
 - [External effect not heard on a Xone:23](/mixer-button/#mx-xone-ext)
 - [Xone:23 loses sound when FILTER is pressed](/mixer-button/#mx-xone-extcut)
+- [Xone:96: channel A or B is silent, or plays something else](/gear-by-model/#mdl-96-ab)
+- [Xone:96: pressing one cue turns off the other](/gear-by-model/#mdl-96-cue)
+- [Xone:96: the booth is silent and the room is loud](/gear-by-model/#mdl-96-booth)
+- [Xone:96: the mic is in the room and not in the booth](/gear-by-model/#mdl-96-mic)
+- [Xone:96: timecode reaches the laptop thin and quiet, or loud and distorted](/gear-by-model/#mdl-96-dvs)
+- [Xone:92: one channel is silent, thin or badly distorted](/gear-by-model/#mdl-92-in)
+- [Xone:92 LE: the mic is in the room and not in the booth or the recording](/gear-by-model/#mdl-92-mic)
+- [Xone:92: the music drops when somebody touches the mic switch](/gear-by-model/#mdl-92-duck)
+- [Xone:92: the crossfader does nothing on one channel](/gear-by-model/#mdl-92-xf)
+- [Xone:92: the crossfader sweeps the filter](/gear-by-model/#mdl-92-filter)
+- [Xone:92: the knob for filter 2 does nothing](/gear-by-model/#mdl-92-link)
+- [Xone:DB4: headphones are silent until you press a cue](/gear-by-model/#mdl-db4-sil)
+- [Xone:DB4: channel 1 plays the mic, not the deck](/gear-by-model/#mdl-db4-mic)
+- [Xone:DB4: a line source on channel 1 or 4 is badly distorted and its clip lights stay on](/gear-by-model/#mdl-db4-riaa)
+- [Xone:DB4: the channel faders change the effect, not the volume](/gear-by-model/#mdl-db4-rot)
+- [Xone:PX5: the effects tempo jumps and tap does nothing](/gear-by-model/#mdl-px5-bpm)
+- [Xone:43C: the laptop plays and the channel is silent](/gear-by-model/#mdl-43c-usb)
+- [Xone:4D: a deck in line A or line B is silent](/gear-by-model/#mdl-4d-sc)
 
 ### Android phones
 
@@ -158,6 +176,18 @@ Find the name on the box. Each link goes to the row.
 - [Channel is dead, deck is playing](/mixer-button/#mx-input)
 - [Whole mixer is quieter than it should be](/mixer-button/#mx-quiet)
 - [Digital output gives nothing](/mixer-button/#mx-digital)
+- [DJM-900NXS2: a channel is silent](/gear-by-model/#mdl-9n2-src)
+- [DJM-900NXS2: a menu line has a lock on it and will not change](/gear-by-model/#mdl-9n2-lock)
+- [DJM-900NXS2: an EQ knob at zero leaves a little of the sound](/gear-by-model/#mdl-9n2-iso)
+- [DJM-900NXS2: the beat effect is on and you cannot hear it](/gear-by-model/#mdl-9n2-freq)
+- [DJM-900NXS2: the effects box on the send is silent](/gear-by-model/#mdl-9n2-ret)
+- [DJM-900NXS: moving a fader starts a deck](/gear-by-model/#mdl-9n-start)
+- [DJM-900NXS: it went to sleep with quiet music playing](/gear-by-model/#mdl-9n-off)
+- [CDJ-2000NXS2, 900NXS or XDJ-700: you cannot load a track while one plays](/gear-by-model/#mdl-2k-lock)
+- [CDJ-2000NXS2, 900NXS or XDJ-700: settings you changed have gone after a restart](/gear-by-model/#mdl-2k-lost)
+- [CDJ-2000NXS2 or CDJ-3000: the player number will not change](/gear-by-model/#mdl-2k-num)
+- [CDJ-2000NXS2: a cue or loop will not store on a disc track](/gear-by-model/#mdl-2k-full)
+- [CDJ-2000NXS2 or CDJ-900NXS: frozen](/gear-by-model/#mdl-2k-frz)
 
 ### CDJ-3000
 
@@ -224,6 +254,9 @@ Find the name on the box. Each link goes to the row.
 - [Deck screen is dark for a while in a cold room](/odd-nights/#on-cold-dark)
 - [The DJ's stick has nothing that plays](/odd-nights/#on-nostick)
 - [A stick was left in a deck](/odd-nights/#on-left)
+- [CDJ-3000: you cannot load a track while one plays](/gear-by-model/#mdl-3k-lock)
+- [CDJ-2000NXS2 or CDJ-3000: the player number will not change](/gear-by-model/#mdl-2k-num)
+- [CDJ-3000 or 3000X: the music stops at the end of a track](/gear-by-model/#mdl-3k-single)
 
 ### CDJ-3000X
 
@@ -248,6 +281,8 @@ Find the name on the box. Each link goes to the row.
 - [Beatport has no offline option](/dj-software/#nd-sm-bplock)
 - [CDJ-3000X has no Beatport or TIDAL to log in to](/dj-software/#nd-sm-3000x)
 - [The DJ's stick has nothing that plays](/odd-nights/#on-nostick)
+- [CDJ-3000X: you cannot take a track out, or load one, while it plays](/gear-by-model/#mdl-3x-lock)
+- [CDJ-3000 or 3000X: the music stops at the end of a track](/gear-by-model/#mdl-3k-single)
 
 ### ChamSys MagicQ
 
@@ -329,6 +364,7 @@ Find the name on the box. Each link goes to the row.
 - [Blank after changing source, Colorlight X8m](/video-software/#vs-led-src)
 - [Linsn TS952D: no green light](/video-software/#vs-led-green)
 - [Wall changes brightness by itself](/video-software/#vs-led-dim)
+- [LED wall shows only part of the picture](/set-up-and-test/#set-k-wall)
 
 ### Confetti
 
@@ -450,6 +486,13 @@ Find the name on the box. Each link goes to the row.
 - [Stems do nothing on an Engine DJ player](/dj-software/#sw2-enstems)
 - [Apple Music is not in the Source menu of an Engine OS player](/dj-software/#nd-sm-amengine)
 - [Your DMX box is not offered](/lighting-software/#lw2-sslist)
+- [Denon X1800: the crossfader curve knob or the assign switches do nothing](/gear-by-model/#mdl-18-lock)
+- [Denon X1800 or X1850: a fader starts or stops a deck](/gear-by-model/#mdl-18-start)
+- [Denon X1800: timecode works on every channel except 1](/gear-by-model/#mdl-18-dvs)
+- [Denon X1800 or X1850: the laptop plays and the channel is silent](/gear-by-model/#mdl-18-usb)
+- [Denon X1850: the mic is in the room and not in the booth or the recording](/gear-by-model/#mdl-18-hp)
+- [SC6000 or SC5000: a deck plays and its channel is silent](/gear-by-model/#mdl-sc-title)
+- [SC6000 or SC5000: the deck starts when somebody moves the crossfader](/gear-by-model/#mdl-sc-remote)
 
 ### djay
 
@@ -484,6 +527,7 @@ Find the name on the box. Each link goes to the row.
 - [Turntable is distorted and the trim does nothing](/sounds-wrong/#sw-phono-line)
 - [DJM-750MK2 or DJM-250MK2 is on standby](/mixer-button/#nd-mx-off10)
 - [DJM-250MK2 has a blinking MASTER meter after a stopped update](/mixer-button/#nd-mx-250fw)
+- [DJM-250MK2: you cannot find the menu](/gear-by-model/#mdl-250-util)
 
 ### DJM-750MK2
 
@@ -504,6 +548,13 @@ Find the name on the box. Each link goes to the row.
 - [Channel is dead, deck is playing](/mixer-button/#mx-input)
 - [Whole mixer is quieter than it should be](/mixer-button/#mx-quiet)
 - [Digital output gives nothing](/mixer-button/#mx-digital)
+- [DJM-900NXS2: a channel is silent](/gear-by-model/#mdl-9n2-src)
+- [DJM-900NXS2: a menu line has a lock on it and will not change](/gear-by-model/#mdl-9n2-lock)
+- [DJM-900NXS2: an EQ knob at zero leaves a little of the sound](/gear-by-model/#mdl-9n2-iso)
+- [DJM-900NXS2: the beat effect is on and you cannot hear it](/gear-by-model/#mdl-9n2-freq)
+- [DJM-900NXS2: the effects box on the send is silent](/gear-by-model/#mdl-9n2-ret)
+- [DJM-900NXS: moving a fader starts a deck](/gear-by-model/#mdl-9n-start)
+- [DJM-900NXS: it went to sleep with quiet music playing](/gear-by-model/#mdl-9n-off)
 
 ### DJM-A9
 
@@ -579,6 +630,9 @@ Find the name on the box. Each link goes to the row.
 - [Guest has the song, no cable in the booth](/odd-nights/#on-ph-bt)
 - [Phone does not find the mixer](/odd-nights/#on-ph-bt2)
 - [Speech is now and nobody has a mic](/odd-nights/#on-speech)
+- [DJM-A9: a condenser mic is dead and the phantom button does not light](/gear-by-model/#mdl-a9-phan)
+- [DJM-A9, V10 or euphonia: a small metal plug is in the phono socket](/gear-by-model/#mdl-a9-pin)
+- [DJM-A9 or euphonia: the booth goes silent when the mic is on](/gear-by-model/#mdl-a9-mute)
 
 ### DJM-V5
 
@@ -909,6 +963,8 @@ Find the name on the box. Each link goes to the row.
 - [The laptop is gone for good](/odd-nights/#on-accounts)
 - [iPhone does not read a USB stick or SD card](/phones-tablets/#tab-usbstick)
 - [Android phone on a USB cable will not give a Mac internet](/phones-tablets/#tab-hotmac)
+- [DJM-S5: the laptop does not see the mixer](/gear-by-model/#mdl-s5-usb)
+- [Mixstream Pro or Pro+: laptop sound is crunchy on Windows after an Engine update](/gear-by-model/#mdl-mi-win)
 
 ### MadMapper
 
@@ -1014,6 +1070,12 @@ Find the name on the box. Each link goes to the row.
 - [Numark MIXDECK screen says PWR ON DEMO](/controllers/#ct2-mixdemo)
 - [All-in-one is plugged into the laptop and nothing happens. Mixstream Pro Go](/controllers/#ct2-compmode)
 - [NS7II died in the middle of an update](/controllers/#ct2-ns7fw)
+- [Numark M6 USB: mic 2 is silent](/gear-by-model/#mdl-nm-ch4)
+- [Numark SCRATCH: the crossfader works backwards](/gear-by-model/#mdl-nm-rev)
+- [Numark SCRATCH: a deck is silent](/gear-by-model/#mdl-nm-in)
+- [Mixstream Pro: the crossfader does nothing](/gear-by-model/#mdl-mi-xf)
+- [Mixstream Pro: an echo comes in each time you close a fader](/gear-by-model/#mdl-mi-echo)
+- [Mixstream Pro or Pro+: laptop sound is crunchy on Windows after an Engine update](/gear-by-model/#mdl-mi-win)
 
 ### OBS
 
@@ -1049,6 +1111,10 @@ Find the name on the box. Each link goes to the row.
 
 - ["rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN](/usb-not-reading/#us-onelib)
 - [Beatport has no offline option](/dj-software/#nd-sm-bplock)
+- [XDJ-AN or OMNIS-DUO: the crossfader does nothing](/gear-by-model/#mdl-an-xf)
+- [OMNIS-DUO: the power button blinks red for 10 seconds and it will not start](/gear-by-model/#mdl-om-flat)
+- [OMNIS-DUO: the BOOTH level knob does nothing useful, or the booth plays the master](/gear-by-model/#mdl-om-booth)
+- [OMNIS-DUO or XDJ-AN: Bluetooth input will not turn on](/gear-by-model/#mdl-om-bt)
 
 ### OPUS-QUAD
 
@@ -1059,6 +1125,10 @@ Find the name on the box. Each link goes to the row.
 - [XDJ-RX3, XDJ-AZ or OPUS-QUAD is frozen](/deck-acting-up/#nd-fr-aio)
 - [All-in-one went dark while nobody used it](/deck-acting-up/#nd-fr-off)
 - [Beatport has no offline option](/dj-software/#nd-sm-bplock)
+- [OPUS-QUAD: speakers on the ZONE sockets are silent](/gear-by-model/#mdl-op-zone)
+- [OPUS-QUAD: a turntable or player on channel 3 or 4 is silent after a restart](/gear-by-model/#mdl-op-mem)
+- [OPUS-QUAD: loud noise on channel 3 or 4 as it switches on](/gear-by-model/#mdl-op-loud)
+- [OPUS-QUAD: a recording on the laptop is very quiet](/gear-by-model/#mdl-op-usb)
 
 ### PowerPoint and Keynote
 
@@ -1172,6 +1242,15 @@ Find the name on the box. Each link goes to the row.
 - [Rane FOUR small screens turn inside out](/controllers/#ct2-oled)
 - [Some Rane screens show no track overview](/controllers/#ct2-waveover)
 - [Rane driver will not finish installing on Windows](/controllers/#ct2-rane-win)
+- [Rane SEVENTY: a deck is silent](/gear-by-model/#mdl-sev-src)
+- [Rane SEVENTY: pads do nothing and the deck still plays](/gear-by-model/#mdl-sev-pads)
+- [Rane SEVENTY or SEVENTY-TWO: a USB stick is in the back of the mixer](/gear-by-model/#mdl-sev-stick)
+- [Rane SEVENTY: the music drops each time the mic is used](/gear-by-model/#mdl-sev-duck)
+- [Rane SEVENTY: one deck is silent with the fader up and the meter down](/gear-by-model/#mdl-sev-hpf)
+- [Rane SEVENTY-TWO: the left fader works the right deck](/gear-by-model/#mdl-72-swap)
+- [Rane MP2015: a channel is silent, or a CD player distorts](/gear-by-model/#mdl-mp-cd)
+- [Rane MP2015: a channel vanished from the mix](/gear-by-model/#mdl-mp-sub)
+- [Rane MP2015: the isolator changes the room and not the headphones](/gear-by-model/#mdl-mp-iso)
 
 ### RCF
 
@@ -1271,6 +1350,11 @@ Find the name on the box. Each link goes to the row.
 ### Reloop
 
 - [Wheel only bends the speed. It will not scratch or stop the track](/controllers/#ct2-novinyl)
+- [Reloop ELITE: you cannot find the setup menu](/gear-by-model/#mdl-re-setup)
+- [Reloop ELITE: the browse knob moves the other laptop's screen](/gear-by-model/#mdl-re-two)
+- [Reloop RP-7000 MK2: too quiet, or distorted](/gear-by-model/#mdl-rp-line)
+- [Reloop RP-8000 MK2: the pads work a different deck](/gear-by-model/#mdl-rp-ch)
+- [Reloop RP-8000 MK2: pads change the pitch of the record](/gear-by-model/#mdl-rp-play)
 
 ### Resolume
 
@@ -1390,6 +1474,7 @@ Find the name on the box. Each link goes to the row.
 - [Port is taken and the iPhone is running down](/phones-tablets/#tab-magsafe)
 - [Serato DJ will not install on an iPhone or iPad](/phones-tablets/#tab-serneed)
 - [Serato DJ on an iPad with no internet](/phones-tablets/#tab-seroff)
+- [Serato: a deck runs away or stops following the remote](/gear-by-model/#mdl-ph-fast)
 
 ### Shure wireless
 
@@ -1441,6 +1526,18 @@ Find the name on the box. Each link goes to the row.
 - [Gear has just come in from the cold](/odd-nights/#on-cold-in)
 - [Turntable or deck acts up in a hot, damp room](/odd-nights/#pp-sweat)
 - [Turntable hums into an MPC](/samplers-synths/#smp-mpcgnd)
+- [Xone:96: timecode reaches the laptop thin and quiet, or loud and distorted](/gear-by-model/#mdl-96-dvs)
+- [Xone:DB4: a line source on channel 1 or 4 is badly distorted and its clip lights stay on](/gear-by-model/#mdl-db4-riaa)
+- [DJM-900NXS2: a channel is silent](/gear-by-model/#mdl-9n2-src)
+- [DJM-A9, V10 or euphonia: a small metal plug is in the phono socket](/gear-by-model/#mdl-a9-pin)
+- [MODEL 1: a turntable is thin, or a player is badly distorted](/gear-by-model/#mdl-m1-ph)
+- [MasterSounds 4V: a turntable is thin, or a player distorts](/gear-by-model/#mdl-ms-riaa)
+- [Condesa Carmen V: a turntable on channel 1 is silent or thin](/gear-by-model/#mdl-co-ch1)
+- [XDJ-XZ: timecode on channel 3 or 4 is too loud or too thin in the laptop](/gear-by-model/#mdl-xz-ct)
+- [OPUS-QUAD: a turntable or player on channel 3 or 4 is silent after a restart](/gear-by-model/#mdl-op-mem)
+- [Reloop RP-8000 MK2: the pads work a different deck](/gear-by-model/#mdl-rp-ch)
+- [PLX-CRSS12: dead after a long break](/gear-by-model/#mdl-cr-sleep)
+- [PLX-500: no sound, or very little, from a mixer with no phono input](/gear-by-model/#mdl-p5-line)
 
 ### TouchDesigner
 
@@ -1553,6 +1650,7 @@ Find the name on the box. Each link goes to the row.
 - [VirtualDJ hides the title and artist](/dj-software/#sw2-hidename)
 - [Buttons on the controller do the wrong thing](/dj-software/#sw2-map)
 - [VirtualDJ library or settings are wrong](/dj-software/#sw2-vdj-restore)
+- [Reloop RP-8000 MK2: the pads work a different deck](/gear-by-model/#mdl-rp-ch)
 
 ### vMix
 
@@ -1642,6 +1740,9 @@ Find the name on the box. Each link goes to the row.
 - [Slides went black, app still running](/video-software/#vs-sl-black)
 - [Slides are huge or tiny on the second screen](/video-software/#vs-pp-big)
 - [Windows laptop is missing](/odd-nights/#on-win-gone)
+- [Mixstream Pro or Pro+: laptop sound is crunchy on Windows after an Engine update](/gear-by-model/#mdl-mi-win)
+- [A cheap USB stick loses tracks](/set-up-and-test/#set-k-stick)
+- [Projector says no signal](/set-up-and-test/#set-k-proj)
 
 ### Wireless DMX
 
@@ -1669,6 +1770,9 @@ Find the name on the box. Each link goes to the row.
 - [Bluetooth audio to an all-in-one drops out](/deck-acting-up/#dk-bt)
 - [rekordbox on a phone ignores the controller](/phones-tablets/#tab-rbwhich)
 - [iPad: DJM-REC stops, or XDJ-AN control dies](/phones-tablets/#tab-rbsplit)
+- [XDJ-AN or OMNIS-DUO: the crossfader does nothing](/gear-by-model/#mdl-an-xf)
+- [XDJ-AN: headphones have the cue in one ear and the mix in the other](/gear-by-model/#mdl-an-mono)
+- [OMNIS-DUO or XDJ-AN: Bluetooth input will not turn on](/gear-by-model/#mdl-om-bt)
 
 ### XDJ-AZ
 
@@ -1700,6 +1804,8 @@ Find the name on the box. Each link goes to the row.
 - [All-in-one went dark while nobody used it](/deck-acting-up/#nd-fr-off)
 - [Mic is in the room and not in the booth. XDJ-RX3 or DJM-V5](/mixer-button/#nd-mx-booth)
 - [XDJ-RX: deck 2 comes out of channel 1](/laptop-wont-connect/#lc-rx-midi)
+- [XDJ-RX2: a deck plays and the channel is silent](/gear-by-model/#mdl-rx2-src)
+- [XDJ-RX2 or XDJ-XZ: touching the waveform does nothing during play](/gear-by-model/#mdl-rx2-needle)
 
 ### Yamaha digital desks
 

@@ -1,0 +1,276 @@
+[
+ {
+  "id": "set-s-lr",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-s-lr",
+  "symptom": "Left comes out of the right speaker",
+  "likely_cause": "Swapped at the mixer, the desk or the amp",
+  "first_try": "Play a track you know, or use the balance knob, and listen to one side",
+  "next_try": "Swap the two plugs back at the mixer, with the amps down",
+  "sources": [
+   {
+    "title": "ProSoundWeb: No cable left behind",
+    "url": "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Swapped sides are hard to hear in a club and easy to hear with one track that has something on one side only."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is swapped at the turntable",
+    "how_to_tell": "Only that deck is the wrong way round",
+    "what_to_do": "Swap its two RCA plugs"
+   }
+  ],
+  "see_rows": [
+   "tt-swap",
+   "set-t-music"
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
+   "https://imagescdn.juno.co.uk/manual/825535-01U.pdf"
+  ]
+ },
+ {
+  "id": "set-s-pol",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-s-pol",
+  "symptom": "Bass is thin in the middle and better by one speaker",
+  "likely_cause": "One speaker is wired the wrong way round. It is out of polarity",
+  "first_try": "Mute one side. If the bass gets fuller, that is it",
+  "next_try": "Change that side's cable, or press its polarity button. Then listen again",
+  "sources": [
+   {
+    "title": "Pat Brown: testing the installed sound system",
+    "url": "https://cdn11.bigcommerce.com/s-sath7bqsj0/content/PDFs/installation_help_page/Testing_the_installed_sound_system.pdf",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One cone moves out while the other moves in, so the bass cancels. Weak bass and an odd dead spot midway between the two are the signs."
+  ],
+  "other_causes": [
+   {
+    "cause": "One of the cables is wired backwards",
+    "how_to_tell": "The fault goes when you change the cable",
+    "what_to_do": "Label it. Some come like that from the shop"
+   },
+   {
+    "cause": "One speaker's polarity button is pressed",
+    "how_to_tell": "The cables are fine",
+    "what_to_do": "Set both the same"
+   }
+  ],
+  "see_rows": [
+   "ms-upside",
+   "set-m-swap"
+  ],
+  "more_sources": [
+   "https://cdn11.bigcommerce.com/s-sath7bqsj0/content/PDFs/installation_help_page/Testing_the_installed_sound_system.pdf",
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf"
+  ]
+ },
+ {
+  "id": "set-s-subpol",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-s-subpol",
+  "symptom": "Two subs on, and less bass than one",
+  "likely_cause": "One sub is reversed. They cancel",
+  "first_try": "Turn one off. More bass means they fight",
+  "next_try": "Press the polarity button on one of them, and keep the louder way",
+  "sources": [
+   {
+    "title": "Pat Brown: testing the installed sound system",
+    "url": "https://cdn11.bigcommerce.com/s-sath7bqsj0/content/PDFs/installation_help_page/Testing_the_installed_sound_system.pdf",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mackie: How to set up your subwoofer",
+    "url": "https://mackie.com/en/blog/all/How_to_Set_Up_Your_Subwoofer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two subs fighting each other can cancel almost completely."
+  ],
+  "see_rows": [
+   "ms-nosub"
+  ],
+  "when_to_stop": [
+   "Use the button on the back or change the signal cable. Never touch the mains plug or its ground to change this."
+  ],
+  "more_sources": [
+   "https://cdn11.bigcommerce.com/s-sath7bqsj0/content/PDFs/installation_help_page/Testing_the_installed_sound_system.pdf"
+  ]
+ },
+ {
+  "id": "set-s-subon",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-s-subon",
+  "symptom": "Is the sub on at all?",
+  "likely_cause": "Not fed, muted, turned down or in protection",
+  "first_try": "Mute the tops and play a 50 Hz tone or a bass line, quietly",
+  "next_try": "Check its power light, level, and the cable from the mixer",
+  "sources": [
+   {
+    "title": "Church Sound Check: let's test your loudspeakers",
+    "url": "https://www.churchsoundcheck.com/post/lets-test-your-loudspeakers",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Subs are easy to miss when they are off, because the tops still make a noise."
+  ],
+  "other_causes": [
+   {
+    "cause": "PROTECTION is lit",
+    "how_to_tell": "It has power and makes no sound",
+    "what_to_do": "Turn it off, let it cool, and find out why"
+   }
+  ],
+  "see_rows": [
+   "ms-nosub",
+   "ms-xover"
+  ],
+  "when_to_stop": [
+   "Keep the tone low. A cone that hits its end stop can tear."
+  ],
+  "more_sources": [
+   "https://www.churchsoundcheck.com/post/lets-test-your-loudspeakers",
+   "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf"
+  ]
+ },
+ {
+  "id": "set-s-app",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-s-app",
+  "symptom": "A polarity app or tester says minus",
+  "likely_cause": "That speaker, or everything before it, is reversed",
+  "first_try": "Test one speaker at a time. All minus means the fault is before the speakers",
+  "next_try": "Work back from the speaker one cable at a time",
+  "sources": [
+   {
+    "title": "Studio Six Digital: sound system setup",
+    "url": "https://studiosixdigital.com/support/sound-system-setup/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pat Brown: testing the installed sound system",
+    "url": "https://cdn11.bigcommerce.com/s-sath7bqsj0/content/PDFs/installation_help_page/Testing_the_installed_sound_system.pdf",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The app sends a click and looks at which way the first push goes."
+  ],
+  "more_to_try": [
+   "Move to the next speaker only when the last one reads plus. Then test each cable and box going back toward the mixer."
+  ],
+  "when_to_stop": [
+   "Do the speakers on the floor yourself. Ones that hang over people are for the rigger."
+  ],
+  "more_sources": [
+   "https://studiosixdigital.com/support/sound-system-setup/",
+   "https://cdn11.bigcommerce.com/s-sath7bqsj0/content/PDFs/installation_help_page/Testing_the_installed_sound_system.pdf"
+  ]
+ },
+ {
+  "id": "set-s-batt",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-s-batt",
+  "symptom": "Which way round is a passive speaker?",
+  "likely_cause": "Unmarked wires",
+  "first_try": "Unplug the speaker from the amp. Touch a 1.5 V battery to the wires. Plus on plus pushes the cone out",
+  "next_try": "Brief touches. Do not do this to horns or tweeters",
+  "sources": [
+   {
+    "title": "Human Speakers: polarity",
+    "url": "https://humanspeakers.com/howto/polarity.htm",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ProSoundWeb: figuring out loudspeaker polarity",
+    "url": "https://www.prosoundweb.com/tech-tip-of-the-day-figuring-out-loudspeaker-polarity/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A battery pushes the cone one way and holds it there, so you can see it."
+  ],
+  "when_to_stop": [
+   "Only on a passive speaker that is unplugged from its amp. Never on a powered speaker. Some older JBL drivers move the other way."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/tech-tip-of-the-day-figuring-out-loudspeaker-polarity/",
+   "https://humanspeakers.com/howto/polarity.htm"
+  ]
+ },
+ {
+  "id": "set-s-mono",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-s-mono",
+  "symptom": "The voice vanishes and the backing stays",
+  "likely_cause": "A stereo jack is feeding one balanced input, so the middle cancels",
+  "first_try": "Use a proper splitter lead into two channels",
+  "next_try": "Pan one left and one right",
+  "sources": [
+   {
+    "title": "JBL Professional: Phase cancellation, balanced vs stereo",
+    "url": "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A balanced input takes the difference between its two wires. Give it left on one and right on the other and whatever is the same on both disappears. That is usually the voice."
+  ],
+  "see_rows": [
+   "set-di"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/general-jbl-inquiries/phase-cancellation-balanced-vs-stereo"
+  ]
+ },
+ {
+  "id": "set-s-match",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-s-match",
+  "symptom": "One side is louder",
+  "likely_cause": "Different level or input switch on the back of one speaker",
+  "first_try": "Set both speakers' knobs and switches the same",
+  "next_try": "Play pink noise on each side in turn and match them by ear or with a meter app",
+  "sources": [
+   {
+    "title": "Studio Six Digital: sound system setup",
+    "url": "https://studiosixdigital.com/support/sound-system-setup/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ProSoundWeb: No cable left behind",
+    "url": "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two speakers of the same model should sound the same with the same noise. If they do not, look at the back panels first."
+  ],
+  "more_to_try": [
+   "Phone apps read this well enough to match two sides. About 75 dB is a good level to do it at."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
+   "https://studiosixdigital.com/support/sound-system-setup/"
+  ]
+ }
+]

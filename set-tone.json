@@ -1,0 +1,119 @@
+[
+ {
+  "id": "set-t-pink",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-t-pink",
+  "play_this": "Full pink noise, each output in turn",
+  "listen_for": "The right speaker, and matching ones sounding alike",
+  "it_means": "A dull one may have a dead horn. The wrong one is a swapped cable",
+  "sources": [
+   {
+    "title": "Church Sound Check: let's test your loudspeakers",
+    "url": "https://www.churchsoundcheck.com/post/lets-test-your-loudspeakers",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ProSoundWeb: No cable left behind",
+    "url": "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-t-6k",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-t-6k",
+  "play_this": "Pink noise around 6 kHz",
+  "listen_for": "Sound from the horn of every top",
+  "it_means": "No sound from one box: its high driver is not working",
+  "sources": [
+   {
+    "title": "Church Sound Check: let's test your loudspeakers",
+    "url": "https://www.churchsoundcheck.com/post/lets-test-your-loudspeakers",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-t-100",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-t-100",
+  "play_this": "100 Hz tone",
+  "listen_for": "An even low note from each top",
+  "it_means": "Buzzes and rattles are the box, or something loose near it",
+  "sources": [
+   {
+    "title": "Church Sound Check: let's test your loudspeakers",
+    "url": "https://www.churchsoundcheck.com/post/lets-test-your-loudspeakers",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-t-50",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-t-50",
+  "play_this": "50 Hz tone",
+  "listen_for": "The subs, and nothing much from the tops",
+  "it_means": "Silence means the sub is off, muted or not fed. Keep it low. Too loud can tear the cone",
+  "sources": [
+   {
+    "title": "Church Sound Check: let's test your loudspeakers",
+    "url": "https://www.churchsoundcheck.com/post/lets-test-your-loudspeakers",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-t-sweep",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-t-sweep",
+  "play_this": "A sweep from low to high, from a measuring app",
+  "listen_for": "Nothing by ear. The app reads it",
+  "it_means": "Play one tone first and check the level, so the sweep does not overdrive the speakers",
+  "sources": [
+   {
+    "title": "Studio Six Digital: sound system setup",
+    "url": "https://studiosixdigital.com/support/sound-system-setup/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-t-music",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-t-music",
+  "play_this": "Two tracks you know well",
+  "listen_for": "Voice in the middle, bass where you expect it",
+  "it_means": "Check left and right with a track that pans",
+  "sources": [
+   {
+    "title": "ProSoundWeb: No cable left behind",
+    "url": "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: how to tune a sound system",
+    "url": "https://www.yamaha.com/US/houseofworship/downloadables/Audio-System-How-to-Guides/How-to-Tune-a-Sound-System-Updated.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-t-osc",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-t-osc",
+  "play_this": "The desk's own tone or noise generator",
+  "listen_for": "The meter on the output you send it to",
+  "it_means": "Meter moves and no sound: look after the desk",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

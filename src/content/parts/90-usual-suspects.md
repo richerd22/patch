@@ -18,10 +18,10 @@ The first four are the ones the person who runs this page meets most. The rest a
 | us-top-update | [An update the week of the show](/new-or-updated-laptop/#nu-cdj364) | Freeze updates a week before. Already done: open the link and find yours | 6 | rb-vuln2 ni-routing vdj-cnw ni-hw engine-winupd ms-midiissues |
 | us-top-input | [Input switch on the wrong source](/master-knob/#channel-input) | Set the selector to the source in use | 5 | djma9-man djm250-man djm900n2 djmv5-man djm750-man |
 | us-top-heat | [Heat. Laptop, amp or speaker](/crashed/#cr-hot) | Put it on a hard surface with air around it. Clear the vents and the keyboard | 5 | apple-hot vdj-freeze yam-dxr hse-inde qsc-pl |
+| us-top-split | [One side dead, or split cue on](/no-sound/#ns-one-side) | Reseat both ends of the cable to the dead side, with the amps off | 5 | yam-live1 ms-ww djma9-man ni-hp djuced-hp |
 | us-top-output | [Software playing out of the wrong output](/no-sound/#ns-laptop-itself) | In the DJ software, pick the mixer or interface as the audio device | 4 | apple-audio ms-nosnd rb-faq5 vdj-asio |
 | us-top-perm | [Mac asking permission for a device, a folder or the network](/laptop-wont-connect/#lc-allow) | Unlock the Mac. Unplug and plug in. Click Allow | 4 | apple-usbacc djuced-perm apple-mic ss-serato |
 | us-top-mbatt | [Wireless mic battery](/mics/#mi-wl-batt) | Put new batteries in, the right way round | 4 | shure-blx shure-drop shure-slxd shure-qlxd |
-| us-top-split | [One side dead, or split cue on](/no-sound/#ns-one-side) | Reseat both ends of the cable to the dead side, with the amps off | 4 | yam-live1 djma9-man ni-hp djuced-hp |
 | us-top-xf | [Crossfader on the wrong side](/master-knob/#crossfader-side) | Move the crossfader to the center | 3 | xone23-man djma9-man ho-hh |
 | us-top-eq | [EQ or filter left turned](/master-knob/#eq-killed) | Put the EQ knobs in the center | 3 | xone23-man djma9-man ho-hh |
 | us-top-power | [Power lead loose, or a strip switched off](/master-knob/#power-loose) | Push the lead home. Look at the strip | 3 | yam-live1 qsc-pl hse-inde |

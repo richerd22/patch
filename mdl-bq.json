@@ -1,0 +1,441 @@
+[
+ {
+  "id": "mdl-m1-ph",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-m1-ph",
+  "symptom": "MODEL 1: a turntable is thin, or a player is badly distorted",
+  "likely_cause": "The small red button on the back, under the ground post of that channel. Its cap glows red for phono",
+  "first_try": "Channel down, then press it",
+  "next_try": "MODEL 1 has them on channels 3, 4 and 5. MODEL 1.4 has them on 2 and 3",
+  "sources": [
+   {
+    "title": "PLAYdifferently: MODEL 1 user guide",
+    "url": "https://www.adorama.com/col/productManuals/PLDAHMODEL1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PLAYdifferently: MODEL 1.4 user guide",
+    "url": "https://images.equipboard.com/uploads/item/manual/112638/playdifferently-model-1-4-mixer-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The button only matters on the channels with a ground post. When it is pressed, the LINE/PHONO/DSUB cap glows red in the up position."
+  ],
+  "see_rows": [
+   "tt-loud"
+  ],
+  "when_to_stop": [
+   "Channel fader down before you press it. A line source into phono is far louder."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/PLDAHMODEL1.pdf",
+   "https://images.equipboard.com/uploads/item/manual/112638/playdifferently-model-1-4-mixer-manual.pdf",
+   "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf"
+  ]
+ },
+ {
+  "id": "mdl-m1-dsub",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-m1-dsub",
+  "symptom": "MODEL 1: a channel ignores what is plugged into it",
+  "likely_cause": "Its input switch is on DSUB",
+  "first_try": "Press it back to LINE or PHONO",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "PLAYdifferently: MODEL 1 user guide",
+    "url": "https://www.adorama.com/col/productManuals/PLDAHMODEL1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DSUB is the multi-pin socket on the back. Most booths use the RCA sockets instead, and the switch must be up for those."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/PLDAHMODEL1.pdf"
+  ]
+ },
+ {
+  "id": "mdl-m1-drive",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-m1-drive",
+  "symptom": "MODEL 1: one channel sounds distorted at any level",
+  "likely_cause": "Drive is turned up. The knob's shaft turns red",
+  "first_try": "Turn Drive all the way left",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "PLAYdifferently: MODEL 1 user guide",
+    "url": "https://www.adorama.com/col/productManuals/PLDAHMODEL1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Drive lowers the point where the channel clips. Turned up, even a normal level breaks up."
+  ],
+  "other_causes": [
+   {
+    "cause": "The source is distorted already",
+    "how_to_tell": "Drive is all the way left",
+    "what_to_do": "Turn the deck or laptop down and use Trim"
+   }
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/PLDAHMODEL1.pdf"
+  ]
+ },
+ {
+  "id": "mdl-ms-hp",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ms-hp",
+  "symptom": "MasterSounds 4V: headphones play the room, not a channel",
+  "likely_cause": "No cue is pressed. Then they get the master",
+  "first_try": "Press a cue",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "MasterSounds: Linear 4V and Radius 4V operation manual",
+    "url": "https://cdn.shopify.com/s/files/1/1886/6073/files/MasterSounds_4V_manual_A5_AW.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With every channel cue off, the headphones and the meters go back to the master. Split cue turns itself off at the same moment."
+  ],
+  "see_rows": [
+   "hp-mix-master"
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/1886/6073/files/MasterSounds_4V_manual_A5_AW.pdf"
+  ]
+ },
+ {
+  "id": "mdl-ms-ins",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ms-ins",
+  "symptom": "MasterSounds 4V: the whole mix changed or vanished at one button",
+  "likely_cause": "INSERT ON was pressed, and the insert is empty or its box is off",
+  "first_try": "Press INSERT ON again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "MasterSounds: Linear 4V and Radius 4V operation manual",
+    "url": "https://cdn.shopify.com/s/files/1/1886/6073/files/MasterSounds_4V_manual_A5_AW.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The button changes the aux return sockets into an insert for the whole mix. Everything then has to go out to the box and come back."
+  ],
+  "when_to_stop": [
+   "Bring the master down before you press it."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/1886/6073/files/MasterSounds_4V_manual_A5_AW.pdf"
+  ]
+ },
+ {
+  "id": "mdl-ms-riaa",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ms-riaa",
+  "symptom": "MasterSounds 4V: a turntable is thin, or a player distorts",
+  "likely_cause": "The LINE / RIAA button on that channel",
+  "first_try": "Set RIAA for a turntable, LINE for a player",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "MasterSounds: Linear 4V and Radius 4V operation manual",
+    "url": "https://cdn.shopify.com/s/files/1/1886/6073/files/MasterSounds_4V_manual_A5_AW.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Top is phono, bottom is line."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/1886/6073/files/MasterSounds_4V_manual_A5_AW.pdf"
+  ]
+ },
+ {
+  "id": "mdl-co-ch1",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-co-ch1",
+  "symptom": "Condesa Carmen V: a turntable on channel 1 is silent or thin",
+  "likely_cause": "Channel 1 is line only",
+  "first_try": "Move it to channel 2, 3 or 4 and set that toggle to phono",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Bonedo: Condesa Carmen V review",
+    "url": "https://www.bonedo.de/artikel/condesa-carmen-v-rotary-mixer-test/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The reviewed model has a phono and line toggle on channels 2, 3 and 4. Channel 1 has none."
+  ],
+  "more_to_try": [
+   "There is no gain knob on the channels. The big knob is the only level you have."
+  ],
+  "more_sources": [
+   "https://www.bonedo.de/artikel/condesa-carmen-v-rotary-mixer-test/"
+  ]
+ },
+ {
+  "id": "mdl-ec-sub",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ec-sub",
+  "symptom": "Ecler WARM4: deep bass that is not on the record",
+  "likely_cause": "The subharmonic synth is on. It makes 25 to 60 Hz from what you play",
+  "first_try": "Turn it off, or turn down SUB on that channel",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ecler: WARM4 user manual",
+    "url": "https://media.ecler.com/1738065291-ecler-warm4-user-manual-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "You turn it on for each channel with the SUB buttons. One knob then sets how much is added."
+  ],
+  "when_to_stop": [
+   "Ecler says it can drive speaker cones too far, more so with the isolator's bass boosted. Do not use it on small monitors that cannot play 25 to 60 Hz."
+  ],
+  "more_sources": [
+   "https://media.ecler.com/1738065291-ecler-warm4-user-manual-en.pdf"
+  ]
+ },
+ {
+  "id": "mdl-ec-mono",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ec-mono",
+  "symptom": "Ecler WARM4: the booth is one-sided, or has no stereo",
+  "likely_cause": "The booth PAN is off center, or MONO is pressed",
+  "first_try": "Put PAN in the middle, release MONO",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ecler: WARM4 user manual",
+    "url": "https://media.ecler.com/1738065291-ecler-warm4-user-manual-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The booth output has its own mono button and its own pan knob. The main output does not follow them."
+  ],
+  "more_sources": [
+   "https://media.ecler.com/1738065291-ecler-warm4-user-manual-en.pdf"
+  ]
+ },
+ {
+  "id": "mdl-nuo-midi",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-nuo-midi",
+  "symptom": "Ecler NUO4: channel 2 or 3 has no sound",
+  "likely_cause": "Its selector is on MIDI. That is for controlling software",
+  "first_try": "Turn it to the input you want",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ecler: NUO4 user manual",
+    "url": "https://www.musicalstore2005.com/strumenti_accessori/Ecler_NUO4_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On MIDI, that channel's controls send messages to software. The turntable or player plugged into it is not selected."
+  ],
+  "more_sources": [
+   "https://www.musicalstore2005.com/strumenti_accessori/Ecler_NUO4_en.pdf"
+  ]
+ },
+ {
+  "id": "mdl-nuo-cut",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-nuo-cut",
+  "symptom": "Ecler NUO4: the CUT-IN knob makes the crossfader behave oddly",
+  "likely_cause": "It is for the other type of crossfader",
+  "first_try": "Turn it to OFF with the standard one",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ecler: NUO4 user manual",
+    "url": "https://www.musicalstore2005.com/strumenti_accessori/Ecler_NUO4_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The knob sets where an \"eternal\" crossfader starts to open. Ecler says to leave it at OFF with the standard fader."
+  ],
+  "more_sources": [
+   "https://www.musicalstore2005.com/strumenti_accessori/Ecler_NUO4_en.pdf"
+  ]
+ },
+ {
+  "id": "mdl-fs-booth",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-fs-booth",
+  "symptom": "Formula Sound FF2.2: the booth output is not marked",
+  "likely_cause": "It is the RCA pair marked record",
+  "first_try": "Follow the cable from there",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Formula Sound: FF2.2 user manual",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/ff2_2manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mdl-fs-hid",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-fs-hid",
+  "symptom": "Formula Sound FF2.2: the crossfader is dead, or the mic is missing in the booth",
+  "likely_cause": "Switches under holes in the base turn the crossfader and the booth mic on and off",
+  "first_try": "Call the technician. Do not remove any screws",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Formula Sound: FF2.2 user manual",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/ff2_2manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker puts these under holes in the base: crossfader on or off, booth mono, booth pan, and mic in or out of the booth."
+  ],
+  "see_rows": [
+   "mdl-fs-booth"
+  ],
+  "when_to_stop": [
+   "Undoing screws ends the warranty, says the maker. One of the hidden switches puts 18 V on the mic input."
+  ],
+  "more_sources": [
+   "https://im.static-thomann.de/pics/atg/atgdata/document/manual/ff2_2manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-nm-ch4",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-nm-ch4",
+  "symptom": "Numark M6 USB: mic 2 is silent",
+  "likely_cause": "It shares channel 4",
+  "first_try": "Set the channel 4 selector to Mic",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark: M6 USB quickstart guide",
+    "url": "https://archive.org/download/manualsonline-id-3e0aec03-89fe-4fbb-94fa-2a13d92bb673/3e0aec03-89fe-4fbb-94fa-2a13d92bb673.pdf",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mdl-nm-rev",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-nm-rev",
+  "symptom": "Numark SCRATCH: the crossfader works backwards",
+  "likely_cause": "X-Fader Reverse is on",
+  "first_try": "Switch it off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark: SCRATCH user guide",
+    "url": "https://cf3.zzounds.com/media/Product_Manual-83805feaa3c876b6a5afe7eba6b3fc2d.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mdl-nm-in",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-nm-in",
+  "symptom": "Numark SCRATCH: a deck is silent",
+  "likely_cause": "The Deck Input Selector is on the wrong side, PC or Line/Phono",
+  "first_try": "Move it",
+  "next_try": "On Line/Phono, check the Line/Phono switch on the back",
+  "sources": [
+   {
+    "title": "Numark: SCRATCH user guide",
+    "url": "https://cf3.zzounds.com/media/Product_Manual-83805feaa3c876b6a5afe7eba6b3fc2d.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "PC plays the laptop. Line/Phono plays the socket on the back without a laptop."
+  ],
+  "more_to_try": [
+   "For timecode the front switch stays on PC and the back one matches the deck."
+  ],
+  "more_sources": [
+   "https://cf3.zzounds.com/media/Product_Manual-83805feaa3c876b6a5afe7eba6b3fc2d.pdf"
+  ]
+ },
+ {
+  "id": "mdl-re-setup",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-re-setup",
+  "symptom": "Reloop ELITE: you cannot find the setup menu",
+  "likely_cause": "It opens as the mixer switches on",
+  "first_try": "Mixer off. Hold Shift and Back, then switch on",
+  "next_try": "The limiter, mono master and mic to booth are inside",
+  "sources": [
+   {
+    "title": "Reloop: ELITE instruction manual",
+    "url": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/RDJPELITE/RDJPELITE_User%20Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "There is no menu button while it is running. The effects screen shows the menu after this start."
+  ],
+  "when_to_stop": [
+   "The limiter and mono settings affect the PA. Ask before you change them in somebody's club."
+  ],
+  "more_sources": [
+   "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/RDJPELITE/RDJPELITE_User%20Guide.pdf"
+  ]
+ },
+ {
+  "id": "mdl-re-two",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-re-two",
+  "symptom": "Reloop ELITE: the browse knob moves the other laptop's screen",
+  "likely_cause": "It works one laptop at a time",
+  "first_try": "Press Shift + Load 1 for USB A, Shift + Load 2 for USB B",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Reloop: ELITE instruction manual",
+    "url": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/RDJPELITE/RDJPELITE_User%20Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This stops one DJ loading a track by mistake while the other plays."
+  ],
+  "more_sources": [
+   "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/RDJPELITE/RDJPELITE_User%20Guide.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mx-mic",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mx-mic",
+  "symptom": "Mixars DUO: the mic is silent",
+  "likely_cause": "The Mic/Aux switch is in the middle, which is off",
+  "first_try": "Move it to Mic",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mixars: DUO MKII manual",
+    "url": "https://imagescdn.juno.co.uk/manual/866700-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

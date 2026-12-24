@@ -1,0 +1,190 @@
+[
+ {
+  "id": "set-v-player",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-player",
+  "gear": "Players and mixers",
+  "how_often": "When dirty",
+  "do_this": "Soft dry cloth",
+  "not_this": "No solvents, acids or alkalis",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-fader",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-fader",
+  "gear": "Crackly faders",
+  "how_often": "When they crackle. The makers we read give no interval",
+  "do_this": "Power off. Follow the maker's steps for that fader. Let it dry before you power up",
+  "not_this": "Do not spray into a mixer that is on",
+  "sources": [
+   {
+    "title": "Rane DJ - Channel Fader Maintenance",
+    "url": "https://support.rane.com/en/support/solutions/articles/69000866779",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-needle",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-needle",
+  "gear": "Needle",
+  "how_often": "Before and after each record",
+  "do_this": "Brush gently from the back to the front",
+  "not_this": "No solvent",
+  "sources": [
+   {
+    "title": "Ortofon: Concorde MkII user guide",
+    "url": "https://ortofon.com/cdn/shop/files/concordemkiiuniversaluserguide_2021_1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-stylus",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-stylus",
+  "gear": "Needle life, Audio-Technica",
+  "how_often": "About 300 hours on the LP120XUSB, 300 to 500 on the LP140XP",
+  "do_this": "Replace the stylus",
+  "not_this": "A worn one damages records",
+  "sources": [
+   {
+    "title": "Audio-Technica: AT-LP120XUSB user manual",
+    "url": "https://imagescdn.juno.co.uk/manual/849741-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audio-Technica: AT-LP140XP user manual",
+    "url": "https://docs.audio-technica.com/us/at_lp140xp_um_162501390_v1_en_web_190413.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-shell",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-shell",
+  "gear": "Headshell contacts",
+  "how_often": "When one side drops out",
+  "do_this": "Amp down, take the headshell off, wipe the contacts with a soft dry cloth",
+  "not_this": "-",
+  "sources": [
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-cold",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-cold",
+  "gear": "Gear that came in from the cold",
+  "how_often": "Each time",
+  "do_this": "Leave it off until it is at room temperature, about 2 to 3 hours",
+  "not_this": "Water can form inside and damage it",
+  "sources": [
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-ant",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-ant",
+  "gear": "Fog machine, Antari F-80Z",
+  "how_often": "Every 40 hours of use",
+  "do_this": "80% distilled water and 20% white vinegar through it, in a room with air",
+  "not_this": "Never with the machine hot or plugged in when you clear the nozzle",
+  "sources": [
+   {
+    "title": "Antari: F-80Z cleaning service sheet",
+    "url": "https://www.steinigke.de/download/51702923-Service-2167-antari-f-80-z-nebelmaschine-de_en_es_fr.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-tho",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-tho",
+  "gear": "Fog machine, Thomann manual",
+  "how_often": "Every 30 hours, and before a long break",
+  "do_this": "A fog machine cleaner, run through for about 20 minutes",
+  "not_this": "-",
+  "sources": [
+   {
+    "title": "Thomann: cleaning fog machines",
+    "url": "https://www.thomann.co.uk/onlineexpert_page_fog_machines_cleaning_fog_machines.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-fro",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-fro",
+  "gear": "Fog machine, Froggy's Fog",
+  "how_often": "Every 80 to 100 hours, and before storage",
+  "do_this": "Their cleaner through it, then store it with a little fluid in the lines",
+  "not_this": "Never store it with vinegar in the lines",
+  "sources": [
+   {
+    "title": "Full Compass: fog machine cleaning instructions",
+    "url": "https://fullcompass.com/common/files/37036-FogMachineCleaningInstructions.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-phase",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-phase",
+  "gear": "Phase remotes",
+  "how_often": "Every 6 months if unused",
+  "do_this": "Charge them",
+  "not_this": "Do not store them empty. No fast charger",
+  "sources": [
+   {
+    "title": "Phase: battery, how to power and charge",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076567-phase-essential-battery-how-to-power-and-charge",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-v-spk",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-v-spk",
+  "gear": "Speakers",
+  "how_often": "Once a year, twice if you run them loud",
+  "do_this": "The one-at-a-time listening test above",
+  "not_this": "-",
+  "sources": [
+   {
+    "title": "Church Sound Check: let's test your loudspeakers",
+    "url": "https://www.churchsoundcheck.com/post/lets-test-your-loudspeakers",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

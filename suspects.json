@@ -438,6 +438,45 @@
   ]
  },
  {
+  "id": "us-top-split",
+  "url": "https://patch.cold.fyi/usual-suspects/#us-top-split",
+  "fault": "One side dead, or split cue on",
+  "what_to_do": "Reseat both ends of the cable to the dead side, with the amps off",
+  "pages_that_name_it": "5",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: headphone and output setup",
+    "url": "https://www.djuced.com/?p=7464",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
   "id": "us-top-output",
   "url": "https://patch.cold.fyi/usual-suspects/#us-top-output",
   "fault": "Software playing out of the wrong output",
@@ -531,39 +570,6 @@
    {
     "title": "Shure: QLX-D wireless user guide",
     "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
-    "kind": "maker",
-    "opened": "2026-12-24"
-   }
-  ]
- },
- {
-  "id": "us-top-split",
-  "url": "https://patch.cold.fyi/usual-suspects/#us-top-split",
-  "fault": "One side dead, or split cue on",
-  "what_to_do": "Reseat both ends of the cable to the dead side, with the amps off",
-  "pages_that_name_it": "4",
-  "sources": [
-   {
-    "title": "Yamaha: Live sound troubleshooting tips, part 1",
-    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
-    "kind": "maker",
-    "opened": "2026-12-24"
-   },
-   {
-    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
-    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
-    "kind": "maker",
-    "opened": "2026-12-24"
-   },
-   {
-    "title": "Native Instruments: The monitor headphone signal is missing in Traktor",
-    "url": "https://support.native-instruments.com/support/solutions/articles/69000879419-the-monitor-headphone-signal-is-missing-in-traktor",
-    "kind": "maker",
-    "opened": "2026-12-24"
-   },
-   {
-    "title": "DJUCED: headphone and output setup",
-    "url": "https://www.djuced.com/?p=7464",
     "kind": "maker",
     "opened": "2026-12-24"
    }

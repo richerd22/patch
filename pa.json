@@ -90,14 +90,15 @@
    "pa-signal-nosound"
   ],
   "more_to_try": [
-   "Swap left and right at the mixer. If the dead side moves, it is the cable to the amp."
+   "Swap left and right at the mixer. If the dead side moves, it is the mixer's output. If it stays, change the cable to the amp first."
   ],
   "when_to_stop": [
    "Amps off before you pull or push any of these cables."
   ],
   "more_sources": [
    "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
-   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems"
   ]
  },
  {
@@ -141,7 +142,7 @@
    "pa-blown"
   ],
   "more_to_try": [
-   "With the amp off, swap the two speaker cables at the amp. If the dead side moves, change the cable."
+   "With the amp off, swap the two speaker cables at the amp. If the dead side moves, that amp channel is bad. If it stays, it is the speaker cable or the speaker."
   ],
   "when_to_stop": [
    "Amp terminals and speaker wiring can carry dangerous voltages. Amp off first, every time."
@@ -150,6 +151,7 @@
    "https://kitchen.manualsonline.com/manuals/mfg/qsc_audio/pl236a.html?p=26",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
    "https://mynewmicrophone.com/loudspeaker-blow-out-why-it-happens-how-to-avoid-fix-it/",
+   "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
    "https://www.hse.gov.uk/pubns/indg247.pdf"
   ]
  },

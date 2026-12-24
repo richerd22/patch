@@ -1,0 +1,371 @@
+[
+ {
+  "id": "mdl-2k-lock",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-2k-lock",
+  "symptom": "CDJ-2000NXS2, 900NXS or XDJ-700: you cannot load a track while one plays",
+  "likely_cause": "The load lock is set to LOCK",
+  "first_try": "Pause, then load",
+  "next_try": "Set it to UNLOCK in UTILITY. Hold MENU for over a second",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-2000NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer: CDJ-900NXS operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-700 operating instructions",
+    "url": "https://cdn.teufelaudio.com/products/PIONEER/XDJ-700/XDJ-700_manual_EN",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock stops anyone loading over a playing track. On a paused deck it does not get in the way."
+  ],
+  "see_rows": [
+   "dk-noeject"
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+   "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+   "https://cdn.teufelaudio.com/products/PIONEER/XDJ-700/XDJ-700_manual_EN"
+  ]
+ },
+ {
+  "id": "mdl-3k-lock",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-3k-lock",
+  "symptom": "CDJ-3000: you cannot load a track while one plays",
+  "likely_cause": "LOAD LOCK is set to LOCK. It is UNLOCK from the factory",
+  "first_try": "Pause, then load",
+  "next_try": "UTILITY, DJ SETTING, LOAD LOCK, UNLOCK",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock only works while a track plays."
+  ],
+  "see_rows": [
+   "mdl-3x-lock"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-3x-lock",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-3x-lock",
+  "symptom": "CDJ-3000X: you cannot take a track out, or load one, while it plays",
+  "likely_cause": "Eject Lock and Load Lock are two settings",
+  "first_try": "Pause first",
+  "next_try": "Set the one you need to Unlock in the Utility settings",
+  "sources": [
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Eject Lock stops you taking a track off the deck. Load Lock stops you putting another one on. Each has its own Lock and Unlock."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-2k-lost",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-2k-lost",
+  "symptom": "CDJ-2000NXS2, 900NXS or XDJ-700: settings you changed have gone after a restart",
+  "likely_cause": "It was switched off too soon after the change",
+  "first_try": "Change it again",
+  "next_try": "Wait 10 seconds before you switch off",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-2000NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer: CDJ-900NXS operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-700 operating instructions",
+    "url": "https://cdn.teufelaudio.com/products/PIONEER/XDJ-700/XDJ-700_manual_EN",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The player writes settings a little after you change them. Cut the power in that time and it keeps the old ones."
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+   "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+   "https://cdn.teufelaudio.com/products/PIONEER/XDJ-700/XDJ-700_manual_EN"
+  ]
+ },
+ {
+  "id": "mdl-2k-num",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-2k-num",
+  "symptom": "CDJ-2000NXS2 or CDJ-3000: the player number will not change",
+  "likely_cause": "A stick, card or disc is in it",
+  "first_try": "Take the media out, then change it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-2000NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The number is locked while media is loaded."
+  ],
+  "see_rows": [
+   "ln-number"
+  ],
+  "more_to_try": [
+   "On the CDJ-3000 this goes for a USB stick or an SD card, even when nothing is playing from it."
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-2k-full",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-2k-full",
+  "symptom": "CDJ-2000NXS2: a cue or loop will not store on a disc track",
+  "likely_cause": "It is full. The limit is 10 points on one track and 100 on one disc",
+  "first_try": "Delete one you do not need",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-2000NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The player shows CUE/LOOP POINT FULL. These points are stored for discs in the player."
+  ],
+  "see_rows": [
+   "us-cuegone"
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-2k-frz",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-2k-frz",
+  "symptom": "CDJ-2000NXS2 or CDJ-900NXS: frozen",
+  "likely_cause": "It has locked up",
+  "first_try": "Switch it off. Wait a minute, and until any disc has stopped, then switch it on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-2000NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer: CDJ-900NXS operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_900NXS_DRI1168_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker blames static electricity or something else from outside. A minute off is its own advice."
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/CDJ_2000NXS2_DRI1290A_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-3k-single",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-3k-single",
+  "symptom": "CDJ-3000 or 3000X: the music stops at the end of a track",
+  "likely_cause": "PLAY MODE is on SINGLE. That is the factory setting",
+  "first_try": "Load the next track",
+  "next_try": "CONTINUE loads the next one by itself",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: CDJ-3000X manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "SINGLE stops at the end of the track. CONTINUE loads the next one in the list. The screen shows which one is on."
+  ],
+  "when_to_stop": [
+   "CONTINUE can start a track nobody chose. Switch it back before the next DJ."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/CDJ-3000X_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-850-rev",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-850-rev",
+  "symptom": "CDJ-850: the track plays backwards",
+  "likely_cause": "DIRECTION REV is on",
+  "first_try": "Press it again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer: CDJ-850 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_850_DRB1645A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mdl-850-usb",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-850-usb",
+  "symptom": "CDJ-850: a USB drive is not read",
+  "likely_cause": "It draws more than 500 mA",
+  "first_try": "Use a plain stick",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer: CDJ-850 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/CDJ_850_DRB1645A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mdl-400-code",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-400-code",
+  "symptom": "CDJ-400: an E- code on the screen",
+  "likely_cause": "E-72 01 is a cracked disc. E-83 01 is a dirty one. E-91 01 is a mechanical time-out",
+  "first_try": "Clean the disc, or play another one",
+  "next_try": "On E-91 01, dust or something else is in the disc slot",
+  "sources": [
+   {
+    "title": "Pioneer: CDJ-400 manual, error messages, copy on eManuals",
+    "url": "https://emanuals.org/en/Pioneer-CDJ-400/error-message-display",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The text on the screen goes with the number: TOC READ ERROR, PLAYER ERROR, MECHANICAL TIME OUT."
+  ],
+  "other_causes": [
+   {
+    "cause": "E-83 04",
+    "how_to_tell": "The text is MP3 DECODE ERROR",
+    "what_to_do": "The disc is not in MP3 format. Use another disc"
+   },
+   {
+    "cause": "Other discs play",
+    "how_to_tell": "Only one gives the error",
+    "what_to_do": "The fault is with that disc"
+   }
+  ],
+  "more_to_try": [
+   "For E-91 01 the manual says to remove the dust or whatever else is in the disc slot."
+  ],
+  "more_sources": [
+   "https://emanuals.org/en/Pioneer-CDJ-400/error-message-display"
+  ]
+ },
+ {
+  "id": "mdl-sc-title",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-sc-title",
+  "symptom": "SC6000 or SC5000: a deck plays and its channel is silent",
+  "likely_cause": "The Layer button has moved you to the other layer. Each layer has its own output",
+  "first_try": "Press Layer to go back",
+  "next_try": "Bring up the channel that has the other layer's cable",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One player is two decks. Layer A and Layer B come out of different sockets, so they are normally on two mixer channels."
+  ],
+  "other_causes": [
+   {
+    "cause": "The button does nothing",
+    "how_to_tell": "Layer B is off in the settings",
+    "what_to_do": "Turn it on under Layout, Deck Behavior"
+   }
+  ],
+  "more_to_try": [
+   "Hold Shift and press Layer to see both at once."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "mdl-sc-remote",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-sc-remote",
+  "symptom": "SC6000 or SC5000: the deck starts when somebody moves the crossfader",
+  "likely_cause": "A cable is in Remote Input",
+  "first_try": "Pull that cable, or turn off fader start on the mixer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: SC6000 and SC5000 Prime user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A start cable from the mixer makes the deck play as you move the crossfader to its side or raise its fader."
+  ],
+  "see_rows": [
+   "mdl-18-start",
+   "mdl-9n-start"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/SC6000%20PRIME%2C%20SC6000M%20PRIME%2C%20SC5000%20PRIME%2C%20SC5000M%20PRIME%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ }
+]

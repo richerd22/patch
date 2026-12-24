@@ -1,0 +1,253 @@
+[
+ {
+  "id": "set-k-stick",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-k-stick",
+  "symptom": "A cheap USB stick loses tracks",
+  "likely_cause": "A fake. It says it is bigger than it is",
+  "first_try": "Copy everything off it first",
+  "next_try": "Fill and read it back with h2testw on Windows or F3 on Linux. The test may erase the stick",
+  "sources": [
+   {
+    "title": "OMG Ubuntu: check a fake USB drive",
+    "url": "https://www.omgubuntu.co.uk/2026/11/check-fake-usb-drive-sd-card-ubuntu",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "F3: f3write and f3read manual",
+    "url": "https://manpages.debian.org/trixie/f3/f3read.1.en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Fake sticks tell the computer they are bigger than they are. They take the files and lose what does not fit, with no warning."
+  ],
+  "see_rows": [
+   "us-nothing"
+  ],
+  "more_to_try": [
+   "If it fails, do not use it for a set. Buy from a shop you trust."
+  ],
+  "when_to_stop": [
+   "The test fills the stick. The F3 manual warns that everything on it may be lost."
+  ],
+  "more_sources": [
+   "https://www.omgubuntu.co.uk/2026/11/check-fake-usb-drive-sd-card-ubuntu",
+   "https://manpages.debian.org/trixie/f3/f3read.1.en.html"
+  ]
+ },
+ {
+  "id": "set-k-dmxhalf",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-k-dmxhalf",
+  "symptom": "Lights after one point do not respond",
+  "likely_cause": "The cable, or the light, at that point",
+  "first_try": "Swap in a good cable at that point",
+  "next_try": "Plug the desk straight into the first dead light. If it works, the break is before it",
+  "sources": [
+   {
+    "title": "uKing: how to use a multimeter to test DMX cables",
+    "url": "https://www.uking-online.com/blogs/stage-lighting-dmx-knowledge-hub/how-to-test-dmx-cables-with-multimeter",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DMX runs from light to light. Everything after a break loses the desk."
+  ],
+  "other_causes": [
+   {
+    "cause": "Pins 2 and 3 are swapped in one cable",
+    "how_to_tell": "Lights after it go odd or ignore the desk",
+    "what_to_do": "Test it with a meter, unplugged"
+   }
+  ],
+  "see_rows": [
+   "ln-half",
+   "set-m-dmx"
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+   "https://www.uking-online.com/blogs/stage-lighting-dmx-knowledge-hub/how-to-test-dmx-cables-with-multimeter"
+  ]
+ },
+ {
+  "id": "set-k-dmxfollow",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-k-dmxfollow",
+  "symptom": "One DMX cable is suspect",
+  "likely_cause": "-",
+  "first_try": "Move it to a part of the line that works",
+  "next_try": "If the fault moves with it, bin it or label it",
+  "sources": [
+   {
+    "title": "uKing: how to use a multimeter to test DMX cables",
+    "url": "https://www.uking-online.com/blogs/stage-lighting-dmx-knowledge-hub/how-to-test-dmx-cables-with-multimeter",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-k-dmxflick",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-k-dmxflick",
+  "symptom": "Lights at the end of a long line flicker",
+  "likely_cause": "No terminator on the last light",
+  "first_try": "Fit a 120 ohm terminator in the last light's DMX out",
+  "next_try": "Remove any that sit in the middle of the line or at the desk",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX termination",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-termination-when-the-120-ohm-resistor-matters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With nothing on the end, the signal bounces back along the line and garbles what follows. Long lines suffer most."
+  ],
+  "other_causes": [
+   {
+    "cause": "A cable is damaged, or the line is split with a Y lead",
+    "how_to_tell": "The terminator made no difference",
+    "what_to_do": "A terminator does not cure those. Find and replace them"
+   }
+  ],
+  "see_rows": [
+   "ln-split",
+   "set-m-term"
+  ],
+  "more_sources": [
+   "https://support.enttec.com/dmx/dmx-basics/dmx-termination-when-the-120-ohm-resistor-matters"
+  ]
+ },
+ {
+  "id": "set-k-dmxcount",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-k-dmxcount",
+  "symptom": "Random flicker with many lights on one line",
+  "likely_cause": "More than 32 devices, or a very long line",
+  "first_try": "Count them",
+  "next_try": "Use a splitter. Each of its lines needs its own terminator",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX termination",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-termination-when-the-120-ohm-resistor-matters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DMX is made for up to 32 receivers on one line. Pathway says 30 to be safe, as it counts the desk and the terminator."
+  ],
+  "see_rows": [
+   "ln-32",
+   "ln-splitter"
+  ],
+  "more_to_try": [
+   "Pathway's limit for the length of a line is 1000 ft, about 300 m."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+   "https://pathway.acuitybrands.com/-/media/abl/pathway/files/resources/reference-guides/dmx-installation-assistance-guide.pdf"
+  ]
+ },
+ {
+  "id": "set-k-node",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-k-node",
+  "symptom": "Art-Net node is on and no light moves",
+  "likely_cause": "Address, subnet or universe does not match",
+  "first_try": "Check the link light on both ends",
+  "next_try": "Compare the IP address and mask, then the universe number on both",
+  "sources": [
+   {
+    "title": "ChamSys: setting up other makers' Art-Net nodes",
+    "url": "https://info.chamsyslighting.com/article/823-setting-up-3rd-party-art-net-nodes-with-magicq-pc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3 2.3 manual: Transmit DMX using Art-Net",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The desk and the node must be in the same address range to see each other, and on the same universe number to agree what is for whom."
+  ],
+  "other_causes": [
+   {
+    "cause": "The universe is not enabled on the desk",
+    "how_to_tell": "The address is right",
+    "what_to_do": "Turn the output on for that universe"
+   },
+   {
+    "cause": "Another program is using the same address",
+    "how_to_tell": "It worked until a second laptop joined",
+    "what_to_do": "Give each its own"
+   }
+  ],
+  "see_rows": [
+   "ln-node-ip",
+   "ln-node-uni"
+  ],
+  "more_sources": [
+   "https://info.chamsyslighting.com/article/823-setting-up-3rd-party-art-net-nodes-with-magicq-pc"
+  ]
+ },
+ {
+  "id": "set-k-proj",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-k-proj",
+  "symptom": "Projector says no signal",
+  "likely_cause": "The laptop is not sending to it, or the input is wrong",
+  "first_try": "Pick the right input. On Windows press Windows + P and choose Duplicate",
+  "next_try": "Choose Detect in the display settings, then swap the cable",
+  "sources": [
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Windows can show the same picture on both, spread it over both, or use only one."
+  ],
+  "see_rows": [
+   "set-proj"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a"
+  ]
+ },
+ {
+  "id": "set-k-wall",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-k-wall",
+  "symptom": "LED wall shows only part of the picture",
+  "likely_cause": "The output size does not match the wall's processor",
+  "first_try": "Set the laptop to the size the processor expects",
+  "next_try": "Call the wall's crew. Do not open panels",
+  "sources": [
+   {
+    "title": "Linsn: LedSet user manual",
+    "url": "https://www.eagerled.com/wp-content/uploads/2024/05/LedSet-User-manual-V2.7.6.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The sending card has one size set in it. If the laptop or the video processor sends another, the picture does not fit."
+  ],
+  "when_to_stop": [
+   "The panels are mains powered and often hang over people. Settings only. The rest is for the crew."
+  ],
+  "more_sources": [
+   "https://www.eagerled.com/wp-content/uploads/2024/05/LedSet-User-manual-V2.7.6.pdf"
+  ]
+ }
+]

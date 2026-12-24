@@ -1,0 +1,387 @@
+[
+ {
+  "id": "mdl-sev-src",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-sev-src",
+  "symptom": "Rane SEVENTY: a deck is silent",
+  "likely_cause": "The Deck Source switch. The choices are USB A, USB B, PH/CD and Aux",
+  "first_try": "Set it to where the sound comes from",
+  "next_try": "On PH/CD, check the PH/CD switch on the back as well",
+  "sources": [
+   {
+    "title": "Rane: SEVENTY user guide v1.3",
+    "url": "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The knob picks one source for the deck and ignores the rest."
+  ],
+  "other_causes": [
+   {
+    "cause": "PH/CD is set wrong on the back",
+    "how_to_tell": "A turntable is thin, or a player distorts",
+    "what_to_do": "PH for a turntable, CD for a player"
+   }
+  ],
+  "see_rows": [
+   "channel-input"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf"
+  ]
+ },
+ {
+  "id": "mdl-sev-pads",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-sev-pads",
+  "symptom": "Rane SEVENTY: pads do nothing and the deck still plays",
+  "likely_cause": "The deck controls only talk to the laptop on USB A or B",
+  "first_try": "Set Deck Source to the laptop's port",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane: SEVENTY user guide v1.3",
+    "url": "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On PH/CD or Aux, the deck is playing a turntable or a player, so its pads have no laptop to talk to."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf"
+  ]
+ },
+ {
+  "id": "mdl-sev-stick",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-sev-stick",
+  "symptom": "Rane SEVENTY or SEVENTY-TWO: a USB stick is in the back of the mixer",
+  "likely_cause": "Those ports are for TWELVE decks and controllers. Switching Deck Source cuts the stick off and can damage what is on it",
+  "first_try": "Stop using the stick, then take it out",
+  "next_try": "Play the files from the laptop",
+  "sources": [
+   {
+    "title": "Rane: SEVENTY user guide v1.3",
+    "url": "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: SEVENTY-TWO user guide v1.3",
+    "url": "https://cdn.inmusicbrands.com/rane/seventy-two/Seventy-Two-UserGuide-v1.3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mixer connects those ports to one laptop or the other as you turn Deck Source. That pulls the stick out of the laptop without an eject."
+  ],
+  "see_rows": [
+   "us-nothing"
+  ],
+  "when_to_stop": [
+   "Do not turn Deck Source while a stick is in one of those ports. Eject it on the laptop first."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf",
+   "https://cdn.inmusicbrands.com/rane/seventy-two/Seventy-Two-UserGuide-v1.3.pdf"
+  ]
+ },
+ {
+  "id": "mdl-sev-duck",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-sev-duck",
+  "symptom": "Rane SEVENTY: the music drops each time the mic is used",
+  "likely_cause": "Ducking is on. The Mic 1 button flashes",
+  "first_try": "Hold Mic 1 On for 2 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane: SEVENTY user guide v1.3",
+    "url": "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Ducking drops everything else by 10 dB while somebody talks."
+  ],
+  "more_to_try": [
+   "Press the button once to turn off both the ducking and the mic. How far it takes to trigger is in the main menu."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf"
+  ]
+ },
+ {
+  "id": "mdl-sev-hpf",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-sev-hpf",
+  "symptom": "Rane SEVENTY: one deck is silent with the fader up and the meter down",
+  "likely_cause": "Its filter is turned all the way to one side",
+  "first_try": "Put the filter knob in the middle",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane: SEVENTY user guide v1.3",
+    "url": "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "From the factory the filter goes all the way to silence at each end."
+  ],
+  "more_to_try": [
+   "To keep some sound at the ends, change LPF Min and HPF Max in the main menu."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/rane/seventy/Seventy_User_Guide_v1-3_zyx.pdf"
+  ]
+ },
+ {
+  "id": "mdl-72-swap",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-72-swap",
+  "symptom": "Rane SEVENTY-TWO: the left fader works the right deck",
+  "likely_cause": "Deck Swap is on",
+  "first_try": "Move the Deck Swap switch",
+  "next_try": "Check Fader Reverse too",
+  "sources": [
+   {
+    "title": "Rane: SEVENTY-TWO user guide v1.3",
+    "url": "https://cdn.inmusicbrands.com/rane/seventy-two/Seventy-Two-UserGuide-v1.3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Deck Swap changes which channel fader works which deck. Fader Reverse flips the direction of one fader."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/rane/seventy-two/Seventy-Two-UserGuide-v1.3.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mp-cd",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mp-cd",
+  "symptom": "Rane MP2015: a channel is silent, or a CD player distorts",
+  "likely_cause": "The switch on the back of the channel: PH, CD or S/PDIF",
+  "first_try": "Set it to CD for a player",
+  "next_try": "Put unused channels on CD",
+  "sources": [
+   {
+    "title": "Rane: MP2015 manual",
+    "url": "https://cdn.inmusicbrands.com/rane/pdf/mp2015_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "There is one switch for each channel, on the back. It has to match the plug that is in use."
+  ],
+  "other_causes": [
+   {
+    "cause": "The source knob is on USB or AUX",
+    "how_to_tell": "The switch on the back is right",
+    "what_to_do": "Turn the source knob to PH/CD"
+   }
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/rane/pdf/mp2015_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mp-sub",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mp-sub",
+  "symptom": "Rane MP2015: a channel vanished from the mix",
+  "likely_cause": "SUB is on. The channel now goes through the Submix",
+  "first_try": "Turn up the MIX knob in the Submix, or press SUB again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane: MP2015 manual",
+    "url": "https://cdn.inmusicbrands.com/rane/pdf/mp2015_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With SUB lit blue, the channel leaves the main mix and joins the group. The group has its own MIX knob, EQ, filter and cue."
+  ],
+  "other_causes": [
+   {
+    "cause": "The effects loop is on the submix and the box is off",
+    "how_to_tell": "Only the grouped channels are silent",
+    "what_to_do": "Turn FX ON off"
+   }
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/rane/pdf/mp2015_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mp-iso",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mp-iso",
+  "symptom": "Rane MP2015: the isolator changes the room and not the headphones",
+  "likely_cause": "It is made that way",
+  "first_try": "Listen to the booth, not the headphones",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rane: MP2015 manual",
+    "url": "https://cdn.inmusicbrands.com/rane/pdf/mp2015_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The isolator is on the main output only. The manual says you will not hear it in the headphones."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/rane/pdf/mp2015_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-18-lock",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-18-lock",
+  "symptom": "Denon X1800: the crossfader curve knob or the assign switches do nothing",
+  "likely_cause": "Contour Lock or Through Position Lock is on in the settings",
+  "first_try": "Turn them off in the settings menu",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: X1800 Prime user guide v1.7",
+    "url": "https://cdn.inmusicbrands.com/denondj/X1800/X1800%20Prime%20-%20User%20Guide%20-%20v1.7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Contour Lock holds the curve where it was. Through Position Lock holds every channel off the crossfader, whatever the switches say."
+  ],
+  "see_rows": [
+   "crossfader-side"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/denondj/X1800/X1800%20Prime%20-%20User%20Guide%20-%20v1.7.pdf"
+  ]
+ },
+ {
+  "id": "mdl-18-start",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-18-start",
+  "symptom": "Denon X1800 or X1850: a fader starts or stops a deck",
+  "likely_cause": "X Fader Start or Channel Fader Start is on",
+  "first_try": "Turn that switch off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: X1800 Prime user guide v1.7",
+    "url": "https://cdn.inmusicbrands.com/denondj/X1800/X1800%20Prime%20-%20User%20Guide%20-%20v1.7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: X1850 Prime user guide v1.1",
+    "url": "https://cdn.inmusicbrands.com/denondj/X1850Prime/_abcd321_X1850_PRIME-UserGuide-v1_1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Moving the crossfader or raising a channel fader sends a start to the Denon DJ player on that channel."
+  ],
+  "see_rows": [
+   "mdl-sc-remote"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/denondj/X1800/X1800%20Prime%20-%20User%20Guide%20-%20v1.7.pdf",
+   "https://cdn.inmusicbrands.com/denondj/X1850Prime/_abcd321_X1850_PRIME-UserGuide-v1_1.pdf"
+  ]
+ },
+ {
+  "id": "mdl-18-dvs",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-18-dvs",
+  "symptom": "Denon X1800: timecode works on every channel except 1",
+  "likely_cause": "Broadcast Mode is on. It takes DVS away from channel 1",
+  "first_try": "Turn Broadcast Mode off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: X1800 Prime user guide v1.7",
+    "url": "https://cdn.inmusicbrands.com/denondj/X1800/X1800%20Prime%20-%20User%20Guide%20-%20v1.7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Broadcast Mode uses USB channels 1 and 2 to send the master to the laptop. Those are the ones timecode on channel 1 needs. The mixer warns you when you turn it on."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/denondj/X1800/X1800%20Prime%20-%20User%20Guide%20-%20v1.7.pdf"
+  ]
+ },
+ {
+  "id": "mdl-18-usb",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-18-usb",
+  "symptom": "Denon X1800 or X1850: the laptop plays and the channel is silent",
+  "likely_cause": "The input is not on USB, or it is on the other laptop",
+  "first_try": "Set the input selector to USB, then check the USB 1/2 switch",
+  "next_try": "For timecode, choose DVS and set that channel to Phono or Line in DVS Setup",
+  "sources": [
+   {
+    "title": "Denon DJ: X1800 Prime user guide v1.7",
+    "url": "https://cdn.inmusicbrands.com/denondj/X1800/X1800%20Prime%20-%20User%20Guide%20-%20v1.7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: X1850 Prime user guide v1.1",
+    "url": "https://cdn.inmusicbrands.com/denondj/X1850Prime/_abcd321_X1850_PRIME-UserGuide-v1_1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "There are two USB ports and a small switch on each channel to pick one. It is easy to leave it on the last DJ's port."
+  ],
+  "see_rows": [
+   "ns-usb-mixer"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/denondj/X1800/X1800%20Prime%20-%20User%20Guide%20-%20v1.7.pdf",
+   "https://cdn.inmusicbrands.com/denondj/X1850Prime/_abcd321_X1850_PRIME-UserGuide-v1_1.pdf"
+  ]
+ },
+ {
+  "id": "mdl-18-hp",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-18-hp",
+  "symptom": "Denon X1850: the mic is in the room and not in the booth or the recording",
+  "likely_cause": "Booth Receive is off under the mic settings",
+  "first_try": "Turn it on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: X1850 Prime user guide v1.1",
+    "url": "https://cdn.inmusicbrands.com/denondj/X1850Prime/_abcd321_X1850_PRIME-UserGuide-v1_1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Off sends the mic to the master only. On adds it to the booth and the record output."
+  ],
+  "other_causes": [
+   {
+    "cause": "You want it in your headphones too",
+    "how_to_tell": "The booth is fixed",
+    "what_to_do": "Turn Headphone Receive on"
+   }
+  ],
+  "when_to_stop": [
+   "A mic in the booth speakers can feed back. Bring the booth down first."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/denondj/X1850Prime/_abcd321_X1850_PRIME-UserGuide-v1_1.pdf",
+   "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf"
+  ]
+ }
+]

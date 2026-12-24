@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-2855 rows, 252 tables, 1241 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
+3115 rows, 273 tables, 1327 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -22,6 +22,7 @@
 - [The decks are not linked](https://patch.cold.fyi/decks-not-linked/): CDJs not linking: Ethernet cable, player numbers, the switch, the security prompt, network settings.
 - [The deck is acting up](https://patch.cold.fyi/deck-acting-up/): CDJ error codes, emergency loop, jog and tempo faults, frozen or blank screens.
 - [A mixer button does nothing](https://patch.cold.fyi/mixer-button/): DJ mixer effects, send/return, crossfader or EQ doing nothing, and the switch that is usually the reason.
+- [Mixers, decks and turntables by model](https://patch.cold.fyi/gear-by-model/): DJ mixers, older decks and turntables by model. The switch or setting that catches people on each one.
 - [The controller is acting up](https://patch.cold.fyi/controllers/): DJ controllers, standalone units and effects boxes. Pioneer DJ, Rane, Numark, Hercules, Denon DJ.
 - [Samplers, drum machines and synths](https://patch.cold.fyi/samplers-synths/): Samplers, drum machines, grooveboxes and synths: no sound, out of time, lost projects, and how to plug them in.
 - [Phones and tablets](https://patch.cold.fyi/phones-tablets/): DJing or playing music from a phone or tablet: adapters, calls, notifications, sharing a file fast.
@@ -43,6 +44,7 @@
 - [The network, and Wi-Fi in a full room](https://patch.cold.fyi/network-and-wifi/): Show network faults and why Wi-Fi dies when the room fills: IP ranges, IGMP, green Ethernet, channels.
 - [Power](https://patch.cold.fyi/power/): Breaker tripped, UPS beeping, generator trouble. What a tech can check and what an electrician does.
 - [Sync and timecode](https://patch.cold.fyi/sync-and-timecode/): MIDI clock, Ableton Link, SMPTE timecode, audio-reactive input and lost MIDI mappings.
+- [Set it up right, and test it](https://patch.cold.fyi/set-up-and-test/): How a booth, a mobile rig and a screen are meant to be connected, and how to test a cable, a socket or a speaker.
 - [Crashed, froze, or will not open](https://patch.cold.fyi/crashed/): DJ, lighting or video software crashed, froze or will not open. What to do mid-show and what to save for later.
 - [The stream](https://patch.cold.fyi/stream/): Live stream dropping frames, out of sync, silent or muted.
 - [The handover](https://patch.cold.fyi/handover/): DJ to DJ changeover without silence, and what to check when you step up.
@@ -304,6 +306,27 @@
 - Handing it over, hotspots and screens: https://patch.cold.fyi/tab-hand.json
 - Dead or wet: https://patch.cold.fyi/tab-dead.json
 - Before the set: where each setting is: https://patch.cold.fyi/tab-where.json
+- Xone mixers: https://patch.cold.fyi/mdl-ah.json
+- DJM and euphonia: https://patch.cold.fyi/mdl-pdj.json
+- Rane and Denon DJ: https://patch.cold.fyi/mdl-rd.json
+- Rotary, boutique and older mixers: https://patch.cold.fyi/mdl-bq.json
+- CDJ, XDJ and SC players: https://patch.cold.fyi/mdl-pl.json
+- XDJ, OPUS, OMNIS, PRIME and Mixstream: https://patch.cold.fyi/mdl-aio.json
+- Technics, Reloop, Audio-Technica, Pioneer DJ and Stanton: https://patch.cold.fyi/mdl-tt.json
+- Phase Essential: https://patch.cold.fyi/mdl-ph.json
+- Tracking force by cartridge: https://patch.cold.fyi/mdl-cart.json
+- Standby and factory reset: https://patch.cold.fyi/mdl-reset.json
+- What plugs into what: https://patch.cold.fyi/set-connect.json
+- The order: https://patch.cold.fyi/set-power.json
+- Gain, one step at a time: https://patch.cold.fyi/set-gain.json
+- One side, one mic or one channel is dead: https://patch.cold.fyi/set-halve.json
+- Ways to test a cable: https://patch.cold.fyi/set-cable.json
+- What the meter should say: https://patch.cold.fyi/set-meter.json
+- Which sound for what: https://patch.cold.fyi/set-tone.json
+- Speakers, subs and sides: https://patch.cold.fyi/set-speakers.json
+- Sticks, lights and network: https://patch.cold.fyi/set-kit.json
+- Cables that last: https://patch.cold.fyi/set-label.json
+- How often, and with what: https://patch.cold.fyi/set-care.json
 - 25 things to check first: https://patch.cold.fyi/suspects.json
 - Where to go next: https://patch.cold.fyi/elsewhere.json
 - Words used here: https://patch.cold.fyi/glossary.json

@@ -1,0 +1,507 @@
+[
+ {
+  "id": "mdl-96-ab",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-96-ab",
+  "symptom": "Xone:96: channel A or B is silent, or plays something else",
+  "likely_cause": "Those two channels share USB 1, a mic, a return and USB 2",
+  "first_try": "Turn the channel's input selector to the source you want",
+  "next_try": "On channels 1 to 4 the choices are USB 1, PHONO, LINE and USB 2",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:96 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Channels A and B are for the extra sources. Their switch goes USB 1, MIC, RTN, USB 2. Channels 1 to 4 have a different set: USB 1, PHONO, LINE, USB 2."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop is on the other USB port",
+    "how_to_tell": "One USB position plays and the other is silent",
+    "what_to_do": "Pick the port it is plugged into"
+   }
+  ],
+  "see_rows": [
+   "channel-input",
+   "channel-trim"
+  ],
+  "more_sources": [
+   "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-96-cue",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-96-cue",
+  "symptom": "Xone:96: pressing one cue turns off the other",
+  "likely_cause": "Auto-cue is on. It is the factory setting",
+  "first_try": "To change it, hold a filter type switch on both filters for 3 seconds. When MIDI 1 and MIDI 2 blink fast, press any channel CUE",
+  "next_try": "You have about 3 seconds to press it, then the mixer drops out of the setting",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:96 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In auto-cue, a new cue cancels the last one. In the other mode each cue stays on until you press it again."
+  ],
+  "other_causes": [
+   {
+    "cause": "Split cue is on",
+    "how_to_tell": "The cue is in the left ear and the mix in the right",
+    "what_to_do": "Press SPLIT CUE. It overrides the cue and mix knob"
+   }
+  ],
+  "see_rows": [
+   "hp-mix-master",
+   "hp-split"
+  ],
+  "more_to_try": [
+   "Do the same steps again to go back to auto-cue. The mixer stores the choice when you switch it off."
+  ],
+  "more_sources": [
+   "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-96-booth",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-96-booth",
+  "symptom": "Xone:96: the booth is silent and the room is loud",
+  "likely_cause": "Booth MUTE is on. It lights red",
+  "first_try": "Press MUTE in the booth section, with the booth level down",
+  "next_try": "Turn the booth level up",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:96 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The booth output on this mixer has its own level, its own EQ, a mono switch and a mute. The master does not have to be wrong for the booth to be silent."
+  ],
+  "other_causes": [
+   {
+    "cause": "MONO is pressed and the bass has gone",
+    "how_to_tell": "The booth loses level and lows when it is pressed",
+    "what_to_do": "One side is out of polarity. Check the cables to the booth monitors"
+   }
+  ],
+  "see_rows": [
+   "ns-booth-only",
+   "set-s-pol"
+  ],
+  "more_sources": [
+   "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-96-mic",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-96-mic",
+  "symptom": "Xone:96: the mic is in the room and not in the booth",
+  "likely_cause": "Mics A and B do not go to the booth as it leaves the factory",
+  "first_try": "It is made that way. Nothing is broken",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:96 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mixer keeps mics A and B out of the booth outputs by default. They also skip the master insert."
+  ],
+  "when_to_stop": [
+   "The mic inputs are for dynamic mics only. The manual says no condenser mics that need phantom power."
+  ],
+  "more_sources": [
+   "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-96-dvs",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-96-dvs",
+  "symptom": "Xone:96: timecode reaches the laptop thin and quiet, or loud and distorted",
+  "likely_cause": "The USB LINE / PHONO switch on the back, one for each of channels 1 to 4",
+  "first_try": "Set it to PHONO for a turntable and LINE for a player",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:96 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The switch sets what channels 1 to 4 send to the USB sound cards. It must match the deck, or the software gets the wrong level."
+  ],
+  "see_rows": [
+   "dv-circle",
+   "dv-off"
+  ],
+  "more_sources": [
+   "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-92-in",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-92-in",
+  "symptom": "Xone:92: one channel is silent, thin or badly distorted",
+  "likely_cause": "The PHONO / LINE button. Up is phono with a green light, down is line with a red light",
+  "first_try": "Fader down, then press the button",
+  "next_try": "The other button swaps mic and return the same way",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:92 Limited Edition user guide",
+    "url": "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A player's line signal into the phono input distorts badly. A turntable into the line input is far too quiet."
+  ],
+  "other_causes": [
+   {
+    "cause": "The source is not playing",
+    "how_to_tell": "The channel meter is flat in both positions",
+    "what_to_do": "Check the deck and its cable"
+   }
+  ],
+  "see_rows": [
+   "channel-input",
+   "tt-loud",
+   "tt-quiet"
+  ],
+  "more_sources": [
+   "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf",
+   "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
+  ]
+ },
+ {
+  "id": "mdl-92-mic",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-92-mic",
+  "symptom": "Xone:92 LE: the mic is in the room and not in the booth or the recording",
+  "likely_cause": "The clean feed is off for that mic. That is the factory setting, to avoid feedback",
+  "first_try": "Turn on that mic's clean feed switch on the back",
+  "next_try": "One switch does both. The booth and the recording come together",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:92 Limited Edition user guide",
+    "url": "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each mic has its own clean feed switch on the back. It sends the mic to the booth and to the record output together."
+  ],
+  "when_to_stop": [
+   "A live mic in the booth speakers can feed back. Bring it up slowly."
+  ],
+  "more_sources": [
+   "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf"
+  ]
+ },
+ {
+  "id": "mdl-92-duck",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-92-duck",
+  "symptom": "Xone:92: the music drops when somebody touches the mic switch",
+  "likely_cause": "The switch has three places. Up ducks the four music channels while it is held",
+  "first_try": "Let go of it. Down is mic on, the middle is off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:92 Limited Edition user guide",
+    "url": "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Held up, the switch adds the mic and drops the four stereo channels by 15 dB. Pressed down, it adds the mic and leaves the music alone."
+  ],
+  "more_sources": [
+   "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf"
+  ]
+ },
+ {
+  "id": "mdl-92-xf",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-92-xf",
+  "symptom": "Xone:92: the crossfader does nothing on one channel",
+  "likely_cause": "That channel's crossfader switch is in the middle",
+  "first_try": "Set it to X or Y",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:92 Limited Edition user guide",
+    "url": "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With the switch in the middle, the crossfader does not touch that channel. Green lights over the crossfader show which channels are on it."
+  ],
+  "see_rows": [
+   "crossfader-side"
+  ],
+  "more_sources": [
+   "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf"
+  ]
+ },
+ {
+  "id": "mdl-92-filter",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-92-filter",
+  "symptom": "Xone:92: the crossfader sweeps the filter",
+  "likely_cause": "VCF TO X-FADER is pressed",
+  "first_try": "Press it again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:92 Limited Edition user guide",
+    "url": "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With the switch pressed, the crossfader does the job of the filter's frequency knob, so you can sweep while you mix."
+  ],
+  "see_rows": [
+   "mdl-92-link"
+  ],
+  "more_sources": [
+   "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf"
+  ]
+ },
+ {
+  "id": "mdl-92-link",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-92-link",
+  "symptom": "Xone:92: the knob for filter 2 does nothing",
+  "likely_cause": "VCF LINK is on, so filter 2 follows the knob of filter 1",
+  "first_try": "Press VCF LINK to split them",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:92 Limited Edition user guide",
+    "url": "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Linked, one knob sweeps both filters. It is meant for that, so nothing is broken."
+  ],
+  "more_sources": [
+   "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf"
+  ]
+ },
+ {
+  "id": "mdl-db4-sil",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-db4-sil",
+  "symptom": "Xone:DB4: headphones are silent until you press a cue",
+  "likely_cause": "Auto-mute is on",
+  "first_try": "Press a cue",
+  "next_try": "Press MENU, go to HP SETUP, set Auto-mute to Off",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:DB4 user guide",
+    "url": "https://r2.gear4music.com/media/29/292502/download_292502.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With Auto-mute off, the headphones play the main mix when no cue is pressed. With it on, they play nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "Headphones are too quiet for this output",
+    "how_to_tell": "You hear a little with a cue on",
+    "what_to_do": "In HP SETUP raise Trim. It goes from -28 to +12 dB"
+   }
+  ],
+  "see_rows": [
+   "hp-cue-off"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/29/292502/download_292502.pdf"
+  ]
+ },
+ {
+  "id": "mdl-db4-mic",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-db4-mic",
+  "symptom": "Xone:DB4: channel 1 plays the mic, not the deck",
+  "likely_cause": "The mic's MIX / CH1 switch is on CH1. On version 2 firmware it takes over analog input 1 on every channel",
+  "first_try": "Look for the lit MIC light and move the switch",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:DB4 user guide",
+    "url": "https://r2.gear4music.com/media/29/292502/download_292502.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The switch sends the mic straight to the mix, or into a channel so you can use loops and effects on it. In a channel it pushes the deck out."
+  ],
+  "other_causes": [
+   {
+    "cause": "The channel's own source is wrong",
+    "how_to_tell": "No mic light",
+    "what_to_do": "Set the channel's source and input number again"
+   }
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/29/292502/download_292502.pdf"
+  ]
+ },
+ {
+  "id": "mdl-db4-riaa",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-db4-riaa",
+  "symptom": "Xone:DB4: a line source on channel 1 or 4 is badly distorted and its clip lights stay on",
+  "likely_cause": "SOFT RIAA is on for that input. It is for turntables",
+  "first_try": "Press MENU, go to SOFT RIAA, set it to Off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:DB4 user guide",
+    "url": "https://r2.gear4music.com/media/29/292502/download_292502.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Soft RIAA turns the analog inputs of channels 1 and 4 into turntable inputs. A player into that is far too strong."
+  ],
+  "other_causes": [
+   {
+    "cause": "Trim is too high",
+    "how_to_tell": "Soft RIAA is off",
+    "what_to_do": "Turn the trim down until the channel's clip light stays off"
+   }
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/29/292502/download_292502.pdf"
+  ]
+ },
+ {
+  "id": "mdl-db4-rot",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-db4-rot",
+  "symptom": "Xone:DB4: the channel faders change the effect, not the volume",
+  "likely_cause": "ROTARY SETUP has swapped the faders with the dry / wet knobs",
+  "first_try": "Press MENU, go to ROTARY SETUP, set it to Linear",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:DB4 user guide",
+    "url": "https://r2.gear4music.com/media/29/292502/download_292502.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Rotary mode swaps the faders and the dry / wet knobs so you can mix on knobs."
+  ],
+  "see_rows": [
+   "mdl-r-db4"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/29/292502/download_292502.pdf"
+  ]
+ },
+ {
+  "id": "mdl-px5-bpm",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-px5-bpm",
+  "symptom": "Xone:PX5: the effects tempo jumps and tap does nothing",
+  "likely_cause": "It is following MIDI clock from another box. The screen shows MIDI RX",
+  "first_try": "Hold FX SELECT for the CONFIG menu and turn MIDI CLOCK RECEIVE off",
+  "next_try": "Hold TAP for 3 seconds to go back to automatic",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:PX5 user guide",
+    "url": "https://imagescdn.juno.co.uk/manual/622531-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With clock receive on, the tempo comes from the software or box on the other end. It moves when that moves."
+  ],
+  "other_causes": [
+   {
+    "cause": "The clock is wanted and not arriving",
+    "how_to_tell": "MIDI RX shows and the tempo does not follow",
+    "what_to_do": "Set the software to send MIDI clock to the mixer"
+   }
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/622531-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-43c-usb",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-43c-usb",
+  "symptom": "Xone:43C: the laptop plays and the channel is silent",
+  "likely_cause": "The channel's three-way switch is on phono or line",
+  "first_try": "Set it to USB",
+  "next_try": "For timecode, set the rear Line / Phono switch to match the deck",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:43C user guide",
+    "url": "https://imagescdn.juno.co.uk/manual/573213-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each channel plays the one source its switch is on: the phono socket, USB, or line."
+  ],
+  "other_causes": [
+   {
+    "cause": "Channel On is not pressed",
+    "how_to_tell": "This is on the mic channel",
+    "what_to_do": "Press Channel On"
+   }
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/573213-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-4d-sc",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-4d-sc",
+  "symptom": "Xone:4D: a deck in line A or line B is silent",
+  "likely_cause": "The SC switch is on. It puts the sound card on that channel instead",
+  "first_try": "Turn the channel's SC switch off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:4D user guide",
+    "url": "https://www.allen-heath.com/content/uploads/2023/07/Xone4D_User_Guide_AP7265_3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The SC switch wins over the switch for line A and line B. While it is on, the channel only plays the built-in sound card."
+  ],
+  "when_to_stop": [
+   "A worn crossfader or a change to the internal links goes to an approved service center."
+  ],
+  "more_sources": [
+   "https://www.allen-heath.com/content/uploads/2023/07/Xone4D_User_Guide_AP7265_3.pdf"
+  ]
+ }
+]

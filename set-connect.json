@@ -1,0 +1,440 @@
+[
+ {
+  "id": "set-booth",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-booth",
+  "set_up": "Two decks and a mixer",
+  "the_path": "Each deck's audio out to its own channel. Mixer master out to the PA. Mixer booth out to the booth monitor",
+  "set_this": "Selector on each channel to match the socket used",
+  "watch_for": "A player goes in the line input, not phono",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-link",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-link",
+  "set_up": "Players linked by network cable",
+  "the_path": "Each player's LINK socket to one switch. Mixer to the same switch",
+  "set_this": "Player number the same as its mixer channel",
+  "watch_for": "On a CDJ-3000 take the stick or card out before you pull the network cable",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-vinyl",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-vinyl",
+  "set_up": "Two turntables and a mixer",
+  "the_path": "RCA pair and the ground wire from each to a phono input",
+  "set_this": "Selector on phono",
+  "watch_for": "No ground wire means hum",
+  "sources": [
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-ctrl",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-ctrl",
+  "set_up": "Laptop and controller",
+  "the_path": "USB to the laptop. Controller master out to the PA",
+  "set_this": "Software's audio output set to the controller",
+  "watch_for": "Plug straight into the laptop. Many makers say no hubs",
+  "sources": [
+   {
+    "title": "Algoriddim: How to set up audio and pre-cueing in djay",
+    "url": "https://help.algoriddim.com/topic/first-steps/audio-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-450 user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-450_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-tc",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-tc",
+  "set_up": "Timecode with turntables",
+  "the_path": "Turntable to the mixer or interface phono input. USB from there to the laptop",
+  "set_this": "Mixer's USB or control tone switch on phono. For Phase or a player, line",
+  "watch_for": "Each deck needs its own channel",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:96 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-XZ operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Phase: scope not a perfect circle",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076767-phase-dvs-scope-not-showing-a-perfect-circle",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-b2b",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-b2b",
+  "set_up": "Two laptops, back to back",
+  "the_path": "One laptop in each of the mixer's USB ports",
+  "set_this": "Each channel's selector on the right port",
+  "watch_for": "A mixer with one port takes one laptop. The other DJ needs their own controller on a line input",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-900NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Denon DJ: X1800 Prime user guide v1.7",
+    "url": "https://cdn.inmusicbrands.com/denondj/X1800/X1800%20Prime%20-%20User%20Guide%20-%20v1.7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-aio",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-aio",
+  "set_up": "All-in-one into a small PA",
+  "the_path": "Master out on XLR to the speakers or the desk",
+  "set_this": "The desk's input at line level, with its pad on",
+  "watch_for": "One speaker only: switch the output to mono if the unit has it",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: PA beginner's guide, DJ PA",
+    "url": "https://usa.yamaha.com/audio/portable-pa/explore/pa-beginners-guide/setting/dj-pa.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-desk",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-desk",
+  "set_up": "DJ mixer into a PA desk",
+  "the_path": "XLR master to two line inputs, or RCA to a stereo input",
+  "set_this": "Pan the first fully left and the second fully right",
+  "watch_for": "It is a hot signal. Press PAD if the peak light stays on",
+  "sources": [
+   {
+    "title": "Yamaha: PA beginner's guide, DJ PA",
+    "url": "https://usa.yamaha.com/audio/portable-pa/explore/pa-beginners-guide/setting/dj-pa.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-active",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-active",
+  "set_up": "Powered speakers",
+  "the_path": "Mixer out to each speaker's input. No amp between them",
+  "set_this": "Speaker's input switch on LINE",
+  "watch_for": "Do not plug an amp's output into a powered speaker",
+  "sources": [
+   {
+    "title": "Yamaha: understanding basic audio",
+    "url": "https://www.yamaha.com/US/houseofworship/downloadables/Audio-System-How-to-Guides/understanding-basic-audio-updated.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: PA beginner's guide, DJ PA",
+    "url": "https://usa.yamaha.com/audio/portable-pa/explore/pa-beginners-guide/setting/dj-pa.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-subs",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-subs",
+  "set_up": "Two powered subs and two tops",
+  "the_path": "Mixer left and right to the subs. Sub's thru or output to the top on its side",
+  "set_this": "The tops' high-pass matched to the subs' low-pass, for example 120 Hz",
+  "watch_for": "Set it on both or there is a hole or a hump in the bass",
+  "sources": [
+   {
+    "title": "Yamaha: understanding basic audio",
+    "url": "https://www.yamaha.com/US/houseofworship/downloadables/Audio-System-How-to-Guides/understanding-basic-audio-updated.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: PA beginner's guide, DJ PA",
+    "url": "https://usa.yamaha.com/audio/portable-pa/explore/pa-beginners-guide/setting/dj-pa.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QSC: K.2 subwoofer training",
+    "url": "https://training.qsc.com/mod/book/tool/print/index.php?id=1747",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-subaux",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-subaux",
+  "set_up": "Sub on its own volume",
+  "the_path": "Mixer left and right to the tops. An aux output to the sub",
+  "set_this": "Crossover in the tops still switched to match the sub",
+  "watch_for": "Only what you send to the aux reaches the sub",
+  "sources": [
+   {
+    "title": "QSC: K.2 subwoofer training",
+    "url": "https://training.qsc.com/mod/book/tool/print/index.php?id=1747",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-passive",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-passive",
+  "set_up": "Passive speakers and an amp",
+  "the_path": "Mixer, then crossover, then amps, then speakers",
+  "set_this": "Speaker cable from amp to speaker, with Speakon or jack plugs",
+  "watch_for": "The amp and the speakers must match in ohms and watts. The wrong amp can blow the speakers or catch fire",
+  "sources": [
+   {
+    "title": "Yamaha: understanding basic audio",
+    "url": "https://www.yamaha.com/US/houseofworship/downloadables/Audio-System-How-to-Guides/understanding-basic-audio-updated.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-boothmon",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-boothmon",
+  "set_up": "Booth monitor",
+  "the_path": "Mixer booth out to a powered speaker, or to an amp and a passive one",
+  "set_this": "Booth level down before it goes on",
+  "watch_for": "It has its own level. On the Xone:92 LE the master fader does not move it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:92 Limited Edition user guide",
+    "url": "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-band",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-band",
+  "set_up": "Band and a DJ on one PA",
+  "the_path": "Mics and DI boxes to the desk. DJ mixer to two line channels. Aux outs to the stage monitors",
+  "set_this": "DJ channels panned left and right",
+  "watch_for": "Send the DJ to the monitors too, or the stage hears nothing",
+  "sources": [
+   {
+    "title": "Yamaha: understanding basic audio",
+    "url": "https://www.yamaha.com/US/houseofworship/downloadables/Audio-System-How-to-Guides/understanding-basic-audio-updated.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: PA beginner's guide, DJ PA",
+    "url": "https://usa.yamaha.com/audio/portable-pa/explore/pa-beginners-guide/setting/dj-pa.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-di",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-di",
+  "set_up": "Laptop, keys or bass into the desk",
+  "the_path": "Instrument to a DI box, DI box to a mic input on XLR",
+  "set_this": "Pad on for a hot line signal. Ground lift if it hums",
+  "watch_for": "A laptop needs both sides: a stereo DI, or one that merges them",
+  "sources": [
+   {
+    "title": "Radial JDI Stereo user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2018/03/jdi-stereo-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Radial J48 user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2018/03/manual-j48.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-proj",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-proj",
+  "set_up": "Projector and laptop",
+  "the_path": "HDMI to the projector, sound separately to the desk",
+  "set_this": "Windows: press Windows + P and pick Duplicate or Extend",
+  "watch_for": "Test with the cable you will use on the night",
+  "sources": [
+   {
+    "title": "Microsoft: How to use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-led",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-led",
+  "set_up": "LED wall",
+  "the_path": "Laptop or switcher to the wall's processor, processor to the panels",
+  "set_this": "Output size set to what the processor expects",
+  "watch_for": "Panels, power and hanging are for the wall's own crew",
+  "sources": [
+   {
+    "title": "Linsn: LedSet user manual",
+    "url": "https://www.eagerled.com/wp-content/uploads/2024/05/LedSet-User-manual-V2.7.6.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-dmx",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-dmx",
+  "set_up": "A line of lights",
+  "the_path": "Controller to the first light. Out of each light into the next. Terminator in the last",
+  "set_this": "A different address for each light that should move alone",
+  "watch_for": "No Y-splits. A splitter makes a second line",
+  "sources": [
+   {
+    "title": "ETC: DMX512 information",
+    "url": "https://support.etcconnect.com/ETC/FAQ/DMX-512-Info",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ENTTEC: DMX termination",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-termination-when-the-120-ohm-resistor-matters",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-artnet",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-artnet",
+  "set_up": "Lights over a network",
+  "the_path": "Desk or laptop by network cable to the node. DMX lines from the node",
+  "set_this": "Same subnet at both ends, same universe, Art-Net switched on",
+  "watch_for": "No two boxes may share an address",
+  "sources": [
+   {
+    "title": "ChamSys: setting up other makers' Art-Net nodes",
+    "url": "https://info.chamsyslighting.com/article/823-setting-up-3rd-party-art-net-nodes-with-magicq-pc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3 2.3 manual: Transmit DMX using Art-Net",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/dmx_ethernet_artnet_transmit.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-rec",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-rec",
+  "set_up": "Recorder",
+  "the_path": "Mixer's record out to the recorder's line input",
+  "set_this": "Recorder on line, not mic. Peaks clear of the top",
+  "watch_for": "On many DJ mixers the master knob does not change record out",
+  "sources": [
+   {
+    "title": "Tascam DR-40XP owner's manual",
+    "url": "https://manual.tascam.jp/dr-40xp/om/en/dr-40xp_om_e_vb.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:96 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: euphonia manual",
+    "url": "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-stream",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-stream",
+  "set_up": "Stream sound",
+  "the_path": "Mixer's record out to an audio interface, interface to the laptop",
+  "set_this": "Only one side in the meters? Set the source to mono in OBS",
+  "watch_for": "Ask for a feed with the mics in it. Some mixers leave them out",
+  "sources": [
+   {
+    "title": "OBS: audio mixer guide",
+    "url": "https://obsproject.com/kb/audio-mixer-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:92 Limited Edition user guide",
+    "url": "https://www.allen-heath.com/content/uploads/2026/07/Xone92-Limited-Edition-UG-iss_2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

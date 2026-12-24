@@ -1,0 +1,98 @@
+[
+ {
+  "id": "set-c-swap",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-c-swap",
+  "what_you_have": "No tester",
+  "do_this": "Mute. Put a cable you know works in its place",
+  "it_tells_you": "If the fault goes, the old cable is bad",
+  "it_misses": "A loose socket can look the same. Try the old cable again",
+  "sources": [
+   {
+    "title": "Violet Recording: how to test an XLR cable",
+    "url": "https://violetrecording.com/how-to-test-an-xlr-cable/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-c-move",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-c-move",
+  "what_you_have": "No tester, two cables",
+  "do_this": "Swap the left and right cables with each other, both ends",
+  "it_tells_you": "If the dead side moves, the cable is bad",
+  "it_misses": "If it stays, the cable is good",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-c-flex",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-c-flex",
+  "what_you_have": "No tester, crackles",
+  "do_this": "Low volume, music on. Bend it gently near each plug",
+  "it_tells_you": "Crackle at one bend is a broken wire there",
+  "it_misses": "A clean break makes no sound at all",
+  "sources": [
+   {
+    "title": "Violet Recording: how to test an XLR cable",
+    "url": "https://violetrecording.com/how-to-test-an-xlr-cable/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-c-look",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-c-look",
+  "what_you_have": "Your eyes and hands",
+  "do_this": "XLR: does it latch? Jack: is it all the way in? Speakon: is it turned and locked? RCA: does the outer ring still grip?",
+  "it_tells_you": "A plug that is not home, or a worn RCA",
+  "it_misses": "A break inside the cable",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-c-tester",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-c-tester",
+  "what_you_have": "A cable tester",
+  "do_this": "Unplug both ends, plug both into the tester, read each pin, then flex the cable",
+  "it_tells_you": "Breaks, shorts and swapped pins",
+  "it_misses": "Noise pick-up, and whether it is the right type of cable",
+  "sources": [
+   {
+    "title": "Violet Recording: how to test an XLR cable",
+    "url": "https://violetrecording.com/how-to-test-an-xlr-cable/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-c-net",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-c-net",
+  "what_you_have": "Network cable",
+  "do_this": "Plug it between two boxes that work and look for the link light",
+  "it_tells_you": "No light at either end: try another cable",
+  "it_misses": "A light does not mean the settings match",
+  "sources": [
+   {
+    "title": "ChamSys: setting up other makers' Art-Net nodes",
+    "url": "https://info.chamsyslighting.com/article/823-setting-up-3rd-party-art-net-nodes-with-magicq-pc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

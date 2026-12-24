@@ -1,0 +1,519 @@
+[
+ {
+  "id": "mdl-rr-thru",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-rr-thru",
+  "symptom": "XDJ-RR: the crossfader does nothing",
+  "likely_cause": "The crossfader curve switch is on THRU",
+  "first_try": "Move the switch to one of the curves",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RR user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-RR_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "THRU means the crossfader is out of use, so both decks play through. The maker lists this first under a crossfader that does not work."
+  ],
+  "see_rows": [
+   "ct2-xfoff",
+   "mdl-an-xf"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-RR_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-rx2-src",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-rx2-src",
+  "symptom": "XDJ-RX2: a deck plays and the channel is silent",
+  "likely_cause": "The channel's source selector is on LINE or PHONO",
+  "first_try": "Set it to DECK",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_RX2_DRI1479A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each channel can play the built-in deck, a line input or a turntable. The switch picks one."
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/XDJ_RX2_DRI1479A_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-rx2-needle",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-rx2-needle",
+  "symptom": "XDJ-RX2 or XDJ-XZ: touching the waveform does nothing during play",
+  "likely_cause": "NEEDLE LOCK is on LOCK, so it only works in pause",
+  "first_try": "Pause, then touch it",
+  "next_try": "Set NEEDLE LOCK to UNLOCK in UTILITY",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-RX2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_RX2_DRI1479A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: XDJ-XZ operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock stops a stray finger jumping the track. With it on, you can still touch the waveform in pause, or while you hold the jog wheel down in vinyl mode."
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/XDJ_RX2_DRI1479A_manual.pdf",
+   "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-xz-eq",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-xz-eq",
+  "symptom": "XDJ-XZ: the master EQ changes the booth too",
+  "likely_cause": "MASTER EQUALIZER is set to MASTER AND BOOTH",
+  "first_try": "Set it to MASTER OUT",
+  "next_try": "Hold MENU for a second for UTILITY",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-XZ operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The factory setting is MASTER OUT, so somebody changed it."
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-xz-ct",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-xz-ct",
+  "symptom": "XDJ-XZ: timecode on channel 3 or 4 is too loud or too thin in the laptop",
+  "likely_cause": "CONTROL TONE is set for the other kind of deck",
+  "first_try": "Set it to PHONO for a turntable, LINE for a player",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: XDJ-XZ operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The setting tells the unit what kind of timecode deck is on that channel. Channels 3 and 4 each have their own. PHONO is the factory setting."
+  ],
+  "see_rows": [
+   "dv-circle"
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/XDJ_XZ_DRI1625B_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-an-xf",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-an-xf",
+  "symptom": "XDJ-AN or OMNIS-DUO: the crossfader does nothing",
+  "likely_cause": "The crossfader curve is set to THRU",
+  "first_try": "Change it in the mixer settings",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On THRU both decks play wherever the crossfader is."
+  ],
+  "see_rows": [
+   "mdl-rr-thru"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-an-mono",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-an-mono",
+  "symptom": "XDJ-AN: headphones have the cue in one ear and the mix in the other",
+  "likely_cause": "Mono Split is on",
+  "first_try": "Set headphones to Stereo in the mixer settings",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mono Split puts the cue in one ear and the mix in the other. Stereo is the factory setting."
+  ],
+  "see_rows": [
+   "hp-split"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-om-flat",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-om-flat",
+  "symptom": "OMNIS-DUO: the power button blinks red for 10 seconds and it will not start",
+  "likely_cause": "The battery is too low",
+  "first_try": "Connect the adapter and charge it for a while",
+  "next_try": "A full charge takes about 3 hours",
+  "sources": [
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It needs some charge in the battery before it can start."
+  ],
+  "more_to_try": [
+   "The charge light is orange while it fills and goes out when it is done."
+  ],
+  "when_to_stop": [
+   "If the battery runs out while it is on, what it had in memory is lost. Press the button to switch it off, and confirm on the screen."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-om-booth",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-om-booth",
+  "symptom": "OMNIS-DUO: the BOOTH level knob does nothing useful, or the booth plays the master",
+  "likely_cause": "The second output can be booth or master",
+  "first_try": "UTILITY, MIXER, Booth/Master 2 Setting, Booth",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One pair of sockets is marked BOOTH/MASTER 2. The setting decides which it is. Booth is the factory setting."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-om-bt",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-om-bt",
+  "symptom": "OMNIS-DUO or XDJ-AN: Bluetooth input will not turn on",
+  "likely_cause": "Bluetooth output is on. Only one can be on at a time",
+  "first_try": "Turn the output off, then the input on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AlphaTheta: OMNIS-DUO manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: XDJ-AN manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These units do either Bluetooth in or Bluetooth out, never both."
+  ],
+  "other_causes": [
+   {
+    "cause": "The phone cannot find it",
+    "how_to_tell": "The unit is not in pairing mode",
+    "what_to_do": "Start pairing again. It only waits a minute or two"
+   }
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/OMNIS-DUO_User_Manual.pdf",
+   "https://leisuretec.co.uk/cdn/shop/files/XDJ-AN_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-op-zone",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-op-zone",
+  "symptom": "OPUS-QUAD: speakers on the ZONE sockets are silent",
+  "likely_cause": "The zone is off, or its own knob is down",
+  "first_try": "Press SHORTCUT, choose the channel in Zone Assign, then touch ON for Zone",
+  "next_try": "Turn up the ZONE level knob",
+  "sources": [
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The zone is a separate output with its own switch and knob. The master knob and the channel faders do not move it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The zone is quiet",
+    "how_to_tell": "It plays with the knob up",
+    "what_to_do": "Check Zone Attenuator. It can cut 6 or 12 dB"
+   }
+  ],
+  "see_rows": [
+   "mdl-op-loud"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-op-mem",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-op-mem",
+  "symptom": "OPUS-QUAD: a turntable or player on channel 3 or 4 is silent after a restart",
+  "likely_cause": "The input went back to deck 3 or 4. That is the factory setting",
+  "first_try": "Pick LINE or PHONO again for that channel",
+  "next_try": "Turn on Channel Input Select Memory, but not with PHONO chosen. Sound may come out very loud at switch-on",
+  "sources": [
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With the memory off, channels 3 and 4 always start on the built-in decks. With it on, they start where you left them."
+  ],
+  "see_rows": [
+   "channel-input"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-op-loud",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-op-loud",
+  "symptom": "OPUS-QUAD: loud noise on channel 3 or 4 as it switches on",
+  "likely_cause": "It remembered PHONO on that channel, and a line source is plugged in",
+  "first_try": "Fader down. Set the selector to what is plugged in",
+  "next_try": "Turn Channel Input Select Memory off",
+  "sources": [
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The phono input adds a lot of gain for a needle. A player on the same sockets then comes out far too loud. The manual warns about this."
+  ],
+  "when_to_stop": [
+   "Keep the amps off until the unit has started."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+   "https://www.prosoundweb.com/tech-tip-of-the-day-proper-pa-power-sequencing/"
+  ]
+ },
+ {
+  "id": "mdl-op-usb",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-op-usb",
+  "symptom": "OPUS-QUAD: a recording on the laptop is very quiet",
+  "likely_cause": "USB Output Level is -19 dB from the factory",
+  "first_try": "Raise it to -15, -10 or -5 dB",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: OPUS-QUAD manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The level to the laptop is cut by 19 dB as it leaves the factory."
+  ],
+  "see_rows": [
+   "ov-li-loud",
+   "ms-rec-level"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/OPUS-QUAD_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-pr-mono",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-pr-mono",
+  "symptom": "PRIME 4, PRIME 2 or PRIME GO: the sound has no left and right",
+  "likely_cause": "The Stereo / Mono switch on the back is on Mono",
+  "first_try": "Set it to Stereo",
+  "next_try": "One PA box on a stick wants Mono. Leave it there",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In mono the left and right are added and sent to both sockets."
+  ],
+  "see_rows": [
+   "set-aio"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "mdl-pr-spk",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-pr-spk",
+  "symptom": "SC LIVE 2 or 4: the built-in speakers are silent",
+  "likely_cause": "The Speaker button mutes them",
+  "first_try": "Press Speaker",
+  "next_try": "Turn up the speaker level",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The button is a mute for the unit's own speakers. The main outputs carry on."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "mdl-pr-booth",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-pr-booth",
+  "symptom": "SC LIVE 4: turning the speakers down turns the booth down",
+  "likely_cause": "One knob does both",
+  "first_try": "Press Speaker to mute the built-in ones and leave the knob up",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Denon DJ: PRIME and SC LIVE user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the SC LIVE 4 one knob is marked Speaker/Booth Level. On the SC LIVE 2 the knob is for the speakers only."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/PRIME%204%2C%20PRIME%204%2B%2C%20PRIME%202%2C%20PRIME%20GO%2C%20PRIME%20GO%2B%2C%20SC%20LIVE%204%2C%20SC%20LIVE%202%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mi-xf",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mi-xf",
+  "symptom": "Mixstream Pro: the crossfader does nothing",
+  "likely_cause": "X Fader is off on the screen",
+  "first_try": "Swipe down from the top of the screen for the Control Center, and turn X Fader on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark: Mixstream Pro, Pro+ and Pro Go user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Mixstream%20Pro%2C%20Mixstream%20Pro%2B%2C%20Mixstream%20Pro%20Go%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The switch is on the touchscreen, not on the panel, so it is easy to miss."
+  ],
+  "see_rows": [
+   "ct2-xfoff"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/Mixstream%20Pro%2C%20Mixstream%20Pro%2B%2C%20Mixstream%20Pro%20Go%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mi-echo",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mi-echo",
+  "symptom": "Mixstream Pro: an echo comes in each time you close a fader",
+  "likely_cause": "Fader Echo is on",
+  "first_try": "Turn it off in the Control Center",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark: Mixstream Pro, Pro+ and Pro Go user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Mixstream%20Pro%2C%20Mixstream%20Pro%2B%2C%20Mixstream%20Pro%20Go%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Fader Echo adds an echo when you close a channel fader or push the crossfader to the other side. It is there for quick transitions."
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/engine/54/Mixstream%20Pro%2C%20Mixstream%20Pro%2B%2C%20Mixstream%20Pro%20Go%20-%20User%20Guide%20-%20v5.4.0.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mi-win",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mi-win",
+  "symptom": "Mixstream Pro or Pro+: laptop sound is crunchy on Windows after an Engine update",
+  "likely_cause": "It needs the newer Windows driver",
+  "first_try": "Install the driver from the product page",
+  "next_try": "A Mac needs no driver",
+  "sources": [
+   {
+    "title": "Numark: Mixstream Pro audio issues after updating to Engine 3.0",
+    "url": "https://support.numark.com/en/support/solutions/articles/69000833874-mixstream-pro-pro-audio-issues-after-updating-to-engine-3-0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Engine DJ 3.0 changed the sound link to Windows. Without the new driver, everything the laptop plays through the unit is distorted."
+  ],
+  "more_to_try": [
+   "This covers Serato DJ, VirtualDJ and ordinary Windows sound."
+  ],
+  "more_sources": [
+   "https://support.numark.com/en/support/solutions/articles/69000833874-mixstream-pro-pro-audio-issues-after-updating-to-engine-3-0"
+  ]
+ }
+]

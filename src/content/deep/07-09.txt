@@ -224,7 +224,7 @@ why: The amp is ready and nothing is coming in. The signal light looks at the in
 also: The input switch is in the wrong place :: On a QSC PL the DATAPORT switch must be off when you use the XLR or terminal inputs :: Whoever looks after the rack sets it {qsc-pl}
 also: Main and monitor outputs were swapped at the mixer :: The booth plays when it should be the room :: Swap back with the amps off {yam-live1}
 also: The master is muted or down :: The channel meters move and the master's does not :: Unmute, raise it slowly {yam-live1}
-fix: Swap left and right at the mixer. If the dead side moves, it is the cable to the amp. {yam-live1}
+fix: Swap left and right at the mixer. If the dead side moves, it is the mixer's output. If it stays, change the cable to the amp first. {ms-ww}
 stop: Amps off before you pull or push any of these cables. {yam-live1}
 see: wrong-output master-down pa-signal-nosound
 
@@ -233,7 +233,7 @@ why: The amp hears the mixer and is not muted. What is left is the speaker cable
 also: Speakon not locked :: It is in and turns freely :: Amp off, turn it until it locks {yam-live1}
 also: The amp is in protect :: It has power and signal and stays quiet. Shorted speaker cables cause it :: Amp off, take that cable out {yam-live1}
 also: The speaker has blown :: Another speaker on the same cable plays :: Leave it off {mnm-blow}
-fix: With the amp off, swap the two speaker cables at the amp. If the dead side moves, change the cable. {yam-live1}
+fix: With the amp off, swap the two speaker cables at the amp. If the dead side moves, that amp channel is bad. If it stays, it is the speaker cable or the speaker. {ms-ww}
 stop: Amp terminals and speaker wiring can carry dangerous voltages. Amp off first, every time. {hse-inde}
 see: pa-clip-steady pa-clip-flash pa-blown
 

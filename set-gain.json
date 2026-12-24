@@ -1,0 +1,132 @@
+[
+ {
+  "id": "set-g-amp",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-g-amp",
+  "where": "Amps and speakers, first",
+  "set_it_to": "Off or all the way down",
+  "too_low": "-",
+  "too_high": "-",
+  "sources": [
+   {
+    "title": "Rane: setting sound system level controls, RaneNote 135",
+    "url": "https://www.ranecommercial.com/legacy/note135.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-g-deck",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-g-deck",
+  "where": "Laptop or phone",
+  "set_it_to": "As loud as it goes without the app's own red light",
+  "too_low": "You add hiss when you make it up later",
+  "too_high": "It distorts, and nothing after it can fix that",
+  "sources": [
+   {
+    "title": "Rane: setting sound system level controls, RaneNote 135",
+    "url": "https://www.ranecommercial.com/legacy/note135.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-g-trim",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-g-trim",
+  "where": "DJ mixer trim",
+  "set_it_to": "Channel meter peaking around 0 dB with the EQ flat",
+  "too_low": "Weak and noisy",
+  "too_high": "Red lights, harsh sound",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-450 user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-450_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-g-mast",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-g-mast",
+  "where": "DJ mixer master",
+  "set_it_to": "Meter averaging around 0, peaks a little over. Xone and MODEL 1: up to +6",
+  "too_low": "The desk has to add gain and noise",
+  "too_high": "Clips, and no knob after it can clean it up",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:96 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/allen-heath-xone-96-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PLAYdifferently: MODEL 1 user guide",
+    "url": "https://www.adorama.com/col/productManuals/PLDAHMODEL1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-g-mic",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-g-mic",
+  "where": "Mic on a desk",
+  "set_it_to": "Fader down, turn gain up while they talk at show volume. The peak light may flicker once in a while",
+  "too_low": "Hiss, and people ride the fader at the top",
+  "too_high": "Crackle on loud words",
+  "sources": [
+   {
+    "title": "Yamaha: understanding basic audio",
+    "url": "https://www.yamaha.com/US/houseofworship/downloadables/Audio-System-How-to-Guides/understanding-basic-audio-updated.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Rane: setting sound system level controls, RaneNote 135",
+    "url": "https://www.ranecommercial.com/legacy/note135.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-g-out",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-g-out",
+  "where": "EQ, processor, effects",
+  "set_it_to": "Same level out as in",
+  "too_low": "-",
+  "too_high": "One box in the red ruins everything after it",
+  "sources": [
+   {
+    "title": "Rane: setting sound system level controls, RaneNote 135",
+    "url": "https://www.ranecommercial.com/legacy/note135.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-g-last",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-g-last",
+  "where": "Amps and speakers, last",
+  "set_it_to": "Raise until the room is loud enough",
+  "too_low": "-",
+  "too_high": "Limit lights stay on. Bring it down",
+  "sources": [
+   {
+    "title": "Biamp: gain structure",
+    "url": "https://support.biamp.com/General/Audio/Gain_structure",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: DXS18, DXS15mkII and DXS12mkII owner's manual (zZounds copy)",
+    "url": "https://c3.zzounds.com/media/DXS-9c214fdfa7193bf20ee3e16499d5c9c7.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

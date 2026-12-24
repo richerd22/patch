@@ -109,17 +109,23 @@
   "symptom": "Only the left or only the right side plays",
   "likely_cause": "A cable. Yamaha calls cables the first suspect",
   "first_try": "Reseat both ends of the cable to the dead side, with the amps off",
-  "next_try": "Swap left and right at the mixer output. If the dead side moves, the cable between mixer and amp is bad",
+  "next_try": "Swap left and right at the mixer output. If the dead side moves, the mixer's output is bad. If it stays, the fault is after the mixer",
   "sources": [
    {
     "title": "Yamaha: Live sound troubleshooting tips, part 1",
     "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ],
   "why": [
-   "Yamaha says cables are always the first suspect when one side is dead. Swapping left and right at the mixer tells you if it is the cable to the amp."
+   "Yamaha says cables are always the first suspect when one side is dead. Swapping left and right at the mixer tells you which half to look in. If the dead side moves, it is the mixer. If it stays, it is the cable or something after it."
   ],
   "other_causes": [
    {
@@ -143,13 +149,14 @@
    "ns-speakon"
   ],
   "more_to_try": [
-   "Swap at one place at a time. First at the mixer output. If the dead side stays put, check the volume on that amp or speaker, then move on to the speaker cables."
+   "Swap at one place at a time. First at the mixer output. If the dead side stays put, change that cable, check the volume on that amp or speaker, then move on to the speaker cables."
   ],
   "when_to_stop": [
    "Turn the amps or powered speakers off before each swap."
   ],
   "more_sources": [
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+   "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
    "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
   ]
  },
@@ -157,8 +164,8 @@
   "id": "ns-side-stays",
   "url": "https://patch.cold.fyi/no-sound/#ns-side-stays",
   "symptom": "Swapped left and right at the mixer, the dead side did not move",
-  "likely_cause": "The amp channel or speaker on that side",
-  "first_try": "Check the volume control on that amp or powered speaker",
+  "likely_cause": "The cable to the amp, the amp channel or the speaker on that side",
+  "first_try": "Put in a cable you know works. Then check the volume on that amp or powered speaker",
   "next_try": "Check the amp is not in protect, then swap the speaker cables at the amp with it switched off",
   "sources": [
    {
@@ -166,10 +173,16 @@
     "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
     "kind": "maker",
     "opened": "2026-12-24"
+   },
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
    }
   ],
   "why": [
-   "The dead side did not follow the swap, so the cable from the mixer is probably fine. What is left is the amp, the speaker cable or the speaker."
+   "The dead side did not follow the swap, so the mixer is sending on both sides. What is left is the cable to the amp, the amp, the speaker cable or the speaker."
   ],
   "other_causes": [
    {
@@ -184,9 +197,10 @@
    }
   ],
   "more_to_try": [
-   "Passive speakers: with the amp off, swap the speaker cables at the amp. If the dead side moves now, replace the speaker cable."
+   "Passive speakers: with the amp off, swap the speaker cables at the amp. If the dead side moves now, that amp channel is bad. If it stays, it is the speaker cable or the speaker."
   ],
   "more_sources": [
+   "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
    "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1"
   ]
  },

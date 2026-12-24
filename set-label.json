@@ -1,0 +1,170 @@
+[
+ {
+  "id": "set-l-ends",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-ends",
+  "job": "Label",
+  "do_it_like_this": "Tape on both ends of each cable, with where it goes",
+  "why": "Faster to patch, and faster to trace when it breaks",
+  "sources": [
+   {
+    "title": "ProSoundWeb: No cable left behind",
+    "url": "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-l-bad",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-bad",
+  "job": "Mark a bad cable",
+  "do_it_like_this": "Label it the moment you find it, and keep it away from the good ones",
+  "why": "It will come back into the rig if you do not",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Violet Recording: how to test an XLR cable",
+    "url": "https://violetrecording.com/how-to-test-an-xlr-cable/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-l-spare",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-spare",
+  "job": "Keep one test cable",
+  "do_it_like_this": "One of each type that you have tested, for swaps only",
+  "why": "A swap test only works with a cable you trust",
+  "sources": [
+   {
+    "title": "Violet Recording: how to test an XLR cable",
+    "url": "https://violetrecording.com/how-to-test-an-xlr-cable/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-l-slack",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-slack",
+  "job": "Leave slack",
+  "do_it_like_this": "Start each run at the desk or stage box and leave the spare length at the speaker or mic",
+  "why": "Things on stage get moved",
+  "sources": [
+   {
+    "title": "ProSoundWeb: No cable left behind",
+    "url": "https://www.prosoundweb.com/no-cable-left-behind-a-process-for-avoiding-system-problems-from-the-outset/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-l-dmx",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-dmx",
+  "job": "Keep DMX apart",
+  "do_it_like_this": "Mark DMX cables so nobody grabs a mic cable",
+  "why": "Mic cable on a DMX line can cause flicker and lost signal",
+  "sources": [
+   {
+    "title": "ENTTEC: DMX basics, troubleshooting",
+    "url": "https://support.enttec.com/dmx/dmx-basics/dmx-basics-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-l-coil",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-coil",
+  "job": "Coil over-under",
+  "do_it_like_this": "One loop the normal way. Turn the wrist for the next so it goes under. Keep alternating",
+  "why": "The twists cancel, so it lies flat and does not knot",
+  "sources": [
+   {
+    "title": "LEWITT: how to roll your cable",
+    "url": "https://lewitt-audio.com/blog/how-to-roll-your-cable",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Point Source Audio: how to properly coil microphone cables",
+    "url": "https://point-sourceaudio.com/2018/01/25/how-to-properly-coil-microphone-cables",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-l-elbow",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-elbow",
+  "job": "Never round the elbow",
+  "do_it_like_this": "Loops in the hand, about forearm length for cables of 25 ft (8 m) and up",
+  "why": "Same-way loops twist the wires until they break. This goes for extension cords too",
+  "sources": [
+   {
+    "title": "ProSoundWeb: an over-under proposition",
+    "url": "https://www.prosoundweb.com/an-over-under-proposition-the-magic-of-proper-cable-wraps/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Texas A&M performance technology: cable wrapping",
+    "url": "https://perftech.sites.tamu.edu/2014/01/28/cable-wrapping",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-l-long",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-long",
+  "job": "Very long cables",
+  "do_it_like_this": "Lay them in a figure 8 on the floor",
+  "why": "-",
+  "sources": [
+   {
+    "title": "LEWITT: how to roll your cable",
+    "url": "https://lewitt-audio.com/blog/how-to-roll-your-cable",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-l-fix",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-fix",
+  "job": "A cable that has gone curly",
+  "do_it_like_this": "Lay it out straight, run it through your hands to push the twist out of the far end, then coil it over-under",
+  "why": "Do not force it. That does damage too",
+  "sources": [
+   {
+    "title": "Texas A&M performance technology: cable wrapping",
+    "url": "https://perftech.sites.tamu.edu/2014/01/28/cable-wrapping",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-l-pack",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-l-pack",
+  "job": "Mic packs",
+  "do_it_like_this": "Do not wind the wire around the pack",
+  "why": "Tight little loops break it",
+  "sources": [
+   {
+    "title": "Point Source Audio: how to properly coil microphone cables",
+    "url": "https://point-sourceaudio.com/2018/01/25/how-to-properly-coil-microphone-cables",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

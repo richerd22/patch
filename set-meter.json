@@ -1,0 +1,98 @@
+[
+ {
+  "id": "set-m-xlr",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-m-xlr",
+  "cable": "Mic or XLR cable",
+  "should_beep": "1 to 1, 2 to 2, 3 to 3, end to end",
+  "should_stay_silent": "1 to 2, 1 to 3, 2 to 3 at one end",
+  "if_not": "No beep is a break. A beep between two pins is a short",
+  "sources": [
+   {
+    "title": "Violet Recording: how to test an XLR cable",
+    "url": "https://violetrecording.com/how-to-test-an-xlr-cable/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-m-swap",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-m-swap",
+  "cable": "XLR, two pins fail",
+  "should_beep": "-",
+  "should_stay_silent": "-",
+  "if_not": "If 2 beeps to 3 and 3 to 2, the wires are swapped. It is out of polarity. Label it",
+  "sources": [
+   {
+    "title": "Violet Recording: how to test an XLR cable",
+    "url": "https://violetrecording.com/how-to-test-an-xlr-cable/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-m-flex",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-m-flex",
+  "cable": "Any, comes and goes",
+  "should_beep": "The same pins while you bend it near each plug",
+  "should_stay_silent": "-",
+  "if_not": "A beep that drops out at one bend is the break. Hold the probes still",
+  "sources": [
+   {
+    "title": "Violet Recording: how to test an XLR cable",
+    "url": "https://violetrecording.com/how-to-test-an-xlr-cable/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-m-dmx",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-m-dmx",
+  "cable": "DMX cable, 3 or 5 pin",
+  "should_beep": "Each pin to its own number",
+  "should_stay_silent": "Any pin to any other",
+  "if_not": "If 2 and 3 are swapped, lights may do odd things or ignore the desk",
+  "sources": [
+   {
+    "title": "uKing: how to use a multimeter to test DMX cables",
+    "url": "https://www.uking-online.com/blogs/stage-lighting-dmx-knowledge-hub/how-to-test-dmx-cables-with-multimeter",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-m-term",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-m-term",
+  "cable": "DMX terminator plug",
+  "should_beep": "About 120 ohms between 2 and 3, on the ohms setting",
+  "should_stay_silent": "-",
+  "if_not": "Near zero or open means it is bad",
+  "sources": [
+   {
+    "title": "uKing: how to use a multimeter to test DMX cables",
+    "url": "https://www.uking-online.com/blogs/stage-lighting-dmx-knowledge-hub/how-to-test-dmx-cables-with-multimeter",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-m-line",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-m-line",
+  "cable": "A whole DMX line, off and unplugged at the desk",
+  "should_beep": "120 to 190 ohms between 2 and 3 with the terminator in",
+  "should_stay_silent": "2 to 1 and 3 to 1",
+  "if_not": "Thousands of ohms or more: no terminator, or a break on the way",
+  "sources": [
+   {
+    "title": "Pathway: DMX installation assistance guide",
+    "url": "https://pathway.acuitybrands.com/-/media/abl/pathway/files/resources/reference-guides/dmx-installation-assistance-guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

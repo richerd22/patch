@@ -6,8 +6,8 @@
 |---|---|---|---|---|---|
 | ns-new-dj | Next DJ plugs in, nothing comes out | The channel's input selector is still on the last source | Set the selector to the input they plugged into: line, phono, digital or USB | Raise the trim until the channel meter peaks around 0 dB | djma9-man djmv5-man |
 | ns-everything | Nothing from any channel | Master down, master muted, or the PA has no power | Raise the master fader slowly and release any mute | Check every box has a power light, then the cables between mixer and amps | yam-live1 |
-| ns-one-side | Only the left or only the right side plays | A cable. Yamaha calls cables the first suspect | Reseat both ends of the cable to the dead side, with the amps off | Swap left and right at the mixer output. If the dead side moves, the cable between mixer and amp is bad | yam-live1 |
-| ns-side-stays | Swapped left and right at the mixer, the dead side did not move | The amp channel or speaker on that side | Check the volume control on that amp or powered speaker | Check the amp is not in protect, then swap the speaker cables at the amp with it switched off | yam-live1 |
+| ns-one-side | Only the left or only the right side plays | A cable. Yamaha calls cables the first suspect | Reseat both ends of the cable to the dead side, with the amps off | Swap left and right at the mixer output. If the dead side moves, the mixer's output is bad. If it stays, the fault is after the mixer | yam-live1 ms-ww |
+| ns-side-stays | Swapped left and right at the mixer, the dead side did not move | The cable to the amp, the amp channel or the speaker on that side | Put in a cable you know works. Then check the volume on that amp or powered speaker | Check the amp is not in protect, then swap the speaker cables at the amp with it switched off | yam-live1 ms-ww |
 | ns-speakon | One speaker dead after someone moved it | Speaker connector not turned until it locks | Turn the amp off, push the Speakon in and twist until it locks | Try the cable from the other side | yam-live1 |
 | ns-laptop-itself | Music comes out of the laptop, not the PA | The laptop is still set to its own speakers | In the DJ software, pick the mixer or interface as the audio device | On a Mac: System Settings, Sound, Output. On Windows: the speaker icon, then the arrow beside the volume slider | apple-audio ms-nosnd rb-faq5 |
 | ns-hdmi | Laptop sound vanished when the projector or screen was plugged in | The computer may be using the display as its sound output, and the display may have no speakers | Pick the audio interface again as the output | Set it as the default device in the system sound settings | ms-nosnd |
@@ -23,7 +23,7 @@
 
 ### One side only
 
-Test with something playing in the center at a low master level. Swap one thing, listen, then decide. If the dead side moves when you swap left and right at the mixer, it is probably the cable from mixer to amp. If it stays, look at the amp, the speaker cable and the speaker on that side.[^yam-live1]
+Test with something playing in the center at a low master level. Swap one thing, listen, then decide. If the dead side moves when you swap left and right at the mixer, the fault is before the plugs you swapped: the mixer. If it stays, it is after them: the cable to the amp, the amp, the speaker cable or the speaker on that side.[^ms-ww] Yamaha's guide reads the first swap the other way round.[^yam-live1] The signal can only move with the plug, so this page does not follow it there.
 
 ### When it is the whole room
 

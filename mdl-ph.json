@@ -1,0 +1,354 @@
+[
+ {
+  "id": "mdl-ph-anim",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-anim",
+  "symptom": "Remote's light keeps running up and down",
+  "likely_cause": "It is calibrating, and it is being moved",
+  "first_try": "Lay it flat on a platter that is not turning until the light is solid",
+  "next_try": "Put it back in the dock, take it out and try again",
+  "sources": [
+   {
+    "title": "Phase: a guide to the LED animations",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076572-a-guide-to-phase-led-animations-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Phase: how to calibrate the remotes' sensors",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076571-how-to-calibrate-the-remotes-sensors",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each time a remote leaves the dock it finds its zero point. Any movement in that time puts it off for the rest of the set."
+  ],
+  "other_causes": [
+   {
+    "cause": "It never settles",
+    "how_to_tell": "You laid it still and it still runs",
+    "what_to_do": "Dock it for a few seconds, then try a flatter surface away from vibration"
+   }
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076571-how-to-calibrate-the-remotes-sensors"
+  ]
+ },
+ {
+  "id": "mdl-ph-white",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-white",
+  "symptom": "Remote is solid white",
+  "likely_cause": "It is not linked to a receiver",
+  "first_try": "Dock it. Hold A or B on the receiver for 3 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Phase: a guide to the LED animations",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076572-a-guide-to-phase-led-animations-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Phase: how to link a remote to the receiver",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076569-how-to-link-a-phase-essential-remote-to-the-receiver",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "White on the remote means no receiver. A white button on an empty dock is normal."
+  ],
+  "other_causes": [
+   {
+    "cause": "The other remote took its deck",
+    "how_to_tell": "It went white as you linked the second one",
+    "what_to_do": "Link this one to the free letter"
+   }
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076572-a-guide-to-phase-led-animations-",
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076569-how-to-link-a-phase-essential-remote-to-the-receiver"
+  ]
+ },
+ {
+  "id": "mdl-ph-pause",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-pause",
+  "symptom": "Remote and its button flash and the deck ignores it",
+  "likely_cause": "Pause mode. A setup button was pressed once",
+  "first_try": "Press that button again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Phase: a guide to the LED animations",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076572-a-guide-to-phase-led-animations-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Pause stops that remote talking to the receiver, so you can pick it up without the track moving. A light on the back of the receiver flashes too."
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076572-a-guide-to-phase-led-animations-"
+  ]
+ },
+ {
+  "id": "mdl-ph-low",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-low",
+  "symptom": "The bottom of the light flashes red",
+  "likely_cause": "Battery is low",
+  "first_try": "Dock it",
+  "next_try": "A full charge takes about 2 hours and lasts up to 10",
+  "sources": [
+   {
+    "title": "Phase: a guide to the LED animations",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076572-a-guide-to-phase-led-animations-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Phase: battery, how to power and charge",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076567-phase-essential-battery-how-to-power-and-charge",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two dots on the receiver flash as a second warning."
+  ],
+  "when_to_stop": [
+   "Only a 5 V charger. More than that, or a fast charger, can ruin it for good."
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076572-a-guide-to-phase-led-animations-",
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076567-phase-essential-battery-how-to-power-and-charge"
+  ]
+ },
+ {
+  "id": "mdl-ph-blink",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-blink",
+  "symptom": "The light blinks red in the dock and never charges",
+  "likely_cause": "The receiver is not getting enough power",
+  "first_try": "Feed it from a 5 V wall charger, not from a mixer's USB port",
+  "next_try": "In Phase Manager, reset that remote, pair it and charge it for 2 hours",
+  "sources": [
+   {
+    "title": "Phase: remote blinks red, will not charge or turns off",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076780-phase-essential-remote-blinks-red-won-t-charge-or-turns-off",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A mixer's USB port or a hub without its own power often cannot charge the remotes."
+  ],
+  "other_causes": [
+   {
+    "cause": "The battery is worn out",
+    "how_to_tell": "It charged for 2 hours on a wall charger and still dies out of the dock",
+    "what_to_do": "Contact Phase. The battery may need replacing"
+   }
+  ],
+  "see_rows": [
+   "mdl-ph-bulge"
+  ],
+  "when_to_stop": [
+   "The reset in Phase Manager reinstalls that remote's firmware. You have to pair it again after."
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076780-phase-essential-remote-blinks-red-won-t-charge-or-turns-off"
+  ]
+ },
+ {
+  "id": "mdl-ph-dark",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-dark",
+  "symptom": "Receiver has no lights",
+  "likely_cause": "Cable or power",
+  "first_try": "Try another USB cable",
+  "next_try": "Try a 5 V wall charger, then another computer",
+  "sources": [
+   {
+    "title": "Phase: receiver not turning on",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076771-phase-essential-receiver-not-turning-on-when-powered",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The receiver has no switch. It is on when it has power."
+  ],
+  "when_to_stop": [
+   "If it is dark on a good cable, a wall charger and a second computer, it is faulty inside. Contact Phase."
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076567-phase-essential-battery-how-to-power-and-charge",
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076771-phase-essential-receiver-not-turning-on-when-powered"
+  ]
+ },
+ {
+  "id": "mdl-ph-drift1",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-drift1",
+  "symptom": "Cue points drift, or the track skips",
+  "likely_cause": "It was moved while calibrating, or radio is being lost",
+  "first_try": "Lay the remote still until its light is solid",
+  "next_try": "Link it again. That picks new radio channels. Then move the receiver closer",
+  "sources": [
+   {
+    "title": "Phase: accuracy and playback issues",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076766-i-have-accuracy-and-playback-issues-drift-jumps-skips-what-can-i-do-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Phase: how to prepare for a gig",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076576-how-to-prepare-for-a-gig-with-phase-essential",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The receiver is missing some of what the remote sends. Phase names other radio gear in the room as one cause."
+  ],
+  "other_causes": [
+   {
+    "cause": "The software and the deck disagree on tempo",
+    "how_to_tell": "The number on screen does not match the turntable at 0%",
+    "what_to_do": "Check 33 or 45 in Phase Manager, then run the manual calibration"
+   }
+  ],
+  "see_rows": [
+   "dv-skip"
+  ],
+  "more_to_try": [
+   "Keep metal objects from between the two."
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076766-i-have-accuracy-and-playback-issues-drift-jumps-skips-what-can-i-do-",
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076576-how-to-prepare-for-a-gig-with-phase-essential",
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076571-how-to-calibrate-the-remotes-sensors"
+  ]
+ },
+ {
+  "id": "mdl-ph-fast",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-fast",
+  "symptom": "Serato: a deck runs away or stops following the remote",
+  "likely_cause": "The USB link to the receiver dropped, and Serato changed mode",
+  "first_try": "Dock both remotes, hold A and B to pair, then lay them still until the lights are solid. Go back to REL or WIR",
+  "next_try": "Unplug the receiver and plug it straight into the laptop, not into a mixer or hub",
+  "sources": [
+   {
+    "title": "Phase: lost control or deck spinning fast on Serato",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076590-phase-essential-lost-control-or-deck-spinning-fast-on-serato-dj-pro",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "When the link drops, Serato switches to INT or WIR by itself. One deck may then run at full speed."
+  ],
+  "other_causes": [
+   {
+    "cause": "It happens every night",
+    "how_to_tell": "The laptop is cutting power to USB to save battery",
+    "what_to_do": "Change the laptop's power settings"
+   }
+  ],
+  "see_rows": [
+   "dv-off"
+  ],
+  "more_to_try": [
+   "Keep the receiver near the turntables and away from Wi-Fi routers and Bluetooth gear."
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076590-phase-essential-lost-control-or-deck-spinning-fast-on-serato-dj-pro"
+  ]
+ },
+ {
+  "id": "mdl-ph-dot",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-dot",
+  "symptom": "The scope shows a dot or a tiny line",
+  "likely_cause": "The mixer input is on PHONO, or the software is not set up",
+  "first_try": "Set the input to LINE",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Phase: scope not a perfect circle",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076767-phase-dvs-scope-not-showing-a-perfect-circle",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Phase sends a line-level signal, not a needle's. A phono input overloads."
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076767-phase-dvs-scope-not-showing-a-perfect-circle"
+  ]
+ },
+ {
+  "id": "mdl-ph-line",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-line",
+  "symptom": "The scope shows a straight line, up or across",
+  "likely_cause": "One RCA is missing",
+  "first_try": "Swap the RCA cable",
+  "next_try": "Plug in one side at a time to see which one is dead",
+  "sources": [
+   {
+    "title": "Phase: scope not a perfect circle",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076767-phase-dvs-scope-not-showing-a-perfect-circle",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A straight line means the software only gets left or only right."
+  ],
+  "see_rows": [
+   "dv-onechan"
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076767-phase-dvs-scope-not-showing-a-perfect-circle"
+  ]
+ },
+ {
+  "id": "mdl-ph-hid",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-hid",
+  "symptom": "The scope shows nothing and the deck works",
+  "likely_cause": "It is on USB only. No sound signal is sent",
+  "first_try": "Nothing to fix",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Phase: scope not a perfect circle",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076767-phase-dvs-scope-not-showing-a-perfect-circle",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mdl-ph-bulge",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-ph-bulge",
+  "symptom": "A remote rocks on a flat table, or its case is bulging",
+  "likely_cause": "The battery is swollen",
+  "first_try": "Stop using it and do not charge it",
+  "next_try": "Send Phase a photo. They swap it",
+  "sources": [
+   {
+    "title": "Phase: swollen battery",
+    "url": "https://phasedj.freshdesk.com/support/solutions/articles/201000076779-phase-essential-remote-swollen-bulging-battery-what-to-do",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The battery inside has grown and pushed the case out. Phase says it is not a danger, that the remote may stop charging, and that you should stop using it."
+  ],
+  "more_to_try": [
+   "To check, lay it face down on a flat table and press each end. A good one does not rock."
+  ],
+  "more_sources": [
+   "https://phasedj.freshdesk.com/support/solutions/articles/201000076779-phase-essential-remote-swollen-bulging-battery-what-to-do"
+  ]
+ }
+]

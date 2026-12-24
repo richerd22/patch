@@ -1,0 +1,585 @@
+@mdl-96-ab
+why: Channels A and B are for the extra sources. Their switch goes USB 1, MIC, RTN, USB 2. Channels 1 to 4 have a different set: USB 1, PHONO, LINE, USB 2. {=}
+also: The laptop is on the other USB port :: One USB position plays and the other is silent :: Pick the port it is plugged into {=}
+see: channel-input channel-trim
+
+@mdl-96-cue
+why: In auto-cue, a new cue cancels the last one. In the other mode each cue stays on until you press it again. {=}
+fix: Do the same steps again to go back to auto-cue. The mixer stores the choice when you switch it off. {=}
+also: Split cue is on :: The cue is in the left ear and the mix in the right :: Press SPLIT CUE. It overrides the cue and mix knob {=}
+see: hp-mix-master hp-split
+
+@mdl-96-booth
+why: The booth output on this mixer has its own level, its own EQ, a mono switch and a mute. The master does not have to be wrong for the booth to be silent. {=}
+also: MONO is pressed and the bass has gone :: The booth loses level and lows when it is pressed :: One side is out of polarity. Check the cables to the booth monitors {=}
+see: ns-booth-only set-s-pol
+
+@mdl-96-mic
+why: The mixer keeps mics A and B out of the booth outputs by default. They also skip the master insert. {=}
+stop: The mic inputs are for dynamic mics only. The manual says no condenser mics that need phantom power. {=}
+
+@mdl-96-dvs
+why: The switch sets what channels 1 to 4 send to the USB sound cards. It must match the deck, or the software gets the wrong level. {=}
+see: dv-circle dv-off
+
+@mdl-92-in
+why: A player's line signal into the phono input distorts badly. A turntable into the line input is far too quiet. {=}
+also: The source is not playing :: The channel meter is flat in both positions :: Check the deck and its cable {yam-live1}
+see: channel-input tt-loud tt-quiet
+
+@mdl-92-mic
+why: Each mic has its own clean feed switch on the back. It sends the mic to the booth and to the record output together. {=}
+stop: A live mic in the booth speakers can feed back. Bring it up slowly. {=}
+
+@mdl-92-duck
+why: Held up, the switch adds the mic and drops the four stereo channels by 15 dB. Pressed down, it adds the mic and leaves the music alone. {=}
+
+@mdl-92-xf
+why: With the switch in the middle, the crossfader does not touch that channel. Green lights over the crossfader show which channels are on it. {=}
+see: crossfader-side
+
+@mdl-92-filter
+why: With the switch pressed, the crossfader does the job of the filter's frequency knob, so you can sweep while you mix. {=}
+see: mdl-92-link
+
+@mdl-92-link
+why: Linked, one knob sweeps both filters. It is meant for that, so nothing is broken. {=}
+
+@mdl-db4-sil
+why: With Auto-mute off, the headphones play the main mix when no cue is pressed. With it on, they play nothing. {=}
+also: Headphones are too quiet for this output :: You hear a little with a cue on :: In HP SETUP raise Trim. It goes from -28 to +12 dB {=}
+see: hp-cue-off
+
+@mdl-db4-mic
+why: The switch sends the mic straight to the mix, or into a channel so you can use loops and effects on it. In a channel it pushes the deck out. {=}
+also: The channel's own source is wrong :: No mic light :: Set the channel's source and input number again {=}
+
+@mdl-db4-riaa
+why: Soft RIAA turns the analog inputs of channels 1 and 4 into turntable inputs. A player into that is far too strong. {=}
+also: Trim is too high :: Soft RIAA is off :: Turn the trim down until the channel's clip light stays off {=}
+
+@mdl-db4-rot
+why: Rotary mode swaps the faders and the dry / wet knobs so you can mix on knobs. {=}
+see: mdl-r-db4
+
+@mdl-px5-bpm
+why: With clock receive on, the tempo comes from the software or box on the other end. It moves when that moves. {=}
+also: The clock is wanted and not arriving :: MIDI RX shows and the tempo does not follow :: Set the software to send MIDI clock to the mixer {=}
+
+@mdl-43c-usb
+why: Each channel plays the one source its switch is on: the phono socket, USB, or line. {=}
+also: Channel On is not pressed :: This is on the mic channel :: Press Channel On {=}
+
+@mdl-4d-sc
+why: The SC switch wins over the switch for line A and line B. While it is on, the channel only plays the built-in sound card. {=}
+stop: A worn crossfader or a change to the internal links goes to an approved service center. {=}
+
+@mdl-9n2-src
+why: The selector has six places: USB (A or B), DIGITAL, LINE, PHONO and RETURN AUX. A player on RCA cables is on LINE, not DIGITAL. {=}
+also: Digital is chosen and there is no digital cable :: The deck plays on LINE :: Leave it on LINE, or connect the digital lead {=}
+see: channel-input us-hub
+
+@mdl-9n2-lock
+why: The manual marks these items with a lock. They cover things a guest should not change, such as output levels. {=}
+stop: Ask before you change what is behind it. A master cut may be there for the speakers. {=}
+see: master-att
+
+@mdl-9n2-iso
+why: In EQ mode the knobs cut by up to 26 dB. In isolator mode they cut to nothing. {=}
+see: eq-killed
+
+@mdl-9n2-freq
+why: The three buttons choose which part of the sound the beat effect works on. With none lit there is nothing for it to work on. {=}
+also: The effect is on another channel :: The buttons are lit :: Turn the effect channel selector to the channel you are playing {=}
+
+@mdl-9n2-ret
+why: The same send and return can feed a box on jack leads or an app on USB. The selector picks one. {=}
+also: RETURN TYPE is wrong :: The selector is right :: AUX brings the effect back on its own channel, INSERT puts it in line. Set the one you patched for {=}
+also: The box itself is too loud :: It works and it distorts :: Turn down the box's output {=}
+
+@mdl-9n-start
+why: With fader start on, the mixer starts and cues any player on its LINK sockets. It needs the network cable, the audio cable and matching player numbers. {=}
+fix: To stop it on one channel only, press that channel's FADER START button. {=}
+see: ln-number
+
+@mdl-9n-off
+why: It sleeps after 4 hours with no knob moved, no input of -10 dB or more, and no players linked. It leaves the factory with this on. {=}
+see: nd-mx-off20 turn-off-on
+
+@mdl-a9-phan
+why: While it is locked the button does nothing. Unlocked, a short press is still not enough. The button has to be held. {=}
+also: The mic is dynamic :: It works with phantom off :: Leave phantom off. It does not need it {=}
+stop: Turn phantom off before you plug or unplug a mic. Only switch it with the mic button off or its level at zero. {=}
+
+@mdl-a9-mute
+why: It is off from the factory, so somebody turned it on. {=}
+also: The booth attenuator is set :: The booth is quiet all the time, not only with the mic :: Look at BOOTH ATT. in the same menu {=}
+
+@mdl-450-util
+why: On this mixer the utility menu is only offered at switch-on. {=}
+fix: Turn the master down before you switch it off to get there. Amps first if you can. {ms-psw-seq}
+see: mdl-r-450
+
+@mdl-250-util
+why: There is no screen. The lights on channel 1 are the list and the lights on channel 2 are the value. Orange on channel 2 means on, green means off. {=}
+fix: Channel 1's CUE steps through the list. Channel 2's CUE changes the value. Press FILTER to set it, then hold FILTER for over a second to finish. {=}
+stop: The bottom light on channel 1 is the factory reset. Leave it on green to cancel. {=}
+
+@mdl-s9-rev
+why: Each channel fader and the crossfader has its own switch. They stay where the last DJ left them. {=}
+see: crossfader-side
+
+@mdl-s9-att
+why: The manual gives this switch for the case where the connected amp distorts. It cuts the MASTER 1 output. {=}
+stop: If the sound turns harsh at 0 dB, put it back. {=}
+see: master-att
+
+@mdl-s7-bt
+why: Set to MASTER, the phone skips both channels, so no channel fader or EQ reaches it. {=}
+also: A stranger's phone has connected :: The Bluetooth light is steady and it is not your phone :: Turn the level knob to zero, then pair the right phone. Only one can be connected {=}
+
+@mdl-s5-usb
+why: One port carries sound, control and power. The other carries power only, so a laptop there sees nothing. {=}
+also: No driver on Windows :: It is in the right port :: Install the maker's driver before you connect it {=}
+see: us-hub
+
+@mdl-s5-off
+why: The manual lists three causes: a weak port, another device sharing the laptop's power, and headphones under 32 ohms. {=}
+fix: Use a USB power adapter of 5 V and 500 mA or more. Hubs do not work with this mixer. {=}
+
+@mdl-s11-lock
+why: Until it is unlocked, the MIC and MIXER menus can be seen and not changed. {=}
+see: ct2-r-s11
+
+@mdl-eu-knob
+why: The factory choice sends the mix and the mic to the recorder from before the master knob, so the recording stays level when the DJ rides the volume. {=}
+also: The recording is quiet from the start :: MASTER ATT. is below 0 dB. It cuts the record output too :: Raise the recorder's input level {=}
+see: ms-rec-level
+
+@mdl-eu-iso
+why: The switch sets how far the isolator knobs can boost: 0, +6 or +12 dB. At 0 they only cut. {=}
+stop: +12 dB of bass is a lot for any speaker. Turn the three knobs to the middle before you change the switch. {=}
+
+@mdl-eu-send
+why: In HPF mode the send knobs become a high-pass filter for each channel. The LOW, MID and HI send buttons are switched off and stay dark. {=}
+also: A channel has no bass :: Its send knob is up while HPF is on :: Turn that knob all the way left {=}
+
+@mdl-sev-src
+why: The knob picks one source for the deck and ignores the rest. {=}
+also: PH/CD is set wrong on the back :: A turntable is thin, or a player distorts :: PH for a turntable, CD for a player {=}
+see: channel-input
+
+@mdl-sev-pads
+why: On PH/CD or Aux, the deck is playing a turntable or a player, so its pads have no laptop to talk to. {=}
+
+@mdl-sev-stick
+why: The mixer connects those ports to one laptop or the other as you turn Deck Source. That pulls the stick out of the laptop without an eject. {=}
+stop: Do not turn Deck Source while a stick is in one of those ports. Eject it on the laptop first. {=}
+see: us-nothing
+
+@mdl-sev-duck
+why: Ducking drops everything else by 10 dB while somebody talks. {=}
+fix: Press the button once to turn off both the ducking and the mic. How far it takes to trigger is in the main menu. {=}
+
+@mdl-sev-hpf
+why: From the factory the filter goes all the way to silence at each end. {=}
+fix: To keep some sound at the ends, change LPF Min and HPF Max in the main menu. {=}
+
+@mdl-72-swap
+why: Deck Swap changes which channel fader works which deck. Fader Reverse flips the direction of one fader. {=}
+
+@mdl-mp-cd
+why: There is one switch for each channel, on the back. It has to match the plug that is in use. {=}
+also: The source knob is on USB or AUX :: The switch on the back is right :: Turn the source knob to PH/CD {=}
+
+@mdl-mp-sub
+why: With SUB lit blue, the channel leaves the main mix and joins the group. The group has its own MIX knob, EQ, filter and cue. {=}
+also: The effects loop is on the submix and the box is off :: Only the grouped channels are silent :: Turn FX ON off {=}
+
+@mdl-mp-iso
+why: The isolator is on the main output only. The manual says you will not hear it in the headphones. {=}
+
+@mdl-18-lock
+why: Contour Lock holds the curve where it was. Through Position Lock holds every channel off the crossfader, whatever the switches say. {=}
+see: crossfader-side
+
+@mdl-18-start
+why: Moving the crossfader or raising a channel fader sends a start to the Denon DJ player on that channel. {=}
+see: mdl-sc-remote
+
+@mdl-18-dvs
+why: Broadcast Mode uses USB channels 1 and 2 to send the master to the laptop. Those are the ones timecode on channel 1 needs. The mixer warns you when you turn it on. {=}
+
+@mdl-18-usb
+why: There are two USB ports and a small switch on each channel to pick one. It is easy to leave it on the last DJ's port. {=}
+see: ns-usb-mixer
+
+@mdl-18-hp
+why: Off sends the mic to the master only. On adds it to the booth and the record output. {=}
+also: You want it in your headphones too :: The booth is fixed :: Turn Headphone Receive on {=}
+stop: A mic in the booth speakers can feed back. Bring the booth down first. {mdl-x92}
+
+@mdl-m1-ph
+why: The button only matters on the channels with a ground post. When it is pressed, the LINE/PHONO/DSUB cap glows red in the up position. {=}
+stop: Channel fader down before you press it. A line source into phono is far louder. {mdl-x92}
+see: tt-loud
+
+@mdl-m1-dsub
+why: DSUB is the multi-pin socket on the back. Most booths use the RCA sockets instead, and the switch must be up for those. {mdl-model1}
+
+@mdl-m1-drive
+why: Drive lowers the point where the channel clips. Turned up, even a normal level breaks up. {=}
+also: The source is distorted already :: Drive is all the way left :: Turn the deck or laptop down and use Trim {=}
+
+@mdl-ms-hp
+why: With every channel cue off, the headphones and the meters go back to the master. Split cue turns itself off at the same moment. {=}
+see: hp-mix-master
+
+@mdl-ms-ins
+why: The button changes the aux return sockets into an insert for the whole mix. Everything then has to go out to the box and come back. {=}
+stop: Bring the master down before you press it. {=}
+
+@mdl-ms-riaa
+why: Top is phono, bottom is line. {=}
+
+@mdl-co-ch1
+why: The reviewed model has a phono and line toggle on channels 2, 3 and 4. Channel 1 has none. {=}
+fix: There is no gain knob on the channels. The big knob is the only level you have. {=}
+
+@mdl-ec-sub
+why: You turn it on for each channel with the SUB buttons. One knob then sets how much is added. {=}
+stop: Ecler says it can drive speaker cones too far, more so with the isolator's bass boosted. Do not use it on small monitors that cannot play 25 to 60 Hz. {=}
+
+@mdl-ec-mono
+why: The booth output has its own mono button and its own pan knob. The main output does not follow them. {=}
+
+@mdl-nuo-midi
+why: On MIDI, that channel's controls send messages to software. The turntable or player plugged into it is not selected. {=}
+
+@mdl-nuo-cut
+why: The knob sets where an "eternal" crossfader starts to open. Ecler says to leave it at OFF with the standard fader. {=}
+
+@mdl-fs-hid
+why: The maker puts these under holes in the base: crossfader on or off, booth mono, booth pan, and mic in or out of the booth. {=}
+stop: Undoing screws ends the warranty, says the maker. One of the hidden switches puts 18 V on the mic input. {=}
+see: mdl-fs-booth
+
+@mdl-nm-in
+why: PC plays the laptop. Line/Phono plays the socket on the back without a laptop. {=}
+fix: For timecode the front switch stays on PC and the back one matches the deck. {=}
+
+@mdl-re-setup
+why: There is no menu button while it is running. The effects screen shows the menu after this start. {=}
+stop: The limiter and mono settings affect the PA. Ask before you change them in somebody's club. {=}
+
+@mdl-re-two
+why: This stops one DJ loading a track by mistake while the other plays. {=}
+
+@mdl-2k-lock
+why: The lock stops anyone loading over a playing track. On a paused deck it does not get in the way. {=}
+see: dk-noeject
+
+@mdl-3k-lock
+why: The lock only works while a track plays. {=}
+see: mdl-3x-lock
+
+@mdl-3x-lock
+why: Eject Lock stops you taking a track off the deck. Load Lock stops you putting another one on. Each has its own Lock and Unlock. {=}
+
+@mdl-2k-lost
+why: The player writes settings a little after you change them. Cut the power in that time and it keeps the old ones. {=}
+
+@mdl-2k-num
+why: The number is locked while media is loaded. {mdl-2000n2 cdj3k-man}
+fix: On the CDJ-3000 this goes for a USB stick or an SD card, even when nothing is playing from it. {cdj3k-man}
+see: ln-number
+
+@mdl-2k-full
+why: The player shows CUE/LOOP POINT FULL. These points are stored for discs in the player. {=}
+see: us-cuegone
+
+@mdl-2k-frz
+why: The maker blames static electricity or something else from outside. A minute off is its own advice. {mdl-2000n2}
+
+@mdl-3k-single
+why: SINGLE stops at the end of the track. CONTINUE loads the next one in the list. The screen shows which one is on. {=}
+stop: CONTINUE can start a track nobody chose. Switch it back before the next DJ. {=}
+
+@mdl-400-code
+why: The text on the screen goes with the number: TOC READ ERROR, PLAYER ERROR, MECHANICAL TIME OUT. {=}
+also: E-83 04 :: The text is MP3 DECODE ERROR :: The disc is not in MP3 format. Use another disc {=}
+also: Other discs play :: Only one gives the error :: The fault is with that disc {=}
+fix: For E-91 01 the manual says to remove the dust or whatever else is in the disc slot. {=}
+
+@mdl-sc-title
+why: One player is two decks. Layer A and Layer B come out of different sockets, so they are normally on two mixer channels. {=}
+fix: Hold Shift and press Layer to see both at once. {=}
+also: The button does nothing :: Layer B is off in the settings :: Turn it on under Layout, Deck Behavior {=}
+
+@mdl-sc-remote
+why: A start cable from the mixer makes the deck play as you move the crossfader to its side or raise its fader. {=}
+see: mdl-18-start mdl-9n-start
+
+@mdl-rr-thru
+why: THRU means the crossfader is out of use, so both decks play through. The maker lists this first under a crossfader that does not work. {=}
+see: ct2-xfoff mdl-an-xf
+
+@mdl-rx2-src
+why: Each channel can play the built-in deck, a line input or a turntable. The switch picks one. {=}
+
+@mdl-rx2-needle
+why: The lock stops a stray finger jumping the track. With it on, you can still touch the waveform in pause, or while you hold the jog wheel down in vinyl mode. {=}
+
+@mdl-xz-eq
+why: The factory setting is MASTER OUT, so somebody changed it. {=}
+
+@mdl-xz-ct
+why: The setting tells the unit what kind of timecode deck is on that channel. Channels 3 and 4 each have their own. PHONO is the factory setting. {=}
+see: dv-circle
+
+@mdl-an-xf
+why: On THRU both decks play wherever the crossfader is. {=}
+see: mdl-rr-thru
+
+@mdl-an-mono
+why: Mono Split puts the cue in one ear and the mix in the other. Stereo is the factory setting. {=}
+see: hp-split
+
+@mdl-om-flat
+why: It needs some charge in the battery before it can start. {=}
+fix: The charge light is orange while it fills and goes out when it is done. {=}
+stop: If the battery runs out while it is on, what it had in memory is lost. Press the button to switch it off, and confirm on the screen. {=}
+
+@mdl-om-booth
+why: One pair of sockets is marked BOOTH/MASTER 2. The setting decides which it is. Booth is the factory setting. {=}
+
+@mdl-om-bt
+why: These units do either Bluetooth in or Bluetooth out, never both. {=}
+also: The phone cannot find it :: The unit is not in pairing mode :: Start pairing again. It only waits a minute or two {=}
+
+@mdl-op-zone
+why: The zone is a separate output with its own switch and knob. The master knob and the channel faders do not move it. {=}
+also: The zone is quiet :: It plays with the knob up :: Check Zone Attenuator. It can cut 6 or 12 dB {=}
+see: mdl-op-loud
+
+@mdl-op-mem
+why: With the memory off, channels 3 and 4 always start on the built-in decks. With it on, they start where you left them. {=}
+see: channel-input
+
+@mdl-op-loud
+why: The phono input adds a lot of gain for a needle. A player on the same sockets then comes out far too loud. The manual warns about this. {=}
+stop: Keep the amps off until the unit has started. {ms-psw-seq}
+
+@mdl-op-usb
+why: The level to the laptop is cut by 19 dB as it leaves the factory. {=}
+see: ov-li-loud ms-rec-level
+
+@mdl-pr-mono
+why: In mono the left and right are added and sent to both sockets. {=}
+see: set-aio
+
+@mdl-pr-spk
+why: The button is a mute for the unit's own speakers. The main outputs carry on. {=}
+
+@mdl-pr-booth
+why: On the SC LIVE 4 one knob is marked Speaker/Booth Level. On the SC LIVE 2 the knob is for the speakers only. {=}
+
+@mdl-mi-xf
+why: The switch is on the touchscreen, not on the panel, so it is easy to miss. {=}
+see: ct2-xfoff
+
+@mdl-mi-echo
+why: Fader Echo adds an echo when you close a channel fader or push the crossfader to the other side. It is there for quick transitions. {=}
+
+@mdl-mi-win
+why: Engine DJ 3.0 changed the sound link to Windows. Without the new driver, everything the laptop plays through the unit is distorted. {=}
+fix: This covers Serato DJ, VirtualDJ and ordinary Windows sound. {=}
+
+@mdl-mk7-blink
+why: The motor needs the platter in place. It stops itself if it is started without one. {=}
+fix: After the reset, press START-STOP and see that it turns. {=}
+stop: The switch on the deck does not cut the power inside. Take the plug out before you touch anything under the platter. {=}
+see: tt-nopower
+
+@mdl-mk7-rev
+why: The switches are small and sit under the platter: 3 is reverse and 4 is 78. {=}
+fix: Once 78 is on, press 33 and 45 together to use it. Once reverse is on, press the speed button and START-STOP together. {=}
+stop: Power off, plug out, platter off, and keep cards and watches away from its magnet. {=}
+
+@mdl-mk7-pitch
+why: With RESET lit, the deck holds 33, 45 or 78 exactly, wherever the fader is. {=}
+see: mdl-lp-quartz mdl-st-pitch
+
+@mdl-mk7-range
+why: Light on is plus or minus 16%. Light off is plus or minus 8%. {=}
+
+@mdl-gr-slow
+why: Torque goes from 1 to 3 and brake up to 5. More torque gets the platter to speed sooner. More brake stops it sooner. {=}
+fix: Press lightly in the middle of the button. To go down, use L for torque or S for brake. {=}
+
+@mdl-mk2-light
+why: If it is only half pressed, the lamp lights and stays down inside the deck. The manual says so. {=}
+
+@mdl-mk2-heavy
+why: The normal weight cannot reach zero balance with a heavy cartridge on the front. {=}
+
+@mdl-lp-quartz
+why: While the lock is on, the platter holds the exact speed. Audio-Technica lists it under a pitch fader that has no effect. {=}
+see: mdl-mk7-pitch
+
+@mdl-lp-fast
+why: Two things change the speed: the 33 and 45 buttons, and the pitch fader when quartz is off. {=}
+
+@mdl-lp-pre
+why: Built-in phono amp: on at LINE, off at PHONO. Two in a row distort. None at all is thin and quiet. {=}
+fix: LINE is also the right place for USB and for powered speakers. {=}
+see: tt-quiet tt-loud
+
+@mdl-lp-lp140
+why: The other Audio-Technica here has a built-in phono amp. This one does not. {=}
+
+@mdl-rp-ch
+why: Each turntable can be on channel 1 to 4. Channel 1 is deck A, 2 is B, 3 is C and 4 is D. {mdl-rp8h}
+
+@mdl-rp-play
+why: Platter Play turns the pads into notes by changing the platter's speed. The same two buttons turn it on and off. {=}
+
+@mdl-cr-sleep
+why: It leaves the factory with auto standby on. Four hours with nobody using it is enough. {=}
+
+@mdl-p5-line
+why: On LINE the deck uses its own phono amp, so it can feed a line input or powered speakers. {=}
+stop: Do not plug it into a phono input while it is on LINE. {=}
+see: tt-loud
+
+@mdl-st-key
+why: The manual says both are only there with the switch on LINE. {=}
+
+@mdl-st-motor
+why: This switch starts the motor only. The power switch is a different one. {=}
+
+@mdl-st-pitch
+why: With it off, the pitch is locked at 0%. {=}
+see: mdl-mk7-pitch
+
+@mdl-ph-anim
+why: Each time a remote leaves the dock it finds its zero point. Any movement in that time puts it off for the rest of the set. {mdl-ph-cal}
+also: It never settles :: You laid it still and it still runs :: Dock it for a few seconds, then try a flatter surface away from vibration {mdl-ph-cal}
+
+@mdl-ph-white
+why: White on the remote means no receiver. A white button on an empty dock is normal. {mdl-ph-led mdl-ph-link}
+also: The other remote took its deck :: It went white as you linked the second one :: Link this one to the free letter {mdl-ph-link}
+
+@mdl-ph-pause
+why: Pause stops that remote talking to the receiver, so you can pick it up without the track moving. A light on the back of the receiver flashes too. {=}
+
+@mdl-ph-low
+why: Two dots on the receiver flash as a second warning. {mdl-ph-led}
+stop: Only a 5 V charger. More than that, or a fast charger, can ruin it for good. {mdl-ph-batt}
+
+@mdl-ph-blink
+why: A mixer's USB port or a hub without its own power often cannot charge the remotes. {=}
+also: The battery is worn out :: It charged for 2 hours on a wall charger and still dies out of the dock :: Contact Phase. The battery may need replacing {=}
+see: mdl-ph-bulge
+stop: The reset in Phase Manager reinstalls that remote's firmware. You have to pair it again after. {=}
+
+@mdl-ph-dark
+why: The receiver has no switch. It is on when it has power. {mdl-ph-batt}
+stop: If it is dark on a good cable, a wall charger and a second computer, it is faulty inside. Contact Phase. {mdl-ph-recv}
+
+@mdl-ph-drift1
+why: The receiver is missing some of what the remote sends. Phase names other radio gear in the room as one cause. {mdl-ph-drift mdl-ph-gig}
+also: The software and the deck disagree on tempo :: The number on screen does not match the turntable at 0% :: Check 33 or 45 in Phase Manager, then run the manual calibration {mdl-ph-cal}
+fix: Keep metal objects from between the two. {mdl-ph-gig}
+see: dv-skip
+
+@mdl-ph-fast
+why: When the link drops, Serato switches to INT or WIR by itself. One deck may then run at full speed. {=}
+also: It happens every night :: The laptop is cutting power to USB to save battery :: Change the laptop's power settings {=}
+fix: Keep the receiver near the turntables and away from Wi-Fi routers and Bluetooth gear. {=}
+see: dv-off
+
+@mdl-ph-dot
+why: Phase sends a line-level signal, not a needle's. A phono input overloads. {=}
+
+@mdl-ph-line
+why: A straight line means the software only gets left or only right. {=}
+see: dv-onechan
+
+@mdl-ph-bulge
+why: The battery inside has grown and pushed the case out. Phase says it is not a danger, that the remote may stop charging, and that you should stop using it. {=}
+fix: To check, lay it face down on a flat table and press each end. A good one does not rock. {=}
+
+@set-s-lr
+why: Swapped sides are hard to hear in a club and easy to hear with one track that has something on one side only. {bd-psw}
+also: It is swapped at the turntable :: Only that deck is the wrong way round :: Swap its two RCA plugs {mdl-mk7}
+see: tt-swap set-t-music
+
+@set-s-pol
+why: One cone moves out while the other moves in, so the bass cancels. Weak bass and an odd dead spot midway between the two are the signs. {=}
+also: One of the cables is wired backwards :: The fault goes when you change the cable :: Label it. Some come like that from the shop {set-atlas-test}
+also: One speaker's polarity button is pressed :: The cables are fine :: Set both the same {ms-dxs15}
+see: ms-upside set-m-swap
+
+@set-s-subpol
+why: Two subs fighting each other can cancel almost completely. {set-atlas-test}
+stop: Use the button on the back or change the signal cable. Never touch the mains plug or its ground to change this. {set-atlas-test}
+see: ms-nosub
+
+@set-s-subon
+why: Subs are easy to miss when they are off, because the tops still make a noise. {set-csc}
+also: PROTECTION is lit :: It has power and makes no sound :: Turn it off, let it cool, and find out why {ms-dxs15}
+stop: Keep the tone low. A cone that hits its end stop can tear. {set-csc}
+see: ms-nosub ms-xover
+
+@set-s-app
+why: The app sends a click and looks at which way the first push goes. {set-s6d set-atlas-test}
+stop: Do the speakers on the floor yourself. Ones that hang over people are for the rigger. {set-atlas-test}
+fix: Move to the next speaker only when the last one reads plus. Then test each cable and box going back toward the mixer. {set-atlas-test}
+
+@set-s-batt
+why: A battery pushes the cone one way and holds it there, so you can see it. {set-psw-pol}
+stop: Only on a passive speaker that is unplugged from its amp. Never on a powered speaker. Some older JBL drivers move the other way. {set-psw-pol set-human}
+
+@set-s-mono
+why: A balanced input takes the difference between its two wires. Give it left on one and right on the other and whatever is the same on both disappears. That is usually the voice. {=}
+see: set-di
+
+@set-s-match
+why: Two speakers of the same model should sound the same with the same noise. If they do not, look at the back panels first. {bd-psw}
+fix: Phone apps read this well enough to match two sides. About 75 dB is a good level to do it at. {set-s6d}
+
+@set-k-stick
+why: Fake sticks tell the computer they are bigger than they are. They take the files and lose what does not fit, with no warning. {set-h2}
+stop: The test fills the stick. The F3 manual warns that everything on it may be lost. {set-f3man}
+fix: If it fails, do not use it for a set. Buy from a shop you trust. {set-h2}
+see: us-nothing
+
+@set-k-dmxhalf
+why: DMX runs from light to light. Everything after a break loses the desk. {etc-dmx}
+also: Pins 2 and 3 are swapped in one cable :: Lights after it go odd or ignore the desk :: Test it with a meter, unplugged {set-dmxmeter}
+see: ln-half set-m-dmx
+
+@set-k-dmxflick
+why: With nothing on the end, the signal bounces back along the line and garbles what follows. Long lines suffer most. {=}
+also: A cable is damaged, or the line is split with a Y lead :: The terminator made no difference :: A terminator does not cure those. Find and replace them {=}
+see: ln-split set-m-term
+
+@set-k-dmxcount
+why: DMX is made for up to 32 receivers on one line. Pathway says 30 to be safe, as it counts the desk and the terminator. {etc-dmx set-pathway}
+fix: Pathway's limit for the length of a line is 1000 ft, about 300 m. {set-pathway}
+see: ln-32 ln-splitter
+
+@set-k-node
+why: The desk and the node must be in the same address range to see each other, and on the same universe number to agree what is for whom. {cs-node}
+also: The universe is not enabled on the desk :: The address is right :: Turn the output on for that universe {cs-node}
+also: Another program is using the same address :: It worked until a second laptop joined :: Give each its own {cs-node}
+see: ln-node-ip ln-node-uni
+
+@set-k-proj
+why: Windows can show the same picture on both, spread it over both, or use only one. {=}
+see: set-proj
+
+@set-k-wall
+why: The sending card has one size set in it. If the laptop or the video processor sends another, the picture does not fit. {=}
+stop: The panels are mains powered and often hang over people. Settings only. The rest is for the crew. {=}

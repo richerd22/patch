@@ -1,0 +1,110 @@
+[
+ {
+  "id": "set-on1",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-on1",
+  "step": "1",
+  "on": "Plug everything in with it all off. Every master, amp and speaker volume down",
+  "off": "Masters down. Amps and powered speakers off",
+  "why": "A plug pulled with the amps on can thump hard enough to hurt speakers",
+  "sources": [
+   {
+    "title": "ProSoundWeb: proper PA power sequencing",
+    "url": "https://www.prosoundweb.com/tech-tip-of-the-day-proper-pa-power-sequencing/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-on2",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-on2",
+  "step": "2",
+  "on": "Decks, laptops and effects",
+  "off": "Speaker processor or crossover",
+  "why": "Many boxes thump as they switch. Nothing should be there to play it",
+  "sources": [
+   {
+    "title": "ProSoundWeb: proper PA power sequencing",
+    "url": "https://www.prosoundweb.com/tech-tip-of-the-day-proper-pa-power-sequencing/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-on3",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-on3",
+  "step": "3",
+  "on": "Mixer",
+  "off": "Mixer",
+  "why": "-",
+  "sources": [
+   {
+    "title": "ProSoundWeb: proper PA power sequencing",
+    "url": "https://www.prosoundweb.com/tech-tip-of-the-day-proper-pa-power-sequencing/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-on4",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-on4",
+  "step": "4",
+  "on": "Speaker processor or crossover",
+  "off": "Decks, laptops and effects",
+  "why": "-",
+  "sources": [
+   {
+    "title": "ProSoundWeb: proper PA power sequencing",
+    "url": "https://www.prosoundweb.com/tech-tip-of-the-day-proper-pa-power-sequencing/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-on5",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-on5",
+  "step": "5",
+  "on": "Amps and powered speakers, last",
+  "off": "Now unplug the cables",
+  "why": "The amps are the last on and the first off, every time",
+  "sources": [
+   {
+    "title": "ProSoundWeb: proper PA power sequencing",
+    "url": "https://www.prosoundweb.com/tech-tip-of-the-day-proper-pa-power-sequencing/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: PA beginner's guide, DJ PA",
+    "url": "https://usa.yamaha.com/audio/portable-pa/explore/pa-beginners-guide/setting/dj-pa.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-on6",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-on6",
+  "step": "6",
+  "on": "Start the music and raise the master slowly",
+  "off": "-",
+  "why": "-",
+  "sources": [
+   {
+    "title": "Yamaha: PA beginner's guide, DJ PA",
+    "url": "https://usa.yamaha.com/audio/portable-pa/explore/pa-beginners-guide/setting/dj-pa.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

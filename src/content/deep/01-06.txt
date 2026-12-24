@@ -16,7 +16,7 @@ stop: The cut may be there to stop distortion. If nobody can say why it is set, 
 
 @wrong-output
 why: Yamaha says the cables for the mixer's main outputs sometimes get swapped with the ones for the monitor outputs. {yam-live1}
-also: The cable is bad :: Only one side is dead. Swap left and right at the mixer and the dead side moves :: Change the cable {yam-live1}
+also: The cable is bad :: Only one side is dead, and it stays dead when you swap left and right at the mixer :: Try a cable you know works {ms-ww}
 also: A plug is not all the way in :: An XLR is not latched, a jack is not fully in, or a Speakon is not turned and locked :: Amps off, then push it home {yam-live1}
 see: master-down ns-booth-only
 stop: Amps and powered speakers off before you pull or push any of these. Yamaha warns the pop can damage speakers. {yam-live1}
@@ -58,19 +58,19 @@ see: master-down wrong-output power-loose
 stop: A fuse gets replaced only with the one the maker recommends. {yam-live1}
 
 @ns-one-side
-why: Yamaha says cables are always the first suspect when one side is dead. Swapping left and right at the mixer tells you if it is the cable to the amp. {yam-live1}
+why: Yamaha says cables are always the first suspect when one side is dead. Swapping left and right at the mixer tells you which half to look in. If the dead side moves, it is the mixer. If it stays, it is the cable or something after it. {yam-live1 ms-ww}
 also: The output balance is off center :: Some mixers set it in a menu. On the DJM-A9 it is BALANCE under MASTER OUT :: Set it to 0 {djma9-man}
 also: The source is one-sided :: It is only one channel, and the others play on both sides :: Look at that source and its cables {yam-live1}
 also: One amp is in protect :: It has power and its side is silent :: Amp off, look for a shorted speaker cable {yam-live1}
 see: ns-side-stays ns-speakon
-fix: Swap at one place at a time. First at the mixer output. If the dead side stays put, check the volume on that amp or speaker, then move on to the speaker cables. {yam-live1}
+fix: Swap at one place at a time. First at the mixer output. If the dead side stays put, change that cable, check the volume on that amp or speaker, then move on to the speaker cables. {yam-live1 ms-ww}
 stop: Turn the amps or powered speakers off before each swap. {yam-live1}
 
 @ns-side-stays
-why: The dead side did not follow the swap, so the cable from the mixer is probably fine. What is left is the amp, the speaker cable or the speaker. {yam-live1}
+why: The dead side did not follow the swap, so the mixer is sending on both sides. What is left is the cable to the amp, the amp, the speaker cable or the speaker. {ms-ww}
 also: A shorted speaker cable has put the amp in protect :: The amp has power and stays silent :: Amp off, take that cable out {yam-live1}
 also: Volume on that box is down :: The knob is not where its twin is :: Match them {yam-live1}
-fix: Passive speakers: with the amp off, swap the speaker cables at the amp. If the dead side moves now, replace the speaker cable. {yam-live1}
+fix: Passive speakers: with the amp off, swap the speaker cables at the amp. If the dead side moves now, that amp channel is bad. If it stays, it is the speaker cable or the speaker. {ms-ww}
 
 @ns-laptop-itself
 why: A computer can play through its own speakers, a screen or whatever is plugged in, and you choose which. DJ software has its own audio device setting as well. {apple-audio rb-faq5}

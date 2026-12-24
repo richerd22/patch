@@ -1,0 +1,164 @@
+[
+ {
+  "id": "set-h-which",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-which",
+  "ask": "Is it everything, both sides and every source?",
+  "yes": "Go to no sound. This tree is for one dead part.",
+  "no": "go to set-h-side: One part, then. Use the good part to test the bad one.",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-h-side",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-side",
+  "ask": "Is it one side of the PA?",
+  "yes": "go to set-h-swapmix: One speaker or side. Start at the mixer output.",
+  "no": "go to set-h-chan: One mic, deck or channel. Start at the mixer input.",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-h-swapmix",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-swapmix",
+  "ask": "Swap left and right at the mixer output. Does the dead side move?",
+  "yes": "The mixer's output is bad on that side. Swap back and try its other master output.",
+  "no": "go to set-h-swapamp: The fault is after the mixer. Put the plugs back.",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-h-swapamp",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-swapamp",
+  "ask": "Swap left and right where they enter the amp or speakers. Does the dead side move?",
+  "yes": "The cable between the mixer and there is bad. Replace it and label it.",
+  "no": "go to set-h-spk: The signal gets that far. Amps off, plugs back.",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-h-spk",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-spk",
+  "ask": "Are the speakers passive, with an amp?",
+  "yes": "go to set-h-spk2: Amp off before you touch speaker cables.",
+  "no": "The powered speaker itself. Check its power, its volume and its input switch.",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-h-spk2",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-spk2",
+  "ask": "Amp off, swap the two speaker cables at the amp, amp on. Does the dead side move?",
+  "yes": "That amp channel is bad. Use another one.",
+  "no": "The speaker cable or the speaker. Amp off, then try a known good cable.",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-h-chan",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-chan",
+  "ask": "Plug a working input into the dead channel. Does it work there?",
+  "yes": "go to set-h-src: The channel is fine. The fault is before the mixer.",
+  "no": "The channel. Check its input switch, mute, fader and routing, or use another one.",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-h-src",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-src",
+  "ask": "Is there a stage box or multicore in the way?",
+  "yes": "go to set-h-box: Test it next.",
+  "no": "go to set-h-lead: Only the cable and the source are left.",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-h-box",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-box",
+  "ask": "Plug a working mic into the dead socket on the stage box. Is it still dead?",
+  "yes": "The stage box or its cable. Use a spare line and mark the bad one.",
+  "no": "go to set-h-lead: The box is fine. The cable or the mic, then.",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "set-h-lead",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-h-lead",
+  "ask": "Swap only the cable. Does it work now?",
+  "yes": "The old cable is bad. Label it and take it out of use.",
+  "no": "The mic, deck or player. Swap that.",
+  "sources": [
+   {
+    "title": "Whirlwind: basics of troubleshooting sound systems",
+    "url": "https://www.whirlwindusa.com/tech-articles/basics-of-troubleshooting-sound-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

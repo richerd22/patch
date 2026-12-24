@@ -1,0 +1,475 @@
+[
+ {
+  "id": "mdl-mk7-blink",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mk7-blink",
+  "symptom": "SL-1200/1210 MK7: 33 or 45 blinks and the platter does not turn",
+  "likely_cause": "START-STOP was pressed with the platter off",
+  "first_try": "Switch it off, fit the platter, switch it on",
+  "next_try": "Still blinking: unplug it for 3 seconds. If it comes back, note which one blinks and call service",
+  "sources": [
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The motor needs the platter in place. It stops itself if it is started without one."
+  ],
+  "see_rows": [
+   "tt-nopower"
+  ],
+  "more_to_try": [
+   "After the reset, press START-STOP and see that it turns."
+  ],
+  "when_to_stop": [
+   "The switch on the deck does not cut the power inside. Take the plug out before you touch anything under the platter."
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/825535-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mk7-rev",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mk7-rev",
+  "symptom": "SL-1200/1210 MK7: reverse or 78 does not work",
+  "likely_cause": "Both are off from the factory. Small switches under the platter turn them on",
+  "first_try": "Power off and unplugged first. Set switch 3 for reverse, 4 for 78",
+  "next_try": "They are screwdriver switches, so do it before the night",
+  "sources": [
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The switches are small and sit under the platter: 3 is reverse and 4 is 78."
+  ],
+  "more_to_try": [
+   "Once 78 is on, press 33 and 45 together to use it. Once reverse is on, press the speed button and START-STOP together."
+  ],
+  "when_to_stop": [
+   "Power off, plug out, platter off, and keep cards and watches away from its magnet."
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/825535-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mk7-pitch",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mk7-pitch",
+  "symptom": "SL-1200/1210 MK7: the pitch fader does nothing",
+  "likely_cause": "RESET is lit. It holds the exact speed",
+  "first_try": "Press RESET so its light goes out",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With RESET lit, the deck holds 33, 45 or 78 exactly, wherever the fader is."
+  ],
+  "see_rows": [
+   "mdl-lp-quartz",
+   "mdl-st-pitch"
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/825535-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mk7-range",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mk7-range",
+  "symptom": "SL-1200/1210 MK7: small moves of the pitch fader change the speed too much",
+  "likely_cause": "The x2 range is on, so the fader covers 16%",
+  "first_try": "Press the pitch range button so the light goes out. Then it covers 8%",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Technics: SL-1210MK7 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/825535-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Light on is plus or minus 16%. Light off is plus or minus 8%."
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/825535-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-gr-slow",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-gr-slow",
+  "symptom": "SL-1200GR: the platter starts slowly or stops slowly",
+  "likely_cause": "Somebody lowered the torque or the brake. Each has two small buttons",
+  "first_try": "Press H for torque or F for brake lightly. The lamp blinks the number it is set to. Press again while the lamp is lit to go up one",
+  "next_try": "The factory settings are 3 for torque and 5 for brake, the highest of each",
+  "sources": [
+   {
+    "title": "Technics: SL-1200GR and SL-1210GR owner's manual",
+    "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/SL1200GR_1210GR_TQBM0054_ENG_FRE.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Torque goes from 1 to 3 and brake up to 5. More torque gets the platter to speed sooner. More brake stops it sooner."
+  ],
+  "more_to_try": [
+   "Press lightly in the middle of the button. To go down, use L for torque or S for brake."
+  ],
+  "more_sources": [
+   "https://help.na.panasonic.com/wp-content/uploads/2023/02/SL1200GR_1210GR_TQBM0054_ENG_FRE.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mk2-light",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mk2-light",
+  "symptom": "SL-1200MK2: the needle light does not pop up",
+  "likely_cause": "The switch was not pressed all the way",
+  "first_try": "Press it fully down",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Technics: SL-1200MK2 operating instructions",
+    "url": "https://steampoweredradio.com/pdf/technics/manuals/Technics%20SL-1200MK2%20Turntable%20Operating%20Instructions.pdf",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If it is only half pressed, the lamp lights and stays down inside the deck. The manual says so."
+  ],
+  "more_sources": [
+   "https://steampoweredradio.com/pdf/technics/manuals/Technics%20SL-1200MK2%20Turntable%20Operating%20Instructions.pdf"
+  ]
+ },
+ {
+  "id": "mdl-mk2-heavy",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-mk2-heavy",
+  "symptom": "SL-1200MK2: the arm will not balance with a heavy cartridge",
+  "likely_cause": "Over 10 g needs the extra weight",
+  "first_try": "Fit the auxiliary weight on the back of the arm",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Technics: SL-1200MK2 operating instructions",
+    "url": "https://steampoweredradio.com/pdf/technics/manuals/Technics%20SL-1200MK2%20Turntable%20Operating%20Instructions.pdf",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The normal weight cannot reach zero balance with a heavy cartridge on the front."
+  ],
+  "more_sources": [
+   "https://steampoweredradio.com/pdf/technics/manuals/Technics%20SL-1200MK2%20Turntable%20Operating%20Instructions.pdf"
+  ]
+ },
+ {
+  "id": "mdl-lp-quartz",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-lp-quartz",
+  "symptom": "AT-LP120XUSB or LP140XP: the pitch fader does nothing",
+  "likely_cause": "The quartz lock is on. It holds the speed whatever the fader does",
+  "first_try": "Press the quartz button",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Audio-Technica: AT-LP120XUSB user manual",
+    "url": "https://imagescdn.juno.co.uk/manual/849741-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audio-Technica: AT-LP140XP user manual",
+    "url": "https://docs.audio-technica.com/us/at_lp140xp_um_162501390_v1_en_web_190413.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "While the lock is on, the platter holds the exact speed. Audio-Technica lists it under a pitch fader that has no effect."
+  ],
+  "see_rows": [
+   "mdl-mk7-pitch"
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/849741-01U.pdf",
+   "https://docs.audio-technica.com/us/at_lp140xp_um_162501390_v1_en_web_190413.pdf"
+  ]
+ },
+ {
+  "id": "mdl-lp-fast",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-lp-fast",
+  "symptom": "AT-LP120XUSB or LP140XP: the record plays at the wrong speed",
+  "likely_cause": "The speed button, or the pitch fader is off its middle click",
+  "first_try": "Press 33 or 45 for the record. Both together is 78",
+  "next_try": "Press quartz to lock the speed",
+  "sources": [
+   {
+    "title": "Audio-Technica: AT-LP120XUSB user manual",
+    "url": "https://imagescdn.juno.co.uk/manual/849741-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audio-Technica: AT-LP140XP user manual",
+    "url": "https://docs.audio-technica.com/us/at_lp140xp_um_162501390_v1_en_web_190413.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two things change the speed: the 33 and 45 buttons, and the pitch fader when quartz is off."
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/849741-01U.pdf",
+   "https://docs.audio-technica.com/us/at_lp140xp_um_162501390_v1_en_web_190413.pdf"
+  ]
+ },
+ {
+  "id": "mdl-lp-pre",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-lp-pre",
+  "symptom": "AT-LP120XUSB: too quiet, or loud and distorted",
+  "likely_cause": "The PHONO / LINE switch does not match the input it is plugged into",
+  "first_try": "PHONO for a mixer's phono input, LINE for a line input",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Audio-Technica: AT-LP120XUSB user manual",
+    "url": "https://imagescdn.juno.co.uk/manual/849741-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Built-in phono amp: on at LINE, off at PHONO. Two in a row distort. None at all is thin and quiet."
+  ],
+  "see_rows": [
+   "tt-quiet",
+   "tt-loud"
+  ],
+  "more_to_try": [
+   "LINE is also the right place for USB and for powered speakers."
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/849741-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-lp-lp140",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-lp-lp140",
+  "symptom": "AT-LP140XP: very quiet into a line input",
+  "likely_cause": "It has no line output. It is phono only",
+  "first_try": "Use the mixer's phono input",
+  "next_try": "Without one, put a phono preamp in between",
+  "sources": [
+   {
+    "title": "Audio-Technica: AT-LP140XP user manual",
+    "url": "https://docs.audio-technica.com/us/at_lp140xp_um_162501390_v1_en_web_190413.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The other Audio-Technica here has a built-in phono amp. This one does not."
+  ],
+  "more_sources": [
+   "https://docs.audio-technica.com/us/at_lp140xp_um_162501390_v1_en_web_190413.pdf"
+  ]
+ },
+ {
+  "id": "mdl-rp-line",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-rp-line",
+  "symptom": "Reloop RP-7000 MK2: too quiet, or distorted",
+  "likely_cause": "The Phono/Line switch does not match the input it is plugged into",
+  "first_try": "Phono for a phono input, line for a line input",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Reloop: RP-7000 MK2 manual, English pages",
+    "url": "https://www.mediaexpert.pl/products/files/57/5758176/Instrukcja-obslugi-RELOOP-RP-7000.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mdl-rp-ch",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-rp-ch",
+  "symptom": "Reloop RP-8000 MK2: the pads work a different deck",
+  "likely_cause": "The deck number is set on the turntable",
+  "first_try": "Hold the navigation knob for over 3 seconds, turn it, and press",
+  "next_try": "It asks for the deck each time it switches on, says VirtualDJ",
+  "sources": [
+   {
+    "title": "Reloop: RP-8000 MK2 instruction manual",
+    "url": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/RDJERP8000/RDJERP8000_User%20Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: Reloop RP-8000 MK2 controls",
+    "url": "https://virtualdj.com/manuals/hardware/reloop/rp8000mk2/swcontrols.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each turntable can be on channel 1 to 4. Channel 1 is deck A, 2 is B, 3 is C and 4 is D."
+  ],
+  "more_sources": [
+   "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/RDJERP8000/RDJERP8000_User%20Guide.pdf"
+  ]
+ },
+ {
+  "id": "mdl-rp-play",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-rp-play",
+  "symptom": "Reloop RP-8000 MK2: pads change the pitch of the record",
+  "likely_cause": "Platter Play mode is on",
+  "first_try": "Press Shift + Reset",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Reloop: RP-8000 MK2 instruction manual",
+    "url": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/RDJERP8000/RDJERP8000_User%20Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Platter Play turns the pads into notes by changing the platter's speed. The same two buttons turn it on and off."
+  ],
+  "more_sources": [
+   "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/RDJERP8000/RDJERP8000_User%20Guide.pdf"
+  ]
+ },
+ {
+  "id": "mdl-cr-sleep",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-cr-sleep",
+  "symptom": "PLX-CRSS12: dead after a long break",
+  "likely_cause": "Auto standby. It waits 4 hours",
+  "first_try": "Press MOTOR OFF",
+  "next_try": "Hold DECK (UTILITY) and set AUTO STANDBY to OFF",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It leaves the factory with auto standby on. Four hours with nobody using it is enough."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-p5-line",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-p5-line",
+  "symptom": "PLX-500: no sound, or very little, from a mixer with no phono input",
+  "likely_cause": "The PHONO/LINE switch is on PHONO",
+  "first_try": "Set it to LINE and use the line input",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-500 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-500_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On LINE the deck uses its own phono amp, so it can feed a line input or powered speakers."
+  ],
+  "see_rows": [
+   "tt-loud"
+  ],
+  "when_to_stop": [
+   "Do not plug it into a phono input while it is on LINE."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/PLX-500_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-st-key",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-st-key",
+  "symptom": "Stanton ST.150: key lock and the digital output do nothing",
+  "likely_cause": "Both only work with the PHONO/LINE switch on LINE",
+  "first_try": "Set PHONO/LINE to LINE and use the mixer's line input",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Stanton: ST.150 owner's manual",
+    "url": "https://archive.org/download/manualsonline-id-5b36d409-1a3d-9974-61c2-3e19ef578e7e/5b36d409-1a3d-9974-61c2-3e19ef578e7e.pdf",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual says both are only there with the switch on LINE."
+  ],
+  "more_sources": [
+   "https://archive.org/download/manualsonline-id-5b36d409-1a3d-9974-61c2-3e19ef578e7e/5b36d409-1a3d-9974-61c2-3e19ef578e7e.pdf"
+  ]
+ },
+ {
+  "id": "mdl-st-motor",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-st-motor",
+  "symptom": "Stanton ST.150: power is on and the platter will not start",
+  "likely_cause": "The motor has its own switch",
+  "first_try": "Set MOTOR ON/OFF to on, then press START/STOP",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Stanton: ST.150 owner's manual",
+    "url": "https://archive.org/download/manualsonline-id-5b36d409-1a3d-9974-61c2-3e19ef578e7e/5b36d409-1a3d-9974-61c2-3e19ef578e7e.pdf",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This switch starts the motor only. The power switch is a different one."
+  ],
+  "more_sources": [
+   "https://archive.org/download/manualsonline-id-5b36d409-1a3d-9974-61c2-3e19ef578e7e/5b36d409-1a3d-9974-61c2-3e19ef578e7e.pdf"
+  ]
+ },
+ {
+  "id": "mdl-st-pitch",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-st-pitch",
+  "symptom": "Stanton ST.150: the pitch fader does nothing",
+  "likely_cause": "PITCH ON/OFF is off",
+  "first_try": "Press it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Stanton: ST.150 owner's manual",
+    "url": "https://archive.org/download/manualsonline-id-5b36d409-1a3d-9974-61c2-3e19ef578e7e/5b36d409-1a3d-9974-61c2-3e19ef578e7e.pdf",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With it off, the pitch is locked at 0%."
+  ],
+  "see_rows": [
+   "mdl-mk7-pitch"
+  ],
+  "more_sources": [
+   "https://archive.org/download/manualsonline-id-5b36d409-1a3d-9974-61c2-3e19ef578e7e/5b36d409-1a3d-9974-61c2-3e19ef578e7e.pdf"
+  ]
+ }
+]

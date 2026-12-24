@@ -1,0 +1,608 @@
+[
+ {
+  "id": "mdl-9n2-src",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-9n2-src",
+  "symptom": "DJM-900NXS2: a channel is silent",
+  "likely_cause": "The input selector. A and B are the two USB ports, and RETURN AUX only works when the return type is AUX",
+  "first_try": "Turn it to DIGITAL, LINE or PHONO for a player or turntable",
+  "next_try": "For a laptop, pick the letter of the port it is plugged into",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-900NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The selector has six places: USB (A or B), DIGITAL, LINE, PHONO and RETURN AUX. A player on RCA cables is on LINE, not DIGITAL."
+  ],
+  "other_causes": [
+   {
+    "cause": "Digital is chosen and there is no digital cable",
+    "how_to_tell": "The deck plays on LINE",
+    "what_to_do": "Leave it on LINE, or connect the digital lead"
+   }
+  ],
+  "see_rows": [
+   "channel-input",
+   "us-hub"
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-9n2-lock",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-9n2-lock",
+  "symptom": "DJM-900NXS2: a menu line has a lock on it and will not change",
+  "likely_cause": "LOCK is on. That is the factory setting",
+  "first_try": "Set LOCK to OFF in the same menu, then change it",
+  "next_try": "It locks again when you close the screen",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-900NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual marks these items with a lock. They cover things a guest should not change, such as output levels."
+  ],
+  "see_rows": [
+   "master-att"
+  ],
+  "when_to_stop": [
+   "Ask before you change what is behind it. A master cut may be there for the speakers."
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-9n2-iso",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-9n2-iso",
+  "symptom": "DJM-900NXS2: an EQ knob at zero leaves a little of the sound",
+  "likely_cause": "The EQ CURVE switch is on EQ. That stops at -26 dB",
+  "first_try": "Set it to ISOLATOR",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-900NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In EQ mode the knobs cut by up to 26 dB. In isolator mode they cut to nothing."
+  ],
+  "see_rows": [
+   "eq-killed"
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-9n2-freq",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-9n2-freq",
+  "symptom": "DJM-900NXS2: the beat effect is on and you cannot hear it",
+  "likely_cause": "All three FX FREQUENCY buttons are off",
+  "first_try": "Press LOW, MID and HI so they light",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-900NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The three buttons choose which part of the sound the beat effect works on. With none lit there is nothing for it to work on."
+  ],
+  "other_causes": [
+   {
+    "cause": "The effect is on another channel",
+    "how_to_tell": "The buttons are lit",
+    "what_to_do": "Turn the effect channel selector to the channel you are playing"
+   }
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-9n2-ret",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-9n2-ret",
+  "symptom": "DJM-900NXS2: the effects box on the send is silent",
+  "likely_cause": "The SEND/RETURN selector is on the other connection",
+  "first_try": "Set it to 1/4\" for a box on jacks, or USB for an app",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-900NXS2 operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The same send and return can feed a box on jack leads or an app on USB. The selector picks one."
+  ],
+  "other_causes": [
+   {
+    "cause": "RETURN TYPE is wrong",
+    "how_to_tell": "The selector is right",
+    "what_to_do": "AUX brings the effect back on its own channel, INSERT puts it in line. Set the one you patched for"
+   },
+   {
+    "cause": "The box itself is too loud",
+    "how_to_tell": "It works and it distorts",
+    "what_to_do": "Turn down the box's output"
+   }
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/DJM_900NXS2_DRI1300A_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-9n-start",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-9n-start",
+  "symptom": "DJM-900NXS: moving a fader starts a deck",
+  "likely_cause": "Fader start is on. It is off from the factory",
+  "first_try": "Hold ON/OFF (UTILITY) for over a second, then turn FADER START off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer: DJM-900NXS operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/DJM_900NXS_DRB1542C_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With fader start on, the mixer starts and cues any player on its LINK sockets. It needs the network cable, the audio cable and matching player numbers."
+  ],
+  "see_rows": [
+   "ln-number"
+  ],
+  "more_to_try": [
+   "To stop it on one channel only, press that channel's FADER START button."
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/DJM_900NXS_DRB1542C_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-9n-off",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-9n-off",
+  "symptom": "DJM-900NXS: it went to sleep with quiet music playing",
+  "likely_cause": "Auto standby. It waits 4 hours, and it does not count sound under -10 dB",
+  "first_try": "Press LFO FORM (WAKE UP)",
+  "next_try": "Turn it off in CLUB SETUP: switch on with ON/OFF (UTILITY) held",
+  "sources": [
+   {
+    "title": "Pioneer: DJM-900NXS operating instructions",
+    "url": "https://docs.pioneerdj.com/Manuals/DJM_900NXS_DRB1542C_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It sleeps after 4 hours with no knob moved, no input of -10 dB or more, and no players linked. It leaves the factory with this on."
+  ],
+  "see_rows": [
+   "nd-mx-off20",
+   "turn-off-on"
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/DJM_900NXS_DRB1542C_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-a9-phan",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-a9-phan",
+  "symptom": "DJM-A9: a condenser mic is dead and the phantom button does not light",
+  "likely_cause": "Phantom power is locked. That is the factory setting",
+  "first_try": "Mic off. In UTILITY set MIC PHANTOM LOCK to UNLOCKED, then hold the phantom button",
+  "next_try": "Check that the mic is on MIC 1, on the XLR",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "While it is locked the button does nothing. Unlocked, a short press is still not enough. The button has to be held."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mic is dynamic",
+    "how_to_tell": "It works with phantom off",
+    "what_to_do": "Leave phantom off. It does not need it"
+   }
+  ],
+  "when_to_stop": [
+   "Turn phantom off before you plug or unplug a mic. Only switch it with the mic button off or its level at zero."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf"
+  ]
+ },
+ {
+  "id": "mdl-a9-pin",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-a9-pin",
+  "symptom": "DJM-A9, V10 or euphonia: a small metal plug is in the phono socket",
+  "likely_cause": "It is a short-circuit pin plug. It keeps noise out of an unused phono input",
+  "first_try": "Take it out to plug a turntable in",
+  "next_try": "Put it back afterwards, and keep it away from children",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-V10 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-V10_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: euphonia manual",
+    "url": "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "mdl-a9-mute",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-a9-mute",
+  "symptom": "DJM-A9 or euphonia: the booth goes silent when the mic is on",
+  "likely_cause": "BOOTH, MUTE WHEN MIC ON is set to ON",
+  "first_try": "Set it to OFF",
+  "next_try": "Turn the mic off to bring the booth back now",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: euphonia manual",
+    "url": "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is off from the factory, so somebody turned it on."
+  ],
+  "other_causes": [
+   {
+    "cause": "The booth attenuator is set",
+    "how_to_tell": "The booth is quiet all the time, not only with the mic",
+    "what_to_do": "Look at BOOTH ATT. in the same menu"
+   }
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+   "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf"
+  ]
+ },
+ {
+  "id": "mdl-450-util",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-450-util",
+  "symptom": "DJM-450: you cannot find the menu",
+  "likely_cause": "It only opens as the mixer switches on",
+  "first_try": "Mixer off. Hold ON/OFF for SEND/RETURN and press POWER",
+  "next_try": "MASTER ATT, AUTO STANDBY and FACTORY RESET are inside",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-450 user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-450_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On this mixer the utility menu is only offered at switch-on."
+  ],
+  "see_rows": [
+   "mdl-r-450"
+  ],
+  "more_to_try": [
+   "Turn the master down before you switch it off to get there. Amps first if you can."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-450_User_Manual.pdf",
+   "https://www.prosoundweb.com/tech-tip-of-the-day-proper-pa-power-sequencing/"
+  ]
+ },
+ {
+  "id": "mdl-250-util",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-250-util",
+  "symptom": "DJM-250MK2: you cannot find the menu",
+  "likely_cause": "It only opens as the mixer switches on, and the channel lights are the display",
+  "first_try": "Mixer off. Hold FILTER and press the power switch",
+  "next_try": "A light flashes on channel 1 for the item, and on channel 2 for its value",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-250MK2 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/642661-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "There is no screen. The lights on channel 1 are the list and the lights on channel 2 are the value. Orange on channel 2 means on, green means off."
+  ],
+  "more_to_try": [
+   "Channel 1's CUE steps through the list. Channel 2's CUE changes the value. Press FILTER to set it, then hold FILTER for over a second to finish."
+  ],
+  "when_to_stop": [
+   "The bottom light on channel 1 is the factory reset. Leave it on green to cancel."
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/642661-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-s9-rev",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-s9-rev",
+  "symptom": "DJM-S9: a fader works backwards",
+  "likely_cause": "A REVERSE switch is on. There is one for each channel fader and one for the crossfader",
+  "first_try": "Move the REVERSE switch",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-S9 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/583871-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each channel fader and the crossfader has its own switch. They stay where the last DJ left them."
+  ],
+  "see_rows": [
+   "crossfader-side"
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/583871-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-s9-att",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-s9-att",
+  "symptom": "DJM-S9: the room is far too quiet for what the meters show",
+  "likely_cause": "The MASTER ATT. switch on the back is at -6 or -12 dB",
+  "first_try": "Ask who set it. It may be there for the speakers",
+  "next_try": "Master down, then move it to 0 dB",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-S9 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/583871-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual gives this switch for the case where the connected amp distorts. It cuts the MASTER 1 output."
+  ],
+  "see_rows": [
+   "master-att"
+  ],
+  "when_to_stop": [
+   "If the sound turns harsh at 0 dB, put it back."
+  ],
+  "more_sources": [
+   "https://imagescdn.juno.co.uk/manual/583871-01U.pdf"
+  ]
+ },
+ {
+  "id": "mdl-s7-bt",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-s7-bt",
+  "symptom": "DJM-S7: a phone plays over the whole mix and no fader stops it",
+  "likely_cause": "Bluetooth goes to the master by default",
+  "first_try": "Turn down the Bluetooth level",
+  "next_try": "Set BLUETOOTH INPUT to CH1 or CH2 in the menu. Hold PANEL (UTILITY) for over a second",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-S7 instruction manual",
+    "url": "https://docs.pioneerdj.com/Manuals/DJM_S7_DRI1682B_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Set to MASTER, the phone skips both channels, so no channel fader or EQ reaches it."
+  ],
+  "other_causes": [
+   {
+    "cause": "A stranger's phone has connected",
+    "how_to_tell": "The Bluetooth light is steady and it is not your phone",
+    "what_to_do": "Turn the level knob to zero, then pair the right phone. Only one can be connected"
+   }
+  ],
+  "more_sources": [
+   "https://docs.pioneerdj.com/Manuals/DJM_S7_DRI1682B_manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-s5-usb",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-s5-usb",
+  "symptom": "DJM-S5: the laptop does not see the mixer",
+  "likely_cause": "There are two USB sockets, and one of them only takes power",
+  "first_try": "Move the laptop to the socket marked for PC/Mac",
+  "next_try": "Feed the other socket from a power supply, with no hub",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-S5 user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-S5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One port carries sound, control and power. The other carries power only, so a laptop there sees nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "No driver on Windows",
+    "how_to_tell": "It is in the right port",
+    "what_to_do": "Install the maker's driver before you connect it"
+   }
+  ],
+  "see_rows": [
+   "us-hub"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-S5_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-s5-off",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-s5-off",
+  "symptom": "DJM-S5: it switches off or will not start",
+  "likely_cause": "It runs from USB, and the port does not give enough",
+  "first_try": "Unplug other things from the laptop, or use another port",
+  "next_try": "Connect a power supply to the power socket",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-S5 user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-S5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual lists three causes: a weak port, another device sharing the laptop's power, and headphones under 32 ohms."
+  ],
+  "more_to_try": [
+   "Use a USB power adapter of 5 V and 500 mA or more. Hubs do not work with this mixer."
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-S5_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-s11-lock",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-s11-lock",
+  "symptom": "DJM-S11: the MIC and MIXER menus do not change",
+  "likely_cause": "SETTINGS LOCK is on. That is the factory setting",
+  "first_try": "Set SETTINGS LOCK to UNLOCK",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DJM-S11 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-S11_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Until it is unlocked, the MIC and MIXER menus can be seen and not changed."
+  ],
+  "see_rows": [
+   "ct2-r-s11"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/DJM-S11_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "mdl-eu-knob",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-eu-knob",
+  "symptom": "euphonia: turning the MASTER LEVEL does not change the recording",
+  "likely_cause": "From the factory, REC OUT is taken before that knob",
+  "first_try": "Set the level on the recorder",
+  "next_try": "REC OUT SOURCE in UTILITY can be set to MASTER, which follows the knob",
+  "sources": [
+   {
+    "title": "AlphaTheta: euphonia manual",
+    "url": "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The factory choice sends the mix and the mic to the recorder from before the master knob, so the recording stays level when the DJ rides the volume."
+  ],
+  "other_causes": [
+   {
+    "cause": "The recording is quiet from the start",
+    "how_to_tell": "MASTER ATT. is below 0 dB. It cuts the record output too",
+    "what_to_do": "Raise the recorder's input level"
+   }
+  ],
+  "see_rows": [
+   "ms-rec-level"
+  ],
+  "more_sources": [
+   "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf"
+  ]
+ },
+ {
+  "id": "mdl-eu-iso",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-eu-iso",
+  "symptom": "euphonia: the isolator lifts the bass far more than expected",
+  "likely_cause": "The BOOST LEVEL switch is on +12",
+  "first_try": "Set it to 0 or +6",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AlphaTheta: euphonia manual",
+    "url": "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The switch sets how far the isolator knobs can boost: 0, +6 or +12 dB. At 0 they only cut."
+  ],
+  "when_to_stop": [
+   "+12 dB of bass is a lot for any speaker. Turn the three knobs to the middle before you change the switch."
+  ],
+  "more_sources": [
+   "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf"
+  ]
+ },
+ {
+  "id": "mdl-eu-send",
+  "url": "https://patch.cold.fyi/gear-by-model/#mdl-eu-send",
+  "symptom": "euphonia: the SEND buttons do nothing",
+  "likely_cause": "The SEND FX selector is on HPF",
+  "first_try": "Turn it to another effect",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AlphaTheta: euphonia manual",
+    "url": "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In HPF mode the send knobs become a high-pass filter for each channel. The LOW, MID and HI send buttons are switched off and stay dark."
+  ],
+  "other_causes": [
+   {
+    "cause": "A channel has no bass",
+    "how_to_tell": "Its send knob is up while HPF is on",
+    "what_to_do": "Turn that knob all the way left"
+   }
+  ],
+  "more_sources": [
+   "https://www.djcenter.ee/images/kasutusjuhendid/AlphaTheta_euphonia.pdf"
+  ]
+ }
+]
