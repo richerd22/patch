@@ -252,7 +252,7 @@ def table(kind, tid, title, lines, slug, refs):
         fault = cols[:4] == FAULT
         if kind != "TREE":
             allrows.append({"i": rid, "z": [num(k) for k in good], "c": slug, "s": pv[0], "w": pv[1] if len(pv) > 1 else "", "f": pv[2] if len(pv) > 2 else "", "n": " - ".join(pv[3:]), "k": 0 if fault else 1,
-                            "h": [] if fault else cols, **({"d": " ".join(x["cause"] for x in do["other_causes"])} if "other_causes" in do else {})})
+                            "h": [] if fault else cols, **({} if fault else {"m": title}), **({"d": " ".join(x["cause"] for x in do["other_causes"])} if "other_causes" in do else {})})
     tables.append({"id": tid, "title": title, "slug": slug, "kind": kind.lower(), "rows": out, "columns": cols})
     cls = "tree" if kind == "TREE" else "rows"
     return (f'<section class="mod" id="{tid}"><div class="mod-head"><h2>{E(title)}</h2><p class="meta">{len(rows)} {"steps" if kind == "TREE" else "rows"} · <a href="/{tid}.json">JSON</a></p></div>'

@@ -399,7 +399,7 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
   function solid(s) { return s + " " + (s.match(/[a-z0-9]+(?:[-:][a-z0-9]+)+/g) || []).filter(function (w) { return w.length < 16; }).map(function (w) { return w.replace(/[-:]/g, ""); }).join(" "); }
   function ready(d) {
     data = d; rows = d.r;
-    rows.forEach(function (r) { r.N = norm(r.s); r.S = solid(r.N); r.A = solid(norm([r.w, r.f, r.n, r.d || ""].join(" "))) + " " + r.i.replace(/-/g, " "); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
+    rows.forEach(function (r) { r.N = norm(r.s); r.S = solid(r.N); r.A = solid(norm([r.w, r.f, r.n, r.d || "", r.m || ""].join(" "))) + " " + r.i.replace(/-/g, " "); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
     rows.forEach(function (r) { (r.S + " " + r.A + " " + r.T + " " + r.Z).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) vocab[w] = (vocab[w] || 0) + 1; }); });
     words1 = Object.keys(vocab); draw();
   }
@@ -458,7 +458,25 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
     [/(turn|switch|power) ?(it )?(on|off|up|down)? ?order|order.*(turn|switch|power)/, "ms-thump"],
     [/(cdj|xdj|deck|player).*(froze|frozen|freez|stuck|hung|locked up)/, "dk-weird dk-loop dk-static"],
     [/^wind$|windy|\bwind (is|blow|outside)/, "pp-wind"],
-    [/(light\w*|lx) desk.*(crash|dead|boot|froze|lost)|show ?file/, "ov-ma3-back ov-avo-dead"]
+    [/(light\w*|lx) desk.*(crash|dead|boot|froze|lost)|show ?file/, "ov-ma3-back ov-avo-dead"],
+    [/(generator|exhaust).*(fume|smell|sick|dizzy|indoor|inside|headache)|carbon monoxide/, "odv-ge-co odv-ge-sick"],
+    [/boat/, "odv-bo-power odv-bo-skip odv-bo-dim odv-bo-start odv-bo-smoke"],
+    [/comed(y|ian)|stand.?up|\bcomic\b/, "kar-co-mic kar-co-howl kar-co-boom kar-co-bar"],
+    [/\bdrag\b/, "kar-dr-cue kar-dr-nofile kar-dr-quick kar-dr-fly"],
+    [/football|soccer|big (game|match)|sports? (on|night|bar)|world cup/, "kar-tv-rights kar-tv-late kar-tv-crowd"],
+    [/playstation|\bps5\b/, "kar-gm-ps5 kar-gm-ps5snd kar-gm-lag"],
+    [/xbox/, "kar-gm-xbox kar-gm-lag"],
+    [/(lost|losing|hoarse).*voice|voice.*(gone|lost|hoarse)/, "aft-bo-voice"],
+    [/\btent\b.*(wind|storm)|gazebo/, "odv-we-gazebo odv-we-wind"],
+    [/(phone|ipad|tablet).*(into|to|in|through).*(mixer|desk|pa|speaker)s?$/, "set-phone set-phonedesk on-ph-iphonec on-ph-bt2"],
+    [/(play|music|song|spotify).*from (a |my |the |his |her |their )?(i?phone|ipad|tablet)/, "set-phone set-phonedesk on-ph-bt2"],
+    [/gain stag/, "ho-gain sw-channel-red pa-gain-hunt hb-hiss md-dist"],
+    [/spill|spilled|spilt/, "on-spill-mixer on-spill-laptop"],
+    [/cancell?ed (gig|show|night|booking)|(gig|show|night|booking)( was| got)? cancell?ed/, "aft-mo-cancel aft-mo-dep"],
+    [/not? paid|didn.?t get paid|unpaid|owes? me/, "aft-mo-late aft-mo-word"],
+    [/(menu|screen|deck|cdj|language).*(japanese|chinese|german|french|spanish|wrong language)|^(language|japanese|wrong language)/, "nd-dk-lang"],
+    [/(crash|froz\w*|quit)\w*.*resolume|resolume.*(crash|froz\w*|quit)/, "bs-wallpaper"],
+    [/dj.*(didn.?t|did not|no).*(show|turn|come)/, "on-noshow"]
   ];
   function hits(t) {
     var pin = []; PIN.forEach(function (p) { if (p[0].test(norm(t))) pin = pin.concat(p[1].split(" ")); });
@@ -487,7 +505,7 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
       if (n < need && pn < 0) return;
       if (pn > -1) sc += 500 - pn;
       pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; else if (r.A.indexOf(x) > -1) sc += 8 * (words.length === 2) + 1; });
-      out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.N ? 20 : 0) - r.k * 2, r]);
+      out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.N ? 20 : 0) - r.k * 2 + (/^cty-/.test(r.i) && (" " + norm(t) + " ").indexOf(" " + r.N + " ") > -1 ? 520 : 0), r]);
     });
     out.sort(function (a, b) { return b[0] - a[0]; });
     /* weak matches go once there is a strong one. Pinned rows do not count as the measure */
@@ -511,7 +529,7 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
     $("res").innerHTML = list.slice(0, shown).map(function (r) {
       var b = r.k ? "<span>" + [r.w, r.f, r.n].map(function (v, i) { return v && r.h[i + 1] ? "<i>" + esc(r.h[i + 1]) + "</i>" + esc(v) + " " : ""; }).join("") + "</span>"
         : "<span><i>First</i>" + esc(r.f) + "</span>" + (r.n && r.n !== "-" ? "<span><i>Then</i>" + esc(r.n) + "</span>" : "");
-      return '<a class="hit" href="/' + r.c + "/#" + r.i + '"><b>' + esc(r.s) + "</b>" + b + '<span class="in">' + esc(ch[r.c].t) + "</span></a>";
+      return '<a class="hit" href="/' + r.c + "/#" + r.i + '"><b>' + esc(r.s) + "</b>" + b + '<span class="in">' + esc(ch[r.c].t) + (r.m ? ". " + esc(r.m) : "") + "</span></a>";
     }).join("") + (list.length > shown ? '<button type="button" class="more" id="more">Show more</button>' : "") + (t ? '<p class="miss"><a href="mailto:' + q.dataset.mail + "?subject=" + encodeURIComponent("The Patch: missing - " + t) + "&body=" + encodeURIComponent("I looked for: " + t + "\nWhat was happening:\nThe gear, make and model:\nWhat fixed it, if anything:\n") + '">Not here? Tell us what broke.</a></p>' : "");
     var m = $("more"); if (m) m.addEventListener("click", function () { shown += 50; draw(); });
   }

@@ -98035,6 +98035,48 @@
  {
   "table": "set-connect",
   "chapter": "set-up-and-test",
+  "id": "set-phone",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-phone",
+  "set_up": "Phone or tablet into a DJ mixer",
+  "the_path": "Phone, headphone adapter if it has no headphone socket, then a 3.5 mm to two RCA cable into a spare channel's line input",
+  "set_this": "That channel on line, not phono. Phone volume up, trim down first",
+  "watch_for": "iPhone 15 and later need a USB-C to 3.5 mm adapter. Turn on Do Not Disturb. See alerts through the PA",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: The USB-C connector on your iPhone",
+    "url": "https://support.apple.com/en-us/105099",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "set-connect",
+  "chapter": "set-up-and-test",
+  "id": "set-phonedesk",
+  "url": "https://patch.cold.fyi/set-up-and-test/#set-phonedesk",
+  "set_up": "Phone or tablet into a sound desk",
+  "the_path": "Phone's headphone output to a stereo DI box with a 3.5 mm input, then two XLR cables to two mic channels",
+  "set_this": "Phone volume up, desk gain from zero",
+  "watch_for": "A stereo DI made for laptops and players takes the 3.5 mm plug as it is",
+  "sources": [
+   {
+    "title": "Radial JPC user guide",
+    "url": "https://www.radialeng.com/wp-content/uploads/2026/07/JPC-Manual-WEB-07-2026.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "set-connect",
+  "chapter": "set-up-and-test",
   "id": "set-di",
   "url": "https://patch.cold.fyi/set-up-and-test/#set-di",
   "set_up": "Laptop, keys or bass into the desk",
