@@ -24,7 +24,7 @@
 | dk-touchscreen | Touch screen presses the wrong thing | Calibration is off | Use the buttons and the browse knob | TOUCH DISPLAY CALIBRATION in the Utility settings | cdj3k-man |
 | dk-touch-start | Touch screen is so far off you cannot reach the menu | Same | On an XDJ-1000MK2, hold OUT while switching on. It goes straight to calibration | Service | xdj1000 |
 | dk-settings | Settings go back every night | The deck was turned off too soon after the change | Change them, then wait 10 seconds before power off | | cdj3k-man |
-| dk-weird | Deck is stuck or doing something odd | It needs a restart. The maker says this first | Take the stick out properly. Power off. Power on | If it goes on, service | cdj3k-man cdj3x |
+| dk-weird | Deck is frozen, stuck or doing something odd | It needs a restart. The maker says this first | Take the stick out properly. Power off. Power on | If it goes on, service | cdj3k-man cdj3x |
 | dk-static | Deck or mixer froze after a static shock | Static | Unplug the power lead and plug it in again | On an XDJ-1000MK2, wait a minute before you turn it on | djm750-man djm900n2 xdj1000 |
 | dk-noise | Noise or distortion from one deck | Not connected properly to the mixer, or a TV too close | Push its audio cables in at both ends | Move the TV or turn it off | cdj3k-man |
 | dk-wave | No waveform scale on a very long track | It is over 15 minutes. That is normal | Play it | | cdj3k-man |

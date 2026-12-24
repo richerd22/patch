@@ -391,11 +391,13 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
   var rcache = {}, ncache = {};
   function rare(w) { if (rcache[w]) return rcache[w]; var n = 0; rows.forEach(function (r) { if (at(r.S, w) >= 0.6) n++; }); return (rcache[w] = 1 + Math.log(rows.length / (n + 1)) / 4); }
   /* a word no row has is read as the closest one that some row does */
-  var vocab = {}, fixed = "", typed = "";
+  var vocab = {}, fixed = "", typed = "", unknown = [];
   var words1 = [];
+  /* TR-8S is also tr8s, Xone:96 is also xone96: names typed without the hyphen still land */
+  function solid(s) { return s + " " + (s.match(/[a-z0-9]+(?:[-:][a-z0-9]+)+/g) || []).filter(function (w) { return w.length < 16; }).map(function (w) { return w.replace(/[-:]/g, ""); }).join(" "); }
   function ready(d) {
     data = d; rows = d.r;
-    rows.forEach(function (r) { r.S = norm(r.s); r.A = norm([r.w, r.f, r.n, r.d || "", r.i.replace(/-/g, " ")].join(" ")); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
+    rows.forEach(function (r) { r.N = norm(r.s); r.S = solid(r.N); r.A = solid(norm([r.w, r.f, r.n, r.d || ""].join(" "))) + " " + r.i.replace(/-/g, " "); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
     rows.forEach(function (r) { (r.S + " " + r.A + " " + r.T + " " + r.Z).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) vocab[w] = (vocab[w] || 0) + 1; }); });
     words1 = Object.keys(vocab); draw();
   }
@@ -452,6 +454,7 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
     [/beach ?ball|spinning (wheel|ball|cursor)|laptop.*(froze|frozen|hung)/, "cr-mac-hang cr-mac-dead"],
     [/external (drive|disk|ssd).*(show|see|appear|missing|found)/, "nd-lt-drvgone"],
     [/(turn|switch|power) ?(it )?(on|off|up|down)? ?order|order.*(turn|switch|power)/, "ms-thump"],
+    [/(cdj|xdj|deck|player).*(froze|frozen|freez|stuck|hung|locked up)/, "dk-weird dk-loop dk-static"],
     [/^wind$|windy|\bwind (is|blow|outside)/, "pp-wind"],
     [/(light\w*|lx) desk.*(crash|dead|boot|froze|lost)|show ?file/, "ov-ma3-back ov-avo-dead"]
   ];
@@ -459,10 +462,15 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
     var pin = []; PIN.forEach(function (p) { if (p[0].test(norm(t))) pin = pin.concat(p[1].split(" ")); });
     t = norm(t).replace(/\b(didn'?t|not|never|hasn'?t) (show|turn|shown|turned|come|arrive)d?\b(?! (on|off))( up)?|\bno[- ]?show\b/g, "not turned up");
     var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
-    typed = words.join(" ");
+    typed = words.join(" "); unknown = [];
     if (!words.length) return null;
     words = words.map(near); fixed = words.join(" ");
     var need = Math.max(1, Math.floor(words.length * 0.6)), out = [], wt = words.map(rare);
+    /* words no row uses: say so, rather than pass off the nearest rows as an answer */
+    if (!pin.length) unknown = words.filter(function (w) {
+      if (w.length < 3 || SAME[w] !== undefined) return false;
+      return !rows.some(function (r) { return at(r.S, w) >= 0.6 || at(r.A, w) >= 0.6 || at(r.T, w) >= 0.6 || at(r.Z, w) >= 0.6; });
+    });
     var pairs = [], raw = norm(t).split(/[^a-z0-9.\-]+/).filter(Boolean);
     for (var i = 1; i < raw.length; i++) pairs.push(raw[i - 1] + " " + raw[i]);
     rows.forEach(function (r) {
@@ -471,13 +479,13 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
       words.forEach(function (w, j) {
         var alt = SAME[w], s = Math.max(at(r.S, w), alt ? 0.9 * at(r.S, alt) : 0), a = Math.max(at(r.A, w), alt ? 0.9 * at(r.A, alt) : 0), c = Math.max(at(r.T, w), alt ? 0.9 * at(r.T, alt) : 0);
         var z = Math.max(at(r.Z, w), 0) >= 0.6 ? 1 : 0, model = /\d/.test(w) && /[a-z]/.test(w);
-        if (s || a || c || z) { sc += (s ? 5 * s : a ? a * (model ? 4 : 1) : 0) * wt[j] + 2 * c + z * (model ? 4 / Math.max(1, r.z.length / 2) : 1); n++; }
+        if (s || a || c || z) { sc += (s ? 5 * s : a ? a * (model ? 4 : 1) : 0) * wt[j] * (model ? 1.5 : 1) + 2 * c + z * (model ? 4 / Math.max(1, r.z.length / 2) : 1); n++; }
       });
       var pn = pin.indexOf(r.i);
       if (n < need && pn < 0) return;
       if (pn > -1) sc += 500 - pn;
       pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; else if (r.A.indexOf(x) > -1) sc += 8 * (words.length === 2) + 1; });
-      out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.S ? 20 : 0) - r.k * 2, r]);
+      out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.N ? 20 : 0) - r.k * 2, r]);
     });
     out.sort(function (a, b) { return b[0] - a[0]; });
     /* weak matches go once there is a strong one. Pinned rows do not count as the measure */
@@ -497,6 +505,7 @@ tr.done .sym{text-decoration:line-through;color:var(--muted)}
     if (!list) { $("res").innerHTML = ""; $("cnt").textContent = ""; return; }
     $("cnt").textContent = list.length ? list.length + (list.length === 1 ? " match" : " matches") : "Nothing matches. Try fewer words, or start at the master knob.";
     if (t && fixed !== typed && list.length) $("cnt").textContent += " for " + fixed;
+    if (t && unknown.length && list.length) $("cnt").textContent = 'No row mentions "' + unknown.join('" or "') + '". The nearest ones:';
     $("res").innerHTML = list.slice(0, shown).map(function (r) {
       var b = r.k ? "<span>" + [r.w, r.f, r.n].map(function (v, i) { return v && r.h[i + 1] ? "<i>" + esc(r.h[i + 1]) + "</i>" + esc(v) + " " : ""; }).join("") + "</span>"
         : "<span><i>First</i>" + esc(r.f) + "</span>" + (r.n && r.n !== "-" ? "<span><i>Then</i>" + esc(r.n) + "</span>" : "");
