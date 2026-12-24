@@ -1,0 +1,398 @@
+[
+ {
+  "id": "prj-op-lamp",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-op-lamp",
+  "symptom": "Optoma lamp projector: lamp light steady red, power flashes red",
+  "likely_cause": "The lamp has failed",
+  "first_try": "Turn it off and let it cool",
+  "next_try": "A new lamp, fitted by somebody trained",
+  "sources": [
+   {
+    "title": "Optoma DLP lamp projector manual",
+    "url": "https://www.optomausa.com/ContentStorage/Documents/9f99477e-f84d-4833-874f-d009a4fabb2d.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The LAMP light is the one with the news. Power flashing only says it stopped."
+  ],
+  "see_rows": [
+   "prj-op-fan",
+   "prj-op-hot",
+   "prj-vs-ps"
+  ],
+  "more_sources": [
+   "https://www.optomausa.com/ContentStorage/Documents/9f99477e-f84d-4833-874f-d009a4fabb2d.pdf"
+  ]
+ },
+ {
+  "id": "prj-op-fan",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-op-fan",
+  "symptom": "Optoma: temperature light flashes, or \"FAN LOCKED\"",
+  "likely_cause": "A fan has stopped",
+  "first_try": "Off. Unplug it",
+  "next_try": "Optoma service",
+  "sources": [
+   {
+    "title": "Optoma DLP lamp projector manual",
+    "url": "https://www.optomausa.com/ContentStorage/Documents/9f99477e-f84d-4833-874f-d009a4fabb2d.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Optoma laser projector manual",
+    "url": "https://region-resource.optoma.com/products/import/Documents/04deea99-19a0-4325-883c-9efad8901bf5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Flashing is the fan. Steady is heat. Same light, two answers."
+  ],
+  "more_sources": [
+   "https://www.optomausa.com/ContentStorage/Documents/9f99477e-f84d-4833-874f-d009a4fabb2d.pdf"
+  ]
+ },
+ {
+  "id": "prj-op-hot",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-op-hot",
+  "symptom": "Optoma: temperature light steady, or \"TEMPERATURE TOO HIGH\"",
+  "likely_cause": "Too hot",
+  "first_try": "Clear the air in and out",
+  "next_try": "The manual's limit for the room is on the same message",
+  "sources": [
+   {
+    "title": "Optoma DLP lamp projector manual",
+    "url": "https://www.optomausa.com/ContentStorage/Documents/9f99477e-f84d-4833-874f-d009a4fabb2d.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Optoma laser projector manual",
+    "url": "https://region-resource.optoma.com/products/import/Documents/04deea99-19a0-4325-883c-9efad8901bf5.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The projector turns itself off. Give it time and air before you try again."
+  ],
+  "more_sources": [
+   "https://www.optomausa.com/ContentStorage/Documents/9f99477e-f84d-4833-874f-d009a4fabb2d.pdf"
+  ]
+ },
+ {
+  "id": "prj-vs-ps",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-vs-ps",
+  "symptom": "ViewSonic PS502W: temperature light flashes, or stays on",
+  "likely_cause": "Flashing is a fan. Steady is heat",
+  "first_try": "Clear the vents and let it cool",
+  "next_try": "Fan: service",
+  "sources": [
+   {
+    "title": "ViewSonic PS502W user guide",
+    "url": "https://manuals.viewsonic.com/PS502W_Full_Guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is the same code as Optoma's. A steady light source light is the lamp."
+  ],
+  "more_sources": [
+   "https://manuals.viewsonic.com/PS502W_Full_Guide"
+  ]
+ },
+ {
+  "id": "prj-vs-off",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-vs-off",
+  "symptom": "ViewSonic: turns off by itself in the show",
+  "likely_cause": "Heat",
+  "first_try": "50 cm of free space round it. Clean the filters",
+  "next_try": "High Altitude Mode above 1,500 meters",
+  "sources": [
+   {
+    "title": "ViewSonic support: projector shuts down during use",
+    "url": "https://support.viewsonic.com/en/support/solutions/articles/33000222285-projector-is-overheating-or-temp-light-is-on",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ViewSonic says a sudden shut down is most often the heat guard."
+  ],
+  "more_sources": [
+   "https://support.viewsonic.com/en/support/solutions/articles/33000222285-projector-is-overheating-or-temp-light-is-on"
+  ]
+ },
+ {
+  "id": "prj-ac-hot",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ac-hot",
+  "symptom": "Acer: TEMP light steady, or blinking",
+  "likely_cause": "Steady is too hot. Blinking is a stuck fan",
+  "first_try": "Clear the vents. Let it cool",
+  "next_try": "Fan: service",
+  "sources": [
+   {
+    "title": "Acer H6815P projector manual",
+    "url": "https://dgduupz79pcvd.cloudfront.net/documents/fusion/fus_810932_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Check with your model's manual. The table is for the H6815 family."
+  ],
+  "more_sources": [
+   "https://dgduupz79pcvd.cloudfront.net/documents/fusion/fus_810932_manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-bq-light",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-bq-light",
+  "symptom": "BenQ LU935: LIGHT is orange while the picture is on",
+  "likely_cause": "The light source has reached its set life",
+  "first_try": "It still works. Plan for service",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "BenQ LU935 user manual",
+    "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU935ST/LU935ST_UM_EN_231101135911.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "POWER green with LIGHT orange is the calm one. LIGHT red alone is a light source fault."
+  ],
+  "see_rows": [
+   "prj-bq-wheel",
+   "prj-bq-temp"
+  ],
+  "more_sources": [
+   "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU935ST/LU935ST_UM_EN_231101135911.pdf"
+  ]
+ },
+ {
+  "id": "prj-bq-wheel",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-bq-wheel",
+  "symptom": "BenQ LU935: POWER green and LIGHT red",
+  "likely_cause": "A color wheel did not start",
+  "first_try": "Turn it off",
+  "next_try": "BenQ service",
+  "sources": [
+   {
+    "title": "BenQ LU935 user manual",
+    "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU935ST/LU935ST_UM_EN_231101135911.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The wheels make the colors. If one does not turn, the light stays off."
+  ],
+  "more_sources": [
+   "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU935ST/LU935ST_UM_EN_231101135911.pdf"
+  ]
+ },
+ {
+  "id": "prj-bq-temp",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-bq-temp",
+  "symptom": "BenQ LU935: POWER green and TEMP red",
+  "likely_cause": "Too hot",
+  "first_try": "Clear the vents. Cool the room",
+  "next_try": "Power red or flashing red with a TEMP light: a fan. Service",
+  "sources": [
+   {
+    "title": "BenQ LU935 user manual",
+    "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU935ST/LU935ST_UM_EN_231101135911.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The table lists six fans, each with its own pair of lights. For all of them the answer is service."
+  ],
+  "more_sources": [
+   "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU935ST/LU935ST_UM_EN_231101135911.pdf"
+  ]
+ },
+ {
+  "id": "prj-cn-lens",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-cn-lens",
+  "symptom": "Canon LX-MU800Z or LX-MU600Z: POWER red, STATUS flashes red",
+  "likely_cause": "The lens or a cover",
+  "first_try": "Off. Check the lens and the cover are fixed",
+  "next_try": "Service if it comes back",
+  "sources": [
+   {
+    "title": "Canon Japan: LX-MU800Z and LX-MU600Z indicator lights",
+    "url": "https://faq.canon.jp/app/answers/detail/a_id/102374/~/%E3%80%90%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%E3%80%91led%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%81%A8%E5%AF%BE%E5%87%A6%E6%96%B9%E6%B3%95%EF%BC%88lx-mu800z_lx-mu600z%EF%BC%89",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Canon treats a second time as a fault in the projector."
+  ],
+  "see_rows": [
+   "prj-cn-four"
+  ],
+  "more_sources": [
+   "https://faq.canon.jp/app/answers/detail/a_id/102374/~/%E3%80%90%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%E3%80%91led%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%81%A8%E5%AF%BE%E5%87%A6%E6%96%B9%E6%B3%95%EF%BC%88lx-mu800z_lx-mu600z%EF%BC%89"
+  ]
+ },
+ {
+  "id": "prj-cn-four",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-cn-four",
+  "symptom": "Canon LX-MU800Z or LX-MU600Z: STATUS flashes four times, or LIGHT six times",
+  "likely_cause": "Four is a fan. Six is the laser",
+  "first_try": "Off for five minutes or more, then on",
+  "next_try": "Service if it comes back",
+  "sources": [
+   {
+    "title": "Canon Japan: LX-MU800Z and LX-MU600Z indicator lights",
+    "url": "https://faq.canon.jp/app/answers/detail/a_id/102374/~/%E3%80%90%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%E3%80%91led%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%81%A8%E5%AF%BE%E5%87%A6%E6%96%B9%E6%B3%95%EF%BC%88lx-mu800z_lx-mu600z%EF%BC%89",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "STATUS steady red is a system error. Same steps: five minutes, one try, then service."
+  ],
+  "more_sources": [
+   "https://faq.canon.jp/app/answers/detail/a_id/102374/~/%E3%80%90%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%E3%80%91led%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%81%A8%E5%AF%BE%E5%87%A6%E6%96%B9%E6%B3%95%EF%BC%88lx-mu800z_lx-mu600z%EF%BC%89"
+  ]
+ },
+ {
+  "id": "prj-viv-n",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-viv-n",
+  "symptom": "Vivitek laser: lights blink in numbers",
+  "likely_cause": "POWER six times is a fan. LIGHT then counts which one",
+  "first_try": "Unplug it. Wait one minute. Try once",
+  "next_try": "Still blinking: service",
+  "sources": [
+   {
+    "title": "Vivitek: LED error messages",
+    "url": "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Power two is the main chip. Four is the laser driver or a sensor. Eight is the picture chip. Nine is a wheel."
+  ],
+  "see_rows": [
+   "prj-viv-temp",
+   "prj-viv-open"
+  ],
+  "more_sources": [
+   "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf"
+  ]
+ },
+ {
+  "id": "prj-viv-temp",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-viv-temp",
+  "symptom": "Vivitek laser: TEMP light on",
+  "likely_cause": "Too hot. LIGHT blinks one to five for the place",
+  "first_try": "Unplug it. Clear the vents",
+  "next_try": "Still on after a minute: service",
+  "sources": [
+   {
+    "title": "Vivitek: LED error messages",
+    "url": "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Five sensors watch five spots. The maker's note says to call if TEMP stays on after a restart."
+  ],
+  "more_sources": [
+   "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf"
+  ]
+ },
+ {
+  "id": "prj-viv-open",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-viv-open",
+  "symptom": "Vivitek laser: POWER blinks seven times",
+  "likely_cause": "The case is open. With one LIGHT blink, the lens",
+  "first_try": "Close it, lens locked",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Vivitek: LED error messages",
+    "url": "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A guard on the case keeps the laser off. Leave the guard alone."
+  ],
+  "more_sources": [
+   "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf"
+  ]
+ },
+ {
+  "id": "prj-viv-flt",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-viv-flt",
+  "symptom": "Vivitek laser: FILTER light on, picture fine",
+  "likely_cause": "It asks for a new air filter",
+  "first_try": "Change it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Vivitek: LED error messages",
+    "url": "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-mx-pow",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-mx-pow",
+  "symptom": "Maxell MP-WU8801 or MP-WU8701: POWER orange, or blinking green",
+  "likely_cause": "Orange is standby. Blinking green is starting",
+  "first_try": "Wait for steady green",
+  "next_try": "Any other light: the maker's full manual",
+  "sources": [
+   {
+    "title": "Maxell MP-WU8801 and MP-WU8701 manual",
+    "url": "https://www.projectisle.com.au/Images/Products/74271/Maxell_mp-wu8701_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-pj-unp",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pj-unp",
+  "symptom": "A laser projector fails once and is fine after a restart",
+  "likely_cause": "Could be heat, voltage or a real fault",
+  "first_try": "Note the time, the lights and the room temperature",
+  "next_try": "Call before the next show, not during it",
+  "sources": [
+   {
+    "title": "Vivitek: LED error messages",
+    "url": "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Canon Japan: LX-MU800Z and LX-MU600Z indicator lights",
+    "url": "https://faq.canon.jp/app/answers/detail/a_id/102374/~/%E3%80%90%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%E3%80%91led%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%81%A8%E5%AF%BE%E5%87%A6%E6%96%B9%E6%B3%95%EF%BC%88lx-mu800z_lx-mu600z%EF%BC%89",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Several makers allow one restart. If it repeats, they all say service."
+  ],
+  "more_sources": [
+   "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf"
+  ]
+ }
+]

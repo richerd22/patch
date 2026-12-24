@@ -1,0 +1,134 @@
+[
+ {
+  "id": "ldk-t-lock",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-t-lock",
+  "ask": "Is there a padlock, a PIN box or a locked message on the screen?",
+  "yes": "Ask the last operator. See the lock rows",
+  "no": "go to ldk-t-bo: Not locked",
+  "sources": [
+   {
+    "title": "grandMA3 manual: Desk Lock",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/ws_ui_desk_lock.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: Eos Family screen lockout",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Screen_Lockout",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ldk-t-bo",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-t-bo",
+  "ask": "Is a button marked Blackout, B.O. or DBO lit or flashing?",
+  "yes": "Press it once, then look again",
+  "no": "go to ldk-t-gm: No blackout",
+  "sources": [
+   {
+    "title": "grandMA2 manual: keyword blackout",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_keyword_blackout.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: Eos Family console not outputting or talking to lights",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ldk-t-gm",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-t-gm",
+  "ask": "Are the grand master and the playback masters all the way up?",
+  "yes": "go to ldk-t-page: Masters are up",
+  "no": "Push them up slowly. People may be looking straight into a light",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: Eos Family console not outputting or talking to lights",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ldk-t-page",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-t-page",
+  "ask": "Does any fader or button on the first page bring up light?",
+  "yes": "Use it. Leave the rest alone",
+  "no": "go to ldk-t-prog: Nothing on page 1",
+  "sources": [
+   {
+    "title": "grandMA2 manual: adv exec pages",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_adv_exec_pages.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ldk-t-prog",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-t-prog",
+  "ask": "Pick one light on the screen and set it to full. Does it light?",
+  "yes": "The desk and cables work. The show on this page is empty, or the wrong show is loaded",
+  "no": "go to ldk-t-out: Still dark",
+  "sources": [
+   {
+    "title": "ETC: Eos Family console not outputting or talking to lights",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ldk-t-out",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-t-out",
+  "ask": "Does the desk's own output view show that light at full?",
+  "yes": "The fault is after the desk. See lights not responding",
+  "no": "The patch, blind mode or a disabled output. See output rows",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: Eos Family console not outputting or talking to lights",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

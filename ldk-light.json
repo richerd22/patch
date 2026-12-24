@@ -1,0 +1,423 @@
+[
+ {
+  "id": "ldk-out-any",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-out-any",
+  "symptom": "Faders are up and the stage is dark, any desk",
+  "likely_cause": "Blackout, a master down, blind mode, or an empty page",
+  "first_try": "Blackout off. Grand master and playback masters up",
+  "next_try": "Look at the desk's output view. Light there but not on stage means the fault is after the desk",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: Eos Family console not outputting or talking to lights",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A desk shows what it sends. If its own output window has the light at full, the desk is doing its job and the trouble is the output setting, the cable or the light."
+  ],
+  "other_causes": [
+   {
+    "cause": "Blind mode",
+    "how_to_tell": "The desk says Blind and your changes never reach the stage",
+    "what_to_do": "Turn blind off"
+   },
+   {
+    "cause": "Wrong page",
+    "how_to_tell": "The faders are up but the page is empty",
+    "what_to_do": "Go to page 1"
+   },
+   {
+    "cause": "Patch",
+    "how_to_tell": "Some lights work and some do not",
+    "what_to_do": "Compare the patch of a good one and a dead one"
+   }
+  ],
+  "see_rows": [
+   "ldk-gm-avo",
+   "ldk-eos-out",
+   "ldk-mq-box",
+   "ldk-m2-page",
+   "ln-gm",
+   "ln-blind"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights"
+  ]
+ },
+ {
+  "id": "ldk-gm-avo",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-gm-avo",
+  "symptom": "Avolites Titan: Grand Master fader does nothing",
+  "likely_cause": "It is off by default in a new show",
+  "first_try": "User Settings, Handles, Grand Master Fader on",
+  "next_try": "Use another fader as a master",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: playback controls",
+    "url": "https://manual.avolites.com/docs/running-the-show/playback-controls",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites Titan manual: user settings",
+    "url": "https://manual.avolites.com/docs/system-settings/user-settings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker ships it off so nobody wonders why the stage is dark. So a dead grand master is often a setting and not a broken fader."
+  ],
+  "other_causes": [
+   {
+    "cause": "The fader is broken and somebody turned it off",
+    "how_to_tell": "The setting is off and people here know why",
+    "what_to_do": "Leave it off. The manual lists this as a use for the setting"
+   }
+  ],
+  "more_to_try": [
+   "Any playback fader can be made a master: Record, Create Master, then the Select button of the fader. It stays on the page where it was made."
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/running-the-show/playback-controls",
+   "https://manual.avolites.com/docs/system-settings/user-settings"
+  ]
+ },
+ {
+  "id": "ldk-gm-ma3",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-gm-ma3",
+  "symptom": "grandMA3: some lights ignore the Grand Master",
+  "likely_cause": "Their patch has Master React set to None",
+  "first_try": "Bring them down in their own cue or group",
+  "next_try": "Leave the patch alone during a show",
+  "sources": [
+   {
+    "title": "grandMA3 manual: grand master section",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/do_control_grand.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A light can be left out of the grand master on purpose. Ask why before you change it."
+  ],
+  "see_rows": [
+   "ldk-gm-parked"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/do_control_grand.html"
+  ]
+ },
+ {
+  "id": "ldk-gm-parked",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-gm-parked",
+  "symptom": "Hog 4: a light stays on with the Grand Master at zero",
+  "likely_cause": "It is parked. Parked levels ignore the Grand Master",
+  "first_try": "Select it, then Pig and Park to let it go",
+  "next_try": "Ask first. Somebody may have parked a work light or a bad lamp",
+  "sources": [
+   {
+    "title": "Hog 4 manual: grand master",
+    "url": "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-grand_master.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Hog 4 manual: parking",
+    "url": "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-parking.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Hog 4 manual: magic keys combos",
+    "url": "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/chap-magic_keys_combos.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Park holds a value on stage whatever the show does. The manual suggests it for work light and for a light with a fault."
+  ],
+  "see_rows": [
+   "ldk-eos-color"
+  ],
+  "more_sources": [
+   "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-parking.htm"
+  ]
+ },
+ {
+  "id": "ldk-bo-ma2",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-bo-ma2",
+  "symptom": "grandMA2: the B.O. key is lit all the time",
+  "likely_cause": "Blackout was switched on by a command and stays on",
+  "first_try": "Type Blackout Off and press Please",
+  "next_try": "The key only holds blackout while you press it",
+  "sources": [
+   {
+    "title": "grandMA2 manual: keyword blackout",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_keyword_blackout.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA2 manual: B.O. key",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_key_blackout.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The key and the command behave differently. The key works while it is held. The command stays on until it is switched off, and the key stays lit."
+  ],
+  "other_causes": [
+   {
+    "cause": "B.O. does nothing",
+    "how_to_tell": "The key is dead but the desk is fine",
+    "what_to_do": "The key can be turned off in User Settings"
+   }
+  ],
+  "see_rows": [
+   "ln-gm"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_keyword_blackout.html",
+   "https://help.malighting.com/grandMA2/en/help/key_key_blackout.html"
+  ]
+ },
+ {
+  "id": "ldk-bo-hog",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-bo-hog",
+  "symptom": "Hog 4 without its own grand master fader: stage is dark",
+  "likely_cause": "Master 1 is doing the grand master's job, or DBO is on",
+  "first_try": "Look at the GM key. Fast flashing means blackout",
+  "next_try": "Pig and GM turns blackout on and off",
+  "sources": [
+   {
+    "title": "Hog 4 manual: grand master",
+    "url": "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-grand_master.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Road Hog 4, HedgeHog 4 and Hoglet 4 use the first master as grand master. Anybody who pulls that fader down darkens the stage."
+  ],
+  "more_to_try": [
+   "The GM key's light tells you: dark means the grand master is full, steady means zero, slow flashing means somewhere between."
+  ],
+  "more_sources": [
+   "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-grand_master.htm"
+  ]
+ },
+ {
+  "id": "ldk-bo-cs",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-bo-cs",
+  "symptom": "ETC ColorSource: where is blackout",
+  "likely_cause": "It is on the ribbon at the top left of the screen",
+  "first_try": "Tap the button with several icons, next to the question mark, then Blackout",
+  "next_try": "Setup, Settings, Console can give a button that job",
+  "sources": [
+   {
+    "title": "ETC: Where is Blackout on the ColorSource console?",
+    "url": "https://support.etcconnect.com/ETC/Consoles/ColorSource/Software_and_Programming/Where_is_Blackout_on_the_ColorSource_console%3F",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Tap Blackout again to bring the light back. There is no fixed blackout key until somebody assigns one."
+  ],
+  "see_rows": [
+   "ldk-cs-masters"
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/ColorSource/Software_and_Programming/Where_is_Blackout_on_the_ColorSource_console%3F"
+  ]
+ },
+ {
+  "id": "ldk-cs-masters",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-cs-masters",
+  "symptom": "ETC ColorSource: live levels work, recorded looks stay dark",
+  "likely_cause": "The four faders over the screen are down",
+  "first_try": "Push them all up",
+  "next_try": "If they do nothing, they were given other jobs in setup",
+  "sources": [
+   {
+    "title": "ETC: ColorSource stops outputting when I record",
+    "url": "https://support.etcconnect.com/ETC/Consoles/ColorSource/ColorSource_20_and_40/My_Console_Stops_Outputting_When_I_Record_A_Cue_or_a_Playback",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: No recorded control on ColorSource",
+    "url": "https://support.etcconnect.com/ETC/Consoles/ColorSource/Software_and_Programming/No_Recorded_Control_on_ColorSource_Console",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Those four faders are masters for whatever is written under each one. Cues and playbacks go through them. A channel you set by hand does not."
+  ],
+  "see_rows": [
+   "ldk-bo-cs"
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/ColorSource/Software_and_Programming/No_Recorded_Control_on_ColorSource_Console"
+  ]
+ },
+ {
+  "id": "ldk-eos-out",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-eos-out",
+  "symptom": "ETC Eos, Ion, Element, Gio: no light at all",
+  "likely_cause": "Grand Master or the crossfade pair is down, or Blackout is lit red",
+  "first_try": "Push all three faders up. Blackout off",
+  "next_try": "Press About. Count must be over 0 and the desk must be Primary",
+  "sources": [
+   {
+    "title": "ETC: Eos Family console not outputting or talking to lights",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ETC lists these first: faders, Blackout, then the About screen. A desk set to Offline sends nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "You are in the second DMX socket",
+    "how_to_tell": "The cable is in port 2, which starts as universe 2",
+    "what_to_do": "Move it to port 1, or change the port"
+   },
+   {
+    "cause": "The output count is 0 after an update to version 3",
+    "how_to_tell": "About shows 0 and the old version still worked",
+    "what_to_do": "Call ETC with the serial number and the log files"
+   }
+  ],
+  "see_rows": [
+   "ldk-eos-color",
+   "ln-gm"
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights",
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_console_does_not_output_in_v3_but_did_in_v2"
+  ]
+ },
+ {
+  "id": "ldk-eos-color",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-eos-color",
+  "symptom": "ETC Eos: a light sits at a level and you cannot see why",
+  "likely_cause": "The color of the number tells you what holds it",
+  "first_try": "Red is set by hand. Yellow is a submaster. A small P is parked",
+  "next_try": "Clear it at that source",
+  "sources": [
+   {
+    "title": "ETC: Eos Family console not outputting or talking to lights",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Live shows a level and where it comes from. Find the owner before you fight it with another command."
+  ],
+  "see_rows": [
+   "ldk-gm-parked"
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights"
+  ]
+ },
+ {
+  "id": "ldk-eos-led",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-eos-led",
+  "symptom": "ETC Eos: LED lights have a DMX address, stay dark",
+  "likely_cause": "Their power runs through a dimmer or relay that is patched and off",
+  "first_try": "Bring that channel to full and leave it",
+  "next_try": "Ask the house technician which channel feeds them",
+  "sources": [
+   {
+    "title": "ETC: Eos Family console not outputting or talking to lights",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many LED lights need constant power as well as DMX. ETC's own advice is to park the channel that feeds them at full."
+  ],
+  "when_to_stop": [
+   "Do not re-plug LED lights into other dimmer outlets to find out. Ask whoever looks after the power."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Console_Not_Outputting_or_Talking_to_Lights"
+  ]
+ },
+ {
+  "id": "ldk-qq-hold",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-qq-hold",
+  "symptom": "QuickQ: a light will not go out with the cue faders down",
+  "likely_cause": "It is held by the programmer",
+  "first_try": "Lower the faders over the screen, then press Clear",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "ChamSys QuickQ manual: controllingfixtures",
+    "url": "https://docs.chamsys.co.uk/quickq/13.0/manual/controllingfixtures.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys QuickQ manual: recorded cues",
+    "url": "https://docs.chamsys.co.uk/quickq/13.0/manual/recorded-cues.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Lights you picked by hand stay on until Clear. The highest level wins, so a cue at zero cannot pull them down."
+  ],
+  "see_rows": [
+   "ldk-qq-lvl"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/quickq/13.0/manual/controllingfixtures.html"
+  ]
+ },
+ {
+  "id": "ldk-flx-uni",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-flx-uni",
+  "symptom": "Zero 88 FLX S: lights on the second DMX socket copy the first",
+  "likely_cause": "Both sockets send universe 1 unless the desk was upgraded",
+  "first_try": "Plug into either one",
+  "next_try": "For two universes the desk needs the upgrade",
+  "sources": [
+   {
+    "title": "Zero 88 FLX S manual",
+    "url": "https://www.jpleisure.co.uk/Data/zero88_flx-series_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The sockets are one 5-pin and one 3-pin. On a standard desk they carry the same thing."
+  ],
+  "more_to_try": [
+   "Lights that do not support RDM have to be patched by hand before a fader does anything.",
+   "Some discharge lights need a lamp on command. A Macros tab shows when you select one."
+  ],
+  "more_sources": [
+   "https://www.jpleisure.co.uk/Data/zero88_flx-series_manual.pdf"
+  ]
+ }
+]

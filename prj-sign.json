@@ -1,0 +1,642 @@
+[
+ {
+  "id": "prj-tv-15",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-15",
+  "symptom": "Screen goes off after about fifteen minutes",
+  "likely_cause": "No signal, so it saves power",
+  "first_try": "Wake the source",
+  "next_try": "Turn off \"No Signal Power Off\" in its menu",
+  "sources": [
+   {
+    "title": "LG signage user guide, webOS 6.0",
+    "url": "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Panasonic professional display functional manual",
+    "url": "https://bizpartner.panasonic.net/public/ppr/file_view/189426",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "LG calls it No Signal Power Off, 15 minutes. Samsung uses 10 to 15 minutes. Panasonic uses 10. The name is nearly the same on all of them."
+  ],
+  "see_rows": [
+   "prj-tv-4h",
+   "prj-tv-blink",
+   "ov-tv-off"
+  ],
+  "more_sources": [
+   "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-tv-4h",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-4h",
+  "symptom": "Screen goes off in the middle of the night with a good picture",
+  "likely_cause": "It turns off if nobody touches the remote",
+  "first_try": "LG: turn off No IR Power Off",
+  "next_try": "Samsung: turn off Auto Power Off",
+  "sources": [
+   {
+    "title": "LG signage user guide, webOS 6.0",
+    "url": "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "LG's version waits four hours. Signs run for days with nobody near, so it should be off."
+  ],
+  "see_rows": [
+   "prj-tv-15",
+   "prj-tv-sched"
+  ],
+  "more_sources": [
+   "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-tv-sched",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-sched",
+  "symptom": "Screen turns on and off at set hours",
+  "likely_cause": "A timer in the screen",
+  "first_try": "Look for Schedule or On/Off Timer",
+  "next_try": "Philips: the light blinks amber and red when a schedule is set",
+  "sources": [
+   {
+    "title": "Philips Q-Line signage user manual",
+    "url": "https://www.documents.philips.com/assets/20240418/24418ab53fed4bbcb69fb156009af70b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The last tenant's opening hours can still be in there."
+  ],
+  "see_rows": [
+   "prj-tv-4h"
+  ],
+  "more_sources": [
+   "https://www.documents.philips.com/assets/20240418/24418ab53fed4bbcb69fb156009af70b.pdf"
+  ]
+ },
+ {
+  "id": "prj-tv-blink",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-blink",
+  "symptom": "Samsung sign: black, the power light blinks about once a second",
+  "likely_cause": "It is saving power. The computer sleeps",
+  "first_try": "Move the mouse",
+  "next_try": "Check the computer is on",
+  "sources": [
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The screen follows the computer. Turn off sleep on the computer."
+  ],
+  "see_rows": [
+   "prj-tv-15"
+  ],
+  "more_sources": [
+   "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf"
+  ]
+ },
+ {
+  "id": "prj-tv-src",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-src",
+  "symptom": "Samsung sign: jumps to another input by itself",
+  "likely_cause": "Auto Source Switching",
+  "first_try": "System, Auto Source Switching, Off",
+  "next_try": "Or set the input you want as Primary",
+  "sources": [
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "When the main source drops, it looks for another. That is good for backup and bad for a loose plug."
+  ],
+  "see_rows": [
+   "prj-ph-inp"
+  ],
+  "more_sources": [
+   "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf"
+  ]
+ },
+ {
+  "id": "prj-ph-inp",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ph-inp",
+  "symptom": "Philips Q-Line sign: jumps to another input",
+  "likely_cause": "Auto Signal Detection or Failover",
+  "first_try": "Set it to Off to choose by hand",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Philips Q-Line signage user manual",
+    "url": "https://www.documents.philips.com/assets/20240418/24418ab53fed4bbcb69fb156009af70b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "prj-tv-src"
+  ]
+ },
+ {
+  "id": "prj-tv-opt",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-opt",
+  "symptom": "Samsung sign or box: \"Not Optimum Mode\"",
+  "likely_cause": "The computer sends a size or rate it cannot show",
+  "first_try": "Lower the resolution or refresh rate",
+  "next_try": "Use the size printed in the manual",
+  "sources": [
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung LED signage box user manual",
+    "url": "https://charmex.net/downloads/sbb-ssn_manual-_1448_6.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The screen is fine. The message goes when the signal fits."
+  ],
+  "more_sources": [
+   "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf"
+  ]
+ },
+ {
+  "id": "prj-tv-test",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-test",
+  "symptom": "Samsung sign: is it the screen or the source",
+  "likely_cause": "-",
+  "first_try": "Off. Pull all video cables. On. It should say No Cable Connected",
+  "next_try": "It says so: the screen is good",
+  "sources": [
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This is Samsung's own test. A screen that can write a message can show a picture."
+  ],
+  "more_sources": [
+   "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf"
+  ]
+ },
+ {
+  "id": "prj-sm-lock",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-sm-lock",
+  "symptom": "Samsung sign: the remote does next to nothing",
+  "likely_cause": "Safety Lock On",
+  "first_try": "It wants a four digit PIN",
+  "next_try": "Ask whoever set it. Samsung service if it is lost",
+  "sources": [
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock stops people in the bar from changing things. Button Lock is a second one, for the keys on the screen."
+  ],
+  "see_rows": [
+   "prj-lg-lock",
+   "prj-pa-lock",
+   "prj-ph-lock"
+  ],
+  "more_to_try": [
+   "If you run the screen, change the PIN from the factory one and write it down."
+  ],
+  "more_sources": [
+   "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf"
+  ]
+ },
+ {
+  "id": "prj-lg-lock",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-lg-lock",
+  "symptom": "LG sign: the remote or the keys are dead",
+  "likely_cause": "IR Operation Lock or Local Key Lock",
+  "first_try": "Power may still work. That is one of its settings",
+  "next_try": "The person with the password opens the menu",
+  "sources": [
+   {
+    "title": "LG signage user guide, webOS 6.0",
+    "url": "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "There are separate locks for menu, remote, keys and USB. A dead remote with good keys means the remote lock."
+  ],
+  "see_rows": [
+   "prj-lg-usb"
+  ],
+  "more_to_try": [
+   "Holding the Settings key ten seconds brings up the password box."
+  ],
+  "more_sources": [
+   "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-lg-usb",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-lg-usb",
+  "symptom": "LG sign: the USB stick is ignored",
+  "likely_cause": "USB Lock is on",
+  "first_try": "Admin, Lock Mode, USB Lock",
+  "next_try": "Then the file type",
+  "sources": [
+   {
+    "title": "LG signage user guide, webOS 6.0",
+    "url": "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "prj-tv-usb",
+   "prj-lg-lock"
+  ]
+ },
+ {
+  "id": "prj-ph-lock",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ph-lock",
+  "symptom": "Philips Q-Line sign: the remote does nothing",
+  "likely_cause": "A cable in the IR IN socket, or the remote is locked",
+  "first_try": "Look for a plug in IR IN. It turns the front sensor off",
+  "next_try": "Hold INFO six seconds to unlock",
+  "sources": [
+   {
+    "title": "Philips Q-Line signage user manual",
+    "url": "https://www.documents.philips.com/assets/20240418/24418ab53fed4bbcb69fb156009af70b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Signs in a row pass the remote signal along by cable. One forgotten plug makes the front deaf."
+  ],
+  "more_sources": [
+   "https://www.documents.philips.com/assets/20240418/24418ab53fed4bbcb69fb156009af70b.pdf"
+  ]
+ },
+ {
+  "id": "prj-ph-red",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ph-red",
+  "symptom": "Philips Q-Line sign: the light blinks red",
+  "likely_cause": "It has found a failure",
+  "first_try": "Unplug it for a minute",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Philips Q-Line signage user manual",
+    "url": "https://www.documents.philips.com/assets/20240418/24418ab53fed4bbcb69fb156009af70b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Steady red is standby. Amber is power saving. Green is on. Only blinking red is bad."
+  ],
+  "more_sources": [
+   "https://www.documents.philips.com/assets/20240418/24418ab53fed4bbcb69fb156009af70b.pdf"
+  ]
+ },
+ {
+  "id": "prj-ph-none",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ph-none",
+  "symptom": "Philips Q-Line sign: no light at all",
+  "likely_cause": "The main switch on the back",
+  "first_try": "Turn it on",
+  "next_try": "The cable and the outlet",
+  "sources": [
+   {
+    "title": "Philips Q-Line signage user manual",
+    "url": "https://www.documents.philips.com/assets/20240418/24418ab53fed4bbcb69fb156009af70b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-pa-lock",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pa-lock",
+  "symptom": "Panasonic TH-CQ1U type screen: the remote or the buttons do nothing",
+  "likely_cause": "RC control lock or Button lock",
+  "first_try": "Try the other one, remote or buttons",
+  "next_try": "Setup menu: set the lock to Unlocked",
+  "sources": [
+   {
+    "title": "Panasonic professional display functional manual",
+    "url": "https://bizpartner.panasonic.net/public/ppr/file_view/189426",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The two locks are separate. Each can cover everything, or leave volume or power working."
+  ],
+  "see_rows": [
+   "prj-sm-lock"
+  ],
+  "more_sources": [
+   "https://bizpartner.panasonic.net/public/ppr/file_view/189426"
+  ]
+ },
+ {
+  "id": "prj-sn-pro",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-sn-pro",
+  "symptom": "Sony BRAVIA pro screen: no menus, only one input",
+  "likely_cause": "Pro mode. It is set up to be left alone",
+  "first_try": "Ask for the four digit PIN",
+  "next_try": "Without it nobody can change the mode",
+  "sources": [
+   {
+    "title": "Sony BRAVIA professional: Pro mode lock",
+    "url": "https://pro-bravia.sony.net/guides/references/prosettings/android_latest/2_settings/2-10_pro_mode_lock/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony BRAVIA help guide: Pro settings",
+    "url": "https://helpguide.sony.net/tv/nga3/v1/en-142/contents/TP1002274765.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sony says so in plain words: forget the PIN and the mode stays. Keep it with the building's papers."
+  ],
+  "more_sources": [
+   "https://pro-bravia.sony.net/guides/references/prosettings/android_latest/2_settings/2-10_pro_mode_lock/"
+  ]
+ },
+ {
+  "id": "prj-sn-wake",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-sn-wake",
+  "symptom": "Sony BRAVIA pro screen: turns on and changes input by itself",
+  "likely_cause": "Wake-up on signal",
+  "first_try": "Pro settings, turn it off for that HDMI",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sony BRAVIA help guide: Pro settings",
+    "url": "https://helpguide.sony.net/tv/nga3/v1/en-142/contents/TP1002274765.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It wakes when HDMI is connected, and can turn off when it goes away. Useful for a lectern, strange behind a bar."
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/tv/nga3/v1/en-142/contents/TP1002274765.html"
+  ]
+ },
+ {
+  "id": "prj-ht-vol",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ht-vol",
+  "symptom": "Samsung hotel TV: the volume stops half way, or jumps at power on",
+  "likely_cause": "Hotel mode sets a top and a start volume",
+  "first_try": "Ask the building for the hotel menu",
+  "next_try": "Max Volume, Power On Volume",
+  "sources": [
+   {
+    "title": "Samsung hospitality TV installation guide",
+    "url": "https://www.fullcompass.com/common/files/36804-HG32NE473FFInstallationGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Hotel sets keep their own hidden menu for the owner. The remote's normal menu does not show these."
+  ],
+  "see_rows": [
+   "prj-ht-src",
+   "prj-ht-lg"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/36804-HG32NE473FFInstallationGuide.pdf"
+  ]
+ },
+ {
+  "id": "prj-ht-src",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ht-src",
+  "symptom": "Samsung hotel TV: always starts on the wrong input",
+  "likely_cause": "Power On Source in hotel mode",
+  "first_try": "Change it in the hotel menu",
+  "next_try": "Turn it off and on so it keeps the change",
+  "sources": [
+   {
+    "title": "Samsung hospitality TV installation guide",
+    "url": "https://www.fullcompass.com/common/files/36804-HG32NE473FFInstallationGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "prj-ht-vol"
+  ]
+ },
+ {
+  "id": "prj-ht-key",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ht-key",
+  "symptom": "Samsung hotel TV: the keys on the set are dead",
+  "likely_cause": "Panel Button Lock in hotel mode",
+  "first_try": "Use the remote",
+  "next_try": "Unlock it in the hotel menu",
+  "sources": [
+   {
+    "title": "Samsung hospitality TV installation guide",
+    "url": "https://www.fullcompass.com/common/files/36804-HG32NE473FFInstallationGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-ht-lg",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ht-lg",
+  "symptom": "LG commercial TV, LV640S type: volume has a ceiling, some keys do nothing",
+  "likely_cause": "Public Display Mode",
+  "first_try": "The installer's menu has it, with Key Management and Volume",
+  "next_try": "Turn the mode Off and all its rules stop",
+  "sources": [
+   {
+    "title": "LG LV640S commercial TV install manual",
+    "url": "https://www.lg.com/us/business/download/resources/BT00001837/LV640S-U_Install_Manual_170915a.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mode carries a start volume, a top volume and rules for the remote and the keys."
+  ],
+  "see_rows": [
+   "prj-ht-vol"
+  ],
+  "more_to_try": [
+   "With both locks on Block All, the set must be told to start when it gets power. Else nothing can turn it on."
+  ],
+  "more_sources": [
+   "https://www.lg.com/us/business/download/resources/BT00001837/LV640S-U_Install_Manual_170915a.pdf"
+  ]
+ },
+ {
+  "id": "prj-tv-usb",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-usb",
+  "symptom": "A clip on a USB stick plays on the laptop, not on the screen",
+  "likely_cause": "The type of file",
+  "first_try": "Use an MP4",
+  "next_try": "Look at the format list of that model",
+  "sources": [
+   {
+    "title": "LG signage user guide, webOS 6.0",
+    "url": "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "LG's list for its screen saver clips is MP4, AVI, FLV, MKV, MPEG and TS. What is inside an MP4 also matters."
+  ],
+  "see_rows": [
+   "prj-lg-usb"
+  ],
+  "more_sources": [
+   "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-tv-burn",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-burn",
+  "symptom": "A logo stays on the screen like a ghost",
+  "likely_cause": "A still picture for too long",
+  "first_try": "Show moving video, or turn it off for a while",
+  "next_try": "Turn on the screen saver or the pixel shift",
+  "sources": [
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Philips Q-Line signage user manual",
+    "url": "https://www.documents.philips.com/assets/20240418/24418ab53fed4bbcb69fb156009af70b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "LG signage user guide, webOS 6.0",
+    "url": "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On LCD some of it fades. Philips warns it can be for good. Samsung does not cover it under warranty."
+  ],
+  "see_rows": [
+   "prj-tv-oled",
+   "ov-tv-lg"
+  ],
+  "more_to_try": [
+   "LG calls the tools ISM Method. Orbiter moves the picture a few pixels."
+  ],
+  "more_sources": [
+   "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+   "https://cdn.assetserver.net/_assets/lg/pdf/75ul3je-manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-tv-oled",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-oled",
+  "symptom": "LG OLED sign: marks or ghost lines",
+  "likely_cause": "A still picture for too long",
+  "first_try": "Advanced Settings, OLED Panel Settings, Clear Panel Noise",
+  "next_try": "Leave it alone while it runs, and five minutes after",
+  "sources": [
+   {
+    "title": "LG signage owner's manual",
+    "url": "https://elevate-b2b.com/wp-content/uploads/2025/10/OM_ENG_US-2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A few lines on the screen while it runs are normal. If the power comes or goes in the middle, it may not work."
+  ],
+  "see_rows": [
+   "prj-tv-burn"
+  ],
+  "more_to_try": [
+   "LG gives a daily limit for this type: 18 hours for the 55 inch and 12 for the 65 inch."
+  ],
+  "more_sources": [
+   "https://elevate-b2b.com/wp-content/uploads/2025/10/OM_ENG_US-2.pdf"
+  ]
+ },
+ {
+  "id": "prj-tv-energy",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tv-energy",
+  "symptom": "Samsung sign: too dim, or its brightness changes with the hour",
+  "likely_cause": "Eco Solution or a brightness schedule",
+  "first_try": "System, Eco Solution",
+  "next_try": "Look for a light sensor setting",
+  "sources": [
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two times can be stored with two brightness levels."
+  ],
+  "more_sources": [
+   "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf"
+  ]
+ }
+]

@@ -1,0 +1,420 @@
+[
+ {
+  "id": "ldk-prog-any",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-prog-any",
+  "symptom": "Stage does not follow the faders because something was left in the programmer",
+  "likely_cause": "Hand set values beat the playbacks",
+  "first_try": "Press Clear until its light goes out",
+  "next_try": "See each desk's keys",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: programmer",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/programmer.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA2 manual: Clear key",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_key_clear.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "LightShark series manual",
+    "url": "https://www.fullcompass.com/common/files/32916-LightSharkSeriesUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A programmer is a scratch pad on top of the show. Anything touched there stays until somebody clears it. On MagicQ and LightShark the Clear key is lit while it holds something."
+  ],
+  "other_causes": [
+   {
+    "cause": "Another user or a remote has values too",
+    "how_to_tell": "Clear does nothing for one light",
+    "what_to_do": "See the Avolites row"
+   },
+   {
+    "cause": "The light is parked",
+    "how_to_tell": "It ignores Clear and the masters",
+    "what_to_do": "Unpark it"
+   }
+  ],
+  "see_rows": [
+   "ldk-clr-ma",
+   "ldk-clr-avo",
+   "ldk-gm-parked"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/programmer.html",
+   "https://manual.avolites.com/docs/titan-basics/multi-user-operation",
+   "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-parking.htm"
+  ]
+ },
+ {
+  "id": "ldk-clr-ma",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-clr-ma",
+  "symptom": "grandMA2 or grandMA3: Clear pressed once and the lights stay",
+  "likely_cause": "Clear works in steps. The first press only lets go of the selection",
+  "first_try": "Press it three times, or hold it",
+  "next_try": "Not saved? Those values are gone",
+  "sources": [
+   {
+    "title": "grandMA2 manual: Clear key",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_key_clear.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3 manual: Clear key",
+    "url": "https://help.malighting.com/grandMA3/2.2/HTML/key_clear.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "First press drops the selection. Second makes the values inactive. Third empties the programmer. On grandMA2 a two second hold does all of it."
+  ],
+  "more_to_try": [
+   "Look at the programmer before you hold the key. If the operator was half way through a cue, this throws it away."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_key_clear.html"
+  ]
+ },
+ {
+  "id": "ldk-clr-avo",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-clr-avo",
+  "symptom": "Avolites: Clear does not let go of a light",
+  "likely_cause": "The change came from another user's programmer or the phone remote",
+  "first_try": "Hold Clear and pick Clear All Programmers",
+  "next_try": "A cyan dot by the value means another programmer holds it",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: button reference",
+    "url": "https://manual.avolites.com/docs/titan-reference/button-reference",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites Titan manual: multi user operation",
+    "url": "https://manual.avolites.com/docs/titan-basics/multi-user-operation",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each user has a programmer. One press of Clear only empties yours."
+  ],
+  "see_rows": [
+   "ldk-clr-ma"
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/titan-reference/button-reference"
+  ]
+ },
+ {
+  "id": "ldk-clr-ox",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-clr-ox",
+  "symptom": "ONYX: you cleared the programmer by accident",
+  "likely_cause": "Undo brings it back",
+  "first_try": "Press Undo",
+  "next_try": "It does not undo a recording",
+  "sources": [
+   {
+    "title": "ONYX manual: undo",
+    "url": "https://support.obsidiancontrol.com/Content/Onyx_Manual/Programming/Manipulating_Fixtures/Undo.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Undo on ONYX covers the programmer only. If a cue was recorded over, go back to a saved show."
+  ],
+  "see_rows": [
+   "ldk-sv-any"
+  ],
+  "more_sources": [
+   "https://support.obsidiancontrol.com/Content/Onyx_Manual/Programming/Manipulating_Fixtures/Undo.htm"
+  ]
+ },
+ {
+  "id": "ldk-rel-any",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-rel-any",
+  "symptom": "Looks pile up and nobody knows what is running",
+  "likely_cause": "Several playbacks are on at once, some on other pages",
+  "first_try": "Release all, then start one look",
+  "next_try": "Warn people. The stage goes to its default state, which may be dark",
+  "sources": [
+   {
+    "title": "Hog 4 manual: releasing masters",
+    "url": "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-releasing.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA2 manual: adv exec pages",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_adv_exec_pages.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys MagicQ manual: shortcuts",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/shortcuts.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Changing page does not stop what was started on the last page. It only changes what is under your hands."
+  ],
+  "see_rows": [
+   "ldk-m2-page",
+   "ldk-mq-held"
+  ],
+  "more_to_try": [
+   "On grandMA press Off twice for the list of everything that is running.",
+   "On MagicQ, ALT and RELEASE frees playbacks that are held over from another page."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_adv_exec_pages.html",
+   "https://help.malighting.com/grandMA2/en/help/key_exec_running_playbacks.html",
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/shortcuts.html"
+  ]
+ },
+ {
+  "id": "ldk-m2-page",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-m2-page",
+  "symptom": "grandMA2: faders work, buttons are the wrong ones, or the other way round",
+  "likely_cause": "Faders and buttons have their own page numbers",
+  "first_try": "Tap page 1 in the page pool. Both jump",
+  "next_try": "Hold Fd Pg - for faders, or Bt Pg - for buttons, two seconds",
+  "sources": [
+   {
+    "title": "grandMA2 manual: adv exec pages",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_adv_exec_pages.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The page pool marks the fader page with F and the button page with B. They can sit on two different pages."
+  ],
+  "other_causes": [
+   {
+    "cause": "A channel page is on",
+    "how_to_tell": "The F is gray",
+    "what_to_do": "Go back to a normal page"
+   }
+  ],
+  "see_rows": [
+   "ldk-rel-any"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_adv_exec_pages.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-held",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-held",
+  "symptom": "MagicQ: a fader will not take control",
+  "likely_cause": "The show has the level somewhere else. The screen says Pickup",
+  "first_try": "Move the fader the way the arrow points until it catches",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "After a page change the real fader and the stored level can differ. The desk waits until they meet, so nothing jumps."
+  ],
+  "see_rows": [
+   "ldk-ox-yellow"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-ox-yellow",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ox-yellow",
+  "symptom": "ONYX: a playback button flashes yellow, fast",
+  "likely_cause": "The real fader is at a different level than its cuelist",
+  "first_try": "Move the fader to meet it",
+  "next_try": "Slow yellow is different: selected and paused",
+  "sources": [
+   {
+    "title": "ONYX manual: playback status",
+    "url": "https://support.obsidiancontrol.com/Content/Onyx_Manual/Playback/Playback_Status.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The button colors are a map. Dark is empty. Green is fading, or a submaster is on. Red is running. Yellow is selected. Flashing red is a paused fade."
+  ],
+  "see_rows": [
+   "ldk-mq-held"
+  ],
+  "more_sources": [
+   "https://support.obsidiancontrol.com/Content/Onyx_Manual/Playback/Playback_Status.htm"
+  ]
+ },
+ {
+  "id": "ldk-hog-page",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hog-page",
+  "symptom": "Hog 4: the page will not change",
+  "likely_cause": "Guard is on in the page directory",
+  "first_try": "Open the page directory and turn Guard off",
+  "next_try": "Or type Page, the number, Enter",
+  "sources": [
+   {
+    "title": "Hog 4 manual: change page",
+    "url": "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-change_page.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Guard stops a stray touch from changing pages in a show. Turn it back on when you are done."
+  ],
+  "more_sources": [
+   "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-change_page.htm"
+  ]
+ },
+ {
+  "id": "ldk-flash-swap",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-flash-swap",
+  "symptom": "MagicQ: a flash button kills all the other lights",
+  "likely_cause": "ADD/SWAP is on SWAP",
+  "first_try": "Press the button over the Grand Master. Green is add, red is swap",
+  "next_try": "Swap only touches levels, not color or position",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: playback",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/playback.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In add mode a flash adds its look. In swap mode it takes the others away while you hold it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Solo is on, Behringer LC2412",
+    "how_to_tell": "One flash key darkens the rest",
+    "what_to_do": "Solo is set per channel in the desk's setup"
+   }
+  ],
+  "see_rows": [
+   "ldk-avo-keys"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/playback.html",
+   "https://archive.org/download/manualsonline-id-4f4047c0-0615-44d2-a495-1bb316830eea/4f4047c0-0615-44d2-a495-1bb316830eea.pdf"
+  ]
+ },
+ {
+  "id": "ldk-avo-keys",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-avo-keys",
+  "symptom": "Avolites: Select and Flash buttons do odd things",
+  "likely_cause": "A different key profile is loaded",
+  "first_try": "Hold Avo and look at the current key profile",
+  "next_try": "Run and Nightclub are two of the profiles that come with the desk",
+  "sources": [
+   {
+    "title": "Avolites manual: front panel buttons",
+    "url": "https://manual.avolites.com/docs/titan-basics/front-panel-buttons",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites Titan manual: key profiles",
+    "url": "https://manual.avolites.com/docs/system-settings/key-profiles",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites Titan manual: button reference",
+    "url": "https://manual.avolites.com/docs/titan-reference/button-reference",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Profiles change what the gray, blue and black buttons do. The maker's own profiles cannot be edited, so picking one gets you back to known ground."
+  ],
+  "see_rows": [
+   "ldk-flash-swap"
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/system-settings/key-profiles"
+  ]
+ },
+ {
+  "id": "ldk-solo-ma",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-solo-ma",
+  "symptom": "grandMA: one light on, all others off, for no reason",
+  "likely_cause": "Solo is on",
+  "first_try": "Press Solo",
+  "next_try": "Look for Highlight and Freeze too",
+  "sources": [
+   {
+    "title": "grandMA2 manual: key solo",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_key_solo.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA2 manual: key freeze",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_key_freeze.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Solo is a toggle on the desk. It is easy to hit and leaves the cues untouched."
+  ],
+  "more_to_try": [
+   "grandMA2's Freeze key works the same way. Press it again to let go."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_key_solo.html",
+   "https://help.malighting.com/grandMA2/en/help/key_key_freeze.html"
+  ]
+ },
+ {
+  "id": "ldk-panic",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-panic",
+  "symptom": "grandMA3: nothing makes sense before doors",
+  "likely_cause": "Many small settings were changed",
+  "first_try": "Save the show, then run the Panic macro. Not during a show",
+  "next_try": "It switches off every playback, clears the programmer and stops remotes, timecode and agenda",
+  "sources": [
+   {
+    "title": "grandMA3 manual: panic macro",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/ts_panic_macro.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The macro puts general settings back: masters to full, solo and highlight off, world 1, filter 1. The manual warns that it can hit the show hard."
+  ],
+  "see_rows": [
+   "ldk-ma3-clean"
+  ],
+  "when_to_stop": [
+   "Not with an audience in. Everything that is playing goes off."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/ts_panic_macro.html"
+  ]
+ }
+]

@@ -265,10 +265,27 @@ What the screen says or the light does. Type the words into the box to cut the l
 - [Thomann WDMX TRX - DATA green or red](/moving-lights/#mv-lk11) Green is DMX. Red is RDM
 - [W-DMX UglyBox MKII as receiver - Almost always on, a short blink off](/moving-lights/#mv-lk10) Linked, but no DMX present
 
+### Lighting desks
+
+- [Antari HZ-500: "DOOR CLOSED!!" and a beep](/lighting-desks/#ldk-hz-ant5) Open it all the way
+- [Antari HZ-500: "Out Of Order"](/lighting-desks/#ldk-hz-ant6) Clean the mesh over the fan
+- [ETC Paradigm touch panel: stuck on "Unbound" or "Initializing Session State"](/lighting-desks/#ldk-wp-lcd) The house technician can restart the Paradigm processor
+- [Hazebase Bazer: "faulty vaporizer", "vaporizer not present or broken" or "flap open"](/lighting-desks/#ldk-hz-bvap) Off at the wall. The person trained on it checks the cover
+- [MagicQ on a computer: "DEMO MODE" in the title bar](/lighting-desks/#ldk-mq-demo) Playback still works, with DMX over a MagicDMX or the network
+- [ONYX desk: "Reboot and Select proper Boot device"](/lighting-desks/#ldk-ox-boot) Desk off. Move the stick to a white USB 2.0 port. Desk on
+- [ONYX: "Old Firmware Detected"](/lighting-desks/#ldk-ox-fw) Finish the show. Then Menu, Tools, Diagnostic, Firmware Update
+
 ### Screen is black
 
 - [Screen says "No Signal"](/black-screen/#bs-input) Press Source and wait a few seconds
 - [Screen says "Not Supported"](/black-screen/#bs-notsup) Set the laptop to 1080p, 60 Hz
+
+### Projectors, LED walls and TVs by maker
+
+- [Optoma: temperature light flashes, or "FAN LOCKED"](/projectors-led-by-maker/#prj-op-fan) Off. Unplug it
+- [Optoma: temperature light steady, or "TEMPERATURE TOO HIGH"](/projectors-led-by-maker/#prj-op-hot) Clear the air in and out
+- [RGBlink Venus X1Pro: "Buttons are locked!"](/projectors-led-by-maker/#prj-rg-lock) Hold MENU for five seconds
+- [Samsung sign or box: "Not Optimum Mode"](/projectors-led-by-maker/#prj-tv-opt) Lower the resolution or refresh rate
 
 ### Crashed, froze, or will not open
 

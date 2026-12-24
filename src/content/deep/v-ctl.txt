@@ -1,0 +1,912 @@
+@ldk-out-any
+why: A desk shows what it sends. If its own output window has the light at full, the desk is doing its job and the trouble is the output setting, the cable or the light. {ldk-mq-troubleshoot}
+also: Blind mode :: The desk says Blind and your changes never reach the stage :: Turn blind off {ldk-mq-troubleshoot}
+also: Wrong page :: The faders are up but the page is empty :: Go to page 1 {ldk-mq-troubleshoot}
+also: Patch :: Some lights work and some do not :: Compare the patch of a good one and a dead one {ldk-eosnout}
+see: ldk-gm-avo ldk-eos-out ldk-mq-box ldk-m2-page ln-gm ln-blind
+
+@ldk-gm-avo
+why: The maker ships it off so nobody wonders why the stage is dark. So a dead grand master is often a setting and not a broken fader. {ldk-av-playback-contr}
+also: The fader is broken and somebody turned it off :: The setting is off and people here know why :: Leave it off. The manual lists this as a use for the setting {ldk-av-user-settings}
+fix: Any playback fader can be made a master: Record, Create Master, then the Select button of the fader. It stays on the page where it was made. {ldk-av-playback-contr}
+
+@ldk-gm-ma3
+why: A light can be left out of the grand master on purpose. Ask why before you change it. {ldk-m3-dogrand}
+see: ldk-gm-parked
+
+@ldk-gm-parked
+why: Park holds a value on stage whatever the show does. The manual suggests it for work light and for a light with a fault. {ldk-hg-park}
+see: ldk-eos-color
+
+@ldk-bo-ma2
+why: The key and the command behave differently. The key works while it is held. The command stays on until it is switched off, and the key stays lit. {ldk-m2bkey}
+also: B.O. does nothing :: The key is dead but the desk is fine :: The key can be turned off in User Settings {ldk-m2bo}
+see: ln-gm
+
+@ldk-bo-hog
+why: Road Hog 4, HedgeHog 4 and Hoglet 4 use the first master as grand master. Anybody who pulls that fader down darkens the stage. {ldk-hg-grandmaster}
+fix: The GM key's light tells you: dark means the grand master is full, steady means zero, slow flashing means somewhere between. {ldk-hg-grandmaster}
+
+@ldk-bo-cs
+why: Tap Blackout again to bring the light back. There is no fixed blackout key until somebody assigns one. {ldk-csbo}
+see: ldk-cs-masters
+
+@ldk-cs-masters
+why: Those four faders are masters for whatever is written under each one. Cues and playbacks go through them. A channel you set by hand does not. {ldk-csrec}
+see: ldk-bo-cs
+
+@ldk-eos-out
+why: ETC lists these first: faders, Blackout, then the About screen. A desk set to Offline sends nothing. {ldk-eosnout}
+also: You are in the second DMX socket :: The cable is in port 2, which starts as universe 2 :: Move it to port 1, or change the port {ldk-eosnout}
+also: The output count is 0 after an update to version 3 :: About shows 0 and the old version still worked :: Call ETC with the serial number and the log files {ldk-eosv3}
+see: ldk-eos-color ln-gm
+
+@ldk-eos-color
+why: Live shows a level and where it comes from. Find the owner before you fight it with another command. {ldk-eosnout}
+see: ldk-gm-parked
+
+@ldk-eos-led
+why: Many LED lights need constant power as well as DMX. ETC's own advice is to park the channel that feeds them at full. {ldk-eosnout}
+stop: Do not re-plug LED lights into other dimmer outlets to find out. Ask whoever looks after the power. {ldk-eosnout}
+
+@ldk-qq-hold
+why: Lights you picked by hand stay on until Clear. The highest level wins, so a cue at zero cannot pull them down. {ldk-qq-controllingf}
+see: ldk-qq-lvl
+
+@ldk-flx-uni
+why: The sockets are one 5-pin and one 3-pin. On a standard desk they carry the same thing. {ldk-flx}
+fix: Lights that do not support RDM have to be patched by hand before a fader does anything. {ldk-flx}
+fix: Some discharge lights need a lamp on command. A Macros tab shows when you select one. {ldk-flx}
+
+@ldk-prog-any
+why: A programmer is a scratch pad on top of the show. Anything touched there stays until somebody clears it. On MagicQ and LightShark the Clear key is lit while it holds something. {ldk-mq-programmer}
+also: Another user or a remote has values too :: Clear does nothing for one light :: See the Avolites row {ldk-av-multi-user-ope}
+also: The light is parked :: It ignores Clear and the masters :: Unpark it {ldk-hg-park}
+see: ldk-clr-ma ldk-clr-avo ldk-gm-parked
+
+@ldk-clr-ma
+why: First press drops the selection. Second makes the values inactive. Third empties the programmer. On grandMA2 a two second hold does all of it. {ldk-m2clear}
+fix: Look at the programmer before you hold the key. If the operator was half way through a cue, this throws it away. {ldk-m2clear}
+
+@ldk-clr-avo
+why: Each user has a programmer. One press of Clear only empties yours. {ldk-av-button-referen}
+see: ldk-clr-ma
+
+@ldk-clr-ox
+why: Undo on ONYX covers the programmer only. If a cue was recorded over, go back to a saved show. {ldk-oxundo}
+see: ldk-sv-any
+
+@ldk-rel-any
+why: Changing page does not stop what was started on the last page. It only changes what is under your hands. {ldk-m2pages}
+fix: On grandMA press Off twice for the list of everything that is running. {ldk-m2run}
+fix: On MagicQ, ALT and RELEASE frees playbacks that are held over from another page. {ldk-mq-shortcuts}
+see: ldk-m2-page ldk-mq-held
+
+@ldk-m2-page
+why: The page pool marks the fader page with F and the button page with B. They can sit on two different pages. {ldk-m2pages}
+also: A channel page is on :: The F is gray :: Go back to a normal page {ldk-m2pages}
+see: ldk-rel-any
+
+@ldk-mq-held
+why: After a page change the real fader and the stored level can differ. The desk waits until they meet, so nothing jumps. {ldk-mq-troubleshoot}
+see: ldk-ox-yellow
+
+@ldk-ox-yellow
+why: The button colors are a map. Dark is empty. Green is fading, or a submaster is on. Red is running. Yellow is selected. Flashing red is a paused fade. {ldk-oxstat}
+see: ldk-mq-held
+
+@ldk-hog-page
+why: Guard stops a stray touch from changing pages in a show. Turn it back on when you are done. {ldk-hg-changepage}
+
+@ldk-flash-swap
+why: In add mode a flash adds its look. In swap mode it takes the others away while you hold it. {ldk-mq-playback}
+also: Solo is on, Behringer LC2412 :: One flash key darkens the rest :: Solo is set per channel in the desk's setup {ldk-lc2412}
+see: ldk-avo-keys
+
+@ldk-avo-keys
+why: Profiles change what the gray, blue and black buttons do. The maker's own profiles cannot be edited, so picking one gets you back to known ground. {ldk-av-key-profiles}
+see: ldk-flash-swap
+
+@ldk-solo-ma
+why: Solo is a toggle on the desk. It is easy to hit and leaves the cues untouched. {ldk-m2solo}
+fix: grandMA2's Freeze key works the same way. Press it again to let go. {ldk-m2freeze}
+
+@ldk-panic
+why: The macro puts general settings back: masters to full, solo and highlight off, world 1, filter 1. The manual warns that it can hit the show hard. {ldk-m3-panic}
+stop: Not with an audience in. Everything that is playing goes off. {ldk-m3-panic}
+see: ldk-ma3-clean
+
+@ldk-lock-ma3
+why: Desk Lock keeps passers-by off the desk. It has no password. The operator can tell you how in one call. {ldk-m3dl}
+stop: If you do not know whose show it is, do not unlock it in the middle of a set. {ldk-m3dl}
+see: ldk-lock-avo ldk-lock-eos ov-mq-lock
+
+@ldk-lock-avo
+why: Venue Mode is made for staff. It leaves a few looks on the lock screen for when the operator is away. {ldk-av-other-parts-of}
+also: It locks every time it starts :: Nobody touched it today :: Lock on Startup is set in User Settings {ldk-av-user-settings}
+see: ldk-lock-ma3
+
+@ldk-lock-eos
+why: This is a walk-away lock with no password. Hold both keys down. {ldk-eoslock}
+fix: If only the encoders are blank, press any encoder page button. {ldk-eoslock}
+
+@ldk-lock-flx
+why: The lock is under the Z key. The maker says to change the factory PIN, so the one in the manual may not be yours. {ldk-flx}
+fix: If you look after the desk, change the PIN from the factory one and write it down where staff can find it. {ldk-flx}
+
+@ldk-lock-qq
+why: Operator plays the show and changes nothing. Programmer can edit but not touch patch or settings. Admin can do all of it. The level is stored in the show file. {ldk-qq-settingswind}
+see: ldk-qq-lvl
+
+@ldk-qq-lvl
+why: It is the same desk with fewer doors. The show still plays. {ldk-qq-settingswind}
+
+@ldk-bk-ma2
+why: Operators black the screens out so light from the desk does not show from the stage. {ldk-m2bscr}
+see: ds-cs-blank
+
+@ldk-mq-white
+why: The desk's brain has stopped, or the screen cable has come loose. The blue lights tell you which. {ldk-mq-troubleshoot}
+stop: The maker says a qualified service technician opens it, not you. {ldk-mq-troubleshoot}
+fix: Shut it down with the three cursor keys and DBO held, not with the white reset button. {ldk-mq-troubleshoot}
+see: ldk-mq-lines
+
+@ldk-mq-lines
+why: A clean restart starts the graphics again. If it comes back every time, that is a service job. {ldk-mq-troubleshoot}
+see: ldk-mq-white
+
+@ldk-mq-ten
+why: If the screen still shows MagicQ, the show is alive and only the panel is cut off. On MQ100, MQ200 and MQ300 the touch screen dies with it. {ldk-mq-troubleshoot}
+fix: Shut down with the mouse. The panel buttons cannot do it in this state. {ldk-mq-troubleshoot}
+
+@ldk-mq-touch
+why: The maker's list is short: calibrate, test, clean, and check that the metal frame does not press on the glass. {ldk-mq-troubleshoot}
+fix: CTRL, ALT and SHIFT opens the board test mode and closes it again. It shows what each press sends. {ldk-mq-troubleshoot}
+see: ds-avo-touch ldk-av-wet
+
+@ldk-mq-ghost
+why: A folder on a keyboard does this. {ldk-mq-troubleshoot}
+
+@ldk-av-touch
+see: ds-avo-touch ldk-av-wet
+why: Touch Screen Setup lines the touch up with the picture. Dirt or water at the edge can look the same. {ldk-av-the-system-men}
+
+@ldk-av-wet
+why: The manual warns that wet edges upset the touch sensor until they dry. {ldk-av-cleaning-the-c}
+stop: If liquid went into the desk and not only on the glass, turn it off and call service. {ldk-av-cleaning-the-c}
+
+@ldk-av-key
+why: The virtual panel has the desk's own buttons on the screen. The maker suggests it for exactly this. {ldk-avotips}
+
+@ldk-av-ext
+why: It reads like a cable fault. It is the default setting. {ldk-av-external-displ}
+fix: Turn off outputs you do not use. The manual says the desk performs best that way. {ldk-av-external-displ}
+
+@ldk-eos-touch
+why: The maker sets the calibration in the screen itself. ETC says dead spots and ghost touches need a factory setting or a repair. {ldk-eostouch}
+also: Touch works on the wrong screen :: You press left and right reacts :: See the wrong screen row {ldk-eoswrong}
+see: ldk-eos-swap ldk-eos-apex
+
+@ldk-eos-swap
+why: The desk does not know which touch layer belongs to which picture until it is told. {ldk-eoswrong}
+fix: For screens that are swapped left to right, drag the boxes around in the same window. Identify shows which is which. {ldk-eosmon}
+
+@ldk-eos-apex
+why: Apex is the exception. Its screens can be calibrated by hand. The left one is B, the right one is A. {ldk-eosapexcal}
+fix: Have a keyboard and a mouse there. The tool uses the Escape key and a right click. {ldk-eosapexcal}
+
+@ldk-flx-ts
+why: DVI carries the picture. USB carries the touch. {ldk-flx}
+
+@ldk-hog-panel
+why: ETC traces this to the 12 volt plug on the front panel board. {ldk-hfp}
+stop: The repair is inside the desk. It is for a technician. {ldk-hfp}
+
+@ldk-shut-any
+why: ChamSys says cutting the power can damage the files. MA and Avolites say the same thing in their own way: software first, rear switch last. {ldk-m2shut}
+fix: grandMA2: press the power key and answer the save question. {ldk-m2shut}
+fix: MagicQ: QUIT in the Setup window, or hold the three cursor keys and press DBO. {ldk-mq-systemmanage ldk-mq-troubleshoot}
+see: ldk-ups-any ov-mq-boot
+
+@ldk-ups-any
+why: The battery gives you time to close the show. MagicQ shows POWERFAIL and counts down. {ldk-mq-systemmanage}
+stop: The battery is for closing down, not for running the show. {ldk-mq-systemmanage}
+
+@ldk-m2-linux
+why: This is the desk's operating system waiting for a command. The up arrow brings back the last one, which starts the desk. {ldk-m2lin}
+also: It crashes again at once :: The show file is the likely cause :: Type noload after autostart. It starts with an empty show {ldk-m2lin}
+fix: The ultra-light and the replay unit need a keyboard plugged in. {ldk-m2lin}
+see: ldk-ma3-clean
+
+@ldk-ma3-clean
+why: Clean Start boots with no show. If that works, the desk is fine and the show is not. {ldk-m3-clean}
+fix: On Windows there is a separate Clean Start app in the MA Lighting folder. On a Mac hold Option while you open onPC. {ldk-m3-clean}
+see: ov-ma3-back ldk-panic
+
+@ldk-ma3-wing
+why: MA lists damaged ports and cables first, then updates and power settings on the computer. {ldk-m3-noconn}
+see: ds-ma3-onpc
+
+@ldk-mq-grub
+why: The menu is waiting for somebody to say what to start. {ldk-mq-troubleshoot}
+see: ldk-shut-any
+
+@ldk-mq-80
+why: The desk forgot which screen to use. An outside monitor still gets a picture. {ldk-mq-troubleshoot}
+
+@ldk-mq-rec
+why: Recovery puts the system back. On the MQ50 the format step erases the show files, because they live on that memory. {ldk-mq-troubleshoot}
+fix: MQ40 and MQ60 have their own key combination. It is in the same manual page. {ldk-mq-troubleshoot}
+stop: If there is no copy of the show anywhere else, stop and call support. {ldk-mq-troubleshoot}
+
+@ldk-cs-off
+why: A tiny break in the 12 volts trips a guard in the desk. It will not start again until the plug has been fully out. {ldk-cspwr}
+see: ldk-cs-loop
+
+@ldk-cs-loop
+why: The desk trips over its show data at start-up. ETC's fix is to erase that data from a service menu. Shows on a USB stick are safe. {ldk-csloop}
+stop: If the only copy of the show is in the desk, talk to ETC before you erase anything. {ldk-csloop}
+
+@ldk-hog-frz
+why: The desk runs as several programs. Often only the desktop or an editor dies and playback goes on. {ldk-hg-crash}
+fix: The editor vanishes when you kill it. Open the programmer again and it is back. {ldk-hg-crash}
+
+@ldk-hog-out
+why: Not found means a cable inside. Offline means Run Processor is off in the start window's control panel. {ldk-hg-nodmx}
+also: The patch :: Everything says active :: Check the lights are on the right universe {ldk-hg-nodmx}
+stop: A widget that is not found is a job inside the desk. Send it to service. {ldk-hg-nodmx}
+
+@ldk-ox-boot
+why: The install starts from a blue USB 3.0 port. If that fails, the maker says to use a white one. {ldk-oxos}
+stop: Installing the desk's system deletes every show on it. Copy them off first. {ldk-oxos}
+
+@ldk-ox-fw
+why: It is a warning. The maker advises the update after every new ONYX version. {ldk-oxfw}
+
+@ldk-flx-start
+why: The manual goes in steps: USB out, read the messages, save the desk state for support, and wiping comes last. {ldk-flx}
+fix: Only use the power supply that came with the desk. Another one with the same plug can be wrong. {ldk-flx}
+
+@ldk-av-panel
+why: The computer keeps running. Only the panel starts again, but the light goes out for that time. {ldk-av-tiger-touch}
+
+@ldk-auto-any
+why: Small desks have a Music button. Big ones have a calendar, timecode and remote inputs. All of them run a show with no hands. {ldk-obey40}
+also: A calendar :: It happens at the same time each day :: Look for the agenda {ldk-m3-agenda}
+also: Another desk or an app :: It stops when the network cable is out :: Find the other one {ldk-mq-troubleshoot}
+see: ldk-auto-ag ldk-auto-tc ldk-auto-small ldk-mq-art
+
+@ldk-auto-ag
+why: The agenda can run any command by date, time or sunset. On grandMA3 that includes shutting the desk down. {ldk-m2ag ldk-m3-agenda}
+
+@ldk-auto-tc
+why: Timecode can come in as sound, MIDI or over the network, so there may be nothing to see on the desk itself. {ldk-m3-timecode}
+see: ldk-auto-any
+
+@ldk-auto-small
+why: These desks share a layout under many names. The Music and Auto buttons are toggles with a light or a word on the display. {ldk-obey40}
+see: ldk-small-dark
+
+@ldk-lc-hold
+why: Hold freezes the output so you can set up the next look in secret. {ldk-lc2412}
+
+@ldk-lc-p
+why: In preset mode both rows of faders run the same channels and memories are out of reach. {ldk-lc2412}
+
+@ldk-small-dark
+why: The ADJ one always wakes up in blackout. Eurolite's own fault table has one line for no output, and it is this. {ldk-dmxop}
+see: ldk-ob-pol ldk-auto-small
+
+@ldk-ob-pol
+why: The switch sits next to the DMX socket and changes the polarity for everything the desk drives. {ldk-obey40}
+see: ldk-small-dark
+
+@ldk-ob-odd
+why: Faders can be given other channels or turned round. The manual says a reset clears odd behavior. {ldk-obey40}
+stop: The reset is hidden behind two buttons at power on. Write down or photograph what the scenes are first. {ldk-obey40}
+
+@ldk-ob4-one
+why: Every fixture has its own mode on this desk, so buttons act on what is selected. {ldk-obey4}
+fix: Double tap Strobe stops all strobing. {ldk-obey4}
+
+@ldk-ob4-snd
+why: The microphone moves steps along. Modes with nothing to step through ignore it. {ldk-obey4}
+also: The white fader keeps a light on :: Colors change and white stays :: White has its own fader. Pull it down {ldk-obey4}
+
+@ldk-wp-stk
+why: The show lives on the card. No card, no show. {ldk-stde3}
+see: ldk-wp-msg ldk-wp-touch
+
+@ldk-wp-msg
+why: INIT SD or NO SD CARD: it finds no card. DATA ERROR: it reads the card but not what is on it. EMPTY SD: nothing on it. CAPSENS: the touch chip. ERROR and a number: write the show again. RTC QUARTZ: contact support. {ldk-stde3}
+
+@ldk-wp-touch
+why: The touch plate sets itself at power on. A hand or loose cable behind it gives a false start. {ldk-stde3}
+stop: The wall box may hold other wiring. Whoever looks after the building's electrics opens it. {ldk-stde3}
+
+@ldk-wp-uni
+why: ETC splits it the same way. One panel is wiring or the panel. All of them is the processor in the rack. {ldk-uns}
+stop: The panel wiring is for the installer. Do not pull it out of the wall. {ldk-uns}
+see: ldk-wp-lcd
+
+@ldk-wp-lcd
+why: The panel lost its processor and fails to get back about half the time. {ldk-plcd}
+stop: The processor often runs the house lights. Nobody restarts it with a crowd in the room. {ldk-plcd}
+
+@ldk-ls-wifi
+why: Only the picture travels over WiFi. DMX never does, so the lights keep going. {ldk-lshark}
+fix: The first password is printed in the manual. If nobody changed it, change it in the Network tab. {ldk-lshark}
+
+@ldk-sv-any
+why: A copy costs a minute. Then a mistake is only a mistake in your copy. {ldk-mq-systemmanage}
+fix: Hog 4: Setup, Shows, Current Show, Backup. The file gets _bck on its name. {ldk-hg-backingup}
+fix: Avolites: tap Disk twice saves at once. {ldk-avotips}
+fix: grandMA2: press Backup twice for a quick save. It keeps ten old ones. {ldk-m2save}
+see: ov-ma3-back ov-mq-back ov-avo-old ldk-sv-stick
+
+@ldk-sv-stick
+why: MA calls these good advice and not hard rules. They come from limits in different versions. {ldk-m2usb}
+fix: If a save gives an error on QuickQ, try another stick. {ldk-qq-filemanageme}
+
+@ldk-sv-new
+why: Avolites says an older show opens in newer software and the other way round is not supported. grandMA3 has the same limit. {ldk-av-loading-and-sa}
+also: It is a 500ML show from version 1 :: Strand 500ML on 2.15 :: Version 1 shows need the desk taken back to version 1.21 {ldk-lp500}
+see: ov-ma3-newer ldk-m2-to3
+
+@ldk-m2-to3
+why: Patch, presets, groups, cues and pages come over. Effects are turned into something new and need a look. {ldk-m2save3}
+stop: Do it days before, not on the day. {ldk-m2save3}
+
+@ldk-av-few
+why: The desk cannot be stretched by joining two of them. The limit belongs to the system. {ldk-av-dmx-output-map}
+see: ldk-ma-param ldk-mq-demo
+
+@ldk-av-art
+why: A new show makes 16 lines and ties them to XLR, Art-Net and sACN, with Art-Net switched off. {ldk-av-dmx-output-map}
+see: ds-ma3-enable
+
+@ldk-av-wipe
+why: New Show and Wipe do the same thing. The old show is still on the drive if it was saved. {ldk-av-clearing-the-c}
+see: ov-avo-old
+
+@ldk-qq-reset
+why: ChamSys says it should not be needed unless support asks for it. {ldk-qq-factoryreset}
+fix: On a QuickQ Rack the reset keeps the shows and turns WiFi off. {ldk-qq-factoryreset}
+
+@ldk-ma-param
+why: MA counts attributes, not DMX channels. Pan and pan fine count as one. onPC on its own has none until MA hardware is plugged in. {ldk-m2par}
+see: ds-ma3-onpc ldk-av-few
+
+@ldk-mq-demo
+why: Demo mode limits extras and not the show. Timed events, the phone app and start-up playbacks need more. {ldk-mq-magicqpc}
+
+@ldk-mq-uni
+why: The Outputs window shows what would go out. The DMX I/O view decides if it does. {ldk-mq-troubleshoot}
+stop: Ramp moves everything on that universe. Clear the stage first. {ldk-mq-troubleshoot}
+see: ds-cs-enable
+
+@ldk-mq-box
+why: The status box says why nothing comes out. Read it before you touch cables. {ldk-mq-troubleshoot}
+fix: DMXTest means somebody left the test pattern on in DMX I/O. {ldk-mq-troubleshoot}
+see: ldk-mq-art ldk-mq-net ldk-out-any
+
+@ldk-mq-net
+why: Net Dis means the show wants the network and the port is off. Inv Net means the address does not fit the network it is set to. {ldk-mq-troubleshoot}
+see: ldk-mq-art
+
+@ldk-mq-art
+why: Two senders on one universe make lights flicker or jump between two looks. {ldk-mq-troubleshoot}
+see: ldk-ho-two
+
+@ldk-mq-emerg
+why: Many rooms are built so that a visiting desk takes the lights by being plugged in. It is a feature. {ldk-mq-troubleshoot}
+see: ldk-ho-two
+
+@ldk-m2-errn
+why: Error numbers belong to the command you typed and not to the state of the desk. The show goes on. {ldk-m2err}
+fix: The full list runs from 0 to 71. 20 is another user doing the same thing. 23 is a file it cannot find. {ldk-m2err}
+see: ldk-m2-user
+
+@ldk-m2-user
+why: Every show starts with a Guest who can do little and an Administrator who can do all. Working shows often have more users. {ldk-m2login}
+
+@ldk-m2-coll
+why: The network split in two and has come back together. Each half has its own version of the show. {ldk-m2coll}
+fix: If you are not sure, Leave Session. You can save your part and bring pieces back later. {ldk-m2coll}
+stop: One person decides, after talking. The window waits. {ldk-m2coll}
+
+@ldk-ma3-msg
+why: Tap it and it opens the message center. Alerts are for critical events. Green is the desk talking to itself. {ldk-m3-msg}
+
+@ldk-ma3-sess
+why: Only the master sends DMX over the network. The others wait. If a desk drops out, the rest act after five seconds. {ldk-m3-sess}
+see: ldk-ma3-wing
+
+@ldk-ho-two
+why: Agree who sends. The desk that is not in use must have its network output off, or its DMX cable out. {ldk-mq-troubleshoot}
+fix: ONYX: on a second desk in X-Net, turn Art-Net and sACN output off, or there is a conflict. {ldk-oxxnet}
+see: ldk-mq-art ldk-mq-emerg
+
+@ldk-ho-ox
+why: The two desks share the show, not the output. Both need the same licenses for full output. {ldk-oxxnet}
+
+@ldk-ho-avo
+why: Takeover makes the backup the master and it sends DMX at once. The old master goes quiet. {ldk-av-multi-user-ope}
+also: Takeover works, some lights stay dead :: The backup has fewer output lines :: Only its own number goes out {ldk-av-linking-consol}
+
+@ldk-app-ma2
+why: The built-in Administrator cannot log in from a browser. Make a user for it. {ldk-m2web}
+see: ldk-app-ma3
+
+@ldk-app-ma3
+why: It logs in as a user called Remote. Admin and Guest cannot log in from a browser. Up to five devices can use one desk. {ldk-m3-webr}
+
+@ldk-app-flx
+why: On a big shared network a firewall can block it. The maker wants a small network used for lighting only. {ldk-flx}
+
+@ldk-app-ox
+why: Change the passcode from the default. It is there to keep casual users out. {ldk-oxrem}
+
+@ldk-app-qq
+why: Racks leave the factory with WiFi off, and a factory reset turns it off again. {ldk-qq-gettingstart ldk-qq-factoryreset}
+fix: On a QuickQ console tap the WiFi icon in the top bar and turn Status on. {ldk-qq-gettingstart}
+
+@ldk-las-en
+why: The makers did this so nobody fires a laser at people setting up. Turning it on is the operator's decision. {ldk-pqen}
+stop: If you are not the person responsible for the laser, stop here. {ldk-pqen}
+see: ldk-las-fb4
+
+@ldk-las-fb4
+why: In ILDA, DMX, Art-Net or autoplay mode the FB4 listens to something else. BEYOND can still list it under FB4 Settings and change the mode there. {ldk-pfb4 ldk-pfbs}
+also: Old software :: A newer version finds it at once :: Update. A user on the maker's forum fixed one that way {ldk-pfor1}
+also: Computer and FB4 in different address ranges :: One was set by hand :: Set both to automatic, or both by hand in the same range {ldk-pbynet}
+see: ldk-las-led ldk-las-lag
+
+@ldk-las-led
+why: A yellow light that never changes from blinking is worth a note. In one forum report the working units were steady and the lost one blinked. {ldk-pfb4 ldk-pfor1}
+
+@ldk-las-lag
+why: The frames are worked out laser by laser. When the computer runs out of time, the last in line suffer. {ldk-pbynet}
+see: ldk-las-fb4
+
+@ldk-las-esc
+why: Blackout in the program stops the cues. It is not a safety device. {ldk-pqbo}
+stop: Anybody in a beam, anything odd: the emergency stop, every time. {ldk-pqbo}
+
+@ldk-las-cube
+why: The phone needs location access for Bluetooth. Other phones that are paired nearby get in the way. {ldk-lwcube}
+also: The laser is in safety mode :: After an emergency stop or an error :: It is meant to stay off. The operator finds out why first {ldk-lwcube}
+
+@ldk-hz-refill
+why: The machine gives up after a set time. An empty bottle is the common one. A blocked filter on the tube does the same. {ldk-mdgone}
+
+@ldk-hz-plow
+why: It means the machine did not reach pressure in time. Closed valve, empty bottle, the wrong kind of CO2 bottle, or a leak. {ldk-mdgone}
+stop: Gas bottles are for whoever is trained on them. A leak of CO2 or nitrogen in a small room can suffocate people. {ldk-mdgone}
+see: hz-ice
+
+@ldk-hz-phigh
+why: The manual names a stuck valve, a partly clogged heater and bottles that give liquid CO2. {ldk-mdgone}
+stop: Do not adjust the regulator yourself unless that is your job. {ldk-mdgone}
+
+@ldk-hz-mheat
+why: These watch the hot parts. One restart tells you if it was a hiccup. {ldk-mdgone}
+
+@ldk-hz-pcb
+why: Sun, a road case with the lid half shut, or a spot beside an amp rack will do it. {ldk-mdgone}
+
+@ldk-hz-lk4
+why: The heater switches itself off and the machine cools down. That is the guard doing its job. {ldk-uniq}
+see: ldk-hz-lk8
+
+@ldk-hz-lk8
+why: Neither one is cured by a restart. The maker wants the machine back. {ldk-uniq}
+
+@ldk-hz-bvap
+why: With the flap open the machine cuts the power to the hot part on purpose. {ldk-baz}
+stop: Leave the cover switch alone. Shut the cover properly. {ldk-baz}
+
+@ldk-hz-jout
+why: The machine shuts down by itself so the pump does not run dry. Priming after the refill clears the message. {ldk-zr}
+see: ldk-hz-hes hz-empty
+
+@ldk-hz-jerr
+why: The manual gives the user no fix for these. HEAT, READY and DMX are normal: warming, ready, and waiting for the desk. {ldk-zr}
+
+@ldk-hz-ant1
+why: It makes no haze with the cover shut, so it cannot cook itself. {ldk-hz1000}
+see: ldk-hz-ant5
+
+@ldk-hz-ant5
+why: The door is where the haze and heat go out. The machine stops until it is open. {ldk-hz500}
+
+@ldk-hz-ant6
+why: It reads like the end of the machine. It is a heat cut-out. {ldk-hz500}
+
+@ldk-hz-chv
+why: For flashing red the manual says to tilt the machine 45 degrees so the bubble can move. After ten tries, call Chauvet. {ldk-ch2d}
+stop: The nozzle is hot. If you do not know the machine, wait for somebody who does. {ldk-ch2d}
+see: ldk-hz-chb hz-warm
+
+@ldk-hz-chb
+why: Blue means the machine thinks it is ready. So the fluid path is the suspect. {ldk-ch2d}
+see: ldk-hz-chv hz-spit
+
+@ldk-hz-hes
+why: ETC gives this order. If it stays, the tube has a bubble where the sensor sits. {ldk-fqsens}
+stop: The last step matters. Without the sensor the pump can run dry. {ldk-fqsens}
+
+@prj-ep-hot
+why: Orange and flashing is the warning. Red and steady is the shut down that follows it. {prj-ep485}
+fix: High up in the mountains, turn on High Altitude Mode in the menu. {prj-ep485}
+see: prj-ep-off prj-ep-hc
+
+@prj-ep-off
+why: The shut down saves the projector. Turning it back on hot only trips it again. {prj-ep485}
+stop: Do not keep restarting it to get through the show. {prj-ep485}
+see: ov-pj-hot prj-ep-hot
+
+@prj-ep-lamp
+why: Epson asks for a check of the lamp, then the vents and filter, then a call. {prj-ep485}
+stop: Projector lamps can hold mercury. If one has broken, leave the pieces alone and call service. {prj-acer}
+see: prj-ep-old ov-pj-lamp
+
+@prj-ep-old
+why: Old lamps can break. That is why it asks before the light is gone. {prj-ep485}
+
+@prj-ep-fan
+why: Nothing you clean fixes this one. {prj-ep485}
+
+@prj-ep-win
+why: Sensors watch the space in front of the light. A garland or a cable is enough. {prj-ep485}
+
+@prj-ep-hc
+why: This model speaks in blue and orange. There is no red, so the general Epson rows do not fit it. {prj-ep2040}
+also: Temp flashes orange and the power light flashes blue :: The picture is still on :: It is only a warning. Clear the vents {prj-ep2040}
+also: Lamp and Temp both steady orange :: The power light is off :: A power fault. Unplug it and call Epson {prj-ep2040}
+see: prj-ep-off
+
+@prj-ep-las
+why: On this type the Status light flashes blue when something is wrong, and the other lights say what. {prj-ep30}
+also: Laser and Temp both flash orange :: Status flashes blue :: The shutter has failed. Service {prj-ep30}
+also: Laser and Temp both steady orange :: Status flashes blue :: The lens is missing or not read {prj-ep30}
+stop: There is laser light inside. No covers off. {prj-ep30}
+see: prj-ep-shut prj-ep-lens
+
+@prj-ep-lens
+why: It often follows a lens change or a move. {prj-ep30}
+stop: A big lens over people's heads is a job for a rigger or the technician. {prj-ep30}
+
+@prj-ep-shut
+why: Everything is healthy. Somebody hid the picture. {prj-ep30}
+
+@prj-ep-flt
+see: prj-ep-las
+why: Haze fluid and dust pack a filter fast in a club. Check it often. {prj-ep30}
+
+@prj-ep-110
+why: It is not a fault. The projector turns the laser down to suit the outlet. {prj-ep20}
+stop: No adapters. A different voltage is the electrician's work. {prj-ep20}
+
+@prj-pan-code
+why: The manual warns that the symbol can differ from the real defect. It is a clue for the dealer. {prj-panrq7}
+see: prj-pan-heat prj-pan-f prj-pan-volt
+
+@prj-pan-heat
+why: 200 and 300 are the air going in. 201 and 301 are the air coming out, so look for something behind it. {prj-panrq7}
+
+@prj-pan-volt
+why: Long extension leads and a circuit shared with fog machines pull the voltage down. {prj-panrq7}
+stop: Do not swap plugs or breakers to get round it. {prj-panrq7}
+
+@prj-pan-f
+why: One restart rules out a hiccup. If the code comes back, the part has to be looked at. {prj-panrq7}
+
+@prj-pan-u04
+see: prj-pan-lmp
+why: Older four lamp projectors use a different list than the newer lasers. Look at the model before you use a table. {prj-pan12k}
+
+@prj-pan-lmp
+why: The other three still give a picture, only dimmer. {prj-pan12k}
+also: U41 to U44 :: The picture is fine :: That lamp is due for change {prj-pan12k}
+also: U61 to U64 :: The picture is fine :: That lamp is past its limit. Change it now {prj-pan12k}
+also: U71 to U74 or U91 :: After somebody changed a lamp :: The lamp or its cover is not in right {prj-pan12k}
+
+@prj-bar-red
+why: The ERR light says the same: red going on and off is an error, orange is a warning. {prj-budx32}
+see: prj-bar-shut prj-bar-src
+
+@prj-bar-shut
+why: The projector is fine. Warn anybody near the lens before you open it. {prj-budx32}
+
+@prj-bar-src
+why: Orange is economy mode, green is normal, and green with orange is constant light mode. None of those is a fault. {prj-budx32}
+
+@prj-chr-yel
+why: Christie's examples are a filter that needs changing, a pump, or a fan at full speed because the laser drivers are hot. {prj-chhs}
+see: prj-chr-red
+
+@prj-chr-red
+why: The examples in the manual are a fan, too much heat, a filter fitted wrongly, or the color wheel. You can check two of those. {prj-chhs}
+
+@prj-chr-mag
+why: On, healthy and dark. Only the shutter hides the picture. {prj-chhs}
+
+@prj-chr-blu
+why: The fans are still taking heat away. Steady blue is standby. {prj-chhs}
+
+@prj-nec-lock
+why: The orange light comes on as you press. The projector heard you and is not allowed to act. {prj-necpa2}
+
+@prj-nec-eco
+see: prj-nec-red
+why: It gives up light to stay on. This is the last step before it stops. {prj-necpa2}
+
+@prj-nec-red
+why: The guard inside trips when it is too hot or too cold. The manual asks for about an hour, not five minutes. {prj-necpa2}
+stop: If POWER is steady red, that is a service call. Note all four lights. {prj-necpa2}
+
+@prj-nec-lens
+why: It belongs after a lens change. Without it, focus and zoom may not reach their best. {prj-necpa2}
+
+@prj-sny-2
+why: Count the flashes and look at the second light. If both flash, it is heat and not the cover. {prj-snphz51}
+see: prj-sny-hot prj-sny-3 prj-sny-fhz
+
+@prj-sny-3
+why: A full power off is Sony's one step for this. {prj-snphz51}
+
+@prj-sny-hot
+see: prj-sny-2
+why: Both together is Sony's way to say heat. {prj-snphz51}
+
+@prj-sny-fhz
+why: Eight flashes means the projector does not see the lens locked. {prj-snfhz85}
+stop: A hanging projector is worked on by the person who hung it. {prj-snfhz85}
+
+@prj-sny-gtz
+why: There is an impact sensor in it. If it happened on the truck, tell the people who moved it. {prj-sngtz}
+
+@prj-oth-other
+why: Epson and Sony both print the same line under their tables: an unknown pattern means unplug and call. {prj-ep30}
+
+@prj-op-lamp
+why: The LAMP light is the one with the news. Power flashing only says it stopped. {prj-op1}
+see: prj-op-fan prj-op-hot prj-vs-ps
+
+@prj-op-fan
+why: Flashing is the fan. Steady is heat. Same light, two answers. {prj-op1}
+
+@prj-op-hot
+why: The projector turns itself off. Give it time and air before you try again. {prj-op1}
+
+@prj-vs-ps
+why: It is the same code as Optoma's. A steady light source light is the lamp. {prj-vsps}
+
+@prj-vs-off
+why: ViewSonic says a sudden shut down is most often the heat guard. {prj-vshot}
+
+@prj-ac-hot
+why: Check with your model's manual. The table is for the H6815 family. {prj-acer}
+
+@prj-bq-light
+why: POWER green with LIGHT orange is the calm one. LIGHT red alone is a light source fault. {prj-bqlu}
+see: prj-bq-wheel prj-bq-temp
+
+@prj-bq-wheel
+why: The wheels make the colors. If one does not turn, the light stays off. {prj-bqlu}
+
+@prj-bq-temp
+why: The table lists six fans, each with its own pair of lights. For all of them the answer is service. {prj-bqlu}
+
+@prj-cn-lens
+see: prj-cn-four
+why: Canon treats a second time as a fault in the projector. {prj-canon}
+
+@prj-cn-four
+why: STATUS steady red is a system error. Same steps: five minutes, one try, then service. {prj-canon}
+
+@prj-viv-n
+why: Power two is the main chip. Four is the laser driver or a sensor. Eight is the picture chip. Nine is a wheel. {prj-vivled}
+see: prj-viv-temp prj-viv-open
+
+@prj-viv-temp
+why: Five sensors watch five spots. The maker's note says to call if TEMP stays on after a restart. {prj-vivled}
+
+@prj-viv-open
+why: A guard on the case keeps the laser off. Leave the guard alone. {prj-vivled}
+
+@prj-pj-unp
+why: Several makers allow one restart. If it repeats, they all say service. {prj-vivled}
+
+@prj-nv-inb
+why: Steady blue is a live input. Flashing blue is chosen and silent. White is not connected or not right. {prj-vx1kc}
+see: prj-nv-vx6 vs-led-black
+
+@prj-nv-vx6
+why: On is a live input in use. Off is nothing there, or not used. {prj-vx6}
+see: prj-nv-inb
+
+@prj-nv-frz
+why: The same menu has Freeze, Black Out and Test Pattern. One press on FN does whatever somebody set it to do. {prj-vx6}
+
+@prj-nv-test
+why: The manual says the test pattern is not available while one of them is on. {prj-vx1kc}
+see: prj-nv-frz
+
+@prj-nv-lock
+why: The same press locks and unlocks. It is there so nobody bumps a button in a show. {prj-vx1kc}
+see: prj-hu-lock prj-rg-lock
+
+@prj-nv-rst
+why: The box holds the map of the wall. Without it the picture is scrambled, even when every panel is fine. {prj-vx6}
+
+@prj-br-blk
+why: Both are front panel buttons that switch on and off. {prj-brom}
+see: prj-br-hot prj-br-rst
+
+@prj-br-hot
+why: Blinking is your chance. Open the rack doors and check its fans. {prj-brom}
+
+@prj-br-rst
+why: Copy the project to a stick before anybody goes near that button. {prj-brom}
+
+@prj-br-yel
+why: It is a "here I am" light, not a fault. {prj-brom}
+
+@prj-rg-lock
+why: The message tells you the key and the time. {prj-rgx1}
+
+@prj-rg-red
+see: prj-rg-blk
+why: Steady is good. Flashing on the input you want means the cable, the source or its format. {prj-rgx1}
+
+@prj-rg-blk
+why: It is one key for a fast black. Lit is on. {prj-rgx1}
+
+@prj-mg-frz
+why: Freeze lets go by itself when you change input or the signal drops. {prj-mag500}
+
+@prj-hu-lock
+see: prj-nv-lock
+
+@prj-hu-blk
+why: It is a single key for a fast black on stage. It is easy to touch. {prj-huvp}
+see: prj-hu-lock
+
+@prj-rc-off
+why: D1 is power. If it is dark and the next cabinet is lit, the fault is that cabinet's supply. {prj-cl75b}
+stop: The supply has mains in it. Only the trained person opens the cabinet. {prj-cl75b}
+see: prj-rc-sig prj-rc-find
+
+@prj-rc-sig
+why: Normal is one flash per second on the newer card. An older version flashes quickly, five to ten times a second. {prj-cl75b prj-cl75b2}
+also: Four flashes a second :: The picture is fine :: It runs on the backup loop. The main cable is broken somewhere {prj-cl75b}
+
+@prj-rc-test
+why: The card makes the colors itself, so the cable and the box are out of the picture. {prj-cl75b2}
+stop: The button is inside the cabinet. Leave it to the wall technician. {prj-cl75b2}
+
+@prj-ln-green
+why: Without a multifunction board, that button does not cut the power. It cuts the picture going out, and the green light shows it. {prj-linset}
+see: vs-led-green
+
+@prj-hu-both
+why: Red steady with green flashing is healthy. This table is from a dealer, and the maker's sheet for the C15 only names the lights. {prj-huunify prj-huc15}
+see: prj-hu-red prj-hu-fw
+
+@prj-hu-zero
+why: A wall at zero brightness looks just like a dead one. {prj-huunify}
+see: prj-hu-both
+
+@prj-tv-15
+why: LG calls it No Signal Power Off, 15 minutes. Samsung uses 10 to 15 minutes. Panasonic uses 10. The name is nearly the same on all of them. {prj-lgs1}
+see: prj-tv-4h prj-tv-blink ov-tv-off
+
+@prj-tv-4h
+why: LG's version waits four hours. Signs run for days with nobody near, so it should be off. {prj-lgs1}
+see: prj-tv-15 prj-tv-sched
+
+@prj-tv-sched
+see: prj-tv-4h
+why: The last tenant's opening hours can still be in there. {prj-phq}
+
+@prj-tv-blink
+see: prj-tv-15
+why: The screen follows the computer. Turn off sleep on the computer. {prj-ssg}
+
+@prj-tv-src
+why: When the main source drops, it looks for another. That is good for backup and bad for a loose plug. {prj-ssg}
+see: prj-ph-inp
+
+@prj-ph-inp
+see: prj-tv-src
+
+@prj-tv-opt
+why: The screen is fine. The message goes when the signal fits. {prj-ssg}
+
+@prj-tv-test
+why: This is Samsung's own test. A screen that can write a message can show a picture. {prj-ssg}
+
+@prj-sm-lock
+why: The lock stops people in the bar from changing things. Button Lock is a second one, for the keys on the screen. {prj-ssg}
+fix: If you run the screen, change the PIN from the factory one and write it down. {prj-ssg}
+see: prj-lg-lock prj-pa-lock prj-ph-lock
+
+@prj-lg-lock
+why: There are separate locks for menu, remote, keys and USB. A dead remote with good keys means the remote lock. {prj-lgs1}
+fix: Holding the Settings key ten seconds brings up the password box. {prj-lgs1}
+see: prj-lg-usb
+
+@prj-lg-usb
+see: prj-tv-usb prj-lg-lock
+
+@prj-ph-lock
+why: Signs in a row pass the remote signal along by cable. One forgotten plug makes the front deaf. {prj-phq}
+
+@prj-ph-red
+why: Steady red is standby. Amber is power saving. Green is on. Only blinking red is bad. {prj-phq}
+
+@prj-pa-lock
+why: The two locks are separate. Each can cover everything, or leave volume or power working. {prj-panpd}
+see: prj-sm-lock
+
+@prj-sn-pro
+why: Sony says so in plain words: forget the PIN and the mode stays. Keep it with the building's papers. {prj-snlock}
+
+@prj-sn-wake
+why: It wakes when HDMI is connected, and can turn off when it goes away. Useful for a lectern, strange behind a bar. {prj-snhg}
+
+@prj-ht-vol
+why: Hotel sets keep their own hidden menu for the owner. The remote's normal menu does not show these. {prj-sshg}
+see: prj-ht-src prj-ht-lg
+
+@prj-ht-src
+see: prj-ht-vol
+
+@prj-ht-lg
+why: The mode carries a start volume, a top volume and rules for the remote and the keys. {prj-lgcom}
+fix: With both locks on Block All, the set must be told to start when it gets power. Else nothing can turn it on. {prj-lgcom}
+see: prj-ht-vol
+
+@prj-tv-usb
+why: LG's list for its screen saver clips is MP4, AVI, FLV, MKV, MPEG and TS. What is inside an MP4 also matters. {prj-lgs1}
+see: prj-lg-usb
+
+@prj-tv-burn
+why: On LCD some of it fades. Philips warns it can be for good. Samsung does not cover it under warranty. {prj-ssg}
+fix: LG calls the tools ISM Method. Orbiter moves the picture a few pixels. {prj-lgs1}
+see: prj-tv-oled ov-tv-lg
+
+@prj-tv-oled
+why: A few lines on the screen while it runs are normal. If the power comes or goes in the middle, it may not work. {prj-lgs2}
+fix: LG gives a daily limit for this type: 18 hours for the 55 inch and 12 for the 65 inch. {prj-lgs2}
+see: prj-tv-burn
+
+@prj-tv-energy
+why: Two times can be stored with two brightness levels. {prj-ssg}
+
+@prj-tc-usb
+why: HDMI carries the picture. Touch goes back to the computer on its own cable. {prj-ssg}
+see: prj-tc-bq prj-tc-sm prj-tc-off
+
+@prj-tc-bq
+why: The number on the USB must match the number on the picture. Your model may have fewer. {prj-bqtou}
+
+@prj-tc-off
+why: Touch is measured on the glass. Bars at the sides shift everything. {prj-smgx}
+fix: On a BenQ with Windows, search for Calibrate and pick the entry for pen or touch input. It saves to that laptop. {prj-bqcal}
+
+@prj-tc-dirt
+why: SMART says to take away infrared sources, such as arc lights and desk lamps. Stage light can blind the sensors the same way. {prj-smgx}
+
+@prj-tc-sm
+why: No light is no power. Steady green is fine. {prj-sm800}
+see: prj-tc-usb
+
+@prj-tc-smoff
+why: Red and blank is standby, press Power. Blue and blank means it is on and gets no picture. {prj-smgx}
+see: prj-tc-smb
+
+@prj-tc-smb
+why: If the home screen shows, the panel is fine and the fault is on the input. {prj-smgx}

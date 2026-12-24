@@ -1,0 +1,482 @@
+[
+ {
+  "id": "prj-bar-red",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-bar-red",
+  "symptom": "Barco UDX: standby button blinks red",
+  "likely_cause": "An error",
+  "first_try": "Read the message in its menu or on the touch panel",
+  "next_try": "One restart, then service",
+  "sources": [
+   {
+    "title": "Barco UDX 4K32 user manual",
+    "url": "https://www.rentex.com/wp-content/uploads/2017/06/Barco-UDX-4K32-User-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The ERR light says the same: red going on and off is an error, orange is a warning."
+  ],
+  "see_rows": [
+   "prj-bar-shut",
+   "prj-bar-src"
+  ],
+  "more_sources": [
+   "https://www.rentex.com/wp-content/uploads/2017/06/Barco-UDX-4K32-User-Manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-bar-shut",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-bar-shut",
+  "symptom": "Barco UDX: on, no picture, the shutter button is red",
+  "likely_cause": "The shutter is closed",
+  "first_try": "Press it. White means open",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Barco UDX 4K32 user manual",
+    "url": "https://www.rentex.com/wp-content/uploads/2017/06/Barco-UDX-4K32-User-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The projector is fine. Warn anybody near the lens before you open it."
+  ],
+  "more_sources": [
+   "https://www.rentex.com/wp-content/uploads/2017/06/Barco-UDX-4K32-User-Manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-bar-src",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-bar-src",
+  "symptom": "Barco UDX: LIGHT is red",
+  "likely_cause": "It finds no light source",
+  "first_try": "Turn it off",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Barco UDX 4K32 user manual",
+    "url": "https://www.rentex.com/wp-content/uploads/2017/06/Barco-UDX-4K32-User-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Orange is economy mode, green is normal, and green with orange is constant light mode. None of those is a fault."
+  ],
+  "more_sources": [
+   "https://www.rentex.com/wp-content/uploads/2017/06/Barco-UDX-4K32-User-Manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-bar-wht",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-bar-wht",
+  "symptom": "Barco UDX: button blinks white",
+  "likely_cause": "Slow is starting up. Fast is a firmware update",
+  "first_try": "Wait",
+  "next_try": "Never cut the power during fast white",
+  "sources": [
+   {
+    "title": "Barco UDX 4K32 user manual",
+    "url": "https://www.rentex.com/wp-content/uploads/2017/06/Barco-UDX-4K32-User-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-chr-yel",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-chr-yel",
+  "symptom": "Christie HS or GS: status light flashes yellow",
+  "likely_cause": "A warning. It keeps running",
+  "first_try": "Read the message in the menu",
+  "next_try": "Filter first",
+  "sources": [
+   {
+    "title": "Christie HS Series user manual",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-001451-07-Christie-LIT-MAN-USR-4K10-4K7-HS.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Christie GS Series user manual",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-001044-03-christie-lit-man-usr-gs-series.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Christie's examples are a filter that needs changing, a pump, or a fan at full speed because the laser drivers are hot."
+  ],
+  "see_rows": [
+   "prj-chr-red"
+  ],
+  "more_sources": [
+   "https://www.christiedigital.com/globalassets/resources/public/020-001451-07-Christie-LIT-MAN-USR-4K10-4K7-HS.pdf"
+  ]
+ },
+ {
+  "id": "prj-chr-red",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-chr-red",
+  "symptom": "Christie HS or GS: status light flashes red and it has turned off",
+  "likely_cause": "An error",
+  "first_try": "Clear the vents. Check the filter is in right",
+  "next_try": "Christie service",
+  "sources": [
+   {
+    "title": "Christie HS Series user manual",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-001451-07-Christie-LIT-MAN-USR-4K10-4K7-HS.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Christie GS Series user manual",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-001044-03-christie-lit-man-usr-gs-series.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The examples in the manual are a fan, too much heat, a filter fitted wrongly, or the color wheel. You can check two of those."
+  ],
+  "more_sources": [
+   "https://www.christiedigital.com/globalassets/resources/public/020-001451-07-Christie-LIT-MAN-USR-4K10-4K7-HS.pdf"
+  ]
+ },
+ {
+  "id": "prj-chr-mag",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-chr-mag",
+  "symptom": "Christie HS, GS or APS: the shutter light is magenta",
+  "likely_cause": "The shutter is closed",
+  "first_try": "Press Shutter",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Christie HS Series user manual",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-001451-07-Christie-LIT-MAN-USR-4K10-4K7-HS.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Christie GS Series user manual",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-001044-03-christie-lit-man-usr-gs-series.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Christie APS Series user manual",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-001986-02-Christie-LIT-MAN-USR-APS-Series.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On, healthy and dark. Only the shutter hides the picture."
+  ],
+  "more_sources": [
+   "https://www.christiedigital.com/globalassets/resources/public/020-001451-07-Christie-LIT-MAN-USR-4K10-4K7-HS.pdf"
+  ]
+ },
+ {
+  "id": "prj-chr-blu",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-chr-blu",
+  "symptom": "Christie HS or GS: status light flashes blue",
+  "likely_cause": "It is cooling down",
+  "first_try": "Leave the power on until it is steady blue",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Christie HS Series user manual",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-001451-07-Christie-LIT-MAN-USR-4K10-4K7-HS.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Christie GS Series user manual",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-001044-03-christie-lit-man-usr-gs-series.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The fans are still taking heat away. Steady blue is standby."
+  ],
+  "more_sources": [
+   "https://www.christiedigital.com/globalassets/resources/public/020-001451-07-Christie-LIT-MAN-USR-4K10-4K7-HS.pdf"
+  ]
+ },
+ {
+  "id": "prj-nec-lock",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nec-lock",
+  "symptom": "NEC PA1004UL or PA804UL: buttons do nothing, STATUS turns orange",
+  "likely_cause": "The panel is locked, or the remote's ID does not match",
+  "first_try": "Try the remote, then the panel",
+  "next_try": "Unlock in the menu, or set Control ID to match",
+  "sources": [
+   {
+    "title": "NEC PA1004UL and PA804UL user manual",
+    "url": "https://productadmin.sharp.ca/uploads/product_downloads/PA1004UL_manual_ENG_CA-SA_v2-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The orange light comes on as you press. The projector heard you and is not allowed to act."
+  ],
+  "more_sources": [
+   "https://productadmin.sharp.ca/uploads/product_downloads/PA1004UL_manual_ENG_CA-SA_v2-en.pdf"
+  ]
+ },
+ {
+  "id": "prj-nec-eco",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nec-eco",
+  "symptom": "NEC PA1004UL or PA804UL: picture dim, LIGHT and TEMP both orange",
+  "likely_cause": "It is too hot and has forced itself into Eco",
+  "first_try": "Cool the room. Clear the vents",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "NEC PA1004UL and PA804UL user manual",
+    "url": "https://productadmin.sharp.ca/uploads/product_downloads/PA1004UL_manual_ENG_CA-SA_v2-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It gives up light to stay on. This is the last step before it stops."
+  ],
+  "see_rows": [
+   "prj-nec-red"
+  ],
+  "more_sources": [
+   "https://productadmin.sharp.ca/uploads/product_downloads/PA1004UL_manual_ENG_CA-SA_v2-en.pdf"
+  ]
+ },
+ {
+  "id": "prj-nec-red",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nec-red",
+  "symptom": "NEC PA1004UL or PA804UL: POWER blinks red fast",
+  "likely_cause": "Outside its temperature range",
+  "first_try": "Unplug it. Clear the exhaust",
+  "next_try": "Leave it about an hour",
+  "sources": [
+   {
+    "title": "NEC PA1004UL and PA804UL user manual",
+    "url": "https://productadmin.sharp.ca/uploads/product_downloads/PA1004UL_manual_ENG_CA-SA_v2-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The guard inside trips when it is too hot or too cold. The manual asks for about an hour, not five minutes."
+  ],
+  "when_to_stop": [
+   "If POWER is steady red, that is a service call. Note all four lights."
+  ],
+  "more_sources": [
+   "https://productadmin.sharp.ca/uploads/product_downloads/PA1004UL_manual_ENG_CA-SA_v2-en.pdf"
+  ]
+ },
+ {
+  "id": "prj-nec-lens",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nec-lens",
+  "symptom": "NEC PA1004UL or PA804UL: STATUS blinks orange",
+  "likely_cause": "It wants a lens calibration",
+  "first_try": "Hold the ZOOM/L-CALIB button on the projector for two seconds",
+  "next_try": "Do it when nobody needs the picture",
+  "sources": [
+   {
+    "title": "NEC PA1004UL and PA804UL user manual",
+    "url": "https://productadmin.sharp.ca/uploads/product_downloads/PA1004UL_manual_ENG_CA-SA_v2-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It belongs after a lens change. Without it, focus and zoom may not reach their best."
+  ],
+  "more_sources": [
+   "https://productadmin.sharp.ca/uploads/product_downloads/PA1004UL_manual_ENG_CA-SA_v2-en.pdf"
+  ]
+ },
+ {
+  "id": "prj-sny-2",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-sny-2",
+  "symptom": "Sony VPL-PHZ51 or CWZ10: WARNING flashes twice, the other light is steady red",
+  "likely_cause": "The top cover is loose",
+  "first_try": "Close the top cover",
+  "next_try": "Knocked or dropped: Sony service",
+  "sources": [
+   {
+    "title": "Sony VPL-PHZ51 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/phz51/v1/en/contents/TP1000768701.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony VPL-CWZ10 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/cwz10/v1/en/contents/TP0002744316.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Count the flashes and look at the second light. If both flash, it is heat and not the cover."
+  ],
+  "see_rows": [
+   "prj-sny-hot",
+   "prj-sny-3",
+   "prj-sny-fhz"
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/vpl/phz51/v1/en/contents/TP1000768701.html"
+  ]
+ },
+ {
+  "id": "prj-sny-3",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-sny-3",
+  "symptom": "Sony laser projector: WARNING flashes three times, the other light is steady red",
+  "likely_cause": "The light source did not start",
+  "first_try": "Unplug it until all lights are out, then try again",
+  "next_try": "Sony service",
+  "sources": [
+   {
+    "title": "Sony VPL-PHZ51 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/phz51/v1/en/contents/TP1000768701.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony VPL-CWZ10 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/cwz10/v1/en/contents/TP0002744316.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony VPL-FHZ85 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435447.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A full power off is Sony's one step for this."
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/vpl/phz51/v1/en/contents/TP1000768701.html"
+  ]
+ },
+ {
+  "id": "prj-sny-hot",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-sny-hot",
+  "symptom": "Sony laser projector: both lights flash red, twice",
+  "likely_cause": "Too hot",
+  "first_try": "Clean the filter. Clear the vents. Cool the room",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sony VPL-PHZ51 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/phz51/v1/en/contents/TP1000768701.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony VPL-CWZ10 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/cwz10/v1/en/contents/TP0002744316.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony VPL-FHZ85 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435447.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Both together is Sony's way to say heat."
+  ],
+  "see_rows": [
+   "prj-sny-2"
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/vpl/phz51/v1/en/contents/TP1000768701.html"
+  ]
+ },
+ {
+  "id": "prj-sny-fhz",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-sny-fhz",
+  "symptom": "Sony VPL-FHZ85: two flashes, or eight",
+  "likely_cause": "Two: side cover or air filter. Eight: the lens",
+  "first_try": "Off. Fit it properly",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sony VPL-FHZ85 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435447.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Eight flashes means the projector does not see the lens locked."
+  ],
+  "when_to_stop": [
+   "A hanging projector is worked on by the person who hung it."
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435447.html"
+  ]
+ },
+ {
+  "id": "prj-sny-gtz",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-sny-gtz",
+  "symptom": "Sony VPL-GTZ380: WARNING flashes six times",
+  "likely_cause": "It felt a knock or a fall",
+  "first_try": "Look it over. Any damage: leave it off and call Sony",
+  "next_try": "No damage: unplug it until the lights are out, then start it",
+  "sources": [
+   {
+    "title": "Sony VPL-GTZ380 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/gtz380/v1/en/contents/TP0003029066.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "There is an impact sensor in it. If it happened on the truck, tell the people who moved it."
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/vpl/gtz380/v1/en/contents/TP0003029066.html"
+  ]
+ },
+ {
+  "id": "prj-oth-other",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-oth-other",
+  "symptom": "Your model is not here",
+  "likely_cause": "Makers change the pattern between models",
+  "first_try": "Search the model number and the word indicator",
+  "next_try": "If the pattern is not in the manual, unplug it and call",
+  "sources": [
+   {
+    "title": "Epson: projector light status (EB-PU large venue 30000UNL)",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony VPL-FHZ85 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435447.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Epson and Sony both print the same line under their tables: an unknown pattern means unplug and call."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html"
+  ]
+ }
+]

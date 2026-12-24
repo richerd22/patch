@@ -1,0 +1,387 @@
+[
+ {
+  "id": "prj-nv-inb",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nv-inb",
+  "symptom": "NovaStar VX1000: an input button flashes blue",
+  "likely_cause": "The layer uses that input and nothing arrives on it",
+  "first_try": "Wake the source. Check its cable",
+  "next_try": "Pick an input that is steady blue",
+  "sources": [
+   {
+    "title": "NovaStar VX1000 user manual",
+    "url": "https://cdn.shopify.com/s/files/1/0150/7190/3844/files/VX1000-All-in-One-Controller-User-Manual-V1.0.1.pdf?v=1625245320",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Steady blue is a live input. Flashing blue is chosen and silent. White is not connected or not right."
+  ],
+  "see_rows": [
+   "prj-nv-vx6",
+   "vs-led-black"
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0150/7190/3844/files/VX1000-All-in-One-Controller-User-Manual-V1.0.1.pdf?v=1625245320"
+  ]
+ },
+ {
+  "id": "prj-nv-vx6",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nv-vx6",
+  "symptom": "NovaStar VX6s: an input button flashes",
+  "likely_cause": "That input is chosen and has no source",
+  "first_try": "Source on, cable in",
+  "next_try": "Choose another input",
+  "sources": [
+   {
+    "title": "NovaStar VX6s user manual",
+    "url": "https://lichtgeluidhuren.nl/wp-content/uploads/rentman/vx6s-user-manual-gebruikershandleiding-94508.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On is a live input in use. Off is nothing there, or not used."
+  ],
+  "see_rows": [
+   "prj-nv-inb"
+  ],
+  "more_sources": [
+   "https://lichtgeluidhuren.nl/wp-content/uploads/rentman/vx6s-user-manual-gebruikershandleiding-94508.pdf"
+  ]
+ },
+ {
+  "id": "prj-nv-frz",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nv-frz",
+  "symptom": "NovaStar VX6s: the wall is stuck on one frame",
+  "likely_cause": "Freeze is on",
+  "first_try": "Display Control, then Normal",
+  "next_try": "The FN button may be set to Freeze or Black Out",
+  "sources": [
+   {
+    "title": "NovaStar VX6s user manual",
+    "url": "https://lichtgeluidhuren.nl/wp-content/uploads/rentman/vx6s-user-manual-gebruikershandleiding-94508.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The same menu has Freeze, Black Out and Test Pattern. One press on FN does whatever somebody set it to do."
+  ],
+  "more_sources": [
+   "https://lichtgeluidhuren.nl/wp-content/uploads/rentman/vx6s-user-manual-gebruikershandleiding-94508.pdf"
+  ]
+ },
+ {
+  "id": "prj-nv-test",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nv-test",
+  "symptom": "NovaStar VX1000: the TEST button does nothing",
+  "likely_cause": "Freeze or black out is on",
+  "first_try": "Turn it off first",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "NovaStar VX1000 user manual",
+    "url": "https://cdn.shopify.com/s/files/1/0150/7190/3844/files/VX1000-All-in-One-Controller-User-Manual-V1.0.1.pdf?v=1625245320",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual says the test pattern is not available while one of them is on."
+  ],
+  "see_rows": [
+   "prj-nv-frz"
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0150/7190/3844/files/VX1000-All-in-One-Controller-User-Manual-V1.0.1.pdf?v=1625245320"
+  ]
+ },
+ {
+  "id": "prj-nv-lock",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nv-lock",
+  "symptom": "NovaStar VX1000 or VX6s: buttons do nothing",
+  "likely_cause": "They are locked",
+  "first_try": "Hold the knob and ESC together. Three seconds on the VX1000",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "NovaStar VX1000 user manual",
+    "url": "https://cdn.shopify.com/s/files/1/0150/7190/3844/files/VX1000-All-in-One-Controller-User-Manual-V1.0.1.pdf?v=1625245320",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NovaStar VX6s user manual",
+    "url": "https://lichtgeluidhuren.nl/wp-content/uploads/rentman/vx6s-user-manual-gebruikershandleiding-94508.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The same press locks and unlocks. It is there so nobody bumps a button in a show."
+  ],
+  "see_rows": [
+   "prj-hu-lock",
+   "prj-rg-lock"
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0150/7190/3844/files/VX1000-All-in-One-Controller-User-Manual-V1.0.1.pdf?v=1625245320"
+  ]
+ },
+ {
+  "id": "prj-nv-rst",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nv-rst",
+  "symptom": "Processor: somebody wants to press factory reset",
+  "likely_cause": "It loses the screen setup",
+  "first_try": "Stop. Find the file for this wall first",
+  "next_try": "The company that built the wall has it",
+  "sources": [
+   {
+    "title": "NovaStar VX6s user manual",
+    "url": "https://lichtgeluidhuren.nl/wp-content/uploads/rentman/vx6s-user-manual-gebruikershandleiding-94508.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Brompton Tessera user manual 3.5",
+    "url": "https://www.ledwallcentral.com/manuals/led_controller_manual_27.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The box holds the map of the wall. Without it the picture is scrambled, even when every panel is fine."
+  ],
+  "more_sources": [
+   "https://lichtgeluidhuren.nl/wp-content/uploads/rentman/vx6s-user-manual-gebruikershandleiding-94508.pdf"
+  ]
+ },
+ {
+  "id": "prj-br-blk",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-br-blk",
+  "symptom": "Brompton Tessera: wall black, Blackout button lit",
+  "likely_cause": "Blackout is on",
+  "first_try": "Press Blackout",
+  "next_try": "Check Freeze too",
+  "sources": [
+   {
+    "title": "Brompton Tessera user manual 3.5",
+    "url": "https://www.ledwallcentral.com/manuals/led_controller_manual_27.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Both are front panel buttons that switch on and off."
+  ],
+  "see_rows": [
+   "prj-br-hot",
+   "prj-br-rst"
+  ],
+  "more_sources": [
+   "https://www.ledwallcentral.com/manuals/led_controller_manual_27.pdf"
+  ]
+ },
+ {
+  "id": "prj-br-hot",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-br-hot",
+  "symptom": "Brompton Tessera: Overtemp light blinks",
+  "likely_cause": "Hot and still running",
+  "first_try": "Give it air now",
+  "next_try": "Steady on: it has shut itself down",
+  "sources": [
+   {
+    "title": "Brompton Tessera user manual 3.5",
+    "url": "https://www.ledwallcentral.com/manuals/led_controller_manual_27.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Blinking is your chance. Open the rack doors and check its fans."
+  ],
+  "more_sources": [
+   "https://www.ledwallcentral.com/manuals/led_controller_manual_27.pdf"
+  ]
+ },
+ {
+  "id": "prj-br-rst",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-br-rst",
+  "symptom": "Brompton Tessera: thinking about the Reset button",
+  "likely_cause": "A short press restarts it. Ten seconds wipes it",
+  "first_try": "Do not hold it",
+  "next_try": "The wipe deletes every project file",
+  "sources": [
+   {
+    "title": "Brompton Tessera user manual 3.5",
+    "url": "https://www.ledwallcentral.com/manuals/led_controller_manual_27.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Copy the project to a stick before anybody goes near that button."
+  ],
+  "more_sources": [
+   "https://www.ledwallcentral.com/manuals/led_controller_manual_27.pdf"
+  ]
+ },
+ {
+  "id": "prj-br-yel",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-br-yel",
+  "symptom": "Brompton panels: one panel's rear light blinks yellow",
+  "likely_cause": "Somebody turned on Beacon to find it",
+  "first_try": "Turn Beacon off in the software",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Brompton Tessera user manual 3.5",
+    "url": "https://www.ledwallcentral.com/manuals/led_controller_manual_27.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is a \"here I am\" light, not a fault."
+  ],
+  "more_sources": [
+   "https://www.ledwallcentral.com/manuals/led_controller_manual_27.pdf"
+  ]
+ },
+ {
+  "id": "prj-rg-lock",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-rg-lock",
+  "symptom": "RGBlink Venus X1Pro: \"Buttons are locked!\"",
+  "likely_cause": "Panel lock",
+  "first_try": "Hold MENU for five seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RGBlink Venus X1Pro user manual",
+    "url": "https://www.musicalstore2005.com/strumenti_accessori/5351_venus-x1prouser-manualenv1.220170317.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The message tells you the key and the time."
+  ],
+  "more_sources": [
+   "https://www.musicalstore2005.com/strumenti_accessori/5351_venus-x1prouser-manualenv1.220170317.pdf"
+  ]
+ },
+ {
+  "id": "prj-rg-red",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-rg-red",
+  "symptom": "RGBlink Venus X1Pro: an input button flashes red",
+  "likely_cause": "It is in preview, or there is no signal",
+  "first_try": "Check that source",
+  "next_try": "Pick another input",
+  "sources": [
+   {
+    "title": "RGBlink Venus X1Pro user manual",
+    "url": "https://www.musicalstore2005.com/strumenti_accessori/5351_venus-x1prouser-manualenv1.220170317.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Steady is good. Flashing on the input you want means the cable, the source or its format."
+  ],
+  "see_rows": [
+   "prj-rg-blk"
+  ],
+  "more_sources": [
+   "https://www.musicalstore2005.com/strumenti_accessori/5351_venus-x1prouser-manualenv1.220170317.pdf"
+  ]
+ },
+ {
+  "id": "prj-rg-blk",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-rg-blk",
+  "symptom": "RGBlink Venus X1Pro: the wall is black, the BLACK button is lit",
+  "likely_cause": "Black is on",
+  "first_try": "Press BLACK again",
+  "next_try": "The button can be set to freeze or a test pattern",
+  "sources": [
+   {
+    "title": "RGBlink Venus X1Pro user manual",
+    "url": "https://www.musicalstore2005.com/strumenti_accessori/5351_venus-x1prouser-manualenv1.220170317.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is one key for a fast black. Lit is on."
+  ],
+  "more_sources": [
+   "https://www.musicalstore2005.com/strumenti_accessori/5351_venus-x1prouser-manualenv1.220170317.pdf"
+  ]
+ },
+ {
+  "id": "prj-mg-frz",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-mg-frz",
+  "symptom": "Magnimage LED-540: stuck picture, or none",
+  "likely_cause": "Freeze, or the wrong input",
+  "first_try": "Function menu, Freeze, Off",
+  "next_try": "Check brightness and contrast are not at zero",
+  "sources": [
+   {
+    "title": "Magnimage LED-540 user manual",
+    "url": "https://ledcontrollercard.com/wp-content/uploads/2024/10/MAGNIMAGE-LED-Video-processor-User-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Freeze lets go by itself when you change input or the signal drops."
+  ],
+  "more_sources": [
+   "https://ledcontrollercard.com/wp-content/uploads/2024/10/MAGNIMAGE-LED-Video-processor-User-manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-hu-lock",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-hu-lock",
+  "symptom": "Huidu HDP601: buttons do nothing",
+  "likely_cause": "Key lock",
+  "first_try": "The lock is in the System menu",
+  "next_try": "The supplier, if the menu will not open",
+  "sources": [
+   {
+    "title": "Huidu HDP601 video processor manual",
+    "url": "https://www.eagerled.com/Huidu%20Technology/Instruction%20manual/Video%20Processor/HDP601%20LED%20Video%20Processor%20Operating%20Menual%20V1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "prj-nv-lock"
+  ]
+ },
+ {
+  "id": "prj-hu-blk",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-hu-blk",
+  "symptom": "Huidu HDP601: wall is black, box is on",
+  "likely_cause": "The Black key",
+  "first_try": "Press Black again",
+  "next_try": "Then check the input",
+  "sources": [
+   {
+    "title": "Huidu HDP601 video processor manual",
+    "url": "https://www.eagerled.com/Huidu%20Technology/Instruction%20manual/Video%20Processor/HDP601%20LED%20Video%20Processor%20Operating%20Menual%20V1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is a single key for a fast black on stage. It is easy to touch."
+  ],
+  "see_rows": [
+   "prj-hu-lock"
+  ],
+  "more_sources": [
+   "https://www.eagerled.com/Huidu%20Technology/Instruction%20manual/Video%20Processor/HDP601%20LED%20Video%20Processor%20Operating%20Menual%20V1.0.pdf"
+  ]
+ }
+]

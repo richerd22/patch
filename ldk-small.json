@@ -1,0 +1,289 @@
+[
+ {
+  "id": "ldk-small-dark",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-small-dark",
+  "symptom": "192 channel desk, such as ADJ DMX Operator or Eurolite DMX Operator: on, and no light",
+  "likely_cause": "Blackout is on. The ADJ one starts that way",
+  "first_try": "Press Blackout. The indicator goes out",
+  "next_try": "Pick a fixture button, then a fader",
+  "sources": [
+   {
+    "title": "ADJ DMX Operator 384 manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_DMX_Operator_384_-_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Eurolite DMX Operator 192 manual",
+    "url": "https://www.steinigke.de/download/70064520-Manual-93259-3.100-eurolite-dmx-operator-192-controller-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The ADJ one always wakes up in blackout. Eurolite's own fault table has one line for no output, and it is this."
+  ],
+  "see_rows": [
+   "ldk-ob-pol",
+   "ldk-auto-small"
+  ],
+  "more_sources": [
+   "https://www.adj.com/cdn/shop/files/ADJ_DMX_Operator_384_-_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "ldk-ob-pol",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ob-pol",
+  "symptom": "Chauvet Obey 40: on, blackout off, still nothing",
+  "likely_cause": "The DMX polarity switch on the back",
+  "first_try": "Flip it, then look again",
+  "next_try": "Cable and address of the first light",
+  "sources": [
+   {
+    "title": "Chauvet Obey 40 manual",
+    "url": "https://cdn.shopify.com/s/files/1/1639/9445/files/Obey_40_UM_Rev6_ML_WO.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The switch sits next to the DMX socket and changes the polarity for everything the desk drives."
+  ],
+  "see_rows": [
+   "ldk-small-dark"
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/1639/9445/files/Obey_40_UM_Rev6_ML_WO.pdf"
+  ]
+ },
+ {
+  "id": "ldk-ob-odd",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ob-odd",
+  "symptom": "Chauvet Obey 40: faders control the wrong things",
+  "likely_cause": "Somebody changed the fader setup",
+  "first_try": "Find out if anybody needs what is stored",
+  "next_try": "A reset puts it right and erases all scenes, chases and settings",
+  "sources": [
+   {
+    "title": "Chauvet Obey 40 manual",
+    "url": "https://cdn.shopify.com/s/files/1/1639/9445/files/Obey_40_UM_Rev6_ML_WO.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Faders can be given other channels or turned round. The manual says a reset clears odd behavior."
+  ],
+  "when_to_stop": [
+   "The reset is hidden behind two buttons at power on. Write down or photograph what the scenes are first."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/1639/9445/files/Obey_40_UM_Rev6_ML_WO.pdf"
+  ]
+ },
+ {
+  "id": "ldk-ob4-one",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ob4-one",
+  "symptom": "Chauvet Obey 4: blackout only works on some lights",
+  "likely_cause": "It works on the selected ones",
+  "first_try": "Double tap Blackout for all",
+  "next_try": "It fades if Fade Time is up",
+  "sources": [
+   {
+    "title": "Chauvet Obey 4 manual",
+    "url": "https://c3.zzounds.com/media/cvt_obey4_manual-4ff5b52a66e622530849f80de8613e06.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Every fixture has its own mode on this desk, so buttons act on what is selected."
+  ],
+  "more_to_try": [
+   "Double tap Strobe stops all strobing."
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/cvt_obey4_manual-4ff5b52a66e622530849f80de8613e06.pdf"
+  ]
+ },
+ {
+  "id": "ldk-ob4-snd",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ob4-snd",
+  "symptom": "Chauvet Obey 4: Sound does nothing",
+  "likely_cause": "It does not work in every mode",
+  "first_try": "Pick RGB Fade, Auto or one of the Chases",
+  "next_try": "Turn up the microphone knob",
+  "sources": [
+   {
+    "title": "Chauvet Obey 4 manual",
+    "url": "https://c3.zzounds.com/media/cvt_obey4_manual-4ff5b52a66e622530849f80de8613e06.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The microphone moves steps along. Modes with nothing to step through ignore it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The white fader keeps a light on",
+    "how_to_tell": "Colors change and white stays",
+    "what_to_do": "White has its own fader. Pull it down"
+   }
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/cvt_obey4_manual-4ff5b52a66e622530849f80de8613e06.pdf"
+  ]
+ },
+ {
+  "id": "ldk-wp-stk",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-wp-stk",
+  "symptom": "Nicolaudie STICK-DE3: all its lights flicker except standby",
+  "likely_cause": "It does not see an SD card",
+  "first_try": "Take the card out and put it back",
+  "next_try": "A card of 32 GB or less, FAT16 or FAT32, with the show written again",
+  "sources": [
+   {
+    "title": "Nicolaudie STICK-DE3 datasheet",
+    "url": "https://www.lombardo.it/media/docs/accessorycode/datasheet/STICK-DE3_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The show lives on the card. No card, no show."
+  ],
+  "see_rows": [
+   "ldk-wp-msg",
+   "ldk-wp-touch"
+  ],
+  "more_sources": [
+   "https://www.lombardo.it/media/docs/accessorycode/datasheet/STICK-DE3_EN.pdf"
+  ]
+ },
+ {
+  "id": "ldk-wp-msg",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-wp-msg",
+  "symptom": "Nicolaudie STICK-DE3: an error word on the display",
+  "likely_cause": "See the list in the detail",
+  "first_try": "Write the show to the card again",
+  "next_try": "Dealer",
+  "sources": [
+   {
+    "title": "Nicolaudie STICK-DE3 datasheet",
+    "url": "https://www.lombardo.it/media/docs/accessorycode/datasheet/STICK-DE3_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "INIT SD or NO SD CARD: it finds no card. DATA ERROR: it reads the card but not what is on it. EMPTY SD: nothing on it. CAPSENS: the touch chip. ERROR and a number: write the show again. RTC QUARTZ: contact support."
+  ],
+  "more_sources": [
+   "https://www.lombardo.it/media/docs/accessorycode/datasheet/STICK-DE3_EN.pdf"
+  ]
+ },
+ {
+  "id": "ldk-wp-touch",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-wp-touch",
+  "symptom": "Nicolaudie STICK-DE3: touch buttons are dead",
+  "likely_cause": "It took its zero point with something close to its back",
+  "first_try": "Power off. Fix it to the wall. Power on, hands off",
+  "next_try": "Keep metal away from the back",
+  "sources": [
+   {
+    "title": "Nicolaudie STICK-DE3 datasheet",
+    "url": "https://www.lombardo.it/media/docs/accessorycode/datasheet/STICK-DE3_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The touch plate sets itself at power on. A hand or loose cable behind it gives a false start."
+  ],
+  "when_to_stop": [
+   "The wall box may hold other wiring. Whoever looks after the building's electrics opens it."
+  ],
+  "more_sources": [
+   "https://www.lombardo.it/media/docs/accessorycode/datasheet/STICK-DE3_EN.pdf"
+  ]
+ },
+ {
+  "id": "ldk-wp-uni",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-wp-uni",
+  "symptom": "Unison wall panel: no lights on it, no reaction",
+  "likely_cause": "No power to it",
+  "first_try": "Try another panel in the room",
+  "next_try": "All dead: the processor. One dead: that panel or its wire. ETC or the installer",
+  "sources": [
+   {
+    "title": "ETC: Unison stations not working at all",
+    "url": "https://support.etcconnect.com/ETC/Architectural/Legacy_Unison/Legacy_Unison_Stations/Unison_Stations_Not_Working_At_All",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ETC splits it the same way. One panel is wiring or the panel. All of them is the processor in the rack."
+  ],
+  "see_rows": [
+   "ldk-wp-lcd"
+  ],
+  "when_to_stop": [
+   "The panel wiring is for the installer. Do not pull it out of the wall."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Architectural/Legacy_Unison/Legacy_Unison_Stations/Unison_Stations_Not_Working_At_All"
+  ]
+ },
+ {
+  "id": "ldk-wp-lcd",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-wp-lcd",
+  "symptom": "ETC Paradigm touch panel: stuck on \"Unbound\" or \"Initializing Session State\"",
+  "likely_cause": "A known fault in version 2.1.0",
+  "first_try": "The house technician can restart the Paradigm processor",
+  "next_try": "Ask ETC for the update, version 2.1.2 or later",
+  "sources": [
+   {
+    "title": "ETC: P-LCD stuck on Unbound, Initializing Session State",
+    "url": "https://support.etcconnect.com/ETC/Architectural/Paradigm/Paradigm_Touchscreens/P-LCD/P-LCD_Unbound%2C_Initializing_Session_State",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The panel lost its processor and fails to get back about half the time."
+  ],
+  "when_to_stop": [
+   "The processor often runs the house lights. Nobody restarts it with a crowd in the room."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Architectural/Paradigm/Paradigm_Touchscreens/P-LCD/P-LCD_Unbound%2C_Initializing_Session_State"
+  ]
+ },
+ {
+  "id": "ldk-ls-wifi",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ls-wifi",
+  "symptom": "LightShark: the tablet lost the desk",
+  "likely_cause": "WiFi dropped. The show goes on inside the box",
+  "first_try": "Join the network called LightShark and some letters, then open lightshark.work",
+  "next_try": "Use a network cable if the room is full of phones",
+  "sources": [
+   {
+    "title": "LightShark series manual",
+    "url": "https://www.fullcompass.com/common/files/32916-LightSharkSeriesUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Only the picture travels over WiFi. DMX never does, so the lights keep going."
+  ],
+  "more_to_try": [
+   "The first password is printed in the manual. If nobody changed it, change it in the Network tab."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/32916-LightSharkSeriesUserManual.pdf"
+  ]
+ }
+]

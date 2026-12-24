@@ -1,0 +1,238 @@
+[
+ {
+  "id": "ldk-mq-box",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-box",
+  "symptom": "MagicQ: Master=0, DBO, Blind or Inhibit in the status box",
+  "likely_cause": "Each one is a reason for a dark stage",
+  "first_try": "Master up. DBO off. Blind off",
+  "next_try": "Inhibit means another desk has taken over",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The status box says why nothing comes out. Read it before you touch cables."
+  ],
+  "see_rows": [
+   "ldk-mq-art",
+   "ldk-mq-net",
+   "ldk-out-any"
+  ],
+  "more_to_try": [
+   "DMXTest means somebody left the test pattern on in DMX I/O."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-net",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-net",
+  "symptom": "MagicQ: Net Dis, Inv Net or Inv Net Clash",
+  "likely_cause": "The network port is off, the address is wrong, or two boxes share one",
+  "first_try": "Setup, network settings",
+  "next_try": "Clash: change one of the two",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Net Dis means the show wants the network and the port is off. Inv Net means the address does not fit the network it is set to."
+  ],
+  "see_rows": [
+   "ldk-mq-art"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-art",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-art",
+  "symptom": "MagicQ: Art Cflct or sACN Cflct",
+  "likely_cause": "Another box sends the same universe",
+  "first_try": "Find it and turn its output off",
+  "next_try": "Out Cflct is two of your own universes set to one number",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two senders on one universe make lights flicker or jump between two looks."
+  ],
+  "see_rows": [
+   "ldk-ho-two"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-emerg",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-emerg",
+  "symptom": "MagicQ or QuickQ: EMERGENCY, or the desk has gone quiet when another was plugged in",
+  "likely_cause": "Hot takeover. One system gave way to another",
+  "first_try": "Find the other desk or the wall button",
+  "next_try": "Unplug the visiting desk and the house one comes back",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys QuickQ manual: hottakeover",
+    "url": "https://docs.chamsys.co.uk/quickq/13.0/manual/hottakeover.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many rooms are built so that a visiting desk takes the lights by being plugged in. It is a feature."
+  ],
+  "see_rows": [
+   "ldk-ho-two"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-m2-errn",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-m2-errn",
+  "symptom": "grandMA2: a red error with a number after a command",
+  "likely_cause": "The desk did not understand or was not allowed",
+  "first_try": "44: your user has no rights. 43: log in. 57: the object is locked",
+  "next_try": "14: nothing there. 31: a limit. 40: missing hardware",
+  "sources": [
+   {
+    "title": "grandMA2 manual: error messages",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_error_messages.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Error numbers belong to the command you typed and not to the state of the desk. The show goes on."
+  ],
+  "see_rows": [
+   "ldk-m2-user"
+  ],
+  "more_to_try": [
+   "The full list runs from 0 to 71. 20 is another user doing the same thing. 23 is a file it cannot find."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_error_messages.html"
+  ]
+ },
+ {
+  "id": "ldk-m2-user",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-m2-user",
+  "symptom": "grandMA2: you may look but not touch",
+  "likely_cause": "You are logged in with a limited user",
+  "first_try": "Tools, Login, with a user that has the rights",
+  "next_try": "Ask for the password",
+  "sources": [
+   {
+    "title": "grandMA2 manual: single multi systems login",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_single_multi_systems_login.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Every show starts with a Guest who can do little and an Administrator who can do all. Working shows often have more users."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_single_multi_systems_login.html"
+  ]
+ },
+ {
+  "id": "ldk-m2-coll",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-m2-coll",
+  "symptom": "grandMA2: Session Collision on all screens",
+  "likely_cause": "Two desks both think they are in charge, after a network break",
+  "first_try": "Stop. Talk to the other operator",
+  "next_try": "Join throws your show away. Take Over throws theirs away. Leave keeps both",
+  "sources": [
+   {
+    "title": "grandMA2 manual: network session collision",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_network_session_collision.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The network split in two and has come back together. Each half has its own version of the show."
+  ],
+  "more_to_try": [
+   "If you are not sure, Leave Session. You can save your part and bring pieces back later."
+  ],
+  "when_to_stop": [
+   "One person decides, after talking. The window waits."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_network_session_collision.html"
+  ]
+ },
+ {
+  "id": "ldk-ma3-msg",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ma3-msg",
+  "symptom": "grandMA3: a colored envelope with a number",
+  "likely_cause": "New messages",
+  "first_try": "Red needs you now. Yellow should be looked at",
+  "next_try": "Brown is an error. Green can wait",
+  "sources": [
+   {
+    "title": "grandMA3 manual: message center",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/system_message_center.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Tap it and it opens the message center. Alerts are for critical events. Green is the desk talking to itself."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/system_message_center.html"
+  ]
+ },
+ {
+  "id": "ldk-ma3-sess",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ma3-sess",
+  "symptom": "grandMA3: two desks will not join a session",
+  "likely_cause": "Different software, name or location",
+  "first_try": "The first three parts of the version must match",
+  "next_try": "Then session name and location",
+  "sources": [
+   {
+    "title": "grandMA3 manual: sessions",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/network_session.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Only the master sends DMX over the network. The others wait. If a desk drops out, the rest act after five seconds."
+  ],
+  "see_rows": [
+   "ldk-ma3-wing"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/network_session.html"
+  ]
+ }
+]

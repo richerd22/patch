@@ -3843,6 +3843,319 @@
   "url": "https://patch.cold.fyi/gear-by-model/#mdl-reset"
  },
  {
+  "id": "ldk-tree",
+  "title": "An unfamiliar desk and a dark stage",
+  "kind": "tree",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/ldk-tree.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-tree"
+ },
+ {
+  "id": "ldk-quick",
+  "title": "Clear, let go and black out on each desk",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Desk",
+   "Empty the programmer",
+   "Let go of everything that is playing",
+   "Blackout"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/ldk-quick.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-quick"
+ },
+ {
+  "id": "ldk-light",
+  "title": "No light, wrong light",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/ldk-light.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-light"
+ },
+ {
+  "id": "ldk-clear",
+  "title": "Clearing, letting go and wrong pages",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/ldk-clear.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-clear"
+ },
+ {
+  "id": "ldk-lock",
+  "title": "Locked, dead or wrong screens",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 21,
+  "json": "https://patch.cold.fyi/ldk-lock.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-lock"
+ },
+ {
+  "id": "ldk-boot",
+  "title": "Will not start, freezes, shuts down",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/ldk-boot.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-boot"
+ },
+ {
+  "id": "ldk-sound",
+  "title": "The desk is doing it by itself",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/ldk-sound.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-sound"
+ },
+ {
+  "id": "ldk-small",
+  "title": "Small desks and wall panels",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/ldk-small.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-small"
+ },
+ {
+  "id": "ldk-save",
+  "title": "Shows: save, load, find",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/ldk-save.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-save"
+ },
+ {
+  "id": "ldk-msg",
+  "title": "Words on the screen",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/ldk-msg.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-msg"
+ },
+ {
+  "id": "ldk-hand",
+  "title": "Second desks, hand over, phone apps",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/ldk-hand.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hand"
+ },
+ {
+  "id": "ldk-laser",
+  "title": "Laser software",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/ldk-laser.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-laser"
+ },
+ {
+  "id": "ldk-haze",
+  "title": "Hazer and fog machine messages",
+  "kind": "table",
+  "chapter": "lighting-desks",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 17,
+  "json": "https://patch.cold.fyi/ldk-haze.json",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-haze"
+ },
+ {
+  "id": "prj-tree",
+  "title": "A projector shows a warning light",
+  "kind": "tree",
+  "chapter": "projectors-led-by-maker",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/prj-tree.json",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tree"
+ },
+ {
+  "id": "prj-eps",
+  "title": "Epson and Panasonic projectors",
+  "kind": "table",
+  "chapter": "projectors-led-by-maker",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 21,
+  "json": "https://patch.cold.fyi/prj-eps.json",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-eps"
+ },
+ {
+  "id": "prj-bar",
+  "title": "Barco, Christie, NEC and Sony projectors",
+  "kind": "table",
+  "chapter": "projectors-led-by-maker",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/prj-bar.json",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-bar"
+ },
+ {
+  "id": "prj-bnq",
+  "title": "Optoma, BenQ, ViewSonic, Acer, Canon, Vivitek, Maxell",
+  "kind": "table",
+  "chapter": "projectors-led-by-maker",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 17,
+  "json": "https://patch.cold.fyi/prj-bnq.json",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-bnq"
+ },
+ {
+  "id": "prj-nova",
+  "title": "LED wall: the box in the rack",
+  "kind": "table",
+  "chapter": "projectors-led-by-maker",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/prj-nova.json",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-nova"
+ },
+ {
+  "id": "prj-cards",
+  "title": "LED wall: the lights on the cards behind it",
+  "kind": "table",
+  "chapter": "projectors-led-by-maker",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/prj-cards.json",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-cards"
+ },
+ {
+  "id": "prj-sign",
+  "title": "TVs and signs: turned off, wrong input, locked",
+  "kind": "table",
+  "chapter": "projectors-led-by-maker",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 25,
+  "json": "https://patch.cold.fyi/prj-sign.json",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-sign"
+ },
+ {
+  "id": "prj-touch",
+  "title": "Touch screens and whiteboards",
+  "kind": "table",
+  "chapter": "projectors-led-by-maker",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/prj-touch.json",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-touch"
+ },
+ {
   "id": "set-connect",
   "title": "What plugs into what",
   "kind": "table",

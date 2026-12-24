@@ -1,0 +1,330 @@
+[
+ {
+  "id": "ldk-sv-any",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-sv-any",
+  "symptom": "You have to touch somebody else's show",
+  "likely_cause": "-",
+  "first_try": "Save a copy under a new name first, on the desk and on a stick",
+  "next_try": "Do your work in the copy",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: system management",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/system_management.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Hog 4 manual: backing up",
+    "url": "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-backing_up.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites Titan manual: loading and saving shows",
+    "url": "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A copy costs a minute. Then a mistake is only a mistake in your copy."
+  ],
+  "see_rows": [
+   "ov-ma3-back",
+   "ov-mq-back",
+   "ov-avo-old",
+   "ldk-sv-stick"
+  ],
+  "more_to_try": [
+   "Hog 4: Setup, Shows, Current Show, Backup. The file gets _bck on its name.",
+   "Avolites: tap Disk twice saves at once.",
+   "grandMA2: press Backup twice for a quick save. It keeps ten old ones."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/system_management.html",
+   "https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-backing_up.htm",
+   "https://manual.avolites.com/docs/quick-start/tips-and-tricks",
+   "https://help.malighting.com/grandMA2/en/help/key_backup_menu_save_show.html"
+  ]
+ },
+ {
+  "id": "ldk-sv-stick",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-sv-stick",
+  "symptom": "The desk does not see your USB stick",
+  "likely_cause": "It has the wrong format or is too big",
+  "first_try": "FAT32. grandMA2: 16 GB or less, no spaces in its name",
+  "next_try": "QuickQ: 32 GB or less",
+  "sources": [
+   {
+    "title": "grandMA2 manual: backup menu usb stick",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_backup_menu_usb_stick.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys QuickQ manual: filemanagement",
+    "url": "https://docs.chamsys.co.uk/quickq/13.0/manual/filemanagement.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "MA calls these good advice and not hard rules. They come from limits in different versions."
+  ],
+  "more_to_try": [
+   "If a save gives an error on QuickQ, try another stick."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_backup_menu_usb_stick.html",
+   "https://docs.chamsys.co.uk/quickq/13.0/manual/filemanagement.html"
+  ]
+ },
+ {
+  "id": "ldk-sv-new",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-sv-new",
+  "symptom": "A show from another desk will not open",
+  "likely_cause": "It was made in newer software",
+  "first_try": "Open it on a desk with that version",
+  "next_try": "Shows go forward, not back",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: loading and saving shows",
+    "url": "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Avolites says an older show opens in newer software and the other way round is not supported. grandMA3 has the same limit."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a 500ML show from version 1",
+    "how_to_tell": "Strand 500ML on 2.15",
+    "what_to_do": "Version 1 shows need the desk taken back to version 1.21"
+   }
+  ],
+  "see_rows": [
+   "ov-ma3-newer",
+   "ldk-m2-to3"
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows",
+   "https://vari-lite.s3.eu-west-1.amazonaws.com/graphics/technical/documents/500ML_Release-Notes_V2.15.pdf"
+  ]
+ },
+ {
+  "id": "ldk-m2-to3",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-m2-to3",
+  "symptom": "grandMA2 show into a grandMA3",
+  "likely_cause": "It converts, with holes",
+  "first_try": "On grandMA2 onPC use Save as grandMA3. Then check every cue",
+  "next_try": "Macro commands do not come across, and only simple effects do",
+  "sources": [
+   {
+    "title": "grandMA2 manual: backup menu save as grandma3",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_backup_menu_save_as_grandma3.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Patch, presets, groups, cues and pages come over. Effects are turned into something new and need a look."
+  ],
+  "when_to_stop": [
+   "Do it days before, not on the day."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_backup_menu_save_as_grandma3.html"
+  ]
+ },
+ {
+  "id": "ldk-av-few",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-av-few",
+  "symptom": "Avolites: a big show on a small desk, the last universes are dead",
+  "likely_cause": "The desk's limit is lower than the show needs",
+  "first_try": "The lowest lines go out. Patch what matters there",
+  "next_try": "Nothing is lost. The rest is kept in the file",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: dmx output mapping",
+    "url": "https://manual.avolites.com/docs/system-settings/dmx-output-mapping",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The desk cannot be stretched by joining two of them. The limit belongs to the system."
+  ],
+  "see_rows": [
+   "ldk-ma-param",
+   "ldk-mq-demo"
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/system-settings/dmx-output-mapping"
+  ]
+ },
+ {
+  "id": "ldk-av-art",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-av-art",
+  "symptom": "Avolites: XLR works, Art-Net does not, new show",
+  "likely_cause": "Art-Net output is off in a new show",
+  "first_try": "DMX settings: turn on the power switch on the Art-Net node",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: dmx output mapping",
+    "url": "https://manual.avolites.com/docs/system-settings/dmx-output-mapping",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A new show makes 16 lines and ties them to XLR, Art-Net and sACN, with Art-Net switched off."
+  ],
+  "see_rows": [
+   "ds-ma3-enable"
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/system-settings/dmx-output-mapping"
+  ]
+ },
+ {
+  "id": "ldk-av-wipe",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-av-wipe",
+  "symptom": "Avolites: you opened New Show and the patch is gone",
+  "likely_cause": "New Show clears the desk",
+  "first_try": "Disk, Load Show, then pick the old one",
+  "next_try": "It saves itself every 30 minutes, so look for an autosave",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: clearing the console",
+    "url": "https://manual.avolites.com/docs/titan-basics/clearing-the-console",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites Titan manual: loading and saving shows",
+    "url": "https://manual.avolites.com/docs/titan-basics/loading-and-saving-shows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "New Show and Wipe do the same thing. The old show is still on the drive if it was saved."
+  ],
+  "see_rows": [
+   "ov-avo-old"
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/titan-basics/clearing-the-console"
+  ]
+ },
+ {
+  "id": "ldk-qq-reset",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-qq-reset",
+  "symptom": "QuickQ: somebody suggests a factory reset",
+  "likely_cause": "There are two kinds",
+  "first_try": "Reset Settings keeps the shows",
+  "next_try": "Full Reset deletes shows, fixture files and audio",
+  "sources": [
+   {
+    "title": "ChamSys QuickQ manual: factoryreset",
+    "url": "https://docs.chamsys.co.uk/quickq/13.0/manual/factoryreset.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ChamSys says it should not be needed unless support asks for it."
+  ],
+  "more_to_try": [
+   "On a QuickQ Rack the reset keeps the shows and turns WiFi off."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/quickq/13.0/manual/factoryreset.html"
+  ]
+ },
+ {
+  "id": "ldk-ma-param",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ma-param",
+  "symptom": "grandMA: some lights in the patch get no output",
+  "likely_cause": "The show needs more parameters than the desk has",
+  "first_try": "Count what the hardware gives you",
+  "next_try": "More MA hardware adds more",
+  "sources": [
+   {
+    "title": "grandMA2 manual: so parameters vs dmx channels",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_so_parameters_vs_dmx_channels.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3 manual: parameters",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/system_parameter.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "MA counts attributes, not DMX channels. Pan and pan fine count as one. onPC on its own has none until MA hardware is plugged in."
+  ],
+  "see_rows": [
+   "ds-ma3-onpc",
+   "ldk-av-few"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_so_parameters_vs_dmx_channels.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-demo",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-demo",
+  "symptom": "MagicQ on a computer: \"DEMO MODE\" in the title bar",
+  "likely_cause": "No ChamSys box that unlocks it is plugged in",
+  "first_try": "Playback still works, with DMX over a MagicDMX or the network",
+  "next_try": "A bigger interface unlocks remote, timers and more",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: magicq pc",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/magicq_pc.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Demo mode limits extras and not the show. Timed events, the phone app and start-up playbacks need more."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/magicq_pc.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-uni",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-uni",
+  "symptom": "MagicQ: values move on the screen, a universe sends nothing",
+  "likely_cause": "That universe is not enabled",
+  "first_try": "Setup, View DMX I/O. Turn it on",
+  "next_try": "Test, Ramp sends a moving signal to try the cable",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Outputs window shows what would go out. The DMX I/O view decides if it does."
+  ],
+  "see_rows": [
+   "ds-cs-enable"
+  ],
+  "when_to_stop": [
+   "Ramp moves everything on that universe. Clear the stage first."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ }
+]

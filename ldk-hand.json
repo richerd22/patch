@@ -1,0 +1,219 @@
+[
+ {
+  "id": "ldk-ho-two",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ho-two",
+  "symptom": "A guest desk is plugged in and the lights fight",
+  "likely_cause": "Two desks send the same universe",
+  "first_try": "Turn off the output on one of them",
+  "next_try": "Or pull its DMX cable, if it uses one",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ONYX manual: X-Net",
+    "url": "https://support.obsidiancontrol.com/Content/Onyx_Manual/Networking/X-Net.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Agree who sends. The desk that is not in use must have its network output off, or its DMX cable out."
+  ],
+  "see_rows": [
+   "ldk-mq-art",
+   "ldk-mq-emerg"
+  ],
+  "more_to_try": [
+   "ONYX: on a second desk in X-Net, turn Art-Net and sACN output off, or there is a conflict."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+   "https://support.obsidiancontrol.com/Content/Onyx_Manual/Networking/X-Net.htm"
+  ]
+ },
+ {
+  "id": "ldk-ho-ox",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ho-ox",
+  "symptom": "ONYX: the main desk died and the second one has the show, but no light",
+  "likely_cause": "X-Net does not switch DMX",
+  "first_try": "Move the DMX cables, or turn network output on at the second desk",
+  "next_try": "Main desk's output off first",
+  "sources": [
+   {
+    "title": "ONYX manual: X-Net",
+    "url": "https://support.obsidiancontrol.com/Content/Onyx_Manual/Networking/X-Net.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The two desks share the show, not the output. Both need the same licenses for full output."
+  ],
+  "more_sources": [
+   "https://support.obsidiancontrol.com/Content/Onyx_Manual/Networking/X-Net.htm"
+  ]
+ },
+ {
+  "id": "ldk-ho-avo",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-ho-avo",
+  "symptom": "Avolites: main desk died, a backup is linked",
+  "likely_cause": "The backup waits for you",
+  "first_try": "On the backup, open TitanNet and press Takeover",
+  "next_try": "The old one goes quiet. Leave it that way until after",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: multi user operation",
+    "url": "https://manual.avolites.com/docs/titan-basics/multi-user-operation",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites Titan manual: linking consoles for multi user or backup",
+    "url": "https://manual.avolites.com/docs/running-the-show/linking-consoles-for-multi-user-or-backup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Takeover makes the backup the master and it sends DMX at once. The old master goes quiet."
+  ],
+  "other_causes": [
+   {
+    "cause": "Takeover works, some lights stay dead",
+    "how_to_tell": "The backup has fewer output lines",
+    "what_to_do": "Only its own number goes out"
+   }
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/titan-basics/multi-user-operation",
+   "https://manual.avolites.com/docs/running-the-show/linking-consoles-for-multi-user-or-backup"
+  ]
+ },
+ {
+  "id": "ldk-app-ma2",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-app-ma2",
+  "symptom": "grandMA2 web remote refuses you",
+  "likely_cause": "Remotes are off, or you used Administrator",
+  "first_try": "Setup, Console, Global Settings, Remotes: Login Enabled",
+  "next_try": "Use another user. Three at a time at most",
+  "sources": [
+   {
+    "title": "grandMA2 manual: remote control web remote",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_remote_control_web_remote.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The built-in Administrator cannot log in from a browser. Make a user for it."
+  ],
+  "see_rows": [
+   "ldk-app-ma3"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_remote_control_web_remote.html"
+  ]
+ },
+ {
+  "id": "ldk-app-ma3",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-app-ma3",
+  "symptom": "grandMA3 web remote does not open",
+  "likely_cause": "It is off, or the address has no port",
+  "first_try": "Turn on Web Remote in the network menu",
+  "next_try": "Type the desk's address and :8080",
+  "sources": [
+   {
+    "title": "grandMA3 manual: web remote",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/network_webremote.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It logs in as a user called Remote. Admin and Guest cannot log in from a browser. Up to five devices can use one desk."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/network_webremote.html"
+  ]
+ },
+ {
+  "id": "ldk-app-flx",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-app-flx",
+  "symptom": "Zero 88 remote app does not connect",
+  "likely_cause": "Remote is off in setup, or a different network",
+  "first_try": "Setup, Remote: turn it on. Check for a password",
+  "next_try": "Phone and desk need addresses in the same range",
+  "sources": [
+   {
+    "title": "Zero 88 FLX S manual",
+    "url": "https://www.jpleisure.co.uk/Data/zero88_flx-series_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On a big shared network a firewall can block it. The maker wants a small network used for lighting only."
+  ],
+  "more_sources": [
+   "https://www.jpleisure.co.uk/Data/zero88_flx-series_manual.pdf"
+  ]
+ },
+ {
+  "id": "ldk-app-ox",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-app-ox",
+  "symptom": "ONYX Remote app finds no desk",
+  "likely_cause": "It is off by default",
+  "first_try": "Menu, Settings under Network, Interfaces. Turn on ONYX Remote for that port",
+  "next_try": "The desk needs a WiFi router on it, and the app needs the passcode",
+  "sources": [
+   {
+    "title": "ONYX manual: Onyx Remote",
+    "url": "https://support.obsidiancontrol.com/Content/Onyx_Manual/Networking/Onyx_Remote.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Change the passcode from the default. It is there to keep casual users out."
+  ],
+  "more_sources": [
+   "https://support.obsidiancontrol.com/Content/Onyx_Manual/Networking/Onyx_Remote.htm"
+  ]
+ },
+ {
+  "id": "ldk-app-qq",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-app-qq",
+  "symptom": "QuickQ Rack: the phone app finds nothing",
+  "likely_cause": "WiFi is off. The WiFi light is red",
+  "first_try": "Hold the WiFi button on the back for two seconds",
+  "next_try": "Green is on and waiting. Blue is a phone connected",
+  "sources": [
+   {
+    "title": "ChamSys QuickQ manual: gettingstarted",
+    "url": "https://docs.chamsys.co.uk/quickq/13.0/manual/gettingstarted.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ChamSys QuickQ manual: factoryreset",
+    "url": "https://docs.chamsys.co.uk/quickq/13.0/manual/factoryreset.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Racks leave the factory with WiFi off, and a factory reset turns it off again."
+  ],
+  "more_to_try": [
+   "On a QuickQ console tap the WiFi icon in the top bar and turn Status on."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/quickq/13.0/manual/gettingstarted.html",
+   "https://docs.chamsys.co.uk/quickq/13.0/manual/factoryreset.html"
+  ]
+ }
+]

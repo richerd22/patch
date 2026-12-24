@@ -1,0 +1,217 @@
+[
+ {
+  "id": "prj-tc-usb",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tc-usb",
+  "symptom": "Picture is good, touch does nothing",
+  "likely_cause": "Touch needs a USB cable from the screen to the computer",
+  "first_try": "Plug it in",
+  "next_try": "Another cable, five meters or less",
+  "sources": [
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ViewSonic ViewBoard troubleshooting",
+    "url": "https://manuals.viewsonic.com/ViewBoard_Troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "SMART Board 800: the Ready light",
+    "url": "https://support.smarttech.com/docs/hardware/interactive-whiteboards/smart-board-800/en/troubleshooting/troubleshooting-using-the-ready-light.cshtml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HDMI carries the picture. Touch goes back to the computer on its own cable."
+  ],
+  "see_rows": [
+   "prj-tc-bq",
+   "prj-tc-sm",
+   "prj-tc-off"
+  ],
+  "more_sources": [
+   "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf"
+  ]
+ },
+ {
+  "id": "prj-tc-bq",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tc-bq",
+  "symptom": "BenQ touch screen: touch works on one input and not on another",
+  "likely_cause": "Each HDMI has its own touch USB socket",
+  "first_try": "HDMI 1 goes with TOUCH-USB1, 2 with 2, 3 with 3",
+  "next_try": "HDMI 4 and VGA go with TOUCH-USB4",
+  "sources": [
+   {
+    "title": "BenQ: touch USB port and HDMI input pairs",
+    "url": "https://www.benq.com/en-au/support/downloads-faq/faq/product/application/ifp-faq-00001.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The number on the USB must match the number on the picture. Your model may have fewer."
+  ],
+  "more_sources": [
+   "https://www.benq.com/en-au/support/downloads-faq/faq/product/application/ifp-faq-00001.html"
+  ]
+ },
+ {
+  "id": "prj-tc-off",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tc-off",
+  "symptom": "Touch lands beside your finger",
+  "likely_cause": "The picture does not fill the screen, or it needs aligning",
+  "first_try": "Get rid of black bars. Match the resolution",
+  "next_try": "Orient or calibrate",
+  "sources": [
+   {
+    "title": "SMART Board GX Plus: troubleshooting",
+    "url": "https://support.smarttech.com/docs/hardware/displays/smart-board-gx-plus/na/en/troubleshooting/default.cshtml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "BenQ: calibrate touch in Windows",
+    "url": "https://knowledge.benq.com/en/benq-service-genie/how-to-calibrate-touch-for-benq-boards-in-windows",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Touch is measured on the glass. Bars at the sides shift everything."
+  ],
+  "more_to_try": [
+   "On a BenQ with Windows, search for Calibrate and pick the entry for pen or touch input. It saves to that laptop."
+  ],
+  "more_sources": [
+   "https://support.smarttech.com/docs/hardware/displays/smart-board-gx-plus/na/en/troubleshooting/default.cshtml",
+   "https://knowledge.benq.com/en/benq-service-genie/how-to-calibrate-touch-for-benq-boards-in-windows"
+  ]
+ },
+ {
+  "id": "prj-tc-dirt",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tc-dirt",
+  "symptom": "Touch is slow, wrong or dead in one spot",
+  "likely_cause": "Dirt on the glass, or strong light on the screen",
+  "first_try": "Clean it. Turn lamps and spotlights away",
+  "next_try": "Restart it",
+  "sources": [
+   {
+    "title": "SMART Board GX Plus: troubleshooting",
+    "url": "https://support.smarttech.com/docs/hardware/displays/smart-board-gx-plus/na/en/troubleshooting/default.cshtml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ViewSonic ViewBoard troubleshooting",
+    "url": "https://manuals.viewsonic.com/ViewBoard_Troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung signage display user manual",
+    "url": "https://gzhls.at/blob/ldb/4/5/0/7/d54732ac9c22a8f7ee3f05d997dfcc24e806.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "SMART says to take away infrared sources, such as arc lights and desk lamps. Stage light can blind the sensors the same way."
+  ],
+  "more_sources": [
+   "https://support.smarttech.com/docs/hardware/displays/smart-board-gx-plus/na/en/troubleshooting/default.cshtml"
+  ]
+ },
+ {
+  "id": "prj-tc-sm",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tc-sm",
+  "symptom": "SMART Board 800: the Ready light is red",
+  "likely_cause": "It has power and does not reach the computer",
+  "first_try": "Check the USB cable, five meters or less",
+  "next_try": "Flashing green: install or start the SMART driver",
+  "sources": [
+   {
+    "title": "SMART Board 800: the Ready light",
+    "url": "https://support.smarttech.com/docs/hardware/interactive-whiteboards/smart-board-800/en/troubleshooting/troubleshooting-using-the-ready-light.cshtml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "No light is no power. Steady green is fine."
+  ],
+  "see_rows": [
+   "prj-tc-usb"
+  ],
+  "more_sources": [
+   "https://support.smarttech.com/docs/hardware/interactive-whiteboards/smart-board-800/en/troubleshooting/troubleshooting-using-the-ready-light.cshtml"
+  ]
+ },
+ {
+  "id": "prj-tc-smoff",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tc-smoff",
+  "symptom": "SMART Board GX Plus: no light at all",
+  "likely_cause": "The switch beside the power plug",
+  "first_try": "Turn it on",
+  "next_try": "Test the outlet with something else",
+  "sources": [
+   {
+    "title": "SMART Board GX Plus: troubleshooting",
+    "url": "https://support.smarttech.com/docs/hardware/displays/smart-board-gx-plus/na/en/troubleshooting/default.cshtml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Red and blank is standby, press Power. Blue and blank means it is on and gets no picture."
+  ],
+  "see_rows": [
+   "prj-tc-smb"
+  ],
+  "more_sources": [
+   "https://support.smarttech.com/docs/hardware/displays/smart-board-gx-plus/na/en/troubleshooting/default.cshtml"
+  ]
+ },
+ {
+  "id": "prj-tc-smb",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tc-smb",
+  "symptom": "SMART Board GX Plus: power light blue, screen blank",
+  "likely_cause": "The computer sleeps, or the wrong input",
+  "first_try": "Wake the computer. Open the home screen",
+  "next_try": "Another video cable",
+  "sources": [
+   {
+    "title": "SMART Board GX Plus: troubleshooting",
+    "url": "https://support.smarttech.com/docs/hardware/displays/smart-board-gx-plus/na/en/troubleshooting/default.cshtml",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If the home screen shows, the panel is fine and the fault is on the input."
+  ],
+  "more_sources": [
+   "https://support.smarttech.com/docs/hardware/displays/smart-board-gx-plus/na/en/troubleshooting/default.cshtml"
+  ]
+ },
+ {
+  "id": "prj-tc-vs",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-tc-vs",
+  "symptom": "ViewSonic ViewBoard: shuts down in the talk",
+  "likely_cause": "Sleep mode, or the power",
+  "first_try": "Plug the video cable in again to wake it",
+  "next_try": "Another outlet",
+  "sources": [
+   {
+    "title": "ViewSonic ViewBoard troubleshooting",
+    "url": "https://manuals.viewsonic.com/ViewBoard_Troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

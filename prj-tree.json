@@ -1,0 +1,119 @@
+[
+ {
+  "id": "prj-t-temp",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-t-temp",
+  "ask": "Is the light called Temp or Temperature, or does the screen say it is too hot?",
+  "yes": "go to prj-t-air: It is hot",
+  "no": "go to prj-t-lamp: Not heat",
+  "sources": [
+   {
+    "title": "Optoma DLP lamp projector manual",
+    "url": "https://www.optomausa.com/ContentStorage/Documents/9f99477e-f84d-4833-874f-d009a4fabb2d.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ViewSonic PS502W user guide",
+    "url": "https://manuals.viewsonic.com/PS502W_Full_Guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-t-air",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-t-air",
+  "ask": "Is something blocking a vent, or is the filter gray with dust?",
+  "yes": "Turn it off. Clear it. Let it cool with nothing against it, then try once more",
+  "no": "The room may be too hot, or a fan has died. If it comes back, stop and call service",
+  "sources": [
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ViewSonic support: projector shuts down during use",
+    "url": "https://support.viewsonic.com/en/support/solutions/articles/33000222285-projector-is-overheating-or-temp-light-is-on",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NEC PA1004UL and PA804UL user manual",
+    "url": "https://productadmin.sharp.ca/uploads/product_downloads/PA1004UL_manual_ENG_CA-SA_v2-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-t-lamp",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-t-lamp",
+  "ask": "Is the light called Lamp, Light or Laser?",
+  "yes": "go to prj-t-lamp2: Light source",
+  "no": "go to prj-t-shut: Something else",
+  "sources": [
+   {
+    "title": "Optoma DLP lamp projector manual",
+    "url": "https://www.optomausa.com/ContentStorage/Documents/9f99477e-f84d-4833-874f-d009a4fabb2d.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-t-lamp2",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-t-lamp2",
+  "ask": "Does the projector use a lamp you can buy, and not a laser?",
+  "yes": "The lamp is old, broken or badly seated. Let it cool. The person trained on it changes it",
+  "no": "A laser is not a part you change. One restart, then service",
+  "sources": [
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: projector light status (EB-PU large venue 30000UNL)",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-t-shut",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-t-shut",
+  "ask": "Is a cover, filter door or lens loose?",
+  "yes": "Turn it off. Close or lock it, then start again",
+  "no": "Write the lights down. Unplug it. Call service",
+  "sources": [
+   {
+    "title": "Sony VPL-FHZ85 help guide: reading the indicator",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435447.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Vivitek: LED error messages",
+    "url": "https://www.vivitekusa.com/_gendownloads/4f29b530-e538-41c5-a969-84e4ae8ff713/LED%20Error%20Messages.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

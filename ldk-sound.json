@@ -1,0 +1,197 @@
+[
+ {
+  "id": "ldk-auto-any",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-auto-any",
+  "symptom": "Lights change and nobody touches the desk",
+  "likely_cause": "Sound to light, a chase, timecode, a timer or a remote",
+  "first_try": "Look for a lit button marked Music, Sound or Auto",
+  "next_try": "Then timecode, agenda and remotes",
+  "sources": [
+   {
+    "title": "Chauvet Obey 40 manual",
+    "url": "https://cdn.shopify.com/s/files/1/1639/9445/files/Obey_40_UM_Rev6_ML_WO.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA2 manual: agenda what is",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_agenda_what_is.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3 manual: agenda",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/agenda.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Small desks have a Music button. Big ones have a calendar, timecode and remote inputs. All of them run a show with no hands."
+  ],
+  "other_causes": [
+   {
+    "cause": "A calendar",
+    "how_to_tell": "It happens at the same time each day",
+    "what_to_do": "Look for the agenda"
+   },
+   {
+    "cause": "Another desk or an app",
+    "how_to_tell": "It stops when the network cable is out",
+    "what_to_do": "Find the other one"
+   }
+  ],
+  "see_rows": [
+   "ldk-auto-ag",
+   "ldk-auto-tc",
+   "ldk-auto-small",
+   "ldk-mq-art"
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/1639/9445/files/Obey_40_UM_Rev6_ML_WO.pdf",
+   "https://help.malighting.com/grandMA3/2.3/HTML/agenda.html",
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-auto-ag",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-auto-ag",
+  "symptom": "grandMA: looks fire at set times, or the desk turns itself off",
+  "likely_cause": "The agenda",
+  "first_try": "Open the Agenda window. On grandMA2 tap the button at the top right until it says Stopped",
+  "next_try": "Ask who wrote the entries. They may run the house lights",
+  "sources": [
+   {
+    "title": "grandMA2 manual: agenda what is",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_agenda_what_is.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3 manual: agenda",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/agenda.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The agenda can run any command by date, time or sunset. On grandMA3 that includes shutting the desk down."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_agenda_what_is.html",
+   "https://help.malighting.com/grandMA3/2.3/HTML/agenda.html"
+  ]
+ },
+ {
+  "id": "ldk-auto-tc",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-auto-tc",
+  "symptom": "grandMA3: cues run in step with a track",
+  "likely_cause": "A timecode show is running",
+  "first_try": "Press Off twice. Switch it off on the Timecodes tab",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "grandMA3 manual: timecode",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/timecode.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "grandMA3 manual: running playbacks",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/executor_running_playbacks.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Timecode can come in as sound, MIDI or over the network, so there may be nothing to see on the desk itself."
+  ],
+  "see_rows": [
+   "ldk-auto-any"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/timecode.html"
+  ]
+ },
+ {
+  "id": "ldk-auto-small",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-auto-small",
+  "symptom": "Small 192 channel desk: scenes change to the beat",
+  "likely_cause": "Music trigger or Auto is on",
+  "first_try": "Press Music. Press Auto/Del",
+  "next_try": "Then pick a scene by hand",
+  "sources": [
+   {
+    "title": "Chauvet Obey 40 manual",
+    "url": "https://cdn.shopify.com/s/files/1/1639/9445/files/Obey_40_UM_Rev6_ML_WO.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ DMX Operator 384 manual",
+    "url": "https://www.adj.com/cdn/shop/files/ADJ_DMX_Operator_384_-_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Eurolite DMX Operator 192 manual",
+    "url": "https://www.steinigke.de/download/70064520-Manual-93259-3.100-eurolite-dmx-operator-192-controller-de_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These desks share a layout under many names. The Music and Auto buttons are toggles with a light or a word on the display."
+  ],
+  "see_rows": [
+   "ldk-small-dark"
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/1639/9445/files/Obey_40_UM_Rev6_ML_WO.pdf"
+  ]
+ },
+ {
+  "id": "ldk-lc-hold",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-lc-hold",
+  "symptom": "Behringer LC2412: you change things and the stage stays put",
+  "likely_cause": "HOLD is on",
+  "first_try": "Press HOLD",
+  "next_try": "Check BLACKOUT too",
+  "sources": [
+   {
+    "title": "Behringer LC2412 manual",
+    "url": "https://archive.org/download/manualsonline-id-4f4047c0-0615-44d2-a495-1bb316830eea/4f4047c0-0615-44d2-a495-1bb316830eea.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Hold freezes the output so you can set up the next look in secret."
+  ],
+  "more_sources": [
+   "https://archive.org/download/manualsonline-id-4f4047c0-0615-44d2-a495-1bb316830eea/4f4047c0-0615-44d2-a495-1bb316830eea.pdf"
+  ]
+ },
+ {
+  "id": "ldk-lc-p",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-lc-p",
+  "symptom": "Behringer LC2412: memories cannot be called up, the display says P",
+  "likely_cause": "It is in preset mode",
+  "first_try": "Press UP or DOWN to a number and wait three seconds",
+  "next_try": "MAIN and the A or B fader must be up",
+  "sources": [
+   {
+    "title": "Behringer LC2412 manual",
+    "url": "https://archive.org/download/manualsonline-id-4f4047c0-0615-44d2-a495-1bb316830eea/4f4047c0-0615-44d2-a495-1bb316830eea.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In preset mode both rows of faders run the same channels and memories are out of reach."
+  ],
+  "more_sources": [
+   "https://archive.org/download/manualsonline-id-4f4047c0-0615-44d2-a495-1bb316830eea/4f4047c0-0615-44d2-a495-1bb316830eea.pdf"
+  ]
+ }
+]

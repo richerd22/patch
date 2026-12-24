@@ -35,6 +35,7 @@ Find the name on the box. Each link goes to the row.
 - [myDMX GO box is not in the app](/lighting-software/#lw2-mygo)
 - [myDMX GO is connected to one thing and refuses another](/lighting-software/#lw2-mygo1)
 - [The tablet has no internet while on myDMX GO](/lighting-software/#lw2-mygonet)
+- [192 channel desk, such as ADJ DMX Operator or Eurolite DMX Operator: on, and no light](/lighting-desks/#ldk-small-dark)
 
 ### Allen & Heath digital desks
 
@@ -139,6 +140,19 @@ Find the name on the box. Each link goes to the row.
 - [Titan: somebody saved over the show](/lights-not-responding/#ov-avo-old)
 - [Titan starts with the wrong show, and today's work is gone](/lights-not-responding/#ov-avo-start)
 - [Titan desk will not boot at all](/lights-not-responding/#ov-avo-dead)
+- [Avolites Titan: Grand Master fader does nothing](/lighting-desks/#ldk-gm-avo)
+- [Avolites: Clear does not let go of a light](/lighting-desks/#ldk-clr-avo)
+- [Avolites: Select and Flash buttons do odd things](/lighting-desks/#ldk-avo-keys)
+- [Avolites: the desk is locked, or only shows a few buttons](/lighting-desks/#ldk-lock-avo)
+- [Avolites: touch is offset](/lighting-desks/#ldk-av-touch)
+- [Avolites: touch went mad after cleaning or a spill](/lighting-desks/#ldk-av-wet)
+- [Avolites: one hard key is broken in the middle of a show](/lighting-desks/#ldk-av-key)
+- [Avolites: an outside screen says disabled](/lighting-desks/#ldk-av-ext)
+- [Avolites Tiger Touch: faders and switches go odd, screen is fine](/lighting-desks/#ldk-av-panel)
+- [Avolites: a big show on a small desk, the last universes are dead](/lighting-desks/#ldk-av-few)
+- [Avolites: XLR works, Art-Net does not, new show](/lighting-desks/#ldk-av-art)
+- [Avolites: you opened New Show and the patch is gone](/lighting-desks/#ldk-av-wipe)
+- [Avolites: main desk died, a backup is linked](/lighting-desks/#ldk-ho-avo)
 
 ### Behringer X32 and Midas M32
 
@@ -297,6 +311,24 @@ Find the name on the box. Each link goes to the row.
 - [MagicQ desk takes very long to start](/lights-not-responding/#ov-mq-boot)
 - [MagicQ: screen is locked](/lights-not-responding/#ov-mq-lock)
 - [Lights twitch or lag on sACN with a ChamSys desk on a managed network](/lights-flickering/#fl-twitch-cs)
+- [MagicQ: a fader will not take control](/lighting-desks/#ldk-mq-held)
+- [MagicQ: a flash button kills all the other lights](/lighting-desks/#ldk-flash-swap)
+- [QuickQ: you can run the show, you cannot change anything](/lighting-desks/#ldk-lock-qq)
+- [MagicQ: a white screen](/lighting-desks/#ldk-mq-white)
+- [MagicQ: lines or wrong colors on the screen](/lighting-desks/#ldk-mq-lines)
+- [MagicQ: all ten S buttons flash blue](/lighting-desks/#ldk-mq-ten)
+- [MagicQ: touch lands in the wrong place or not at all](/lighting-desks/#ldk-mq-touch)
+- [MagicQ: windows open and keys press themselves](/lighting-desks/#ldk-mq-ghost)
+- [The desk stays on when the power goes](/lighting-desks/#ldk-ups-any)
+- [MagicQ MQ80: a text menu called GNU GRUB](/lighting-desks/#ldk-mq-grub)
+- [MagicQ MQ80: blue lights by the screen, screen stays black](/lighting-desks/#ldk-mq-80)
+- [MagicQ MQ50, MQ70 or MQ250M: powers on, MagicQ never starts](/lighting-desks/#ldk-mq-rec)
+- [MagicQ on a computer: "DEMO MODE" in the title bar](/lighting-desks/#ldk-mq-demo)
+- [MagicQ: values move on the screen, a universe sends nothing](/lighting-desks/#ldk-mq-uni)
+- [MagicQ: Master=0, DBO, Blind or Inhibit in the status box](/lighting-desks/#ldk-mq-box)
+- [MagicQ: Net Dis, Inv Net or Inv Net Clash](/lighting-desks/#ldk-mq-net)
+- [MagicQ: Art Cflct or sACN Cflct](/lighting-desks/#ldk-mq-art)
+- [MagicQ or QuickQ: EMERGENCY, or the desk has gone quiet when another was plugged in](/lighting-desks/#ldk-mq-emerg)
 
 ### Chauvet
 
@@ -335,6 +367,12 @@ Find the name on the box. Each link goes to the row.
 - [An Art-Net universe stopped when the XPRESS box came out](/lighting-software/#lw2-slost)
 - [Dry ice machine stopped making fog](/special-effects/#fx-lo-heat)
 - [Dry ice is in a closed box, or the nozzle is covered](/special-effects/#fx-lo-sealed)
+- [Chauvet Obey 40: on, blackout off, still nothing](/lighting-desks/#ldk-ob-pol)
+- [Chauvet Obey 40: faders control the wrong things](/lighting-desks/#ldk-ob-odd)
+- [Chauvet Obey 4: blackout only works on some lights](/lighting-desks/#ldk-ob4-one)
+- [Chauvet Obey 4: Sound does nothing](/lighting-desks/#ldk-ob4-snd)
+- [Chauvet Hurricane Haze 2D or Hurricane 1800 Flex: red light, no fog](/lighting-desks/#ldk-hz-chv)
+- [Chauvet Hurricane Haze 2D or 1800 Flex: blue light, no fog or it spits](/lighting-desks/#ldk-hz-chb)
 
 ### Clay Paky
 
@@ -364,6 +402,11 @@ Find the name on the box. Each link goes to the row.
 - [Blank after changing source, Colorlight X8m](/video-software/#vs-led-src)
 - [Linsn TS952D: no green light](/video-software/#vs-led-green)
 - [Wall changes brightness by itself](/video-software/#vs-led-dim)
+- [Colorlight 5A-75B: no red light on one card](/projectors-led-by-maker/#prj-rc-off)
+- [Colorlight 5A-75B: red is on, the signal light does not flash](/projectors-led-by-maker/#prj-rc-sig)
+- [Colorlight 5A-75B: the light flashes very fast on one cabinet](/projectors-led-by-maker/#prj-rc-find)
+- [Colorlight 5A-75B: is it the panel or the signal](/projectors-led-by-maker/#prj-rc-test)
+- [Linsn wall is black after somebody clicked in LedSet](/projectors-led-by-maker/#prj-ln-green)
 - [LED wall shows only part of the picture](/set-up-and-test/#set-k-wall)
 
 ### Confetti
@@ -713,6 +756,19 @@ Find the name on the box. Each link goes to the row.
 - [Projector picture is upside down or backwards](/picture-wrong/#ov-pj-flip)
 - [Projector turns itself off between acts](/picture-wrong/#ov-pj-off)
 - [Projector picture is not centered on the screen](/picture-wrong/#ov-pj-center)
+- [Epson with lamp, such as 475Wi or 1775W: Temp light flashes orange](/projectors-led-by-maker/#prj-ep-hot)
+- [Epson with lamp, such as 475Wi: power and Temp lights both red, projector off](/projectors-led-by-maker/#prj-ep-off)
+- [Epson with lamp, such as 475Wi: Lamp light flashes red](/projectors-led-by-maker/#prj-ep-lamp)
+- [Epson with lamp: Lamp light flashes orange](/projectors-led-by-maker/#prj-ep-old)
+- [Epson with lamp, such as 475Wi: power red, Temp flashes red](/projectors-led-by-maker/#prj-ep-fan)
+- [Epson BrightLink 475Wi or 485Wi: Lamp and Temp lights both flash orange](/projectors-led-by-maker/#prj-ep-win)
+- [Epson Home Cinema 2040 or 2045: Temp steady orange, Status flashes blue, power light off](/projectors-led-by-maker/#prj-ep-hc)
+- [Epson large laser, EB-PU 30000 lumen type: Laser light orange, projector off](/projectors-led-by-maker/#prj-ep-las)
+- [Epson large laser: Laser and Temp lights both steady orange](/projectors-led-by-maker/#prj-ep-lens)
+- [Epson large laser: Laser light flashes blue, no picture](/projectors-led-by-maker/#prj-ep-shut)
+- [Epson large laser: Filter light orange](/projectors-led-by-maker/#prj-ep-flt)
+- [Epson 20000 lumen laser: picture dim, Laser light flashes orange fast](/projectors-led-by-maker/#prj-ep-110)
+- [Epson: you need more than lights to tell service](/projectors-led-by-maker/#prj-ep-word)
 
 ### ETC Eos and ColorSource
 
@@ -725,10 +781,28 @@ Find the name on the box. Each link goes to the row.
 - [Eos console does not output](/lighting-software/#lw2-emode)
 - [No output after every cold start. Fine once you exit and pick Primary again](/lighting-software/#lw2-eboot)
 - [Upgrade Dongle does nothing in Eos 3.0](/lighting-software/#lw2-eup)
+- [Faders are up and the stage is dark, any desk](/lighting-desks/#ldk-out-any)
+- [ETC ColorSource: where is blackout](/lighting-desks/#ldk-bo-cs)
+- [ETC ColorSource: live levels work, recorded looks stay dark](/lighting-desks/#ldk-cs-masters)
+- [ETC Eos, Ion, Element, Gio: no light at all](/lighting-desks/#ldk-eos-out)
+- [ETC Eos: a light sits at a level and you cannot see why](/lighting-desks/#ldk-eos-color)
+- [ETC Eos: LED lights have a DMX address, stay dark](/lighting-desks/#ldk-eos-led)
+- [ETC Eos or Ion: keys and faders do nothing, the screen looks normal](/lighting-desks/#ldk-lock-eos)
+- [ETC Gio, Eos Ti, Gio @5 or Cobalt: parts of the screen are dead or press themselves](/lighting-desks/#ldk-eos-touch)
+- [ETC Eos: touching one screen moves things on the other](/lighting-desks/#ldk-eos-swap)
+- [ETC Apex: touch is off target](/lighting-desks/#ldk-eos-apex)
+- [ETC ColorSource: goes off when the desk is moved](/lighting-desks/#ldk-cs-off)
+- [ETC ColorSource: starts, lights run across the buttons, starts again, for ever](/lighting-desks/#ldk-cs-loop)
 
 ### ETC Hog
 
 - [Hog: no Art-Net from the console](/lights-not-responding/#ds-hog)
+- [Hog 4: a light stays on with the Grand Master at zero](/lighting-desks/#ldk-gm-parked)
+- [Hog 4 without its own grand master fader: stage is dark](/lighting-desks/#ldk-bo-hog)
+- [Hog 4: the page will not change](/lighting-desks/#ldk-hog-page)
+- [Road Hog 4, Nano or Hoglet 4: panel buttons and lights come and go](/lighting-desks/#ldk-hog-panel)
+- [Hog 4: screens freeze, lights still run](/lighting-desks/#ldk-hog-frz)
+- [Hog 4: no DMX from the back of the desk](/lighting-desks/#ldk-hog-out)
 
 ### Generators and power stations
 
@@ -757,6 +831,17 @@ Find the name on the box. Each link goes to the row.
 - [grandMA3 does not get timecode](/sync-and-timecode/#tc-ma-slot)
 - [grandMA3 keeps running after timecode stops](/sync-and-timecode/#tc-ma-run)
 - [grandMA3: timecode stopped being received after a change](/sync-and-timecode/#tc-ma-bits)
+- [grandMA3: some lights ignore the Grand Master](/lighting-desks/#ldk-gm-ma3)
+- [grandMA2 or grandMA3: Clear pressed once and the lights stay](/lighting-desks/#ldk-clr-ma)
+- [grandMA3: nothing makes sense before doors](/lighting-desks/#ldk-panic)
+- [grandMA3: the screen says the desk is locked](/lighting-desks/#ldk-lock-ma3)
+- [grandMA3: starts, then falls over when the show loads](/lighting-desks/#ldk-ma3-clean)
+- [grandMA3 onPC: the command wing is not found](/lighting-desks/#ldk-ma3-wing)
+- [grandMA3: cues run in step with a track](/lighting-desks/#ldk-auto-tc)
+- [grandMA2 show into a grandMA3](/lighting-desks/#ldk-m2-to3)
+- [grandMA3: a colored envelope with a number](/lighting-desks/#ldk-ma3-msg)
+- [grandMA3: two desks will not join a session](/lighting-desks/#ldk-ma3-sess)
+- [grandMA3 web remote does not open](/lighting-desks/#ldk-app-ma3)
 
 ### iPhone
 
@@ -849,6 +934,22 @@ Find the name on the box. Each link goes to the row.
 - [Laser is armed and safe, but does not follow the desk](/lasers/#ls-control)
 - [Some features of a light do nothing](/lighting-software/#lw2-brfix)
 - [Laser or effect light stays off](/lighting-software/#lw2-sseffect)
+- [Pangolin QuickShow or BEYOND: cues play on the screen, no laser](/lighting-desks/#ldk-las-en)
+- [BEYOND: the first lasers run well, the last ones stutter or drop out](/lighting-desks/#ldk-las-lag)
+- [Laserworld CUBE app will not start or connect](/lighting-desks/#ldk-las-cube)
+- [Epson large laser, EB-PU 30000 lumen type: Laser light orange, projector off](/projectors-led-by-maker/#prj-ep-las)
+- [Epson large laser: Laser and Temp lights both steady orange](/projectors-led-by-maker/#prj-ep-lens)
+- [Epson large laser: Laser light flashes blue, no picture](/projectors-led-by-maker/#prj-ep-shut)
+- [Epson large laser: Filter light orange](/projectors-led-by-maker/#prj-ep-flt)
+- [Epson 20000 lumen laser: picture dim, Laser light flashes orange fast](/projectors-led-by-maker/#prj-ep-110)
+- [Sony laser projector: WARNING flashes three times, the other light is steady red](/projectors-led-by-maker/#prj-sny-3)
+- [Sony laser projector: both lights flash red, twice](/projectors-led-by-maker/#prj-sny-hot)
+- [Canon LX-MU800Z or LX-MU600Z: STATUS flashes four times, or LIGHT six times](/projectors-led-by-maker/#prj-cn-four)
+- [Vivitek laser: lights blink in numbers](/projectors-led-by-maker/#prj-viv-n)
+- [Vivitek laser: TEMP light on](/projectors-led-by-maker/#prj-viv-temp)
+- [Vivitek laser: POWER blinks seven times](/projectors-led-by-maker/#prj-viv-open)
+- [Vivitek laser: FILTER light on, picture fine](/projectors-led-by-maker/#prj-viv-flt)
+- [A laser projector fails once and is fine after a restart](/projectors-led-by-maker/#prj-pj-unp)
 
 ### Lightkey
 
@@ -990,6 +1091,7 @@ Find the name on the box. Each link goes to the row.
 - [High End SolaPix 19 hung upside down grinds and comes home to the wrong place](/moving-lights/#mv-grind)
 - [High End Lonestar head swings to its stop when power is cut](/moving-lights/#mv-drop)
 - [High End TurboRay goes back to address 001 after a power cycle](/moving-lights/#mv-addr001)
+- [High End Systems FQ-100: still says empty after a refill](/lighting-desks/#ldk-hz-hes)
 
 ### Martin moving lights
 
@@ -1007,6 +1109,8 @@ Find the name on the box. Each link goes to the row.
 - [Martin Audio iK42: front switch is on, amp looks dead](/speaker-amp-lights/#spk-mik-dark)
 - [Martin Audio iK42: screen says SECURE](/speaker-amp-lights/#spk-mik-lock)
 - [Martin Audio MA1.3 amp: Protect light](/speaker-amp-lights/#spk-mma-prot)
+- [Martin JEM ZR25, ZR35 or ZR45: FLUID OUT](/lighting-desks/#ldk-hz-jout)
+- [Martin JEM: CALIBRATION ERROR or SYSTEM ERROR](/lighting-desks/#ldk-hz-jerr)
 
 ### Millumin
 
@@ -1106,6 +1210,13 @@ Find the name on the box. Each link goes to the row.
 - [MIDI, OSC or timecode stopped](/lighting-software/#lw2-omidi)
 - [A watermark shows on DyLOS pixels](/lighting-software/#lw2-owater)
 - [Two ONYX keys in, no more universes](/lighting-software/#lw2-otwo)
+- [ONYX: you cleared the programmer by accident](/lighting-desks/#ldk-clr-ox)
+- [ONYX: a playback button flashes yellow, fast](/lighting-desks/#ldk-ox-yellow)
+- [ONYX desk: "Reboot and Select proper Boot device"](/lighting-desks/#ldk-ox-boot)
+- [ONYX: "Old Firmware Detected"](/lighting-desks/#ldk-ox-fw)
+- [A guest desk is plugged in and the lights fight](/lighting-desks/#ldk-ho-two)
+- [ONYX: the main desk died and the second one has the show, but no light](/lighting-desks/#ldk-ho-ox)
+- [ONYX Remote app finds no desk](/lighting-desks/#ldk-app-ox)
 
 ### OMNIS-DUO
 
@@ -1741,6 +1852,7 @@ Find the name on the box. Each link goes to the row.
 - [Slides are huge or tiny on the second screen](/video-software/#vs-pp-big)
 - [Windows laptop is missing](/odd-nights/#on-win-gone)
 - [Mixstream Pro or Pro+: laptop sound is crunchy on Windows after an Engine update](/gear-by-model/#mdl-mi-win)
+- [grandMA3 onPC: the command wing is not found](/lighting-desks/#ldk-ma3-wing)
 - [A cheap USB stick loses tracks](/set-up-and-test/#set-k-stick)
 - [Projector says no signal](/set-up-and-test/#set-k-proj)
 

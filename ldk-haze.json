@@ -1,0 +1,454 @@
+[
+ {
+  "id": "ldk-hz-refill",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-refill",
+  "symptom": "MDG theONE: ERROR = REFILL, code C",
+  "likely_cause": "The machine cannot fill its own tank",
+  "first_try": "Check the outside bottle and that the tube end is in the fluid",
+  "next_try": "Look for a loose or leaking fluid line",
+  "sources": [
+   {
+    "title": "MDG theONE user guide",
+    "url": "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The machine gives up after a set time. An empty bottle is the common one. A blocked filter on the tube does the same."
+  ],
+  "more_sources": [
+   "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-plow",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-plow",
+  "symptom": "MDG: ERROR = P. LOW",
+  "likely_cause": "Gas pressure is too low",
+  "first_try": "The gas bottle is shut or empty. The person who handles the gas checks it",
+  "next_try": "Listen and look for a leaking or frozen line. If so, shut the bottle and stop",
+  "sources": [
+   {
+    "title": "MDG theONE user guide",
+    "url": "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MDG ATMe quick start",
+    "url": "https://www.castinfo.de/downloaditem/a/t/atme-quick-start-rev-ba.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It means the machine did not reach pressure in time. Closed valve, empty bottle, the wrong kind of CO2 bottle, or a leak."
+  ],
+  "see_rows": [
+   "hz-ice"
+  ],
+  "when_to_stop": [
+   "Gas bottles are for whoever is trained on them. A leak of CO2 or nitrogen in a small room can suffocate people."
+  ],
+  "more_sources": [
+   "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-phigh",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-phigh",
+  "symptom": "MDG: ERROR = P. HIGH",
+  "likely_cause": "Gas pressure is too high, or a valve inside sticks",
+  "first_try": "Stop. The person who handles the gas checks the regulator and the bottle type",
+  "next_try": "MDG service if it comes back",
+  "sources": [
+   {
+    "title": "MDG theONE user guide",
+    "url": "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MDG ATMe quick start",
+    "url": "https://www.castinfo.de/downloaditem/a/t/atme-quick-start-rev-ba.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual names a stuck valve, a partly clogged heater and bottles that give liquid CO2."
+  ],
+  "when_to_stop": [
+   "Do not adjust the regulator yourself unless that is your job."
+  ],
+  "more_sources": [
+   "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-mheat",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-mheat",
+  "symptom": "MDG: ERROR = HEATER, T. HIGH or T. SAF",
+  "likely_cause": "The heater or its sensors",
+  "first_try": "Turn it off and on once",
+  "next_try": "Service if it comes back. On HEATER, check the supply voltage is right",
+  "sources": [
+   {
+    "title": "MDG theONE user guide",
+    "url": "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MDG ATMe quick start",
+    "url": "https://www.castinfo.de/downloaditem/a/t/atme-quick-start-rev-ba.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These watch the hot parts. One restart tells you if it was a hiccup."
+  ],
+  "more_sources": [
+   "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-pcb",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-pcb",
+  "symptom": "MDG: PCB HIGH",
+  "likely_cause": "The electronics are too hot",
+  "first_try": "Clear its vents. Move it out of the heat",
+  "next_try": "Restart it when it has cooled",
+  "sources": [
+   {
+    "title": "MDG theONE user guide",
+    "url": "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MDG ATMe quick start",
+    "url": "https://www.castinfo.de/downloaditem/a/t/atme-quick-start-rev-ba.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sun, a road case with the lid half shut, or a spot beside an amp rack will do it."
+  ],
+  "more_sources": [
+   "https://www.castinfo.de/downloaditem/t/h/theone-user-guide-rev-af.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-lk4",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-lk4",
+  "symptom": "Look Solutions Unique 2 or Smoke Factory Tour Hazer II: E-4",
+  "likely_cause": "It is too hot and has turned its heater off",
+  "first_try": "Clear its fan. Let it cool",
+  "next_try": "Unplug it for a moment, then plug it in again",
+  "sources": [
+   {
+    "title": "Look Solutions Unique 2 hazer manual",
+    "url": "https://www.fullcompass.com/common/files/21364-LookSolutionsUnique2HazerOperatingManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Smoke Factory Tour-Hazer II manual",
+    "url": "https://www.la-bs.com/Objets/TOURHAZER2-SF_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The heater switches itself off and the machine cools down. That is the guard doing its job."
+  ],
+  "see_rows": [
+   "ldk-hz-lk8"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/21364-LookSolutionsUnique2HazerOperatingManual.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-lk8",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-lk8",
+  "symptom": "Look Solutions Unique 2 or Smoke Factory Tour Hazer II: E-8 or E-1",
+  "likely_cause": "E-8: the vaporizer is clogged. E-1 is a fault for service",
+  "first_try": "Use another machine",
+  "next_try": "Send it to the dealer",
+  "sources": [
+   {
+    "title": "Look Solutions Unique 2 hazer manual",
+    "url": "https://www.fullcompass.com/common/files/21364-LookSolutionsUnique2HazerOperatingManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Smoke Factory Tour-Hazer II manual",
+    "url": "https://goknight.com/content/documentation/https___www.davlsupply.com_media_product_brochure_betriebsanleitung_tour_hazer_ii%20(1).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Neither one is cured by a restart. The maker wants the machine back."
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/21364-LookSolutionsUnique2HazerOperatingManual.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-bvap",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-bvap",
+  "symptom": "Hazebase Bazer: \"faulty vaporizer\", \"vaporizer not present or broken\" or \"flap open\"",
+  "likely_cause": "The part that makes the fog is worn, loose or its cover is open",
+  "first_try": "Off at the wall. The person trained on it checks the cover",
+  "next_try": "A new vaporizer, or service",
+  "sources": [
+   {
+    "title": "Hazebase bazer manual",
+    "url": "https://s3.avecorp.com.au/wp-content/uploads/2025/09/02165117/bazer_english.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With the flap open the machine cuts the power to the hot part on purpose."
+  ],
+  "when_to_stop": [
+   "Leave the cover switch alone. Shut the cover properly."
+  ],
+  "more_sources": [
+   "https://s3.avecorp.com.au/wp-content/uploads/2025/09/02165117/bazer_english.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-jout",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-jout",
+  "symptom": "Martin JEM ZR25, ZR35 or ZR45: FLUID OUT",
+  "likely_cause": "Out of fluid. It stopped to save the pump",
+  "first_try": "Fill it, then SETTINGS, PRIME, YES",
+  "next_try": "Prime again if there is still air in the tube",
+  "sources": [
+   {
+    "title": "Martin JEM ZR25/35/45 manual",
+    "url": "https://www.stagedepot.co.uk/sites/default/files/inlinedocs/35010042-J%20-%20User%20manual%2C%20ZR%2025_35_45.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The machine shuts down by itself so the pump does not run dry. Priming after the refill clears the message."
+  ],
+  "see_rows": [
+   "ldk-hz-hes",
+   "hz-empty"
+  ],
+  "more_sources": [
+   "https://www.stagedepot.co.uk/sites/default/files/inlinedocs/35010042-J%20-%20User%20manual%2C%20ZR%2025_35_45.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-jerr",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-jerr",
+  "symptom": "Martin JEM: CALIBRATION ERROR or SYSTEM ERROR",
+  "likely_cause": "A fault inside",
+  "first_try": "Turn it off. Use another machine",
+  "next_try": "Martin service",
+  "sources": [
+   {
+    "title": "Martin JEM ZR25/35/45 manual",
+    "url": "https://www.stagedepot.co.uk/sites/default/files/inlinedocs/35010042-J%20-%20User%20manual%2C%20ZR%2025_35_45.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual gives the user no fix for these. HEAT, READY and DMX are normal: warming, ready, and waiting for the desk."
+  ],
+  "more_sources": [
+   "https://www.stagedepot.co.uk/sites/default/files/inlinedocs/35010042-J%20-%20User%20manual%2C%20ZR%2025_35_45.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-ant1",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-ant1",
+  "symptom": "Antari HZ-1000: Sensor Error",
+  "likely_cause": "The case cover is closed",
+  "first_try": "Open the case cover all the way",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Antari HZ-1000 manual",
+    "url": "https://www.fullcompass.com/common/files/33360-AntariHZ1000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It makes no haze with the cover shut, so it cannot cook itself."
+  ],
+  "see_rows": [
+   "ldk-hz-ant5"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/33360-AntariHZ1000UserManual.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-ant2",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-ant2",
+  "symptom": "Antari HZ-1000: Temp 1, Temp 2 or Temp 3 Error",
+  "likely_cause": "1 and 2 are the compressors, 3 is the inside",
+  "first_try": "Turn it off. Give it air. Let it cool",
+  "next_try": "Service if it comes back in a cool room",
+  "sources": [
+   {
+    "title": "Antari HZ-1000 manual",
+    "url": "https://www.fullcompass.com/common/files/33360-AntariHZ1000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ldk-hz-ant5",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-ant5",
+  "symptom": "Antari HZ-500: \"DOOR CLOSED!!\" and a beep",
+  "likely_cause": "The door is not fully open",
+  "first_try": "Open it all the way",
+  "next_try": "Leave the door sensor on",
+  "sources": [
+   {
+    "title": "Antari HZ-500 manual",
+    "url": "https://audioeffetti.com/product/documents/ANT/HZ-500E-01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The door is where the haze and heat go out. The machine stops until it is open."
+  ],
+  "more_sources": [
+   "https://audioeffetti.com/product/documents/ANT/HZ-500E-01.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-ant6",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-ant6",
+  "symptom": "Antari HZ-500: \"Out Of Order\"",
+  "likely_cause": "Too hot. The thermostat stopped it",
+  "first_try": "Clean the mesh over the fan",
+  "next_try": "Let it cool with room around it",
+  "sources": [
+   {
+    "title": "Antari HZ-500 manual",
+    "url": "https://audioeffetti.com/product/documents/ANT/HZ-500E-01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It reads like the end of the machine. It is a heat cut-out."
+  ],
+  "more_sources": [
+   "https://audioeffetti.com/product/documents/ANT/HZ-500E-01.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-chv",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-chv",
+  "symptom": "Chauvet Hurricane Haze 2D or Hurricane 1800 Flex: red light, no fog",
+  "likely_cause": "Red is warming up, up to ten minutes",
+  "first_try": "Wait",
+  "next_try": "Flashing red is air in the tube. Let it warm fully, off for five seconds, then on",
+  "sources": [
+   {
+    "title": "Chauvet Hurricane Haze 2D manual",
+    "url": "https://es.chauvetdj.com/wp-content/uploads/2015/12/Hurricane_Haze_2D_UM_Rev12_WO-1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet Hurricane 1800 Flex manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2015/12/Hurricane_1800_Flex_UM_Rev3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "For flashing red the manual says to tilt the machine 45 degrees so the bubble can move. After ten tries, call Chauvet."
+  ],
+  "see_rows": [
+   "ldk-hz-chb",
+   "hz-warm"
+  ],
+  "when_to_stop": [
+   "The nozzle is hot. If you do not know the machine, wait for somebody who does."
+  ],
+  "more_sources": [
+   "https://es.chauvetdj.com/wp-content/uploads/2015/12/Hurricane_Haze_2D_UM_Rev12_WO-1.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-chb",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-chb",
+  "symptom": "Chauvet Hurricane Haze 2D or 1800 Flex: blue light, no fog or it spits",
+  "likely_cause": "The wrong fluid, or a blocked tube",
+  "first_try": "Use the maker's fluid. Clean it with the maker's cleaner",
+  "next_try": "Still bad: Chauvet service",
+  "sources": [
+   {
+    "title": "Chauvet Hurricane Haze 2D manual",
+    "url": "https://es.chauvetdj.com/wp-content/uploads/2015/12/Hurricane_Haze_2D_UM_Rev12_WO-1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chauvet Hurricane 1800 Flex manual",
+    "url": "https://www.chauvetdj.com/wp-content/uploads/2015/12/Hurricane_1800_Flex_UM_Rev3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Blue means the machine thinks it is ready. So the fluid path is the suspect."
+  ],
+  "see_rows": [
+   "ldk-hz-chv",
+   "hz-spit"
+  ],
+  "more_sources": [
+   "https://es.chauvetdj.com/wp-content/uploads/2015/12/Hurricane_Haze_2D_UM_Rev12_WO-1.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hz-hes",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hz-hes",
+  "symptom": "High End Systems FQ-100: still says empty after a refill",
+  "likely_cause": "The fluid sensor has not noticed",
+  "first_try": "Turn the fluid sensor off. Run it until fog comes",
+  "next_try": "Turn the sensor back on",
+  "sources": [
+   {
+    "title": "High End FQ-100 fluid sensor error",
+    "url": "https://support.etcconnect.com/HES/Atmospherics/FQ-100/Fluid_sensor_error",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ETC gives this order. If it stays, the tube has a bubble where the sensor sits."
+  ],
+  "when_to_stop": [
+   "The last step matters. Without the sensor the pump can run dry."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/HES/Atmospherics/FQ-100/Fluid_sensor_error"
+  ]
+ }
+]

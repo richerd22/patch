@@ -1,0 +1,211 @@
+[
+ {
+  "id": "prj-rc-off",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-rc-off",
+  "symptom": "Colorlight 5A-75B: no red light on one card",
+  "likely_cause": "No power to it",
+  "first_try": "Tell the wall technician which cabinet",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Colorlight 5A-75B receiving card specification",
+    "url": "https://cdn.shopify.com/s/files/1/0354/4763/6013/files/5A-75B-Specification_V7.1.pdf?v=1592168349",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "D1 is power. If it is dark and the next cabinet is lit, the fault is that cabinet's supply."
+  ],
+  "see_rows": [
+   "prj-rc-sig",
+   "prj-rc-find"
+  ],
+  "when_to_stop": [
+   "The supply has mains in it. Only the trained person opens the cabinet."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0354/4763/6013/files/5A-75B-Specification_V7.1.pdf?v=1592168349"
+  ]
+ },
+ {
+  "id": "prj-rc-sig",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-rc-sig",
+  "symptom": "Colorlight 5A-75B: red is on, the signal light does not flash",
+  "likely_cause": "No data from the box in the rack",
+  "first_try": "The network cable to that cabinet, or the cabinet before it",
+  "next_try": "Swap the cable with a good one",
+  "sources": [
+   {
+    "title": "Colorlight 5A-75B receiving card specification",
+    "url": "https://cdn.shopify.com/s/files/1/0354/4763/6013/files/5A-75B-Specification_V7.1.pdf?v=1592168349",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Normal is one flash per second on the newer card. An older version flashes quickly, five to ten times a second."
+  ],
+  "other_causes": [
+   {
+    "cause": "Four flashes a second",
+    "how_to_tell": "The picture is fine",
+    "what_to_do": "It runs on the backup loop. The main cable is broken somewhere"
+   }
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0354/4763/6013/files/5A-75B-Specification_V7.1.pdf?v=1592168349",
+   "https://ledcontrollercard.com/wp-content/uploads/2024/02/5A-75B-Receiving-Card.pdf"
+  ]
+ },
+ {
+  "id": "prj-rc-find",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-rc-find",
+  "symptom": "Colorlight 5A-75B: the light flashes very fast on one cabinet",
+  "likely_cause": "The software is pointing at it",
+  "first_try": "Turn off highlight in the software",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Colorlight 5A-75B receiving card specification",
+    "url": "https://cdn.shopify.com/s/files/1/0354/4763/6013/files/5A-75B-Specification_V7.1.pdf?v=1592168349",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-rc-test",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-rc-test",
+  "symptom": "Colorlight 5A-75B: is it the panel or the signal",
+  "likely_cause": "-",
+  "first_try": "The test button on the card shows plain colors",
+  "next_try": "Colors are good: the fault is the data. Colors are bad: the panel",
+  "sources": [
+   {
+    "title": "Colorlight 5A-75B receiving card specification",
+    "url": "https://ledcontrollercard.com/wp-content/uploads/2024/02/5A-75B-Receiving-Card.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The card makes the colors itself, so the cable and the box are out of the picture."
+  ],
+  "when_to_stop": [
+   "The button is inside the cabinet. Leave it to the wall technician."
+  ],
+  "more_sources": [
+   "https://ledcontrollercard.com/wp-content/uploads/2024/02/5A-75B-Receiving-Card.pdf"
+  ]
+ },
+ {
+  "id": "prj-ln-green",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ln-green",
+  "symptom": "Linsn wall is black after somebody clicked in LedSet",
+  "likely_cause": "The software turned the screen off",
+  "first_try": "Click the same button, now called Turn on",
+  "next_try": "Look at the green light on the sending card. It should come back",
+  "sources": [
+   {
+    "title": "Linsn LedSet user manual",
+    "url": "https://www.linsnled.com/wp-content/uploads/2025/06/LedSet-Users-manual-V2.7.6.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Without a multifunction board, that button does not cut the power. It cuts the picture going out, and the green light shows it."
+  ],
+  "see_rows": [
+   "vs-led-green"
+  ],
+  "more_sources": [
+   "https://www.linsnled.com/wp-content/uploads/2025/06/LedSet-Users-manual-V2.7.6.pdf"
+  ]
+ },
+ {
+  "id": "prj-hu-both",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-hu-both",
+  "symptom": "Huidu control card: both lights off",
+  "likely_cause": "No power",
+  "first_try": "The 5 volt supply. Technician",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Unify LED: Huidu controller troubleshooting",
+    "url": "https://unifyled.com/huidu-led-controller-troubleshooting/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Red steady with green flashing is healthy. This table is from a dealer, and the maker's sheet for the C15 only names the lights."
+  ],
+  "see_rows": [
+   "prj-hu-red",
+   "prj-hu-fw"
+  ],
+  "more_sources": [
+   "https://unifyled.com/huidu-led-controller-troubleshooting/",
+   "https://www.eagerled.com/Huidu%20Technology/Specifications/Full%20Color%20Specifications/HD-C15%20Specification%20V1.0.pdf"
+  ]
+ },
+ {
+  "id": "prj-hu-red",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-hu-red",
+  "symptom": "Huidu control card: red on, green off",
+  "likely_cause": "No signal, or wrong settings",
+  "first_try": "Check the network cable",
+  "next_try": "Settings in the player software",
+  "sources": [
+   {
+    "title": "Unify LED: Huidu controller troubleshooting",
+    "url": "https://unifyled.com/huidu-led-controller-troubleshooting/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-hu-fw",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-hu-fw",
+  "symptom": "Huidu control card: red flashes, green off",
+  "likely_cause": "Its firmware is broken",
+  "first_try": "It has to be written again from a computer",
+  "next_try": "Supplier",
+  "sources": [
+   {
+    "title": "Unify LED: Huidu controller troubleshooting",
+    "url": "https://unifyled.com/huidu-led-controller-troubleshooting/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-hu-zero",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-hu-zero",
+  "symptom": "Huidu wall black, card lights healthy",
+  "likely_cause": "Brightness at zero, a schedule, or an empty program",
+  "first_try": "Look at brightness and the schedule",
+  "next_try": "Then the program list",
+  "sources": [
+   {
+    "title": "Unify LED: Huidu controller troubleshooting",
+    "url": "https://unifyled.com/huidu-led-controller-troubleshooting/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A wall at zero brightness looks just like a dead one."
+  ],
+  "see_rows": [
+   "prj-hu-both"
+  ],
+  "more_sources": [
+   "https://unifyled.com/huidu-led-controller-troubleshooting/"
+  ]
+ }
+]

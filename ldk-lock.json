@@ -1,0 +1,567 @@
+[
+ {
+  "id": "ldk-lock-ma3",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-lock-ma3",
+  "symptom": "grandMA3: the screen says the desk is locked",
+  "likely_cause": "Somebody locked it. The desk keeps running",
+  "first_try": "Ask the last operator",
+  "next_try": "The same key press that locks it unlocks it. It is in the maker's manual",
+  "sources": [
+   {
+    "title": "grandMA3 manual: Desk Lock",
+    "url": "https://help.malighting.com/grandMA3/2.3/HTML/ws_ui_desk_lock.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Desk Lock keeps passers-by off the desk. It has no password. The operator can tell you how in one call."
+  ],
+  "see_rows": [
+   "ldk-lock-avo",
+   "ldk-lock-eos",
+   "ov-mq-lock"
+  ],
+  "when_to_stop": [
+   "If you do not know whose show it is, do not unlock it in the middle of a set."
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA3/2.3/HTML/ws_ui_desk_lock.html"
+  ]
+ },
+ {
+  "id": "ldk-lock-avo",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-lock-avo",
+  "symptom": "Avolites: the desk is locked, or only shows a few buttons",
+  "likely_cause": "Avo and Lock was pressed, or it starts locked",
+  "first_try": "Use the Venue Mode buttons if they show",
+  "next_try": "Ask for the Venue Mode or Programmer password",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: button reference",
+    "url": "https://manual.avolites.com/docs/titan-reference/button-reference",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites Titan manual: other parts of the touch screen",
+    "url": "https://manual.avolites.com/docs/titan-basics/other-parts-of-the-touch-screen",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Avolites Titan manual: user settings",
+    "url": "https://manual.avolites.com/docs/system-settings/user-settings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Venue Mode is made for staff. It leaves a few looks on the lock screen for when the operator is away."
+  ],
+  "other_causes": [
+   {
+    "cause": "It locks every time it starts",
+    "how_to_tell": "Nobody touched it today",
+    "what_to_do": "Lock on Startup is set in User Settings"
+   }
+  ],
+  "see_rows": [
+   "ldk-lock-ma3"
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/titan-basics/other-parts-of-the-touch-screen",
+   "https://manual.avolites.com/docs/system-settings/user-settings"
+  ]
+ },
+ {
+  "id": "ldk-lock-eos",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-lock-eos",
+  "symptom": "ETC Eos or Ion: keys and faders do nothing, the screen looks normal",
+  "likely_cause": "The desk is locked",
+  "first_try": "Hold Shift and Escape. The same keys lock it",
+  "next_try": "Version 1.9.6 and older: Clear and Escape",
+  "sources": [
+   {
+    "title": "ETC: Eos Family screen lockout",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Screen_Lockout",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This is a walk-away lock with no password. Hold both keys down."
+  ],
+  "more_to_try": [
+   "If only the encoders are blank, press any encoder page button."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Family_Screen_Lockout"
+  ]
+ },
+ {
+  "id": "ldk-lock-flx",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-lock-flx",
+  "symptom": "Zero 88 FLX S: it wants a PIN",
+  "likely_cause": "Lock Console is on",
+  "first_try": "Ask who set it",
+  "next_try": "No answer: Zero 88 or the dealer",
+  "sources": [
+   {
+    "title": "Zero 88 FLX S manual",
+    "url": "https://www.jpleisure.co.uk/Data/zero88_flx-series_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock is under the Z key. The maker says to change the factory PIN, so the one in the manual may not be yours."
+  ],
+  "more_to_try": [
+   "If you look after the desk, change the PIN from the factory one and write it down where staff can find it."
+  ],
+  "more_sources": [
+   "https://www.jpleisure.co.uk/Data/zero88_flx-series_manual.pdf"
+  ]
+ },
+ {
+  "id": "ldk-lock-qq",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-lock-qq",
+  "symptom": "QuickQ: you can run the show, you cannot change anything",
+  "likely_cause": "The access level is Operator or Programmer",
+  "first_try": "Run the show as it is",
+  "next_try": "Settings has the level. Passwords forgotten: ChamSys support can get you back in",
+  "sources": [
+   {
+    "title": "ChamSys QuickQ manual: settingswindow",
+    "url": "https://docs.chamsys.co.uk/quickq/13.0/manual/settingswindow.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Operator plays the show and changes nothing. Programmer can edit but not touch patch or settings. Admin can do all of it. The level is stored in the show file."
+  ],
+  "see_rows": [
+   "ldk-qq-lvl"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/quickq/13.0/manual/settingswindow.html"
+  ]
+ },
+ {
+  "id": "ldk-qq-lvl",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-qq-lvl",
+  "symptom": "QuickQ: the usual home screen is gone",
+  "likely_cause": "In Operator level the home screen turns into the Execute window",
+  "first_try": "Use the buttons on it",
+  "next_try": "Settings, access level, if you have the password",
+  "sources": [
+   {
+    "title": "ChamSys QuickQ manual: settingswindow",
+    "url": "https://docs.chamsys.co.uk/quickq/13.0/manual/settingswindow.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is the same desk with fewer doors. The show still plays."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/quickq/13.0/manual/settingswindow.html"
+  ]
+ },
+ {
+  "id": "ldk-bk-ma2",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-bk-ma2",
+  "symptom": "grandMA2: a screen goes black and the desk runs on",
+  "likely_cause": "The BlackScreen command",
+  "first_try": "Tap Show All Displays in the lower right corner",
+  "next_try": "Or type BlackScreen Off and press Please",
+  "sources": [
+   {
+    "title": "grandMA2 manual: keyword blackscreen",
+    "url": "https://help.malighting.com/grandMA2/en/help/key_keyword_blackscreen.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Operators black the screens out so light from the desk does not show from the stage."
+  ],
+  "see_rows": [
+   "ds-cs-blank"
+  ],
+  "more_sources": [
+   "https://help.malighting.com/grandMA2/en/help/key_keyword_blackscreen.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-white",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-white",
+  "symptom": "MagicQ: a white screen",
+  "likely_cause": "The display has power but no picture data",
+  "first_try": "Press the S buttons. If the blue light follows, the desk is running",
+  "next_try": "Technician. The cable is inside",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The desk's brain has stopped, or the screen cable has come loose. The blue lights tell you which."
+  ],
+  "see_rows": [
+   "ldk-mq-lines"
+  ],
+  "more_to_try": [
+   "Shut it down with the three cursor keys and DBO held, not with the white reset button."
+  ],
+  "when_to_stop": [
+   "The maker says a qualified service technician opens it, not you."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-lines",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-lines",
+  "symptom": "MagicQ: lines or wrong colors on the screen",
+  "likely_cause": "The graphics did not start cleanly",
+  "first_try": "Shut down: hold the three cursor keys and press DBO",
+  "next_try": "Start it again",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A clean restart starts the graphics again. If it comes back every time, that is a service job."
+  ],
+  "see_rows": [
+   "ldk-mq-white"
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-ten",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-ten",
+  "symptom": "MagicQ: all ten S buttons flash blue",
+  "likely_cause": "The front panel has lost contact with the computer inside",
+  "first_try": "Plug in a mouse and use that",
+  "next_try": "Technician",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If the screen still shows MagicQ, the show is alive and only the panel is cut off. On MQ100, MQ200 and MQ300 the touch screen dies with it."
+  ],
+  "more_to_try": [
+   "Shut down with the mouse. The panel buttons cannot do it in this state."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-touch",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-touch",
+  "symptom": "MagicQ: touch lands in the wrong place or not at all",
+  "likely_cause": "Calibration, dirt in the edges, or liquid",
+  "first_try": "Clean around the edges",
+  "next_try": "CTRL and SET starts calibration",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker's list is short: calibrate, test, clean, and check that the metal frame does not press on the glass."
+  ],
+  "see_rows": [
+   "ds-avo-touch",
+   "ldk-av-wet"
+  ],
+  "more_to_try": [
+   "CTRL, ALT and SHIFT opens the board test mode and closes it again. It shows what each press sends."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-mq-ghost",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-mq-ghost",
+  "symptom": "MagicQ: windows open and keys press themselves",
+  "likely_cause": "A stuck button, something lying on the desk, or a recorded macro",
+  "first_try": "Take everything off the desk",
+  "next_try": "Board test mode, CTRL, ALT and SHIFT, shows the stuck one",
+  "sources": [
+   {
+    "title": "ChamSys MagicQ manual: troubleshooting",
+    "url": "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A folder on a keyboard does this."
+  ],
+  "more_sources": [
+   "https://docs.chamsys.co.uk/magicq/1.9.9.x/manual/troubleshooting.html"
+  ]
+ },
+ {
+  "id": "ldk-av-touch",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-av-touch",
+  "symptom": "Avolites: touch is offset",
+  "likely_cause": "Calibration",
+  "first_try": "Tools, Control Panel, Touch Screen Setup",
+  "next_try": "Clean the edges first",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: the system menu",
+    "url": "https://manual.avolites.com/docs/system-settings/the-system-menu",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Touch Screen Setup lines the touch up with the picture. Dirt or water at the edge can look the same."
+  ],
+  "see_rows": [
+   "ds-avo-touch",
+   "ldk-av-wet"
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/system-settings/the-system-menu"
+  ]
+ },
+ {
+  "id": "ldk-av-wet",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-av-wet",
+  "symptom": "Avolites: touch went mad after cleaning or a spill",
+  "likely_cause": "Moisture between the glass and the frame",
+  "first_try": "Dry the edge with clean, dry paper",
+  "next_try": "Clean with a barely damp cloth next time",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: cleaning the console",
+    "url": "https://manual.avolites.com/docs/system-settings/cleaning-the-console",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual warns that wet edges upset the touch sensor until they dry."
+  ],
+  "when_to_stop": [
+   "If liquid went into the desk and not only on the glass, turn it off and call service."
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/system-settings/cleaning-the-console"
+  ]
+ },
+ {
+  "id": "ldk-av-key",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-av-key",
+  "symptom": "Avolites: one hard key is broken in the middle of a show",
+  "likely_cause": "-",
+  "first_try": "Tools, Virtual Panel. The key is on the screen",
+  "next_try": "Repair it after",
+  "sources": [
+   {
+    "title": "Avolites manual: tips and tricks",
+    "url": "https://manual.avolites.com/docs/quick-start/tips-and-tricks",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The virtual panel has the desk's own buttons on the screen. The maker suggests it for exactly this."
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/quick-start/tips-and-tricks"
+  ]
+ },
+ {
+  "id": "ldk-av-ext",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-av-ext",
+  "symptom": "Avolites: an outside screen says disabled",
+  "likely_cause": "External screens are off until you turn them on",
+  "first_try": "Avo and Disk, Display Setup, then press External Display Disconnected",
+  "next_try": "It changes to Connected",
+  "sources": [
+   {
+    "title": "Avolites Titan manual: external displays",
+    "url": "https://manual.avolites.com/docs/system-settings/external-displays",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It reads like a cable fault. It is the default setting."
+  ],
+  "more_to_try": [
+   "Turn off outputs you do not use. The manual says the desk performs best that way."
+  ],
+  "more_sources": [
+   "https://manual.avolites.com/docs/system-settings/external-displays"
+  ]
+ },
+ {
+  "id": "ldk-eos-touch",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-eos-touch",
+  "symptom": "ETC Gio, Eos Ti, Gio @5 or Cobalt: parts of the screen are dead or press themselves",
+  "likely_cause": "The screen is failing",
+  "first_try": "Use a mouse",
+  "next_try": "Call ETC. These screens are not meant to be calibrated by hand",
+  "sources": [
+   {
+    "title": "ETC: Troubleshooting Eos Ti internal touch screens",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Eos_Ti/Troubleshooting_Eos_Ti_internal_touch_screen_issues",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker sets the calibration in the screen itself. ETC says dead spots and ghost touches need a factory setting or a repair."
+  ],
+  "other_causes": [
+   {
+    "cause": "Touch works on the wrong screen",
+    "how_to_tell": "You press left and right reacts",
+    "what_to_do": "See the wrong screen row"
+   }
+  ],
+  "see_rows": [
+   "ldk-eos-swap",
+   "ldk-eos-apex"
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Eos_Ti/Troubleshooting_Eos_Ti_internal_touch_screen_issues",
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Eos_Ti/Eos_Ti_Internal_Touch_Screens%3A_Touch_Registers_on_Incorrect_Display"
+  ]
+ },
+ {
+  "id": "ldk-eos-swap",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-eos-swap",
+  "symptom": "ETC Eos: touching one screen moves things on the other",
+  "likely_cause": "The screens are matched wrongly, often after a reinstall",
+  "first_try": "Exit to the shell. Settings, General, Monitor Arrangement",
+  "next_try": "Configure Touchscreens, then follow the screen. You need a keyboard",
+  "sources": [
+   {
+    "title": "ETC: touch registers on the wrong display",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Eos_Ti/Eos_Ti_Internal_Touch_Screens%3A_Touch_Registers_on_Incorrect_Display",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ETC: Troubleshooting Eos Ti internal touch screens",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Eos_Ti/Troubleshooting_Eos_Ti_internal_touch_screen_issues",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The desk does not know which touch layer belongs to which picture until it is told."
+  ],
+  "more_to_try": [
+   "For screens that are swapped left to right, drag the boxes around in the same window. Identify shows which is which."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Eos_Ti/Eos_Ti_Internal_Touch_Screens%3A_Touch_Registers_on_Incorrect_Display",
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Software_and_Programming/Eos_Monitor_Arrangement_and_Touch_Screen_Configuration"
+  ]
+ },
+ {
+  "id": "ldk-eos-apex",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-eos-apex",
+  "symptom": "ETC Apex: touch is off target",
+  "likely_cause": "Calibration",
+  "first_try": "Shell, Settings, General, Monitor Arrangement",
+  "next_try": "Reset Calibration, then Calibrate, and touch each cross",
+  "sources": [
+   {
+    "title": "ETC: Recalibrate Eos Apex touchscreens",
+    "url": "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Eos_Apex_Console/Recalibrate_Internal_Touchscreens_on_Eos_Apex_Consoles",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Apex is the exception. Its screens can be calibrated by hand. The left one is B, the right one is A."
+  ],
+  "more_to_try": [
+   "Have a keyboard and a mouse there. The tool uses the Escape key and a right click."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/ETC/Consoles/Eos_Family/Eos_Apex_Console/Recalibrate_Internal_Touchscreens_on_Eos_Apex_Consoles"
+  ]
+ },
+ {
+  "id": "ldk-flx-ts",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-flx-ts",
+  "symptom": "Zero 88 FLX S48: the outside touch screen shows a picture, touch is dead",
+  "likely_cause": "It needs a USB cable as well as the DVI cable",
+  "first_try": "Plug in both",
+  "next_try": "Setup, System Settings, Calibrate",
+  "sources": [
+   {
+    "title": "Zero 88 FLX S manual",
+    "url": "https://www.jpleisure.co.uk/Data/zero88_flx-series_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DVI carries the picture. USB carries the touch."
+  ],
+  "more_sources": [
+   "https://www.jpleisure.co.uk/Data/zero88_flx-series_manual.pdf"
+  ]
+ },
+ {
+  "id": "ldk-hog-panel",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-hog-panel",
+  "symptom": "Road Hog 4, Nano or Hoglet 4: panel buttons and lights come and go",
+  "likely_cause": "A loose low voltage plug inside",
+  "first_try": "Use the mouse and keyboard",
+  "next_try": "Service. The desk has to be opened",
+  "sources": [
+   {
+    "title": "ETC: Hog 4 front panel not responding",
+    "url": "https://support.etcconnect.com/HES/Consoles/Hog_4/Hardware/Front_panel_is_not_responding_or_is_intermittent",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ETC traces this to the 12 volt plug on the front panel board."
+  ],
+  "when_to_stop": [
+   "The repair is inside the desk. It is for a technician."
+  ],
+  "more_sources": [
+   "https://support.etcconnect.com/HES/Consoles/Hog_4/Hardware/Front_panel_is_not_responding_or_is_intermittent"
+  ]
+ }
+]

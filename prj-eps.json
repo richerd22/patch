@@ -1,0 +1,551 @@
+[
+ {
+  "id": "prj-ep-hot",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-hot",
+  "symptom": "Epson with lamp, such as 475Wi or 1775W: Temp light flashes orange",
+  "likely_cause": "It is getting too hot and still runs",
+  "first_try": "Clear the vents and the air filter",
+  "next_try": "If it goes on, replace the filter",
+  "sources": [
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: projector light status, 1775W and 425Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl425wi/bl425wiug/source/troubleshooting/reference/problem_light_status_1775w.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Orange and flashing is the warning. Red and steady is the shut down that follows it."
+  ],
+  "see_rows": [
+   "prj-ep-off",
+   "prj-ep-hc"
+  ],
+  "more_to_try": [
+   "High up in the mountains, turn on High Altitude Mode in the menu."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html"
+  ]
+ },
+ {
+  "id": "prj-ep-off",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-off",
+  "symptom": "Epson with lamp, such as 475Wi: power and Temp lights both red, projector off",
+  "likely_cause": "It overheated and turned itself off",
+  "first_try": "Leave it off five minutes. Clean the vents and filter",
+  "next_try": "If it happens again, unplug it and call Epson",
+  "sources": [
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The shut down saves the projector. Turning it back on hot only trips it again."
+  ],
+  "see_rows": [
+   "ov-pj-hot",
+   "prj-ep-hot"
+  ],
+  "when_to_stop": [
+   "Do not keep restarting it to get through the show."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html"
+  ]
+ },
+ {
+  "id": "prj-ep-lamp",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-lamp",
+  "symptom": "Epson with lamp, such as 475Wi: Lamp light flashes red",
+  "likely_cause": "The lamp is burned out, broken or not seated",
+  "first_try": "Let it cool, unplugged",
+  "next_try": "The person trained on it reseats or changes the lamp",
+  "sources": [
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Epson asks for a check of the lamp, then the vents and filter, then a call."
+  ],
+  "see_rows": [
+   "prj-ep-old",
+   "ov-pj-lamp"
+  ],
+  "when_to_stop": [
+   "Projector lamps can hold mercury. If one has broken, leave the pieces alone and call service."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+   "https://dgduupz79pcvd.cloudfront.net/documents/fusion/fus_810932_manual.pdf"
+  ]
+ },
+ {
+  "id": "prj-ep-old",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-old",
+  "symptom": "Epson with lamp: Lamp light flashes orange",
+  "likely_cause": "The lamp is near its end",
+  "first_try": "Plan a new lamp now",
+  "next_try": "Epson says not to go on using it",
+  "sources": [
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epson: projector light status (Home Cinema 2040 and 2045)",
+    "url": "https://files.support.epson.com/docid/cpd4/cpd43312/source/troubleshooting/reference/light_status_references/problem_light_status_plhc2040_2045.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Old lamps can break. That is why it asks before the light is gone."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html"
+  ]
+ },
+ {
+  "id": "prj-ep-fan",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-fan",
+  "symptom": "Epson with lamp, such as 475Wi: power red, Temp flashes red",
+  "likely_cause": "A fan or a sensor has failed",
+  "first_try": "Off. Unplug it",
+  "next_try": "Epson service",
+  "sources": [
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Nothing you clean fixes this one."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html"
+  ]
+ },
+ {
+  "id": "prj-ep-win",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-win",
+  "symptom": "Epson BrightLink 475Wi or 485Wi: Lamp and Temp lights both flash orange",
+  "likely_cause": "Something is in front of the projection window",
+  "first_try": "Take it away. Wipe the sensor",
+  "next_try": "Unplug it and call Epson",
+  "sources": [
+   {
+    "title": "Epson: projector light status, BrightLink 475Wi/485Wi",
+    "url": "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sensors watch the space in front of the light. A garland or a cable is enough."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/htmldocs/bl475wi/bl475wiug/source/troubleshooting/reference/problem_light_status_pl470_bl485wi.html"
+  ]
+ },
+ {
+  "id": "prj-ep-hc",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-hc",
+  "symptom": "Epson Home Cinema 2040 or 2045: Temp steady orange, Status flashes blue, power light off",
+  "likely_cause": "It overheated and shut down",
+  "first_try": "Leave it off about five minutes",
+  "next_try": "Clear vents and filter",
+  "sources": [
+   {
+    "title": "Epson: projector light status (Home Cinema 2040 and 2045)",
+    "url": "https://files.support.epson.com/docid/cpd4/cpd43312/source/troubleshooting/reference/light_status_references/problem_light_status_plhc2040_2045.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This model speaks in blue and orange. There is no red, so the general Epson rows do not fit it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Temp flashes orange and the power light flashes blue",
+    "how_to_tell": "The picture is still on",
+    "what_to_do": "It is only a warning. Clear the vents"
+   },
+   {
+    "cause": "Lamp and Temp both steady orange",
+    "how_to_tell": "The power light is off",
+    "what_to_do": "A power fault. Unplug it and call Epson"
+   }
+  ],
+  "see_rows": [
+   "prj-ep-off"
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd4/cpd43312/source/troubleshooting/reference/light_status_references/problem_light_status_plhc2040_2045.html"
+  ]
+ },
+ {
+  "id": "prj-ep-las",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-las",
+  "symptom": "Epson large laser, EB-PU 30000 lumen type: Laser light orange, projector off",
+  "likely_cause": "A laser fault",
+  "first_try": "Off. Unplug it",
+  "next_try": "Epson service",
+  "sources": [
+   {
+    "title": "Epson: projector light status (EB-PU large venue 30000UNL)",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On this type the Status light flashes blue when something is wrong, and the other lights say what."
+  ],
+  "other_causes": [
+   {
+    "cause": "Laser and Temp both flash orange",
+    "how_to_tell": "Status flashes blue",
+    "what_to_do": "The shutter has failed. Service"
+   },
+   {
+    "cause": "Laser and Temp both steady orange",
+    "how_to_tell": "Status flashes blue",
+    "what_to_do": "The lens is missing or not read"
+   }
+  ],
+  "see_rows": [
+   "prj-ep-shut",
+   "prj-ep-lens"
+  ],
+  "when_to_stop": [
+   "There is laser light inside. No covers off."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html"
+  ]
+ },
+ {
+  "id": "prj-ep-lens",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-lens",
+  "symptom": "Epson large laser: Laser and Temp lights both steady orange",
+  "likely_cause": "No lens, or the lens is not read",
+  "first_try": "The technician takes the lens out and refits it",
+  "next_try": "Epson service",
+  "sources": [
+   {
+    "title": "Epson: projector light status (EB-PU large venue 30000UNL)",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It often follows a lens change or a move."
+  ],
+  "when_to_stop": [
+   "A big lens over people's heads is a job for a rigger or the technician."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html"
+  ]
+ },
+ {
+  "id": "prj-ep-shut",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-shut",
+  "symptom": "Epson large laser: Laser light flashes blue, no picture",
+  "likely_cause": "The shutter is closed",
+  "first_try": "Press Shutter on the remote",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Epson: projector light status (EB-PU large venue 30000UNL)",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Everything is healthy. Somebody hid the picture."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html"
+  ]
+ },
+ {
+  "id": "prj-ep-flt",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-flt",
+  "symptom": "Epson large laser: Filter light orange",
+  "likely_cause": "Too little air through it",
+  "first_try": "Clear the vents. Clean or change the filter",
+  "next_try": "Flashing orange is an early reminder. Steady with the picture gone is a shut down",
+  "sources": [
+   {
+    "title": "Epson: projector light status (EB-PU large venue 30000UNL)",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Haze fluid and dust pack a filter fast in a club. Check it often."
+  ],
+  "see_rows": [
+   "prj-ep-las"
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd59255/source/troubleshooting/reference/light_status/problem_light_status_pl30000unl.html"
+  ]
+ },
+ {
+  "id": "prj-ep-110",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-110",
+  "symptom": "Epson 20000 lumen laser: picture dim, Laser light flashes orange fast",
+  "likely_cause": "It runs on 110 volts, at about 55 percent",
+  "first_try": "It needs a 220 volt supply for full light",
+  "next_try": "An electrician decides if the room has one",
+  "sources": [
+   {
+    "title": "Epson: projector light status (20000UNL)",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd56230/source/troubleshooting/reference/light_status/problem_light_status_pl20000unl.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is not a fault. The projector turns the laser down to suit the outlet."
+  ],
+  "when_to_stop": [
+   "No adapters. A different voltage is the electrician's work."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd56230/source/troubleshooting/reference/light_status/problem_light_status_pl20000unl.html"
+  ]
+ },
+ {
+  "id": "prj-ep-word",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-ep-word",
+  "symptom": "Epson: you need more than lights to tell service",
+  "likely_cause": "The status display has it",
+  "first_try": "Look in the status screen for source, resolution and inside temperature",
+  "next_try": "Take a photo of it",
+  "sources": [
+   {
+    "title": "Epson: status display messages (PowerLite L1060U and L1075U)",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486/source/troubleshooting/reference/status_display/problem_status_display_messages_pl1060u_1075u.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-pan-code",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pan-code",
+  "symptom": "Panasonic PT-RQ7: a letter and number on the side or on screen",
+  "likely_cause": "U is something around it. F is a part. H is a clock or sensor",
+  "first_try": "Write it down. U202 to U256, U300 and U302 to U356 are heat",
+  "next_try": "If the code stays after main power off and on, call the dealer",
+  "sources": [
+   {
+    "title": "Panasonic PT-RQ7 series manual",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-08/PT-RQ7_Series_manual_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual warns that the symbol can differ from the real defect. It is a clue for the dealer."
+  ],
+  "see_rows": [
+   "prj-pan-heat",
+   "prj-pan-f",
+   "prj-pan-volt"
+  ],
+  "more_sources": [
+   "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-08/PT-RQ7_Series_manual_en.pdf"
+  ]
+ },
+ {
+  "id": "prj-pan-heat",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pan-heat",
+  "symptom": "Panasonic PT-RQ7: U200, U201, U300 or U301",
+  "likely_cause": "Air going in or coming out is too hot",
+  "first_try": "Clear the exhaust side. Cool the room",
+  "next_try": "U2 is the warning, U3 is the shut off that follows",
+  "sources": [
+   {
+    "title": "Panasonic PT-RQ7 series manual",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-08/PT-RQ7_Series_manual_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "200 and 300 are the air going in. 201 and 301 are the air coming out, so look for something behind it."
+  ],
+  "more_sources": [
+   "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-08/PT-RQ7_Series_manual_en.pdf"
+  ]
+ },
+ {
+  "id": "prj-pan-volt",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pan-volt",
+  "symptom": "Panasonic PT-RQ7: U081",
+  "likely_cause": "Mains is under 90 volts",
+  "first_try": "Take other loads off that circuit",
+  "next_try": "An electrician if it stays",
+  "sources": [
+   {
+    "title": "Panasonic PT-RQ7 series manual",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-08/PT-RQ7_Series_manual_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Long extension leads and a circuit shared with fog machines pull the voltage down."
+  ],
+  "when_to_stop": [
+   "Do not swap plugs or breakers to get round it."
+  ],
+  "more_sources": [
+   "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-08/PT-RQ7_Series_manual_en.pdf"
+  ]
+ },
+ {
+  "id": "prj-pan-f",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pan-f",
+  "symptom": "Panasonic PT-RQ7: F200 to F307, F400 to F518",
+  "likely_cause": "Fans are F2 and F3. The light source is F4 and F5",
+  "first_try": "Main power off and on once",
+  "next_try": "Dealer",
+  "sources": [
+   {
+    "title": "Panasonic PT-RQ7 series manual",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-08/PT-RQ7_Series_manual_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One restart rules out a hiccup. If the code comes back, the part has to be looked at."
+  ],
+  "more_sources": [
+   "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-08/PT-RQ7_Series_manual_en.pdf"
+  ]
+ },
+ {
+  "id": "prj-pan-h",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pan-h",
+  "symptom": "Panasonic PT-RQ7: H001",
+  "likely_cause": "The clock battery is empty",
+  "first_try": "It still projects. Tell the dealer",
+  "next_try": "Timers may run at the wrong hour",
+  "sources": [
+   {
+    "title": "Panasonic PT-RQ7 series manual",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-08/PT-RQ7_Series_manual_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "prj-pan-u04",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pan-u04",
+  "symptom": "Panasonic PT-D12000 type: U04 or U70",
+  "likely_cause": "U04: the filter is blocked. U70: the filter is missing",
+  "first_try": "Clean it or fit it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Panasonic PT-D12000 series manual, self-diagnosis page",
+    "url": "https://www.manualsdir.com/manuals/188081/panasonic-pt-dz12000e.html?page=118",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Older four lamp projectors use a different list than the newer lasers. Look at the model before you use a table."
+  ],
+  "see_rows": [
+   "prj-pan-lmp"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/188081/panasonic-pt-dz12000e.html?page=118"
+  ]
+ },
+ {
+  "id": "prj-pan-lmp",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pan-lmp",
+  "symptom": "Panasonic PT-D12000 type: U51 to U54",
+  "likely_cause": "One of the four lamps did not light. The last number says which",
+  "first_try": "Let it cool, then turn it on again",
+  "next_try": "Dealer, if it stays dark",
+  "sources": [
+   {
+    "title": "Panasonic PT-D12000 series manual, self-diagnosis page",
+    "url": "https://www.manualsdir.com/manuals/188081/panasonic-pt-dz12000e.html?page=118",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The other three still give a picture, only dimmer."
+  ],
+  "other_causes": [
+   {
+    "cause": "U41 to U44",
+    "how_to_tell": "The picture is fine",
+    "what_to_do": "That lamp is due for change"
+   },
+   {
+    "cause": "U61 to U64",
+    "how_to_tell": "The picture is fine",
+    "what_to_do": "That lamp is past its limit. Change it now"
+   },
+   {
+    "cause": "U71 to U74 or U91",
+    "how_to_tell": "After somebody changed a lamp",
+    "what_to_do": "The lamp or its cover is not in right"
+   }
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/188081/panasonic-pt-dz12000e.html?page=118"
+  ]
+ },
+ {
+  "id": "prj-pan-15",
+  "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-pan-15",
+  "symptom": "Panasonic PT-D12000 type: U15 and a dimmer picture",
+  "likely_cause": "The room is at 40 C or more, so it holds back the light",
+  "first_try": "Cool the room or the booth",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Panasonic PT-D12000 series manual, self-diagnosis page",
+    "url": "https://www.manualsdir.com/manuals/188081/panasonic-pt-dz12000e.html?page=118",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

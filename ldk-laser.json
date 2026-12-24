@@ -1,0 +1,185 @@
+[
+ {
+  "id": "ldk-las-en",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-las-en",
+  "symptom": "Pangolin QuickShow or BEYOND: cues play on the screen, no laser",
+  "likely_cause": "Laser output is off each time the program starts",
+  "first_try": "The laser operator turns on Enable Laser Output, with the area clear",
+  "next_try": "Then look at the laser's own emission light and safety chain. Leave the chain alone",
+  "sources": [
+   {
+    "title": "QuickShow manual: Enable Laser Output",
+    "url": "https://wiki.pangolin.com/doku.php?id=quickshow:enable_laser_output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "BEYOND manual: Enable Laser Output",
+    "url": "https://wiki.pangolin.com/doku.php?id=beyond:enable_laser_output",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The makers did this so nobody fires a laser at people setting up. Turning it on is the operator's decision."
+  ],
+  "see_rows": [
+   "ldk-las-fb4"
+  ],
+  "when_to_stop": [
+   "If you are not the person responsible for the laser, stop here."
+  ],
+  "more_sources": [
+   "https://wiki.pangolin.com/doku.php?id=quickshow:enable_laser_output"
+  ]
+ },
+ {
+  "id": "ldk-las-fb4",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-las-fb4",
+  "symptom": "QuickShow or BEYOND does not see the FB4",
+  "likely_cause": "It has no network address, or it is in another mode",
+  "first_try": "Use the knob on the FB4. Mode must be Beyond/QS",
+  "next_try": "Network settings: turn on AutoIP. Check the cable",
+  "sources": [
+   {
+    "title": "Pangolin wiki: FB4 quick start",
+    "url": "https://wiki.pangolin.com/doku.php?id=hardware:fb4:quickstart",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "BEYOND manual: FB4 settings",
+    "url": "https://wiki.pangolin.com/doku.php?id=beyond:fb4_settings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In ILDA, DMX, Art-Net or autoplay mode the FB4 listens to something else. BEYOND can still list it under FB4 Settings and change the mode there."
+  ],
+  "other_causes": [
+   {
+    "cause": "Old software",
+    "how_to_tell": "A newer version finds it at once",
+    "what_to_do": "Update. A user on the maker's forum fixed one that way"
+   },
+   {
+    "cause": "Computer and FB4 in different address ranges",
+    "how_to_tell": "One was set by hand",
+    "what_to_do": "Set both to automatic, or both by hand in the same range"
+   }
+  ],
+  "see_rows": [
+   "ldk-las-led",
+   "ldk-las-lag"
+  ],
+  "more_sources": [
+   "https://wiki.pangolin.com/doku.php?id=hardware:fb4:quickstart",
+   "https://wiki.pangolin.com/doku.php?id=beyond:fb4_settings",
+   "https://forums.pangolin.com/threads/fb4-not-recognize-on-beyond.29258",
+   "https://wiki.pangolin.com/doku.php?id=beyond:system_and_networks"
+  ]
+ },
+ {
+  "id": "ldk-las-led",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-las-led",
+  "symptom": "FB4: what the four small lights mean",
+  "likely_cause": "-",
+  "first_try": "Green is the SD card. Yellow is the network",
+  "next_try": "Orange is DMX or Art-Net. Red is emission",
+  "sources": [
+   {
+    "title": "Pangolin wiki: FB4 quick start",
+    "url": "https://wiki.pangolin.com/doku.php?id=hardware:fb4:quickstart",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A yellow light that never changes from blinking is worth a note. In one forum report the working units were steady and the lost one blinked."
+  ],
+  "more_sources": [
+   "https://wiki.pangolin.com/doku.php?id=hardware:fb4:quickstart",
+   "https://forums.pangolin.com/threads/fb4-not-recognize-on-beyond.29258"
+  ]
+ },
+ {
+  "id": "ldk-las-lag",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-las-lag",
+  "symptom": "BEYOND: the first lasers run well, the last ones stutter or drop out",
+  "likely_cause": "The computer cannot keep up, or a weak network adapter",
+  "first_try": "Close other programs. Use a proper network port, not a USB adapter",
+  "next_try": "A plain switch and short, latched cables",
+  "sources": [
+   {
+    "title": "Pangolin wiki: BEYOND system and networks",
+    "url": "https://wiki.pangolin.com/doku.php?id=beyond:system_and_networks",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The frames are worked out laser by laser. When the computer runs out of time, the last in line suffer."
+  ],
+  "see_rows": [
+   "ldk-las-fb4"
+  ],
+  "more_sources": [
+   "https://wiki.pangolin.com/doku.php?id=beyond:system_and_networks"
+  ]
+ },
+ {
+  "id": "ldk-las-esc",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-las-esc",
+  "symptom": "How to stop all cues in QuickShow at once",
+  "likely_cause": "-",
+  "first_try": "Press ESC",
+  "next_try": "That stops the program's output. The emergency stop is a separate button, and it is the one for danger",
+  "sources": [
+   {
+    "title": "QuickShow manual: Blackout and Pause",
+    "url": "https://wiki.pangolin.com/doku.php?id=quickshow:blackout_and_pause",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Blackout in the program stops the cues. It is not a safety device."
+  ],
+  "when_to_stop": [
+   "Anybody in a beam, anything odd: the emergency stop, every time."
+  ],
+  "more_sources": [
+   "https://wiki.pangolin.com/doku.php?id=quickshow:blackout_and_pause"
+  ]
+ },
+ {
+  "id": "ldk-las-cube",
+  "url": "https://patch.cold.fyi/lighting-desks/#ldk-las-cube",
+  "symptom": "Laserworld CUBE app will not start or connect",
+  "likely_cause": "Location or Bluetooth permission is off",
+  "first_try": "Allow both. Stand one to three meters away",
+  "next_try": "Forget the laser in the phone's Bluetooth list and pair again",
+  "sources": [
+   {
+    "title": "Laserworld CUBE manual: app troubleshooting",
+    "url": "https://www.laserworld.com/en/cube-laser-manual/app-control/troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The phone needs location access for Bluetooth. Other phones that are paired nearby get in the way."
+  ],
+  "other_causes": [
+   {
+    "cause": "The laser is in safety mode",
+    "how_to_tell": "After an emergency stop or an error",
+    "what_to_do": "It is meant to stay off. The operator finds out why first"
+   }
+  ],
+  "more_sources": [
+   "https://www.laserworld.com/en/cube-laser-manual/app-control/troubleshooting.html"
+  ]
+ }
+]
