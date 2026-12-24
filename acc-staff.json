@@ -1,0 +1,197 @@
+[
+ {
+  "id": "acc-dj-ask",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-dj-ask",
+  "symptom": "DJ or performer turns up and cannot get to the booth",
+  "likely_cause": "Nobody asked",
+  "first_try": "Set up on the floor, step-free",
+  "next_try": "Put one line in the advance: does anyone in your group have access requirements?",
+  "sources": [
+   {
+    "title": "Attitude is Everything: DIY Access Guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "acc-dj-table",
+   "acc-dj-stage"
+  ],
+  "more_to_try": [
+   "Give them more time for the soundcheck."
+  ],
+  "more_sources": [
+   "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf"
+  ]
+ },
+ {
+  "id": "acc-dj-table",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-dj-table",
+  "symptom": "Booth is too high for a DJ in a wheelchair",
+  "likely_cause": "-",
+  "first_try": "Set the gear on a lower table with open space under it",
+  "next_try": "No booth rule found. Low counters are 36 inches (91 cm) at most in the US, about 750 mm for one London council",
+  "sources": [
+   {
+    "title": "ADA.gov: 2010 Standards for Accessible Design",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-dj-stage",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-dj-stage",
+  "symptom": "Performer in a wheelchair and a stage with steps",
+  "likely_cause": "-",
+  "first_try": "Rent a portable lift, or set up step-free somewhere else",
+  "next_try": "A steep ramp needs trained people beside it the whole time",
+  "sources": [
+   {
+    "title": "ADA National Network: temporary events guide",
+    "url": "https://adata.org/guide/planning-guide-making-temporary-events-accessible-people-disabilities",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Attitude is Everything: DIY Access Guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-dj-voice",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-dj-voice",
+  "symptom": "Blind DJ: does DJ software work with a screen reader?",
+  "likely_cause": "-",
+  "first_try": "djay Pro works with VoiceOver, says DJ Mag. It reads tempo, key and the controls. On a forum, one blind DJ gigs with it on a Mac and another found it got worse",
+  "next_try": "A user says VirtualDJ with an add-on plays and mixes fine. The settings needed a sighted person",
+  "sources": [
+   {
+    "title": "DJ Mag: Algoriddim releases djay Pro update",
+    "url": "https://djmag.com/tech/algoriddim-release-djay-pro-update",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AppleVis: Accessible Mac apps for DJing in 2022",
+    "url": "https://applevis.com/forum/macos-mac-apps/accessible-mac-apps-djing-mixing-2022",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The app speaks through the headphones, apart from the main mix, when the interface has separate outputs."
+  ],
+  "other_causes": [
+   {
+    "cause": "Labels are read late",
+    "how_to_tell": "Changing an effect takes seconds to announce",
+    "what_to_do": "Users on a blind Mac forum report it"
+   }
+  ],
+  "see_rows": [
+   "acc-dj-compact",
+   "acc-dj-speech"
+  ],
+  "more_to_try": [
+   "Hotspots in VoiceOver can read tempo or time left on a key press."
+  ],
+  "more_sources": [
+   "https://djmag.com/tech/algoriddim-release-djay-pro-update",
+   "https://applevis.com/forum/macos-mac-apps/accessible-mac-apps-djing-mixing-2022"
+  ]
+ },
+ {
+  "id": "acc-dj-compact",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-dj-compact",
+  "symptom": "djay Pro: VoiceOver reads images and not track names",
+  "likely_cause": "The library is on Collection",
+  "first_try": "Choose Compact Grid",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AppleVis: Accessible Mac apps for DJing in 2022",
+    "url": "https://applevis.com/forum/macos-mac-apps/accessible-mac-apps-djing-mixing-2022",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-dj-speech",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-dj-speech",
+  "symptom": "VoiceOver talks over the mix in the room",
+  "likely_cause": "It may be going to the main output",
+  "first_try": "Send it to the headphone channels. One user has it on channels 3 and 4",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AppleVis: Accessible Mac apps for DJing in 2022",
+    "url": "https://applevis.com/forum/macos-mac-apps/accessible-mac-apps-djing-mixing-2022",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJ Mag: Algoriddim releases djay Pro update",
+    "url": "https://djmag.com/tech/algoriddim-release-djay-pro-update",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-dj-deaf",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-dj-deaf",
+  "symptom": "DJ or crew member is deaf",
+  "likely_cause": "-",
+  "first_try": "Ask how they want to talk. Face them when you do",
+  "next_try": "Show them the fire exits, and say who will come and get them if the alarm goes",
+  "sources": [
+   {
+    "title": "RNID: Accessible events",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: Means of escape for disabled people",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-dj-stool",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-dj-stool",
+  "symptom": "Staff member with a disability struggles through a shift",
+  "likely_cause": "-",
+  "first_try": "A chair or stool, longer breaks, flexible hours",
+  "next_try": "Ask what would help. In the UK reasonable changes are the law",
+  "sources": [
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

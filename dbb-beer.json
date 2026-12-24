@@ -1,0 +1,412 @@
+[
+ {
+  "id": "dbb-be-foam",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-be-foam",
+  "symptom": "Draft beer is all foam",
+  "likely_cause": "The keg or the line is too warm, or the keg was just moved",
+  "first_try": "A keg that was moved has to rest. True says 1 to 2 hours, Micro Matic a full day in the cold",
+  "next_try": "Look for a kinked line. Keep to the pressure your supplier set",
+  "sources": [
+   {
+    "title": "True: TBB back bar cooler manual",
+    "url": "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Micro Matic: Common draft beer troubleshooting issues",
+    "url": "https://www.micromatic.com/en-us/what-are-some-common-troubleshooting-issues",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Micro Matic wants the beer at 36 to 38 F (about 2 to 3 C) the whole way to the glass. It says not to change the pressure to cure foam."
+  ],
+  "other_causes": [
+   {
+    "cause": "Glasses or pouring",
+    "how_to_tell": "Only one bartender gets foam",
+    "what_to_do": "True lists a bad pour and dry glasses as causes"
+   },
+   {
+    "cause": "Worn tap",
+    "how_to_tell": "Only one tap foams",
+    "what_to_do": "Have it changed"
+   }
+  ],
+  "see_rows": [
+   "dbb-be-flat",
+   "dbb-ga-hiss"
+  ],
+  "when_to_stop": [
+   "Pressure and gas are for trained people."
+  ],
+  "more_sources": [
+   "https://www.micromatic.com/en-us/what-are-some-common-troubleshooting-issues",
+   "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf",
+   "https://shropshire.gov.uk/media/28607/cellar-safety-safe-method.pdf"
+  ]
+ },
+ {
+  "id": "dbb-be-flat",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-be-flat",
+  "symptom": "Draft beer is flat",
+  "likely_cause": "Gas is off or low, or the glasses are greasy",
+  "first_try": "Is the gas on?",
+  "next_try": "Try a clean glass. Then look for a loose connection",
+  "sources": [
+   {
+    "title": "True: TBB back bar cooler manual",
+    "url": "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Too cold",
+    "how_to_tell": "It hardly makes a head",
+    "what_to_do": "Check the cooler"
+   },
+   {
+    "cause": "Gas is shut off every night",
+    "how_to_tell": "Flat on the first pours",
+    "what_to_do": "True lists that as a cause"
+   }
+  ],
+  "see_rows": [
+   "dbb-be-foam"
+  ],
+  "more_sources": [
+   "https://www.micromatic.com/en-us/what-are-some-common-troubleshooting-issues",
+   "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf"
+  ]
+ },
+ {
+  "id": "dbb-be-cloudy",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-be-cloudy",
+  "symptom": "Draft beer is cloudy",
+  "likely_cause": "Dirty glass, tap or lines, or it got too cold",
+  "first_try": "Another glass",
+  "next_try": "Have the lines cleaned. Beer that froze stays hazy",
+  "sources": [
+   {
+    "title": "True: TBB back bar cooler manual",
+    "url": "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Micro Matic: Common draft beer troubleshooting issues",
+    "url": "https://www.micromatic.com/en-us/what-are-some-common-troubleshooting-issues",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-be-taste"
+  ]
+ },
+ {
+  "id": "dbb-be-taste",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-be-taste",
+  "symptom": "Draft beer tastes off",
+  "likely_cause": "Old or dirty lines, or a dirty tap",
+  "first_try": "Clean the tap and lines",
+  "next_try": "One draft beer supplier says every two weeks",
+  "sources": [
+   {
+    "title": "True: TBB back bar cooler manual",
+    "url": "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Micro Matic: Common draft beer troubleshooting issues",
+    "url": "https://www.micromatic.com/en-us/what-are-some-common-troubleshooting-issues",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-be-cloudy",
+   "dbb-be-flat"
+  ]
+ },
+ {
+  "id": "dbb-ga-alarm",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ga-alarm",
+  "symptom": "Cellar gas alarm is going",
+  "likely_cause": "Carbon dioxide or nitrogen is leaking. You cannot see or smell it",
+  "first_try": "Nobody goes in, for any reason",
+  "next_try": "Follow the emergency plan and call your local emergency number",
+  "sources": [
+   {
+    "title": "Lancaster City Council: Beverage gases poster",
+    "url": "https://www.lancaster.gov.uk/assets/attach/12662/New-Beverage-Gases-Poster-1..pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "WorkSafe Victoria: Beverage gas safety in cellars and cool rooms",
+    "url": "https://www.worksafe.vic.gov.au/cellar-and-cool-rooms-beverage-gas-safety",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shropshire Council: Cellar safety safe method",
+    "url": "https://shropshire.gov.uk/media/28607/cellar-safety-safe-method.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Hotel staff have died in cellars from this. The gas pushes out the air, and a few minutes is enough."
+  ],
+  "other_causes": [
+   {
+    "cause": "No alarm and people feel ill",
+    "how_to_tell": "Heavy breathing, a feeling of suffocation or a headache",
+    "what_to_do": "Treat it as a leak and get out"
+   }
+  ],
+  "see_rows": [
+   "dbb-ga-down",
+   "fx-co-low"
+  ],
+  "when_to_stop": [
+   "Do not touch the alarm, and do not go in to look."
+  ],
+  "more_sources": [
+   "https://www.worksafe.vic.gov.au/cellar-and-cool-rooms-beverage-gas-safety",
+   "https://shropshire.gov.uk/media/28607/cellar-safety-safe-method.pdf",
+   "https://www.lancaster.gov.uk/assets/attach/12660/gn30.pdf",
+   "https://www.lancaster.gov.uk/assets/attach/12662/New-Beverage-Gases-Poster-1..pdf"
+  ]
+ },
+ {
+  "id": "dbb-ga-down",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ga-down",
+  "symptom": "Someone collapsed in the beer cellar",
+  "likely_cause": "The air may have no oxygen in it",
+  "first_try": "Do not go in after them",
+  "next_try": "Call your local emergency number and say it may be cellar gas",
+  "sources": [
+   {
+    "title": "Lancaster City Council: Beverage gases poster",
+    "url": "https://www.lancaster.gov.uk/assets/attach/12662/New-Beverage-Gases-Poster-1..pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "WorkSafe Victoria: Beverage gas safety in cellars and cool rooms",
+    "url": "https://www.worksafe.vic.gov.au/cellar-and-cool-rooms-beverage-gas-safety",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two breaths of gas with no oxygen in it knock a person out. Many people have died trying to rescue somebody."
+  ],
+  "see_rows": [
+   "dbb-ga-alarm"
+  ],
+  "when_to_stop": [
+   "Only trained and protected emergency people go in."
+  ],
+  "more_sources": [
+   "https://www.lancaster.gov.uk/assets/attach/12660/gn30.pdf",
+   "https://www.worksafe.vic.gov.au/cellar-and-cool-rooms-beverage-gas-safety"
+  ]
+ },
+ {
+  "id": "dbb-ga-change",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ga-change",
+  "symptom": "Beer gas cylinder is empty and the person who knows is not here",
+  "likely_cause": "-",
+  "first_try": "Leave it. Only trained staff change them",
+  "next_try": "Tell somebody before you go in a cellar",
+  "sources": [
+   {
+    "title": "Lancaster City Council: Beverage gases poster",
+    "url": "https://www.lancaster.gov.uk/assets/attach/12662/New-Beverage-Gases-Poster-1..pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shropshire Council: Cellar safety safe method",
+    "url": "https://shropshire.gov.uk/media/28607/cellar-safety-safe-method.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "UK guidance has a leak test on the joints at every change."
+  ],
+  "see_rows": [
+   "dbb-ga-hiss"
+  ],
+  "more_sources": [
+   "https://www.lancaster.gov.uk/assets/attach/12662/New-Beverage-Gases-Poster-1..pdf",
+   "https://www.lancaster.gov.uk/assets/attach/12660/gn30.pdf"
+  ]
+ },
+ {
+  "id": "dbb-ga-hiss",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ga-hiss",
+  "symptom": "Hissing from the beer gas in the cellar",
+  "likely_cause": "A leak",
+  "first_try": "Get out, keep others out and start your emergency plan",
+  "next_try": "Do not try to repair it. That is for trained people",
+  "sources": [
+   {
+    "title": "Shropshire Council: Cellar safety safe method",
+    "url": "https://shropshire.gov.uk/media/28607/cellar-safety-safe-method.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Lancaster City Council: Beverage gases poster",
+    "url": "https://www.lancaster.gov.uk/assets/attach/12662/New-Beverage-Gases-Poster-1..pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "You use more gas than normal",
+    "how_to_tell": "Cylinders run out early",
+    "what_to_do": "That can be a slow leak. Tell the gas supplier"
+   },
+   {
+    "cause": "Frost on a cylinder",
+    "how_to_tell": "White ice on the metal",
+    "what_to_do": "It is leaking. Do not touch it or go near it"
+   }
+  ],
+  "see_rows": [
+   "dbb-ga-alarm"
+  ],
+  "more_sources": [
+   "https://shropshire.gov.uk/media/28607/cellar-safety-safe-method.pdf",
+   "https://www.lancaster.gov.uk/assets/attach/12660/gn30.pdf"
+  ]
+ },
+ {
+  "id": "dbb-ga-loose",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ga-loose",
+  "symptom": "Beer gas cylinder is standing loose, or is used as a door stop",
+  "likely_cause": "-",
+  "first_try": "Get trained staff to strap it upright",
+  "next_try": "It can fall on a foot, and a damaged one can burst",
+  "sources": [
+   {
+    "title": "Shropshire Council: Cellar safety safe method",
+    "url": "https://shropshire.gov.uk/media/28607/cellar-safety-safe-method.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-gw-start",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-gw-start",
+  "symptom": "Glass washer will not start",
+  "likely_cause": "Door is not shut, or the switch or plug is off",
+  "first_try": "Shut the door fully",
+  "next_try": "Check the main switch and the water tap",
+  "sources": [
+   {
+    "title": "Moyer Diebel: MD181 glasswasher manual, troubleshooting",
+    "url": "https://cellphone.manualsonline.com/manuals/mfg/moyer_diebel/md181.html?p=19",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "No water comes in",
+    "how_to_tell": "It runs dry",
+    "what_to_do": "Is the water supply on?"
+   }
+  ],
+  "see_rows": [
+   "dbb-gw-dirty"
+  ],
+  "more_sources": [
+   "https://cellphone.manualsonline.com/manuals/mfg/moyer_diebel/md181.html?p=19"
+  ]
+ },
+ {
+  "id": "dbb-gw-dirty",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-gw-dirty",
+  "symptom": "Glass washer leaves glasses dirty",
+  "likely_cause": "Blocked wash arms, full screen or no detergent",
+  "first_try": "Clean the wash arms and the scrap screen",
+  "next_try": "Fill the detergent. Do not overload the rack",
+  "sources": [
+   {
+    "title": "Moyer Diebel: MD181 glasswasher manual, troubleshooting",
+    "url": "https://cellphone.manualsonline.com/manuals/mfg/moyer_diebel/md181.html?p=19",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Water is too cool",
+    "how_to_tell": "Glasses come out greasy",
+    "what_to_do": "This maker wants 140 F (60 C) coming in"
+   },
+   {
+    "cause": "Detergent is not reaching it",
+    "how_to_tell": "The bottle never gets emptier",
+    "what_to_do": "Refill it, straighten the tube and clean its screen"
+   },
+   {
+    "cause": "Lime",
+    "how_to_tell": "White film",
+    "what_to_do": "Delime it as the manual says"
+   }
+  ],
+  "see_rows": [
+   "dbb-gw-floor"
+  ],
+  "more_sources": [
+   "https://cellphone.manualsonline.com/manuals/mfg/moyer_diebel/md181.html?p=19"
+  ]
+ },
+ {
+  "id": "dbb-gw-floor",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-gw-floor",
+  "symptom": "Glass washer runs over onto the floor",
+  "likely_cause": "Trash in the wash pump",
+  "first_try": "Switch it off and dry the floor",
+  "next_try": "Call the service agent",
+  "sources": [
+   {
+    "title": "Moyer Diebel: MD181 glasswasher manual, troubleshooting",
+    "url": "https://cellphone.manualsonline.com/manuals/mfg/moyer_diebel/md181.html?p=19",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-gw-glass",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-gw-glass",
+  "symptom": "Broken glass keeps turning up on the dance floor",
+  "likely_cause": "-",
+  "first_try": "Collect glasses and bottles more often. Put bottle bins where people drink",
+  "next_try": "Toughened glass or plastic, at least late at night",
+  "sources": [
+   {
+    "title": "Mid Devon Council: managing safety in pubs",
+    "url": "https://www.middevon.gov.uk/media/343046/managing-safety-in-pubs.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

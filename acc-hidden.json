@@ -1,0 +1,158 @@
+[
+ {
+  "id": "acc-hc-insulin",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-hc-insulin",
+  "symptom": "Door staff find insulin, needles or a glucose drink in the search",
+  "likely_cause": "Someone with type 1 diabetes has to have these on them at all times",
+  "first_try": "Let them keep all of it. Do not take it or lock it away",
+  "next_try": "Write a medicine policy, put it on the website and brief the door on it",
+  "sources": [
+   {
+    "title": "Attack Magazine: Type 1 diabetics and club security policies",
+    "url": "https://www.attackmagazine.com/features/long-read/i-had-life-saving-medication-confiscated-by-security-type-1-diabetics-shed-light-on-club-security-policies/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Attitude is Everything: Access Starts Online, venue guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/Access-Starts-Online-Venue-Guide.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A writer with type 1 diabetes tells of a club that locked their insulin in a room. They need insulin, something sugary and a meter with them the whole time.",
+   "Low blood sugar can lead to confusion, seizures and passing out in a short time. A person who needs sugar cannot stand in a bar queue for it."
+  ],
+  "see_rows": [
+   "acc-hc-pen"
+  ],
+  "more_sources": [
+   "https://www.attackmagazine.com/features/long-read/i-had-life-saving-medication-confiscated-by-security-type-1-diabetics-shed-light-on-club-security-policies/"
+  ]
+ },
+ {
+  "id": "acc-hc-pen",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-hc-pen",
+  "symptom": "Guest has an adrenaline pen (EpiPen)",
+  "likely_cause": "They need it for a severe allergic reaction",
+  "first_try": "Let them in with it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Attitude is Everything: Access Starts Online, venue guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/Access-Starts-Online-Venue-Guide.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-hc-pace",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-hc-pace",
+  "symptom": "Guest has a pacemaker and there is a metal detector",
+  "likely_cause": "-",
+  "first_try": "No hand wand over the pacemaker. Search by hand instead",
+  "next_try": "This is UK health service advice for airports. It says going through security is OK. They may have a pacemaker card",
+  "sources": [
+   {
+    "title": "NHS: recovery after a pacemaker",
+    "url": "https://www.nhs.uk/tests-and-treatments/pacemaker-implantation/recovery/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-dr-person"
+  ]
+ },
+ {
+  "id": "acc-hc-seat",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-hc-seat",
+  "symptom": "Guest needs to sit down and does not look ill",
+  "likely_cause": "Many conditions do not show",
+  "first_try": "Get them a chair with a view",
+  "next_try": "Set some seats out before doors, and tell people how to ask",
+  "sources": [
+   {
+    "title": "Attitude is Everything: DIY Access Guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "acc-hc-pa"
+  ],
+  "more_to_try": [
+   "Make sure all staff know how it works."
+  ],
+  "more_sources": [
+   "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf"
+  ]
+ },
+ {
+  "id": "acc-hc-pregnant",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-hc-pregnant",
+  "symptom": "Pregnant guest or staff member needs a break",
+  "likely_cause": "Standing for long can be hard on them",
+  "first_try": "Get them a seat",
+  "next_try": "UK employers: no long standing or sitting, no heavy lifting, and assess noise, heat and night work",
+  "sources": [
+   {
+    "title": "HSE: protecting pregnant workers",
+    "url": "https://www.hse.gov.uk/mothers/employer/common-risks.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-hc-pa",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-hc-pa",
+  "symptom": "Guest needs somebody with them to be able to come",
+  "likely_cause": "-",
+  "first_try": "Give the companion a free ticket. The guest list works",
+  "next_try": "Take their word on a small night. Do not ask for medical details",
+  "sources": [
+   {
+    "title": "Attitude is Everything: DIY Access Guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-hc-seats",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-hc-seats",
+  "symptom": "Accessible tickets are only sold by phone",
+  "likely_cause": "-",
+  "first_try": "United States: same ways to buy, same hours, same prices as the rest",
+  "next_try": "Up to 3 seats next to it for friends, if they are free",
+  "sources": [
+   {
+    "title": "ADA.gov: Ticket sales",
+    "url": "https://www.ada.gov/resources/ticket-sales",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-hc-noaccess",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-hc-noaccess",
+  "symptom": "The room has steps and no accessible toilet",
+  "likely_cause": "-",
+  "first_try": "Say so on the event page: how many steps, is there a handrail, where is the nearest toilet",
+  "next_try": "Ask the venue for a portable ramp or a different room",
+  "sources": [
+   {
+    "title": "Attitude is Everything: DIY Access Guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

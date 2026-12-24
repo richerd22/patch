@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-4198 rows, 375 tables, 2161 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
+4421 rows, 399 tables, 2280 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -56,6 +56,8 @@
 - [Talks, slides and video calls](https://patch.cold.fyi/talks-and-calls/): Talks, slides, clickers, panels, questions from the floor, Zoom and Teams on the big screen.
 - [Karaoke, quiz, comedy, drag and other hosted nights](https://patch.cold.fyi/hosted-nights/): Karaoke, quiz, comedy, drag, open mic, kids and fashion shows. What each one breaks.
 - [Festivals, boats, churches, houses and other places](https://patch.cold.fyi/odd-venues/): Festivals, beaches, boats, churches, theaters, house parties, marquees. What each place does to the gear.
+- [The door, the bar and the building](https://patch.cold.fyi/door-bar-building/): Ticket scanners, card machines, door radios, cameras, air conditioning, toilets, coolers and doors. The rest of the building.
+- [Guests and access](https://patch.cold.fyi/guests-and-access/): Deaf and blind guests, wheelchair users, strobe-sensitive guests, quiet space, captions. What the booth and the door can do.
 - [After the night](https://patch.cold.fyi/after-the-night/): Packing down, lost files, damaged gear, unpaid fees, sore ears, tired drivers.
 - [By country](https://patch.cold.fyi/by-country/): Emergency numbers, mains plugs, noise limits and mic frequencies, country by country.
 - [The usual suspects](https://patch.cold.fyi/usual-suspects/): 25 common faults in a club, with the first thing to try for each.
@@ -437,6 +439,30 @@
 - Streets, parades and floats: https://patch.cold.fyi/odv-parade.json
 - Van, load-in and lifting: https://patch.cold.fyi/odv-van.json
 - Permission, noise and first aid: https://patch.cold.fyi/odv-paper.json
+- The ticket scanner went red: https://patch.cold.fyi/dbb-red.json
+- Tickets and the guest list: https://patch.cold.fyi/dbb-tickets.json
+- Card machines and tills: https://patch.cold.fyi/dbb-cards.json
+- Receipt printers and the cash drawer: https://patch.cold.fyi/dbb-printers.json
+- Two-way radios: https://patch.cold.fyi/dbb-radios.json
+- Search, ID, counting and the metal detector: https://patch.cold.fyi/dbb-door.json
+- Security cameras: https://patch.cold.fyi/dbb-cctv.json
+- Burglar alarm and door entry: https://patch.cold.fyi/dbb-alarm.json
+- Exits, fire doors and alarms: https://patch.cold.fyi/dbb-fire.json
+- Gas, heaters and the lift: https://patch.cold.fyi/dbb-gaslift.json
+- Too hot, dripping or stuffy: https://patch.cold.fyi/dbb-air.json
+- Coolers and ice: https://patch.cold.fyi/dbb-cold.json
+- Beer, cellar gas and the glass washer: https://patch.cold.fyi/dbb-beer.json
+- Toilets, water and pests: https://patch.cold.fyi/dbb-water.json
+- Lost property: https://patch.cold.fyi/dbb-lost.json
+- Clocks, the time change and New Year: https://patch.cold.fyi/dbb-time.json
+- Deaf and hard of hearing guests: https://patch.cold.fyi/acc-deaf.json
+- Blind and low-vision guests, and dogs: https://patch.cold.fyi/acc-blind.json
+- Wheelchair users and steps: https://patch.cold.fyi/acc-wheel.json
+- Flashing light: https://patch.cold.fyi/acc-light.json
+- Autistic guests and quiet space: https://patch.cold.fyi/acc-quiet.json
+- Medicine, seats and tickets: https://patch.cold.fyi/acc-hidden.json
+- Getting everybody out: https://patch.cold.fyi/acc-out.json
+- DJs, performers and crew: https://patch.cold.fyi/acc-staff.json
 - 25 things to check first: https://patch.cold.fyi/suspects.json
 - Where to go next: https://patch.cold.fyi/elsewhere.json
 - Words used here: https://patch.cold.fyi/glossary.json

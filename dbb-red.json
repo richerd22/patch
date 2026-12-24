@@ -1,0 +1,80 @@
+[
+ {
+  "id": "dbb-red-used",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-red-used",
+  "ask": "Does it say already scanned, already used or redeemed?",
+  "yes": "go to dbb-red-time: Look at when",
+  "no": "go to dbb-red-gate: Go on",
+  "sources": [
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-red-time",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-red-time",
+  "ask": "Was the first scan a moment ago, on your own scanner?",
+  "yes": "You scanned it twice. Let them in, and watch the screen after each scan",
+  "no": "Ask how many tickets they hold and look the booking up by name. They may be showing one that is used",
+  "sources": [
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-red-gate",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-red-gate",
+  "ask": "Does it say wrong gate, or is a ticket filter on?",
+  "yes": "The ticket is fine and this scanner is set to refuse that type. Send them to the right line or switch the type back on",
+  "no": "go to dbb-red-event: Go on",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-red-event",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-red-event",
+  "ask": "Is the ticket for tonight and for this event?",
+  "yes": "Scan it again, then search the name or the order number",
+  "no": "It is the wrong ticket. Ask if they have another one on the phone",
+  "sources": [
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

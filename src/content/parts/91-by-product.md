@@ -171,6 +171,8 @@ Find the name on the box. Each link goes to the row.
 - [Android phone on a USB cable will not give a Mac internet](/phones-tablets/#tab-hotmac)
 - [iPhone hotspot will not pass on the venue Wi-Fi](/phones-tablets/#tab-hotwifi)
 - [Android: deleted the video in Google Photos](/after-the-night/#aft-fi-goo)
+- [Square on Android says This device is not supported](/door-bar-building/#dbb-cc-sqroot)
+- [Quick captions for one conversation at the door](/guests-and-access/#acc-df-phone)
 
 ### Antari
 
@@ -568,6 +570,7 @@ Find the name on the box. Each link goes to the row.
 - [Dry ice or CO2 in a low or closed space](/haze-and-fog/#hz-ice)
 - [The hose smells or has bubbles in its skin](/special-effects/#fx-co-smell)
 - [The CO2 meter goes off](/special-effects/#fx-co-meter)
+- [Room is stuffy](/door-bar-building/#dbb-ac-stuffy)
 
 ### Cold sparks
 
@@ -776,6 +779,8 @@ Find the name on the box. Each link goes to the row.
 - [djay will not cue in headphones over Bluetooth](/phones-tablets/#tab-btcue)
 - [djay on an iPhone or iPad does not see the controller](/phones-tablets/#tab-nodev)
 - [djay on Android does not see the controller](/phones-tablets/#tab-anodev)
+- [Blind DJ: does DJ software work with a screen reader?](/guests-and-access/#acc-dj-voice)
+- [djay Pro: VoiceOver reads images and not track names](/guests-and-access/#acc-dj-compact)
 
 ### DJI Mic
 
@@ -1223,6 +1228,7 @@ Find the name on the box. Each link goes to the row.
 - [Words lag on the TV, laptop or tablet looks right, KaraFun](/hosted-nights/#kar-wd-lag)
 - [KaraFun: guests cannot find where to add songs](/hosted-nights/#kar-rt-qr)
 - [iPhone: deleted the video from tonight](/after-the-night/#aft-fi-iph)
+- [iPhone or iPad did not change with the clocks](/door-bar-building/#dbb-tm-phone)
 
 ### iPhone
 
@@ -1282,6 +1288,7 @@ Find the name on the box. Each link goes to the row.
 - [iPhone is black and will not turn on](/phones-tablets/#tab-black)
 - [KaraFun: guests cannot find where to add songs](/hosted-nights/#kar-rt-qr)
 - [iPhone: deleted the video from tonight](/after-the-night/#aft-fi-iph)
+- [iPhone or iPad did not change with the clocks](/door-bar-building/#dbb-tm-phone)
 
 ### JBL speakers
 
@@ -1379,6 +1386,7 @@ Find the name on the box. Each link goes to the row.
 - [No USB port for the R500 receiver](/talks-and-calls/#tlk-cl-noport)
 - [R500 changes slides, laser is dead](/talks-and-calls/#tlk-cl-laser)
 - [Laser is staying in the car until tomorrow](/after-the-night/#aft-laser-car)
+- [CM.com scanner uses its slow camera and not the laser](/door-bar-building/#dbb-tk-laser)
 
 ### LD Systems
 
@@ -1557,6 +1565,7 @@ Find the name on the box. Each link goes to the row.
 - [PowerPoint live subtitles do not show](/talks-and-calls/#tlk-cp-ppt)
 - [OpenKJ install brings up a security warning](/hosted-nights/#kar-rt-okjwarn)
 - [Mac: stick or drive acts up, or files on it are corrupted](/after-the-night/#aft-fi-mac)
+- [Blind DJ: does DJ software work with a screen reader?](/guests-and-access/#acc-dj-voice)
 
 ### Mackie
 
@@ -2677,6 +2686,7 @@ Find the name on the box. Each link goes to the row.
 - [Reloop RP-8000 MK2: the pads work a different deck](/gear-by-model/#mdl-rp-ch)
 - [VirtualDJ: where is last night's list?](/after-the-night/#aft-hi-vdj)
 - [VirtualDJ: my set list is online and I did not put it there](/after-the-night/#aft-hi-vdjweb)
+- [Blind DJ: does DJ software work with a screen reader?](/guests-and-access/#acc-dj-voice)
 
 ### vMix
 
@@ -2782,6 +2792,8 @@ Find the name on the box. Each link goes to the row.
 - [Windows: get deleted files back from a card or stick for free](/after-the-night/#aft-fi-win)
 - [Which free app reads a wiped card?](/after-the-night/#aft-fi-app)
 - [Audacity will not open last night's project](/after-the-night/#aft-fi-aud)
+- [Windows laptop shows the wrong time after the clocks change](/door-bar-building/#dbb-tm-win)
+- [Windows clock shows no seconds for the countdown](/door-bar-building/#dbb-tm-secs)
 
 ### Wireless DMX
 

@@ -1,0 +1,223 @@
+[
+ {
+  "id": "dbb-dr-id",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-dr-id",
+  "symptom": "Door staff want to keep a guest's ID",
+  "likely_cause": "In the UK a door license gives no power to seize it",
+  "first_try": "Look at it with the guest's permission",
+  "next_try": "No permission: you can refuse entry",
+  "sources": [
+   {
+    "title": "SIA: legal entitlement of door supervisors to handle IDs",
+    "url": "https://www.gov.uk/government/publications/legal-entitlement-of-sia-door-supervisors-to-handle-ids/legal-entitlement-of-sia-door-supervisors-to-handle-ids",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-dr-bag",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-dr-bag",
+  "symptom": "Can door staff put their hands in a bag?",
+  "likely_cause": "United Kingdom: yes, once the person agrees",
+  "first_try": "Ask first, then follow the venue's search instructions",
+  "next_try": "They may say to use a wand",
+  "sources": [
+   {
+    "title": "SIA: the rules around door supervisors conducting bag searches",
+    "url": "https://www.gov.uk/government/publications/the-rules-around-sia-door-supervisors-conducting-bag-searches/the-rules-around-sia-door-supervisors-conducting-bag-searches",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-dr-count",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-dr-count",
+  "symptom": "Nobody knows how many people are inside",
+  "likely_cause": "-",
+  "first_try": "Count in and out at every door",
+  "next_try": "Staff count toward the limit too, says a UK fire service",
+  "sources": [
+   {
+    "title": "Avon Fire: Bar and nightclub fire safety advice",
+    "url": "https://www.avonfire.gov.uk/news/nightclub-fire-safety",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "SIA: door supervisor specification 2021",
+    "url": "https://assets.publishing.service.gov.uk/media/602e42ac8fa8f54328f45e15/sia-ds-specification-2021.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "UK fire guidance for clubs tells door staff to know the limit and to count in and out with care."
+  ],
+  "other_causes": [
+   {
+    "cause": "Rooms have their own limit",
+    "how_to_tell": "One room is packed and the total is fine",
+    "what_to_do": "Count that room too"
+   }
+  ],
+  "see_rows": [
+   "pp-full"
+  ],
+  "more_to_try": [
+   "UK door staff are trained on clickers and other counters. Ask who on the team has done it."
+  ],
+  "more_sources": [
+   "https://www.avonfire.gov.uk/news/nightclub-fire-safety",
+   "https://assets.publishing.service.gov.uk/media/602e42ac8fa8f54328f45e15/sia-ds-specification-2021.pdf"
+  ]
+ },
+ {
+  "id": "dbb-dr-arch",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-dr-arch",
+  "symptom": "Walk-through metal detector alarms with nobody in it",
+  "likely_cause": "Moving metal or electrical gear nearby, or it is rocking",
+  "first_try": "Garrett PD 6500i: get doors, bins, barriers and people away from it",
+  "next_try": "Turn off nearby gear one piece at a time, or move the arch",
+  "sources": [
+   {
+    "title": "Garrett: PD 6500i manual",
+    "url": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The bar graph shows interference with nobody inside. It jumps into yellow or red."
+  ],
+  "other_causes": [
+   {
+    "cause": "Revolving doors, elevators, electrical panels",
+    "how_to_tell": "The graph moves with them",
+    "what_to_do": "Put the arch somewhere else"
+   },
+   {
+    "cause": "Staff or tables stand too close",
+    "how_to_tell": "It goes off when they move",
+    "what_to_do": "Keep search tables and staff 6 inches (15 cm) away or more"
+   },
+   {
+    "cause": "Wind",
+    "how_to_tell": "It is outdoors and rocks",
+    "what_to_do": "Give it shelter and firm ground"
+   }
+  ],
+  "see_rows": [
+   "dbb-dr-floor",
+   "dbb-dr-bal"
+  ],
+  "more_to_try": [
+   "Tape its cords to the ground with bright tape, or hang them overhead."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf"
+  ]
+ },
+ {
+  "id": "dbb-dr-floor",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-dr-floor",
+  "symptom": "Metal detector alarms when people walk near it on a stage or deck",
+  "likely_cause": "The floor moves",
+  "first_try": "Garrett: hard, level floor that does not shake. No wood or metal platforms outdoors",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Garrett: PD 6500i manual",
+    "url": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-dr-arch"
+  ]
+ },
+ {
+  "id": "dbb-dr-optic",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-dr-optic",
+  "symptom": "Garrett PD 6500i says RX OPTIC FAIL",
+  "likely_cause": "Something covers the sensor openings inside the side panels",
+  "first_try": "Clear them. They are about 30 inches (76 cm) off the floor",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Garrett: PD 6500i manual",
+    "url": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-dr-bal",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-dr-bal",
+  "symptom": "Garrett PD 6500i says BAL FAIL",
+  "likely_cause": "A large piece of metal is close by",
+  "first_try": "Move the metal, or move the arch",
+  "next_try": "Still there: the supplier. The next checks are inside it",
+  "sources": [
+   {
+    "title": "Garrett: PD 6500i manual",
+    "url": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-dr-arch"
+  ],
+  "when_to_stop": [
+   "The manual sends the next checks to trained people."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf"
+  ]
+ },
+ {
+  "id": "dbb-dr-sys",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-dr-sys",
+  "symptom": "Garrett PD 6500i alarms, flashes and says SYSTEM FAILURE",
+  "likely_cause": "The self test found a fault that stops it working properly",
+  "first_try": "Tell the supervisor and search by hand",
+  "next_try": "Call the supplier or Garrett",
+  "sources": [
+   {
+    "title": "Garrett: PD 6500i manual",
+    "url": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The sound and the lights go on until it is switched off or repaired."
+  ],
+  "more_to_try": [
+   "The manual splits faults in two. BAL FAIL and OPTIC FAIL do not stop it working, and still need fixing soon."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf"
+  ]
+ },
+ {
+  "id": "dbb-dr-person",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-dr-person",
+  "symptom": "Guest sets off the walk-through metal detector",
+  "likely_cause": "Metal on them",
+  "first_try": "Step out, take the metal off",
+  "next_try": "Walk through again, or scan with the hand wand. If they object for a medical reason, search another way",
+  "sources": [
+   {
+    "title": "Garrett: PD 6500i manual",
+    "url": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

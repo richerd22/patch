@@ -5527,6 +5527,365 @@
   "url": "https://patch.cold.fyi/odd-venues/#odv-paper"
  },
  {
+  "id": "dbb-red",
+  "title": "The ticket scanner went red",
+  "kind": "tree",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/dbb-red.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-red"
+ },
+ {
+  "id": "dbb-tickets",
+  "title": "Tickets and the guest list",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 20,
+  "json": "https://patch.cold.fyi/dbb-tickets.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tickets"
+ },
+ {
+  "id": "dbb-cards",
+  "title": "Card machines and tills",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 22,
+  "json": "https://patch.cold.fyi/dbb-cards.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cards"
+ },
+ {
+  "id": "dbb-printers",
+  "title": "Receipt printers and the cash drawer",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/dbb-printers.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-printers"
+ },
+ {
+  "id": "dbb-radios",
+  "title": "Two-way radios",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/dbb-radios.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-radios"
+ },
+ {
+  "id": "dbb-door",
+  "title": "Search, ID, counting and the metal detector",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/dbb-door.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-door"
+ },
+ {
+  "id": "dbb-cctv",
+  "title": "Security cameras",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/dbb-cctv.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cctv"
+ },
+ {
+  "id": "dbb-alarm",
+  "title": "Burglar alarm and door entry",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/dbb-alarm.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-alarm"
+ },
+ {
+  "id": "dbb-fire",
+  "title": "Exits, fire doors and alarms",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/dbb-fire.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fire"
+ },
+ {
+  "id": "dbb-gaslift",
+  "title": "Gas, heaters and the lift",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/dbb-gaslift.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-gaslift"
+ },
+ {
+  "id": "dbb-air",
+  "title": "Too hot, dripping or stuffy",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/dbb-air.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-air"
+ },
+ {
+  "id": "dbb-cold",
+  "title": "Coolers and ice",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/dbb-cold.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cold"
+ },
+ {
+  "id": "dbb-beer",
+  "title": "Beer, cellar gas and the glass washer",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/dbb-beer.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-beer"
+ },
+ {
+  "id": "dbb-water",
+  "title": "Toilets, water and pests",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/dbb-water.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-water"
+ },
+ {
+  "id": "dbb-lost",
+  "title": "Lost property",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/dbb-lost.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lost"
+ },
+ {
+  "id": "dbb-time",
+  "title": "Clocks, the time change and New Year",
+  "kind": "table",
+  "chapter": "door-bar-building",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/dbb-time.json",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-time"
+ },
+ {
+  "id": "acc-deaf",
+  "title": "Deaf and hard of hearing guests",
+  "kind": "table",
+  "chapter": "guests-and-access",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/acc-deaf.json",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-deaf"
+ },
+ {
+  "id": "acc-blind",
+  "title": "Blind and low-vision guests, and dogs",
+  "kind": "table",
+  "chapter": "guests-and-access",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/acc-blind.json",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-blind"
+ },
+ {
+  "id": "acc-wheel",
+  "title": "Wheelchair users and steps",
+  "kind": "table",
+  "chapter": "guests-and-access",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/acc-wheel.json",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wheel"
+ },
+ {
+  "id": "acc-light",
+  "title": "Flashing light",
+  "kind": "table",
+  "chapter": "guests-and-access",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/acc-light.json",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-light"
+ },
+ {
+  "id": "acc-quiet",
+  "title": "Autistic guests and quiet space",
+  "kind": "table",
+  "chapter": "guests-and-access",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/acc-quiet.json",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-quiet"
+ },
+ {
+  "id": "acc-hidden",
+  "title": "Medicine, seats and tickets",
+  "kind": "table",
+  "chapter": "guests-and-access",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/acc-hidden.json",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-hidden"
+ },
+ {
+  "id": "acc-out",
+  "title": "Getting everybody out",
+  "kind": "table",
+  "chapter": "guests-and-access",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/acc-out.json",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-out"
+ },
+ {
+  "id": "acc-staff",
+  "title": "DJs, performers and crew",
+  "kind": "table",
+  "chapter": "guests-and-access",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/acc-staff.json",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-staff"
+ },
+ {
   "id": "suspects",
   "title": "25 things to check first",
   "kind": "table",

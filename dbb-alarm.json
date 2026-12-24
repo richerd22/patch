@@ -1,0 +1,165 @@
+[
+ {
+  "id": "dbb-al-set",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-al-set",
+  "symptom": "Burglar alarm beeps fast at closing and will not set",
+  "likely_cause": "A zone is open, such as a door or a window",
+  "first_try": "Read the zone on the keypad and close it",
+  "next_try": "Honeywell Galaxy 2: a constant tone means the zones are shut. Two beeps mean it is set",
+  "sources": [
+   {
+    "title": "Honeywell Galaxy G2 user guide",
+    "url": "https://www.barlowsuk.co.uk/wp-content/uploads/Gal_G2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A fast beep means a zone is open and the panel cannot set. The keypad names the zone."
+  ],
+  "other_causes": [
+   {
+    "cause": "Old alarm not reset",
+    "how_to_tell": "The panel refuses with every door shut",
+    "what_to_do": "Look at the last alarm on the keypad. Some users may not reset it"
+   }
+  ],
+  "see_rows": [
+   "dbb-al-after",
+   "dbb-al-alert"
+  ],
+  "when_to_stop": [
+   "A fault you cannot clear: call the installer."
+  ],
+  "more_sources": [
+   "https://www.barlowsuk.co.uk/wp-content/uploads/Gal_G2.pdf"
+  ]
+ },
+ {
+  "id": "dbb-al-esc",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-al-esc",
+  "symptom": "Someone is still in the building while the alarm sets",
+  "likely_cause": "-",
+  "first_try": "Galaxy 2: press esc on the same keypad before it finishes",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Honeywell Galaxy G2 user guide",
+    "url": "https://www.barlowsuk.co.uk/wp-content/uploads/Gal_G2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-al-alert",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-al-alert",
+  "symptom": "Honeywell Galaxy 2 says Alert! and beeps now and then",
+  "likely_cause": "A fault while the alarm is off",
+  "first_try": "Type your PIN, press ent and read it with the A> and B< keys",
+  "next_try": "If it will not clear, call the installer",
+  "sources": [
+   {
+    "title": "Honeywell Galaxy G2 user guide",
+    "url": "https://www.barlowsuk.co.uk/wp-content/uploads/Gal_G2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Once the fault is gone, reading it clears it. If it is still there, or nobody has looked at it, it will not clear."
+  ],
+  "when_to_stop": [
+   "Call the installer if it comes back."
+  ],
+  "more_sources": [
+   "https://www.barlowsuk.co.uk/wp-content/uploads/Gal_G2.pdf"
+  ]
+ },
+ {
+  "id": "dbb-al-after",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-al-after",
+  "symptom": "Burglar alarm went off last night and will not set tonight",
+  "likely_cause": "It has not been reset. Some users cannot do that",
+  "first_try": "Look at the alarm on the keypad with your code",
+  "next_try": "Ask the installer who may reset it",
+  "sources": [
+   {
+    "title": "Honeywell Galaxy G2 user guide",
+    "url": "https://www.barlowsuk.co.uk/wp-content/uploads/Gal_G2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The panel will not set again until the last alarm has been looked at and reset."
+  ],
+  "see_rows": [
+   "dbb-al-set"
+  ],
+  "more_sources": [
+   "https://www.barlowsuk.co.uk/wp-content/uploads/Gal_G2.pdf"
+  ]
+ },
+ {
+  "id": "dbb-en-icon",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-en-icon",
+  "symptom": "Aiphone IX or IXG intercom has no door release button",
+  "likely_cause": "The door station is not in the address book, or its relay is not set for the door",
+  "first_try": "Check the address book and the relay output setting",
+  "next_try": "Upload the settings to all stations and test. Then Aiphone support, who can fix the keys",
+  "sources": [
+   {
+    "title": "Aiphone: no door release icon",
+    "url": "https://know.aiphone.com/troubleshooting-tips-ix-ixg/no-door-release-icon-on-answering-station-ix-soft-or-mobile-app",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The keys on the stations do not match",
+    "how_to_tell": "Address book and relay are right",
+    "what_to_do": "Aiphone's support has to help"
+   }
+  ],
+  "see_rows": [
+   "dbb-en-open"
+  ],
+  "more_sources": [
+   "https://know.aiphone.com/troubleshooting-tips-ix-ixg/no-door-release-icon-on-answering-station-ix-soft-or-mobile-app"
+  ]
+ },
+ {
+  "id": "dbb-en-open",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-en-open",
+  "symptom": "Door entry buzzer does not open the door",
+  "likely_cause": "Power, cable, network or a setting",
+  "first_try": "One door, one user, every time or now and then? Write it down first",
+  "next_try": "Check power and cable, then one setting at a time.",
+  "sources": [
+   {
+    "title": "Security Wholesalers: intercom door release not working",
+    "url": "https://www.securitywholesalers.com.au/guides/technical-support-guides/intercom-support/intercom-door-release-not-working/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Something changed",
+    "how_to_tell": "It stopped after a new router or a new setting",
+    "what_to_do": "Look at that first"
+   }
+  ],
+  "see_rows": [
+   "dbb-en-icon"
+  ],
+  "more_to_try": [
+   "Have the model and a photo of the error ready before you call."
+  ],
+  "more_sources": [
+   "https://www.securitywholesalers.com.au/guides/technical-support-guides/intercom-support/intercom-door-release-not-working/"
+  ]
+ }
+]

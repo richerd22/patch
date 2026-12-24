@@ -1,0 +1,136 @@
+[
+ {
+  "id": "acc-ev-plan",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-ev-plan",
+  "symptom": "Fire alarm, and a guest cannot use the stairs",
+  "likely_cause": "-",
+  "first_try": "Go to them and follow the plan. Ask them how they want to be helped",
+  "next_try": "A refuge is a place to rest or meet their helper on the way out. Never leave them there to wait for the fire service",
+  "sources": [
+   {
+    "title": "GOV.UK: Means of escape for disabled people",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "When the fire service arrives it takes over the lifts, and nobody else can call them. Some buildings have an evacuation lift made for this."
+  ],
+  "see_rows": [
+   "acc-ev-refuge",
+   "acc-ev-chair"
+  ],
+  "when_to_stop": [
+   "Nobody carries a person down stairs, in a chair or by hand, without training for it."
+  ],
+  "more_sources": [
+   "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version"
+  ]
+ },
+ {
+  "id": "acc-ev-noplan",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-ev-noplan",
+  "symptom": "No plan for getting disabled guests out",
+  "likely_cause": "-",
+  "first_try": "Write one before the next night, and offer it to guests as they come in",
+  "next_try": "English guidance: standard plans for visitors, kept at the front desk",
+  "sources": [
+   {
+    "title": "GOV.UK: Means of escape for disabled people",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "West Sussex Fire: Provision for disabled people",
+    "url": "https://www.westsussex.gov.uk/fire-emergencies-and-crime/west-sussex-fire-and-rescue-service/fire-safety-advice-for-businesses/your-information-hub/provision-for-disabled-people",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-ev-refuge",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-ev-refuge",
+  "symptom": "Can we leave a wheelchair user in the refuge for the fire service?",
+  "likely_cause": "-",
+  "first_try": "No. English guidance says never. Getting them out is the venue's job",
+  "next_try": "Most refuges hold one wheelchair",
+  "sources": [
+   {
+    "title": "GOV.UK: Means of escape for disabled people",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The plan has to work without the fire service."
+  ],
+  "see_rows": [
+   "acc-ev-plan"
+  ],
+  "more_sources": [
+   "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version"
+  ]
+ },
+ {
+  "id": "acc-ev-chair",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-ev-chair",
+  "symptom": "There is an evacuation chair and nobody knows how to use it",
+  "likely_cause": "It takes training and practice",
+  "first_try": "Train the staff, and have them practice on each other. Using it can injure somebody",
+  "next_try": "Not everybody can move across into one. Have another way",
+  "sources": [
+   {
+    "title": "GOV.UK: Means of escape for disabled people",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-ev-deaf",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-ev-deaf",
+  "symptom": "Deaf guest did not hear the fire alarm",
+  "likely_cause": "-",
+  "first_try": "Walk right up to them. Explain with signs or a written note",
+  "next_try": "Check the toilets by going in, not by shouting. Flashing beacons help",
+  "sources": [
+   {
+    "title": "GOV.UK: Means of escape for disabled people",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "acc-ev-blind"
+  ],
+  "more_to_try": [
+   "Vibrating pagers exist for this. Test them often.",
+   "A beacon may not stand out where other lights flash. Name one person who goes to tell them."
+  ],
+  "more_sources": [
+   "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version"
+  ]
+ },
+ {
+  "id": "acc-ev-blind",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-ev-blind",
+  "symptom": "Blind guest in an evacuation",
+  "likely_cause": "-",
+  "first_try": "Offer to guide them out. Some only need the way pointed out",
+  "next_try": "Ask about the dog. Some want it to lead. Others want a person, and somebody else for the dog",
+  "sources": [
+   {
+    "title": "GOV.UK: Means of escape for disabled people",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-means-of-escape-for-disabled-people/fire-safety-risk-assessment-means-of-escape-for-disabled-people-accessible-version",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

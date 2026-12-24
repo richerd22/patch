@@ -1,0 +1,626 @@
+[
+ {
+  "id": "dbb-cc-sqdown",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-sqdown",
+  "symptom": "Square declines every card and the internet is fine",
+  "likely_cause": "Square itself may have a problem",
+  "first_try": "Look at issquareup.com",
+  "next_try": "If it is down: Settings, Hardware, Network, Wi-Fi off. The till goes offline and stores the cards",
+  "sources": [
+   {
+    "title": "Square: Payment troubleshooting",
+    "url": "https://squareup.com/help/us/en/article/5082-payment-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Square can fail while your internet works. The app then thinks it is online and tries to charge, and every card fails."
+  ],
+  "see_rows": [
+   "dbb-cc-sqpend",
+   "on-cards"
+  ],
+  "more_to_try": [
+   "Unplug Ethernet too if the till has it. Put Wi-Fi or Ethernet back once Square says the problem is over."
+  ],
+  "when_to_stop": [
+   "Offline cards are your risk. A card that turns out declined is not paid."
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/5082-payment-troubleshooting",
+   "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode"
+  ]
+ },
+ {
+  "id": "dbb-cc-sqpend",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-sqpend",
+  "symptom": "Square has offline payments waiting and somebody wants to sign out or reset it",
+  "likely_cause": "The payments are only on that device",
+  "first_try": "Do not sign out, delete the app, switch mode or location, or factory reset. The payments would be lost for good",
+  "next_try": "A restart is fine. Switch it on again and get it online",
+  "sources": [
+   {
+    "title": "Square: Payment troubleshooting",
+    "url": "https://squareup.com/help/us/en/article/5082-payment-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Payments that are waiting live on the device and nowhere else until they upload."
+  ],
+  "other_causes": [
+   {
+    "cause": "Power is off",
+    "how_to_tell": "The till went dead with payments on it",
+    "what_to_do": "They survive a restart. Power it on and connect it"
+   }
+  ],
+  "see_rows": [
+   "dbb-cc-sq24"
+  ],
+  "when_to_stop": [
+   "After 72 hours they expire and Square cannot get them back."
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/5082-payment-troubleshooting",
+   "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode"
+  ]
+ },
+ {
+  "id": "dbb-cc-sq24",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-sq24",
+  "symptom": "Square Reader or Stand stops taking offline cards after a day",
+  "likely_cause": "Readers and Stands take offline cards for 24 hours, then they have to connect",
+  "first_try": "Connect to the internet with the reader attached",
+  "next_try": "Upload inside 72 hours from the start or the payments expire",
+  "sources": [
+   {
+    "title": "Square: Process card payments with offline mode",
+    "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Square Register, Terminal and Handheld do not have the 24 hour limit. All of them have the 72 hours."
+  ],
+  "other_causes": [
+   {
+    "cause": "The payment type does not work offline",
+    "how_to_tell": "Tap to Pay on a phone, a typed card, a gift card, Cash App Pay or Afterpay",
+    "what_to_do": "Use a chip or tap on a Square reader"
+   },
+   {
+    "cause": "Old reader",
+    "how_to_tell": "First contactless reader, version 1 or 2",
+    "what_to_do": "It cannot take offline cards"
+   }
+  ],
+  "see_rows": [
+   "dbb-cc-sqpend"
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode"
+  ]
+ },
+ {
+  "id": "dbb-cc-sqpair",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-sqpair",
+  "symptom": "Square Reader will not pair or keeps dropping",
+  "likely_cause": "Low battery, metal in the way, too far, or it belongs to another phone",
+  "first_try": "Charge it. One short press should show green lights",
+  "next_try": "Hold its button 20 seconds until the red lights stop flashing. That restart loses nothing",
+  "sources": [
+   {
+    "title": "Square: Troubleshoot Bluetooth pairing on Square Reader",
+    "url": "https://squareup.com/help/us/en/article/8299-troubleshoot-bluetooth-pairing-on-square-reader",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Wrong reader",
+    "how_to_tell": "Several are on the bar",
+    "what_to_do": "Match the serial number with the one under Settings, Hardware, Square Readers"
+   },
+   {
+    "cause": "Stale pairing",
+    "how_to_tell": "It was fine yesterday and is not today",
+    "what_to_do": "Forget This Reader, then Connect a Reader. Hold its button at least 3 seconds until it flashes orange. Red means you held too long"
+   },
+   {
+    "cause": "Android",
+    "how_to_tell": "The phone asks to pair",
+    "what_to_do": "Tap Pair within 5 seconds"
+   }
+  ],
+  "see_rows": [
+   "dbb-cc-sqroot"
+  ],
+  "more_to_try": [
+   "Keep it within 10 feet (3 m), with no metal between reader and till. Charge it for 20 minutes."
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/8299-troubleshoot-bluetooth-pairing-on-square-reader"
+  ]
+ },
+ {
+  "id": "dbb-cc-sqroot",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-sqroot",
+  "symptom": "Square on Android says This device is not supported",
+  "likely_cause": "Developer options are on, or the phone is rooted",
+  "first_try": "Turn Developer options off, restart, pair again",
+  "next_try": "Use another phone",
+  "sources": [
+   {
+    "title": "Square: Troubleshoot Bluetooth pairing on Square Reader",
+    "url": "https://squareup.com/help/us/en/article/8299-troubleshoot-bluetooth-pairing-on-square-reader",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-cc-zpair",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-zpair",
+  "symptom": "Zettle Reader 2 will not connect to the phone",
+  "likely_cause": "Bluetooth is off, or the reader is too far away",
+  "first_try": "Bluetooth on, within 15 m, then Settings, Card readers in the app",
+  "next_try": "Forget card reader, then pair it again",
+  "sources": [
+   {
+    "title": "Zettle: Troubleshooting Zettle Reader 2",
+    "url": "https://www.zettle.com/gb/help/articles/2966945-troubleshooting-zettle-reader-2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It is talking to another phone",
+    "how_to_tell": "Two staff phones know the same reader",
+    "what_to_do": "One phone at a time"
+   },
+   {
+    "cause": "Reader is asleep",
+    "how_to_tell": "Its screen is off",
+    "what_to_do": "Wake it with the power button"
+   }
+  ],
+  "see_rows": [
+   "dbb-cc-zfreeze",
+   "dbb-cc-sumup"
+  ],
+  "more_sources": [
+   "https://www.zettle.com/gb/help/articles/2966945-troubleshooting-zettle-reader-2"
+  ]
+ },
+ {
+  "id": "dbb-cc-zcharge",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-zcharge",
+  "symptom": "Zettle Reader 2 is in the dock and not charging",
+  "likely_cause": "Dirty contacts, a bad cable, or the dock for the older reader",
+  "first_try": "Try another cable. It needs Dock 2",
+  "next_try": "Clean the 5 gold contacts with a soft cloth and alcohol. No metal tools",
+  "sources": [
+   {
+    "title": "Zettle: Troubleshooting Zettle Reader 2",
+    "url": "https://www.zettle.com/gb/help/articles/2966945-troubleshooting-zettle-reader-2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Red means charging, green means done."
+  ],
+  "other_causes": [
+   {
+    "cause": "Wrong dock",
+    "how_to_tell": "No light at all in an older dock",
+    "what_to_do": "Reader 2 charges only in Dock 2, or by its own cable"
+   }
+  ],
+  "more_sources": [
+   "https://www.zettle.com/gb/help/articles/2966945-troubleshooting-zettle-reader-2"
+  ]
+ },
+ {
+  "id": "dbb-cc-zfreeze",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-zfreeze",
+  "symptom": "Zettle Reader 2 shows Watchdog reset or BLE8XX, or it is frozen",
+  "likely_cause": "-",
+  "first_try": "Frozen: hold power for up to 3 seconds, then start it",
+  "next_try": "Error message: hold power and 9 together for 5 seconds",
+  "sources": [
+   {
+    "title": "Zettle: Troubleshooting Zettle Reader 2",
+    "url": "https://www.zettle.com/gb/help/articles/2966945-troubleshooting-zettle-reader-2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The error reset ends with Please wait on the screen and a long beep."
+  ],
+  "see_rows": [
+   "dbb-cc-zpair",
+   "dbb-cc-zdamage"
+  ],
+  "more_to_try": [
+   "If the phone does not find it after, forget the reader in the app and pair it again."
+  ],
+  "more_sources": [
+   "https://www.zettle.com/gb/help/articles/2966945-troubleshooting-zettle-reader-2"
+  ]
+ },
+ {
+  "id": "dbb-cc-zdamage",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-zdamage",
+  "symptom": "Zettle Reader 2 says Reader Damaged",
+  "likely_cause": "A knock or drop set off its protection",
+  "first_try": "Take it out of use and contact Zettle",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Zettle: Troubleshooting Zettle Reader 2",
+    "url": "https://www.zettle.com/gb/help/articles/2966945-troubleshooting-zettle-reader-2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-cc-zsleep",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-zsleep",
+  "symptom": "Zettle Reader 2 turns itself off between customers",
+  "likely_cause": "It sleeps to save the battery",
+  "first_try": "Press the power button, or start a payment",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Zettle: Troubleshooting Zettle Reader 2",
+    "url": "https://www.zettle.com/gb/help/articles/2966945-troubleshooting-zettle-reader-2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-cc-sumup",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-sumup",
+  "symptom": "SumUp Air will not connect, or shows error 1001",
+  "likely_cause": "The Bluetooth link is stuck",
+  "first_try": "Off the charger, Bluetooth off on the phone, reader off",
+  "next_try": "Hold its power button until Release for BT and a beep. Wait for a second beep, then Bluetooth on",
+  "sources": [
+   {
+    "title": "ready2order: SumUp Air Bluetooth connection issues",
+    "url": "https://support.ready2order.com/l/en/article/aa31sgp1vb-troubleshooting-sum-up-air-bluetooth-connection-issues",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This comes from another till maker's help page. SumUp's own page could not be read."
+  ],
+  "see_rows": [
+   "dbb-cc-zpair"
+  ],
+  "more_to_try": [
+   "Close the other apps that may use the reader before you start. The reader must not be on its charger."
+  ],
+  "more_sources": [
+   "https://support.ready2order.com/l/en/article/aa31sgp1vb-troubleshooting-sum-up-air-bluetooth-connection-issues"
+  ]
+ },
+ {
+  "id": "dbb-cc-toast",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-toast",
+  "symptom": "Toast shows a yellow Offline Mode banner",
+  "likely_cause": "About 40 seconds with no connection to the internet, the network or Toast",
+  "first_try": "Look at status.toasttab.com. Keep taking orders and cards",
+  "next_try": "Do not unplug, switch off, restart the router, log out or delete the app",
+  "sources": [
+   {
+    "title": "Toast: Use Toast in offline mode",
+    "url": "https://support.toasttab.com/en/article/Using-Toast-in-Offline-Mode",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The banner says what is missing: the internet, the network or Toast itself. Logging out or deleting the app can lose orders and payments."
+  ],
+  "see_rows": [
+   "dbb-cc-toastcap",
+   "dbb-pr-toast"
+  ],
+  "more_to_try": [
+   "One device per person until it is back. Insert the card and have them type the PIN.",
+   "Printers and drawers still work while Ethernet stays plugged in."
+  ],
+  "when_to_stop": [
+   "A declined offline card is the venue's loss. Toast wants devices back online inside 3 days, better inside one."
+  ],
+  "more_sources": [
+   "https://support.toasttab.com/en/article/Using-Toast-in-Offline-Mode",
+   "https://doc.toasttab.com/doc/platformguide/adminOfflineCCPayments.html"
+  ]
+ },
+ {
+  "id": "dbb-cc-toastcap",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-toastcap",
+  "symptom": "Toast is offline at closing and you want to cash up",
+  "likely_cause": "Checks cannot be closed offline. Staff may not be able to clock out either",
+  "first_try": "Leave Capture on the Close Out Day screen alone",
+  "next_try": "Collect the cash, keep the signed slips and write down when people left",
+  "sources": [
+   {
+    "title": "Toast: Use Toast in offline mode",
+    "url": "https://support.toasttab.com/en/article/Using-Toast-in-Offline-Mode",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Offline, Toast cannot close checks, declare tips, finish a shift review or hold a new card for a tab."
+  ],
+  "see_rows": [
+   "dbb-cc-toast"
+  ],
+  "more_sources": [
+   "https://support.toasttab.com/en/article/Using-Toast-in-Offline-Mode"
+  ]
+ },
+ {
+  "id": "dbb-cc-clover",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-clover",
+  "symptom": "Clover Mini or Flex has no internet",
+  "likely_cause": "It stores cards. The default is up to 7 days",
+  "first_try": "Take small payments and get it online soon. A stored card can still be declined",
+  "next_try": "Refused: the owner may have set a limit or switched it off",
+  "sources": [
+   {
+    "title": "Clover: Handling offline payments",
+    "url": "https://docs.clover.com/docs/handling-offline-payments",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The till cannot ask the bank while it is offline, so nobody knows if the card has money on it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Clover Go",
+    "how_to_tell": "The small reader that pairs with a phone",
+    "what_to_do": "Clover's developer page says it needs a network and takes no offline payments"
+   }
+  ],
+  "see_rows": [
+   "on-cards"
+  ],
+  "more_sources": [
+   "https://docs.clover.com/docs/handling-offline-payments",
+   "https://docs.clover.com/dev/docs/clover-go-offline-payments"
+  ]
+ },
+ {
+  "id": "dbb-cc-shop",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-shop",
+  "symptom": "Shopify POS went offline in the middle of the night's sales",
+  "likely_cause": "-",
+  "first_try": "Do not sign out or switch the device off. Offline orders may be lost",
+  "next_try": "No refunds, gift cards, tips or discount codes until it is back",
+  "sources": [
+   {
+    "title": "Shopify: POS offline features",
+    "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/selling-offline/offline-features",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A button is gray",
+    "how_to_tell": "The feature needs internet",
+    "what_to_do": "Leave it until you are online"
+   }
+  ],
+  "see_rows": [
+   "dbb-pr-key"
+  ],
+  "more_to_try": [
+   "Cash works, and so do discounts you type in yourself. Cards that were stored are charged once you are back online.",
+   "Printers on Bluetooth, USB or the local network still print."
+  ],
+  "more_sources": [
+   "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/selling-offline/offline-features"
+  ]
+ },
+ {
+  "id": "dbb-cc-stripe",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-stripe",
+  "symptom": "Stripe Terminal reader has no internet",
+  "likely_cause": "The app or the reader can store payments and send them later",
+  "first_try": "Insert or tap. Swiping is not allowed offline",
+  "next_try": "In the European Economic Area the card goes in and the PIN is typed",
+  "sources": [
+   {
+    "title": "Stripe: Collect card payments while offline",
+    "url": "https://docs.stripe.com/terminal/features/operate-offline/overview",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Stored payments go out by themselves when the connection returns. Restarting the till does not lose them."
+  ],
+  "other_causes": [
+   {
+    "cause": "Tap to Pay on Android",
+    "how_to_tell": "The phone itself is the reader",
+    "what_to_do": "No offline payments"
+   }
+  ],
+  "see_rows": [
+   "dbb-cc-wise"
+  ],
+  "more_sources": [
+   "https://docs.stripe.com/terminal/features/operate-offline/overview"
+  ]
+ },
+ {
+  "id": "dbb-cc-wise",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-wise",
+  "symptom": "Stripe's WisePOS E is on and will not take a payment",
+  "likely_cause": "It cannot reach Stripe",
+  "first_try": "Swipe in from the left edge, Settings, Diagnostics",
+  "next_try": "Stripe connectivity has to pass. If it fails, the network is the problem",
+  "sources": [
+   {
+    "title": "Stripe: BBPOS WisePOS E",
+    "url": "https://docs.stripe.com/terminal/readers/bbpos-wisepos-e?locale=en-GB",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The till app is not connected to the reader",
+    "how_to_tell": "Diagnostics pass and nothing arrives",
+    "what_to_do": "Connect it again from the app. The restart every night drops that link"
+   },
+   {
+    "cause": "Flat battery",
+    "how_to_tell": "The first light is red",
+    "what_to_do": "Put it on power"
+   }
+  ],
+  "see_rows": [
+   "dbb-cc-wisedock",
+   "dbb-cc-wisemid"
+  ],
+  "more_to_try": [
+   "The menu asks for an admin passcode. Whoever set up the till has it."
+  ],
+  "more_sources": [
+   "https://docs.stripe.com/terminal/readers/bbpos-wisepos-e?locale=en-GB"
+  ]
+ },
+ {
+  "id": "dbb-cc-wisedock",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-wisedock",
+  "symptom": "WisePOS E is docked and has no Ethernet",
+  "likely_cause": "The cables went in after the reader",
+  "first_try": "Take the reader out, check both cables are in, put it back",
+  "next_try": "Run Diagnostics",
+  "sources": [
+   {
+    "title": "Stripe: BBPOS WisePOS E",
+    "url": "https://docs.stripe.com/terminal/readers/bbpos-wisepos-e?locale=en-GB",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-cc-wisemid",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-wisemid",
+  "symptom": "WisePOS E restarts at midnight, in the middle of the night's sales",
+  "likely_cause": "It restarts every day at midnight for card security rules",
+  "first_try": "Wait for it, then connect the till app again. The restart drops that link",
+  "next_try": "Leave it on and on power, so updates do not start when you open",
+  "sources": [
+   {
+    "title": "Stripe: BBPOS WisePOS E",
+    "url": "https://docs.stripe.com/terminal/readers/bbpos-wisepos-e?locale=en-GB",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-cc-wise"
+  ]
+ },
+ {
+  "id": "dbb-cc-double",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-double",
+  "symptom": "Customer sees a card charge and Square has no such sale",
+  "likely_cause": "The payment was cancelled or broken off. The bank is still holding the money",
+  "first_try": "Check Transactions. Not there means it is pending, not taken",
+  "next_try": "It should drop off after a few business days. The bank decides when",
+  "sources": [
+   {
+    "title": "Square: Payment troubleshooting",
+    "url": "https://squareup.com/help/us/en/article/5082-payment-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A pending charge is a hold. If Square never got the payment there is nothing for it to refund."
+  ],
+  "see_rows": [
+   "dbb-cc-call",
+   "dbb-cc-refund"
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/5082-payment-troubleshooting"
+  ]
+ },
+ {
+  "id": "dbb-cc-refund",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-refund",
+  "symptom": "Customer wants a refund and the till is offline",
+  "likely_cause": "Shopify cannot do returns offline",
+  "first_try": "Take the details and do it when the till is back",
+  "next_try": "Square: the payment has to upload first",
+  "sources": [
+   {
+    "title": "Shopify: POS offline features",
+    "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/selling-offline/offline-features",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Square: Process card payments with offline mode",
+    "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Square",
+    "how_to_tell": "The payment is still waiting to upload",
+    "what_to_do": "It cannot be canceled either. Get online first"
+   }
+  ],
+  "see_rows": [
+   "dbb-cc-double"
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode"
+  ]
+ },
+ {
+  "id": "dbb-cc-call",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cc-call",
+  "symptom": "A phone call stops a payment on the Square app",
+  "likely_cause": "A call or a text can interrupt the app",
+  "first_try": "Look in Transactions. Did the payment go through?",
+  "next_try": "Not there: finish the call and take it again",
+  "sources": [
+   {
+    "title": "Square: Payment troubleshooting",
+    "url": "https://squareup.com/help/us/en/article/5082-payment-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

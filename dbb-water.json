@@ -1,0 +1,203 @@
+[
+ {
+  "id": "dbb-wt-over",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-wt-over",
+  "symptom": "Toilet is overflowing",
+  "likely_cause": "It is clogged",
+  "first_try": "Turn the water off at the valve on the wall behind it",
+  "next_try": "Gloves on, then a plunger. Clean up with soapy water, then bleach in room-temperature water. Never mix bleach with another cleaner",
+  "sources": [
+   {
+    "title": "Bob Vila: toilet overflowing",
+    "url": "https://www.bobvila.com/articles/toilet-overflowing/?bv=sm",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Illinois Extension: how to make your own bleach sanitizer",
+    "url": "https://extension.illinois.edu/sites/default/files/how-to-make-your-own-bleach-sanitizer2021.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Maryland Extension: cleaning and disinfecting signs",
+    "url": "https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/Cleaning%20%26%20Disinfecting%20Signs.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Valve will not turn or you cannot find it",
+    "how_to_tell": "Water keeps coming",
+    "what_to_do": "Take the tank lid off and lift the float, then shut the main"
+   }
+  ],
+  "see_rows": [
+   "dbb-wt-sewage"
+  ],
+  "more_to_try": [
+   "Use a plunger with a flange, and push for 15 to 20 seconds at a time."
+  ],
+  "when_to_stop": [
+   "Still coming up with the water off: it is sewage. Call a plumber at once."
+  ],
+  "more_sources": [
+   "https://www.bobvila.com/articles/toilet-overflowing/?bv=sm"
+  ]
+ },
+ {
+  "id": "dbb-wt-sewage",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-wt-sewage",
+  "symptom": "Sewage is coming up from drains or several toilets",
+  "likely_cause": "-",
+  "first_try": "Stop serving food. Stop using water anywhere, and keep people out of it",
+  "next_try": "Call a plumber. Gloves and eye protection for the clean-up",
+  "sources": [
+   {
+    "title": "San Diego County: Sewage guide for food facilities",
+    "url": "https://www.sandiegocounty.gov/content/dam/sdc/deh/fhd/food/pdf/publications_opguidesewage.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bob Vila: toilet overflowing",
+    "url": "https://www.bobvila.com/articles/toilet-overflowing/?bv=sm",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One US county tells food places to throw out food it touched and to disinfect with a chlorine mix of 100 ppm."
+  ],
+  "see_rows": [
+   "dbb-wt-over"
+  ],
+  "when_to_stop": [
+   "Food service starts again once the repair is done, the drains run and everything it touched is clean."
+  ],
+  "more_sources": [
+   "https://www.sandiegocounty.gov/content/dam/sdc/deh/fhd/food/pdf/publications_opguidesewage.pdf"
+  ]
+ },
+ {
+  "id": "dbb-wt-ceiling",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-wt-ceiling",
+  "symptom": "Water is coming through the ceiling",
+  "likely_cause": "A pipe or the roof",
+  "first_try": "Turn the water off at the main tap. Bucket under it, people away",
+  "next_try": "Near lights or sockets: off at the main switch, if you can reach it dry. A bulging ceiling can come down",
+  "sources": [
+   {
+    "title": "Calderdale Council: Leaks in your home",
+    "url": "https://new.calderdale.gov.uk/housing/private-landlords-and-tenants/repair-and-maintenance-houses/leaks-your-home",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "po-rcd-wet"
+  ],
+  "more_to_try": [
+   "After the main tap is off, turn the water heater off and open the taps."
+  ],
+  "more_sources": [
+   "https://new.calderdale.gov.uk/housing/private-landlords-and-tenants/repair-and-maintenance-houses/leaks-your-home"
+  ]
+ },
+ {
+  "id": "dbb-wt-off",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-wt-off",
+  "symptom": "Water is off in the whole building",
+  "likely_cause": "-",
+  "first_try": "Ask your food authority if you may keep serving",
+  "next_try": "Ireland's food authority says it is very difficult to run a food business safely without water",
+  "sources": [
+   {
+    "title": "FSAI: What to do if the water supply is cut off",
+    "url": "https://www.fsai.ie/business-advice/running-a-food-business/caterers/water-supply-cut-off",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-wt-boil",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-wt-boil",
+  "symptom": "Officials say the tap water is not safe to drink",
+  "likely_cause": "-",
+  "first_try": "Use bottled water if you can get it",
+  "next_try": "US FDA, after a flood: boil it for 1 minute. Cloudy water has to settle or go through a clean cloth first",
+  "sources": [
+   {
+    "title": "FDA: food service water interruption",
+    "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-wt-hot",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-wt-hot",
+  "symptom": "No hot water at the hand basins",
+  "likely_cause": "-",
+  "first_try": "Tell the manager and get it fixed",
+  "next_try": "In Great Britain staff must have warm water, soap and a way to dry their hands",
+  "sources": [
+   {
+    "title": "HSE: provide welfare facilities",
+    "url": "https://www.hse.gov.uk/simple-health-safety/workplace-facilities/health-safety.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-wt-mice",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-wt-mice",
+  "symptom": "Mouse or rat seen, or droppings behind the bar",
+  "likely_cause": "They found food and a way in",
+  "first_try": "Throw out anything gnawed. Clean surfaces in two steps, wash then disinfect",
+  "next_try": "Call a pest contractor. Think about closing until they have looked",
+  "sources": [
+   {
+    "title": "Lancaster City Council: Managing an active rodent infestation",
+    "url": "https://lancaster.gov.uk/assets/attach/16405/SFBB-Managing-an-Active-Rodent-Infestation.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "They walk over surfaces at night, so clean before you open and not only after you close."
+  ],
+  "more_to_try": [
+   "Empty the bins after closing. Look each day for droppings, chewed food and new holes."
+  ],
+  "more_sources": [
+   "https://lancaster.gov.uk/assets/attach/16405/SFBB-Managing-an-Active-Rodent-Infestation.pdf"
+  ]
+ },
+ {
+  "id": "dbb-wt-roach",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-wt-roach",
+  "symptom": "Cockroaches in the bar",
+  "likely_cause": "Food, water and gaps to hide in",
+  "first_try": "Take away food and water, seal the gaps, check boxes that come in",
+  "next_try": "Bait before spray. Do not spray the whole room",
+  "sources": [
+   {
+    "title": "US EPA: controlling pests",
+    "url": "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Fix the leaky tap. They need water."
+  ],
+  "more_sources": [
+   "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control"
+  ]
+ }
+]

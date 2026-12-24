@@ -1,0 +1,248 @@
+[
+ {
+  "id": "dbb-pr-toast",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-pr-toast",
+  "symptom": "Toast printer will not print, or the till says Please reboot printer",
+  "likely_cause": "A cable or network fault",
+  "first_try": "Unplug power and Ethernet, wait 30 seconds, plug both in",
+  "next_try": "Push the Ethernet cable home at both ends, or swap it",
+  "sources": [
+   {
+    "title": "Toast: printer isn't working",
+    "url": "https://support.toasttab.com/en/article/My-Printer-Isnt-Working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Toast terminal is on Wi-Fi as well",
+    "how_to_tell": "It has an Ethernet cable",
+    "what_to_do": "Turn its Wi-Fi off"
+   },
+   {
+    "cause": "Handheld prints nothing",
+    "how_to_tell": "The tills print fine",
+    "what_to_do": "Put it on Toast's own secured Wi-Fi"
+   }
+  ],
+  "see_rows": [
+   "dbb-pr-ip",
+   "dbb-pr-blank"
+  ],
+  "more_sources": [
+   "https://support.toasttab.com/en/article/My-Printer-Isnt-Working"
+  ]
+ },
+ {
+  "id": "dbb-pr-ip",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-pr-ip",
+  "symptom": "Two Toast printers are dead after a power cut",
+  "likely_cause": "Both came back with the same network address",
+  "first_try": "Compare the IP addresses in Device Setup, Printer Setup",
+  "next_try": "Same address on two of them: follow Toast's steps for Printer Error Detected",
+  "sources": [
+   {
+    "title": "Toast: printer isn't working",
+    "url": "https://support.toasttab.com/en/article/My-Printer-Isnt-Working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The test slip of a printer shows its address. Two with the same one get in each other's way."
+  ],
+  "see_rows": [
+   "dbb-pr-toast",
+   "nw-all"
+  ],
+  "more_sources": [
+   "https://support.toasttab.com/en/article/My-Printer-Isnt-Working"
+  ]
+ },
+ {
+  "id": "dbb-pr-blank",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-pr-blank",
+  "symptom": "Toast receipt printer feeds blank paper",
+  "likely_cause": "Roll is in backwards, or it is the wrong paper",
+  "first_try": "Curved side of the roll down, paper feeding from the bottom",
+  "next_try": "Scratch it with a fingernail. Thermal paper marks",
+  "sources": [
+   {
+    "title": "Toast: printer isn't working",
+    "url": "https://support.toasttab.com/en/article/My-Printer-Isnt-Working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Impact printer in the kitchen",
+    "how_to_tell": "It uses a ribbon and plain paper",
+    "what_to_do": "Seat the ribbon and turn its dial a turn or two"
+   },
+   {
+    "cause": "Print is faint",
+    "how_to_tell": "You can just read it",
+    "what_to_do": "Clean the print head"
+   }
+  ],
+  "see_rows": [
+   "dbb-pr-jam"
+  ],
+  "more_sources": [
+   "https://support.toasttab.com/en/article/My-Printer-Isnt-Working"
+  ]
+ },
+ {
+  "id": "dbb-pr-jam",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-pr-jam",
+  "symptom": "Toast printer stops halfway, clicks or does not cut",
+  "likely_cause": "Paper or a scrap in the cutter, or the roll is nearly out",
+  "first_try": "Open it, clear the scraps, seat the roll",
+  "next_try": "Close the cover until it snaps",
+  "sources": [
+   {
+    "title": "Toast: printer isn't working",
+    "url": "https://support.toasttab.com/en/article/My-Printer-Isnt-Working",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Clicking or grinding",
+    "how_to_tell": "You hear it while it prints",
+    "what_to_do": "Look for scraps or something foreign in the cutter"
+   }
+  ],
+  "see_rows": [
+   "dbb-pr-blank"
+  ],
+  "more_sources": [
+   "https://support.toasttab.com/en/article/My-Printer-Isnt-Working"
+  ]
+ },
+ {
+  "id": "dbb-pr-square",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-pr-square",
+  "symptom": "Square does not find the receipt printer",
+  "likely_cause": "No paper, no power, wrong network, or it is paired to another till",
+  "first_try": "Paper in, power on. Wi-Fi and Ethernet printers have to be on the till's network",
+  "next_try": "A USB or Bluetooth printer serves one till only",
+  "sources": [
+   {
+    "title": "Square: Printer troubleshooting",
+    "url": "https://squareup.com/help/us/en/article/5515-printer-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-pr-reset",
+   "dbb-cc-sqpend"
+  ],
+  "more_to_try": [
+   "Switch the printer off, pull its power, and start it again."
+  ],
+  "when_to_stop": [
+   "Do not delete the Square app to fix a printer. Payments that have not uploaded go with it."
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/5515-printer-troubleshooting"
+  ]
+ },
+ {
+  "id": "dbb-pr-reset",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-pr-reset",
+  "symptom": "Square Terminal or Register shows a black screen with a countdown",
+  "likely_cause": "You held the power button too long. At zero it factory resets",
+  "first_try": "Let go now",
+  "next_try": "To restart, let go as soon as you see Restart, then tap it",
+  "sources": [
+   {
+    "title": "Square: Printer troubleshooting",
+    "url": "https://squareup.com/help/us/en/article/5515-printer-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A factory reset clears the device, and offline payments that have not uploaded are lost with it."
+  ],
+  "see_rows": [
+   "dbb-cc-sqpend"
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/5082-payment-troubleshooting"
+  ]
+ },
+ {
+  "id": "dbb-pr-drawer",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-pr-drawer",
+  "symptom": "Cash drawer will not open with Square",
+  "likely_cause": "The cable, or receipts are not switched on for the printer",
+  "first_try": "Reseat the cable at both ends",
+  "next_try": "Printer profile on, with Receipts ticked. Restart the app",
+  "sources": [
+   {
+    "title": "Square: Troubleshoot your cash drawer",
+    "url": "https://squareup.com/help/us/en/article/5517-troubleshoot-your-cash-drawer",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "USB drawer",
+    "how_to_tell": "It has no cable to the printer",
+    "what_to_do": "Check the USB plug, then restart the app and the till"
+   }
+  ],
+  "see_rows": [
+   "dbb-pr-stand",
+   "dbb-pr-key"
+  ],
+  "more_to_try": [
+   "You can open it by hand from the app while you look for the fault."
+  ],
+  "when_to_stop": [
+   "If it still will not open, the drawer's maker is who to call. Square names APG and Star."
+  ],
+  "more_sources": [
+   "https://squareup.com/help/us/en/article/5517-troubleshoot-your-cash-drawer"
+  ]
+ },
+ {
+  "id": "dbb-pr-stand",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-pr-stand",
+  "symptom": "Square Stand restarts when the cash drawer opens",
+  "likely_cause": "Drawer or printer is connected two ways",
+  "first_try": "One way each: the drawer by USB or through the printer, not both",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Square: Troubleshoot your cash drawer",
+    "url": "https://squareup.com/help/us/en/article/5517-troubleshoot-your-cash-drawer",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-pr-key",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-pr-key",
+  "symptom": "Shopify POS: cash drawer is shut and the till is offline",
+  "likely_cause": "-",
+  "first_try": "Use the key that came with it",
+  "next_try": "Bluetooth, USB and network printers can still print and open it with no internet",
+  "sources": [
+   {
+    "title": "Shopify: POS offline features",
+    "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/selling-offline/offline-features",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "dbb-tk-none",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-none",
+  "symptom": "Ticket will not scan, the QR code or barcode does nothing",
+  "likely_cause": "Phone screen is too dim, there is glare on it, or the scanner is at the wrong distance",
+  "first_try": "Have them turn the brightness up. Move the scanner closer, then further away",
+  "next_try": "Type in the number under the code, or search the name",
+  "sources": [
+   {
+    "title": "Tickit: Troubleshoot common issues with the check-in app",
+    "url": "https://support.tickit.ca/article/58-troubleshoot-common-issues-with-tickit-s-check-in-app",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "CM.com: Scanning application, common issues",
+    "url": "https://knowledgecenter.cm.com/knowledge-center/ticketing/entrance-management/scanning-application/common-issues",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Phone screens are small, shiny and often dim. The scanner needs to see the whole code at a distance it can focus on."
+  ],
+  "other_causes": [
+   {
+    "cause": "Glare",
+    "how_to_tell": "You see lights reflected on the screen or the ticket",
+    "what_to_do": "Turn away from the light or shade it with a hand"
+   },
+   {
+    "cause": "The camera will not focus",
+    "how_to_tell": "The code looks soft on the scanner",
+    "what_to_do": "TicketSource says to tap the screen to focus. Its app needs a camera with autofocus"
+   }
+  ],
+  "see_rows": [
+   "dbb-tk-dark",
+   "dbb-tk-phone"
+  ],
+  "more_to_try": [
+   "The pretix guide says to tilt the scanning device 90 degrees in any direction."
+  ],
+  "more_sources": [
+   "https://support.tickit.ca/article/58-troubleshoot-common-issues-with-tickit-s-check-in-app",
+   "https://knowledgecenter.cm.com/knowledge-center/ticketing/entrance-management/scanning-application/common-issues",
+   "https://help.ticketsource.com/en/article/scanning-app-1etf0e5/",
+   "https://docs.pretix.eu/guides/pretixscan/android/"
+  ]
+ },
+ {
+  "id": "dbb-tk-dark",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-dark",
+  "symptom": "Too dark at the door to scan printed tickets",
+  "likely_cause": "The camera cannot see the code",
+  "first_try": "Turn on the flashlight in the scanning app",
+  "next_try": "Resident Advisor says it drains the battery much faster. Skiddle says not. Start with a full charge",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Ticket Scanner feature walkthrough",
+    "url": "https://support.ra.co/article/270-ra-ticket-scanner-feature-walkthrough",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Skiddle says to use the torch in the dark and that it should not cost much battery. Resident Advisor says its flashlight does drain it. Bring a charger."
+  ],
+  "see_rows": [
+   "dbb-tk-none"
+  ],
+  "more_sources": [
+   "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+   "https://support.ra.co/article/270-ra-ticket-scanner-feature-walkthrough"
+  ]
+ },
+ {
+  "id": "dbb-tk-used",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-used",
+  "symptom": "Ticket says already scanned or redeemed",
+  "likely_cause": "Scanned twice by accident, or somebody came in on it",
+  "first_try": "Look at the time of the first scan",
+  "next_try": "Ask how many tickets they have and check the others in the booking",
+  "sources": [
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Skiddle's app goes red and buzzes for a used ticket. It also shows when it was used, and that time is what settles the argument."
+  ],
+  "other_causes": [
+   {
+    "cause": "Group booking",
+    "how_to_tell": "One person bought several and keeps showing the first one",
+    "what_to_do": "Search the booking and look at the other tickets in it"
+   },
+   {
+    "cause": "The scanner reads each ticket twice",
+    "how_to_tell": "Every ticket comes up used right after it is accepted",
+    "what_to_do": "Some Sunmi devices do this with pretix. It is a setting of the scan engine"
+   }
+  ],
+  "see_rows": [
+   "dbb-tk-same"
+  ],
+  "more_to_try": [
+   "Watch the screen and keep the volume up while you scan. That stops most double scans."
+  ],
+  "more_sources": [
+   "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+   "https://docs.pretix.eu/guides/pretixscan/android/"
+  ]
+ },
+ {
+  "id": "dbb-tk-same",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-same",
+  "symptom": "Two people show the same ticket code",
+  "likely_cause": "The first one in used it. Scanners with no internet do not know about each other's scans",
+  "first_try": "Look up the time of the first scan",
+  "next_try": "Get the scanners back online so they share what they scanned",
+  "sources": [
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "pretix: pretixSCAN for Android guide",
+    "url": "https://docs.pretix.eu/guides/pretixscan/android/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Offline scanners keep their own list. Until they are back online, a second scanner can let the same ticket in again."
+  ],
+  "see_rows": [
+   "dbb-tk-used",
+   "dbb-tk-pending"
+  ],
+  "more_to_try": [
+   "Resident Advisor's older app has local sync: scanners talk to each other through a Wi-Fi router, with no internet needed."
+  ],
+  "more_sources": [
+   "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+   "https://docs.pretix.eu/guides/pretixscan/android/",
+   "https://support.ra.co/article/270-ra-ticket-scanner-feature-walkthrough"
+  ]
+ },
+ {
+  "id": "dbb-tk-invalid",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-invalid",
+  "symptom": "Skiddle RapidScan: red screen, buzz, ticket is invalid",
+  "likely_cause": "It is for another event, the phone is set to other ticket types, or it is not a real ticket for this one",
+  "first_try": "Scan it once more, then read the event on the ticket",
+  "next_try": "See if they have tickets for other events on the same phone",
+  "sources": [
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Ticket type filter",
+    "how_to_tell": "Real tickets of one type all fail on this phone",
+    "what_to_do": "Skiddle shows a type you filtered out as invalid. Open the menu at the top left and check the types"
+   },
+   {
+    "cause": "Wrong ticket on the phone",
+    "how_to_tell": "They bought tickets for several nights",
+    "what_to_do": "Have them open tonight's"
+   }
+  ],
+  "see_rows": [
+   "dbb-tk-gate"
+  ],
+  "more_sources": [
+   "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs"
+  ]
+ },
+ {
+  "id": "dbb-tk-gate",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-gate",
+  "symptom": "RA Scan says Incorrect gate",
+  "likely_cause": "This phone is set to refuse that ticket type",
+  "first_try": "Send them to the line for that ticket",
+  "next_try": "Gates tab, tick the ticket type again",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "RA Scan can be told which ticket tiers a door takes. A ticket for another door is refused even though it is good."
+  ],
+  "other_causes": [
+   {
+    "cause": "Ticket does not exist",
+    "how_to_tell": "The app says those words",
+    "what_to_do": "It is not a wrong gate. The code is not on this event's list"
+   }
+  ],
+  "see_rows": [
+   "dbb-tk-invalid"
+  ],
+  "more_sources": [
+   "https://support.ra.co/article/504-ra-scan"
+  ]
+ },
+ {
+  "id": "dbb-tk-phone",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-phone",
+  "symptom": "Guest's phone is dead or cracked, or they cannot find the ticket",
+  "likely_cause": "-",
+  "first_try": "Search their name, the order number or the barcode number in the scanning app",
+  "next_try": "Skiddle says to check ID when you go by name",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-tk-none"
+  ],
+  "more_to_try": [
+   "RA's barcode number is 8 digits and sits under the QR code. A guest can read it off a cracked screen.",
+   "The pretix app finds people by name, order code or email address."
+  ],
+  "more_sources": [
+   "https://support.ra.co/article/504-ra-scan",
+   "https://docs.pretix.eu/guides/pretixscan/android/"
+  ]
+ },
+ {
+  "id": "dbb-tk-undo",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-undo",
+  "symptom": "RA Scan: checked in the wrong person",
+  "likely_cause": "-",
+  "first_try": "Do not press Resume Scanning. Tap the name, then Undo Scan",
+  "next_try": "Too late for that: find them in Search and tap Undo Scan",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "You want to refuse a ticket you already scanned",
+    "how_to_tell": "It is checked in",
+    "what_to_do": "Undo the scan first, then press Reject"
+   },
+   {
+    "cause": "TicketSource app",
+    "how_to_tell": "You checked the wrong guest in",
+    "what_to_do": "Swipe right on the guest to undo it"
+   }
+  ],
+  "more_sources": [
+   "https://support.ra.co/article/504-ra-scan",
+   "https://help.ticketsource.com/en/article/scanning-app-1etf0e5/"
+  ]
+ },
+ {
+  "id": "dbb-tk-offline",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-offline",
+  "symptom": "No internet at the door. Can we still scan tickets?",
+  "likely_cause": "Some apps keep the ticket list on the phone, some ask a server each time",
+  "first_try": "RA Scan and Skiddle RapidScan carry on if the event was loaded while online",
+  "next_try": "The TicketSource phone app needs a connection. Try mobile data",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Skiddle Promotion Centre: RapidScan app FAQs",
+    "url": "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "TicketSource: Scanning app",
+    "url": "https://help.ticketsource.com/en/article/scanning-app-1etf0e5/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The TicketSource phone app asks its server about every ticket. RA Scan and Skiddle load the list first and send the scans later."
+  ],
+  "other_causes": [
+   {
+    "cause": "Pretix",
+    "how_to_tell": "Offline scanning is a box in its settings",
+    "what_to_do": "Tick Offline scanning, Download orders and Automatic Synchronization while you still have internet"
+   },
+   {
+    "cause": "Skiddle ticket type filter",
+    "how_to_tell": "You sort types by door",
+    "what_to_do": "That part needs internet on every phone"
+   }
+  ],
+  "see_rows": [
+   "dbb-tk-same",
+   "dbb-tk-logout"
+  ],
+  "more_sources": [
+   "https://help.ticketsource.com/en/article/scanning-app-1etf0e5/",
+   "https://support.ra.co/article/504-ra-scan",
+   "https://help.promotioncentre.co.uk/en/articles/9362907-rapidscan-app-faqs",
+   "https://docs.pretix.eu/guides/pretixscan/android/"
+  ]
+ },
+ {
+  "id": "dbb-tk-late",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-late",
+  "symptom": "Ticket bought tonight does not show on the scanner",
+  "likely_cause": "The scanner has not fetched the new sales",
+  "first_try": "Get it online and let it sync",
+  "next_try": "Tickit: swipe down on the Search screen",
+  "sources": [
+   {
+    "title": "Tickit: Troubleshoot common issues with the check-in app",
+    "url": "https://support.tickit.ca/article/58-troubleshoot-common-issues-with-tickit-s-check-in-app",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "TicketSource: Scanning app",
+    "url": "https://help.ticketsource.com/en/article/scanning-app-1etf0e5/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "TicketSource app for Windows",
+    "how_to_tell": "Tickets sold after you downloaded the list say NOT VALID",
+    "what_to_do": "Check those by hand against the online list"
+   }
+  ],
+  "see_rows": [
+   "dbb-tk-offline"
+  ],
+  "more_sources": [
+   "https://help.ticketsource.com/en/article/scanning-app-1etf0e5/"
+  ]
+ },
+ {
+  "id": "dbb-tk-logout",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-logout",
+  "symptom": "RA Scan warns about unsynced scans when you log out",
+  "likely_cause": "Scans made offline are still on this phone",
+  "first_try": "Cancel. Get back on Wi-Fi or mobile data",
+  "next_try": "Log out when the count is zero. Log out before that and those check-ins are lost for good",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "RA Scan holds offline scans on the phone until it can send them. Logging out wipes them, and the app warns you first."
+  ],
+  "see_rows": [
+   "dbb-tk-offline"
+  ],
+  "when_to_stop": [
+   "Do not log out, and do not hand the phone back, while the count is above zero."
+  ],
+  "more_sources": [
+   "https://support.ra.co/article/504-ra-scan"
+  ]
+ },
+ {
+  "id": "dbb-tk-pending",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-pending",
+  "symptom": "RA Ticket Scanner says pending upload and the number does not go down",
+  "likely_cause": "The phone is struggling to reach the internet",
+  "first_try": "Sync the device",
+  "next_try": "Advanced, then local sync: the scanners share over a Wi-Fi router with no internet",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Ticket Scanner feature walkthrough",
+    "url": "https://support.ra.co/article/270-ra-ticket-scanner-feature-walkthrough",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The number is how many scans have not reached RA's server."
+  ],
+  "see_rows": [
+   "dbb-tk-logout"
+  ],
+  "more_to_try": [
+   "Local sync uses more battery. Plug the phones in."
+  ],
+  "more_sources": [
+   "https://support.ra.co/article/270-ra-ticket-scanner-feature-walkthrough"
+  ]
+ },
+ {
+  "id": "dbb-tk-code",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-code",
+  "symptom": "RA Scan will not take the access code",
+  "likely_cause": "Codes run out 7 days after they are made, and capitals matter",
+  "first_try": "Type it again, capitals and all",
+  "next_try": "Have someone make a new code in RA Pro",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Scan app guide",
+    "url": "https://support.ra.co/article/504-ra-scan",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An event can have up to five working codes. One code can be used on many phones."
+  ],
+  "more_sources": [
+   "https://support.ra.co/article/504-ra-scan"
+  ]
+ },
+ {
+  "id": "dbb-tk-gone",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-gone",
+  "symptom": "TicketSource app: tonight's event has gone from the list",
+  "likely_cause": "It leaves the list once its finish time has passed, or this login has no access to it",
+  "first_try": "Scan them in from the Scan menu in the web dashboard",
+  "next_try": "Ask the account administrator for access",
+  "sources": [
+   {
+    "title": "TicketSource: Scanning app",
+    "url": "https://help.ticketsource.com/en/article/scanning-app-1etf0e5/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Login has no permission",
+    "how_to_tell": "The event never showed, on any day",
+    "what_to_do": "The account administrator changes the permissions"
+   }
+  ],
+  "more_sources": [
+   "https://help.ticketsource.com/en/article/scanning-app-1etf0e5/"
+  ]
+ },
+ {
+  "id": "dbb-tk-event",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-event",
+  "symptom": "Eventbrite: nowhere to check people in",
+  "likely_cause": "You are in the app for buying tickets",
+  "first_try": "Use Eventbrite Organizer instead",
+  "next_try": "Check In at the bottom, then the orange scan button. These steps are from an event organizer's sheet, not from Eventbrite",
+  "sources": [
+   {
+    "title": "Texas General Land Office: Eventbrite check in attendees (2025)",
+    "url": "https://www.glo.texas.gov/sites/default/files/2025-07/2025_EventBrite_Check-in_Attendees.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "If the list shows several sites or events, the check-in restrictions in the settings pick which one the phone works on."
+  ],
+  "more_sources": [
+   "https://www.glo.texas.gov/sites/default/files/2025-07/2025_EventBrite_Check-in_Attendees.pdf"
+  ]
+ },
+ {
+  "id": "dbb-tk-dice",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-dice",
+  "symptom": "DICE Access has no internet",
+  "likely_cause": "-",
+  "first_try": "Use its backup mode, which lets you check tickets by hand",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DICE Access on the App Store",
+    "url": "https://apps.apple.com/us/app/dice-access/id1461778861",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-tk-frozen",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-frozen",
+  "symptom": "Rented ticket scanner from CM.com is frozen",
+  "likely_cause": "-",
+  "first_try": "Close the scanning app fully and open it again",
+  "next_try": "Hold the power button and restart the scanner",
+  "sources": [
+   {
+    "title": "CM.com: Scanning application, common issues",
+    "url": "https://knowledgecenter.cm.com/knowledge-center/ticketing/entrance-management/scanning-application/common-issues",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-tk-laser"
+  ],
+  "more_to_try": [
+   "On a rented CM.com scanner: square button, swipe the app up and away, open it again."
+  ],
+  "more_sources": [
+   "https://knowledgecenter.cm.com/knowledge-center/ticketing/entrance-management/scanning-application/common-issues"
+  ]
+ },
+ {
+  "id": "dbb-tk-laser",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-laser",
+  "symptom": "CM.com scanner uses its slow camera and not the laser",
+  "likely_cause": "Wrong scan mode",
+  "first_try": "Menu, Scan Mode, Scanner",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "CM.com: Scanning application, common issues",
+    "url": "https://knowledgecenter.cm.com/knowledge-center/ticketing/entrance-management/scanning-application/common-issues",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-tk-mute",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-mute",
+  "symptom": "Zebra ticket scanner makes no beep",
+  "likely_cause": "Volume is down or it is muted",
+  "first_try": "Volume button on the right side",
+  "next_try": "The bell icon should have no line through it",
+  "sources": [
+   {
+    "title": "CM.com: Scanning application, common issues",
+    "url": "https://knowledgecenter.cm.com/knowledge-center/ticketing/entrance-management/scanning-application/common-issues",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-tk-list",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tk-list",
+  "symptom": "Name is not on the guest list and the promoter says let them in",
+  "likely_cause": "-",
+  "first_try": "Older RA Ticket Scanner app: tap Add, fill in the name, submit",
+  "next_try": "It counts as guest list. They are not charged",
+  "sources": [
+   {
+    "title": "Resident Advisor: RA Ticket Scanner feature walkthrough",
+    "url": "https://support.ra.co/article/270-ra-ticket-scanner-feature-walkthrough",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

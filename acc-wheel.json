@@ -1,0 +1,237 @@
+[
+ {
+  "id": "acc-wh-step",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-step",
+  "symptom": "Wheelchair user cannot get in, there is a step",
+  "likely_cause": "-",
+  "first_try": "Fetch the portable ramp and somebody who knows how to use it",
+  "next_try": "Keep it near the door, and put how to ask for it on the website",
+  "sources": [
+   {
+    "title": "Euan's Guide: Top tips for music venues",
+    "url": "https://www.euansguide.com/campaigns/top-tips-for-music-venues",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "acc-wh-steep",
+   "acc-wh-carry"
+  ],
+  "more_to_try": [
+   "Tell people before they come: how high the step is and if there is a handrail. A photo helps."
+  ],
+  "more_sources": [
+   "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance"
+  ]
+ },
+ {
+  "id": "acc-wh-steep",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-steep",
+  "symptom": "How steep can a ramp be?",
+  "likely_cause": "-",
+  "first_try": "1 in 12 at most: 12 long for every 1 up. United States and one London council say the same",
+  "next_try": "US width is 36 inches (91 cm) clear. The London one is 1.2 m, and is for ramps over 3 steps high",
+  "sources": [
+   {
+    "title": "ADA.gov: 2010 Standards for Accessible Design",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One step of 6 inches (15 cm) needs 6 feet (1.8 m) of ramp at 1 in 12."
+  ],
+  "see_rows": [
+   "acc-wh-step"
+  ],
+  "more_to_try": [
+   "US rules allow 30 inches (76 cm) of rise before a level landing."
+  ],
+  "more_sources": [
+   "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+   "https://adata.org/guide/planning-guide-making-temporary-events-accessible-people-disabilities"
+  ]
+ },
+ {
+  "id": "acc-wh-carry",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-carry",
+  "symptom": "Staff offer to carry a wheelchair user up the steps",
+  "likely_cause": "-",
+  "first_try": "Do not. The ADA National Network calls it generally not acceptable or safe",
+  "next_try": "Ramp, a lift, another door or another room",
+  "sources": [
+   {
+    "title": "ADA National Network: temporary events guide",
+    "url": "https://adata.org/guide/planning-guide-making-temporary-events-accessible-people-disabilities",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-wh-cable",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-cable",
+  "symptom": "Cable ramp or cables across the way in",
+  "likely_cause": "A wheelchair has to get over it",
+  "first_try": "Keep that route clear. Run the cable another way",
+  "next_try": "US rule: an edge over 1/4 inch (6 mm) needs a slope, over 1/2 inch (13 mm) a ramp",
+  "sources": [
+   {
+    "title": "ADA.gov: 2010 Standards for Accessible Design",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "bd-floor",
+   "acc-wh-blocked"
+  ]
+ },
+ {
+  "id": "acc-wh-blocked",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-blocked",
+  "symptom": "Accessible route is full of cases, chairs or bins",
+  "likely_cause": "-",
+  "first_try": "Clear it. It is a route all night, not only at doors",
+  "next_try": "US rule: 36 inches (91 cm) clear, 32 inches (81 cm) at a pinch point",
+  "sources": [
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADA.gov: 2010 Standards for Accessible Design",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-wh-view",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-view",
+  "symptom": "Wheelchair user sees only backs",
+  "likely_cause": "-",
+  "first_try": "A raised platform they can get to",
+  "next_try": "Leave room for the person they came with",
+  "sources": [
+   {
+    "title": "Euan's Guide: Top tips for music venues",
+    "url": "https://www.euansguide.com/campaigns/top-tips-for-music-venues",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Attitude is Everything: Access Starts Online, venue guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/Access-Starts-Online-Venue-Guide.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "acc-df-terp"
+  ],
+  "more_to_try": [
+   "The US rule for a seated room: 4 wheelchair spaces for 51 to 150 seats, 5 for 151 to 300, 6 for 301 to 500.",
+   "Not one spot for all. A deaf guest needs to see the captions or the interpreter."
+  ],
+  "more_sources": [
+   "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+   "https://www.euansguide.com/campaigns/top-tips-for-music-venues"
+  ]
+ },
+ {
+  "id": "acc-wh-bar",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-bar",
+  "symptom": "Bar is too high for a wheelchair user",
+  "likely_cause": "-",
+  "first_try": "Come round and serve them, or bring it to the table",
+  "next_try": "One London council suggests a low part at about 750 mm",
+  "sources": [
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-wh-toilet",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-toilet",
+  "symptom": "Accessible toilet is full of boxes or is locked",
+  "likely_cause": "-",
+  "first_try": "Empty it. All staff need to know where the key is",
+  "next_try": "Keep the bin out of the space beside the toilet. People need it to move across from a wheelchair",
+  "sources": [
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Check it is in working order when you book the room. Staff should know what to do when its alarm goes."
+  ],
+  "more_sources": [
+   "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf",
+   "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance"
+  ]
+ },
+ {
+  "id": "acc-wh-charge",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-charge",
+  "symptom": "Power wheelchair is running out of battery",
+  "likely_cause": "-",
+  "first_try": "Offer a socket",
+  "next_try": "An Australian state guide lists charging stations for wheelchairs and scooters",
+  "sources": [
+   {
+    "title": "NSW Government: Accessibility when planning an event",
+    "url": "https://www.nsw.gov.au/departments-and-agencies/premiers-department/community-engagement/event-starter-guide/accessibility",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-wh-scooter",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-wh-scooter",
+  "symptom": "Can we refuse a mobility scooter?",
+  "likely_cause": "-",
+  "first_try": "United States: wheelchairs and scooters go anywhere the public goes",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "ADA.gov: Mobility devices",
+    "url": "https://www.ada.gov/resources/opdmds/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "id": "dbb-lp-phone",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lp-phone",
+  "symptom": "Guest lost their phone in the club",
+  "likely_cause": "-",
+  "first_try": "Ring it, or send a text with a number to call",
+  "next_try": "Ask at every place they went tonight. On a contract: tell the phone company",
+  "sources": [
+   {
+    "title": "New Zealand Police: lost property advice",
+    "url": "https://www.police.govt.nz/advice-services/personal-community-safety/lost-property-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PSNI: lost property",
+    "url": "https://www.psni.police.uk/report/lost-property",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-lp-id",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lp-id",
+  "symptom": "A passport or driving license was left behind",
+  "likely_cause": "-",
+  "first_try": "Send it back to the office that issued it if nobody comes",
+  "next_try": "Police in Northern Ireland and New Zealand both say so",
+  "sources": [
+   {
+    "title": "New Zealand Police: found property",
+    "url": "https://www.police.govt.nz/use-105/found-property",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PSNI: lost property",
+    "url": "https://www.psni.police.uk/report/lost-property",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Police in Northern Ireland do not hand passports back themselves. They send every one to the passport office."
+  ],
+  "more_sources": [
+   "https://www.psni.police.uk/report/lost-property"
+  ]
+ },
+ {
+  "id": "dbb-lp-card",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lp-card",
+  "symptom": "A bank card was left behind the bar",
+  "likely_cause": "-",
+  "first_try": "Follow what it says on the back of the card",
+  "next_try": "Guest: call the bank at once",
+  "sources": [
+   {
+    "title": "New Zealand Police: found property",
+    "url": "https://www.police.govt.nz/use-105/found-property",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "New Zealand Police: lost property advice",
+    "url": "https://www.police.govt.nz/advice-services/personal-community-safety/lost-property-advice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-lp-claim",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lp-claim",
+  "symptom": "Someone says the found jacket or phone is theirs",
+  "likely_cause": "-",
+  "first_try": "Have them prove it before you hand it over",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "PSNI: lost property",
+    "url": "https://www.psni.police.uk/report/lost-property",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

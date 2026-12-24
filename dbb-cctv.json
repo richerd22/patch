@@ -1,0 +1,181 @@
+[
+ {
+  "id": "dbb-cv-rec",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cv-rec",
+  "symptom": "Reolink recorder is not recording",
+  "likely_cause": "Hard disk not found, no schedule, or it is full and may not overwrite",
+  "first_try": "Is the disk listed with the right size?",
+  "next_try": "Check the schedule, and switch Overwrite on",
+  "sources": [
+   {
+    "title": "Reolink: NVR not recording",
+    "url": "https://support.reolink.com/hc/en-us/articles/900002122343-Reolink-NVR-Not-Recording",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Disk has a loose cable",
+    "how_to_tell": "The recorder does not list the disk",
+    "what_to_do": "Recorder off first. Then unplug and reseat the cables at both ends"
+   },
+   {
+    "cause": "Wrong power adapter",
+    "how_to_tell": "Somebody swapped it",
+    "what_to_do": "Use the one it came with"
+   }
+  ],
+  "see_rows": [
+   "dbb-cv-time",
+   "dbb-cv-off"
+  ],
+  "more_to_try": [
+   "Set the schedule to 24/7 while you test."
+  ],
+  "when_to_stop": [
+   "If the disk still is not listed, contact Reolink with the disk's details."
+  ],
+  "more_sources": [
+   "https://support.reolink.com/hc/en-us/articles/900002122343-Reolink-NVR-Not-Recording"
+  ]
+ },
+ {
+  "id": "dbb-cv-off",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cv-off",
+  "symptom": "No picture from the Reolink recorder on the phone, or Connection Failed",
+  "likely_cause": "Recorder has no power or no network",
+  "first_try": "Green light on the front? Light at its network port?",
+  "next_try": "Other cable, other router port. Restart recorder and router",
+  "sources": [
+   {
+    "title": "Reolink: NVR offline help",
+    "url": "https://support.reolink.com/hc/en-us/articles/37836248059673-Reolink-NVR-Offline-Help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A VPN or an old app",
+    "how_to_tell": "The recorder is fine on its own screen",
+    "what_to_do": "Turn the VPN off and update the app"
+   },
+   {
+    "cause": "Dead cable or port",
+    "how_to_tell": "The light at the network port is dark",
+    "what_to_do": "Another cable, then another port"
+   }
+  ],
+  "see_rows": [
+   "dbb-cv-rec",
+   "nw-all"
+  ],
+  "more_sources": [
+   "https://support.reolink.com/hc/en-us/articles/37836248059673-Reolink-NVR-Offline-Help"
+  ]
+ },
+ {
+  "id": "dbb-cv-time",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cv-time",
+  "symptom": "Security camera shows the wrong time",
+  "likely_cause": "It cannot reach the internet to set its clock",
+  "first_try": "Reolink: get the camera online, then sync again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Reolink: Fail to synchronize time and date",
+    "url": "https://support.reolink.com/articles/900002194106-Fail-to-Synchronize-Time-Date",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-cv-ask",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cv-ask",
+  "symptom": "Someone asks for CCTV footage of themselves",
+  "likely_cause": "In the UK and the EU people have that right",
+  "first_try": "Ask for the date, the time and how to know them. Save the clip before it is overwritten",
+  "next_try": "The answer is due inside one month. In the UK it is normally free",
+  "sources": [
+   {
+    "title": "GOV.UK: Request CCTV footage of yourself",
+    "url": "https://www.gov.uk/request-cctv-footage-of-yourself",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "EDPB: guidelines 3/2019 on video devices",
+    "url": "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "European guidance says to erase most footage after a few days, and to have good reasons past 72 hours. If you wait, the clip may be gone."
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody asks for another person's clip",
+    "how_to_tell": "It is not them in the picture",
+    "what_to_do": "That is not a request for their own data. Ask the person in charge"
+   }
+  ],
+  "see_rows": [
+   "dbb-cv-others",
+   "dbb-cv-police"
+  ],
+  "more_sources": [
+   "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf",
+   "https://www.gov.uk/request-cctv-footage-of-yourself"
+  ]
+ },
+ {
+  "id": "dbb-cv-others",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cv-others",
+  "symptom": "Other guests are in the CCTV clip somebody asked for",
+  "likely_cause": "You may not be allowed to share it",
+  "first_try": "Blur the others out",
+  "next_try": "UK: if you cannot, offer to show it to them on site",
+  "sources": [
+   {
+    "title": "GOV.UK: Request CCTV footage of yourself",
+    "url": "https://www.gov.uk/request-cctv-footage-of-yourself",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "EDPB: guidelines 3/2019 on video devices",
+    "url": "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-cv-police",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-cv-police",
+  "symptom": "Police ask for the security camera footage",
+  "likely_cause": "-",
+  "first_try": "EU: national law decides when you hand it over. Send them to the person in charge",
+  "next_try": "EU: sending a clip nobody asked for needs a good reason, such as real suspicion of a crime",
+  "sources": [
+   {
+    "title": "EDPB: guidelines 3/2019 on video devices",
+    "url": "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In the EU, handing a clip over needs its own legal reason. If the law makes you cooperate, that is the reason."
+  ],
+  "see_rows": [
+   "dbb-cv-ask"
+  ],
+  "more_sources": [
+   "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf"
+  ]
+ }
+]

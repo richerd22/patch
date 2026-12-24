@@ -1,0 +1,638 @@
+@dbb-tk-none
+why: Phone screens are small, shiny and often dim. The scanner needs to see the whole code at a distance it can focus on. {dbb-tickit dbb-cm}
+also: Glare :: You see lights reflected on the screen or the ticket :: Turn away from the light or shade it with a hand {dbb-cm}
+also: The camera will not focus :: The code looks soft on the scanner :: TicketSource says to tap the screen to focus. Its app needs a camera with autofocus {dbb-tsource}
+fix: The pretix guide says to tilt the scanning device 90 degrees in any direction. {dbb-pretix}
+see: dbb-tk-dark dbb-tk-phone
+
+@dbb-tk-dark
+why: Skiddle says to use the torch in the dark and that it should not cost much battery. Resident Advisor says its flashlight does drain it. Bring a charger. {dbb-skid dbb-rawalk}
+see: dbb-tk-none
+
+@dbb-tk-used
+why: Skiddle's app goes red and buzzes for a used ticket. It also shows when it was used, and that time is what settles the argument. {dbb-skid}
+also: Group booking :: One person bought several and keeps showing the first one :: Search the booking and look at the other tickets in it {dbb-skid}
+also: The scanner reads each ticket twice :: Every ticket comes up used right after it is accepted :: Some Sunmi devices do this with pretix. It is a setting of the scan engine {dbb-pretix}
+fix: Watch the screen and keep the volume up while you scan. That stops most double scans. {dbb-skid}
+see: dbb-tk-same
+
+@dbb-tk-same
+why: Offline scanners keep their own list. Until they are back online, a second scanner can let the same ticket in again. {dbb-skid dbb-pretix}
+fix: Resident Advisor's older app has local sync: scanners talk to each other through a Wi-Fi router, with no internet needed. {dbb-rawalk}
+see: dbb-tk-used dbb-tk-pending
+
+@dbb-tk-invalid
+also: Ticket type filter :: Real tickets of one type all fail on this phone :: Skiddle shows a type you filtered out as invalid. Open the menu at the top left and check the types {dbb-skid}
+also: Wrong ticket on the phone :: They bought tickets for several nights :: Have them open tonight's {dbb-skid}
+see: dbb-tk-gate
+
+@dbb-tk-gate
+why: RA Scan can be told which ticket tiers a door takes. A ticket for another door is refused even though it is good. {dbb-rascan}
+also: Ticket does not exist :: The app says those words :: It is not a wrong gate. The code is not on this event's list {dbb-rascan}
+see: dbb-tk-invalid
+
+@dbb-tk-phone
+fix: RA's barcode number is 8 digits and sits under the QR code. A guest can read it off a cracked screen. {dbb-rascan}
+fix: The pretix app finds people by name, order code or email address. {dbb-pretix}
+see: dbb-tk-none
+
+@dbb-tk-undo
+also: You want to refuse a ticket you already scanned :: It is checked in :: Undo the scan first, then press Reject {dbb-rascan}
+also: TicketSource app :: You checked the wrong guest in :: Swipe right on the guest to undo it {dbb-tsource}
+
+@dbb-tk-offline
+why: The TicketSource phone app asks its server about every ticket. RA Scan and Skiddle load the list first and send the scans later. {dbb-tsource dbb-rascan dbb-skid}
+also: pretix :: Offline scanning is a box in its settings :: Tick Offline scanning, Download orders and Automatic Synchronization while you still have internet {dbb-pretix}
+also: Skiddle ticket type filter :: You sort types by door :: That part needs internet on every phone {dbb-skid}
+see: dbb-tk-same dbb-tk-logout
+
+@dbb-tk-late
+also: TicketSource app for Windows :: Tickets sold after you downloaded the list say NOT VALID :: Check those by hand against the online list {dbb-tsource}
+see: dbb-tk-offline
+
+@dbb-tk-logout
+why: RA Scan holds offline scans on the phone until it can send them. Logging out wipes them, and the app warns you first. {dbb-rascan}
+stop: Do not log out, and do not hand the phone back, while the count is above zero. {dbb-rascan}
+see: dbb-tk-offline
+
+@dbb-tk-pending
+why: The number is how many scans have not reached RA's server. {dbb-rawalk}
+fix: Local sync uses more battery. Plug the phones in. {dbb-rawalk}
+see: dbb-tk-logout
+
+@dbb-tk-code
+why: An event can have up to five working codes. One code can be used on many phones. {dbb-rascan}
+
+@dbb-tk-gone
+also: Login has no permission :: The event never showed, on any day :: The account administrator changes the permissions {dbb-tsource}
+
+@dbb-tk-event
+fix: If the list shows several sites or events, the check-in restrictions in the settings pick which one the phone works on. {dbb-evglo}
+
+@dbb-tk-frozen
+fix: On a rented CM.com scanner: square button, swipe the app up and away, open it again. {dbb-cm}
+see: dbb-tk-laser
+
+@dbb-cc-sqdown
+why: Square can fail while your internet works. The app then thinks it is online and tries to charge, and every card fails. {dbb-sqfail}
+fix: Unplug Ethernet too if the till has it. Put Wi-Fi or Ethernet back once Square says the problem is over. {dbb-sqfail}
+stop: Offline cards are your risk. A card that turns out declined is not paid. {dbb-sqoff}
+see: dbb-cc-sqpend on-cards
+
+@dbb-cc-sqpend
+why: Payments that are waiting live on the device and nowhere else until they upload. {dbb-sqfail dbb-sqoff}
+also: Power is off :: The till went dead with payments on it :: They survive a restart. Power it on and connect it {dbb-sqfail}
+stop: After 72 hours they expire and Square cannot get them back. {dbb-sqoff}
+see: dbb-cc-sq24
+
+@dbb-cc-sq24
+why: Square Register, Terminal and Handheld do not have the 24 hour limit. All of them have the 72 hours. {dbb-sqoff}
+also: The payment type does not work offline :: Tap to Pay on a phone, a typed card, a gift card, Cash App Pay or Afterpay :: Use a chip or tap on a Square reader {dbb-sqoff}
+also: Old reader :: First contactless reader, version 1 or 2 :: It cannot take offline cards {dbb-sqoff}
+see: dbb-cc-sqpend
+
+@dbb-cc-sqpair
+also: Wrong reader :: Several are on the bar :: Match the serial number with the one under Settings, Hardware, Square Readers {dbb-sqbt}
+also: Stale pairing :: It was fine yesterday and is not today :: Forget This Reader, then Connect a Reader. Hold its button at least 3 seconds until it flashes orange. Red means you held too long {dbb-sqbt}
+also: Android :: The phone asks to pair :: Tap Pair within 5 seconds {dbb-sqbt}
+fix: Keep it within 10 feet (3 m), with no metal between reader and till. Charge it for 20 minutes. {dbb-sqbt}
+see: dbb-cc-sqroot
+
+@dbb-cc-zpair
+also: It is talking to another phone :: Two staff phones know the same reader :: One phone at a time {dbb-zet2}
+also: Reader is asleep :: Its screen is off :: Wake it with the power button {dbb-zet2}
+see: dbb-cc-zfreeze dbb-cc-sumup
+
+@dbb-cc-zcharge
+why: Red means charging, green means done. {dbb-zet2}
+also: Wrong dock :: No light at all in an older dock :: Reader 2 charges only in Dock 2, or by its own cable {dbb-zet2}
+
+@dbb-cc-zfreeze
+why: The error reset ends with Please wait on the screen and a long beep. {dbb-zet2}
+fix: If the phone does not find it after, forget the reader in the app and pair it again. {dbb-zet2}
+see: dbb-cc-zpair dbb-cc-zdamage
+
+@dbb-cc-sumup
+why: This comes from another till maker's help page. SumUp's own page could not be read. {dbb-r2oair}
+fix: Close the other apps that may use the reader before you start. The reader must not be on its charger. {dbb-r2oair}
+see: dbb-cc-zpair
+
+@dbb-cc-toast
+why: The banner says what is missing: the internet, the network or Toast itself. Logging out or deleting the app can lose orders and payments. {dbb-toast}
+fix: One device per person until it is back. Insert the card and have them type the PIN. {dbb-toast}
+fix: Printers and drawers still work while Ethernet stays plugged in. {dbb-toast}
+stop: A declined offline card is the venue's loss. Toast wants devices back online inside 3 days, better inside one. {dbb-toast dbb-toastcc}
+see: dbb-cc-toastcap dbb-pr-toast
+
+@dbb-cc-toastcap
+why: Offline, Toast cannot close checks, declare tips, finish a shift review or hold a new card for a tab. {dbb-toast}
+see: dbb-cc-toast
+
+@dbb-cc-clover
+why: The till cannot ask the bank while it is offline, so nobody knows if the card has money on it. {dbb-clover}
+also: Clover Go :: The small reader that pairs with a phone :: Clover's developer page says it needs a network and takes no offline payments {dbb-clovergo}
+see: on-cards
+
+@dbb-cc-shop
+fix: Cash works, and so do discounts you type in yourself. Cards that were stored are charged once you are back online. {dbb-shopfeat}
+fix: Printers on Bluetooth, USB or the local network still print. {dbb-shopfeat}
+also: A button is gray :: The feature needs internet :: Leave it until you are online {dbb-shopfeat}
+see: dbb-pr-key
+
+@dbb-cc-stripe
+why: Stored payments go out by themselves when the connection returns. Restarting the till does not lose them. {dbb-stripeoff}
+also: Tap to Pay on Android :: The phone itself is the reader :: No offline payments {dbb-stripeoff}
+see: dbb-cc-wise
+
+@dbb-cc-wise
+also: The till app is not connected to the reader :: Diagnostics pass and nothing arrives :: Connect it again from the app. The restart every night drops that link {dbb-stwp}
+also: Flat battery :: The first light is red :: Put it on power {dbb-stwp}
+fix: The menu asks for an admin passcode. Whoever set up the till has it. {dbb-stwp}
+see: dbb-cc-wisedock dbb-cc-wisemid
+
+@dbb-cc-wisemid
+see: dbb-cc-wise
+
+@dbb-cc-double
+why: A pending charge is a hold. If Square never got the payment there is nothing for it to refund. {dbb-sqfail}
+see: dbb-cc-call dbb-cc-refund
+
+@dbb-cc-refund
+also: Square :: The payment is still waiting to upload :: It cannot be canceled either. Get online first {dbb-sqoff}
+see: dbb-cc-double
+
+@dbb-pr-toast
+also: Toast terminal is on Wi-Fi as well :: It has an Ethernet cable :: Turn its Wi-Fi off {dbb-toaprt}
+also: Handheld prints nothing :: The tills print fine :: Put it on Toast's own secured Wi-Fi {dbb-toaprt}
+see: dbb-pr-ip dbb-pr-blank
+
+@dbb-pr-ip
+why: The test slip of a printer shows its address. Two with the same one get in each other's way. {dbb-toaprt}
+see: dbb-pr-toast nw-all
+
+@dbb-pr-blank
+also: Impact printer in the kitchen :: It uses a ribbon and plain paper :: Seat the ribbon and turn its dial a turn or two {dbb-toaprt}
+also: Print is faint :: You can just read it :: Clean the print head {dbb-toaprt}
+see: dbb-pr-jam
+
+@dbb-pr-jam
+also: Clicking or grinding :: You hear it while it prints :: Look for scraps or something foreign in the cutter {dbb-toaprt}
+see: dbb-pr-blank
+
+@dbb-pr-square
+fix: Switch the printer off, pull its power, and start it again. {dbb-sqprint}
+stop: Do not delete the Square app to fix a printer. Payments that have not uploaded go with it. {dbb-sqprint}
+see: dbb-pr-reset dbb-cc-sqpend
+
+@dbb-pr-reset
+why: A factory reset clears the device, and offline payments that have not uploaded are lost with it. {dbb-sqfail}
+see: dbb-cc-sqpend
+
+@dbb-pr-drawer
+also: USB drawer :: It has no cable to the printer :: Check the USB plug, then restart the app and the till {dbb-sqdraw}
+fix: You can open it by hand from the app while you look for the fault. {dbb-sqdraw}
+stop: If it still will not open, the drawer's maker is who to call. Square names APG and Star. {dbb-sqdraw}
+see: dbb-pr-stand dbb-pr-key
+
+@dbb-rd-hear
+also: Radio is scanning :: Motorola CLP in scan mode :: Leave scan before you talk {dbb-clp}
+also: Low battery or bad antenna :: Your voice is weak on every radio :: Swap the battery, check the antenna {dbb-hyt502}
+also: Motorola T82 :: Channel matches and the code does not :: Both the channel and the sub-code have to match {dbb-t82}
+see: dbb-rd-digital dbb-rd-silent
+
+@dbb-rd-silent
+why: The light shows a signal is there. The speaker stays shut until the right code comes with it. {dbb-uv5r}
+also: Nobody hears you either :: Your code is not theirs :: Use the same code on all, or none {dbb-uv5r}
+see: dbb-rd-hear
+
+@dbb-rd-static
+also: Interference from gear :: It stops when you walk away :: Hytera says to move into the open, away from the source, or closer to the other radio {dbb-hyt502}
+see: dbb-rd-hiss
+
+@dbb-rd-hiss
+why: Squelch shuts the speaker when no signal is there. It runs from 0 to 9, and 0 never shuts it. {dbb-uv5r}
+see: dbb-rd-silent
+
+@dbb-rd-others
+why: A code keeps their voices out of your speaker. They still use the same frequency and they may still hear you. {dbb-ctcss}
+see: dbb-rd-secret
+
+@dbb-rd-vox
+why: VOX opens the microphone when it hears a sound. A club is full of them. {dbb-uv5r}
+see: dbb-rd-cut
+
+@dbb-rd-cut
+why: The T82 gives a warning tone when it reaches the minute. {dbb-t82}
+see: dbb-rd-vox
+
+@dbb-rd-dead
+also: It dies early in the night :: It was charged :: The battery is worn out. Get a new one {dbb-uv5r}
+also: Motorola CLP does not charge :: It sits in the charger with no change :: Clean the contacts on radio and charger {dbb-clp}
+fix: Motorola says to charge a stored T82 every three months. {dbb-t82}
+
+@dbb-rd-wet
+stop: Do not switch it on to see if it works. {dbb-clp}
+
+@dbb-dr-count
+why: UK fire guidance for clubs tells door staff to know the limit and to count in and out with care. {dbb-avonf}
+also: Rooms have their own limit :: One room is packed and the total is fine :: Count that room too {dbb-avonf}
+fix: UK door staff are trained on clickers and other counters. Ask who on the team has done it. {dbb-siaspec}
+see: pp-full
+
+@dbb-dr-arch
+why: The bar graph shows interference with nobody inside. It jumps into yellow or red. {dbb-gar}
+also: Revolving doors, elevators, electrical panels :: The graph moves with them :: Put the arch somewhere else {dbb-gar}
+also: Staff or tables stand too close :: It goes off when they move :: Keep search tables and staff 6 inches (15 cm) away or more {dbb-gar}
+also: Wind :: It is outdoors and rocks :: Give it shelter and firm ground {dbb-gar}
+fix: Tape its cords to the ground with bright tape, or hang them overhead. {dbb-gar}
+see: dbb-dr-floor dbb-dr-bal
+
+@dbb-dr-floor
+see: dbb-dr-arch
+
+@dbb-dr-bal
+stop: The manual sends the next checks to trained people. {dbb-gar}
+see: dbb-dr-arch
+
+@dbb-dr-sys
+why: The sound and the lights go on until it is switched off or repaired. {dbb-gar}
+fix: The manual splits faults in two. BAL FAIL and OPTIC FAIL do not stop it working, and still need fixing soon. {dbb-gar}
+
+@dbb-cv-rec
+also: Disk has a loose cable :: The recorder does not list the disk :: Recorder off first. Then unplug and reseat the cables at both ends {dbb-reorec}
+also: Wrong power adapter :: Somebody swapped it :: Use the one it came with {dbb-reorec}
+fix: Set the schedule to 24/7 while you test. {dbb-reorec}
+stop: If the disk still is not listed, contact Reolink with the disk's details. {dbb-reorec}
+see: dbb-cv-time dbb-cv-off
+
+@dbb-cv-off
+also: A VPN or an old app :: The recorder is fine on its own screen :: Turn the VPN off and update the app {dbb-reooff}
+also: Dead cable or port :: The light at the network port is dark :: Another cable, then another port {dbb-reooff}
+see: dbb-cv-rec nw-all
+
+@dbb-cv-ask
+why: European guidance says to erase most footage after a few days, and to have good reasons past 72 hours. If you wait, the clip may be gone. {dbb-edpbvid}
+also: Somebody asks for another person's clip :: It is not them in the picture :: That is not a request for their own data. Ask the person in charge {dbb-govcctv}
+see: dbb-cv-others dbb-cv-police
+
+@dbb-cv-police
+why: In the EU, handing a clip over needs its own legal reason. If the law makes you cooperate, that is the reason. {dbb-edpbvid}
+see: dbb-cv-ask
+
+@dbb-al-set
+why: A fast beep means a zone is open and the panel cannot set. The keypad names the zone. {dbb-galg2}
+also: Old alarm not reset :: The panel refuses with every door shut :: Look at the last alarm on the keypad. Some users may not reset it {dbb-galg2}
+stop: A fault you cannot clear: call the installer. {dbb-galg2}
+see: dbb-al-after dbb-al-alert
+
+@dbb-al-alert
+why: Once the fault is gone, reading it clears it. If it is still there, or nobody has looked at it, it will not clear. {dbb-galg2}
+stop: Call the installer if it comes back. {dbb-galg2}
+
+@dbb-al-after
+why: The panel will not set again until the last alarm has been looked at and reset. {dbb-galg2}
+see: dbb-al-set
+
+@dbb-en-icon
+also: The keys on the stations do not match :: Address book and relay are right :: Aiphone's support has to help {dbb-aiph}
+see: dbb-en-open
+
+@dbb-en-open
+also: Something changed :: It stopped after a new router or a new setting :: Look at that first {dbb-secwh}
+fix: Have the model and a photo of the error ready before you call. {dbb-secwh}
+see: dbb-en-icon
+
+@dbb-fr-wedge
+why: The holder has to be tied to the fire detection, let go when the alarm sounds, and let you close the door by hand too. {dbb-poa}
+stop: Ask a competent person before anybody fits a holder. Not every kind suits every door. {dbb-poa}
+see: dbb-fr-block
+
+@dbb-fr-block
+why: The way out goes on past the door. A van parked outside blocks it as well as a flight case inside. {dbb-avonf}
+see: dbb-fr-locked pp-full
+
+@dbb-fr-locked
+why: The UK regulator for events puts it this way: if security is the worry, staff the exit, do not lock it. {acc-hsedrv}
+see: dbb-fr-block
+
+@dbb-fr-sign
+why: Other signs, such as ads, must not hide them. In rooms that go dark the UK guide wants them lit the whole time. {dbb-poa}
+see: dbb-fr-emlight
+
+@dbb-fr-emlight
+why: The UK guide has a check every month as well. Rules on how long and how often differ, so ask your fire authority. {dbb-poa dbb-ksem}
+see: dbb-fr-sign
+
+@dbb-fr-look
+fix: Look at the panel for the zone. Go in pairs, and keep in touch with the one at the panel. {dbb-nottreset}
+fix: Feel a door high up with the back of your hand before you open it. Hot means leave it shut. {dbb-nottreset}
+stop: Smoke, heat or a strange noise is enough. Get out, call, and say it is a fire and not just an alarm. {dbb-nottreset}
+see: dbb-fr-again hz-ice
+
+@dbb-fr-again
+why: Let the evacuation finish before anybody resets. Stopping it halfway teaches people to ignore the next one. {dbb-nottreset}
+stop: The fire service will not reset it for you. {dbb-nottreset}
+see: dbb-fr-look
+
+@dbb-fr-steam
+why: People stop trusting an alarm that is often wrong. A London fire service guide says most false alarms come down to people. {dbb-gn54}
+see: dbb-fr-look
+
+@dbb-gs-smell
+fix: Turn the gas off at the meter, unless the meter is in a cellar. {dbb-ngas dbb-sgn}
+fix: Once it is off for safety, do not turn it back on. The gas company does that. {dbb-ctgas}
+stop: Nobody goes back in until the gas company says it is safe. {dbb-ctgas}
+see: dbb-gs-co
+
+@dbb-gs-co
+why: It can kill. Signs are headache, dizziness, feeling sick, short breath and sleepiness. {dbb-ngas}
+stop: Do not go back in. Wait for the emergency services. Fresh air alone is not treatment, so get medical help. {dbb-ngas}
+see: dbb-ht-in dbb-gs-smell
+
+@dbb-ht-in
+why: The safety authority in Ontario, Canada counts a tent as an enclosed space. Carbon monoxide can poison people in it. {dbb-tssa}
+stop: Do not go back in. Fresh air alone is not treatment for carbon monoxide. {dbb-ngas}
+see: dbb-gs-co odv-te-heater
+
+@dbb-ht-smell
+stop: Bubbles in soapy water on a joint mean a leak. If tightening does not stop it, a certified technician repairs it. {dbb-tssa}
+see: dbb-gs-smell
+
+@dbb-lf-stuck
+why: There is plenty of air in a lift. The danger is getting out between floors. {dbb-schie dbb-livew}
+fix: Ask them to check that nobody pressed the stop switch. {dbb-schie}
+fix: Tell them when the engineer is due, and stay where they can hear you. {dbb-schie}
+stop: Do not open the lift doors. Only trained people do that. {dbb-schie dbb-hselift}
+see: dbb-lf-ill dbb-lf-me
+
+@dbb-lf-ill
+why: One lift company says the wait for its engineer can be up to 60 minutes. The fire service is for illness and extreme panic. {dbb-livew}
+see: dbb-lf-stuck
+
+@dbb-lf-me
+why: New York's building department says to ring the alarm, relax and wait. Too many people or jumping in a lift can stop it. {dbb-nyctrap}
+stop: Do not climb out between floors. Wait for qualified help. {dbb-nyctrap dbb-schie}
+
+@dbb-lf-key
+why: Great Britain's safety regulator put out a warning after staff used the release key day to day and people fell into the shaft. {dbb-hselift}
+see: dbb-lf-why
+
+@dbb-lf-why
+also: No power :: Other things on that supply are off too :: A qualified person looks at the breaker {dbb-schie}
+see: dbb-lf-stuck
+
+@dbb-ac-hot
+also: ECONO is on :: The Daikin runs weak and quiet :: Turn it off {dbb-daik}
+also: Airflow is low :: You feel little at the vent :: Look at the airflow setting {dbb-daik}
+see: dbb-ac-lamp on-heat
+
+@dbb-ac-drip
+why: Mitsubishi says water can form above about 80 percent humidity, and when doors or windows stand open. {dbb-mitsu}
+also: Drip from the outdoor unit :: It is outside :: Daikin calls that normal {dbb-daik}
+also: Blowing down for hours :: Cool or dry mode :: The Mitsubishi moves its vane by itself after an hour to stop drips. Leave it {dbb-mitsu}
+stop: Daikin says to call for service when water comes from the indoor unit. {dbb-daik}
+see: dbb-ac-mist
+
+@dbb-ac-lamp
+stop: A breaker that trips again and again, or a lamp that keeps flashing, goes to the dealer. {dbb-daik}
+see: dbb-ac-burn
+
+@dbb-ac-burn
+stop: Do not try to repair it. Keeping it on can end in shock or fire. {dbb-daik dbb-mitsu}
+see: dbb-ac-lamp
+
+@dbb-ac-stuffy
+why: Close to people the meter reads too high, because their breath is full of it. Keep it away from doors, windows and vents too. {dbb-hseco2}
+see: dbb-ac-fans
+
+@dbb-co-warm
+also: Ice on the coil :: It ticks and there is a puddle under it :: Take stock out, check the seal, call a technician {dbb-truets}
+also: Door will not stay shut :: It swings open by itself :: Is it level? Look at the seal and the hinges {dbb-truets}
+stop: Some coolers hold a flammable gas. True leaves repairs to trained service people. {dbb-true}
+see: dbb-co-food dbb-co-read
+
+@dbb-co-read
+why: Normal cooling cycles move the number up and down. The way to judge the cooler is the temperature of what is in it. {dbb-true}
+see: dbb-co-warm
+
+@dbb-co-food
+why: A full freezer that stays shut holds about two days, a half full one about one. {dbb-fdaemer}
+see: pp-out
+
+@dbb-ic-error
+stop: The machine stops to protect itself. The manual leaves the repair to a certified service agent. {dbb-hosim}
+see: dbb-ic-none
+
+@dbb-ic-none
+also: Dirty or blocked condenser :: The machine runs hot and shuts down :: Have it cleaned {dbb-iom}
+also: Not level :: It rocks or leans :: Level it {dbb-iom}
+stop: Do not keep switching a tripped breaker back on. {dbb-iom}
+see: dbb-ic-slow dbb-ic-error
+
+@dbb-ic-slow
+why: Hoshizaki's IM works in rooms from 45 to 100 F (7 to 38 C) and should not stand next to an oven or a grill. Ice-O-Matic machines make the most at about 70 F (21 C). {dbb-hosim dbb-iom}
+fix: The IM's air filter is due every two weeks. {dbb-hosim}
+
+@dbb-be-foam
+also: Glasses or pouring :: Only one bartender gets foam :: True lists a bad pour and dry glasses as causes {dbb-true}
+also: Worn tap :: Only one tap foams :: Have it changed {dbb-true}
+why: Micro Matic wants the beer at 36 to 38 F (about 2 to 3 C) the whole way to the glass. It says not to change the pressure to cure foam. {dbb-micro}
+stop: Pressure and gas are for trained people. {dbb-shcell}
+see: dbb-be-flat dbb-ga-hiss
+
+@dbb-be-flat
+also: Too cold :: It hardly makes a head :: Check the cooler {dbb-micro}
+also: Gas is shut off every night :: Flat on the first pours :: True lists that as a cause {dbb-true}
+see: dbb-be-foam
+
+@dbb-be-cloudy
+see: dbb-be-taste
+
+@dbb-be-taste
+see: dbb-be-cloudy dbb-be-flat
+
+@dbb-ga-alarm
+why: Hotel staff have died in cellars from this. The gas pushes out the air, and a few minutes is enough. {dbb-wsvgas}
+also: No alarm and people feel ill :: Heavy breathing, a feeling of suffocation or a headache :: Treat it as a leak and get out {dbb-shcell dbb-gn30}
+stop: Do not touch the alarm, and do not go in to look. {dbb-lancgas}
+see: dbb-ga-down fx-co-low
+
+@dbb-ga-down
+why: Two breaths of gas with no oxygen in it knock a person out. Many people have died trying to rescue somebody. {dbb-gn30}
+stop: Only trained and protected emergency people go in. {dbb-wsvgas}
+see: dbb-ga-alarm
+
+@dbb-ga-change
+why: UK guidance has a leak test on the joints at every change. {dbb-lancgas dbb-gn30}
+see: dbb-ga-hiss
+
+@dbb-ga-hiss
+also: You use more gas than normal :: Cylinders run out early :: That can be a slow leak. Tell the gas supplier {dbb-shcell}
+also: Frost on a cylinder :: White ice on the metal :: It is leaking. Do not touch it or go near it {dbb-shcell dbb-gn30}
+see: dbb-ga-alarm
+
+@dbb-gw-start
+also: No water comes in :: It runs dry :: Is the water supply on? {dbb-moyer}
+see: dbb-gw-dirty
+
+@dbb-gw-dirty
+also: Water is too cool :: Glasses come out greasy :: This maker wants 140 F (60 C) coming in {dbb-moyer}
+also: Detergent is not reaching it :: The bottle never gets emptier :: Refill it, straighten the tube and clean its screen {dbb-moyer}
+also: Lime :: White film :: Delime it as the manual says {dbb-moyer}
+see: dbb-gw-floor
+
+@dbb-wt-over
+also: Valve will not turn or you cannot find it :: Water keeps coming :: Take the tank lid off and lift the float, then shut the main {dbb-toilbv}
+fix: Use a plunger with a flange, and push for 15 to 20 seconds at a time. {dbb-toilbv}
+stop: Still coming up with the water off: it is sewage. Call a plumber at once. {dbb-toilbv}
+see: dbb-wt-sewage
+
+@dbb-wt-sewage
+why: One US county tells food places to throw out food it touched and to disinfect with a chlorine mix of 100 ppm. {dbb-sdsew}
+stop: Food service starts again once the repair is done, the drains run and everything it touched is clean. {dbb-sdsew}
+see: dbb-wt-over
+
+@dbb-wt-ceiling
+fix: After the main tap is off, turn the water heater off and open the taps. {dbb-calder}
+see: po-rcd-wet
+
+@dbb-wt-mice
+why: They walk over surfaces at night, so clean before you open and not only after you close. {dbb-lancrod}
+fix: Empty the bins after closing. Look each day for droppings, chewed food and new holes. {dbb-lancrod}
+
+@dbb-wt-roach
+fix: Fix the leaky tap. They need water. {dbb-epacock}
+
+@dbb-lp-id
+why: Police in Northern Ireland do not hand passports back themselves. They send every one to the passport office. {dbb-psni}
+
+@dbb-tm-dst
+why: Dates differ by country. In the United States it is the second Sunday in March and the first Sunday in November, at 2 in the morning. Hawaii and most of Arizona do not change. {dbb-nistdst}
+see: dbb-tm-win dbb-tm-phone
+
+@dbb-tm-nye
+why: time.gov allows for the delay of your connection and prints how far off the device is. {dbb-timegov}
+also: Following a stream :: The room shouts late :: A stream arrives after the real time. Use the clock {dbb-ytlat}
+see: dbb-tm-stream dbb-tm-secs
+
+@dbb-tm-stream
+why: YouTube has normal, low and ultra low latency. A shorter delay gives viewers more buffering. {dbb-ytlat}
+see: dbb-tm-nye
+
+@acc-df-aid
+also: Earwax :: The earpiece used to fit well and has started to whistle :: A professional looks. Do not dig it out, that pushes it deeper {acc-kent acc-signia}
+also: Volume is up too high :: It stops when they turn down :: Leave it lower {acc-widex}
+also: Old or loose earpiece :: It happens everywhere :: The clinic fits a new one {acc-widex}
+see: acc-df-loop
+
+@acc-df-loop
+also: The loop has a fault :: Other loop users hear nothing either :: Have it checked and serviced {acc-rnidloop}
+see: tlk-lp-none tlk-lp-test
+
+@acc-df-auracast
+why: A Bluetooth broadcast that any number of hearing aids, earbuds or headphones can join. {acc-aurven}
+see: acc-df-aurapass acc-df-loop
+
+@acc-df-captioner
+why: They type every word, and they add sounds such as laughter. Do not ask them to leave a joke out. Deaf guests get what everybody gets. {acc-rnidev}
+see: tlk-tm-cap acc-df-lyrics
+
+@acc-df-lyrics
+fix: Make one slideshow for the whole night. Put the act's name and the song title on slides too. {acc-aiediy}
+fix: Say on the event page that you do it. {acc-aiediy}
+
+@acc-df-terp
+fix: Tell them about odd words and short forms early. They may not know the jargon. {acc-rnidev}
+see: acc-df-terptalk
+
+@acc-bl-dog
+why: UK groups give the dogs coats in different colors: burgundy for hearing dogs, a white harness for guide dogs. {acc-rnidev}
+stop: Refusing is unlawful in Great Britain except in the rarest cases. In the United States the dog can generally go where the public goes. {acc-ehrcpdf acc-adasvc}
+see: acc-bl-dogus acc-bl-dogid
+
+@acc-bl-dogout
+why: Those are the only two reasons in the US rules. {acc-adasvc}
+see: acc-bl-allergy
+
+@acc-wh-step
+fix: Tell people before they come: how high the step is and if there is a handrail. A photo helps. {acc-camden}
+see: acc-wh-steep acc-wh-carry
+
+@acc-wh-steep
+why: One step of 6 inches (15 cm) needs 6 feet (1.8 m) of ramp at 1 in 12. {acc-adastd}
+fix: US rules allow 30 inches (76 cm) of rise before a level landing. {acc-adastd acc-adanet}
+see: acc-wh-step
+
+@acc-wh-cable
+see: bd-floor acc-wh-blocked
+
+@acc-wh-view
+fix: The US rule for a seated room: 4 wheelchair spaces for 51 to 150 seats, 5 for 151 to 300, 6 for 301 to 500. {acc-adastd}
+fix: Not one spot for all. A deaf guest needs to see the captions or the interpreter. {acc-euan}
+see: acc-df-terp
+
+@acc-wh-toilet
+fix: Check it is in working order when you book the room. Staff should know what to do when its alarm goes. {acc-aiediy acc-camden}
+
+@acc-lt-rate
+why: The Epilepsy Society says 3 to 30 a second is the common range and some people react up to 60. It says UK law does not cover strobe lights, and that Great Britain's safety regulator recommends 4 a second or fewer in clubs. {acc-epsocpdf}
+why: A dark room, a very bright light and one that fills the view all raise the risk. {acc-epsocpdf acc-epact}
+see: on-strobe-ill on-seizure acc-lt-many
+
+@acc-lt-led
+why: Epilepsy Action says the risk goes up when flashing fills at least a tenth of what a person can see, or lasts half a second or more. {acc-epact}
+fix: Watch jumps from strong red to a very different color such as blue. {acc-epact}
+see: acc-lt-rate
+
+@acc-lt-sign
+fix: An Australian state guide adds smoke, loud noise and other effects to the list to announce. {acc-faramp}
+see: on-strobe-ask
+
+@acc-lt-caught
+why: With one eye covered the effect is weaker. Closing the eyes can make a flicker of its own. {acc-epact acc-epsocpdf}
+see: on-strobe-ill on-seizure
+
+@acc-qt-over
+fix: Ask what would help. Cut the question to a word or two. {acc-nasth}
+fix: Skip jokes and sayings. They can confuse. {acc-nasth}
+see: acc-qt-room pp-panic
+
+@acc-qt-room
+fix: Water, books, something to fiddle with. Away from the crowd. {acc-aiediy acc-nasenv}
+see: acc-qt-none
+
+@acc-hc-insulin
+why: A writer with type 1 diabetes tells of a club that locked their insulin in a room. They need insulin, something sugary and a meter with them the whole time. {acc-attack}
+why: Low blood sugar can lead to confusion, seizures and passing out in a short time. A person who needs sugar cannot stand in a bar queue for it. {acc-attack}
+see: acc-hc-pen
+
+@acc-hc-pace
+see: dbb-dr-person
+
+@acc-hc-seat
+fix: Make sure all staff know how it works. {acc-aiediy}
+see: acc-hc-pa
+
+@acc-ev-plan
+why: When the fire service arrives it takes over the lifts, and nobody else can call them. Some buildings have an evacuation lift made for this. {acc-moe}
+stop: Nobody carries a person down stairs, in a chair or by hand, without training for it. {acc-moe}
+see: acc-ev-refuge acc-ev-chair
+
+@acc-ev-refuge
+why: The plan has to work without the fire service. {acc-moe}
+see: acc-ev-plan
+
+@acc-ev-deaf
+fix: Vibrating pagers exist for this. Test them often. {acc-moe}
+fix: A beacon may not stand out where other lights flash. Name one person who goes to tell them. {acc-moe}
+see: acc-ev-blind
+
+@acc-dj-ask
+fix: Give them more time for the soundcheck. {acc-aiediy}
+see: acc-dj-table acc-dj-stage
+
+@acc-dj-voice
+why: The app speaks through the headphones, apart from the main mix, when the interface has separate outputs. {acc-djmagvo}
+also: Labels are read late :: Changing an effect takes seconds to announce :: Users on a blind Mac forum report it {acc-avdjay}
+fix: Hotspots in VoiceOver can read tempo or time left on a key press. {acc-avdjay}
+see: acc-dj-compact acc-dj-speech

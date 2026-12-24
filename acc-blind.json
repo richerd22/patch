@@ -1,0 +1,222 @@
+[
+ {
+  "id": "acc-bl-guide",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-guide",
+  "symptom": "How to help a blind guest find the bar or a seat",
+  "likely_cause": "-",
+  "first_try": "Say who you are and ask if they want help, and how",
+  "next_try": "Say steps before you reach them, and up or down. Tell them when you leave",
+  "sources": [
+   {
+    "title": "RNIB: guiding a blind or partially sighted person",
+    "url": "https://www.rnib.org.uk/living-with-sight-loss/supporting-others/guiding-a-blind-or-partially-sighted-person/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-bl-seat",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-seat",
+  "symptom": "Showing a blind guest to a chair",
+  "likely_cause": "-",
+  "first_try": "Put their hand on the back of the chair",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RNIB: guiding a blind or partially sighted person",
+    "url": "https://www.rnib.org.uk/living-with-sight-loss/supporting-others/guiding-a-blind-or-partially-sighted-person/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-bl-signs",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-signs",
+  "symptom": "Guests cannot find the toilets or the exit in the dark",
+  "likely_cause": "Signs are unlit or low contrast",
+  "first_try": "Light the signs. Strong contrast between letters and background",
+  "next_try": "Look for them from different places in the room",
+  "sources": [
+   {
+    "title": "Euan's Guide: Top tips for music venues",
+    "url": "https://www.euansguide.com/campaigns/top-tips-for-music-venues",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-bl-poster",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-poster",
+  "symptom": "Flyer or menu cannot be read",
+  "likely_cause": "Text over a picture, small or thin type",
+  "first_try": "Plain letters, large, high contrast, nothing behind them",
+  "next_try": "Put the same text on the website, so a screen reader can say it",
+  "sources": [
+   {
+    "title": "Attitude is Everything: DIY Access Guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-bl-dog",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-dog",
+  "symptom": "Guest arrives with a guide dog or assistance dog",
+  "likely_cause": "-",
+  "first_try": "Let them in. Do not call, pet or distract the dog",
+  "next_try": "Offer a bowl of water. An Australian state guide plans a toilet area for dogs too",
+  "sources": [
+   {
+    "title": "EHRC: Assistance dogs, a guide for all businesses",
+    "url": "https://assistancedogsinternational.org/clientuploads/Access%20Laws/assistance-dogs-a-guide-for-all-businesses.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "RNID: Accessible events",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NSW Government: Accessibility when planning an event",
+    "url": "https://www.nsw.gov.au/departments-and-agencies/premiers-department/community-engagement/event-starter-guide/accessibility",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "UK groups give the dogs coats in different colors: burgundy for hearing dogs, a white harness for guide dogs."
+  ],
+  "see_rows": [
+   "acc-bl-dogus",
+   "acc-bl-dogid"
+  ],
+  "when_to_stop": [
+   "Refusing is unlawful in Great Britain except in the rarest cases. In the United States the dog can generally go where the public goes."
+  ],
+  "more_sources": [
+   "https://rnid.org.uk/employers-and-professionals/accessible-events/",
+   "https://assistancedogsinternational.org/clientuploads/Access%20Laws/assistance-dogs-a-guide-for-all-businesses.pdf",
+   "https://www.ada.gov/resources/service-animals-2010-requirements/"
+  ]
+ },
+ {
+  "id": "acc-bl-dogus",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-dogus",
+  "symptom": "United States: what may we ask about a service dog?",
+  "likely_cause": "-",
+  "first_try": "Is the dog required because of a disability? What task is it trained to do?",
+  "next_try": "Nothing else. No papers, no demonstration, no question about the disability",
+  "sources": [
+   {
+    "title": "ADA.gov: ADA requirements, service animals",
+    "url": "https://www.ada.gov/resources/service-animals-2010-requirements/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-bl-dogid",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-dogid",
+  "symptom": "Dog has no harness, vest or ID",
+  "likely_cause": "Not every dog has one",
+  "first_try": "Great Britain and the United States: the law does not require one",
+  "next_try": "Attitude is Everything, a UK charity, suggests asking for proof ahead. The regulator says ID is not a legal need",
+  "sources": [
+   {
+    "title": "EHRC: Assistance dogs, a guide for all businesses",
+    "url": "https://assistancedogsinternational.org/clientuploads/Access%20Laws/assistance-dogs-a-guide-for-all-businesses.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADA.gov: ADA requirements, service animals",
+    "url": "https://www.ada.gov/resources/service-animals-2010-requirements/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Attitude is Everything: Access Starts Online, venue guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/Access-Starts-Online-Venue-Guide.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-bl-allergy",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-allergy",
+  "symptom": "Someone in the room is allergic to dogs, or afraid of them",
+  "likely_cause": "-",
+  "first_try": "Keep the person with the allergy and the dog apart",
+  "next_try": "United States: neither is a reason to refuse. Great Britain: that somebody might be allergic is not one",
+  "sources": [
+   {
+    "title": "EHRC: Assistance dogs, a guide for all businesses",
+    "url": "https://assistancedogsinternational.org/clientuploads/Access%20Laws/assistance-dogs-a-guide-for-all-businesses.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADA.gov: ADA requirements, service animals",
+    "url": "https://www.ada.gov/resources/service-animals-2010-requirements/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-bl-dogout",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-dogout",
+  "symptom": "Service dog barks at people or makes a mess",
+  "likely_cause": "-",
+  "first_try": "United States: ask the owner to get it under control",
+  "next_try": "If they cannot, or it is not housebroken, the dog can go out. The person can still stay",
+  "sources": [
+   {
+    "title": "ADA.gov: ADA requirements, service animals",
+    "url": "https://www.ada.gov/resources/service-animals-2010-requirements/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Those are the only two reasons in the US rules."
+  ],
+  "see_rows": [
+   "acc-bl-allergy"
+  ],
+  "more_sources": [
+   "https://www.ada.gov/resources/service-animals-2010-requirements/"
+  ]
+ },
+ {
+  "id": "acc-bl-emotion",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-bl-emotion",
+  "symptom": "Emotional support animal at the door",
+  "likely_cause": "It gives comfort and is not trained for a task",
+  "first_try": "United States: it is not a service animal under the ADA",
+  "next_try": "State and local rules can go further. Ask yours",
+  "sources": [
+   {
+    "title": "ADA.gov: ADA requirements, service animals",
+    "url": "https://www.ada.gov/resources/service-animals-2010-requirements/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

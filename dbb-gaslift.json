@@ -1,0 +1,349 @@
+[
+ {
+  "id": "dbb-gs-smell",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-gs-smell",
+  "symptom": "Smell of gas or rotten eggs in the building",
+  "likely_cause": "A gas leak",
+  "first_try": "No flames, no switches on or off, no phone near it. Doors and windows open, people out",
+  "next_try": "Call the gas emergency line from outside. Do not go in a cellar",
+  "sources": [
+   {
+    "title": "Connecticut PURA: What to do if you smell natural gas",
+    "url": "https://portal.ct.gov/pura/gas-pipeline-safety/what-to-do-if--you-smell-natural-gas",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "SGN: What to do if you smell gas",
+    "url": "https://sgn.co.uk/smellgas",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Gas Networks Ireland: Do you smell gas?",
+    "url": "https://www.gasnetworks.ie/home/safety/do-you-smell-gas",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-gs-co"
+  ],
+  "more_to_try": [
+   "Turn the gas off at the meter, unless the meter is in a cellar.",
+   "Once it is off for safety, do not turn it back on. The gas company does that."
+  ],
+  "when_to_stop": [
+   "Nobody goes back in until the gas company says it is safe."
+  ],
+  "more_sources": [
+   "https://www.nationalgas.com/en/node/256",
+   "https://sgn.co.uk/smellgas",
+   "https://portal.ct.gov/pura/gas-pipeline-safety/what-to-do-if--you-smell-natural-gas"
+  ]
+ },
+ {
+  "id": "dbb-gs-co",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-gs-co",
+  "symptom": "Carbon monoxide alarm sounds",
+  "likely_cause": "A gas appliance may be faulty",
+  "first_try": "Appliances off, doors and windows open, everyone out at once",
+  "next_try": "Call the gas emergency line. Get medical help at once. You may not know that it has affected you",
+  "sources": [
+   {
+    "title": "National Gas: Emergency contacts",
+    "url": "https://www.nationalgas.com/en/node/256",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It can kill. Signs are headache, dizziness, feeling sick, short breath and sleepiness."
+  ],
+  "see_rows": [
+   "dbb-ht-in",
+   "dbb-gs-smell"
+  ],
+  "when_to_stop": [
+   "Do not go back in. Wait for the emergency services. Fresh air alone is not treatment, so get medical help."
+  ],
+  "more_sources": [
+   "https://www.nationalgas.com/en/node/256"
+  ]
+ },
+ {
+  "id": "dbb-ht-in",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ht-in",
+  "symptom": "Patio heater is burning indoors or in a tent",
+  "likely_cause": "It is made for outdoor use only",
+  "first_try": "Shut it off and get people out",
+  "next_try": "Fire and carbon monoxide are both dangers. Headache, nausea or dizziness: get medical help at once",
+  "sources": [
+   {
+    "title": "TSSA: patio heater safety",
+    "url": "https://www.brampton.ca:443/EN/Business/Licensing/Documents/TSSA%20Patio%20Heater%20Safety%20Guidelines.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Propane Education and Research Council: patio heater safety",
+    "url": "https://propane.com/safety/patio-heater-safety/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "National Gas: Emergency contacts",
+    "url": "https://www.nationalgas.com/en/node/256",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The safety authority in Ontario, Canada counts a tent as an enclosed space. Carbon monoxide can poison people in it."
+  ],
+  "see_rows": [
+   "dbb-gs-co",
+   "odv-te-heater"
+  ],
+  "when_to_stop": [
+   "Do not go back in. Fresh air alone is not treatment for carbon monoxide."
+  ],
+  "more_sources": [
+   "https://www.brampton.ca:443/EN/Business/Licensing/Documents/TSSA%20Patio%20Heater%20Safety%20Guidelines.pdf",
+   "https://www.nationalgas.com/en/node/256"
+  ]
+ },
+ {
+  "id": "dbb-ht-move",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ht-move",
+  "symptom": "Patio heater is in the way of an exit",
+  "likely_cause": "-",
+  "first_try": "Shut it off, let it cool, then move it",
+  "next_try": "One guide says at least 5 feet (1.5 m) from exits, away from where people walk",
+  "sources": [
+   {
+    "title": "TSSA: patio heater safety",
+    "url": "https://www.brampton.ca:443/EN/Business/Licensing/Documents/TSSA%20Patio%20Heater%20Safety%20Guidelines.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Propane Education and Research Council: patio heater safety",
+    "url": "https://propane.com/safety/patio-heater-safety/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-ht-smell",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ht-smell",
+  "symptom": "Smell of gas at a patio heater",
+  "likely_cause": "A leak",
+  "first_try": "Do not light it",
+  "next_try": "Someone trained checks the hose and fittings before it is used",
+  "sources": [
+   {
+    "title": "Propane Education and Research Council: patio heater safety",
+    "url": "https://propane.com/safety/patio-heater-safety/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "TSSA: patio heater safety",
+    "url": "https://www.brampton.ca:443/EN/Business/Licensing/Documents/TSSA%20Patio%20Heater%20Safety%20Guidelines.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-gs-smell"
+  ],
+  "when_to_stop": [
+   "Bubbles in soapy water on a joint mean a leak. If tightening does not stop it, a certified technician repairs it."
+  ],
+  "more_sources": [
+   "https://www.brampton.ca:443/EN/Business/Licensing/Documents/TSSA%20Patio%20Heater%20Safety%20Guidelines.pdf"
+  ]
+ },
+ {
+  "id": "dbb-ht-store",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ht-store",
+  "symptom": "Patio heater goes inside overnight",
+  "likely_cause": "-",
+  "first_try": "Take the gas cylinder off first",
+  "next_try": "Cylinders stay outdoors, upright, in a locked cage",
+  "sources": [
+   {
+    "title": "TSSA: patio heater safety",
+    "url": "https://www.brampton.ca:443/EN/Business/Licensing/Documents/TSSA%20Patio%20Heater%20Safety%20Guidelines.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-lf-stuck",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lf-stuck",
+  "symptom": "People are stuck in the lift (elevator)",
+  "likely_cause": "It stopped between floors",
+  "first_try": "Talk to them. Say help is coming, stay inside, stay away from the doors",
+  "next_try": "Call the lift company and say people are trapped. Do not open any doors",
+  "sources": [
+   {
+    "title": "Schindler Ireland: tips for riders, emergency situations",
+    "url": "https://www.schindler.com/ie/internet/en/about-schindler-ireland/safety/tips-for-riders.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "New York City Buildings: elevator safety",
+    "url": "https://www.nyc.gov/site/buildings/safety/elevator-safety.page",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "There is plenty of air in a lift. The danger is getting out between floors."
+  ],
+  "see_rows": [
+   "dbb-lf-ill",
+   "dbb-lf-me"
+  ],
+  "more_to_try": [
+   "Ask them to check that nobody pressed the stop switch.",
+   "Tell them when the engineer is due, and stay where they can hear you."
+  ],
+  "when_to_stop": [
+   "Do not open the lift doors. Only trained people do that."
+  ],
+  "more_sources": [
+   "https://www.schindler.com/ie/internet/en/about-schindler-ireland/safety/tips-for-riders.html",
+   "https://www.livewest.co.uk/sites/default/files/2026-03/Passenger%20Lift%20Entrapment%20Guidelines.pdf",
+   "https://www.hse.gov.uk/safetybulletins/liftingplatforms.htm"
+  ]
+ },
+ {
+  "id": "dbb-lf-ill",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lf-ill",
+  "symptom": "Someone stuck in the lift is ill or panicking badly",
+  "likely_cause": "-",
+  "first_try": "Call your local emergency number",
+  "next_try": "Call the lift company too, and say how many people are in there. Keep talking to them",
+  "sources": [
+   {
+    "title": "LiveWest: passenger lift entrapment guidelines",
+    "url": "https://www.livewest.co.uk/sites/default/files/2026-03/Passenger%20Lift%20Entrapment%20Guidelines.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Schindler Ireland: tips for riders, emergency situations",
+    "url": "https://www.schindler.com/ie/internet/en/about-schindler-ireland/safety/tips-for-riders.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One lift company says the wait for its engineer can be up to 60 minutes. The fire service is for illness and extreme panic."
+  ],
+  "see_rows": [
+   "dbb-lf-stuck"
+  ],
+  "more_sources": [
+   "https://www.livewest.co.uk/sites/default/files/2026-03/Passenger%20Lift%20Entrapment%20Guidelines.pdf"
+  ]
+ },
+ {
+  "id": "dbb-lf-me",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lf-me",
+  "symptom": "I am stuck in the lift",
+  "likely_cause": "-",
+  "first_try": "Press the alarm or help button and wait. There is plenty of air",
+  "next_try": "Do not pry the doors or climb out. Stand or sit at the back",
+  "sources": [
+   {
+    "title": "Schindler Ireland: tips for riders, emergency situations",
+    "url": "https://www.schindler.com/ie/internet/en/about-schindler-ireland/safety/tips-for-riders.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "LiveWest: passenger lift entrapment guidelines",
+    "url": "https://www.livewest.co.uk/sites/default/files/2026-03/Passenger%20Lift%20Entrapment%20Guidelines.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "New York City Buildings: elevator safety",
+    "url": "https://www.nyc.gov/site/buildings/safety/elevator-safety.page",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "New York's building department says to ring the alarm, relax and wait. Too many people or jumping in a lift can stop it."
+  ],
+  "when_to_stop": [
+   "Do not climb out between floors. Wait for qualified help."
+  ],
+  "more_sources": [
+   "https://www.nyc.gov/site/buildings/safety/elevator-safety.page",
+   "https://www.schindler.com/ie/internet/en/about-schindler-ireland/safety/tips-for-riders.html"
+  ]
+ },
+ {
+  "id": "dbb-lf-key",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lf-key",
+  "symptom": "Someone has the key that opens the lift doors",
+  "likely_cause": "It is for a rescue by trained people",
+  "first_try": "Do not use it to keep a faulty lift going",
+  "next_try": "People have fallen down the shaft that way, and one died",
+  "sources": [
+   {
+    "title": "HSE: Safety bulletin on lifting platforms and passenger lifts",
+    "url": "https://www.hse.gov.uk/safetybulletins/liftingplatforms.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Great Britain's safety regulator put out a warning after staff used the release key day to day and people fell into the shaft."
+  ],
+  "see_rows": [
+   "dbb-lf-why"
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/safetybulletins/liftingplatforms.htm"
+  ]
+ },
+ {
+  "id": "dbb-lf-why",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-lf-why",
+  "symptom": "Lift will not move, nobody inside",
+  "likely_cause": "Something in the door track, or a switch at stop",
+  "first_try": "Look for a glass or a bit of trash that stops the door closing",
+  "next_try": "Check the stop switch is at run. Then the lift company",
+  "sources": [
+   {
+    "title": "Schindler Ireland: tips for riders, emergency situations",
+    "url": "https://www.schindler.com/ie/internet/en/about-schindler-ireland/safety/tips-for-riders.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "No power",
+    "how_to_tell": "Other things on that supply are off too",
+    "what_to_do": "A qualified person looks at the breaker"
+   }
+  ],
+  "see_rows": [
+   "dbb-lf-stuck"
+  ],
+  "more_sources": [
+   "https://www.schindler.com/ie/internet/en/about-schindler-ireland/safety/tips-for-riders.html"
+  ]
+ }
+]

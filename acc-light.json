@@ -1,0 +1,145 @@
+[
+ {
+  "id": "acc-lt-rate",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-lt-rate",
+  "symptom": "How fast can a strobe flash safely?",
+  "likely_cause": "No rate is safe for everybody. 3 a second already sets off seizures in some people",
+  "first_try": "Slower. UK advice for clubs is 4 flashes a second or fewer",
+  "next_try": "The worst band is 16 to 25 a second (Epilepsy Society), or 10 to 25 (Epilepsy Action)",
+  "sources": [
+   {
+    "title": "Epilepsy Society: Photosensitive epilepsy leaflet, April 2025",
+    "url": "https://epilepsysociety.org.uk/sites/default/files/2025-04/PhotosensitiveepilepsyApril2025.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epilepsy Action: Photosensitive epilepsy",
+    "url": "https://www.epilepsy.org.uk/?p=1833",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Epilepsy Society says 3 to 30 a second is the common range and some people react up to 60. It says UK law does not cover strobe lights, and that Great Britain's safety regulator recommends 4 a second or fewer in clubs.",
+   "A dark room, a very bright light and one that fills the view all raise the risk."
+  ],
+  "see_rows": [
+   "on-strobe-ill",
+   "on-seizure",
+   "acc-lt-many"
+  ],
+  "more_sources": [
+   "https://epilepsysociety.org.uk/sites/default/files/2025-04/PhotosensitiveepilepsyApril2025.pdf",
+   "https://www.epilepsy.org.uk/?p=1833"
+  ]
+ },
+ {
+  "id": "acc-lt-many",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-lt-many",
+  "symptom": "Several strobes run at once",
+  "likely_cause": "Flashes from several sources can add up to a faster rate. The Epilepsy Society says this of strings of festive lights",
+  "first_try": "Slow them, or use fewer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Epilepsy Society: Photosensitive epilepsy leaflet, April 2025",
+    "url": "https://epilepsysociety.org.uk/sites/default/files/2025-04/PhotosensitiveepilepsyApril2025.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-lt-led",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-lt-led",
+  "symptom": "Can an LED wall or a visual set off a seizure?",
+  "likely_cause": "Yes. Flashing pictures and patterns with strong contrast can do it too",
+  "first_try": "Take out fast flashes and strong black and white stripes",
+  "next_try": "It is worse when it is bright and fills more of the view",
+  "sources": [
+   {
+    "title": "Epilepsy Action: Photosensitive epilepsy",
+    "url": "https://www.epilepsy.org.uk/?p=1833",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Epilepsy Action says the risk goes up when flashing fills at least a tenth of what a person can see, or lasts half a second or more."
+  ],
+  "see_rows": [
+   "acc-lt-rate"
+  ],
+  "more_to_try": [
+   "Watch jumps from strong red to a very different color such as blue."
+  ],
+  "more_sources": [
+   "https://www.epilepsy.org.uk/?p=1833"
+  ]
+ },
+ {
+  "id": "acc-lt-sign",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-lt-sign",
+  "symptom": "What to write on the poster about strobes",
+  "likely_cause": "-",
+  "first_try": "Say there is strobe lighting, on the event page and at the door",
+  "next_try": "Attitude is Everything asks for no strobes at all, and a warning as the least you can do",
+  "sources": [
+   {
+    "title": "Attitude is Everything: Access Starts Online, venue guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/Access-Starts-Online-Venue-Guide.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NSW Government: Accessibility when planning an event",
+    "url": "https://www.nsw.gov.au/departments-and-agencies/premiers-department/community-engagement/event-starter-guide/accessibility",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "on-strobe-ask"
+  ],
+  "more_to_try": [
+   "An Australian state guide adds smoke, loud noise and other effects to the list to announce."
+  ],
+  "more_sources": [
+   "https://www.nsw.gov.au/departments-and-agencies/premiers-department/community-engagement/event-starter-guide/accessibility"
+  ]
+ },
+ {
+  "id": "acc-lt-caught",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-lt-caught",
+  "symptom": "Guest with photosensitive epilepsy is caught by a strobe",
+  "likely_cause": "-",
+  "first_try": "They cover one eye completely with a hand and turn away. They should not close their eyes",
+  "next_try": "They can leave the area too",
+  "sources": [
+   {
+    "title": "Epilepsy Action: Photosensitive epilepsy",
+    "url": "https://www.epilepsy.org.uk/?p=1833",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Epilepsy Society: Photosensitive epilepsy leaflet, April 2025",
+    "url": "https://epilepsysociety.org.uk/sites/default/files/2025-04/PhotosensitiveepilepsyApril2025.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With one eye covered the effect is weaker. Closing the eyes can make a flicker of its own."
+  ],
+  "see_rows": [
+   "on-strobe-ill",
+   "on-seizure"
+  ],
+  "more_sources": [
+   "https://www.epilepsy.org.uk/?p=1833",
+   "https://epilepsysociety.org.uk/sites/default/files/2025-04/PhotosensitiveepilepsyApril2025.pdf"
+  ]
+ }
+]

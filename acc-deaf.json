@@ -1,0 +1,321 @@
+[
+ {
+  "id": "acc-df-aid",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-aid",
+  "symptom": "Guest's hearing aid is whistling or howling",
+  "likely_cause": "Sound is leaking out of the ear and back into its microphone. A hat, a scarf or a hug can do it",
+  "first_try": "They take the hat or scarf off, or push the earpiece further in",
+  "next_try": "They turn the aid down. If it keeps on, their hearing clinic",
+  "sources": [
+   {
+    "title": "Signia: what to do if your hearing aid starts whistling",
+    "url": "https://www.signia.net/en/blog/global/2018-10-24-what-to-do-if-your-hearing-aid-starts-whistling/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Widex: 5 reasons why your hearing aids are whistling",
+    "url": "https://www.widex.com/en/blog/global/5-reasons-why-your-hearing-aids-are-whistling/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Earwax",
+    "how_to_tell": "The earpiece used to fit well and has started to whistle",
+    "what_to_do": "A professional looks. Do not dig it out, that pushes it deeper"
+   },
+   {
+    "cause": "Volume is up too high",
+    "how_to_tell": "It stops when they turn down",
+    "what_to_do": "Leave it lower"
+   },
+   {
+    "cause": "Old or loose earpiece",
+    "how_to_tell": "It happens everywhere",
+    "what_to_do": "The clinic fits a new one"
+   }
+  ],
+  "see_rows": [
+   "acc-df-loop"
+  ],
+  "more_sources": [
+   "https://www.kentcht.nhs.uk/leaflet/hearing-aid-feedback/",
+   "https://www.signia.net/en/blog/global/2018-10-24-what-to-do-if-your-hearing-aid-starts-whistling/",
+   "https://www.widex.com/en/blog/global/5-reasons-why-your-hearing-aids-are-whistling/"
+  ]
+ },
+ {
+  "id": "acc-df-loop",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-loop",
+  "symptom": "Guest with hearing aids gets nothing from the hearing loop",
+  "likely_cause": "The aid is not on its loop setting, or nobody switched the loop on",
+  "first_try": "Switch the loop on, then ask them to change program",
+  "next_try": "Some aids need the loop setting turned on by a hearing clinic",
+  "sources": [
+   {
+    "title": "RNID: Accessible events",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "RNID: Auracast report",
+    "url": "https://developer.rnid.org.uk/wp-content/uploads/2025/02/Final-Auracast-Report-110225.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The loop has a fault",
+    "how_to_tell": "Other loop users hear nothing either",
+    "what_to_do": "Have it checked and serviced"
+   }
+  ],
+  "see_rows": [
+   "tlk-lp-none",
+   "tlk-lp-test"
+  ],
+  "more_sources": [
+   "https://rnid.org.uk/employers-and-professionals/providing-communication-support/hearing-loops/"
+  ]
+ },
+ {
+  "id": "acc-df-harsh",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-harsh",
+  "symptom": "Hearing loop user winces, or says it is distorted",
+  "likely_cause": "Microphone too close, or somebody is shouting",
+  "first_try": "Talk at your normal level and pace, with the mic a bit further off",
+  "next_try": "Ask them how it is now",
+  "sources": [
+   {
+    "title": "RNID: Accessible events",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-df-auracast",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-auracast",
+  "symptom": "Can we put Auracast in instead of a hearing loop?",
+  "likely_cause": "It is new, and guests need hearing aids or earbuds that can receive it",
+  "first_try": "Keep the loop. RNID thinks the change could take up to 10 years",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RNID: Auracast report",
+    "url": "https://developer.rnid.org.uk/wp-content/uploads/2025/02/Final-Auracast-Report-110225.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A Bluetooth broadcast that any number of hearing aids, earbuds or headphones can join."
+  ],
+  "see_rows": [
+   "acc-df-aurapass",
+   "acc-df-loop"
+  ],
+  "more_sources": [
+   "https://www.bluetooth.com/blog/auracast-broadcast-audio-will-transform-listening-experiences-for-those-using-hearing-aids"
+  ]
+ },
+ {
+  "id": "acc-df-aurapass",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-aurapass",
+  "symptom": "Guest sees the Auracast broadcast and cannot join",
+  "likely_cause": "It may be encrypted, so it needs a password",
+  "first_try": "Find out who set the password, and decide how guests get it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RNID: Auracast report",
+    "url": "https://developer.rnid.org.uk/wp-content/uploads/2025/02/Final-Auracast-Report-110225.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-df-order",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-order",
+  "symptom": "Deaf guest and bar staff cannot understand each other",
+  "likely_cause": "Noise makes speech hard to follow, and lipreading needs light and an open view of your mouth",
+  "first_try": "Face them, light on your face, talk at your normal pace. Say it another way if it fails",
+  "next_try": "Type it on a phone, or use pen and paper",
+  "sources": [
+   {
+    "title": "RNID: Accessible events",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "RNID: Accessible venues",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-venues/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Camden Council: Accessibility pledge guidance",
+    "url": "https://www.camden.gov.uk/documents/d/guest/camden-accessibility-pledge-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-df-phone",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-phone",
+  "symptom": "Quick captions for one conversation at the door",
+  "likely_cause": "-",
+  "first_try": "Google Live Transcribe on an Android phone. Hold the phone close to whoever talks",
+  "next_try": "It needs internet unless the language is an offline one. They can type back",
+  "sources": [
+   {
+    "title": "Google: use Live Transcribe",
+    "url": "https://support.google.com/accessibility/android/answer/9158064",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-df-terp",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-terp",
+  "symptom": "Sign language interpreter cannot be seen in the dark",
+  "likely_cause": "-",
+  "first_try": "Keep a light on them. People need to see their face",
+  "next_try": "Put them where people have a clear view of them and of the performer",
+  "sources": [
+   {
+    "title": "Euan's Guide: Top tips for music venues",
+    "url": "https://www.euansguide.com/campaigns/top-tips-for-music-venues",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "RNID: Accessible venues",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-venues/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "acc-df-terptalk"
+  ],
+  "more_to_try": [
+   "Tell them about odd words and short forms early. They may not know the jargon."
+  ],
+  "more_sources": [
+   "https://rnid.org.uk/employers-and-professionals/accessible-events/"
+  ]
+ },
+ {
+  "id": "acc-df-terptalk",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-terptalk",
+  "symptom": "Talking to a deaf guest through an interpreter",
+  "likely_cause": "-",
+  "first_try": "Look at the guest and talk to the guest",
+  "next_try": "Do not say tell him or tell her",
+  "sources": [
+   {
+    "title": "RNID: Accessible events",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-df-captioner",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-captioner",
+  "symptom": "Live captioner keeps missing words",
+  "likely_cause": "They cannot hear, people talk over each other, or it is full of jargon",
+  "first_try": "Make sure they can hear every mic. One person talks at a time",
+  "next_try": "Give them names and odd words before the show",
+  "sources": [
+   {
+    "title": "RNID: Accessible events",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "They type every word, and they add sounds such as laughter. Do not ask them to leave a joke out. Deaf guests get what everybody gets."
+  ],
+  "see_rows": [
+   "tlk-tm-cap",
+   "acc-df-lyrics"
+  ],
+  "more_sources": [
+   "https://rnid.org.uk/employers-and-professionals/accessible-events/"
+  ]
+ },
+ {
+  "id": "acc-df-lyrics",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-lyrics",
+  "symptom": "Captions for a band or a singer with no budget",
+  "likely_cause": "-",
+  "first_try": "Laptop, slideshow, TV on stage. The act writes the lyric slides in set order",
+  "next_try": "One person clicks through during the set",
+  "sources": [
+   {
+    "title": "Attitude is Everything: DIY Access Guide",
+    "url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Make one slideshow for the whole night. Put the act's name and the song title on slides too.",
+   "Say on the event page that you do it."
+  ],
+  "more_sources": [
+   "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/DIY-Access-Guide-print.pdf"
+  ]
+ },
+ {
+  "id": "acc-df-announce",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-announce",
+  "symptom": "Deaf guests miss what is said on the mic",
+  "likely_cause": "Nothing shows it in writing",
+  "first_try": "Put the same words on a screen, in plain language",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RNID: Accessible venues",
+    "url": "https://rnid.org.uk/employers-and-professionals/accessible-venues/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "acc-df-feel",
+  "url": "https://patch.cold.fyi/guests-and-access/#acc-df-feel",
+  "symptom": "Deaf guests want to feel the music",
+  "likely_cause": "-",
+  "first_try": "Ask them what works for them",
+  "next_try": "An Australian state guide says haptic vests help people take part",
+  "sources": [
+   {
+    "title": "Euan's Guide: Top tips for music venues",
+    "url": "https://www.euansguide.com/campaigns/top-tips-for-music-venues",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NSW Government: Accessibility when planning an event",
+    "url": "https://www.nsw.gov.au/departments-and-agencies/premiers-department/community-engagement/event-starter-guide/accessibility",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

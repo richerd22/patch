@@ -1,0 +1,232 @@
+[
+ {
+  "id": "dbb-ac-hot",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ac-hot",
+  "symptom": "Air conditioning is on and the room is still hot",
+  "likely_cause": "Dirty filter, blocked air, or a door is standing open",
+  "first_try": "Shut doors and windows. Clear anything in front of the units",
+  "next_try": "Clean the filters",
+  "sources": [
+   {
+    "title": "Daikin: FTXJ operation manual",
+    "url": "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mitsubishi Electric: MSZ-A operating instructions",
+    "url": "https://inspectapedia.com/aircond/MItsubishi-Operating-Instructions-MSZ-A09-12-15-17NA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "ECONO is on",
+    "how_to_tell": "The Daikin runs weak and quiet",
+    "what_to_do": "Turn it off"
+   },
+   {
+    "cause": "Airflow is low",
+    "how_to_tell": "You feel little at the vent",
+    "what_to_do": "Look at the airflow setting"
+   }
+  ],
+  "see_rows": [
+   "dbb-ac-lamp",
+   "on-heat"
+  ],
+  "more_sources": [
+   "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf"
+  ]
+ },
+ {
+  "id": "dbb-ac-wait",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ac-wait",
+  "symptom": "Air conditioner does nothing after a restart or a power cut",
+  "likely_cause": "It waits about 3 minutes to protect itself",
+  "first_try": "Give it 3 minutes before you press anything else",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Daikin: FTXJ operation manual",
+    "url": "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mitsubishi Electric: MSZ-A operating instructions",
+    "url": "https://inspectapedia.com/aircond/MItsubishi-Operating-Instructions-MSZ-A09-12-15-17NA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-ac-drip",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ac-drip",
+  "symptom": "Air conditioner drips on the booth or the decks",
+  "likely_cause": "Very humid room, dirty filter or a blocked drain",
+  "first_try": "Move the gear. Nothing electrical belongs under it",
+  "next_try": "Close doors to wet air. Then call for service",
+  "sources": [
+   {
+    "title": "Daikin: FTXJ operation manual",
+    "url": "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mitsubishi Electric: MSZ-A operating instructions",
+    "url": "https://inspectapedia.com/aircond/MItsubishi-Operating-Instructions-MSZ-A09-12-15-17NA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mitsubishi says water can form above about 80 percent humidity, and when doors or windows stand open."
+  ],
+  "other_causes": [
+   {
+    "cause": "Drip from the outdoor unit",
+    "how_to_tell": "It is outside",
+    "what_to_do": "Daikin calls that normal"
+   },
+   {
+    "cause": "Blowing down for hours",
+    "how_to_tell": "Cool or dry mode",
+    "what_to_do": "The Mitsubishi moves its vane by itself after an hour to stop drips. Leave it"
+   }
+  ],
+  "see_rows": [
+   "dbb-ac-mist"
+  ],
+  "when_to_stop": [
+   "Daikin says to call for service when water comes from the indoor unit."
+  ],
+  "more_sources": [
+   "https://inspectapedia.com/aircond/MItsubishi-Operating-Instructions-MSZ-A09-12-15-17NA.pdf",
+   "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf"
+  ]
+ },
+ {
+  "id": "dbb-ac-mist",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ac-mist",
+  "symptom": "Mist or fog comes out of the air conditioner",
+  "likely_cause": "Cold air meets damp air",
+  "first_try": "Leave it. The Daikin manual calls it normal",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Daikin: FTXJ operation manual",
+    "url": "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-ac-lamp",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ac-lamp",
+  "symptom": "Daikin air conditioner stopped and its lamp flashes",
+  "likely_cause": "Dirty filter or something blocking the air",
+  "first_try": "Clean the filters. Breaker off, clear the units, breaker on",
+  "next_try": "Still flashing: call the shop that sold it",
+  "sources": [
+   {
+    "title": "Daikin: FTXJ operation manual",
+    "url": "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-ac-burn"
+  ],
+  "when_to_stop": [
+   "A breaker that trips again and again, or a lamp that keeps flashing, goes to the dealer."
+  ],
+  "more_sources": [
+   "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf"
+  ]
+ },
+ {
+  "id": "dbb-ac-burn",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ac-burn",
+  "symptom": "Burning smell from the air conditioner",
+  "likely_cause": "Fault",
+  "first_try": "Switch it off, then its breaker",
+  "next_try": "Leave it off. Call the dealer",
+  "sources": [
+   {
+    "title": "Daikin: FTXJ operation manual",
+    "url": "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mitsubishi Electric: MSZ-A operating instructions",
+    "url": "https://inspectapedia.com/aircond/MItsubishi-Operating-Instructions-MSZ-A09-12-15-17NA.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-ac-lamp"
+  ],
+  "when_to_stop": [
+   "Do not try to repair it. Keeping it on can end in shock or fire."
+  ],
+  "more_sources": [
+   "https://www.daikin.fr/content/dam/document-library/operation-manuals/ac/split/ftxj-ms/FTXJ20-50MW,FTXJ20-50MS_3PEN393186-9Y_Operation%20manual_English.pdf",
+   "https://inspectapedia.com/aircond/MItsubishi-Operating-Instructions-MSZ-A09-12-15-17NA.pdf"
+  ]
+ },
+ {
+  "id": "dbb-ac-stuffy",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ac-stuffy",
+  "symptom": "Room is stuffy",
+  "likely_cause": "Not enough fresh air. A CO2 reading that stays over 1,500 ppm says so",
+  "first_try": "Let outside air in. High windows make fewer drafts",
+  "next_try": "Hold the meter at head height, more than 50 cm from anyone",
+  "sources": [
+   {
+    "title": "HSE: Using CO2 monitors",
+    "url": "https://www.hse.gov.uk/ventilation/using-co2-monitors.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Ventilation, keeping a comfortable temperature",
+    "url": "https://www.hse.gov.uk/ventilation/keeping-a-comfortable-temperature.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Close to people the meter reads too high, because their breath is full of it. Keep it away from doors, windows and vents too."
+  ],
+  "see_rows": [
+   "dbb-ac-fans"
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/ventilation/using-co2-monitors.htm"
+  ]
+ },
+ {
+  "id": "dbb-ac-fans",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ac-fans",
+  "symptom": "Fans are on and the air is no better",
+  "likely_cause": "Fans move air. They do not bring fresh air in",
+  "first_try": "Open something to the outside",
+  "next_try": "Fans help once the room is ventilated",
+  "sources": [
+   {
+    "title": "HSE: Ventilation, keeping a comfortable temperature",
+    "url": "https://www.hse.gov.uk/ventilation/keeping-a-comfortable-temperature.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

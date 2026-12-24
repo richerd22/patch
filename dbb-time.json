@@ -1,0 +1,151 @@
+[
+ {
+  "id": "dbb-tm-dst",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tm-dst",
+  "symptom": "The clocks change during the night",
+  "likely_cause": "Closing time comes twice, or an hour is missing",
+  "first_try": "Agree which clock the night runs on, before doors",
+  "next_try": "US: 2:00 becomes 3:00 in March. In November 2:00 becomes 1:00 and the hour repeats",
+  "sources": [
+   {
+    "title": "NIST: daylight saving time rules",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Dates differ by country. In the United States it is the second Sunday in March and the first Sunday in November, at 2 in the morning. Hawaii and most of Arizona do not change."
+  ],
+  "see_rows": [
+   "dbb-tm-win",
+   "dbb-tm-phone"
+  ],
+  "more_sources": [
+   "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+  ]
+ },
+ {
+  "id": "dbb-tm-win",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tm-win",
+  "symptom": "Windows laptop shows the wrong time after the clocks change",
+  "likely_cause": "Automatic time or daylight saving is off",
+  "first_try": "Settings, Time & language, Date & time",
+  "next_try": "Set time automatically on, and Adjust for daylight saving time on",
+  "sources": [
+   {
+    "title": "Microsoft: set time and date in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-set-your-time-and-time-zone-dfaa7122-479f-5b98-2a7b-fa0b6e01b261",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-tm-phone",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tm-phone",
+  "symptom": "iPhone or iPad did not change with the clocks",
+  "likely_cause": "Automatic time is off, or it has not fetched the new rules",
+  "first_try": "Settings, General, Date & Time, Set Time Automatically",
+  "next_try": "If it says updated time zone information is available, restart it",
+  "sources": [
+   {
+    "title": "Apple: if the date or time is wrong",
+    "url": "https://support.apple.com/en-us/101619",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-tm-alarm",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tm-alarm",
+  "symptom": "Burglar alarm panel has the wrong time",
+  "likely_cause": "Its clock is set by hand",
+  "first_try": "Honeywell Galaxy 2: menu 41, Time/Date, by someone with access",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Honeywell Galaxy G2 user guide",
+    "url": "https://www.barlowsuk.co.uk/wp-content/uploads/Gal_G2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-tm-nye",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tm-nye",
+  "symptom": "New Year countdown: whose clock is right?",
+  "likely_cause": "Every device is a little off",
+  "first_try": "Open time.gov on the laptop that runs the countdown. It shows how far off that device is",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "NIST: about time.gov",
+    "url": "https://nist.gov/pml/time-and-frequency-division/about-timegov",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "time.gov allows for the delay of your connection and prints how far off the device is."
+  ],
+  "other_causes": [
+   {
+    "cause": "Following a stream",
+    "how_to_tell": "The room shouts late",
+    "what_to_do": "A stream arrives after the real time. Use the clock"
+   }
+  ],
+  "see_rows": [
+   "dbb-tm-stream",
+   "dbb-tm-secs"
+  ],
+  "more_sources": [
+   "https://nist.gov/pml/time-and-frequency-division/about-timegov",
+   "https://support.google.com/youtube/answer/7444635?hl=en"
+  ]
+ },
+ {
+  "id": "dbb-tm-secs",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tm-secs",
+  "symptom": "Windows clock shows no seconds for the countdown",
+  "likely_cause": "They are hidden by default",
+  "first_try": "Settings, Time & language, Date & time, Show seconds in system tray clock",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: set time and date in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-set-your-time-and-time-zone-dfaa7122-479f-5b98-2a7b-fa0b6e01b261",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-tm-stream",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-tm-stream",
+  "symptom": "Countdown on the live stream is late",
+  "likely_cause": "A stream is always behind the room",
+  "first_try": "Count from a local clock. Never from a stream on the screen",
+  "next_try": "YouTube: most viewers are under 10 seconds behind on low latency, under 5 on ultra low",
+  "sources": [
+   {
+    "title": "YouTube: Understand live streaming latency",
+    "url": "https://support.google.com/youtube/answer/7444635?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "YouTube has normal, low and ultra low latency. A shorter delay gives viewers more buffering."
+  ],
+  "see_rows": [
+   "dbb-tm-nye"
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/7444635?hl=en"
+  ]
+ }
+]

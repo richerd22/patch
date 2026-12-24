@@ -1,0 +1,255 @@
+[
+ {
+  "id": "dbb-fr-wedge",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fr-wedge",
+  "symptom": "Fire door is wedged open",
+  "likely_cause": "-",
+  "first_try": "Take the wedge out. Smoke spreads through a door like that",
+  "next_try": "A door that has to stand open needs a holder that lets go when the alarm sounds",
+  "sources": [
+   {
+    "title": "GOV.UK: Fire safety risk assessment, small and medium places of assembly",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-small-and-medium-places-of-assembly/fire-safety-risk-assessment-small-and-medium-places-of-assembly-accessible",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The holder has to be tied to the fire detection, let go when the alarm sounds, and let you close the door by hand too."
+  ],
+  "see_rows": [
+   "dbb-fr-block"
+  ],
+  "when_to_stop": [
+   "Ask a competent person before anybody fits a holder. Not every kind suits every door."
+  ],
+  "more_sources": [
+   "https://www.gov.uk/government/publications/fire-safety-risk-assessment-small-and-medium-places-of-assembly/fire-safety-risk-assessment-small-and-medium-places-of-assembly-accessible"
+  ]
+ },
+ {
+  "id": "dbb-fr-block",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fr-block",
+  "symptom": "Fire exit is blocked by cases, chairs, bins or a parked car",
+  "likely_cause": "-",
+  "first_try": "Clear it now, inside and outside",
+  "next_try": "A keep clear notice on the outside of the door",
+  "sources": [
+   {
+    "title": "Avon Fire: Bar and nightclub fire safety advice",
+    "url": "https://www.avonfire.gov.uk/news/nightclub-fire-safety",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: Fire safety risk assessment, small and medium places of assembly",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-small-and-medium-places-of-assembly/fire-safety-risk-assessment-small-and-medium-places-of-assembly-accessible",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The way out goes on past the door. A van parked outside blocks it as well as a flight case inside."
+  ],
+  "see_rows": [
+   "dbb-fr-locked",
+   "pp-full"
+  ],
+  "more_sources": [
+   "https://www.avonfire.gov.uk/news/nightclub-fire-safety"
+  ]
+ },
+ {
+  "id": "dbb-fr-locked",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fr-locked",
+  "symptom": "Fire exit is locked while people are in the building",
+  "likely_cause": "-",
+  "first_try": "Unlock it now. It has to open from inside with no key or code",
+  "next_try": "Put a person on the door instead",
+  "sources": [
+   {
+    "title": "GOV.UK: Fire safety risk assessment, small and medium places of assembly",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-small-and-medium-places-of-assembly/fire-safety-risk-assessment-small-and-medium-places-of-assembly-accessible",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: Planning for incidents and emergencies",
+    "url": "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK regulator for events puts it this way: if security is the worry, staff the exit, do not lock it."
+  ],
+  "see_rows": [
+   "dbb-fr-block"
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm"
+  ]
+ },
+ {
+  "id": "dbb-fr-sign",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fr-sign",
+  "symptom": "Exit sign is dark or covered by a banner or screen",
+  "likely_cause": "-",
+  "first_try": "Uncover it. Report a dead one",
+  "next_try": "Signs have to be lit from inside where the lights go down",
+  "sources": [
+   {
+    "title": "GOV.UK: Fire safety risk assessment, small and medium places of assembly",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-small-and-medium-places-of-assembly/fire-safety-risk-assessment-small-and-medium-places-of-assembly-accessible",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Other signs, such as ads, must not hide them. In rooms that go dark the UK guide wants them lit the whole time."
+  ],
+  "see_rows": [
+   "dbb-fr-emlight"
+  ],
+  "more_sources": [
+   "https://www.gov.uk/government/publications/fire-safety-risk-assessment-small-and-medium-places-of-assembly/fire-safety-risk-assessment-small-and-medium-places-of-assembly-accessible"
+  ]
+ },
+ {
+  "id": "dbb-fr-emlight",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fr-emlight",
+  "symptom": "Do the emergency lights work?",
+  "likely_cause": "Most run on batteries",
+  "first_try": "Look for broken units before the night. Do the full test when nobody needs them straight after it",
+  "next_try": "One US state's guide: 30 seconds each month, 90 minutes each year, written down",
+  "sources": [
+   {
+    "title": "Kansas Fire Marshal: Emergency lighting",
+    "url": "https://firemarshal.ks.gov/DocumentCenter/View/1517/Emergency-Lighting",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: Fire safety risk assessment, small and medium places of assembly",
+    "url": "https://www.gov.uk/government/publications/fire-safety-risk-assessment-small-and-medium-places-of-assembly/fire-safety-risk-assessment-small-and-medium-places-of-assembly-accessible",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK guide has a check every month as well. Rules on how long and how often differ, so ask your fire authority."
+  ],
+  "see_rows": [
+   "dbb-fr-sign"
+  ],
+  "more_sources": [
+   "https://www.gov.uk/government/publications/fire-safety-risk-assessment-small-and-medium-places-of-assembly/fire-safety-risk-assessment-small-and-medium-places-of-assembly-accessible",
+   "https://firemarshal.ks.gov/DocumentCenter/View/1517/Emergency-Lighting"
+  ]
+ },
+ {
+  "id": "dbb-fr-look",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fr-look",
+  "symptom": "Fire alarm is going. Is it real?",
+  "likely_cause": "-",
+  "first_try": "Get everybody out first, every time",
+  "next_try": "No fire in sight: one UK fire service has two people look, if it is safe, and one at the panel. Any sign of fire: out, and call",
+  "sources": [
+   {
+    "title": "Nottinghamshire Fire: How to investigate and reset your fire alarm",
+    "url": "https://www.notts-fire.gov.uk/business-fire-safety/information-and-guidance/unwanted-fire-signals/how-to-investigate-and-reset-your-fire-alarm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-fr-again",
+   "hz-ice"
+  ],
+  "more_to_try": [
+   "Look at the panel for the zone. Go in pairs, and keep in touch with the one at the panel.",
+   "Feel a door high up with the back of your hand before you open it. Hot means leave it shut."
+  ],
+  "when_to_stop": [
+   "Smoke, heat or a strange noise is enough. Get out, call, and say it is a fire and not just an alarm."
+  ],
+  "more_sources": [
+   "https://www.notts-fire.gov.uk/business-fire-safety/information-and-guidance/unwanted-fire-signals/how-to-investigate-and-reset-your-fire-alarm"
+  ]
+ },
+ {
+  "id": "dbb-fr-again",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fr-again",
+  "symptom": "Fire alarm went off, was silenced, and the night goes on",
+  "likely_cause": "A silenced panel may not notice another fire",
+  "first_try": "A trained person resets it, or the alarm company",
+  "next_try": "Write it in the logbook: where and why",
+  "sources": [
+   {
+    "title": "Nottinghamshire Fire: How to investigate and reset your fire alarm",
+    "url": "https://www.notts-fire.gov.uk/business-fire-safety/information-and-guidance/unwanted-fire-signals/how-to-investigate-and-reset-your-fire-alarm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Let the evacuation finish before anybody resets. Stopping it halfway teaches people to ignore the next one."
+  ],
+  "see_rows": [
+   "dbb-fr-look"
+  ],
+  "when_to_stop": [
+   "The fire service will not reset it for you."
+  ],
+  "more_sources": [
+   "https://www.notts-fire.gov.uk/business-fire-safety/information-and-guidance/unwanted-fire-signals/how-to-investigate-and-reset-your-fire-alarm"
+  ]
+ },
+ {
+  "id": "dbb-fr-brigade",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fr-brigade",
+  "symptom": "Fire alarm sounds and nobody knows if the fire service is coming",
+  "likely_cause": "Some do not turn out to an alarm on its own. One big UK service may not by day, for most business buildings",
+  "first_try": "Call your local emergency number if there is any sign of fire. Say it is a fire",
+  "next_try": "Ask your own fire service what it does",
+  "sources": [
+   {
+    "title": "London Fire Brigade: Guidance note 54, false alarms",
+    "url": "https://www.london-fire.gov.uk/media/kpxlxgvw/gn_54_lf_format.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Nottinghamshire Fire: How to investigate and reset your fire alarm",
+    "url": "https://www.notts-fire.gov.uk/business-fire-safety/information-and-guidance/unwanted-fire-signals/how-to-investigate-and-reset-your-fire-alarm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-fr-steam",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-fr-steam",
+  "symptom": "Fire alarm keeps going off for nothing",
+  "likely_cause": "Steam, cooking or spray close to a detector",
+  "first_try": "Find out which detector it was",
+  "next_try": "Tell the alarm company. The fix is moving the cause or the detector type",
+  "sources": [
+   {
+    "title": "Nottinghamshire Fire: How to investigate and reset your fire alarm",
+    "url": "https://www.notts-fire.gov.uk/business-fire-safety/information-and-guidance/unwanted-fire-signals/how-to-investigate-and-reset-your-fire-alarm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "People stop trusting an alarm that is often wrong. A London fire service guide says most false alarms come down to people."
+  ],
+  "see_rows": [
+   "dbb-fr-look"
+  ],
+  "more_sources": [
+   "https://www.london-fire.gov.uk/media/kpxlxgvw/gn_54_lf_format.pdf"
+  ]
+ }
+]

@@ -1,0 +1,373 @@
+[
+ {
+  "id": "dbb-rd-hear",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-hear",
+  "symptom": "Radio is on and nobody can hear me",
+  "likely_cause": "Different channel or privacy code, or you are too far away",
+  "first_try": "Same channel and same code on every radio",
+  "next_try": "Hold the talk button all the way down. Move closer",
+  "sources": [
+   {
+    "title": "Motorola Solutions: CLP446e and CLPe Plus user guide",
+    "url": "https://www.motorolasolutions.com/content/dam/msi/docs/business/_documents/user_guides/unlicenced-business-radio/CLP446e_CLPe_Plus_User_Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Baofeng UV-5R user manual",
+    "url": "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Hytera: BD502i owner's manual",
+    "url": "https://hytera.ca/wp-content/uploads/2022/11/Hytera-BD502i-Digital-Portable-Radio-Owners-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Radio is scanning",
+    "how_to_tell": "Motorola CLP in scan mode",
+    "what_to_do": "Leave scan before you talk"
+   },
+   {
+    "cause": "Low battery or bad antenna",
+    "how_to_tell": "Your voice is weak on every radio",
+    "what_to_do": "Swap the battery, check the antenna"
+   },
+   {
+    "cause": "Motorola T82",
+    "how_to_tell": "Channel matches and the code does not",
+    "what_to_do": "Both the channel and the sub-code have to match"
+   }
+  ],
+  "see_rows": [
+   "dbb-rd-digital",
+   "dbb-rd-silent"
+  ],
+  "more_sources": [
+   "https://www.motorolasolutions.com/content/dam/msi/docs/business/_documents/user_guides/unlicenced-business-radio/CLP446e_CLPe_Plus_User_Guide.pdf",
+   "https://hytera.ca/wp-content/uploads/2022/11/Hytera-BD502i-Digital-Portable-Radio-Owners-Manual.pdf",
+   "https://www.motorolasolutions.com/content/dam/msi/docs/EA_Collaterals/ENGLISH/ConsumerRadio/talkabout_t82_extreme_owners_user_guide.pdf"
+  ]
+ },
+ {
+  "id": "dbb-rd-silent",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-silent",
+  "symptom": "Baofeng UV-5R lights up on a call and has no sound",
+  "likely_cause": "Volume is down, or its code does not match",
+  "first_try": "Turn the volume up",
+  "next_try": "Match the CTCSS or DCS code, or switch it off",
+  "sources": [
+   {
+    "title": "Baofeng UV-5R user manual",
+    "url": "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light shows a signal is there. The speaker stays shut until the right code comes with it."
+  ],
+  "other_causes": [
+   {
+    "cause": "Nobody hears you either",
+    "how_to_tell": "Your code is not theirs",
+    "what_to_do": "Use the same code on all, or none"
+   }
+  ],
+  "see_rows": [
+   "dbb-rd-hear"
+  ],
+  "more_sources": [
+   "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf"
+  ]
+ },
+ {
+  "id": "dbb-rd-static",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-static",
+  "symptom": "Motorola CLP radio: loud static or crackle",
+  "likely_cause": "Radios are too close together, too far apart, or the battery is low",
+  "first_try": "Keep them at least 1.5 m (5 ft) apart",
+  "next_try": "Charge or swap the battery",
+  "sources": [
+   {
+    "title": "Motorola Solutions: CLP446e and CLPe Plus user guide",
+    "url": "https://www.motorolasolutions.com/content/dam/msi/docs/business/_documents/user_guides/unlicenced-business-radio/CLP446e_CLPe_Plus_User_Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Interference from gear",
+    "how_to_tell": "It stops when you walk away",
+    "what_to_do": "Hytera says to move into the open, away from the source, or closer to the other radio"
+   }
+  ],
+  "see_rows": [
+   "dbb-rd-hiss"
+  ],
+  "more_sources": [
+   "https://hytera.ca/wp-content/uploads/2022/11/Hytera-BD502i-Digital-Portable-Radio-Owners-Manual.pdf"
+  ]
+ },
+ {
+  "id": "dbb-rd-hiss",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-hiss",
+  "symptom": "Baofeng UV-5R hisses all the time",
+  "likely_cause": "Squelch is at 0, which leaves the speaker open",
+  "first_try": "Menu 0, SQL. The default is 3",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Baofeng UV-5R user manual",
+    "url": "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Squelch shuts the speaker when no signal is there. It runs from 0 to 9, and 0 never shuts it."
+  ],
+  "see_rows": [
+   "dbb-rd-silent"
+  ],
+  "more_sources": [
+   "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf"
+  ]
+ },
+ {
+  "id": "dbb-rd-others",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-others",
+  "symptom": "Strangers are talking on our radio channel",
+  "likely_cause": "Somebody else is on the same frequency",
+  "first_try": "Change channel on every radio",
+  "next_try": "Set a code on all of them. It hides other people, it does not remove them",
+  "sources": [
+   {
+    "title": "Hytera: BD502i owner's manual",
+    "url": "https://hytera.ca/wp-content/uploads/2022/11/Hytera-BD502i-Digital-Portable-Radio-Owners-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Baofeng: A guide to CTCSS and DCS",
+    "url": "https://www.baofengradio.com/blogs/news/a-guide-to-radio-ctcss-dcs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A code keeps their voices out of your speaker. They still use the same frequency and they may still hear you."
+  ],
+  "see_rows": [
+   "dbb-rd-secret"
+  ],
+  "more_sources": [
+   "https://www.baofengradio.com/blogs/news/a-guide-to-radio-ctcss-dcs"
+  ]
+ },
+ {
+  "id": "dbb-rd-secret",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-secret",
+  "symptom": "Can other people hear us on the radio?",
+  "likely_cause": "A privacy code is a filter, not encryption",
+  "first_try": "Say nothing you would not say aloud",
+  "next_try": "Real privacy needs radios with encryption",
+  "sources": [
+   {
+    "title": "Baofeng: A guide to CTCSS and DCS",
+    "url": "https://www.baofengradio.com/blogs/news/a-guide-to-radio-ctcss-dcs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-rd-vox",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-vox",
+  "symptom": "Radio transmits by itself, or the channel is always busy",
+  "likely_cause": "Voice control (VOX) is on and the music sets it off",
+  "first_try": "Turn VOX off",
+  "next_try": "Or turn its sensitivity down",
+  "sources": [
+   {
+    "title": "Baofeng UV-5R user manual",
+    "url": "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "VOX opens the microphone when it hears a sound. A club is full of them."
+  ],
+  "see_rows": [
+   "dbb-rd-cut"
+  ],
+  "more_sources": [
+   "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf"
+  ]
+ },
+ {
+  "id": "dbb-rd-cut",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-cut",
+  "symptom": "Motorola T82 beeps and cuts me off while I talk",
+  "likely_cause": "It stops after 60 seconds of holding the button",
+  "first_try": "Let go and press again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Motorola Solutions: Talkabout T82 Extreme owner's manual",
+    "url": "https://www.motorolasolutions.com/content/dam/msi/docs/EA_Collaterals/ENGLISH/ConsumerRadio/talkabout_t82_extreme_owners_user_guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The T82 gives a warning tone when it reaches the minute."
+  ],
+  "see_rows": [
+   "dbb-rd-vox"
+  ],
+  "more_sources": [
+   "https://www.motorolasolutions.com/content/dam/msi/docs/EA_Collaterals/ENGLISH/ConsumerRadio/talkabout_t82_extreme_owners_user_guide.pdf"
+  ]
+ },
+ {
+  "id": "dbb-rd-chirp",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-chirp",
+  "symptom": "Motorola T82 chirps every so often",
+  "likely_cause": "Low battery",
+  "first_try": "Charge it or swap the battery",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Motorola Solutions: Talkabout T82 Extreme owner's manual",
+    "url": "https://www.motorolasolutions.com/content/dam/msi/docs/EA_Collaterals/ENGLISH/ConsumerRadio/talkabout_t82_extreme_owners_user_guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-rd-keys",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-keys",
+  "symptom": "Baofeng UV-5R buttons do nothing",
+  "likely_cause": "Keypad lock is on. The side keys still work",
+  "first_try": "Hold the # key about two seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Baofeng UV-5R user manual",
+    "url": "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-rd-dead",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-dead",
+  "symptom": "Two-way radio will not turn on",
+  "likely_cause": "Flat battery, or it is not seated",
+  "first_try": "Take the battery off and put it back",
+  "next_try": "Charge it. Clean the contacts",
+  "sources": [
+   {
+    "title": "Baofeng UV-5R user manual",
+    "url": "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Hytera: BD502i owner's manual",
+    "url": "https://hytera.ca/wp-content/uploads/2022/11/Hytera-BD502i-Digital-Portable-Radio-Owners-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It dies early in the night",
+    "how_to_tell": "It was charged",
+    "what_to_do": "The battery is worn out. Get a new one"
+   },
+   {
+    "cause": "Motorola CLP does not charge",
+    "how_to_tell": "It sits in the charger with no change",
+    "what_to_do": "Clean the contacts on radio and charger"
+   }
+  ],
+  "more_to_try": [
+   "Motorola says to charge a stored T82 every three months."
+  ],
+  "more_sources": [
+   "https://www.miklor.com/UV5R/pdf/UV5R_v1.0.pdf",
+   "https://www.motorolasolutions.com/content/dam/msi/docs/business/_documents/user_guides/unlicenced-business-radio/CLP446e_CLPe_Plus_User_Guide.pdf",
+   "https://www.motorolasolutions.com/content/dam/msi/docs/EA_Collaterals/ENGLISH/ConsumerRadio/talkabout_t82_extreme_owners_user_guide.pdf"
+  ]
+ },
+ {
+  "id": "dbb-rd-digital",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-digital",
+  "symptom": "Hytera radios are on the same channel and cannot reach each other",
+  "likely_cause": "One is on a digital channel, one on analog",
+  "first_try": "Put all of them on the same type",
+  "next_try": "The frequency and signaling have to match too",
+  "sources": [
+   {
+    "title": "Hytera: BD502i owner's manual",
+    "url": "https://hytera.ca/wp-content/uploads/2022/11/Hytera-BD502i-Digital-Portable-Radio-Owners-Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-rd-wet",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-wet",
+  "symptom": "Motorola CLP radio fell in a drink or a bucket",
+  "likely_cause": "It resists splashes only with the dust cover or an earpiece plugged in",
+  "first_try": "Switch it off and take the battery out",
+  "next_try": "Dry it with a cloth. Do not use it until it is dry right through",
+  "sources": [
+   {
+    "title": "Motorola Solutions: CLP446e and CLPe Plus user guide",
+    "url": "https://www.motorolasolutions.com/content/dam/msi/docs/business/_documents/user_guides/unlicenced-business-radio/CLP446e_CLPe_Plus_User_Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "when_to_stop": [
+   "Do not switch it on to see if it works."
+  ],
+  "more_sources": [
+   "https://www.motorolasolutions.com/content/dam/msi/docs/business/_documents/user_guides/unlicenced-business-radio/CLP446e_CLPe_Plus_User_Guide.pdf"
+  ]
+ },
+ {
+  "id": "dbb-rd-license",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-rd-license",
+  "symptom": "Do we need a license for the door radios?",
+  "likely_cause": "It depends on the country and the radio",
+  "first_try": "United States: GMRS needs a license, held by a person. It covers them and close family, not staff",
+  "next_try": "Other personal radio services there need none unless their own rules say so",
+  "sources": [
+   {
+    "title": "Cornell LII: 47 CFR 95.1705, GMRS license",
+    "url": "https://www.law.cornell.edu/cfr/text/47/95.1705",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cornell LII: 47 CFR 95.305, Radio operator, no individual license",
+    "url": "https://www.law.cornell.edu/cfr/text/47/95.305",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

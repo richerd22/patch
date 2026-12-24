@@ -1,0 +1,230 @@
+[
+ {
+  "id": "dbb-co-warm",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-co-warm",
+  "symptom": "Bar fridge or cooler is warm",
+  "likely_cause": "Door is not sealing, it is packed too full, or the coil is dirty",
+  "first_try": "Close it. Take some stock out so air can move",
+  "next_try": "Look at the door seal and the vents. The rest is for a refrigeration technician",
+  "sources": [
+   {
+    "title": "WebstaurantStore: True refrigeration troubleshooting",
+    "url": "https://argo.webstaurantstore.com/guide/1080/true-refrigeration-troubleshooting.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "True: TBB back bar cooler manual",
+    "url": "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Ice on the coil",
+    "how_to_tell": "It ticks and there is a puddle under it",
+    "what_to_do": "Take stock out, check the seal, call a technician"
+   },
+   {
+    "cause": "Door will not stay shut",
+    "how_to_tell": "It swings open by itself",
+    "what_to_do": "Is it level? Look at the seal and the hinges"
+   }
+  ],
+  "see_rows": [
+   "dbb-co-food",
+   "dbb-co-read"
+  ],
+  "when_to_stop": [
+   "Some coolers hold a flammable gas. True leaves repairs to trained service people."
+  ],
+  "more_sources": [
+   "https://argo.webstaurantstore.com/guide/1080/true-refrigeration-troubleshooting.html",
+   "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf"
+  ]
+ },
+ {
+  "id": "dbb-co-read",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-co-read",
+  "symptom": "True cooler display goes up and down",
+  "likely_cause": "It shows air or coil temperature, not the drinks",
+  "first_try": "Measure a drink",
+  "next_try": "During defrost some show def",
+  "sources": [
+   {
+    "title": "True: TBB back bar cooler manual",
+    "url": "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Normal cooling cycles move the number up and down. The way to judge the cooler is the temperature of what is in it."
+  ],
+  "see_rows": [
+   "dbb-co-warm"
+  ],
+  "more_sources": [
+   "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf"
+  ]
+ },
+ {
+  "id": "dbb-co-off",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-co-off",
+  "symptom": "True cooler was unplugged and will not start",
+  "likely_cause": "It needs a pause",
+  "first_try": "Wait 5 minutes before you switch it back on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "True: TBB back bar cooler manual",
+    "url": "https://www.truemfg.com/wp-content/uploads/2026/02/TBB_ENGLISH.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "dbb-co-food",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-co-food",
+  "symptom": "Fridge was off. Is the food still good?",
+  "likely_cause": "A closed fridge stays cold about 4 hours, a full freezer about 48",
+  "first_try": "Keep the doors shut",
+  "next_try": "US FDA: throw out meat, milk and leftovers that were above 40 F (4 C) for 4 hours",
+  "sources": [
+   {
+    "title": "FDA: food service water interruption",
+    "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A full freezer that stays shut holds about two days, a half full one about one."
+  ],
+  "see_rows": [
+   "pp-out"
+  ],
+  "more_sources": [
+   "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods"
+  ]
+ },
+ {
+  "id": "dbb-ic-error",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ic-error",
+  "symptom": "Hoshizaki IM ice machine shows E1, E2 or EE",
+  "likely_cause": "It stopped itself: freezing fault, harvest fault or other",
+  "first_try": "Write the code down",
+  "next_try": "Call a Hoshizaki service agent",
+  "sources": [
+   {
+    "title": "Hoshizaki: IM-544SAK instruction manual",
+    "url": "https://secure.hoshizakiamerica.com/docs/manuals/IM-544SAK_inst.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "dbb-ic-none"
+  ],
+  "when_to_stop": [
+   "The machine stops to protect itself. The manual leaves the repair to a certified service agent."
+  ],
+  "more_sources": [
+   "https://secure.hoshizakiamerica.com/docs/manuals/IM-544SAK_inst.pdf"
+  ]
+ },
+ {
+  "id": "dbb-ic-none",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ic-none",
+  "symptom": "Ice machine is not making ice",
+  "likely_cause": "No water, dirty filter, or it is set to off or wash",
+  "first_try": "Ice-O-Matic: switch to ICE, water on, bin not full",
+  "next_try": "A breaker that trips again is a job for a technician",
+  "sources": [
+   {
+    "title": "WebstaurantStore: Ice-O-Matic troubleshooting guide",
+    "url": "https://argo.webstaurantstore.com/guide/948/ice-o-matic-troubleshooting-guide.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Dirty or blocked condenser",
+    "how_to_tell": "The machine runs hot and shuts down",
+    "what_to_do": "Have it cleaned"
+   },
+   {
+    "cause": "Not level",
+    "how_to_tell": "It rocks or leans",
+    "what_to_do": "Level it"
+   }
+  ],
+  "see_rows": [
+   "dbb-ic-slow",
+   "dbb-ic-error"
+  ],
+  "when_to_stop": [
+   "Do not keep switching a tripped breaker back on."
+  ],
+  "more_sources": [
+   "https://argo.webstaurantstore.com/guide/948/ice-o-matic-troubleshooting-guide.html"
+  ]
+ },
+ {
+  "id": "dbb-ic-slow",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ic-slow",
+  "symptom": "Ice machine is too slow on a hot night",
+  "likely_cause": "The room is too hot, or it needs cleaning",
+  "first_try": "Get hot gear and boxes away from it",
+  "next_try": "Hoshizaki IM: wash the air filter in warm water with a mild cleaner",
+  "sources": [
+   {
+    "title": "WebstaurantStore: Ice-O-Matic troubleshooting guide",
+    "url": "https://argo.webstaurantstore.com/guide/948/ice-o-matic-troubleshooting-guide.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Hoshizaki: IM-544SAK instruction manual",
+    "url": "https://secure.hoshizakiamerica.com/docs/manuals/IM-544SAK_inst.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Hoshizaki's IM works in rooms from 45 to 100 F (7 to 38 C) and should not stand next to an oven or a grill. Ice-O-Matic machines make the most at about 70 F (21 C)."
+  ],
+  "more_to_try": [
+   "The IM's air filter is due every two weeks."
+  ],
+  "more_sources": [
+   "https://secure.hoshizakiamerica.com/docs/manuals/IM-544SAK_inst.pdf",
+   "https://argo.webstaurantstore.com/guide/948/ice-o-matic-troubleshooting-guide.html"
+  ]
+ },
+ {
+  "id": "dbb-ic-glass",
+  "url": "https://patch.cold.fyi/door-bar-building/#dbb-ic-glass",
+  "symptom": "Bar staff scoop ice with a glass",
+  "likely_cause": "Bits of glass can end up in the ice",
+  "first_try": "Use a scoop or tongs, never a glass or bare hands",
+  "next_try": "Wash the scoop every day and keep it out of the machine",
+  "sources": [
+   {
+    "title": "West Lothian Council: Ice from ice machines",
+    "url": "https://www.westlothian.gov.uk/media/2776/Hygienic-Production-Storage-and-Service-of-Ice-from-Ice-Making-Machines-Information-Sheet-FH02/pdf/FH02_ICE.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DC Health: Ice as a food",
+    "url": "https://dchealth.dc.gov/sites/default/files/dc/sites/doh/publication/attachments/Fact%20Sheet%20-%20Ice%20as%20a%20Food.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]
