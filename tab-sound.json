@@ -1,0 +1,313 @@
+[
+ {
+  "id": "tab-novol",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-novol",
+  "symptom": "Volume buttons do nothing to the music",
+  "likely_cause": "Nothing was playing, so they moved the ringer or another volume",
+  "first_try": "Start the song, then press volume up",
+  "next_try": "Android: press volume, tap the menu, raise Media volume",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: adjust the volume",
+    "url": "https://support.apple.com/guide/iphone/adjust-the-volume-iphb71f9b54d/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: change volume, sound and vibration",
+    "url": "https://support.google.com/android/answer/9082609?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The buttons move whatever is playing. With nothing playing, they move the ringer and alerts."
+  ],
+  "other_causes": [
+   {
+    "cause": "Android is sending the sound to another device",
+    "how_to_tell": "Open the volume menu and look under Media volume",
+    "what_to_do": "Tap Play media to"
+   }
+  ],
+  "see_rows": [
+   "tab-wrongbt"
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/adjust-the-volume-iphb71f9b54d/ios",
+   "https://support.google.com/android/answer/9082609?hl=en"
+  ]
+ },
+ {
+  "id": "tab-silent",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-silent",
+  "symptom": "Is the silent switch the reason there is no music?",
+  "likely_cause": "Usually not. Music plays with Silent mode on",
+  "first_try": "Look at media volume and the output instead",
+  "next_try": "Ringtones and alerts are what it stops",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: silence iPhone",
+    "url": "https://support.apple.com/guide/iphone/silence-iphone-iph81c7fd7d1/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple iPad guide: adjust the volume and silence",
+    "url": "https://support.apple.com/guide/ipad/adjust-the-volume-and-silence-ipad9940e758/ipados",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-limit",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-limit",
+  "symptom": "iPhone will not go loud enough through headphones",
+  "likely_cause": "Reduce Loud Audio is on",
+  "first_try": "Settings > Sounds & Haptics > Headphone Safety, Reduce Loud Audio",
+  "next_try": "On iPad the menu is called Sounds",
+  "sources": [
+   {
+    "title": "Apple: headphone notifications",
+    "url": "https://support.apple.com/en-us/108968",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple iPhone guide: adjust the volume",
+    "url": "https://support.apple.com/guide/iphone/adjust-the-volume-iphb71f9b54d/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Reduce Loud Audio pulls the headphone level down when it goes over the number you set."
+  ],
+  "more_to_try": [
+   "Drag the slider in the same menu if you want to keep it on."
+  ],
+  "when_to_stop": [
+   "It is there to protect your ears. Put it back on before you use the phone with headphones again."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/108968",
+   "https://support.apple.com/guide/iphone/adjust-the-volume-iphb71f9b54d/ios"
+  ]
+ },
+ {
+  "id": "tab-spklimit",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-spklimit",
+  "symptom": "iPhone's own speaker is quieter than it should be",
+  "likely_cause": "Limit Maximum Volume or Reduce Loud Sounds is on",
+  "first_try": "Settings > Sounds & Haptics, look under Built-In Speaker",
+  "next_try": "If it will not change, Screen Time may block it",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: adjust the volume",
+    "url": "https://support.apple.com/guide/iphone/adjust-the-volume-iphb71f9b54d/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Screen Time can lock this setting. The place is Screen Time > Content & Privacy Restrictions > Speaker Volume Limit. The person who set it has to change it."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/adjust-the-volume-iphb71f9b54d/ios"
+  ]
+ },
+ {
+  "id": "tab-autodown",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-autodown",
+  "symptom": "iPhone volume dropped by itself when you plugged in",
+  "likely_cause": "It passed the weekly headphone limit. The next connection starts lower",
+  "first_try": "Turn it back up",
+  "next_try": "Turn off Headphone Notifications for the show phone, where your country allows it",
+  "sources": [
+   {
+    "title": "Apple: headphone notifications",
+    "url": "https://support.apple.com/en-us/108968",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Apple counts seven days of listening. The example it gives is over 80 dB for 40 hours in a week. After the alert, the next headphones you connect start at a lower level."
+  ],
+  "more_to_try": [
+   "Some countries do not let you turn the alerts off. Check the level each time you plug in."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/108968"
+  ]
+ },
+ {
+  "id": "tab-balance",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-balance",
+  "symptom": "One side is louder, or missing, on an iPhone",
+  "likely_cause": "The balance slider has been moved",
+  "first_try": "Settings > Accessibility > Audio & Visual, put Balance in the middle",
+  "next_try": "If one side is gone, try a second pair or cable",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: adjust audio settings",
+    "url": "https://support.apple.com/guide/iphone/adjust-audio-settings-iphb80ab7516/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: headphones do not work with iPhone or iPad",
+    "url": "https://support.apple.com/en-gb/102449",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Dirt in the earbud or the port",
+    "how_to_tell": "A second pair sounds right on both sides",
+    "what_to_do": "Clean or replace the first pair"
+   }
+  ],
+  "when_to_stop": [
+   "If a second pair has the same dead side, the phone needs service."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-gb/102449"
+  ]
+ },
+ {
+  "id": "tab-monoon",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-monoon",
+  "symptom": "iPhone sounds mono, or you need it mono",
+  "likely_cause": "Mono Audio is on, or off",
+  "first_try": "Settings > Accessibility > Audio & Visual, Mono Audio",
+  "next_try": "Use it when only one side of the room is connected",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: adjust audio settings",
+    "url": "https://support.apple.com/guide/iphone/adjust-audio-settings-iphb80ab7516/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-songvol",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-songvol",
+  "symptom": "Songs jump up and down in level",
+  "likely_cause": "They were mastered at different levels",
+  "first_try": "Apple Music: Settings > Apps > Music, turn on Sound Check",
+  "next_try": "Spotify Premium: Settings and privacy > Playback, volume normalization",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: adjust the sound quality in Music",
+    "url": "https://support.apple.com/guide/iphone/adjust-the-sound-quality-iph5643d2c85/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Spotify: volume normalization",
+    "url": "https://support.spotify.com/us/article/volume-normalization/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sound Check evens out Apple Music. Spotify calls it volume normalization, and has Loud, Normal and Quiet levels."
+  ],
+  "more_to_try": [
+   "Spotify's Loud setting has less difference between soft and loud parts."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/adjust-the-sound-quality-iph5643d2c85/ios",
+   "https://support.spotify.com/us/article/volume-normalization/"
+  ]
+ },
+ {
+  "id": "tab-eqon",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-eqon",
+  "symptom": "Boomy or thin from one phone only",
+  "likely_cause": "An equalizer is on in the app or the phone",
+  "first_try": "Apple Music: Settings > Apps > Music > EQ. Spotify: Playback > Equalizer",
+  "next_try": "Samsung: Sounds and vibration > Sound quality and effects. Turn off Dolby Atmos and Adapt sound too",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: adjust the sound quality in Music",
+    "url": "https://support.apple.com/guide/iphone/adjust-the-sound-quality-iph5643d2c85/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Spotify: equalizer",
+    "url": "https://support.spotify.com/us/article/equalizer/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung: useful audio settings, Separate app sound",
+    "url": "https://www.samsung.com/uk/support/mobile-devices/useful-audio-settings-on-the-galaxy-phone-including-separate-app-sound/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On Android phones with their own equalizer, a change in Spotify also changes the sound of other apps."
+  ],
+  "more_to_try": [
+   "Samsung's Adapt sound is tuned to one person's hearing test. Turn it off when the phone feeds a PA."
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/article/equalizer/",
+   "https://www.samsung.com/uk/support/mobile-devices/useful-audio-settings-on-the-galaxy-phone-including-separate-app-sound/"
+  ]
+ },
+ {
+  "id": "tab-dirty",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-dirty",
+  "symptom": "Tablet's own speaker is crackly or dull",
+  "likely_cause": "A case, a film or dirt over the opening",
+  "first_try": "Take the case and screen film off",
+  "next_try": "A small, soft, clean, dry brush. If it still crackles it needs service",
+  "sources": [
+   {
+    "title": "Apple: no sound or distorted sound from the speaker",
+    "url": "https://support.apple.com/en-us/118432",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-lowq",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-lowq",
+  "symptom": "Spotify sounds rough in the venue and fine at home",
+  "likely_cause": "It lowers quality when the signal is weak",
+  "first_try": "Settings and privacy > Media Quality, turn Auto-adjust off",
+  "next_try": "Download the list on Wi-Fi first, and set the download quality there",
+  "sources": [
+   {
+    "title": "Spotify: audio quality",
+    "url": "https://support.spotify.com/us/article/audio-quality/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Spotify: Listen offline",
+    "url": "https://support.spotify.com/us/article/listen-offline/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Low quality on Spotify is about 24 kbit/s. Very high is about 320."
+  ],
+  "more_to_try": [
+   "There is one setting for Wi-Fi, one for mobile data and one for downloads. Check all three."
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/article/audio-quality/"
+  ]
+ }
+]

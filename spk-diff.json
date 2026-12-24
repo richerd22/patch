@@ -1,0 +1,164 @@
+[
+ {
+  "id": "spk-d-red1",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-red1",
+  "light": "Solid red power light",
+  "on_this_one": "QSC CXD or PLD amp",
+  "it_means": "Standby. Not a fault",
+  "sources": [
+   {
+    "title": "QSC: CXD series user manual",
+    "url": "https://www.qscaudio.com/resource-files/productresources/amp/cxd/q_amp_cxd_series_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QSC: PLD series user manual",
+    "url": "https://www.qsys.com/resource-files/productresources/amp/pld/q_amp_pld_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-d-red2",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-red2",
+  "light": "Solid red power light",
+  "on_this_one": "RCF XPS 4K amp",
+  "it_means": "Standby",
+  "sources": [
+   {
+    "title": "RCF: XPS 4K user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XPS_4K_and_XPS_4KD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-d-red3",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-red3",
+  "light": "Red power light",
+  "on_this_one": "Crown ComTech D amp",
+  "it_means": "Fault",
+  "sources": [
+   {
+    "title": "Crown: ComTech D front panel indicators",
+    "url": "https://harman.helpjuice.com/comtech-d-video-manual-series/front-panel-indicators-%7C-crown-comtech-d-series-amplifiers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-d-red4",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-red4",
+  "light": "Red power light, flashing",
+  "on_this_one": "Sony SRS-XB501G",
+  "it_means": "The speaker is protecting itself. Often too hot inside",
+  "sources": [
+   {
+    "title": "Sony: SRS-XB501G, power indicator flashing red",
+    "url": "https://helpguide.sony.net/speaker/srs-xb501g/v1/en/contents/TP0001825732.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-d-green",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-green",
+  "light": "Flashing green power light",
+  "on_this_one": "Yamaha DZR or DXS-XLF speaker",
+  "it_means": "In protection and muted",
+  "sources": [
+   {
+    "title": "Yamaha: DZR and DXS-XLF owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/4/1177634/DZR_DXS-XLF_owners_manual_En_D0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-d-blue1",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-blue1",
+  "light": "Pulsing blue front light",
+  "on_this_one": "Bose F1",
+  "it_means": "Limiting or protecting itself. Turn it down",
+  "sources": [
+   {
+    "title": "Bose: F1 Model 812 owner's guide",
+    "url": "https://images.equipboard.com/uploads/item/manual/71894/bose-f1-model-812-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bose: F1 Model 812 and F1 Subwoofer owner's guide",
+    "url": "https://static.pcrichard.com/docs/F1SUB_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-d-blue2",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-blue2",
+  "light": "Flashing blue power light",
+  "on_this_one": "Crown I-Tech HD amp",
+  "it_means": "Mains voltage is more than 15 percent off",
+  "sources": [
+   {
+    "title": "Crown: I-Tech HD manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/436142_crown_i_tech_hd.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-d-blue3",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-blue3",
+  "light": "Flashing blue power light",
+  "on_this_one": "Crown ComTech D amp",
+  "it_means": "It has mains and is not switched on",
+  "sources": [
+   {
+    "title": "Crown: ComTech D front panel indicators",
+    "url": "https://harman.helpjuice.com/comtech-d-video-manual-series/front-panel-indicators-%7C-crown-comtech-d-series-amplifiers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-d-orange1",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-orange1",
+  "light": "Orange power light",
+  "on_this_one": "L-Acoustics LA4X amp",
+  "it_means": "Standby",
+  "sources": [
+   {
+    "title": "L-Acoustics: LA4X owner's manual 16.1",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-d-orange2",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-d-orange2",
+  "light": "Orange power light",
+  "on_this_one": "Sony SRS-XV900",
+  "it_means": "Off, waiting for Bluetooth",
+  "sources": [
+   {
+    "title": "Sony: SRS-XV900, about the indicators",
+    "url": "https://helpguide.sony.net/speaker/srs-xv900/v1/en/contents/TP1000674535.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

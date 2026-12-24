@@ -1,0 +1,137 @@
+[
+ {
+  "id": "zon-l-white",
+  "url": "https://patch.cold.fyi/house-system/#zon-l-white",
+  "light": "Solid white",
+  "meaning": "On and working",
+  "what_to_do": "-",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-l-none",
+  "url": "https://patch.cold.fyi/house-system/#zon-l-none",
+  "light": "None",
+  "meaning": "No power, or the light was turned off in the app",
+  "what_to_do": "Check the plug",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-l-fwhite",
+  "url": "https://patch.cold.fyi/house-system/#zon-l-fwhite",
+  "light": "Flashing white",
+  "meaning": "Starting, or waiting for the network",
+  "what_to_do": "Wait",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-l-fgreen",
+  "url": "https://patch.cold.fyi/house-system/#zon-l-fgreen",
+  "light": "Flashing green",
+  "meaning": "Ready to be set up. It has no system",
+  "what_to_do": "Set it up in the app",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-l-forange",
+  "url": "https://patch.cold.fyi/house-system/#zon-l-forange",
+  "light": "Flashing orange, fast, after you press Play",
+  "meaning": "Nothing to play",
+  "what_to_do": "Start something in the app",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-l-ow",
+  "url": "https://patch.cold.fyi/house-system/#zon-l-ow",
+  "light": "Flashing orange and white",
+  "meaning": "Updating. On an Amp it can be a fault",
+  "what_to_do": "Leave an update alone",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-l-rw",
+  "url": "https://patch.cold.fyi/house-system/#zon-l-rw",
+  "light": "Flashing red and white",
+  "meaning": "The update failed",
+  "what_to_do": "Reboot and update again",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-l-red",
+  "url": "https://patch.cold.fyi/house-system/#zon-l-red",
+  "light": "Flashing red",
+  "meaning": "Nobody set it up within 30 minutes",
+  "what_to_do": "Reboot it",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-l-blue",
+  "url": "https://patch.cold.fyi/house-system/#zon-l-blue",
+  "light": "Flashing blue, solid blue",
+  "meaning": "Bluetooth pairing, connected",
+  "what_to_do": "-",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

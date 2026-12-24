@@ -65,6 +65,74 @@ What the screen says or the light does. Type the words into the box to cut the l
 - [Yamaha DXR mk3 - LIMIT](/pa-and-amps/#pl-dxr-limit) On often or always
 - [Yamaha DXR mk3 - THERMAL on the screen](/pa-and-amps/#pl-dxr-therm) Shown
 
+### Speaker and amp lights
+
+- [01 to 06 - SYSTEM ERROR](/speaker-amp-lights/#spk-px-01) Off, wait six seconds or more, on. Yamaha's next step is to initialize the memory, which wipes the settings. Then the dealer
+- [07, 08 - SP PRESET DATA LOST, WRONG SP PRESET DATA](/speaker-amp-lights/#spk-px-07) Load the speaker preset file again from a USB stick
+- [10, 11 System error. 20, 25 Program error - D20, D80](/speaker-amp-lights/#spk-e-sys) Software, or the amp's own electronics
+- [121, 122 CAN - D20, D80](/speaker-amp-lights/#spk-e-can) Network cabling, or two amps with the same remote ID
+- [150 Speaker imp. fault - D20](/speaker-amp-lights/#spk-e-imp) Load monitoring sees a bad speaker or cable
+- [160 Input fallback - D20](/speaker-amp-lights/#spk-e-fall) The main input failed and it moved to the spare one
+- [161 to 168 Input monitoring fault - D20](/speaker-amp-lights/#spk-e-inmon) Input cable, or the source
+- [20 - OUTPUT CURRENT OVER](/speaker-amp-lights/#spk-px-20) Short, or too much load. Check speakers and cables
+- [21 - AMP TEMP TOO HIGH](/speaker-amp-lights/#spk-px-21) Turn down. Move load off channel A. Check the fan for dirt
+- [22 to 25 - LIMITED BY OVERHEAT, MUTED BY OVERHEAT](/speaker-amp-lights/#spk-px-22) Turn down and check the fan for dirt
+- [26, 27 - POWER SUPPLY TEMP TOO HIGH](/speaker-amp-lights/#spk-px-26) Stop using it, or turn it down. Check the fan
+- [30, 31, 100 SMPS temperature - D20, D80](/speaker-amp-lights/#spk-e-smpst) The power supply is hot. Poor cooling
+- [32 Mains overvoltage - D20, D80](/speaker-amp-lights/#spk-e-over) The mains is or was too high
+- [33 - SPEAKER IMPEDANCE TOO LOW](/speaker-amp-lights/#spk-px-33) Too many speakers on the channel, a damaged speaker, or a bad cable
+- [34 Mains undervoltage - D20, D80](/speaker-amp-lights/#spk-e-under) The mains is or was too low
+- [35, 36, 39, 40, 42, 43 SMPS errors - D80](/speaker-amp-lights/#spk-e-defect) The power supply is defective
+- [38 SMPS overcurrent - D80](/speaker-amp-lights/#spk-e-load) Heavy output load
+- [44 SMPS error off - D80](/speaker-amp-lights/#spk-e-off) The mains dropped, or the supply is defective
+- [50 to 58 - USB messages](/speaker-amp-lights/#spk-px-50) Use a stick formatted FAT32 or FAT16. Do not pull it while the USB light flashes
+- [78, 81, 84, 85 Amp. supply fault - D20, D80](/speaker-amp-lights/#spk-e-supply) The amp is defective
+- [80 Amp. ground fault - D80](/speaker-amp-lights/#spk-e-gnd) Speaker connected the wrong way, or a wiring error
+- [87, 93, 95, 99, 101 temperature - D20, D80](/speaker-amp-lights/#spk-e-hot) Poor cooling
+- [89 Amp. protection - D20](/speaker-amp-lights/#spk-e-prot) Speaker cabling, or the amp
+- [90 Amp. DC fault - D80](/speaker-amp-lights/#spk-e-dc) The amp has DC on its output. It is defective
+- [91 Amp. overcurrent - D80](/speaker-amp-lights/#spk-e-short) Short circuit on that output
+- [Amp. Error - D12](/speaker-amp-lights/#spk-e-werr) An internal fault
+- [Crown ComTech D - Channel](/speaker-amp-lights/#spk-l-cctd-ch) Green, amber, red
+- [Crown ComTech D - Right-hand light](/speaker-amp-lights/#spk-l-cctd-h) Yellow, red, flashing red
+- [d&b D20 - Input ring](/speaker-amp-lights/#spk-l-db-ring) White, green, red
+- [Flashing blue power light - Crown ComTech D amp](/speaker-amp-lights/#spk-d-blue3) It has mains and is not switched on
+- [Flashing blue power light - Crown I-Tech HD amp](/speaker-amp-lights/#spk-d-blue2) Mains voltage is more than 15 percent off
+- [Flashing green power light - Yamaha DZR or DXS-XLF speaker](/speaker-amp-lights/#spk-d-green) In protection and muted
+- [L-Acoustics LA4X - LIMIT/CLIP](/speaker-amp-lights/#spk-l-la-lim) Orange, red
+- [L-Acoustics LA4X - LOAD](/speaker-amp-lights/#spk-l-la-load) Green
+- [L-Acoustics LA4X - OUT](/speaker-amp-lights/#spk-l-la-out) White
+- [Orange power light - L-Acoustics LA4X amp](/speaker-amp-lights/#spk-d-orange1) Standby
+- [Orange power light - Sony SRS-XV900](/speaker-amp-lights/#spk-d-orange2) Off, waiting for Bluetooth
+- [Powersoft X, Void Bias Q5 - Center of a channel button](/speaker-amp-lights/#spk-l-px-blue) Blue, yellow
+- [Powersoft X, Void Bias Q5 - Center of the central button](/speaker-amp-lights/#spk-l-px-psu) Red, blinking
+- [Powersoft X, Void Bias Q5 - Every channel button](/speaker-amp-lights/#spk-l-px-all) Blinking
+- [Powersoft X, Void Bias Q5 - Ring of a channel button](/speaker-amp-lights/#spk-l-px-ring) Blinking white, red
+- [Powersoft X, Void Bias Q5 - Ring of the central button](/speaker-amp-lights/#spk-l-px-fan) Red, pulsing
+- [PS Overtemp., Amp. Overtemp. - D12](/speaker-amp-lights/#spk-e-wtemp) Too hot and muted. It comes back by itself when cool
+- [PS Overvoltage, PS Undervoltage - D12](/speaker-amp-lights/#spk-e-words) The mains voltage is wrong. It goes to standby
+- [Pulsing blue front light - Bose F1](/speaker-amp-lights/#spk-d-blue1) Limiting or protecting itself. Turn it down
+- [RCF XPS 4K - General fault](/speaker-amp-lights/#spk-l-rxps) Yellow
+- [RCF XPS 4K - Output status](/speaker-amp-lights/#spk-l-rxpso) Yellow, red
+- [Red power light - Crown ComTech D amp](/speaker-amp-lights/#spk-d-red3) Fault
+- [Red power light, flashing - Sony SRS-XB501G](/speaker-amp-lights/#spk-d-red4) The speaker is protecting itself. Often too hot inside
+- [Solid red power light - QSC CXD or PLD amp](/speaker-amp-lights/#spk-d-red1) Standby. Not a fault
+- [Solid red power light - RCF XPS 4K amp](/speaker-amp-lights/#spk-d-red2) Standby
+- [SpkrFault LF or HF - D12](/speaker-amp-lights/#spk-e-wspk) The low or high part of that speaker has failed
+- [Top/Sub-Mismatch - D12](/speaker-amp-lights/#spk-e-wts) A top speaker is plugged into a channel set for a sub, and the channel is muted
+
+### House system, zones and background music
+
+- [Flashing blue, solid blue - Bluetooth pairing, connected](/house-system/#zon-l-blue)
+- [Flashing green - Ready to be set up. It has no system](/house-system/#zon-l-fgreen) Set it up in the app
+- [Flashing orange and white - Updating. On an Amp it can be a fault](/house-system/#zon-l-ow) Leave an update alone
+- [Flashing orange, fast, after you press Play - Nothing to play](/house-system/#zon-l-forange) Start something in the app
+- [Flashing red - Nobody set it up within 30 minutes](/house-system/#zon-l-red) Reboot it
+- [Flashing red and white - The update failed](/house-system/#zon-l-rw) Reboot and update again
+- [Flashing white - Starting, or waiting for the network](/house-system/#zon-l-fwhite) Wait
+- [None - No power, or the light was turned off in the app](/house-system/#zon-l-none) Check the plug
+- [Solid white - On and working](/house-system/#zon-l-white)
+
 ### The deck will not read the USB
 
 - ["rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN](/usb-not-reading/#us-onelib) On a laptop with rekordbox, right-click OneLibrary under the stick's name and choose Convert from Device Library
@@ -102,6 +170,11 @@ What the screen says or the light does. Type the words into the box to cut the l
 ### The controller is acting up
 
 - [One PRIME 4 or 4+ deck is dark, dead, and says "Line In"](/controllers/#ct2-linein) Move the switch left, to Engine
+
+### Phones and tablets
+
+- ["Accessory not supported" on an iPhone](/phones-tablets/#tab-fake) Connect straight to the charger with nothing in between
+- [rekordbox: "track is playing on another device"](/phones-tablets/#tab-otherdev) Stop it on the other device
 
 ### The laptop will not connect
 

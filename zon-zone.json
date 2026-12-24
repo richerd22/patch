@@ -1,0 +1,561 @@
+[
+ {
+  "id": "zon-frontdead",
+  "url": "https://patch.cold.fyi/house-system/#zon-frontdead",
+  "symptom": "Cloud CX261: music level and source knobs on the front do nothing",
+  "likely_cause": "A wall plate has taken over. The LOC/REM button on the back is pressed in",
+  "first_try": "Use the wall plate",
+  "next_try": "Green LOCAL/REMOTE light means the same. Ask before changing it",
+  "sources": [
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An installer who fits a wall plate has to hand control of that zone to it. From then on the front knobs for music do nothing."
+  ],
+  "see_rows": [
+   "zon-platedead"
+  ],
+  "more_sources": [
+   "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+   "https://www.farnell.com/datasheets/1929218.pdf"
+  ]
+ },
+ {
+  "id": "zon-platedead",
+  "url": "https://patch.cold.fyi/house-system/#zon-platedead",
+  "symptom": "Cloud RL or RSL wall plate does nothing",
+  "likely_cause": "The zone is still on local control",
+  "first_try": "Use the knobs on the front of the mixer",
+  "next_try": "Installer sets the button on the back to remote",
+  "sources": [
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cloud: Z4MK4 and Z8MK4 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/128dfe4976bcf81a86cfa814ae6091ec.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each zone has a button on the back that chooses between the front panel and the plate. The plate works only with it pressed in."
+  ],
+  "other_causes": [
+   {
+    "cause": "The cable is not right",
+    "how_to_tell": "It has no screen, or the run is over 100 m",
+    "what_to_do": "Cloud asks for screened cable, 100 m at most"
+   }
+  ],
+  "see_rows": [
+   "zon-frontdead"
+  ],
+  "more_sources": [
+   "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+   "https://cloud.co.uk/uploads/2022/01/128dfe4976bcf81a86cfa814ae6091ec.pdf"
+  ]
+ },
+ {
+  "id": "zon-mutered",
+  "url": "https://patch.cold.fyi/house-system/#zon-mutered",
+  "symptom": "Cloud zone mixer: red MUTE light and no music",
+  "likely_cause": "An outside contact is muting it. Usually the fire system",
+  "first_try": "Check whether there is an alarm",
+  "next_try": "Whoever looks after the fire system. Never disconnect it",
+  "sources": [
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cloud: Z4MK4 and Z8MK4 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/128dfe4976bcf81a86cfa814ae6091ec.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many places require music to stop in an emergency so people can hear the message. The alarm closes or opens a contact and the mixer mutes."
+  ],
+  "other_causes": [
+   {
+    "cause": "There is no alarm",
+    "how_to_tell": "The light is on when all is quiet",
+    "what_to_do": "The alarm contact still says mute. That belongs to whoever looks after the fire system"
+   }
+  ],
+  "see_rows": [
+   "es-alarm",
+   "zon-csp-red"
+  ],
+  "when_to_stop": [
+   "Do not unplug it and do not change the setting inside."
+  ],
+  "more_sources": [
+   "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+   "https://cloud.co.uk/uploads/2022/01/128dfe4976bcf81a86cfa814ae6091ec.pdf"
+  ]
+ },
+ {
+  "id": "zon-csp-red",
+  "url": "https://patch.cold.fyi/house-system/#zon-csp-red",
+  "symptom": "Bose CSP-428 or CSP-1248: every light blinks red",
+  "likely_cause": "Muted from software or by the Mute contact on the back",
+  "first_try": "Find out what is wired to the contact",
+  "next_try": "Ask the installer before anyone changes it",
+  "sources": [
+   {
+    "title": "Bose Professional: CSP-428 and CSP-1248 installation guide",
+    "url": "https://www.fullcompass.com/common/files/60245-CSP428InstallationGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Every light blinks red together when the unit is muted from outside or from the software. It is not a breakdown."
+  ],
+  "other_causes": [
+   {
+    "cause": "Only the Power light is red",
+    "how_to_tell": "The others look normal",
+    "what_to_do": "That is an error. Unplug it and plug it back in"
+   }
+  ],
+  "see_rows": [
+   "zon-mutered",
+   "zon-csp-pwr"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/60245-CSP428InstallationGuide.pdf"
+  ]
+ },
+ {
+  "id": "zon-csp-pwr",
+  "url": "https://patch.cold.fyi/house-system/#zon-csp-pwr",
+  "symptom": "Bose CSP-428 or CSP-1248: Power light is solid red",
+  "likely_cause": "An error",
+  "first_try": "Unplug it and plug it in again. Allow 40 seconds",
+  "next_try": "Call Bose Professional",
+  "sources": [
+   {
+    "title": "Bose Professional: CSP-428 and CSP-1248 installation guide",
+    "url": "https://www.fullcompass.com/common/files/60245-CSP428InstallationGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-mp3",
+  "url": "https://patch.cold.fyi/house-system/#zon-mp3",
+  "symptom": "Cloud CX261: the source on Line 1 is dead",
+  "likely_cause": "The LINE 1/MP3 switch is on MP3, which turns off the Line 1 sockets on the back",
+  "first_try": "If the green LINE 1/MP3 light is on, switch it back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-line6",
+  "url": "https://patch.cold.fyi/house-system/#zon-line6",
+  "symptom": "Cloud CX261: another source takes over by itself, then goes away",
+  "likely_cause": "Line 6 has priority. It cuts in when it hears signal",
+  "first_try": "Stop the source on Line 6",
+  "next_try": "It hands back after 3, 6 or 12 seconds",
+  "sources": [
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-wander",
+  "url": "https://patch.cold.fyi/house-system/#zon-wander",
+  "symptom": "dbx ZonePRO: volume goes up and down by itself",
+  "likely_cause": "A priority source or a page is ducking the music",
+  "first_try": "See whether something is playing into the priority input",
+  "next_try": "Cable from a wall panel run beside mains or speaker cable. Installer",
+  "sources": [
+   {
+    "title": "dbx: ZonePRO volume fluctuations",
+    "url": "https://harman.helpjuice.com/general-zonepro-inquiries/zonepro-troubleshooting-volume-fluctuations",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "dbx gives several causes. A priority source ducks the music, the wall panel's cable picks up noise, a leveler fights the knob, or the box and the software are from different versions."
+  ],
+  "other_causes": [
+   {
+    "cause": "The version is old",
+    "how_to_tell": "It started after somebody loaded an old file",
+    "what_to_do": "Dbx says to update the firmware. If another control system runs it, that has to be checked first"
+   }
+  ],
+  "see_rows": [
+   "zon-agc",
+   "zon-pagelost"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/general-zonepro-inquiries/zonepro-troubleshooting-volume-fluctuations"
+  ]
+ },
+ {
+  "id": "zon-agc",
+  "url": "https://patch.cold.fyi/house-system/#zon-agc",
+  "symptom": "dbx ZonePRO: you turn the wall knob and the level creeps back",
+  "likely_cause": "An automatic level control on the output is working against the knob",
+  "first_try": "Installer moves it or takes it out",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "dbx: ZonePRO volume fluctuations",
+    "url": "https://harman.helpjuice.com/general-zonepro-inquiries/zonepro-troubleshooting-volume-fluctuations",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-zpdark",
+  "url": "https://patch.cold.fyi/house-system/#zon-zpdark",
+  "symptom": "dbx ZonePRO: screen is blank or too dark to read",
+  "likely_cause": "The contrast",
+  "first_try": "Restart it. Before you touch anything else, push the Utility wheel in until it clicks, then turn it",
+  "next_try": "Push again to keep it. No better: repair",
+  "sources": [
+   {
+    "title": "dbx: LCD screen is unreadable on ZonePRO",
+    "url": "https://help.harmanpro.com/en_US/general-zonepro-inquiries/lcd-screen-is-unreadable-on-zonepro-units",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-zpstop",
+  "url": "https://patch.cold.fyi/house-system/#zon-zpstop",
+  "symptom": "dbx ZonePRO: stops passing sound and is fine again after a restart",
+  "likely_cause": "Older units can have worn power supply parts",
+  "first_try": "The installer can look for Power Down Hits under Help in the software",
+  "next_try": "dbx service",
+  "sources": [
+   {
+    "title": "dbx: ZonePRO volume fluctuations",
+    "url": "https://harman.helpjuice.com/general-zonepro-inquiries/zonepro-troubleshooting-volume-fluctuations",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "dbx found this with worn capacitors and an older wiring harness in the power supply."
+  ],
+  "see_rows": [
+   "zon-zpdark"
+  ],
+  "when_to_stop": [
+   "The parts are inside the unit. It goes to service."
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/general-zonepro-inquiries/zonepro-troubleshooting-volume-fluctuations"
+  ]
+ },
+ {
+  "id": "zon-panelmax",
+  "url": "https://patch.cold.fyi/house-system/#zon-panelmax",
+  "symptom": "Wall panel is at full and the zone is still quiet",
+  "likely_cause": "The installer set an upper limit on the knob",
+  "first_try": "Ask the manager. It may be there for the neighbors or the speakers",
+  "next_try": "Installer changes it",
+  "sources": [
+   {
+    "title": "dbx: ZonePRO user manual",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/109806_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: DCP wall panels",
+    "url": "https://manual.yamaha.com/pa/pv/pvd/en/YJ-I0/29_DCP_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Symetrix: ARC controller tech tips",
+    "url": "https://www.symetrix.co/tech-tips/pcategory/arc-series-controllers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Installers can give a wall control a top and a bottom. Full on the wall is then only part of what the amp can do."
+  ],
+  "see_rows": [
+   "es-limiter",
+   "zon-panellock"
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/pa/pv/pvd/en/YJ-I0/29_DCP_en.html",
+   "https://im.static-thomann.de/pics/atg/atgdata/document/manual/109806_manual.pdf"
+  ]
+ },
+ {
+  "id": "zon-panellock",
+  "url": "https://patch.cold.fyi/house-system/#zon-panellock",
+  "symptom": "Yamaha DCP wall panel: knobs and switches do nothing",
+  "likely_cause": "Panel lock is on",
+  "first_try": "Ask whoever runs the system",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: DCP wall panels",
+    "url": "https://manual.yamaha.com/pa/pv/pvd/en/YJ-I0/29_DCP_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock can come on by itself after a set time without use. The installer decides that."
+  ],
+  "see_rows": [
+   "zon-nopass"
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/pa/pv/pvd/en/YJ-I0/29_DCP_en.html"
+  ]
+ },
+ {
+  "id": "zon-paneldim",
+  "url": "https://patch.cold.fyi/house-system/#zon-paneldim",
+  "symptom": "Yamaha DCP wall panel has gone dim",
+  "likely_cause": "It went inactive after a while without use",
+  "first_try": "Touch a control",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: DCP wall panels",
+    "url": "https://manual.yamaha.com/pa/pv/pvd/en/YJ-I0/29_DCP_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-qsysmute",
+  "url": "https://patch.cold.fyi/house-system/#zon-qsysmute",
+  "symptom": "Q-SYS: meters move and no zone makes a sound",
+  "likely_cause": "System Mute is on. A button or a snapshot can do that by accident",
+  "first_try": "Ask whoever has Q-SYS Designer to look at the speaker icon at the top right",
+  "next_try": "A red circle and slash on it means muted",
+  "sources": [
+   {
+    "title": "Q-SYS: Core passes no audio",
+    "url": "https://support.qsys.com/en_US/troubleshooting/troubleshooting-%7C-q-sys-core-processor-passes-no-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Meters still move because the sound gets through the system and is stopped at the end."
+  ],
+  "see_rows": [
+   "ns-everything"
+  ],
+  "more_to_try": [
+   "QSC warns that an operator can set it off without knowing, from a control or a saved snapshot. Tell the installer which button was pressed last."
+  ],
+  "more_sources": [
+   "https://support.qsys.com/en_US/troubleshooting/troubleshooting-%7C-q-sys-core-processor-passes-no-audio"
+  ]
+ },
+ {
+  "id": "zon-qsysboot",
+  "url": "https://patch.cold.fyi/house-system/#zon-qsysboot",
+  "symptom": "Q-SYS Core 110f is stuck on the logo or restarts over and over",
+  "likely_cause": "It is not finishing its start-up",
+  "first_try": "Off and on once. Allow about two minutes for a normal start",
+  "next_try": "Try a known good outlet and cable. Then Q-SYS support",
+  "sources": [
+   {
+    "title": "Q-SYS: Core 110f will not boot",
+    "url": "https://support.qsys.com/en_US/troubleshooting/troubleshooting-%7C-core-110f-will-not-bootrespond",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Q-SYS: Core 110 troubleshooting",
+    "url": "https://help.qsys.com/Content/Troubleshoot/Cinema_Troubleshooting_Guide/Core110_Troubleshooting.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-qsysdark",
+  "url": "https://patch.cold.fyi/house-system/#zon-qsysdark",
+  "symptom": "Q-SYS Core: front screen is dark",
+  "likely_cause": "A loose cable or board inside",
+  "first_try": "See whether sound still passes",
+  "next_try": "Q-SYS support",
+  "sources": [
+   {
+    "title": "Q-SYS: Core front panel is blank",
+    "url": "https://support.qsys.com/troubleshooting/troubleshooting-%7C-core-front-panel-display-is-blank-or-has-visual-distortion",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-tscpin",
+  "url": "https://patch.cold.fyi/house-system/#zon-tscpin",
+  "symptom": "Q-SYS touch screen asks for a log-in again",
+  "likely_cause": "It turned itself off after a set time, and the panel needs a log-in",
+  "first_try": "Ask the manager for the code",
+  "next_try": "The time is set in the system",
+  "sources": [
+   {
+    "title": "Q-SYS: Touch screen status",
+    "url": "https://help.qsys.com/Content/Schematic_Library/touch_screen_status.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-crdark",
+  "url": "https://patch.cold.fyi/house-system/#zon-crdark",
+  "symptom": "Crestron TSW-70 touch screen is black",
+  "likely_cause": "Standby. It can be set from 0 to 120 minutes",
+  "first_try": "Touch it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Crestron: TSW-70 series product manual",
+    "url": "https://www.crestron.com/getmedia/d86b9173-735e-4bfd-b9ba-9ad5175287d4/mg_pm_tsw-70-series",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-croff",
+  "url": "https://patch.cold.fyi/house-system/#zon-croff",
+  "symptom": "Crestron TSW-70 touch screen is lit and no button does anything",
+  "likely_cause": "It may have lost its control system",
+  "first_try": "Ask the installer or IT whether the control system is up",
+  "next_try": "The IP Table screen shows a green light when the controller is online",
+  "sources": [
+   {
+    "title": "Crestron: TSW-70 series product manual",
+    "url": "https://www.crestron.com/getmedia/d86b9173-735e-4bfd-b9ba-9ad5175287d4/mg_pm_tsw-70-series",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The panel reaches its control system over the network. The IP Table screen lists that connection and a green light there means the control system is online."
+  ],
+  "see_rows": [
+   "zon-crdark",
+   "nw-all"
+  ],
+  "more_sources": [
+   "https://www.crestron.com/getmedia/d86b9173-735e-4bfd-b9ba-9ad5175287d4/mg_pm_tsw-70-series"
+  ]
+ },
+ {
+  "id": "zon-bialarm",
+  "url": "https://patch.cold.fyi/house-system/#zon-bialarm",
+  "symptom": "Biamp Tesira: Alarm light is yellow or red",
+  "likely_cause": "Yellow is a minor fault, red a major one",
+  "first_try": "The Fault menu on the front screen lists them",
+  "next_try": "If only the AIS light is on, the fault is in another box",
+  "sources": [
+   {
+    "title": "Biamp: Tesira front panel indicators",
+    "url": "https://support.biamp.com/Tesira/Control/Tesira_front-panel_indicators",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Alarm is about this box. AIS lights on every box in the system when any one of them has a fault."
+  ],
+  "see_rows": [
+   "zon-bistop"
+  ],
+  "more_sources": [
+   "https://support.biamp.com/Tesira/Control/Tesira_front-panel_indicators"
+  ]
+ },
+ {
+  "id": "zon-bistop",
+  "url": "https://patch.cold.fyi/house-system/#zon-bistop",
+  "symptom": "Biamp Tesira: Activity light is red, no sound",
+  "likely_cause": "Audio is stopped, or the unit has no configuration",
+  "first_try": "Installer starts it from the software",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Biamp: Tesira front panel indicators",
+    "url": "https://support.biamp.com/Tesira/Control/Tesira_front-panel_indicators",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-bipower",
+  "url": "https://patch.cold.fyi/house-system/#zon-bipower",
+  "symptom": "Biamp Audia or Nexia: all front lights blink",
+  "likely_cause": "The processor has stopped",
+  "first_try": "Off and on",
+  "next_try": "Installer",
+  "sources": [
+   {
+    "title": "Biamp: Audia and Nexia fault lights",
+    "url": "https://support.biamp.com/Audia-Nexia/Miscellaneous/Front-panel_fault_indicator_lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "All the lights blinking means the operating system inside has stopped. Biamp says to power cycle it."
+  ],
+  "other_causes": [
+   {
+    "cause": "One light is steady red",
+    "how_to_tell": "It does not blink",
+    "what_to_do": "I/O, Com and Status each have their own list of faults. Installer"
+   }
+  ],
+  "see_rows": [
+   "zon-bialarm"
+  ],
+  "more_sources": [
+   "https://support.biamp.com/Audia-Nexia/Miscellaneous/Front-panel_fault_indicator_lights"
+  ]
+ }
+]

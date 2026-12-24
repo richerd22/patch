@@ -1,0 +1,317 @@
+[
+ {
+  "id": "zon-somiss",
+  "url": "https://patch.cold.fyi/house-system/#zon-somiss",
+  "symptom": "Sonos speaker or zone is missing from the app",
+  "likely_cause": "It lost power or the network",
+  "first_try": "Check the plug. Press Play and see if its light reacts",
+  "next_try": "Unplug it for 10 seconds. Then the router for 10 seconds",
+  "sources": [
+   {
+    "title": "Sonos: Products missing from the Sonos app",
+    "url": "https://support.sonos.com/en-us/article/products-missing-from-the-sonos-app",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sonos: Reboot Sonos products",
+    "url": "https://support.sonos.com/en-us/article/reboot-sonos-products",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A Sonos product leaves the app when it loses power or network."
+  ],
+  "other_causes": [
+   {
+    "cause": "The light flashes green after a restart",
+    "how_to_tell": "It has lost its setup",
+    "what_to_do": "It must be set up again"
+   },
+   {
+    "cause": "The app says No Playable Products",
+    "how_to_tell": "Only a Sub or a Boost is still there",
+    "what_to_do": "The main speaker is the one that is off"
+   }
+  ],
+  "see_rows": [
+   "zon-soroute",
+   "nw-all"
+  ],
+  "more_to_try": [
+   "Move a speaker that often drops out nearer to the router or to the next Sonos."
+  ],
+  "more_sources": [
+   "https://support.sonos.com/en-us/article/products-missing-from-the-sonos-app",
+   "https://support.sonos.com/en-us/article/sonos-app-shows-no-playable-products"
+  ]
+ },
+ {
+  "id": "zon-soroute",
+  "url": "https://patch.cold.fyi/house-system/#zon-soroute",
+  "symptom": "All of Sonos vanished after a new router or Wi-Fi password",
+  "likely_cause": "It still has the old network details",
+  "first_try": "In the app: Settings, Visit Help Center, Update Network",
+  "next_try": "Leave Ethernet unplugged until that is done",
+  "sources": [
+   {
+    "title": "Sonos: connect to a new router or Wi-Fi network",
+    "url": "https://support.sonos.com/en-us/article/connect-sonos-to-a-new-router-or-wi-fi-network",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-solimit",
+  "url": "https://patch.cold.fyi/house-system/#zon-solimit",
+  "symptom": "Sonos slider is at full and it is still quiet",
+  "likely_cause": "A volume limit. The slider still shows the full range",
+  "first_try": "Look for the volume limit in that product's settings",
+  "next_try": "Ask who set it",
+  "sources": [
+   {
+    "title": "Sonos: Setting a volume limit",
+    "url": "https://support.sonos.com/en-us/article/setting-a-volume-limit-on-sonos-products",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-soamp",
+  "url": "https://patch.cold.fyi/house-system/#zon-soamp",
+  "symptom": "Sonos Amp is silent and its light flashes orange and white",
+  "likely_cause": "Overload, a short in the speaker wires, or heat",
+  "first_try": "Unplug it. Check for bare wires touching at the back",
+  "next_try": "Give it air. Then connect one speaker at a time",
+  "sources": [
+   {
+    "title": "Sonos: Amp with a flashing orange and white light",
+    "url": "https://support.sonos.com/en-ie/article/no-sound-from-amp-with-a-flashing-orange-and-white-light",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp mutes to save itself. Overload and heat give the same light."
+  ],
+  "other_causes": [
+   {
+    "cause": "Too many speakers",
+    "how_to_tell": "More than one pair of 4 ohm, or two pairs of 8 ohm",
+    "what_to_do": "Take some off"
+   },
+   {
+    "cause": "One bad speaker or cable",
+    "how_to_tell": "It is fine until you connect that one",
+    "what_to_do": "Replace that speaker or its wire"
+   }
+  ],
+  "see_rows": [
+   "zon-l-ow"
+  ],
+  "more_to_try": [
+   "Unplug the amp from the wall before you touch the speaker wires, every time."
+  ],
+  "when_to_stop": [
+   "If it flashes with no speakers connected and the volume up, the amp itself is at fault."
+  ],
+  "more_sources": [
+   "https://support.sonos.com/en-ie/article/no-sound-from-amp-with-a-flashing-orange-and-white-light"
+  ]
+ },
+ {
+  "id": "zon-soline",
+  "url": "https://patch.cold.fyi/house-system/#zon-soline",
+  "symptom": "DJ or laptop plugged into Sonos Line-In, no sound",
+  "likely_cause": "Sonos does not switch to Line-In by itself",
+  "first_try": "Pick Line-In as the source in the app",
+  "next_try": "Turn on Autoplay for Line-In in its settings",
+  "sources": [
+   {
+    "title": "Sonos: no audio from a Line-In device",
+    "url": "https://support.sonos.com/en-ca/article/no-audio-from-a-line-in-device-connected-to-sonos",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sonos: Adjust Line-In settings",
+    "url": "https://support.sonos.com/en-us/article/adjust-line-in-settings?language=en_US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Autoplay is off when you buy it, so Line-In waits to be chosen."
+  ],
+  "other_causes": [
+   {
+    "cause": "The app does not see a cable",
+    "how_to_tell": "Line-In shows as not connected",
+    "what_to_do": "Push both ends home, then try another cable"
+   },
+   {
+    "cause": "It is there but quiet",
+    "how_to_tell": "Both volumes are up",
+    "what_to_do": "Raise the Source Level for Line-In"
+   },
+   {
+    "cause": "It is a turntable",
+    "how_to_tell": "It has no preamp of its own",
+    "what_to_do": "Put a phono preamp in between"
+   }
+  ],
+  "see_rows": [
+   "sw-phono-line",
+   "zon-solag"
+  ],
+  "more_sources": [
+   "https://support.sonos.com/en-us/article/adjust-line-in-settings?language=en_US",
+   "https://support.sonos.com/en-ca/article/no-audio-from-a-line-in-device-connected-to-sonos"
+  ]
+ },
+ {
+  "id": "zon-solag",
+  "url": "https://patch.cold.fyi/house-system/#zon-solag",
+  "symptom": "Line-In through Sonos comes out late",
+  "likely_cause": "Sonos adds a delay on Line-In so grouped rooms stay together",
+  "first_try": "Lower the audio delay in the Line-In settings",
+  "next_try": "For a DJ or a live mic, run a cable to the amp and leave Sonos out of it",
+  "sources": [
+   {
+    "title": "Sonos: Adjust Line-In settings",
+    "url": "https://support.sonos.com/en-us/article/adjust-line-in-settings?language=en_US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-soport",
+  "url": "https://patch.cold.fyi/house-system/#zon-soport",
+  "symptom": "Sonos Port plays into an amp and it is very quiet",
+  "likely_cause": "Two volumes in a row",
+  "first_try": "Turn up both the app and the amp",
+  "next_try": "Look at Line-Out Level. Fixed means only the amp's knob works",
+  "sources": [
+   {
+    "title": "Sonos: No sound from Port or Connect",
+    "url": "https://support.sonos.com/s/article/3106?language=en_US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With Line-Out Level on fixed only the amp's knob changes the volume. On the other setting both do."
+  ],
+  "see_rows": [
+   "zon-solimit"
+  ],
+  "more_sources": [
+   "https://support.sonos.com/s/article/3106?language=en_US"
+  ]
+ },
+ {
+  "id": "zon-soportno",
+  "url": "https://patch.cold.fyi/house-system/#zon-soportno",
+  "symptom": "Sonos Port shows music playing and the amp is silent",
+  "likely_cause": "Amp is on the wrong input, or the leads are in the Port's input sockets",
+  "first_try": "Change the amp's input",
+  "next_try": "Move the leads to the output sockets",
+  "sources": [
+   {
+    "title": "Sonos: No sound from Port or Connect",
+    "url": "https://support.sonos.com/s/article/3106?language=en_US",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-soorange",
+  "url": "https://patch.cold.fyi/house-system/#zon-soorange",
+  "symptom": "Sonos light is solid orange",
+  "likely_cause": "Too hot, or its setup did not finish",
+  "first_try": "Off, and let it cool",
+  "next_try": "Reboot it. Still orange: Sonos support",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The same light has two meanings. During setup it means setup failed and a reboot clears it. At any other time suspect heat."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a Sub",
+    "how_to_tell": "It has been added and not yet joined to a speaker",
+    "what_to_do": "Finish that in the app"
+   }
+  ],
+  "see_rows": [
+   "zon-soamp"
+  ],
+  "more_sources": [
+   "https://support.sonos.com/en-us/article/sonos-led-lights"
+  ]
+ },
+ {
+  "id": "zon-sogreen",
+  "url": "https://patch.cold.fyi/house-system/#zon-sogreen",
+  "symptom": "Sonos light is solid green and there is no sound",
+  "likely_cause": "Muted",
+  "first_try": "Turn it up in the app or on the product",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sonos: LED lights",
+    "url": "https://support.sonos.com/en-us/article/sonos-led-lights",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-wiimno",
+  "url": "https://patch.cold.fyi/house-system/#zon-wiimno",
+  "symptom": "WiiM streamer shows it is playing, no sound",
+  "likely_cause": "Wrong output picked in the app, or the amp is on the wrong input",
+  "first_try": "In the app's Now Playing screen check the output",
+  "next_try": "On optical or coax, lower the output resolution",
+  "sources": [
+   {
+    "title": "WiiM: no sound",
+    "url": "https://faq.wiimhome.com/en/support/solutions/articles/72000640423-troubleshooting-how-to-resolve-no-sound-issues-with-your-wiim-device",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The app chooses both the input and the output, and either can be wrong."
+  ],
+  "other_causes": [
+   {
+    "cause": "Optical cable in, no light",
+    "how_to_tell": "A red glow should show at the Optical Out while music plays. Do not look straight into it",
+    "what_to_do": "No glow: contact WiiM or the shop"
+   },
+   {
+    "cause": "The amp cannot take the format",
+    "how_to_tell": "Optical or coax only",
+    "what_to_do": "Lower the maximum resolution in the app"
+   }
+  ],
+  "see_rows": [
+   "zon-optical"
+  ],
+  "more_sources": [
+   "https://faq.wiimhome.com/en/support/solutions/articles/72000640423-troubleshooting-how-to-resolve-no-sound-issues-with-your-wiim-device"
+  ]
+ }
+]

@@ -1,0 +1,329 @@
+[
+ {
+  "id": "spk-bs-wake",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-bs-wake",
+  "symptom": "Bose S1 Pro does nothing on a new battery",
+  "likely_cause": "New batteries arrive asleep",
+  "first_try": "Plug the speaker into the wall and switch it on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Bose: S1 Pro battery pack guide",
+    "url": "https://c3.zzounds.com/media/AM801232_00_viewable-463f44cf1af9df86903f297c38ff4cfc.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Bose ships the battery asleep. Mains power with the speaker switched on is what wakes it."
+  ],
+  "see_rows": [
+   "spk-bs-stored",
+   "gf-bose-asleep"
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/AM801232_00_viewable-463f44cf1af9df86903f297c38ff4cfc.pdf"
+  ]
+ },
+ {
+  "id": "spk-bs-stored",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-bs-stored",
+  "symptom": "Bose S1 Pro battery is dead after a month in storage",
+  "likely_cause": "It goes back to sleep after 30 days without use",
+  "first_try": "Plug in and switch on to wake it",
+  "next_try": "Charge it fully before it is put away for more than 30 days",
+  "sources": [
+   {
+    "title": "Bose: S1 Pro battery pack guide",
+    "url": "https://c3.zzounds.com/media/AM801232_00_viewable-463f44cf1af9df86903f297c38ff4cfc.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Thirty days in a row without use sends it back to sleep."
+  ],
+  "see_rows": [
+   "spk-bs-wake"
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/AM801232_00_viewable-463f44cf1af9df86903f297c38ff4cfc.pdf"
+  ]
+ },
+ {
+  "id": "spk-bs-red",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-bs-red",
+  "symptom": "Bose S1 Pro power light flashes red",
+  "likely_cause": "Under 10 percent battery",
+  "first_try": "Plug it in",
+  "next_try": "Double-press the Bluetooth button to check what is left",
+  "sources": [
+   {
+    "title": "Bose: S1 Pro battery pack guide",
+    "url": "https://c3.zzounds.com/media/AM801232_00_viewable-463f44cf1af9df86903f297c38ff4cfc.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-eon-chg",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-eon-chg",
+  "symptom": "JBL EON ONE Compact charger light is red",
+  "likely_cause": "Solid red is a bad battery. Flashing red is one that is too cold or too hot",
+  "first_try": "Flashing: let it reach room temperature",
+  "next_try": "Solid: replace the battery",
+  "sources": [
+   {
+    "title": "JBL: EON ONE Compact charger LED colors",
+    "url": "https://harman.helpjuice.com/en_US/eon-one-compact-charger-led-color-information",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The charger has six states. Flashing green is charging, steady green is full, steady yellow is no battery, steady red is a bad battery, flashing red is wrong temperature, and none of the red ones charge."
+  ],
+  "see_rows": [
+   "spk-eon-yel"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/en_US/eon-one-compact-charger-led-color-information"
+  ]
+ },
+ {
+  "id": "spk-eon-yel",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-eon-yel",
+  "symptom": "JBL EON ONE Compact charger light is solid yellow",
+  "likely_cause": "It does not see a battery",
+  "first_try": "Seat the battery again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "JBL: EON ONE Compact charger LED colors",
+    "url": "https://harman.helpjuice.com/en_US/eon-one-compact-charger-led-color-information",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-eon-false",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-eon-false",
+  "symptom": "JBL EON ONE Pro: last battery light keeps flashing and it never fills",
+  "likely_cause": "False charge, after the battery was left flat for a long time",
+  "first_try": "Charge it for about an hour, then run it until it is flat",
+  "next_try": "Charge again. A full charge takes about five hours",
+  "sources": [
+   {
+    "title": "JBL: EON ONE Pro battery check and reset",
+    "url": "https://harman.helpjuice.com/eon-series/eon-one-pro-battery-check-and-reset-process",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A battery left flat for too long can look as if it charges and never does. JBL's cure is to charge, drain and charge again."
+  ],
+  "see_rows": [
+   "spk-eon-dead"
+  ],
+  "more_to_try": [
+   "Draining takes about two hours of playing. On the second charge you should see green moving up and no red."
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/eon-series/eon-one-pro-battery-check-and-reset-process"
+  ]
+ },
+ {
+  "id": "spk-eon-dead",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-eon-dead",
+  "symptom": "JBL EON ONE Pro: every battery light flashes red",
+  "likely_cause": "The battery is finished",
+  "first_try": "Replace it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "JBL: EON ONE Pro battery check and reset",
+    "url": "https://harman.helpjuice.com/eon-series/eon-one-pro-battery-check-and-reset-process",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-pb-batt",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-pb-batt",
+  "symptom": "JBL PartyBox 310 battery light flashes red quickly",
+  "likely_cause": "Low battery",
+  "first_try": "Plug it in. A slow white flash is charging",
+  "next_try": "A whole white strip is full",
+  "sources": [
+   {
+    "title": "JBL: PartyBox 310 owner's manual",
+    "url": "https://be.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwefd5c81d/pdfs/JBL_PARTYBOX%20310_Owner%27s%20Manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-pb-sleep",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-pb-sleep",
+  "symptom": "JBL PartyBox 310 stopped and its power light is amber",
+  "likely_cause": "Standby after 20 minutes without use",
+  "first_try": "Press the power button",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "JBL: PartyBox 310 owner's manual",
+    "url": "https://be.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwefd5c81d/pdfs/JBL_PARTYBOX%20310_Owner%27s%20Manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The power light is white when it is on, amber in standby and dark when it is off."
+  ],
+  "see_rows": [
+   "pa-standby"
+  ],
+  "more_sources": [
+   "https://be.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwefd5c81d/pdfs/JBL_PARTYBOX%20310_Owner%27s%20Manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "spk-pb-demo",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-pb-demo",
+  "symptom": "JBL PartyBox 310: some buttons do nothing",
+  "likely_cause": "Demo mode is on",
+  "first_try": "The manual has the two buttons to hold for five seconds, under Troubleshooting",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "JBL: PartyBox 310 owner's manual",
+    "url": "https://be.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwefd5c81d/pdfs/JBL_PARTYBOX%20310_Owner%27s%20Manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-pb-bt",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-pb-bt",
+  "symptom": "JBL PartyBox 310 will not pair, somebody else's phone has it",
+  "likely_cause": "It is still connected to the other device",
+  "first_try": "Have the other phone disconnect",
+  "next_try": "Hold the Bluetooth button for more than 20 seconds, then pair again",
+  "sources": [
+   {
+    "title": "JBL: PartyBox 310 owner's manual",
+    "url": "https://be.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwefd5c81d/pdfs/JBL_PARTYBOX%20310_Owner%27s%20Manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One page of the manual says a hold of more than 10 seconds makes the speaker forget every paired device. The troubleshooting page says more than 20. Hold it for the longer one."
+  ],
+  "see_rows": [
+   "pa-bt",
+   "sw-bt-phone"
+  ],
+  "more_to_try": [
+   "Everyone who used it has to pair again after that."
+  ],
+  "more_sources": [
+   "https://be.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwefd5c81d/pdfs/JBL_PARTYBOX%20310_Owner%27s%20Manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "spk-sx-empty",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-sx-empty",
+  "symptom": "Sony SRS-XV900: CHARGE light flashes three times and goes off",
+  "likely_cause": "Battery is empty",
+  "first_try": "Plug it into the wall",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sony: SRS-XV900, about the indicators",
+    "url": "https://helpguide.sony.net/speaker/srs-xv900/v1/en/contents/TP1000674535.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-sx-chgerr",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-sx-chgerr",
+  "symptom": "Sony SRS-XV900: power light flashes orange twice, over and over",
+  "likely_cause": "Charging error",
+  "first_try": "Stop charging, wait a while, then start again",
+  "next_try": "It will not charge when very cold or very hot. 5 to 35 C is its range",
+  "sources": [
+   {
+    "title": "Sony: SRS-XV900, about the indicators",
+    "url": "https://helpguide.sony.net/speaker/srs-xv900/v1/en/contents/TP1000674535.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The speaker saw an error while charging. Sony says to stop charging at once and wait before you try again."
+  ],
+  "other_causes": [
+   {
+    "cause": "Too hot or too cold",
+    "how_to_tell": "It charges for a while and stops",
+    "what_to_do": "Bring it to between 5 and 35 C"
+   }
+  ],
+  "see_rows": [
+   "spk-sx-empty"
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/speaker/srs-xv900/v1/en/contents/TP1000674535.html"
+  ]
+ },
+ {
+  "id": "spk-sx-three",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-sx-three",
+  "symptom": "Sony SRS-XV900: power light flashes orange three times, over and over",
+  "likely_cause": "The speaker has found an error of its own, or the Bluetooth connection dropped",
+  "first_try": "Restart the speaker",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sony: SRS-XV900, about the indicators",
+    "url": "https://helpguide.sony.net/speaker/srs-xv900/v1/en/contents/TP1000674535.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-sx-red",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-sx-red",
+  "symptom": "Sony SRS-XB501G: power light flashes red",
+  "likely_cause": "Protection. It is too hot inside",
+  "first_try": "Unplug the adaptor and restart it",
+  "next_try": "Leave it alone for a while and restart again. Still red: Sony dealer",
+  "sources": [
+   {
+    "title": "Sony: SRS-XB501G, power indicator flashing red",
+    "url": "https://helpguide.sony.net/speaker/srs-xb501g/v1/en/contents/TP0001825732.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The inside got too hot and the protection stepped in. Sony has you unplug the adaptor, drop the Bluetooth link and restart."
+  ],
+  "see_rows": [
+   "pa-thermal"
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/speaker/srs-xb501g/v1/en/contents/TP0001825732.html"
+  ]
+ }
+]

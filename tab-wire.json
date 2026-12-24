@@ -1,0 +1,267 @@
+[
+ {
+  "id": "tab-loose",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-loose",
+  "symptom": "Headphones cut in and out in an iPhone or iPad",
+  "likely_cause": "Lint in the port, or the case holds the plug out",
+  "first_try": "Take the case off. Look in the port",
+  "next_try": "Brush it with a small, soft, clean, dry brush. Try a second pair",
+  "sources": [
+   {
+    "title": "Apple: headphones do not work with iPhone or iPad",
+    "url": "https://support.apple.com/en-gb/102449",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Restart the phone if a clean port and a second pair change nothing."
+  ],
+  "when_to_stop": [
+   "If the second pair fails too, contact Apple."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-gb/102449"
+  ]
+ },
+ {
+  "id": "tab-fake",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-fake",
+  "symptom": "\"Accessory not supported\" on an iPhone",
+  "likely_cause": "Dirty port, damaged accessory, or one not made for it",
+  "first_try": "Connect straight to the charger with nothing in between",
+  "next_try": "Restart the phone, then try another cable",
+  "sources": [
+   {
+    "title": "Apple: iPhone won't charge",
+    "url": "https://support.apple.com/en-us/108805",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: identify counterfeit or uncertified Lightning accessories",
+    "url": "https://support.apple.com/en-us/111103",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Apple lists a dirty or damaged port, a faulty accessory, and a charger that is not made for these devices."
+  ],
+  "more_to_try": [
+   "Certified Lightning accessories have the MFi badge on the box. A fake can get very hot or damage the phone."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/108805",
+   "https://support.apple.com/en-us/111103"
+  ]
+ },
+ {
+  "id": "tab-both",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-both",
+  "symptom": "Need power and a DJ controller on one iPhone or iPad port",
+  "likely_cause": "One socket, two jobs",
+  "first_try": "An adapter with a second socket: Lightning to USB 3 Camera, or USB-C Digital AV Multiport",
+  "next_try": "Plug the charger into the adapter. A USB-C hub with its own power also works",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: external storage devices",
+    "url": "https://support.apple.com/guide/iphone/external-storage-devices-iph95baac91f/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple iPhone guide: connect to a display with a cable",
+    "url": "https://support.apple.com/guide/iphone/connect-to-a-display-with-a-cable-iph93af723b9/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: hardware not recognized",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/hardware-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "djay will not list a controller that is short of power."
+  ],
+  "more_to_try": [
+   "Full-size controllers often will not run from a small adapter with no power input. Use the controller's own charger as well."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/hardware-not-recognized"
+  ]
+ },
+ {
+  "id": "tab-hdmi",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-hdmi",
+  "symptom": "Need a screen and power on one iPhone port",
+  "likely_cause": "One socket, two jobs",
+  "first_try": "Apple's AV and VGA adapters have an extra socket for the charger",
+  "next_try": "Pick the right input on the screen",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: connect to a display with a cable",
+    "url": "https://support.apple.com/guide/iphone/connect-to-a-display-with-a-cable-iph93af723b9/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-magsafe",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-magsafe",
+  "symptom": "Port is taken and the iPhone is running down",
+  "likely_cause": "The controller uses the only port",
+  "first_try": "Charge it wirelessly. Serato suggests MagSafe",
+  "next_try": "Watch the heat. Wireless charging warms the phone",
+  "sources": [
+   {
+    "title": "Serato DJ for iOS: getting started",
+    "url": "https://serato.com/dj/for-ios/getting-started",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: If your iPhone or iPad gets too hot or too cold",
+    "url": "https://support.apple.com/en-us/118431",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-drain",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-drain",
+  "symptom": "iPad is plugged in and the battery still goes down",
+  "likely_cause": "It uses power faster than it gets it",
+  "first_try": "Plug it into a wall charger, not a computer or keyboard",
+  "next_try": "A computer that is off can drain it",
+  "sources": [
+   {
+    "title": "Apple iPad guide: charge the battery",
+    "url": "https://support.apple.com/guide/ipad/charge-the-battery-ipad997da965/ipados",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It is charging through a keyboard",
+    "how_to_tell": "The charger is not in the iPad",
+    "what_to_do": "Use a Magic Keyboard with its own charger, or go straight to the wall"
+   }
+  ],
+  "more_to_try": [
+   "Turn the screen brightness down and close what you do not need."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/ipad/charge-the-battery-ipad997da965/ipados",
+   "https://support.google.com/android/answer/7664692?hl=en",
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
+  ]
+ },
+ {
+  "id": "tab-notchg",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-notchg",
+  "symptom": "iPad says Not Charging",
+  "likely_cause": "The computer or port gives too little power",
+  "first_try": "Use the charger and a wall outlet",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Apple iPad guide: charge the battery",
+    "url": "https://support.apple.com/guide/ipad/charge-the-battery-ipad997da965/ipados",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-80",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-80",
+  "symptom": "iPhone stops charging at 80 percent",
+  "likely_cause": "Optimized charging, a charge limit, or heat",
+  "first_try": "Move it somewhere cooler",
+  "next_try": "iPhone 15 and later: check the Charge Limit setting",
+  "sources": [
+   {
+    "title": "Apple: iPhone won't charge",
+    "url": "https://support.apple.com/en-us/108805",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The phone holds at 80 percent when it expects a long time on the charger, or when the battery is too warm."
+  ],
+  "more_to_try": [
+   "It starts again when the temperature drops."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/108805"
+  ]
+ },
+ {
+  "id": "tab-aslow",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-aslow",
+  "symptom": "Android phone charges very slowly",
+  "likely_cause": "A charger or cable that does not suit it",
+  "first_try": "Use the charger that came with it",
+  "next_try": "Try another cable. Look in the port with a light",
+  "sources": [
+   {
+    "title": "Google: battery and charging problems",
+    "url": "https://support.google.com/android/answer/7664692?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung: Galaxy phone not charging",
+    "url": "https://www.samsung.com/ph/support/mobile-devices/what-to-do-if-your-galaxy-phone-is-not-charging/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Dirt in the port",
+    "how_to_tell": "You can see lint on the contacts",
+    "what_to_do": "Turn it off and blow gently. A repair shop cleans the rest"
+   }
+  ],
+  "when_to_stop": [
+   "Stop using a charger or cable with damage you can see."
+  ],
+  "more_sources": [
+   "https://www.samsung.com/ph/support/mobile-devices/what-to-do-if-your-galaxy-phone-is-not-charging/"
+  ]
+ },
+ {
+  "id": "tab-usbstick",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-usbstick",
+  "symptom": "iPhone does not read a USB stick or SD card",
+  "likely_cause": "Wrong format, or more than one partition",
+  "first_try": "Use one partition, formatted exFAT, FAT32, FAT, APFS or Mac OS Extended",
+  "next_try": "A hard drive may need its own power. Use a powered hub",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: external storage devices",
+    "url": "https://support.apple.com/guide/iphone/external-storage-devices-iph95baac91f/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "iPhones read a drive only if it has one data partition."
+  ],
+  "more_to_try": [
+   "Lightning models need Apple's camera adapter or card reader.",
+   "Look in the Files app under Browse, Locations."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/external-storage-devices-iph95baac91f/ios"
+  ]
+ }
+]

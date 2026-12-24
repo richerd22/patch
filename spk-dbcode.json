@@ -1,0 +1,408 @@
+[
+ {
+  "id": "spk-e-sys",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-sys",
+  "message": "10, 11 System error. 20, 25 Program error",
+  "amps": "D20, D80",
+  "meaning": "Software, or the amp's own electronics",
+  "what_to_do": "Write the number down for the service partner",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b D80 manual, error messages, page 80, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=80",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-smpst",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-smpst",
+  "message": "30, 31, 100 SMPS temperature",
+  "amps": "D20, D80",
+  "meaning": "The power supply is hot. Poor cooling",
+  "what_to_do": "Get air to it",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b D80 manual, error messages, page 80, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=80",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b D80 manual, error messages, page 82, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=82",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-over",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-over",
+  "message": "32 Mains overvoltage",
+  "amps": "D20, D80",
+  "meaning": "The mains is or was too high",
+  "what_to_do": "Tell whoever runs the power",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b D80 manual, error messages, page 80, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=80",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-under",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-under",
+  "message": "34 Mains undervoltage",
+  "amps": "D20, D80",
+  "meaning": "The mains is or was too low",
+  "what_to_do": "Tell whoever runs the power",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b D80 manual, error messages, page 80, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=80",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-load",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-load",
+  "message": "38 SMPS overcurrent",
+  "amps": "D80",
+  "meaning": "Heavy output load",
+  "what_to_do": "Turn down, and look at how many speakers are on it",
+  "sources": [
+   {
+    "title": "d&b D80 manual, error messages, page 81, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=81",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-defect",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-defect",
+  "message": "35, 36, 39, 40, 42, 43 SMPS errors",
+  "amps": "D80",
+  "meaning": "The power supply is defective",
+  "what_to_do": "Swap the amp. Service",
+  "sources": [
+   {
+    "title": "d&b D80 manual, error messages, page 80, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=80",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b D80 manual, error messages, page 81, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=81",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-off",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-off",
+  "message": "44 SMPS error off",
+  "amps": "D80",
+  "meaning": "The mains dropped, or the supply is defective",
+  "what_to_do": "Check the mains first",
+  "sources": [
+   {
+    "title": "d&b D80 manual, error messages, page 81, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=81",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-gnd",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-gnd",
+  "message": "80 Amp. ground fault",
+  "amps": "D80",
+  "meaning": "Speaker connected the wrong way, or a wiring error",
+  "what_to_do": "Check the speaker line",
+  "sources": [
+   {
+    "title": "d&b D80 manual, error messages, page 82, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=82",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-supply",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-supply",
+  "message": "78, 81, 84, 85 Amp. supply fault",
+  "amps": "D20, D80",
+  "meaning": "The amp is defective",
+  "what_to_do": "Swap the amp. Service",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b D80 manual, error messages, page 82, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=82",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-dc",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-dc",
+  "message": "90 Amp. DC fault",
+  "amps": "D80",
+  "meaning": "The amp has DC on its output. It is defective",
+  "what_to_do": "Take it out of use",
+  "sources": [
+   {
+    "title": "d&b D80 manual, error messages, page 82, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=82",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-short",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-short",
+  "message": "91 Amp. overcurrent",
+  "amps": "D80",
+  "meaning": "Short circuit on that output",
+  "what_to_do": "Check the speaker cable",
+  "sources": [
+   {
+    "title": "d&b D80 manual, error messages, page 82, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=82",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-prot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-prot",
+  "message": "89 Amp. protection",
+  "amps": "D20",
+  "meaning": "Speaker cabling, or the amp",
+  "what_to_do": "Check the cable, then swap the channel",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-hot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-hot",
+  "message": "87, 93, 95, 99, 101 temperature",
+  "amps": "D20, D80",
+  "meaning": "Poor cooling",
+  "what_to_do": "Get air to it",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b D80 manual, error messages, page 82, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=82",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-can",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-can",
+  "message": "121, 122 CAN",
+  "amps": "D20, D80",
+  "meaning": "Network cabling, or two amps with the same remote ID",
+  "what_to_do": "Ask whoever set the network up",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b D80 manual, error messages, page 83, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/751298/db-d80.html?page=83",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-imp",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-imp",
+  "message": "150 Speaker imp. fault",
+  "amps": "D20",
+  "meaning": "Load monitoring sees a bad speaker or cable",
+  "what_to_do": "Check that speaker and its cable",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-fall",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-fall",
+  "message": "160 Input fallback",
+  "amps": "D20",
+  "meaning": "The main input failed and it moved to the spare one",
+  "what_to_do": "Check the input cable",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-inmon",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-inmon",
+  "message": "161 to 168 Input monitoring fault",
+  "amps": "D20",
+  "meaning": "Input cable, or the source",
+  "what_to_do": "Check the input cable and the source",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-words",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-words",
+  "message": "PS Overvoltage, PS Undervoltage",
+  "amps": "D12",
+  "meaning": "The mains voltage is wrong. It goes to standby",
+  "what_to_do": "Tell whoever runs the power",
+  "sources": [
+   {
+    "title": "d&b: D12 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-wtemp",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-wtemp",
+  "message": "PS Overtemp., Amp. Overtemp.",
+  "amps": "D12",
+  "meaning": "Too hot and muted. It comes back by itself when cool",
+  "what_to_do": "Check the fan filter and turn down",
+  "sources": [
+   {
+    "title": "d&b: D12 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-wspk",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-wspk",
+  "message": "SpkrFault LF or HF",
+  "amps": "D12",
+  "meaning": "The low or high part of that speaker has failed",
+  "what_to_do": "Swap the speaker",
+  "sources": [
+   {
+    "title": "d&b: D12 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-wts",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-wts",
+  "message": "Top/Sub-Mismatch",
+  "amps": "D12",
+  "meaning": "A top speaker is plugged into a channel set for a sub, and the channel is muted",
+  "what_to_do": "Correct the patch",
+  "sources": [
+   {
+    "title": "d&b: D12 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-e-werr",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-e-werr",
+  "message": "Amp. Error",
+  "amps": "D12",
+  "meaning": "An internal fault",
+  "what_to_do": "It goes back to d&b service. Nothing in it is for users to fix",
+  "sources": [
+   {
+    "title": "d&b: D12 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

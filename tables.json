@@ -3071,6 +3071,627 @@
   "url": "https://patch.cold.fyi/odd-nights/#on-close"
  },
  {
+  "id": "spk-diff",
+  "title": "Same light, different meaning",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Light",
+   "On this one",
+   "It means"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/spk-diff.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-diff"
+ },
+ {
+  "id": "spk-qsc",
+  "title": "QSC speakers and amps",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/spk-qsc.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qsc"
+ },
+ {
+  "id": "spk-yam",
+  "title": "Yamaha speakers and amps",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/spk-yam.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-yam"
+ },
+ {
+  "id": "spk-ypxmsg",
+  "title": "Yamaha PX messages",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Number",
+   "Message",
+   "What to do"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/spk-ypxmsg.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ypxmsg"
+ },
+ {
+  "id": "spk-jbl",
+  "title": "JBL speakers and Crown amps",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/spk-jbl.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-jbl"
+ },
+ {
+  "id": "spk-pow",
+  "title": "Powered speakers by other makers",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 20,
+  "json": "https://patch.cold.fyi/spk-pow.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-pow"
+ },
+ {
+  "id": "spk-tour",
+  "title": "Big system amps and speakers",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 32,
+  "json": "https://patch.cold.fyi/spk-tour.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-tour"
+ },
+ {
+  "id": "spk-dbcode",
+  "title": "d&b error messages",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Message",
+   "Amps",
+   "Meaning",
+   "What to do"
+  ],
+  "rows": 22,
+  "json": "https://patch.cold.fyi/spk-dbcode.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-dbcode"
+ },
+ {
+  "id": "spk-la-lights",
+  "title": "Channel lights on touring amps",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Device",
+   "Light",
+   "Color or pattern",
+   "Meaning"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/spk-la-lights.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-la-lights"
+ },
+ {
+  "id": "spk-batt",
+  "title": "Battery speakers and Bluetooth party speakers",
+  "kind": "table",
+  "chapter": "speaker-amp-lights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/spk-batt.json",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-batt"
+ },
+ {
+  "id": "zon-tree",
+  "title": "A zone is silent or wrong",
+  "kind": "tree",
+  "chapter": "house-system",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/zon-tree.json",
+  "url": "https://patch.cold.fyi/house-system/#zon-tree"
+ },
+ {
+  "id": "zon-line",
+  "title": "70 and 100 volt speaker lines",
+  "kind": "table",
+  "chapter": "house-system",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/zon-line.json",
+  "url": "https://patch.cold.fyi/house-system/#zon-line"
+ },
+ {
+  "id": "zon-zone",
+  "title": "Zones and wall panels",
+  "kind": "table",
+  "chapter": "house-system",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 23,
+  "json": "https://patch.cold.fyi/zon-zone.json",
+  "url": "https://patch.cold.fyi/house-system/#zon-zone"
+ },
+ {
+  "id": "zon-page",
+  "title": "Paging, priority and the DJ feed",
+  "kind": "table",
+  "chapter": "house-system",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/zon-page.json",
+  "url": "https://patch.cold.fyi/house-system/#zon-page"
+ },
+ {
+  "id": "zon-sonos",
+  "title": "Sonos and streaming boxes",
+  "kind": "table",
+  "chapter": "house-system",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/zon-sonos.json",
+  "url": "https://patch.cold.fyi/house-system/#zon-sonos"
+ },
+ {
+  "id": "zon-lights",
+  "title": "Sonos status lights",
+  "kind": "table",
+  "chapter": "house-system",
+  "columns": [
+   "Light",
+   "Meaning",
+   "What to do"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/zon-lights.json",
+  "url": "https://patch.cold.fyi/house-system/#zon-lights"
+ },
+ {
+  "id": "zon-music",
+  "title": "Background music services",
+  "kind": "table",
+  "chapter": "house-system",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/zon-music.json",
+  "url": "https://patch.cold.fyi/house-system/#zon-music"
+ },
+ {
+  "id": "zon-tv",
+  "title": "Bar TVs into the sound system",
+  "kind": "table",
+  "chapter": "house-system",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/zon-tv.json",
+  "url": "https://patch.cold.fyi/house-system/#zon-tv"
+ },
+ {
+  "id": "zon-locked",
+  "title": "Locks, limits and lost passwords",
+  "kind": "table",
+  "chapter": "house-system",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/zon-locked.json",
+  "url": "https://patch.cold.fyi/house-system/#zon-locked"
+ },
+ {
+  "id": "smp-start",
+  "title": "The box is on and nobody can hear it",
+  "kind": "tree",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/smp-start.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-start"
+ },
+ {
+  "id": "smp-silent",
+  "title": "No sound, or one part missing",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 17,
+  "json": "https://patch.cold.fyi/smp-silent.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-silent"
+ },
+ {
+  "id": "smp-level",
+  "title": "Too quiet, distorted, one side or humming",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/smp-level.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-level"
+ },
+ {
+  "id": "smp-time",
+  "title": "Out of time, or it will not start with the others",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 29,
+  "json": "https://patch.cold.fyi/smp-time.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-time"
+ },
+ {
+  "id": "smp-ppqn",
+  "title": "Sync settings on the way out",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Box",
+   "What the sync jack sends",
+   "Where to change it"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/smp-ppqn.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-ppqn"
+ },
+ {
+  "id": "smp-midi",
+  "title": "Wrong sound plays, notes stuck, knobs jump",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/smp-midi.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-midi"
+ },
+ {
+  "id": "smp-lost",
+  "title": "Lost patterns, locked banks and card errors",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 26,
+  "json": "https://patch.cold.fyi/smp-lost.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-lost"
+ },
+ {
+  "id": "smp-start2",
+  "title": "Will not switch on, or stuck updating",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/smp-start2.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-start2"
+ },
+ {
+  "id": "smp-power",
+  "title": "Which power supply fits",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Unit",
+   "Supply it needs",
+   "Watch out"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/smp-power.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-power"
+ },
+ {
+  "id": "smp-wipe",
+  "title": "What a reset wipes",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Unit",
+   "How you get there",
+   "What goes",
+   "What stays"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/smp-wipe.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-wipe"
+ },
+ {
+  "id": "smp-euro",
+  "title": "Eurorack",
+  "kind": "table",
+  "chapter": "samplers-synths",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/smp-euro.json",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-euro"
+ },
+ {
+  "id": "tab-start",
+  "title": "Phone is plugged in or paired and something is wrong",
+  "kind": "tree",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/tab-start.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-start"
+ },
+ {
+  "id": "tab-calls",
+  "title": "Calls, alerts and noises in the PA",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/tab-calls.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-calls"
+ },
+ {
+  "id": "tab-sound",
+  "title": "No sound, too quiet, one side",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/tab-sound.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-sound"
+ },
+ {
+  "id": "tab-btt",
+  "title": "Bluetooth",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/tab-btt.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-btt"
+ },
+ {
+  "id": "tab-wire",
+  "title": "Adapters, cables and power",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/tab-wire.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-wire"
+ },
+ {
+  "id": "tab-stop",
+  "title": "It locks, stops or shuts down",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/tab-stop.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-stop"
+ },
+ {
+  "id": "tab-music",
+  "title": "Music apps",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/tab-music.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-music"
+ },
+ {
+  "id": "tab-send",
+  "title": "Send a song or a video, and files that will not play",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/tab-send.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-send"
+ },
+ {
+  "id": "tab-dj",
+  "title": "DJ apps and controllers",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 20,
+  "json": "https://patch.cold.fyi/tab-dj.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-dj"
+ },
+ {
+  "id": "tab-hand",
+  "title": "Handing it over, hotspots and screens",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/tab-hand.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-hand"
+ },
+ {
+  "id": "tab-dead",
+  "title": "Dead or wet",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/tab-dead.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-dead"
+ },
+ {
+  "id": "tab-where",
+  "title": "Before the set: where each setting is",
+  "kind": "table",
+  "chapter": "phones-tablets",
+  "columns": [
+   "Setting",
+   "iPhone and iPad",
+   "Android"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/tab-where.json",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-where"
+ },
+ {
   "id": "suspects",
   "title": "25 things to check first",
   "kind": "table",

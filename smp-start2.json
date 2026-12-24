@@ -1,0 +1,335 @@
+[
+ {
+  "id": "smp-404pow",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404pow",
+  "symptom": "SP-404MKII says Switch to batteries, or will not run from a USB hub or a USB-A cable",
+  "likely_cause": "The USB port is too weak",
+  "first_try": "Press VALUE to run on batteries. With none inside, it switches off",
+  "next_try": "Use the Roland adapter, or a USB-C to USB-C cable from a supply with 5 V and at least 1.5 A",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: powering the unit via USB",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7876916378439563.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It runs from the first of these it finds: the DC jack, USB, batteries"
+  ],
+  "more_to_try": [
+   "Roland does not promise that every USB charger, computer or power bank works. Test yours at home",
+   "Six AA last about 2.5 hours alkaline, 3.5 hours rechargeable"
+  ],
+  "when_to_stop": [
+   "Switch it off and unplug everything before you change batteries"
+  ],
+  "more_sources": [
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7875661978438027.html",
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7876916378439563.html",
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7876327578438795.html"
+  ]
+ },
+ {
+  "id": "smp-mpclive",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpclive",
+  "symptom": "MPC Live switches itself off after you turn it on",
+  "likely_cause": "It shows a screen where you must tap and hold. It turns itself off if you do not",
+  "first_try": "Tap and hold the button on the screen",
+  "next_try": "Change Power On Screen in the preferences",
+  "sources": [
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is there so the unit does not switch on in a bag and drain itself"
+  ],
+  "more_to_try": [
+   "The setting has Never, When On Battery and Always",
+   "The charging light sits behind the vent on the back. It goes off when the battery is full or the mains is out"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+   "https://cdn.inmusicbrands.com/akai/MPC3-NI/MPC%20Standalone%20OS%20-%20User%20Guide%20-%20v3.4.pdf"
+  ]
+ },
+ {
+  "id": "smp-mpcxoff",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcxoff",
+  "symptom": "MPC X is frozen",
+  "likely_cause": "It has stopped responding",
+  "first_try": "Hold the power button for 5 seconds to force it off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-mpclag",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpclag",
+  "symptom": "MPC One+ stutters or freezes",
+  "likely_cause": "Some plugins need a lot of the system",
+  "first_try": "Open System Resources from the main menu and look at what is in use",
+  "next_try": "Use fewer of the heavy plugins",
+  "sources": [
+   {
+    "title": "Akai Professional: MPC One troubleshooting guide",
+    "url": "https://support.akaipro.com/support/solutions/articles/69000838671-akai-pro-mpc-series-mpc-one-troubleshooting-guide",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Akai says some of the newer instruments are the heaviest things the box has ever run"
+  ],
+  "other_causes": [
+   {
+    "cause": "Storage or memory is nearly full",
+    "how_to_tell": "The same screen shows RAM and drives",
+    "what_to_do": "Remove what you do not use"
+   }
+  ],
+  "more_sources": [
+   "https://support.akaipro.com/support/solutions/articles/69000838671-akai-pro-mpc-series-mpc-one-troubleshooting-guide"
+  ]
+ },
+ {
+  "id": "smp-mpcupd",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcupd",
+  "symptom": "MPC update will not start",
+  "likely_cause": "Wrong power adapter, or an MPC Live running on battery",
+  "first_try": "Use the adapter made for that model. See the power table",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Akai Professional: MPC firmware update walkthrough",
+    "url": "https://support.akaipro.com/en/support/solutions/articles/69000816160-akai-pro-mpc-firmware-update-walkthrough",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Match the numbers on the adapter with the numbers printed at the power input on the back",
+   "Unplug all other USB and MIDI gear first"
+  ],
+  "when_to_stop": [
+   "Akai says do not update to cure a unit that will not power on, has audio trouble or shows strange graphics. Contact support"
+  ],
+  "more_sources": [
+   "https://support.akaipro.com/en/support/solutions/articles/69000816160-akai-pro-mpc-firmware-update-walkthrough"
+  ]
+ },
+ {
+  "id": "smp-mpcstuck",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcstuck",
+  "symptom": "MPC is stuck in the middle of an update",
+  "likely_cause": "It can take a long time",
+  "first_try": "Leave it on. Akai says switch off only if it has not responded in update mode for several hours",
+  "next_try": "Then unplug USB drives and try again. If it still fails, contact Akai",
+  "sources": [
+   {
+    "title": "Akai Professional: MPC firmware update walkthrough",
+    "url": "https://support.akaipro.com/en/support/solutions/articles/69000816160-akai-pro-mpc-firmware-update-walkthrough",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "when_to_stop": [
+   "A broken update can be hard to recover, and now and then impossible. Do not update on the day of a show"
+  ],
+  "more_sources": [
+   "https://support.akaipro.com/en/support/solutions/articles/69000816160-akai-pro-mpc-firmware-update-walkthrough"
+  ]
+ },
+ {
+  "id": "smp-moveoff",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-moveoff",
+  "symptom": "Ableton Move or Push standalone is frozen",
+  "likely_cause": "It has stopped responding",
+  "first_try": "Hold the power button for 10 seconds to force it off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton Move manual",
+    "url": "https://www.ableton.com/en/move/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ableton Push 3 manual",
+    "url": "https://www.ableton.com/en/push/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The normal way on Move: press the power button, then press the wheel. On Push hold power for three seconds {smp-move}",
+   "If the battery runs out, both save the current Set and shut down by themselves {smp-move}"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/push/manual/"
+  ]
+ },
+ {
+  "id": "smp-movectl",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-movectl",
+  "symptom": "Ableton Move plays nothing without the computer",
+  "likely_cause": "It is still in Control Live mode",
+  "first_try": "In the Setup menu, pick Standalone",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton Move manual",
+    "url": "https://www.ableton.com/en/move/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-pushdim",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-pushdim",
+  "symptom": "Push in Control mode is dim, or its battery drains",
+  "likely_cause": "It has no power supply connected",
+  "first_try": "Plug in its power supply as well as USB",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton Push 3 manual",
+    "url": "https://www.ableton.com/en/push/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "In Standalone mode its battery lasts about 2.5 hours. A battery icon shows below 7 percent"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/push/manual/"
+  ]
+ },
+ {
+  "id": "smp-lpfreeze",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-lpfreeze",
+  "symptom": "Launchpad X stops responding",
+  "likely_cause": "A strong static shock can do it",
+  "first_try": "Unplug the USB cable and plug it back in",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Novation Launchpad X user guide",
+    "url": "https://fael-downloads-prod.focusrite.com/customer/prod/downloads/launchpad_x_user_guide_v2_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-lkdark",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-lkdark",
+  "symptom": "Launchkey MK4 is dark but still plays",
+  "likely_cause": "Standby mode. Only the lights are off",
+  "first_try": "Press SHIFT",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Novation Launchkey MK4 user guide",
+    "url": "https://fael-downloads-prod.focusrite.com/customer/prod/downloads/launchkey_mk4_49_user_guide_v3_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-volcaoff",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-volcaoff",
+  "symptom": "Volca switched itself off",
+  "likely_cause": "Auto power-off after about 4 hours without use",
+  "first_try": "Switch it on again",
+  "next_try": "Turn it off in the global settings: hold FUNC while you switch on, then step 1 and REC",
+  "sources": [
+   {
+    "title": "Korg volca sample2 owner's manual",
+    "url": "https://www.adorama.com/col/productManuals/KOVOLCASPLE2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Korg volca fm2 owner's manual",
+    "url": "https://www.fullcompass.com/common/files/85527-VOLCAFM2OwnersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-e2off",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-e2off",
+  "symptom": "Electribe switched itself off",
+  "likely_cause": "Auto power-off after 4 hours without use",
+  "first_try": "Set AUTO POWER OFF to Off in the global menu, then press Write",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-sp16off",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-sp16off",
+  "symptom": "TORAIZ SP-16 went dark in a break",
+  "likely_cause": "Auto standby after 4 hours without use",
+  "first_try": "Press USB STOP",
+  "next_try": "Turn AUTO STANDBY off in UTILITY",
+  "sources": [
+   {
+    "title": "Pioneer DJ TORAIZ SP-16 operating instructions",
+    "url": "https://c3.zzounds.com/media/TORAIZ_SP-16_manual_EN-00b3b0f93009218e60d7de7e7bcfd45e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "The USB STOP button is lit while it is in standby",
+   "If the screen reacts in the wrong place, UTILITY has a touch panel calibration"
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/TORAIZ_SP-16_manual_EN-00b3b0f93009218e60d7de7e7bcfd45e.pdf"
+  ]
+ },
+ {
+  "id": "smp-mgblank",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mgblank",
+  "symptom": "Moog Subsequent 37 or Sub 37 is stuck with a blank screen or all lights on",
+  "likely_cause": "The firmware needs to go in again",
+  "first_try": "Not a show fix. Moog has you send the firmware from a computer",
+  "next_try": "Still blank: Moog service",
+  "sources": [
+   {
+    "title": "Moog: synth stuck with blank screen",
+    "url": "https://moogmusic-help.freshdesk.com/en/support/solutions/articles/69000840570-synth-stuck-with-blank-screen-and-or-all-lights-on",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "when_to_stop": [
+   "Moog's next step after the firmware is inside the case. Leave that to a repair shop"
+  ],
+  "more_sources": [
+   "https://moogmusic-help.freshdesk.com/en/support/solutions/articles/69000840570-synth-stuck-with-blank-screen-and-or-all-lights-on"
+  ]
+ }
+]

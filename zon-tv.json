@@ -1,0 +1,389 @@
+[
+ {
+  "id": "zon-optical",
+  "url": "https://patch.cold.fyi/house-system/#zon-optical",
+  "symptom": "TV on optical, no sound from the amp or converter",
+  "likely_cause": "The TV is sending Dolby and the box only takes PCM",
+  "first_try": "Set the TV's digital audio output to PCM",
+  "next_try": "Reseat the optical cable. Take any plastic cap off",
+  "sources": [
+   {
+    "title": "Arylic: no sound from optical input",
+    "url": "https://www.arylic.com/tools/help/troubleshooting/no-sound-from-optical-input-toslink",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sonos Community: no TV audio on a home theater device",
+    "url": "https://en.community.sonos.com/tutorials-and-how-to-s-229149/troubleshooting-no-tv-audio-heard-on-your-sonos-home-theatre-device-6929610",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Optical can carry plain stereo or a packed surround format. A box that only takes PCM plays nothing when the TV sends the other one."
+  ],
+  "other_causes": [
+   {
+    "cause": "The TV's own speakers are chosen",
+    "how_to_tell": "Those play and the amp does not",
+    "what_to_do": "Choose the external output"
+   },
+   {
+    "cause": "A TV update put the setting back",
+    "how_to_tell": "It worked until the update",
+    "what_to_do": "Set PCM again"
+   }
+  ],
+  "see_rows": [
+   "zon-optsam",
+   "zon-optlg",
+   "hb-tv"
+  ],
+  "more_to_try": [
+   "Unplug the TV and the box for 30 seconds if the settings are right and it is still silent."
+  ],
+  "more_sources": [
+   "https://www.arylic.com/tools/help/troubleshooting/no-sound-from-optical-input-toslink",
+   "https://en.community.sonos.com/tutorials-and-how-to-s-229149/troubleshooting-no-tv-audio-heard-on-your-sonos-home-theatre-device-6929610"
+  ]
+ },
+ {
+  "id": "zon-optsam",
+  "url": "https://patch.cold.fyi/house-system/#zon-optsam",
+  "symptom": "Samsung TV: where to set PCM",
+  "likely_cause": "The setting is called Digital Output Audio Format",
+  "first_try": "Settings, Sound, Expert Settings",
+  "next_try": "Choose PCM",
+  "sources": [
+   {
+    "title": "Samsung: change the audio format on a TV",
+    "url": "https://www.samsung.com/us/support/answer/ANS10005199/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "OREI: HDA-932 user manual",
+    "url": "https://cdn.shopify.com/s/files/1/1988/4253/files/HDA-932_User_Manual_Final-2pdf.com-edit-metadata.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-optlg",
+  "url": "https://patch.cold.fyi/house-system/#zon-optlg",
+  "symptom": "LG TV: where to set PCM",
+  "likely_cause": "The setting is called Digital Sound Output",
+  "first_try": "Settings, All Settings, Sound, Advanced Settings, Digital Sound Output, PCM",
+  "next_try": "webOS 5 and older call it Digital Sound Out",
+  "sources": [
+   {
+    "title": "LG: echo or sound out of sync",
+    "url": "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008386-20155062028871/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-tvspk",
+  "url": "https://patch.cold.fyi/house-system/#zon-tvspk",
+  "symptom": "TV sound works from its own speakers only",
+  "likely_cause": "Some TVs mute the optical output while the built-in speakers are chosen",
+  "first_try": "Choose the external output in the TV's sound menu",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Arylic: no sound from optical input",
+    "url": "https://www.arylic.com/tools/help/troubleshooting/no-sound-from-optical-input-toslink",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "LG: echo or sound out of sync",
+    "url": "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008386-20155062028871/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-tvremote",
+  "url": "https://patch.cold.fyi/house-system/#zon-tvremote",
+  "symptom": "TV remote no longer changes the volume",
+  "likely_cause": "Optical does not carry the remote's volume on some gear. Arylic says so of theirs",
+  "first_try": "Change it on the amp or the zone",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Arylic: no sound from optical input",
+    "url": "https://www.arylic.com/tools/help/troubleshooting/no-sound-from-optical-input-toslink",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-extract",
+  "url": "https://patch.cold.fyi/house-system/#zon-extract",
+  "symptom": "HDMI audio extractor gives no sound",
+  "likely_cause": "The source sends a format the amp cannot take",
+  "first_try": "Set the source to stereo PCM",
+  "next_try": "Set the extractor's EDID to 2 channel by hand",
+  "sources": [
+   {
+    "title": "BZBGEAR: HDMI audio troubleshooting",
+    "url": "https://bzbgear.com/knowledge-base/hdmi-audio-troubleshooting-quick-guide/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "OREI: HDA-932 user manual",
+    "url": "https://cdn.shopify.com/s/files/1/1988/4253/files/HDA-932_User_Manual_Final-2pdf.com-edit-metadata.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Everything in the chain has to accept the format. The source asks the chain what it can play, and that answer can be wrong."
+  ],
+  "other_causes": [
+   {
+    "cause": "There are several screens or amps",
+    "how_to_tell": "One is older than the rest",
+    "what_to_do": "Set everything to what the weakest one can take"
+   },
+   {
+    "cause": "The extractor has a format button",
+    "how_to_tell": "OREI HDA-932",
+    "what_to_do": "Choose the format your amp can play"
+   }
+  ],
+  "see_rows": [
+   "zon-optical",
+   "ns-hdmi"
+  ],
+  "more_sources": [
+   "https://bzbgear.com/knowledge-base/hdmi-audio-troubleshooting-quick-guide/",
+   "https://cdn.shopify.com/s/files/1/1988/4253/files/HDA-932_User_Manual_Final-2pdf.com-edit-metadata.pdf"
+  ]
+ },
+ {
+  "id": "zon-extpower",
+  "url": "https://patch.cold.fyi/house-system/#zon-extpower",
+  "symptom": "HDMI audio extractor drops out",
+  "likely_cause": "Not enough power, or the devices disagree on format",
+  "first_try": "Use its own power adapter",
+  "next_try": "Turn everything off and on. Try with CEC and ARC off",
+  "sources": [
+   {
+    "title": "Cable Matters: HDMI audio extractor 103104",
+    "url": "https://cablematters.com/images/Product/files/103104/Manual/103104%20Installation%20and%20Troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "BZBGEAR: HDMI audio troubleshooting",
+    "url": "https://bzbgear.com/knowledge-base/hdmi-audio-troubleshooting-quick-guide/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "OREI: HDA-932 user manual",
+    "url": "https://cdn.shopify.com/s/files/1/1988/4253/files/HDA-932_User_Manual_Final-2pdf.com-edit-metadata.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Cable Matters says to use the supplied power adapter every time, because too little power makes it unstable."
+  ],
+  "other_causes": [
+   {
+    "cause": "The automatic EDID setting picks a format something cannot play",
+    "how_to_tell": "The power light is steady and the sound still drops",
+    "what_to_do": "Set the EDID by hand"
+   }
+  ],
+  "see_rows": [
+   "zon-extract"
+  ],
+  "more_sources": [
+   "https://cablematters.com/images/Product/files/103104/Manual/103104%20Installation%20and%20Troubleshooting.pdf",
+   "https://bzbgear.com/knowledge-base/hdmi-audio-troubleshooting-quick-guide/"
+  ]
+ },
+ {
+  "id": "zon-extarc",
+  "url": "https://patch.cold.fyi/house-system/#zon-extarc",
+  "symptom": "Cable Matters extractor: eARC light flashes",
+  "likely_cause": "TV and box do not agree about CEC or eARC",
+  "first_try": "Turn eARC on in the TV",
+  "next_try": "Press the eARC button. Solid is on",
+  "sources": [
+   {
+    "title": "Cable Matters: HDMI audio extractor 103104",
+    "url": "https://cablematters.com/images/Product/files/103104/Manual/103104%20Installation%20and%20Troubleshooting.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-tvarc",
+  "url": "https://patch.cold.fyi/house-system/#zon-tvarc",
+  "symptom": "TV on HDMI ARC, no sound",
+  "likely_cause": "Cable is in the wrong HDMI socket, or the TV and the box are confused",
+  "first_try": "Use the socket marked ARC or eARC",
+  "next_try": "Unplug the TV from the wall for two minutes",
+  "sources": [
+   {
+    "title": "Sonos Community: no TV audio on a home theater device",
+    "url": "https://en.community.sonos.com/tutorials-and-how-to-s-229149/troubleshooting-no-tv-audio-heard-on-your-sonos-home-theatre-device-6929610",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Only one of the TV's HDMI sockets sends sound back out. It is marked ARC or eARC."
+  ],
+  "other_causes": [
+   {
+    "cause": "Another box on HDMI is confusing the TV",
+    "how_to_tell": "Sound returns when the others are unplugged",
+    "what_to_do": "Plug them back one at a time"
+   }
+  ],
+  "see_rows": [
+   "zon-extarc"
+  ],
+  "more_to_try": [
+   "Turning the TV off with the remote is not enough. It has to come out of the wall."
+  ],
+  "more_sources": [
+   "https://en.community.sonos.com/tutorials-and-how-to-s-229149/troubleshooting-no-tv-audio-heard-on-your-sonos-home-theatre-device-6929610"
+  ]
+ },
+ {
+  "id": "zon-echo",
+  "url": "https://patch.cold.fyi/house-system/#zon-echo",
+  "symptom": "Echo between the TV and the ceiling speakers",
+  "likely_cause": "Two paths, two delays",
+  "first_try": "Turn the TV's own speakers off",
+  "next_try": "Set the TV to PCM. It has less to process",
+  "sources": [
+   {
+    "title": "LG: echo or sound out of sync",
+    "url": "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008386-20155062028871/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The TV and the outside speakers work on the sound at different speeds, so you hear it twice."
+  ],
+  "see_rows": [
+   "ms-dl-echo",
+   "zon-late"
+  ],
+  "more_sources": [
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008386-20155062028871/"
+  ]
+ },
+ {
+  "id": "zon-early",
+  "url": "https://patch.cold.fyi/house-system/#zon-early",
+  "symptom": "Sound comes before the picture on the bar TVs",
+  "likely_cause": "The screen takes time to process the picture",
+  "first_try": "Delay the sound for that zone. Start at 40 ms",
+  "next_try": "Go in steps of 10 to 20 ms by eye, then fine-tune",
+  "sources": [
+   {
+    "title": "Pulse-Eight: ProAudio lip sync delay setup",
+    "url": "https://support.pulse-eight.com/support/solutions/articles/30000053053",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Biamp: video and network latency",
+    "url": "https://support.biamp.com/Tesira/Video/Video_and_network_latency",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Screens commonly take 20 to 100 ms to draw the picture, and projectors can take longer. The sound does not wait."
+  ],
+  "other_causes": [
+   {
+    "cause": "Game mode is off on the TV",
+    "how_to_tell": "The gap is very large",
+    "what_to_do": "Game or low latency mode shortens it"
+   }
+  ],
+  "see_rows": [
+   "zon-late",
+   "ms-dl-sum"
+  ],
+  "more_sources": [
+   "https://support.pulse-eight.com/support/solutions/articles/30000053053"
+  ]
+ },
+ {
+  "id": "zon-late",
+  "url": "https://patch.cold.fyi/house-system/#zon-late",
+  "symptom": "Sound comes after the picture on the bar TVs",
+  "likely_cause": "The delay is in the sound path",
+  "first_try": "Do not add delay. That makes it worse",
+  "next_try": "Set the source to PCM and look for a box that adds delay",
+  "sources": [
+   {
+    "title": "Pulse-Eight: ProAudio lip sync delay setup",
+    "url": "https://support.pulse-eight.com/support/solutions/articles/30000053053",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "LG: audio out of sync",
+    "url": "https://www.lg.com/ca_en/support/product-help/CT20098005-1399374324873-audio-out-of-sync",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Decoding surround sound takes time. PCM needs less of it."
+  ],
+  "other_causes": [
+   {
+    "cause": "One channel only",
+    "how_to_tell": "Other channels are fine",
+    "what_to_do": "It is probably the broadcast. Ask the TV provider"
+   }
+  ],
+  "see_rows": [
+   "zon-early",
+   "zon-echo"
+  ],
+  "more_sources": [
+   "https://www.lg.com/ca_en/support/product-help/CT20098005-1399374324873-audio-out-of-sync",
+   "https://www.lg.com/us/support/help-library/lg-tv-sync-the-video-and-audio-are-not-synced--20154860299355"
+  ]
+ },
+ {
+  "id": "zon-51opt",
+  "url": "https://patch.cold.fyi/house-system/#zon-51opt",
+  "symptom": "Samsung TV: surround from an HDMI box will not come out of the optical socket",
+  "likely_cause": "Copy protection stops it",
+  "first_try": "Run the box's own sound output to the amp",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Samsung: no 5.1 through the optical output",
+    "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002382",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

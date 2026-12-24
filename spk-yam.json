@@ -1,0 +1,345 @@
+[
+ {
+  "id": "spk-ydxr-prot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ydxr-prot",
+  "symptom": "Original Yamaha DXR or DXS: PROTECTION light is on, no sound",
+  "likely_cause": "It has muted itself. Two seconds of it at switch-on is normal",
+  "first_try": "Leave it to cool",
+  "next_try": "Off and on again. Still lit: Yamaha dealer",
+  "sources": [
+   {
+    "title": "Yamaha: DXR and DXS owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/3/325553/dxr-dxs_en_om_c0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The speaker mutes itself when it finds a problem. The light also comes on for about two seconds at every switch-on."
+  ],
+  "see_rows": [
+   "pa-shuts",
+   "spk-ydxr-lim"
+  ],
+  "when_to_stop": [
+   "If it is still muted after cooling and a restart, it goes to a Yamaha dealer."
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/3/325553/dxr-dxs_en_om_c0.pdf"
+  ]
+ },
+ {
+  "id": "spk-ydxr-link",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ydxr-link",
+  "symptom": "Original Yamaha DXR: one speaker on its own and part of the music is missing",
+  "likely_cause": "LINK MODE is set to STEREO",
+  "first_try": "Set LINK MODE to MONO",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: DXR and DXS owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/3/325553/dxr-dxs_en_om_c0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In STEREO the speaker plays only the left side of INPUT 2 and 3 and sends the right side to the second speaker. With no second speaker the right side is never heard."
+  ],
+  "see_rows": [
+   "ns-one-side"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/3/325553/dxr-dxs_en_om_c0.pdf"
+  ]
+ },
+ {
+  "id": "spk-ydxr-lim",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ydxr-lim",
+  "symptom": "Original Yamaha DXR or DXS: LIMIT light stays on",
+  "likely_cause": "The input is too loud",
+  "first_try": "Turn it down until the light only comes now and then",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: DXR and DXS owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/3/325553/dxr-dxs_en_om_c0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "LIMIT lights when the limiter is taking off 3 dB or more."
+  ],
+  "see_rows": [
+   "pa-clip-always"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/3/325553/dxr-dxs_en_om_c0.pdf"
+  ]
+ },
+ {
+  "id": "spk-ydzr-green",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ydzr-green",
+  "symptom": "Yamaha DZR or DXS-XLF: power light flashes green, no sound",
+  "likely_cause": "Protection. The screen shows MUTED",
+  "first_try": "Let it cool and give the back some air",
+  "next_try": "Off, wait 20 seconds, on",
+  "sources": [
+   {
+    "title": "Yamaha: DZR and DXS-XLF owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/4/1177634/DZR_DXS-XLF_owners_manual_En_D0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Heat comes in two steps on these. THERMAL on the screen means it has turned itself down. MUTED means it has stopped."
+  ],
+  "other_causes": [
+   {
+    "cause": "Nothing is routed to the speaker",
+    "how_to_tell": "Input meter moves, output meter does not, power light is steady",
+    "what_to_do": "Look under ROUTER"
+   }
+  ],
+  "see_rows": [
+   "spk-ydzr-therm",
+   "spk-ydzr-route"
+  ],
+  "when_to_stop": [
+   "If the SP Output meter moves and there is still no sound, the drivers may be broken. That is for a Yamaha dealer."
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/4/1177634/DZR_DXS-XLF_owners_manual_En_D0.pdf"
+  ]
+ },
+ {
+  "id": "spk-ydzr-therm",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ydzr-therm",
+  "symptom": "Yamaha DZR or DXS-XLF suddenly quieter, screen says THERMAL",
+  "likely_cause": "The amp inside is hot and is holding itself back",
+  "first_try": "Clear the space behind it",
+  "next_try": "Shade it from the sun",
+  "sources": [
+   {
+    "title": "Yamaha: DZR and DXS-XLF owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/4/1177634/DZR_DXS-XLF_owners_manual_En_D0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-ydzr-slow",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ydzr-slow",
+  "symptom": "Yamaha DZR or DXS-XLF does not come on when you flip the switch",
+  "likely_cause": "It can take 15 seconds. Off and on too fast stops it as well",
+  "first_try": "Wait 15 seconds",
+  "next_try": "Off for 20 seconds, then on",
+  "sources": [
+   {
+    "title": "Yamaha: DZR and DXS-XLF owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/4/1177634/DZR_DXS-XLF_owners_manual_En_D0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-ydzr-route",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ydzr-route",
+  "symptom": "Yamaha DZR: Input meter moves, SP Output meter does not",
+  "likely_cause": "Nothing is routed to the speaker",
+  "first_try": "Look under ROUTER in the settings",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: DZR and DXS-XLF owner's manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/4/1177634/DZR_DXS-XLF_owners_manual_En_D0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The two meters on the screen show the two ends of the speaker's own processing. A signal at the first and none at the second means it is lost in the routing."
+  ],
+  "other_causes": [
+   {
+    "cause": "Both meters move and it is silent",
+    "how_to_tell": "Sound is reaching the amp stage",
+    "what_to_do": "The drivers may be damaged. Yamaha dealer"
+   }
+  ],
+  "see_rows": [
+   "spk-ydzr-green",
+   "pa-signal-nosound"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/4/1177634/DZR_DXS-XLF_owners_manual_En_D0.pdf"
+  ]
+ },
+ {
+  "id": "spk-ypx-prot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ypx-prot",
+  "symptom": "Yamaha PX amp: PROTECT light and OUTPUT CURRENT OVER",
+  "likely_cause": "A short, or too many speakers on the channel",
+  "first_try": "Amp off. Look for speaker wires touching each other or the chassis",
+  "next_try": "Check for a damaged speaker, and add up the load",
+  "sources": [
+   {
+    "title": "Yamaha: PX series owner's manual",
+    "url": "https://ca.yamaha.com/files/download/other_assets/7/792727/px10_en_om_c0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "PROTECT lights whenever a protection circuit is working. The screen says which one, so read it before you change anything."
+  ],
+  "other_causes": [
+   {
+    "cause": "Too many speakers",
+    "how_to_tell": "The number is 20 or 33",
+    "what_to_do": "Check that none is damaged and that the total impedance is not too low"
+   },
+   {
+    "cause": "Heat",
+    "how_to_tell": "The number is between 21 and 27",
+    "what_to_do": "Turn down and check the fan for dirt"
+   }
+  ],
+  "see_rows": [
+   "spk-ypx-hot",
+   "ns-speakon"
+  ],
+  "more_sources": [
+   "https://ca.yamaha.com/files/download/other_assets/7/792727/px10_en_om_c0.pdf",
+   "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf"
+  ]
+ },
+ {
+  "id": "spk-ypx-hot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ypx-hot",
+  "symptom": "Yamaha PX amp: PROTECT light and AMP TEMP TOO HIGH",
+  "likely_cause": "Overheated",
+  "first_try": "Leave it off until it has cooled",
+  "next_try": "Clear dust from the fan and turn the level down",
+  "sources": [
+   {
+    "title": "Yamaha: PX series owner's manual",
+    "url": "https://ca.yamaha.com/files/download/other_assets/7/792727/px10_en_om_c0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On number 21 the manual says it tends to happen when only channel A is working hard."
+  ],
+  "see_rows": [
+   "spk-ypx-prot",
+   "pa-thermal"
+  ],
+  "more_to_try": [
+   "Move some speakers from channel A to channel B or to another amp."
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf"
+  ]
+ },
+ {
+  "id": "spk-ypx-alert",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ypx-alert",
+  "symptom": "Yamaha PX amp: red ALERT light",
+  "likely_cause": "Something is wrong. The number on the screen says what",
+  "first_try": "Read the screen, then the table below",
+  "next_try": "The light stays until it is solved",
+  "sources": [
+   {
+    "title": "Yamaha: PX series owner's manual",
+    "url": "https://ca.yamaha.com/files/download/other_assets/7/792727/px10_en_om_c0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-ypx-dark",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ypx-dark",
+  "symptom": "Yamaha PX amp: screen is blank and it still plays",
+  "likely_cause": "The screen turns itself off after 20 minutes",
+  "first_try": "Press any key",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The screen dims first and goes off after 20 minutes. Black-out mode, if it is on, turns off the light behind the screen as well."
+  ],
+  "see_rows": [
+   "pa-screen"
+  ],
+  "more_sources": [
+   "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf"
+  ]
+ },
+ {
+  "id": "spk-yxms-dark",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-yxms-dark",
+  "symptom": "Yamaha XMS amp: screen is blank",
+  "likely_cause": "The dimmer is at 0 percent, or it dimmed itself",
+  "first_try": "Press a front button",
+  "next_try": "Set DIMMER BRIGHTNESS to 25 percent or more",
+  "sources": [
+   {
+    "title": "Yamaha: XMS troubleshooting",
+    "url": "https://manual.yamaha.com/audio/power_amplifiers/xms/en/15_troubleshooting_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-yxms-off",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-yxms-off",
+  "symptom": "Yamaha XMS amp switches off and does it again when you turn it on",
+  "likely_cause": "Wrong mains voltage, blocked vents or too much level",
+  "first_try": "Clear the vents and let it cool",
+  "next_try": "Turn the output down. Have the outlet checked",
+  "sources": [
+   {
+    "title": "Yamaha: XMS troubleshooting",
+    "url": "https://manual.yamaha.com/audio/power_amplifiers/xms/en/15_troubleshooting_en.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Yamaha gives three causes. The mains is far outside the amp's range, dust or a blocked vent let it overheat, or the output level is too high."
+  ],
+  "see_rows": [
+   "pa-restart",
+   "pa-shuts"
+  ],
+  "more_sources": [
+   "https://manual.yamaha.com/audio/power_amplifiers/xms/en/15_troubleshooting_en.html"
+  ]
+ }
+]

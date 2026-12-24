@@ -1,0 +1,263 @@
+[
+ {
+  "id": "tab-kiosk",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-kiosk",
+  "symptom": "People keep leaving the app on the iPad by the door",
+  "likely_cause": "Nothing holds it there",
+  "first_try": "Settings > Accessibility > Guided Access, on. Set a passcode",
+  "next_try": "Open the app, press the top button three times, Start",
+  "sources": [
+   {
+    "title": "Apple: Guided Access",
+    "url": "https://support.apple.com/en-us/111795",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "On an iPhone press the side button three times. With a Home button, press that.",
+   "In Session Settings you can turn off the volume buttons, motion and touch. Circle a part of the screen to block only that."
+  ],
+  "when_to_stop": [
+   "Emergency calls and Crash Detection do not work in Guided Access. Do not use it on somebody's own phone."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/111795"
+  ]
+ },
+ {
+  "id": "tab-kiosk2",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-kiosk2",
+  "symptom": "iPad in Guided Access goes dark",
+  "likely_cause": "It has its own lock time",
+  "first_try": "Settings > Accessibility > Guided Access > Display Auto-Lock",
+  "next_try": "Keep it on power",
+  "sources": [
+   {
+    "title": "Apple: Guided Access",
+    "url": "https://support.apple.com/en-us/111795",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-kioskvol",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-kioskvol",
+  "symptom": "Volume buttons are dead on an iPhone or iPad",
+  "likely_cause": "Guided Access can block them",
+  "first_try": "Press the side or top button three times, enter the passcode",
+  "next_try": "Session Settings, turn on Volume Buttons",
+  "sources": [
+   {
+    "title": "Apple: Guided Access",
+    "url": "https://support.apple.com/en-us/111795",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "On iOS 18 or earlier, press twice, not three times, to pause it.",
+   "Only the person with the passcode, or their face or finger, can end it."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/111795"
+  ]
+ },
+ {
+  "id": "tab-apin",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-apin",
+  "symptom": "Android: need to hand over the phone with one app open",
+  "likely_cause": "Nothing holds it there",
+  "first_try": "Settings > Security, turn on App pinning",
+  "next_try": "Open Overview, tap the app's icon, Pin",
+  "sources": [
+   {
+    "title": "Google: pin and unpin screens",
+    "url": "https://support.google.com/android/answer/9455138?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-aunpin",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-aunpin",
+  "symptom": "Android phone is stuck in one app",
+  "likely_cause": "It is pinned",
+  "first_try": "Swipe up and hold",
+  "next_try": "With three buttons, hold Back and Overview. The owner's PIN may be needed",
+  "sources": [
+   {
+    "title": "Google: pin and unpin screens",
+    "url": "https://support.google.com/android/answer/9455138?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "With two buttons, hold Back and Home."
+  ],
+  "more_sources": [
+   "https://support.google.com/android/answer/9455138?hl=en"
+  ]
+ },
+ {
+  "id": "tab-hotold",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-hotold",
+  "symptom": "Laptop sees the iPhone hotspot and will not join",
+  "likely_cause": "Wrong password, the wrong phone, or the phone left the hotspot screen",
+  "first_try": "Settings > Personal Hotspot on the phone. Read the password there and stay on that screen",
+  "next_try": "Check Cellular Data is on. Turn Wi-Fi off and on at both ends",
+  "sources": [
+   {
+    "title": "Apple: Personal Hotspot",
+    "url": "https://support.apple.com/en-us/111785",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Personal Hotspot not working",
+    "url": "https://support.apple.com/en-us/119837",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Turn on Allow Others to Join. If there is a Maximize Compatibility switch, try it on. It can slow the link.",
+   "Neither device can be in Airplane Mode."
+  ],
+  "when_to_stop": [
+   "If the hotspot is gray, ask the carrier. Some plans do not include it."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/119837"
+  ]
+ },
+ {
+  "id": "tab-hotmany",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-hotmany",
+  "symptom": "One more person cannot join the hotspot",
+  "likely_cause": "There is a limit",
+  "first_try": "Android: up to 10 devices. iPhone: the carrier and model decide",
+  "next_try": "Take off the devices nobody needs",
+  "sources": [
+   {
+    "title": "Google: share a connection by hotspot",
+    "url": "https://support.google.com/android/answer/9059108?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Personal Hotspot",
+    "url": "https://support.apple.com/en-us/111785",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-hotmac",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-hotmac",
+  "symptom": "Android phone on a USB cable will not give a Mac internet",
+  "likely_cause": "Macs cannot do that",
+  "first_try": "Use the phone's Wi-Fi hotspot or Bluetooth",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Google: share a connection by hotspot",
+    "url": "https://support.google.com/android/answer/9059108?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-hotwifi",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-hotwifi",
+  "symptom": "iPhone hotspot will not pass on the venue Wi-Fi",
+  "likely_cause": "It only shares mobile data",
+  "first_try": "Join the venue Wi-Fi with each device",
+  "next_try": "Some Android phones can share Wi-Fi",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: share your internet connection",
+    "url": "https://support.apple.com/guide/iphone/share-your-internet-connection-iph45447ca6/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: share a connection by hotspot",
+    "url": "https://support.google.com/android/answer/9059108?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-mirror",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-mirror",
+  "symptom": "iPhone will not show on the TV by AirPlay",
+  "likely_cause": "Two different networks",
+  "first_try": "Put both on the same Wi-Fi",
+  "next_try": "Use a cable adapter for a show",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: stream video and audio",
+    "url": "https://support.apple.com/guide/iphone/stream-video-and-audio-from-your-iphone-iphd668e80e6/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple iPhone guide: connect to a display with a cable",
+    "url": "https://support.apple.com/guide/iphone/connect-to-a-display-with-a-cable-iph93af723b9/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-tvgrab",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-tvgrab",
+  "symptom": "Your screen or sound jumped to a TV",
+  "likely_cause": "Automatic AirPlay",
+  "first_try": "Settings > General > AirPlay & Continuity, set it to Never or Ask",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: stream video and audio",
+    "url": "https://support.apple.com/guide/iphone/stream-video-and-audio-from-your-iphone-iphd668e80e6/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-ipadring",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-ipadring",
+  "symptom": "iPad rings when somebody calls the iPhone",
+  "likely_cause": "Same Apple Account, and calls are shared",
+  "first_try": "iPhone: Settings > Apps > Phone > Calls on Other Devices. Turn the iPad off in the list",
+  "next_try": "Then turn on a Focus on the iPad for texts and alerts",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: calls on iPad and Mac",
+    "url": "https://support.apple.com/guide/iphone/phone-calls-text-messages-ipad-mac-iphf90f372f0/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple iPhone guide: set up a Focus",
+    "url": "https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Calls ring on devices near the iPhone, on the same Wi-Fi and the same Apple Account."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/phone-calls-text-messages-ipad-mac-iphf90f372f0/ios"
+  ]
+ }
+]

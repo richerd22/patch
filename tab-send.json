@@ -1,0 +1,254 @@
+[
+ {
+  "id": "tab-airdrop",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-airdrop",
+  "symptom": "AirDrop does not see the other iPhone",
+  "likely_cause": "Bluetooth, Wi-Fi or a hotspot",
+  "first_try": "Wi-Fi and Bluetooth on, Personal Hotspot off, on both",
+  "next_try": "Not a contact: they open Control Center, hold the connectivity box, AirDrop, Everyone for 10 Minutes",
+  "sources": [
+   {
+    "title": "Apple: AirDrop",
+    "url": "https://support.apple.com/en-us/119857",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "On iOS 17 or later, hold the two phones together.",
+   "To send a song file, open the Files app, tap More, Select, pick it, then Share, AirDrop.",
+   "The other person has to tap Accept."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/119857"
+  ]
+ },
+ {
+  "id": "tab-airdrop10",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-airdrop10",
+  "symptom": "AirDrop worked before and now it does not",
+  "likely_cause": "Everyone for 10 Minutes has run out",
+  "first_try": "Set it again on the phone that is receiving",
+  "next_try": "It goes back to Contacts Only by itself",
+  "sources": [
+   {
+    "title": "Apple: AirDrop",
+    "url": "https://support.apple.com/en-us/119857",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-aircode",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-aircode",
+  "symptom": "AirDrop asks for a code",
+  "likely_cause": "iOS 26.2 or later, and you are not in each other's contacts",
+  "first_try": "The other person taps Get AirDrop Code and reads it to you",
+  "next_try": "It lasts 30 days",
+  "sources": [
+   {
+    "title": "Apple: AirDrop",
+    "url": "https://support.apple.com/en-us/119857",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-qshare",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-qshare",
+  "symptom": "Quick Share does not find the other phone",
+  "likely_cause": "It is not receiving, or its screen is locked",
+  "first_try": "Unlock it, open Quick Share, tap Receive",
+  "next_try": "Use QR code on the sending phone",
+  "sources": [
+   {
+    "title": "Google: Quick Share",
+    "url": "https://support.google.com/android/answer/9286773?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Older phones call it Nearby Share. It works on Android 6 and later, Chromebooks and some Windows PCs."
+  ],
+  "more_to_try": [
+   "Search Settings for Quick Share if you do not find it in the Share menu."
+  ],
+  "more_sources": [
+   "https://support.google.com/android/answer/9286773?hl=en"
+  ]
+ },
+ {
+  "id": "tab-cross",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-cross",
+  "symptom": "Android phone to an iPhone",
+  "likely_cause": "Only some Android phones can reach AirDrop",
+  "first_try": "iPhone: AirDrop, Everyone for 10 Minutes. Android: Share > Quick Share, pick the iPhone",
+  "next_try": "Any other Android: Quick Share, QR code. Both need internet. 10 GB a day, kept 24 hours",
+  "sources": [
+   {
+    "title": "Google: Quick Share",
+    "url": "https://support.google.com/android/answer/9286773?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "As of December 2026, Google lists Pixel 8a and later, and certain Samsung, Oppo, OnePlus, Vivo, Xiaomi, Honor, Transsion and Motorola phones."
+  ],
+  "more_to_try": [
+   "With the QR code the file goes by the internet. In a basement with no signal it will not work."
+  ],
+  "more_sources": [
+   "https://support.google.com/android/answer/9286773?hl=en"
+  ]
+ },
+ {
+  "id": "tab-big",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-big",
+  "symptom": "Video is too big for an email",
+  "likely_cause": "Mail has a size limit",
+  "first_try": "Apple Mail: send it by Mail Drop, up to 5 GB",
+  "next_try": "The link dies after 30 days. For someone in the room, AirDrop or Quick Share",
+  "sources": [
+   {
+    "title": "Apple: Mail Drop limits",
+    "url": "https://support.apple.com/en-gb/108329",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Mail Drop does not use up iCloud storage.",
+   "The link can stop working early if too many people download it."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-gb/108329"
+  ]
+ },
+ {
+  "id": "tab-wa",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-wa",
+  "symptom": "Video sent by WhatsApp looks soft on the big screen",
+  "likely_cause": "WhatsApp squeezes it",
+  "first_try": "iPhone: +, Document, Choose Photo or Video. Up to 2 GB",
+  "next_try": "Ask for the first file again. A squeezed copy does not get better",
+  "sources": [
+   {
+    "title": "MacRumors: original quality photos and videos on WhatsApp",
+    "url": "https://www.macrumors.com/how-to/send-original-quality-photos-videos-whatsapp/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The HD choice in WhatsApp still squeezes the video. Sending it as a document does not."
+  ],
+  "more_to_try": [
+   "The other person sees no preview. They tap the file to open it."
+  ],
+  "more_sources": [
+   "https://www.macrumors.com/how-to/send-original-quality-photos-videos-whatsapp/"
+  ]
+ },
+ {
+  "id": "tab-chat",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-chat",
+  "symptom": "The song is in a chat and the DJ app cannot see it",
+  "likely_cause": "It is not in a place the app can open",
+  "first_try": "Save it to Files, then rekordbox: [File] in the library list",
+  "next_try": "Spotify: put it in On My iPhone > Spotify, and turn on Local audio files",
+  "sources": [
+   {
+    "title": "rekordbox: operation hints, iOS",
+    "url": "https://rekordbox.com/en/support/faq/operation-hints-mobile/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Spotify: local files",
+    "url": "https://support.spotify.com/us/article/local-files/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Local files in Spotify: Settings and privacy > Apps and devices > Local audio files, on. They show in Your Library under Local Files.",
+   "If the Spotify folder is missing from On My iPhone, restart Spotify.",
+   "The [File] choice in rekordbox came with version 4.4.0."
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/article/local-files/",
+   "https://rekordbox.com/en/support/faq/operation-hints-mobile/"
+  ]
+ },
+ {
+  "id": "tab-ytonly",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-ytonly",
+  "symptom": "The song is only on YouTube",
+  "likely_cause": "A download there plays only in YouTube, signed in to the same account",
+  "first_try": "Play it from the phone into a spare channel",
+  "next_try": "Premium can save it to play offline in the app",
+  "sources": [
+   {
+    "title": "YouTube Help: watch videos offline with Premium",
+    "url": "https://support.google.com/youtube/answer/11977233?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-fmt",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-fmt",
+  "symptom": "Android will not open the audio file",
+  "likely_cause": "A type Android does not list, such as AIFF, WMA or ALAC",
+  "first_try": "Ask for MP3, M4A (AAC), WAV or FLAC",
+  "next_try": "Decks have their own lists. See USB not reading",
+  "sources": [
+   {
+    "title": "Android: supported media formats",
+    "url": "https://developer.android.com/media/platform/supported-formats",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Android's list has AAC, MP3, FLAC, Opus, Vorbis, MIDI and WAV. A phone maker or an app can add more."
+  ],
+  "more_to_try": [
+   "WAV on that list is 8 and 16 bit. Ask for 16 bit."
+  ],
+  "more_sources": [
+   "https://developer.android.com/media/platform/supported-formats"
+  ]
+ },
+ {
+  "id": "tab-memo",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-memo",
+  "symptom": "iPhone voice memo stopped by itself",
+  "likely_cause": "Another app played sound while it recorded",
+  "first_try": "Do not open other sound until it is done",
+  "next_try": "An iPhone records in mono, stereo or spatial. Pick it in Settings > Apps > Voice Memos",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: make a recording in Voice Memos",
+    "url": "https://support.apple.com/guide/iphone/make-a-recording-iph4d2a39a3b/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Voice Memos carries on while you use another app, until that app plays sound."
+  ],
+  "more_to_try": [
+   "Set the level by moving the phone closer or farther away.",
+   "An outside mic or audio interface made for iPhone can record in stereo."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/make-a-recording-iph4d2a39a3b/ios"
+  ]
+ }
+]

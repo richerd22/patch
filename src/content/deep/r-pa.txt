@@ -1,0 +1,545 @@
+@spk-qcp-lim
+why: The limiter works when any one frequency is too loud, or when the amp inside is too hot. The light is the same for both. {spk-qcp}
+also: The input is boosted :: The yellow MIC BOOST light is on :: Set it to line unless a mic is plugged straight in {spk-qcp}
+see: spk-qcp-mic pa-clip-always
+
+@spk-qcp-mic
+why: MIC BOOST adds 25 dB for a mic that needs it. With the light off the input takes line level, and that includes mics with a strong output. {spk-qcp}
+see: sw-line-phono spk-qcp-lim
+
+@spk-qcp-sig
+why: Green SIG means sound is arriving at that input. Inputs A and B each have their own light. {spk-qcp}
+also: The switch is off :: The power light is dark too :: The green power light needs both mains and the switch {spk-qcp}
+see: pa-powered-nosignal
+
+@spk-qcxd-red
+why: The power button has three states. Blue is running. Flashing red is Mute All. Solid red is standby, which somebody gets by holding the button for two or three seconds. {spk-qcxd}
+also: Something else put it there :: It goes back to standby by itself :: The amp can be told to sleep through a contact on the back. Ask the installer {spk-qcxd}
+see: spk-qcxd-flash spk-qcxd-dark
+
+@spk-qcxd-flash
+why: One quick press while it runs puts it in Mute All. The outputs are off and the screen and menus still work. {spk-qcxd}
+also: A wired contact is asking for it :: Pressing the button does not hold :: The amp has contact inputs an installer can set to Mute All. Find out what is connected {spk-qcxd}
+see: spk-qcxd-red spk-qcxd-mutes
+
+@spk-qcxd-mutes
+why: The amp mutes all four channels whenever its output configuration changes. They do not come back by themselves. {spk-qcxd}
+see: spk-qcxd-flash
+
+@spk-qpld-lock
+why: Lockout leaves the mutes, both power switches and the way to enter the password. Everything else is off limits on purpose. {spk-qpldm}
+see: zon-nopass
+
+@spk-qgx-red
+why: Flashing red is overdrive, and the amp turns itself down for that. Red that stays on with no sound is heat. It mutes until it has cooled. {spk-qgx}
+also: It has just been switched on :: Red goes out after a second or two :: Normal {spk-qgx}
+fix: Keep the vent clear and the back of the rack open. {spk-qgx}
+stop: If the amp is hot and the fan is still, it needs service. {spk-qgx}
+see: pa-thermal spk-qgx-quiet
+
+@spk-qgx-quiet
+why: GuardRail lowers the volume so the amp does not have to mute. The fan should be at full speed while it does. {spk-qgx}
+stop: Hot with no fan means service. {spk-qgx}
+see: spk-qgx-red pa-thermal
+
+@spk-qgx-breaker
+why: The amp has its own breaker button on the back. It can go after a long burst of power. It needs about 30 seconds to cool before it will push in. {spk-qgx}
+stop: A breaker that keeps going is a sign the amp needs service. {spk-qgx}
+see: es-breaker es-breaker-again
+
+@spk-qgx-xover
+why: With the crossover on, channel 1 gets only the lows from 20 to 100 Hz for a sub and channel 2 gets the rest. Only the channel 1 input is used. {spk-qgx}
+also: You do run a sub and tops from this amp :: Both come from one input :: Leave it on, plug into channel 1, and balance them with the two Gain knobs {spk-qgx}
+see: ms-nosub
+
+@spk-ydxr-prot
+why: The speaker mutes itself when it finds a problem. The light also comes on for about two seconds at every switch-on. {spk-ydxr1}
+stop: If it is still muted after cooling and a restart, it goes to a Yamaha dealer. {spk-ydxr1}
+see: pa-shuts spk-ydxr-lim
+
+@spk-ydxr-link
+why: In STEREO the speaker plays only the left side of INPUT 2 and 3 and sends the right side to the second speaker. With no second speaker the right side is never heard. {spk-ydxr1}
+see: ns-one-side
+
+@spk-ydxr-lim
+why: LIMIT lights when the limiter is taking off 3 dB or more. {spk-ydxr1}
+see: pa-clip-always
+
+@spk-ydzr-green
+why: Heat comes in two steps on these. THERMAL on the screen means it has turned itself down. MUTED means it has stopped. {spk-ydzr}
+also: Nothing is routed to the speaker :: Input meter moves, output meter does not, power light is steady :: Look under ROUTER {spk-ydzr}
+stop: If the SP Output meter moves and there is still no sound, the drivers may be broken. That is for a Yamaha dealer. {spk-ydzr}
+see: spk-ydzr-therm spk-ydzr-route
+
+@spk-ydzr-route
+why: The two meters on the screen show the two ends of the speaker's own processing. A signal at the first and none at the second means it is lost in the routing. {spk-ydzr}
+also: Both meters move and it is silent :: Sound is reaching the amp stage :: The drivers may be damaged. Yamaha dealer {spk-ydzr}
+see: spk-ydzr-green pa-signal-nosound
+
+@spk-ypx-prot
+why: PROTECT lights whenever a protection circuit is working. The screen says which one, so read it before you change anything. {spk-ypx spk-ypxr}
+also: Too many speakers :: The number is 20 or 33 :: Check that none is damaged and that the total impedance is not too low {spk-ypxr}
+also: Heat :: The number is between 21 and 27 :: Turn down and check the fan for dirt {spk-ypxr}
+see: spk-ypx-hot ns-speakon
+
+@spk-ypx-hot
+why: On number 21 the manual says it tends to happen when only channel A is working hard. {spk-ypxr}
+fix: Move some speakers from channel A to channel B or to another amp. {spk-ypxr}
+see: spk-ypx-prot pa-thermal
+
+@spk-ypx-dark
+why: The screen dims first and goes off after 20 minutes. Black-out mode, if it is on, turns off the light behind the screen as well. {spk-ypxr}
+see: pa-screen
+
+@spk-yxms-off
+why: Yamaha gives three causes. The mains is far outside the amp's range, dust or a blocked vent let it overheat, or the output level is too high. {spk-yxms}
+see: pa-restart pa-shuts
+
+@spk-jsrx-green
+why: The light is green when the speaker is plugged into live power and the Power button is off. {spk-jsrx}
+see: pa-powered-nosignal
+
+@spk-j-therm
+why: JBL says to allow 10 to 20 minutes for the heat to leave, and to improve the air before you use it again. {spk-jtherm}
+also: Something is draped over it :: Cloth or a banner touches the back :: Take it off. JBL warns against both {spk-jtherm}
+stop: Shutting down at a moderate level with good air and a clean signal is a job for a certified technician. {spk-jtherm}
+see: pa-thermal pa-shuts
+
+@spk-cith-fault
+why: Each channel has its own Fault light and it flashes when that channel has stopped working. {spk-cith}
+also: Thermal is lit instead :: That channel shut down from heat :: Get air to it and let it cool {spk-cith}
+see: pa-one-mute
+
+@spk-cith-pwr
+why: The blue light flashes when the mains is 15 percent above or below what the amp is rated for. {spk-cith}
+see: pa-restart
+
+@spk-cith-ready
+why: Ready is green when the channel can make sound. It goes off when the control software puts the channel in standby. Blackout mode turns lights off as well, and then the amp is still playing. {spk-cith}
+see: spk-cith-lock pa-standby
+
+@spk-cith-lock
+why: LOCKOUT covers every screen. N/A covers one setting. Both are set from the software. {spk-cith}
+see: zon-nopass
+
+@spk-cxti-therm
+why: The Thermal light on an XTi covers both heat and a fault. Heat starts it when the heatsink passes 90 C, and it resets once it cools. {spk-cxti}
+also: Poor air in the rack :: The rack is closed, vents are blocked or the heatsink is dirty :: Open it up, clear it, and find the cause or it will do it again {spk-cxti}
+also: The fan has stopped :: No air comes out :: Crown service {spk-cxti}
+see: pa-thermal ns-speakon
+
+@spk-cctd-ch
+why: The colors on a channel light go green, amber, red. Green is signal, amber is limiting, steady red is clipping. Only flashing red is a fault. {spk-cctd}
+see: spk-d-red3
+
+@spk-cctd-dante
+why: The middle light is about digital sound only. Steady yellow is starting up or syncing, green is good. {spk-cctd}
+also: The light is steady red :: It does not flash :: That is a hardware failure. Service {spk-cctd}
+see: nw-all nw-self
+
+@spk-rcf-lim
+why: Orange is peak clipping. Red is a second limiter that protects the drivers, and RCF says never to run the speaker with it on. {spk-rhdl20}
+see: pa-blown pa-clip-always
+
+@spk-db-prot
+why: One light has three patterns. A few seconds at switch-on is normal, short flashes are a warning, and steady with READY dark is a shutdown. The LIMITER light flashes without stopping at the same time. {spk-dbvio}
+stop: After a malfunction dBTechnologies says to cut the power to the module and call an authorized technician. {spk-dbvio}
+see: gf-db-prot spk-db-net
+
+@spk-db-net
+why: The list in the manual is short. Check the input and link cables, check that Audio Attenuation is at 0 dB, check that the mixer is on and connected. {spk-dbvio}
+also: The network is in charge :: The Remote Preset Active light is on :: The controls on the box are ignored. Change it in the software {spk-dbvio}
+see: spk-db-prot
+
+@spk-fbt-fix
+why: One light does two jobs. Flashing in time with the music is the limiter. Fixed with nothing playing is protection against an internal malfunction. {spk-fxl}
+see: spk-fbt-therm
+
+@spk-fbt-therm
+why: The amp lowers its own level bit by bit until it is cool enough. {spk-fver}
+also: The orange Limiter light is on :: It stays lit :: Too loud. It can also mean a short at the output {spk-fver}
+see: pa-thermal
+
+@spk-hk-red
+why: The light is also red for a moment while the speaker checks itself at switch-on. Then it turns green, or on the Linear 5 sub goes out. {spk-hkl5 spk-hkpro}
+stop: Red with no signal going in means the speaker has found a fault. Do not keep running it. {spk-hkl5 spk-hkpro}
+see: spk-hk-sleep
+
+@spk-hk-sleep
+why: The sub sleeps after 180 minutes without signal. The mid and high boxes in the same range do it after about four hours. Each has an Auto Standby button. {spk-hkpro2}
+fix: Set Auto Standby to Off before a night with a long quiet stretch. {spk-hkpro2}
+see: pa-standby
+
+@spk-ld-prot
+why: PROTECT means the amps have muted. LIMIT is the step before it. A short flash of LIMIT is fine, and LIMIT that stays on means turn it down. {spk-ldma spk-ld44}
+see: pa-thermal-mute
+
+@spk-bnx-prot
+why: The amp mutes the channel for too much current, too much heat and similar errors. It clears itself when the error is gone. {spk-bnx}
+see: ns-speakon pa-one-mute
+
+@spk-ts-ultra
+why: The input has two green lights and both come on together when a cable is in and the signal is valid. {spk-tiq2}
+also: The speaker is listening to the wrong input :: The input setting reads Analogue :: Set it to Ultranet or Auto {spk-tiq2}
+see: pa-signal-nosound
+
+@spk-mk-red
+why: Mackie says a lot of limiting can lead to overheating, and overheating stops the sound. {spk-mth4}
+also: The sound is distorted before it gets there :: It is loud and distorted :: Look for an overload earlier in the chain {spk-mth4}
+see: spk-mk-cut
+
+@spk-mk-cut
+why: The switch resets itself once the amp is cool, and the sound comes back with no help. Mackie names direct sun and hot stage lights as likely causes. {spk-mbst}
+fix: Bring the level down a notch or two on the mixer. {spk-mbst}
+see: pa-thermal-mute spk-mk-red
+
+@spk-mk-link
+why: Speakers that are both paired over Bluetooth will not link to each other. It can be one phone and two linked speakers, or two phones and no link. {spk-mth4}
+see: pa-bt
+
+@spk-ev-dark
+why: The LED menu has three settings. ON is lit whenever it has power, OFF is never lit, LIMIT is dark until the limiter works. {spk-elx}
+see: spk-ev-lim gf-ev-hot
+
+@spk-ev-lim
+why: Short blinks are nothing to worry about. A steady light means the sound is suffering. {spk-elx}
+see: spk-ev-dark
+
+@spk-bf1-red
+why: Steady red on the back is thermal shutdown. The LIMIT light next to it goes amber earlier, while the speaker is protecting itself. {spk-bf1m}
+also: The front light pulses blue :: There is still sound :: It is limiting. Turn it down {spk-bf1m}
+see: gf-bose-fault pa-thermal
+
+@spk-bf1-bass
+why: WITH SUB cuts everything below 100 Hz from the top speaker, because the sub is meant to play it. {spk-bf1s}
+see: ms-nosub
+
+@spk-my-upa
+why: The safe power level has dropped because the heatsink is hot, so it plays quieter. {spk-myupa}
+also: The room is hot :: It happens often and the air is above 30 C :: Meyer sells a fan kit for it {spk-myupa}
+stop: No sound, the light dim or off, and the fan racing is a fault in the power supply. Meyer calls it very rare. {spk-myupa}
+see: pa-thermal
+
+@spk-my-upq
+why: The same red flash covers a hardware fault and heat. The speaker may keep playing with its limit set lower. {spk-myupq}
+see: spk-my-upa
+
+@spk-my-boot
+why: The lights blink many times during a normal start and then settle to green. Meyer allows 15 seconds. {spk-myx80}
+fix: With the power off, have the supply voltage and the wiring in the power connector checked by whoever is allowed to do it. The operating range in the manual is 200 to 240 V. {spk-myx80}
+see: spk-my-x80r
+
+@spk-my-x80r
+why: The faults also show by name in Meyer's Nebra software, and can be saved as a log. {spk-myx80}
+stop: The table marks each fault as clearable or not. For the ones that are not, Meyer wants the model, the serial number and the fault. {spk-myx80}
+see: spk-my-boot
+
+@spk-db-prot12
+why: The channel mutes and disconnects the speaker. Too much current is the reason, and a shorted cable is the usual suspect. {spk-dbd12}
+see: ns-speakon spk-e-words
+
+@spk-db-sync
+why: The question mark means the amp sees something digital and cannot use it. Brief dropouts show as flashing ISP lights with "sync?". No number at all means no signal or a very poor one. {spk-dbd12 spk-dbd6}
+see: nw-all
+
+@spk-la-red
+why: Standby is orange on this amp, so red and orange are not the same thing. {spk-la4}
+also: It is starting :: Orange, and the screen reads Initializing Controller :: Six seconds, then green {spk-la4}
+stop: An amp that stays red, or restarts over and over, goes to L-Acoustics. {spk-la4}
+see: spk-d-orange1
+
+@spk-la-mute
+why: The amp has seen a fault outside itself on that output. {spk-la4}
+also: The message is Speaker fault :: It names the channel :: A short in a driver or inside the box. Disconnect that box or swap it before you unmute {spk-la4}
+stop: If the error is still there with every cable out and after a restart, the amp needs service. {spk-la4}
+see: ns-speakon spk-la-heat
+
+@spk-la-heat
+why: The amp works on each output by itself, so one channel can drop while the rest carry on. {spk-la4}
+see: pa-thermal
+
+@spk-la12-fuse
+why: The amp keeps its own mains draw down, so it does not take more than the supply can give. {spk-la12}
+also: The mains is weak :: A message about mains under voltage :: Shorter or thicker mains cable, or fewer amps on that feed. That is for whoever runs the power {spk-la12}
+see: es-amps
+
+@spk-mik-flash
+why: The protection flashes the button on the channel it muted. A mute sent from outside flashes the buttons as well, and nothing on the front will undo that one. {spk-mik spk-mxe}
+see: spk-mik-lock spk-mik-dark
+
+@spk-mma-prot
+why: The light comes on first as a warning. If nothing changes, the amp mutes its input. {spk-mma}
+fix: Do not put doors or covers on a rack with this amp in it. It pulls air from the front and pushes it out of the back. {spk-mma}
+see: pa-thermal
+
+@spk-nx-hot
+why: On the 4x1 and 4x2 models it takes 1 dB off at 65 C, 3 dB at 75 C and mutes at 80 C. The 4x4 starts at 70 C. {spk-nx2}
+see: spk-nx-out spk-nx-fan
+
+@spk-nx-out
+why: This one comes last, after the limiter, single mutes and full fan speed did not help. {spk-nx2}
+see: spk-nx-hot
+
+@spk-nx-mains
+why: It restarts, looks again, and stays on an error screen until the mains is right. {spk-nx2}
+also: The message is about the power supply, not the mains :: The screen names POWER SUPPLY voltage :: Service center {spk-nx2}
+see: pa-restart
+
+@spk-px-or
+why: The center of the button is the output and the ring is the input. Read them apart and most of the lights make sense. {spk-psxl spk-vq5}
+see: spk-l-px-blue spk-l-px-ring
+
+@spk-px-ch
+why: Center and ring together, blinking red, is the only pattern on a channel button that means a fault. A steady red ring is only clipping. {spk-psxl spk-vq5}
+see: spk-l-px-psu spk-l-px-fan
+
+@spk-lab-lm
+why: The light has two colors for a whole list of conditions, and the screen gives the name. {spk-lglm spk-lglm2}
+also: Something outside is muting it :: The screen reads PROTECTIVE MUTE :: It comes in through the GPIO contacts. It can only be changed at the device that sends it {spk-lglm}
+see: es-alarm
+
+@spk-lin-mains
+why: At switch-on the amp decides whether it is on 115 V or 230 V and stays with that. If the mains leaves that range while it runs, it mutes. {spk-lrm}
+also: It never got going :: Mains too low, too high or unstable at start-up :: It is waiting for the mains to settle {spk-lrm}
+see: pa-restart
+
+@spk-bs-wake
+why: Bose ships the battery asleep. Mains power with the speaker switched on is what wakes it. {spk-bs1}
+see: spk-bs-stored gf-bose-asleep
+
+@spk-bs-stored
+why: Thirty days in a row without use sends it back to sleep. {spk-bs1}
+see: spk-bs-wake
+
+@spk-eon-chg
+why: The charger has six states. Flashing green is charging, steady green is full, steady yellow is no battery, steady red is a bad battery, flashing red is wrong temperature, and none of the red ones charge. {spk-eonchg}
+see: spk-eon-yel
+
+@spk-eon-false
+why: A battery left flat for too long can look as if it charges and never does. JBL's cure is to charge, drain and charge again. {spk-eonpro}
+fix: Draining takes about two hours of playing. On the second charge you should see green moving up and no red. {spk-eonpro}
+see: spk-eon-dead
+
+@spk-pb-sleep
+why: The power light is white when it is on, amber in standby and dark when it is off. {spk-pb310}
+see: pa-standby
+
+@spk-pb-bt
+why: One page of the manual says a hold of more than 10 seconds makes the speaker forget every paired device. The troubleshooting page says more than 20. Hold it for the longer one. {spk-pb310}
+fix: Everyone who used it has to pair again after that. {spk-pb310}
+see: pa-bt sw-bt-phone
+
+@spk-sx-chgerr
+why: The speaker saw an error while charging. Sony says to stop charging at once and wait before you try again. {spk-sxv9}
+also: Too hot or too cold :: It charges for a while and stops :: Bring it to between 5 and 35 C {spk-sxv9}
+see: spk-sx-empty
+
+@spk-sx-red
+why: The inside got too hot and the protection stepped in. Sony has you unplug the adaptor, drop the Bluetooth link and restart. {spk-sxb5}
+see: pa-thermal
+
+@zon-what
+why: The amp sends a high voltage at low current and each speaker takes the watts its tap is set to. Many speakers share one pair of wires. {zon-ytut zon-hcv}
+also: You want one speaker quieter :: The rest are right :: The next tap down is usually 3 dB less {zon-ytut}
+stop: The voltage on this line is enough to hurt. The cover stays on the terminals. {zon-ytut}
+see: zon-normal zon-toomany
+
+@zon-normal
+why: Twenty plain 8 ohm speakers in parallel make 0.4 ohm. Most amps see that as a short and shut down. The transformers are what make it work. {zon-ytut}
+fix: Before anything is added, somebody adds up the taps and measures the line. {zon-hcv}
+see: zon-toomany zon-lowtap
+
+@zon-toomany
+why: It is a myth that a 70 volt line takes any number of speakers. The taps added together must stay under what the amp can give. {zon-hcv}
+also: Monoprice mixer amps :: The manual gives a lower ceiling :: No more than 80 percent of the rated watts {zon-mono}
+see: zon-prot zon-oneloud
+
+@zon-prot
+why: PROT means the amp has let go of the speakers because of a short, too much load or heat. {zon-mono}
+also: Heat only :: On a D.A.S. CSA the power light is on and the others are off :: Let it cool {zon-das}
+also: The clip light is on with nothing playing :: On a D.A.S. CSA :: A short in the cables or the speakers {zon-das}
+stop: If it still trips with nothing connected, the amp needs service. {zon-das}
+see: zon-toomany zon-damp
+
+@zon-raspy
+why: Small transformers run out of room on deep bass and the sound breaks up. Filtering the lows before the amp is the normal cure. {zon-hcv}
+see: zon-toomany
+
+@zon-hiz
+why: On a CSMA the outputs work in two ways and the Hi-Z switch picks which. {zon-csma}
+also: A wall knob is down :: There is a CSR-V plate in the room :: Turn it up {zon-csma}
+also: The amp is asleep :: The ring around the volume is green, not blue :: Switch it on {zon-csma}
+see: zon-lowtap zon-pagestuck
+
+@zon-frontdead
+why: An installer who fits a wall plate has to hand control of that zone to it. From then on the front knobs for music do nothing. {zon-ccx zon-crsl}
+see: zon-platedead
+
+@zon-platedead
+why: Each zone has a button on the back that chooses between the front panel and the plate. The plate works only with it pressed in. {zon-ccx zon-cz4}
+also: The cable is not right :: It has no screen, or the run is over 100 m :: Cloud asks for screened cable, 100 m at most {zon-ccx zon-cz4}
+see: zon-frontdead
+
+@zon-mutered
+why: Many places require music to stop in an emergency so people can hear the message. The alarm closes or opens a contact and the mixer mutes. {zon-ccx zon-cz4}
+also: There is no alarm :: The light is on when all is quiet :: The alarm contact still says mute. That belongs to whoever looks after the fire system {zon-ccx}
+stop: Do not unplug it and do not change the setting inside. {zon-ccx}
+see: es-alarm zon-csp-red
+
+@zon-csp-red
+why: Every light blinks red together when the unit is muted from outside or from the software. It is not a breakdown. {zon-bcsp}
+also: Only the Power light is red :: The others look normal :: That is an error. Unplug it and plug it back in {zon-bcsp}
+see: zon-mutered zon-csp-pwr
+
+@zon-wander
+why: dbx gives several causes. A priority source ducks the music, the wall panel's cable picks up noise, a leveler fights the knob, or the box and the software are from different versions. {zon-dbxvol}
+also: The version is old :: It started after somebody loaded an old file :: dbx says to update the firmware. If another control system runs it, that has to be checked first {zon-dbxvol}
+see: zon-agc zon-pagelost
+
+@zon-zpstop
+why: dbx found this with worn capacitors and an older wiring harness in the power supply. {zon-dbxvol}
+stop: The parts are inside the unit. It goes to service. {zon-dbxvol}
+see: zon-zpdark
+
+@zon-panelmax
+why: Installers can give a wall control a top and a bottom. Full on the wall is then only part of what the amp can do. {zon-ydcp zon-dbxman}
+see: es-limiter zon-panellock
+
+@zon-panellock
+why: The lock can come on by itself after a set time without use. The installer decides that. {zon-ydcp}
+see: zon-nopass
+
+@zon-qsysmute
+why: Meters still move because the sound gets through the system and is stopped at the end. {zon-qna}
+fix: QSC warns that an operator can set it off without knowing, from a control or a saved snapshot. Tell the installer which button was pressed last. {zon-qna}
+see: ns-everything
+
+@zon-bialarm
+why: Alarm is about this box. AIS lights on every box in the system when any one of them has a fault. {zon-bifp}
+see: zon-bistop
+
+@zon-bipower
+why: All the lights blinking means the operating system inside has stopped. Biamp says to power cycle it. {zon-biaud2}
+also: One light is steady red :: It does not blink :: I/O, Com and Status each have their own list of faults. Installer {zon-biaud2}
+see: zon-bialarm
+
+@zon-croff
+why: The panel reaches its control system over the network. The IP Table screen lists that connection and a green light there means the control system is online. {zon-crpm}
+see: zon-crdark nw-all
+
+@zon-pagecut
+why: Mics sit above music in the order of priority. Mic 1 can also sit above mic 2. {zon-ccx}
+see: zon-pagegap zon-djcut
+
+@zon-pagegap
+why: A mixer that listens for a voice cannot tell a pause from the end. A mic with a button that closes a contact does not have that problem. {zon-cz4}
+see: zon-pagelost
+
+@zon-pagelost
+why: On a ZonePRO a priority source is not heard at all until it is louder than the threshold. A symbol in the software lights green when it is. {zon-dbxduck}
+also: It works in one zone only :: Each zone has its own ducking settings :: Installer sets them for the other zones too {zon-dbxduck}
+see: zon-pagegap zon-wander
+
+@zon-emc
+why: Signal on EMC mutes every input but MIC 1, so an emergency message is not buried. {zon-mono}
+also: The music only drops a little :: MIC 1 is in use :: That is the MUTE knob on the back. It sets how far the others go down, from 0 to 30 dB {zon-mono}
+see: zon-mutered
+
+@zon-djfeed
+why: A house mixer plays one music source per zone. Plugging in does not select it. {zon-ccx}
+also: The wrong set of sockets :: Cloud CX261 Line 1 has sockets on the back and a small jack on the front :: The LINE 1/MP3 switch chooses which one works {zon-ccx}
+see: zon-mp3 zon-djrough
+
+@zon-somiss
+why: A Sonos product leaves the app when it loses power or network. {zon-smiss2}
+also: The light flashes green after a restart :: It has lost its setup :: It must be set up again {zon-smiss2}
+also: The app says No Playable Products :: Only a Sub or a Boost is still there :: The main speaker is the one that is off {zon-smiss3}
+fix: Move a speaker that often drops out nearer to the router or to the next Sonos. {zon-smiss2}
+see: zon-soroute nw-all
+
+@zon-soamp
+why: The amp mutes to save itself. Overload and heat give the same light. {zon-samp}
+also: Too many speakers :: More than one pair of 4 ohm, or two pairs of 8 ohm :: Take some off {zon-samp}
+also: One bad speaker or cable :: It is fine until you connect that one :: Replace that speaker or its wire {zon-samp}
+fix: Unplug the amp from the wall before you touch the speaker wires, every time. {zon-samp}
+stop: If it flashes with no speakers connected and the volume up, the amp itself is at fault. {zon-samp}
+see: zon-l-ow
+
+@zon-soline
+why: Autoplay is off when you buy it, so Line-In waits to be chosen. {zon-slset}
+also: The app does not see a cable :: Line-In shows as not connected :: Push both ends home, then try another cable {zon-slin}
+also: It is there but quiet :: Both volumes are up :: Raise the Source Level for Line-In {zon-slin}
+also: It is a turntable :: It has no preamp of its own :: Put a phono preamp in between {zon-slin}
+see: sw-phono-line zon-solag
+
+@zon-soport
+why: With Line-Out Level on fixed only the amp's knob changes the volume. On the other setting both do. {zon-sport}
+see: zon-solimit
+
+@zon-soorange
+why: The same light has two meanings. During setup it means setup failed and a reboot clears it. At any other time suspect heat. {zon-sled}
+also: It is a Sub :: It has been added and not yet joined to a speaker :: Finish that in the app {zon-sled}
+see: zon-soamp
+
+@zon-wiimno
+why: The app chooses both the input and the output, and either can be wrong. {zon-wiim}
+also: Optical cable in, no light :: A red glow should show at the Optical Out while music plays. Do not look straight into it :: No glow: contact WiiM or the shop {zon-wiim}
+also: The amp cannot take the format :: Optical or coax only :: Lower the maximum resolution in the app {zon-wiim}
+see: zon-optical
+
+@zon-mstop
+why: The service can be doing what it was told. A scheduled off period looks just like a fault. {zon-act}
+also: The player lost its source :: Sonos or Q-SYS plays the service :: Check that the service is the chosen source {zon-act}
+also: Music in the headphones, none in the room :: Plug headphones into the player :: The fault is in the amp or the mixer {zon-act}
+see: zon-mhours zon-mplayer
+
+@zon-mplayer
+why: The Epicentre player has a headphone socket and a mic socket. A cable in the mic socket gives silence. {zon-actoff}
+see: zon-mstop
+
+@zon-optical
+why: Optical can carry plain stereo or a packed surround format. A box that only takes PCM plays nothing when the TV sends the other one. {zon-aryl}
+also: The TV's own speakers are chosen :: Those play and the amp does not :: Choose the external output {zon-aryl}
+also: A TV update put the setting back :: It worked until the update :: Set PCM again {zon-stv}
+fix: Unplug the TV and the box for 30 seconds if the settings are right and it is still silent. {zon-aryl}
+see: zon-optsam zon-optlg hb-tv
+
+@zon-extract
+why: Everything in the chain has to accept the format. The source asks the chain what it can play, and that answer can be wrong. {zon-bzb}
+also: There are several screens or amps :: One is older than the rest :: Set everything to what the weakest one can take {zon-bzb}
+also: The extractor has a format button :: OREI HDA-932 :: Choose the format your amp can play {zon-orei9}
+see: zon-optical ns-hdmi
+
+@zon-extpower
+why: Cable Matters says to use the supplied power adapter every time, because too little power makes it unstable. {zon-cm}
+also: The automatic EDID setting picks a format something cannot play :: The power light is steady and the sound still drops :: Set the EDID by hand {zon-bzb}
+see: zon-extract
+
+@zon-tvarc
+why: Only one of the TV's HDMI sockets sends sound back out. It is marked ARC or eARC. {zon-stv}
+also: Another box on HDMI is confusing the TV :: Sound returns when the others are unplugged :: Plug them back one at a time {zon-stv}
+fix: Turning the TV off with the remote is not enough. It has to come out of the wall. {zon-stv}
+see: zon-extarc
+
+@zon-early
+why: Screens commonly take 20 to 100 ms to draw the picture, and projectors can take longer. The sound does not wait. {zon-p8}
+also: Game mode is off on the TV :: The gap is very large :: Game or low latency mode shortens it {zon-p8}
+see: zon-late ms-dl-sum
+
+@zon-late
+why: Decoding surround sound takes time. PCM needs less of it. {zon-lgsync}
+also: One channel only :: Other channels are fine :: It is probably the broadcast. Ask the TV provider {zon-lgsync2}
+see: zon-early zon-echo
+
+@zon-echo
+why: The TV and the outside speakers work on the sound at different speeds, so you hear it twice. {zon-lgout}
+see: ms-dl-echo zon-late
+
+@zon-nopass
+why: On a Biamp Tesira a lost admin password comes back only with a factory reset, and that clears the configuration too. {zon-bisec}
+stop: Do not let anyone reset it without the configuration file in hand. {zon-birst}
+see: zon-reset
+
+@zon-reset
+why: A factory reset clears everything the installer put in, for good. A Tesira with no configuration shows a red Activity light and passes no sound. {zon-birst zon-bifp}
+see: zon-nopass zon-tscreset

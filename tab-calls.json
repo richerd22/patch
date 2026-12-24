@@ -1,0 +1,223 @@
+[
+ {
+  "id": "tab-call",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-call",
+  "symptom": "iPhone rings during the set",
+  "likely_cause": "No Focus is on",
+  "first_try": "Press the side button or a volume button once. That silences the ring",
+  "next_try": "Then Settings > Focus > Do Not Disturb, turn it on",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: answer or decline calls",
+    "url": "https://support.apple.com/guide/iphone/answer-or-decline-incoming-calls-iph3c9947bf/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: no sound or distorted sound from the speaker",
+    "url": "https://support.apple.com/en-us/118432",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Pressing the side button once only stops the ring. The caller hears it ring until voicemail. Two quick presses decline the call."
+  ],
+  "see_rows": [
+   "tab-ipadring"
+  ],
+  "more_to_try": [
+   "In some countries a declined call is cut off and does not go to voicemail."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/answer-or-decline-incoming-calls-iph3c9947bf/ios"
+  ]
+ },
+ {
+  "id": "tab-focus",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-focus",
+  "symptom": "iPhone or iPad: text and app alerts come through the PA",
+  "likely_cause": "Nothing is blocking them",
+  "first_try": "Settings > Focus, tap +, Custom, name it DJing. Remove all allowed people and apps",
+  "next_try": "Turn off Time Sensitive Notifications. djay's own guide uses this setup",
+  "sources": [
+   {
+    "title": "Algoriddim: preparing your device for uninterrupted DJing in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple iPhone guide: allow or silence notifications for a Focus",
+    "url": "https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A Focus blocks by person and by app. Anything left on the allowed list still makes a sound."
+  ],
+  "more_to_try": [
+   "Press the Action button on iPhone 15 and later, or flip the side switch on older ones, so ringtones are off too.",
+   "The Focus copies to other devices on the same Apple Account when Share Across Devices is on."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios",
+   "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing",
+   "https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios"
+  ]
+ },
+ {
+  "id": "tab-focusauto",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-focusauto",
+  "symptom": "You forget to turn the Focus on",
+  "likely_cause": "It is waiting to be switched on by hand",
+  "first_try": "In that Focus, tap Add Schedule and pick the DJ app",
+  "next_try": "It turns on when the app opens",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: set up a Focus",
+    "url": "https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: preparing your device for uninterrupted DJing in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-through",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-through",
+  "symptom": "Do Not Disturb is on and one person still gets through",
+  "likely_cause": "That contact has Emergency Bypass, or is on the allowed list",
+  "first_try": "Contacts > the person > Edit > Ringtone, check Emergency Bypass",
+  "next_try": "Text Tone has its own switch",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: allow or silence notifications for a Focus",
+    "url": "https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Emergency Bypass lets one contact ring even when the phone is silenced."
+  ],
+  "other_causes": [
+   {
+    "cause": "Time Sensitive Notifications are on",
+    "how_to_tell": "It is an app and not a person",
+    "what_to_do": "Turn them off in that Focus"
+   }
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios",
+   "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing"
+  ]
+ },
+ {
+  "id": "tab-aalert",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-aalert",
+  "symptom": "Android: alerts come through the PA",
+  "likely_cause": "Do Not Disturb is off, or it lets some apps in",
+  "first_try": "Swipe down, tap Do Not Disturb",
+  "next_try": "Settings > Modes > Do Not Disturb. Check People, Apps, and Alarms & other interruptions",
+  "sources": [
+   {
+    "title": "Google: Do Not Disturb",
+    "url": "https://support.google.com/android/answer/9069335?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each mode has its own filters for people, apps, and alarms and other sounds. Names can differ by phone."
+  ],
+  "more_to_try": [
+   "djay's guide sets People and Apps to None, and turns off media and touch sounds.",
+   "Samsung and Pixel phones can turn it on by themselves when the DJ app opens, with Routines."
+  ],
+  "more_sources": [
+   "https://support.google.com/android/answer/9069335?hl=en",
+   "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing"
+  ]
+ },
+ {
+  "id": "tab-arepeat",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-arepeat",
+  "symptom": "Android: Do Not Disturb is on and a call still rings",
+  "likely_cause": "Repeat callers are allowed. The same person called twice in 15 minutes",
+  "first_try": "In the mode's People setting, turn off Allow repeat callers",
+  "next_try": "Some alerts always show, such as security ones",
+  "sources": [
+   {
+    "title": "Google: Do Not Disturb",
+    "url": "https://support.google.com/android/answer/9069335?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-alarm",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-alarm",
+  "symptom": "iPhone on silent and the alarm went off in the PA",
+  "likely_cause": "Silent mode does not stop Clock alarms",
+  "first_try": "Turn the alarm off before the set",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: silence iPhone",
+    "url": "https://support.apple.com/guide/iphone/silence-iphone-iph81c7fd7d1/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-clicks",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-clicks",
+  "symptom": "Key clicks and lock sounds in the speakers",
+  "likely_cause": "System sounds are on",
+  "first_try": "iPhone: Settings > Sounds & Haptics, turn off Keyboard Clicks and Lock Sound",
+  "next_try": "Android: Settings > Sound, turn off system tones",
+  "sources": [
+   {
+    "title": "Algoriddim: preparing your device for uninterrupted DJing in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-callapp",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-callapp",
+  "symptom": "Phone call while rekordbox is feeding the decks by Wi-Fi",
+  "likely_cause": "rekordbox drops to the background, and iOS may pause or stop it",
+  "first_try": "End the call and go back to rekordbox",
+  "next_try": "If the link dropped, connect to the decks again",
+  "sources": [
+   {
+    "title": "rekordbox: connecting to DJ units, iOS",
+    "url": "https://rekordbox.com/en/support/faq/connecting-to-dj-units/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On Wi-Fi the phone is feeding the decks. When another app takes over, iOS decides how much rekordbox may do."
+  ],
+  "more_to_try": [
+   "Set up a Focus before you link, so calls do not show."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/connecting-to-dj-units/",
+   "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing"
+  ]
+ }
+]

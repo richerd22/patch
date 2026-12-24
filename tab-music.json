@@ -1,0 +1,246 @@
+[
+ {
+  "id": "tab-gap",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-gap",
+  "symptom": "Dead air between songs on Spotify",
+  "likely_cause": "No crossfade or gapless set",
+  "first_try": "Settings and privacy > Playback, Crossfade or Gapless playback",
+  "next_try": "Crossfade is Premium only. You cannot set it while playing by Spotify Connect",
+  "sources": [
+   {
+    "title": "Spotify: crossfade",
+    "url": "https://support.spotify.com/us/article/crossfade-feature/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Gapless only removes silence. Crossfade overlaps two songs. Automix mixes, on some Spotify playlists only."
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/article/crossfade-feature/"
+  ]
+ },
+ {
+  "id": "tab-xfade",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-xfade",
+  "symptom": "Apple Music runs one song into the next and you do not want it",
+  "likely_cause": "AutoMix or Crossfade is on",
+  "first_try": "Settings > Apps > Music > Song Transitions, off",
+  "next_try": "If you want it and it is not there, turn off Hi-Res Lossless",
+  "sources": [
+   {
+    "title": "Apple: AutoMix and Crossfade",
+    "url": "https://support.apple.com/en-us/105067",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple iPhone guide: play lossless audio",
+    "url": "https://support.apple.com/guide/iphone/play-lossless-audio-iph14e213417/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "AutoMix needs an Apple Music subscription. Without one you only get Crossfade."
+  ],
+  "more_to_try": [
+   "With Crossfade, drag the slider to set the seconds."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/105067"
+  ]
+ },
+ {
+  "id": "tab-autoplay",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-autoplay",
+  "symptom": "The list ended and Spotify kept going with songs nobody picked",
+  "likely_cause": "Autoplay",
+  "first_try": "Settings and privacy > Playback > Autoplay, off",
+  "next_try": "Or make the list longer than the night",
+  "sources": [
+   {
+    "title": "Spotify: autoplay",
+    "url": "https://support.spotify.com/us/article/autoplay/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-explicit",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-explicit",
+  "symptom": "Spotify skips songs, or they are gray with an E",
+  "likely_cause": "Explicit content is switched off",
+  "first_try": "Settings and privacy > Content and display, Allow Explicit Content",
+  "next_try": "On a Family plan the manager may have locked it",
+  "sources": [
+   {
+    "title": "Spotify: Explicit content settings",
+    "url": "https://support.spotify.com/us/article/explicit-content/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Songs marked explicit are gray, will not play and are skipped."
+  ],
+  "more_to_try": [
+   "If the music is playing on another device by Spotify Connect, the change starts with the next song."
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/article/explicit-content/"
+  ]
+ },
+ {
+  "id": "tab-clean",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-clean",
+  "symptom": "Need clean versions for a family party",
+  "likely_cause": "Explicit songs are allowed",
+  "first_try": "Turn off Allow Explicit Content. Those songs are then skipped",
+  "next_try": "Search the title for a clean one. Tags can be missing, so play the list first",
+  "sources": [
+   {
+    "title": "Spotify: Explicit content settings",
+    "url": "https://support.spotify.com/us/article/explicit-content/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-rbexp",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbexp",
+  "symptom": "rekordbox on a phone says a track cannot be played in your region, and names explicit content",
+  "likely_cause": "Content Restrictions is set to block it",
+  "first_try": "rekordbox: Settings > Streaming services > Content Restrictions, change it to Explicit",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: iOS FAQ",
+    "url": "https://rekordbox.com/en/support/faq/ios/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-amdl",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-amdl",
+  "symptom": "Apple Music will not play with no signal",
+  "likely_cause": "It is in the library and not downloaded",
+  "first_try": "Hold the album or playlist, tap Download",
+  "next_try": "Settings > Apps > Music, turn on Sync Library first if there is no Download",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: add music and listen offline",
+    "url": "https://support.apple.com/guide/iphone/add-music-and-listen-offline-iph0cff2d191/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Adding a song puts it in the library. It still streams until you download it."
+  ],
+  "see_rows": [
+   "on-ph-nosignal"
+  ],
+  "more_to_try": [
+   "See what is on the phone under Library > Downloaded."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/add-music-and-listen-offline-iph0cff2d191/ios"
+  ]
+ },
+ {
+  "id": "tab-ytdl",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-ytdl",
+  "symptom": "YouTube downloads will not play",
+  "likely_cause": "Too long offline, or another account is signed in",
+  "first_try": "Get it online and signed in to the Premium account",
+  "next_try": "Up to 29 days offline, and only 48 hours in some countries",
+  "sources": [
+   {
+    "title": "YouTube Help: watch videos offline with Premium",
+    "url": "https://support.google.com/youtube/answer/11977233?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "YouTube checks from time to time that the video is still allowed. If it is not, the download is removed."
+  ],
+  "more_to_try": [
+   "YouTube Music has its own limit of 30 days."
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/11977233?hl=en",
+   "https://support.google.com/youtubemusic/answer/6313535?hl=en"
+  ]
+ },
+ {
+  "id": "tab-connect",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-connect",
+  "symptom": "Your phone started the music on a speaker somewhere else",
+  "likely_cause": "Spotify Connect picked another device",
+  "first_try": "Tap the device button at the bottom and pick this phone",
+  "next_try": "Turn on Local device visibility, so it lists only devices nearby",
+  "sources": [
+   {
+    "title": "Spotify Connect",
+    "url": "https://support.spotify.com/us/article/spotify-connect/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Spotify can control any device signed in to the account. A speaker used on a shared network can show up too."
+  ],
+  "more_to_try": [
+   "Remove one you do not know: tap the three dots by its name, Log out of this device."
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/article/spotify-connect/"
+  ]
+ },
+ {
+  "id": "tab-noconn",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-noconn",
+  "symptom": "Spotify does not show the speaker",
+  "likely_cause": "Different Wi-Fi, or the iPhone blocks the local network",
+  "first_try": "Put both on the same Wi-Fi",
+  "next_try": "iPhone: Settings > Spotify > Local Network, on. Then restart the app",
+  "sources": [
+   {
+    "title": "Spotify Connect",
+    "url": "https://support.spotify.com/us/article/spotify-connect/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Paused for more than 10 minutes, it may need connecting again.",
+   "If the speaker is on another Wi-Fi and you are signed in on it, turn Local device visibility off."
+  ],
+  "more_sources": [
+   "https://support.spotify.com/us/article/spotify-connect/"
+  ]
+ },
+ {
+  "id": "tab-otherdev",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-otherdev",
+  "symptom": "rekordbox: \"track is playing on another device\"",
+  "likely_cause": "The Apple Music account is in use somewhere else",
+  "first_try": "Stop it on the other device",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: iOS FAQ",
+    "url": "https://rekordbox.com/en/support/faq/ios/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

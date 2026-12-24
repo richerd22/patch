@@ -1,0 +1,609 @@
+[
+ {
+  "id": "smp-trlost",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-trlost",
+  "symptom": "TR-8S pattern or kit went back to how it was",
+  "likely_cause": "Changes are lost unless they are saved. An asterisk marks a kit you are still editing",
+  "first_try": "Press WRITE before you switch off",
+  "next_try": "Auto Save in the utility settings saves when you turn the POWER switch off. With Ptn Lock on, pattern changes are thrown away",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Hold WRITE and press PTN SELECT to save the pattern. Hold WRITE and press KIT to save the kit",
+   "A backup does not include a pattern or kit you are still editing. Save first"
+  ],
+  "more_sources": [
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "smp-e2lost",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-e2lost",
+  "symptom": "Electribe pattern lost your edits",
+  "likely_cause": "Edits go when you change pattern or switch off without writing",
+  "first_try": "Write the pattern after every edit",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-dtlost",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-dtlost",
+  "symptom": "Digitakt work gone after opening another project",
+  "likely_cause": "Loading a project replaces the one in memory",
+  "first_try": "Look for it in LOAD PROJECT. If you saved it, it is there",
+  "next_try": "Save before you load",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-otcard",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-otcard",
+  "symptom": "Octatrack work gone after the card was changed",
+  "likely_cause": "The project was not synced to the card first",
+  "first_try": "Before you take the card out, use SYNC TO CARD",
+  "next_try": "Take it out only when CARD STATUS shows a dim, steady green",
+  "sources": [
+   {
+    "title": "Elektron Octatrack MKII user manual, OS 1.40C",
+    "url": "https://www.elektron.se/media/2026/08/Octatrack-MKII-User-Manual_ENG_OS1.40C_260827.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The project lives in the box while you work. Syncing copies it to the card"
+  ],
+  "more_to_try": [
+   "FUNC + PROJ is the quick save. It writes a saved state you can reload to"
+  ],
+  "when_to_stop": [
+   "Never switch it off or eject while CARD STATUS blinks. Data is being written"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/08/Octatrack-MKII-User-Manual_ENG_OS1.40C_260827.pdf"
+  ]
+ },
+ {
+  "id": "smp-otdemo",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-otdemo",
+  "symptom": "Octatrack starts in DEMO mode with a card in it",
+  "likely_cause": "It cannot see the CF card. Bent pins or a bad card",
+  "first_try": "Take the card out and look at the pins with a light. Do not push",
+  "next_try": "Pins look fine: try another CF card. Pins bent: contact Elektron",
+  "sources": [
+   {
+    "title": "Elektron support: Octatrack MKII",
+    "url": "https://www.elektron.se/support-downloads/octatrack-mkii",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Bent or missing pins stop the slot from telling the box that a card is there"
+  ],
+  "more_to_try": [
+   "Take a photo of the slot and zoom in. It is easier than looking",
+   "The factory sounds are a download from your Elektron account for the MKII. Owners of the first version ask Elektron support"
+  ],
+  "when_to_stop": [
+   "Damaged pins are a repair. Elektron asks you to contact support"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/support-downloads/octatrack-mkii"
+  ]
+ },
+ {
+  "id": "smp-otbatt",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-otbatt",
+  "symptom": "Octatrack says BATTERY LOW",
+  "likely_cause": "The battery inside that keeps its memory is empty",
+  "first_try": "Sync the project to the card now",
+  "next_try": "A repair shop or Elektron replaces it. It is inside the case",
+  "sources": [
+   {
+    "title": "Elektron support: Octatrack MKII",
+    "url": "https://www.elektron.se/support-downloads/octatrack-mkii",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Part of its memory is kept alive by a battery. The empty reset clears that memory and leaves the card alone, so the card is the safe place"
+  ],
+  "when_to_stop": [
+   "The battery sits on a circuit board under the top panel. Leave it to a repair shop"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/08/Octatrack-MKII-User-Manual_ENG_OS1.40C_260827.pdf",
+   "https://www.elektron.se/support-downloads/octatrack-mkii"
+  ]
+ },
+ {
+  "id": "smp-404prot",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404prot",
+  "symptom": "SP-404MKII says Protected!",
+  "likely_cause": "That bank is locked. The lock covers samples and patterns",
+  "first_try": "Use another bank",
+  "next_try": "Pick the bank, then SHIFT + COPY and choose OK. The same steps lock it again",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: error messages",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/8008769178590859.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Roland SP-404MKII Reference Manual: protecting a sample",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7918273178484875.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock works on a whole bank. It stops copying, editing over and deleting"
+  ],
+  "more_to_try": [
+   "Banks F to J: press the bank button twice so it blinks, then do the same steps"
+  ],
+  "more_sources": [
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7918273178484875.html"
+  ]
+ },
+ {
+  "id": "smp-404nosd",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404nosd",
+  "symptom": "SP-404MKII says No SD CARD!",
+  "likely_cause": "The card is not all the way in",
+  "first_try": "Turn it off, push the card fully in, turn it on",
+  "next_try": "Try another card",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: error messages",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/8008769178590859.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-404sdun",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404sdun",
+  "symptom": "SP-404MKII says Unsupported SD Card!",
+  "likely_cause": "The card was not formatted in the SP-404",
+  "first_try": "SHIFT + pad 14, FORMAT SD-CARD. This erases the card",
+  "next_try": "Copy the card to a computer first",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: error messages",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/8008769178590859.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Roland SP-404MKII Reference Manual: formatting an SD card",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7962663578542475.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Do not switch off or pull the card while it says Working... It says Operation Completed! when it is done"
+  ],
+  "more_sources": [
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7962663578542475.html"
+  ]
+ },
+ {
+  "id": "smp-404lock",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404lock",
+  "symptom": "SP-404MKII says SD CARD Protected!",
+  "likely_cause": "The small lock switch on the card is on",
+  "first_try": "Slide the switch on the left side of the card",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: error messages",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/8008769178590859.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-404stor",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404stor",
+  "symptom": "SP-404MKII says Storage Error!",
+  "likely_cause": "A problem with its internal storage",
+  "first_try": "Roland's fix is a factory reset. ALL DATA wipes every sample and pattern",
+  "next_try": "Try a backup to an SD card first",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: error messages",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/8008769178590859.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Roland SP-404MKII Reference Manual: factory reset",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7963175578543243.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Backup: card in, SHIFT + pad 13, BACKUP, pick a number from 01 to 64. The same number on the card is written over",
+   "Internal Storage Full! is a different message. That one only wants you to delete data"
+  ],
+  "more_sources": [
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7961485978540939.html",
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/8008769178590859.html"
+  ]
+ },
+ {
+  "id": "smp-trsd",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-trsd",
+  "symptom": "TR-8S says SDCard NotReady!",
+  "likely_cause": "Card not in, or pulled after you picked something on it",
+  "first_try": "Turn it off, push the card in firmly, turn it on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Read Error!",
+    "how_to_tell": "The card is loose or the file is damaged",
+    "what_to_do": "Push the card in again. If one file still fails, do not use it"
+   },
+   {
+    "cause": "Write Error!",
+    "how_to_tell": "The card is loose or its format is wrong",
+    "what_to_do": "Push it in again, then format it in the TR-8S. That erases it"
+   },
+   {
+    "cause": "The card lock is on",
+    "how_to_tell": "You can load but not save",
+    "what_to_do": "Slide the switch on the side of the card away from LOCK"
+   }
+  ],
+  "more_sources": [
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "smp-trsys",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-trsys",
+  "symptom": "TR-8S says Sys Mem Damaged!",
+  "likely_cause": "Its saved area may be damaged",
+  "first_try": "Roland's fix is a factory reset. ALL also wipes your own samples",
+  "next_try": "Still there: contact Roland or your dealer",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Hold CLEAR while you switch it on to reach the reset menu"
+  ],
+  "when_to_stop": [
+   "Do not switch off until it says it is complete"
+  ],
+  "more_sources": [
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "smp-trnf",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-trnf",
+  "symptom": "TR-8S sample will not import",
+  "likely_cause": "The screen says why: Not Found!, Not Supported!, Too Long Size! or No Space!",
+  "first_try": "Check the file is on the card and in a supported format",
+  "next_try": "Too long: shorten it or lower its sample rate. No space: delete samples of yours you do not use",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-e2card",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-e2card",
+  "symptom": "Electribe will not read the card",
+  "likely_cause": "It was formatted in a computer or camera",
+  "first_try": "Copy it to a computer, then format it in the Electribe",
+  "next_try": "It takes SD from 512 MB to 2 GB and SDHC up to 32 GB",
+  "sources": [
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Card Error",
+    "how_to_tell": "The message is on the screen",
+    "what_to_do": "Korg says the card is damaged. Back up its files on a computer, then format it in the Electribe"
+   },
+   {
+    "cause": "Protected",
+    "how_to_tell": "You can read but not save",
+    "what_to_do": "Slide the card's lock switch to unlock"
+   }
+  ],
+  "more_sources": [
+   "https://img.audiomania.ru/data/korg_electribe2.pdf"
+  ]
+ },
+ {
+  "id": "smp-koerr",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-koerr",
+  "symptom": "EP-133 shows E.10, E.11 or E.12",
+  "likely_cause": "A file system error. The memory needs a format",
+  "first_try": "Hold SHIFT + ERASE while you switch on. This wipes all your work and the factory sounds",
+  "next_try": "The factory sounds come back only with the EP sample tool on a computer",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: system",
+    "url": "https://teenage.engineering/guides/ep-133/system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "teenage engineering EP-133 guide: erase drive",
+    "url": "https://teenage.engineering/guides/ep-133/erase-drive",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Teenage Engineering lists all three as file system errors whose cure is a format"
+  ],
+  "more_to_try": [
+   "The screen shows FMT for about 10 seconds, then it starts empty"
+  ],
+  "when_to_stop": [
+   "Do not do this at the show if you can play from something else. Nothing on it survives"
+  ],
+  "more_sources": [
+   "https://teenage.engineering/guides/ep-133/system",
+   "https://teenage.engineering/guides/ep-133/erase-drive"
+  ]
+ },
+ {
+  "id": "smp-koerr2",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-koerr2",
+  "symptom": "EP-133 shows E.01, E.02 or E.03",
+  "likely_cause": "A hardware fault",
+  "first_try": "Stop using it tonight",
+  "next_try": "Teenage Engineering says the unit needs repair",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: system",
+    "url": "https://teenage.engineering/guides/ep-133/system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-kolock",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-kolock",
+  "symptom": "EP-133 forgets everything you change",
+  "likely_cause": "It is in lock mode, set by holding MAIN while switching on. The screen shows lok",
+  "first_try": "Switch it off and on without holding MAIN",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: system",
+    "url": "https://teenage.engineering/guides/ep-133/system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Lock mode is there so nobody can change your set. Changes work until the restart, then they are gone"
+  ],
+  "more_sources": [
+   "https://teenage.engineering/guides/ep-133/system"
+  ]
+ },
+ {
+  "id": "smp-polock",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-polock",
+  "symptom": "PO-133 patterns are frozen and it will not sample",
+  "likely_cause": "The lock tab has been broken off",
+  "first_try": "It still plays what is in it",
+  "next_try": "It can be undone with a soldering iron. Not tonight",
+  "sources": [
+   {
+    "title": "teenage engineering PO-133 guide",
+    "url": "https://teenage.engineering/guides/po-133/en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-ctsave",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-ctsave",
+  "symptom": "Circuit Tracks SAVE button is dark and does nothing",
+  "likely_cause": "Save Lock is on, and it stays on after a restart",
+  "first_try": "Hold SHIFT + SAVE while you switch it on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Novation Circuit Tracks user guide",
+    "url": "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is meant for shows, so you cannot save over a set by accident"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf"
+  ]
+ },
+ {
+  "id": "smp-ctbad",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-ctbad",
+  "symptom": "Circuit Tracks starts up strangely",
+  "likely_cause": "The last project was damaged, for example by a power cut during a save",
+  "first_try": "Hold SHIFT + CLEAR while you switch it on. It loads a blank project",
+  "next_try": "Clear the damaged project",
+  "sources": [
+   {
+    "title": "Novation Circuit Tracks user guide",
+    "url": "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "when_to_stop": [
+   "Bootloader mode is not the cure. Novation says to use it only when its support team tells you to"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf"
+  ]
+ },
+ {
+  "id": "smp-nordprot",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-nordprot",
+  "symptom": "Nord Electro 6 will not store a program",
+  "likely_cause": "Memory Protect is on. It leaves the factory that way",
+  "first_try": "Set Memory Protect to Off in the System menu",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Nord Electro 6 user manual",
+    "url": "https://www.nordkeyboards.com/wt/documents/778/Nord%20Electro%206%20English%20User%20Manual%20v2.6x%20Edition%20J.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-masstore",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-masstore",
+  "symptom": "Maschine+ stopped playing and will not go to any other page",
+  "likely_cause": "It is in Storage mode, sharing its card with a computer",
+  "first_try": "Eject the card on the computer first",
+  "next_try": "Then disconnect from Storage mode on the unit",
+  "sources": [
+   {
+    "title": "Native Instruments Maschine+ manual",
+    "url": "https://www.fullcompass.com/common/files/86592-MASCHINEPLUSManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-opzsave",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-opzsave",
+  "symptom": "OP-Z lost the changes from tonight",
+  "likely_cause": "Manual save mode is on",
+  "first_try": "Save: hold PROJECT, then hold the slot number",
+  "next_try": "Hold PROJECT and TRACK for a few seconds to turn auto save back on",
+  "sources": [
+   {
+    "title": "teenage engineering OP-Z guide: project",
+    "url": "https://teenage.engineering/guides/op-z/project",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Holding PROJECT while you switch on also starts manual save mode. The guide suggests it for lending the unit to friends"
+  ],
+  "more_to_try": [
+   "Hold PROJECT and minus to go back to the last snapshot. It replaces everything since then"
+  ],
+  "more_sources": [
+   "https://teenage.engineering/guides/op-z/project"
+  ]
+ },
+ {
+  "id": "smp-rcfull",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-rcfull",
+  "symptom": "Boss RC-505mkII says MEMORY FULL or EVENT FULL",
+  "likely_cause": "Track over about 1.5 hours, all memories over about 13 hours, or too many overdubs",
+  "first_try": "Save the memory, then carry on in another",
+  "next_try": "Clear memories you do not need",
+  "sources": [
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "NOT EMPTY",
+    "how_to_tell": "You are saving onto a memory that already holds a phrase",
+    "what_to_do": "Clear it or pick an empty one"
+   },
+   {
+    "cause": "TOO BUSY",
+    "how_to_tell": "Loop effects on a track that runs much slower than it was recorded",
+    "what_to_do": "Go back to the recorded tempo, or save"
+   }
+  ],
+  "see_rows": [
+   "la-lpmem"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf"
+  ]
+ },
+ {
+  "id": "smp-rcdam",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-rcdam",
+  "symptom": "Boss RC-505mkII says DATA DAMAGED",
+  "likely_cause": "The data may be damaged",
+  "first_try": "Back up to a computer if it still lets you",
+  "next_try": "Boss's fix is a factory reset of system and memories, which wipes both. DATA READ ERR and DATA WRITE ERR go to service",
+  "sources": [
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

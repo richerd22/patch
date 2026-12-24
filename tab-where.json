@@ -1,0 +1,149 @@
+[
+ {
+  "id": "tab-w-dnd",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-w-dnd",
+  "setting": "Stop calls and alerts",
+  "iphone_and_ipad": "Settings > Focus",
+  "android": "Swipe down, Do Not Disturb. Settings > Modes",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: set up a Focus",
+    "url": "https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: Do Not Disturb",
+    "url": "https://support.google.com/android/answer/9069335?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-w-lock",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-w-lock",
+  "setting": "Keep the screen on",
+  "iphone_and_ipad": "Settings > Display & Brightness > Auto-Lock",
+  "android": "Screen timeout. The place differs by phone",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: keep the display on longer",
+    "url": "https://support.apple.com/guide/iphone/keep-the-iphone-display-on-longer-iph7117338a8/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: preparing your device for uninterrupted DJing in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-w-power",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-w-power",
+  "setting": "Power saving off",
+  "iphone_and_ipad": "Settings > Battery > Low Power Mode",
+  "android": "Settings > Battery > Battery Saver",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: battery and charging problems",
+    "url": "https://support.google.com/android/answer/7664692?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-w-sound",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-w-sound",
+  "setting": "System noises off",
+  "iphone_and_ipad": "Settings > Sounds & Haptics. iPad: Sounds",
+  "android": "Settings > Sound",
+  "sources": [
+   {
+    "title": "Algoriddim: preparing your device for uninterrupted DJing in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: headphone notifications",
+    "url": "https://support.apple.com/en-us/108968",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-w-eq",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-w-eq",
+  "setting": "EQ and level tricks off",
+  "iphone_and_ipad": "Settings > Apps > Music, EQ and Sound Check",
+  "android": "Samsung: Sounds and vibration > Sound quality and effects",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: adjust the sound quality in Music",
+    "url": "https://support.apple.com/guide/iphone/adjust-the-sound-quality-iph5643d2c85/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung: useful audio settings, Separate app sound",
+    "url": "https://www.samsung.com/uk/support/mobile-devices/useful-audio-settings-on-the-galaxy-phone-including-separate-app-sound/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-w-space",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-w-space",
+  "setting": "Free space",
+  "iphone_and_ipad": "Settings > General > iPhone or iPad Storage",
+  "android": "Settings > Storage",
+  "sources": [
+   {
+    "title": "Apple: check storage",
+    "url": "https://support.apple.com/en-us/108429",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: free up space",
+    "url": "https://support.google.com/android/answer/7431795?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-w-one",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-w-one",
+  "setting": "Hold one app on screen",
+  "iphone_and_ipad": "Settings > Accessibility > Guided Access",
+  "android": "Settings > Security > App pinning",
+  "sources": [
+   {
+    "title": "Apple: Guided Access",
+    "url": "https://support.apple.com/en-us/111795",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: pin and unpin screens",
+    "url": "https://support.google.com/android/answer/9455138?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

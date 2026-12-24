@@ -1,0 +1,245 @@
+[
+ {
+  "id": "zon-pagecut",
+  "url": "https://patch.cold.fyi/house-system/#zon-pagecut",
+  "symptom": "Music drops whenever somebody uses the paging mic",
+  "likely_cause": "It is meant to. The mic has priority",
+  "first_try": "Wait. It comes back within seconds",
+  "next_try": "The time and the depth are the installer's settings",
+  "sources": [
+   {
+    "title": "Cloud: Z4MK4 and Z8MK4 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/128dfe4976bcf81a86cfa814ae6091ec.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "dbx: ZonePRO user manual",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/109806_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mics sit above music in the order of priority. Mic 1 can also sit above mic 2."
+  ],
+  "see_rows": [
+   "zon-pagegap",
+   "zon-djcut"
+  ],
+  "more_sources": [
+   "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf"
+  ]
+ },
+ {
+  "id": "zon-pagegap",
+  "url": "https://patch.cold.fyi/house-system/#zon-pagegap",
+  "symptom": "Music jumps back in between the words of an announcement",
+  "likely_cause": "The system waits for a gap in the voice, and the gap was long enough",
+  "first_try": "Talk without long gaps",
+  "next_try": "Installer raises the hold time, or uses the button on the mic as the trigger",
+  "sources": [
+   {
+    "title": "dbx: Configuring ducking on the ZonePRO",
+    "url": "https://help.harmanpro.com/en_US/general-zonepro-inquiries/configuring-ducking-on-the-zonepro",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cloud: Z4MK4 and Z8MK4 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/128dfe4976bcf81a86cfa814ae6091ec.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A mixer that listens for a voice cannot tell a pause from the end. A mic with a button that closes a contact does not have that problem."
+  ],
+  "see_rows": [
+   "zon-pagelost"
+  ],
+  "more_sources": [
+   "https://cloud.co.uk/uploads/2022/01/128dfe4976bcf81a86cfa814ae6091ec.pdf"
+  ]
+ },
+ {
+  "id": "zon-pagelost",
+  "url": "https://patch.cold.fyi/house-system/#zon-pagelost",
+  "symptom": "dbx ZonePRO: paging mic or jukebox cuts in and out, or is never heard",
+  "likely_cause": "It is too quiet to cross the threshold",
+  "first_try": "Speak closer to the mic, or turn the jukebox up",
+  "next_try": "Installer lowers the threshold",
+  "sources": [
+   {
+    "title": "dbx: Configuring ducking on the ZonePRO",
+    "url": "https://help.harmanpro.com/en_US/general-zonepro-inquiries/configuring-ducking-on-the-zonepro",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On a ZonePRO a priority source is not heard at all until it is louder than the threshold. A symbol in the software lights green when it is."
+  ],
+  "other_causes": [
+   {
+    "cause": "It works in one zone only",
+    "how_to_tell": "Each zone has its own ducking settings",
+    "what_to_do": "Installer sets them for the other zones too"
+   }
+  ],
+  "see_rows": [
+   "zon-pagegap",
+   "zon-wander"
+  ],
+  "more_sources": [
+   "https://help.harmanpro.com/en_US/general-zonepro-inquiries/configuring-ducking-on-the-zonepro"
+  ]
+ },
+ {
+  "id": "zon-pagestuck",
+  "url": "https://patch.cold.fyi/house-system/#zon-pagestuck",
+  "symptom": "JBL CSMA mixer amp: only the mic on channel 1 comes through",
+  "likely_cause": "The Ch 1 Priority switch is closed",
+  "first_try": "Find the switch or the contact that is holding it",
+  "next_try": "Installer",
+  "sources": [
+   {
+    "title": "JBL CSMA mixer amp manual, on ManualsOnline",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/jbl/csma2120.html?p=24",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-emc",
+  "url": "https://patch.cold.fyi/house-system/#zon-emc",
+  "symptom": "Monoprice 70 volt mixer amp: everything but MIC 1 is silent",
+  "likely_cause": "Signal on the EMC input. That input is for emergency messages",
+  "first_try": "Find out what is feeding it",
+  "next_try": "Whoever looks after the alarm",
+  "sources": [
+   {
+    "title": "Monoprice: 70 V and 100 V mixer amp manual",
+    "url": "https://downloads.monoprice.com/files/manuals/14886_Manual_170109.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Signal on EMC mutes every input but MIC 1, so an emergency message is not buried."
+  ],
+  "other_causes": [
+   {
+    "cause": "The music only drops a little",
+    "how_to_tell": "MIC 1 is in use",
+    "what_to_do": "That is the MUTE knob on the back. It sets how far the others go down, from 0 to 30 dB"
+   }
+  ],
+  "see_rows": [
+   "zon-mutered"
+  ],
+  "more_sources": [
+   "https://downloads.monoprice.com/files/manuals/14886_Manual_170109.pdf"
+  ]
+ },
+ {
+  "id": "zon-djfeed",
+  "url": "https://patch.cold.fyi/house-system/#zon-djfeed",
+  "symptom": "DJ plugs into the house system and nothing comes out",
+  "likely_cause": "The zone is on another source, or that input is off",
+  "first_try": "Pick the DJ's input at the wall panel or the zone mixer",
+  "next_try": "Check the input's own level knob on the back",
+  "sources": [
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "JBL CSMA mixer amp manual, on ManualsOnline",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/jbl/csma2120.html?p=24",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A house mixer plays one music source per zone. Plugging in does not select it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The wrong set of sockets",
+    "how_to_tell": "Cloud CX261 Line 1 has sockets on the back and a small jack on the front",
+    "what_to_do": "The LINE 1/MP3 switch chooses which one works"
+   }
+  ],
+  "see_rows": [
+   "zon-mp3",
+   "zon-djrough"
+  ],
+  "more_sources": [
+   "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf"
+  ]
+ },
+ {
+  "id": "zon-djloud",
+  "url": "https://patch.cold.fyi/house-system/#zon-djloud",
+  "symptom": "Zone gets much louder or quieter when you switch from background music to the DJ",
+  "likely_cause": "The inputs were never matched",
+  "first_try": "Play one, then the other, and set the input trim so they match",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-djrough",
+  "url": "https://patch.cold.fyi/house-system/#zon-djrough",
+  "symptom": "DJ feed into the house mixer sounds distorted",
+  "likely_cause": "Mixer output is too hot, or the input is set to MIC",
+  "first_try": "Turn the DJ mixer's master down",
+  "next_try": "On a JBL CSMA put MIC/LINE to line",
+  "sources": [
+   {
+    "title": "JBL CSMA mixer amp manual, on ManualsOnline",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/jbl/csma2120.html?p=24",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-djcut",
+  "url": "https://patch.cold.fyi/house-system/#zon-djcut",
+  "symptom": "DJ set in a Cloud zone drops to almost nothing, then comes back",
+  "likely_cause": "A paging mic or a Line 6 priority source ducked it",
+  "first_try": "Find out who was on the paging mic, or what is playing on Line 6",
+  "next_try": "The installer can set the priority differently",
+  "sources": [
+   {
+    "title": "Cloud: Z4MK4 and Z8MK4 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/128dfe4976bcf81a86cfa814ae6091ec.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

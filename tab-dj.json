@@ -1,0 +1,471 @@
+[
+ {
+  "id": "tab-nodev",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-nodev",
+  "symptom": "djay on an iPhone or iPad does not see the controller",
+  "likely_cause": "Not enough power, or the wrong adapter",
+  "first_try": "Plug in the controller's own power",
+  "next_try": "Quit djay and unplug all. Then adapter, controller, power, in that order",
+  "sources": [
+   {
+    "title": "Algoriddim: hardware not recognized",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/hardware-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Without full power the controller does not show up in djay at all."
+  ],
+  "other_causes": [
+   {
+    "cause": "Old firmware in the controller",
+    "how_to_tell": "Cable and power are good",
+    "what_to_do": "Update it from a Mac or Windows laptop"
+   }
+  ],
+  "more_to_try": [
+   "Lightning devices need Apple's Lightning to USB 3 Camera Adapter. USB-C ones need the AV Multiport adapter or a hub with its own power.",
+   "Check the controller is on djay's list for iPhone and iPad. The lists differ by system."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/hardware-not-recognized"
+  ]
+ },
+ {
+  "id": "tab-allow",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-allow",
+  "symptom": "iPhone or iPad does not see the controller and no question popped up",
+  "likely_cause": "Accessory access was refused",
+  "first_try": "Settings > General > USB Accessories, turn on access",
+  "next_try": "Unplug and plug in again, tap Allow",
+  "sources": [
+   {
+    "title": "Algoriddim: hardware not recognized",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/hardware-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-anodev",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-anodev",
+  "symptom": "djay on Android does not see the controller",
+  "likely_cause": "The adapter is not OTG, or access was refused",
+  "first_try": "Use a USB-C adapter marked OTG, and tap Allow",
+  "next_try": "djay needs Android 10 and PRO for hardware. Try a powered hub",
+  "sources": [
+   {
+    "title": "Algoriddim: hardware not recognized",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/hardware-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "If the question never comes up, reset the USB permission under Settings > Apps > Special Access > USB.",
+   "Use the controller's own charger, or a cable that takes power from a second plug."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/hardware-not-recognized"
+  ]
+ },
+ {
+  "id": "tab-driver",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-driver",
+  "symptom": "Controller works on a laptop and never on a phone",
+  "likely_cause": "It needs a driver. Phones cannot install one",
+  "first_try": "Look at the maker's page for \"class compliant\" or \"no driver\"",
+  "next_try": "If it needs a driver, use a laptop",
+  "sources": [
+   {
+    "title": "Algoriddim: hardware not recognized",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/hardware-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Phones and tablets do not let you add a driver. A controller that needs one can light up and still do nothing."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/hardware-not-recognized"
+  ]
+ },
+ {
+  "id": "tab-rbwhich",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbwhich",
+  "symptom": "rekordbox on a phone ignores the controller",
+  "likely_cause": "Only a few models work",
+  "first_try": "iPhone and iPad: DDJ-200, FLX2, FLX4, GRV6 and XDJ-AN",
+  "next_try": "Android: the same four DDJ models",
+  "sources": [
+   {
+    "title": "rekordbox: connecting to DJ units, iOS",
+    "url": "https://rekordbox.com/en/support/faq/connecting-to-dj-units/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: Android FAQ",
+    "url": "https://rekordbox.com/en/support/faq/android/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-rbpow",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbpow",
+  "symptom": "DDJ-FLX4 or GRV6 dies, or will not start, from a phone",
+  "likely_cause": "It needs its own power",
+  "first_try": "A USB charger or battery into its power port, the phone into the device port",
+  "next_try": "A battery without a power-saving function. 24 V or less, and able to give 9 V 3 A",
+  "sources": [
+   {
+    "title": "rekordbox: connecting to DJ units, iOS",
+    "url": "https://rekordbox.com/en/support/faq/connecting-to-dj-units/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "AlphaTheta says to put power into the controller first, then connect the phone."
+  ],
+  "other_causes": [
+   {
+    "cause": "The battery pack switched itself off",
+    "how_to_tell": "It works, then dies while it is quiet",
+    "what_to_do": "Use one without power saving"
+   }
+  ],
+  "more_to_try": [
+   "The DDJ-GRV6 can skip the charger if the phone gives enough power."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/connecting-to-dj-units/"
+  ]
+ },
+ {
+  "id": "tab-rbspk",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbspk",
+  "symptom": "rekordbox on iPhone: sound comes from the phone and the controller is silent",
+  "likely_cause": "\"Output audio from the iPhone speaker only\" is on",
+  "first_try": "rekordbox: Settings > Audio, turn it off",
+  "next_try": "While it is on, headphone cue and the master knob do nothing",
+  "sources": [
+   {
+    "title": "rekordbox: connecting to DJ units, iOS",
+    "url": "https://rekordbox.com/en/support/faq/connecting-to-dj-units/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The setting sends the main mix to the phone's speaker for quick practice. The mic on the controller is not heard from the phone either."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/connecting-to-dj-units/"
+  ]
+ },
+ {
+  "id": "tab-rbusba",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbusba",
+  "symptom": "rekordbox on iPhone: cable into the deck and nothing happens",
+  "likely_cause": "Wrong port. Version 3 and later do not use USB-A",
+  "first_try": "Use the deck's square USB-B port, or its USB-C port",
+  "next_try": "Turn off Wi-Fi on the phone. Wait about 20 seconds before you tap connect",
+  "sources": [
+   {
+    "title": "rekordbox: connecting to DJ units, iOS",
+    "url": "https://rekordbox.com/en/support/faq/connecting-to-dj-units/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: troubleshooting, mobile",
+    "url": "https://rekordbox.com/en/support/faq/troubleshooting-errors-mobile",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "From version 3 the link moved to the deck's USB-B or USB-C port so it can carry WAV, AIFF, FLAC and ALAC."
+  ],
+  "more_to_try": [
+   "Not every deck takes a cable. The CDJ-2000NXS, XDJ-1000 and XDJ-700 link by Wi-Fi or a network adapter.",
+   "Lightning phones need a Lightning to USB A adapter and an A-B or A-C cable."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/troubleshooting-errors-mobile",
+   "https://rekordbox.com/en/support/faq/connecting-to-dj-units/"
+  ]
+ },
+ {
+  "id": "tab-rbwifi",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbwifi",
+  "symptom": "rekordbox on a phone will not link to the decks over Wi-Fi",
+  "likely_cause": "The router keeps devices apart, or a VPN is on",
+  "first_try": "Turn off the VPN",
+  "next_try": "Check the router's security setting that blocks device to device",
+  "sources": [
+   {
+    "title": "rekordbox: troubleshooting, mobile",
+    "url": "https://rekordbox.com/en/support/faq/troubleshooting-errors-mobile",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "A firewall can also block it. Use the booth's own router and not the guest Wi-Fi.",
+   "Hold the phone upright. The connect button shows in portrait."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/troubleshooting-errors-mobile",
+   "https://rekordbox.com/en/support/faq/connecting-to-dj-units/"
+  ]
+ },
+ {
+  "id": "tab-rbsec",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbsec",
+  "symptom": "rekordbox: [Non-secure connection] screen",
+  "likely_cause": "A device on the link has old firmware",
+  "first_try": "Check the model and player number are yours. If you do not know one, tap Cancel",
+  "next_try": "OK works as before. Keep that network off the venue Wi-Fi",
+  "sources": [
+   {
+    "title": "rekordbox: troubleshooting, mobile",
+    "url": "https://rekordbox.com/en/support/faq/troubleshooting-errors-mobile",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "rekordbox 4.6.36 warns when a deck does not have the fix for a security hole in PRO DJ LINK."
+  ],
+  "more_to_try": [
+   "Cancel stops file sharing, so you cannot load songs from the phone.",
+   "Update the firmware on the decks before the next night."
+  ],
+  "when_to_stop": [
+   "If a name on the screen is not your gear, find it before you go on."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/troubleshooting-errors-mobile"
+  ]
+ },
+ {
+  "id": "tab-rbstream",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbstream",
+  "symptom": "Streaming songs will not go to the decks from the phone",
+  "likely_cause": "They cannot be used over PRO DJ LINK",
+  "first_try": "Bring files",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: iOS FAQ",
+    "url": "https://rekordbox.com/en/support/faq/ios/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-grayrb",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-grayrb",
+  "symptom": "rekordbox on a phone: titles are gray",
+  "likely_cause": "The file is not on that phone",
+  "first_try": "Send it from the laptop: right-click, Mobile Library Sync, Transfer to the mobile device",
+  "next_try": "Or download it from the cloud library",
+  "sources": [
+   {
+    "title": "rekordbox: operation hints, iOS",
+    "url": "https://rekordbox.com/en/support/faq/operation-hints-mobile/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The list synced and the song did not."
+  ],
+  "more_to_try": [
+   "The phone and the laptop need the same Wi-Fi. On the phone tap [Connect to rekordbox (Mac/Win)], held upright."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/operation-hints-mobile/"
+  ]
+ },
+ {
+  "id": "tab-rbrec",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbrec",
+  "symptom": "rekordbox on a phone will not record",
+  "likely_cause": "500 MB or less free, or the songs are streamed",
+  "first_try": "Free up space, or use files",
+  "next_try": "Without a paid plan it stops at 30 minutes a week",
+  "sources": [
+   {
+    "title": "rekordbox: operation hints, iOS",
+    "url": "https://rekordbox.com/en/support/faq/operation-hints-mobile/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: Android FAQ",
+    "url": "https://rekordbox.com/en/support/faq/android/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Set the format before you start. Without a plan it records in AAC at 64 kbps only."
+  ],
+  "more_sources": [
+   "https://rekordbox.com/en/support/faq/android/"
+  ]
+ },
+ {
+  "id": "tab-rbusb",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbusb",
+  "symptom": "Want to make a USB stick from the phone",
+  "likely_cause": "rekordbox on a phone cannot export to USB",
+  "first_try": "Do it on a laptop",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "rekordbox: operation hints, iOS",
+    "url": "https://rekordbox.com/en/support/faq/operation-hints-mobile/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-rbturn",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbturn",
+  "symptom": "rekordbox on a phone will not turn into the DJ screen",
+  "likely_cause": "Rotation lock is on, or it is linked to the decks",
+  "first_try": "Turn off the rotation lock and tip the phone sideways again",
+  "next_try": "While PRO DJ LINK is connected it stays upright",
+  "sources": [
+   {
+    "title": "rekordbox: iOS FAQ",
+    "url": "https://rekordbox.com/en/support/faq/ios/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: Android FAQ",
+    "url": "https://rekordbox.com/en/support/faq/android/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-rbcue",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbcue",
+  "symptom": "rekordbox on a phone: no headphone cue without a controller",
+  "likely_cause": "Cueing is in the paid plan",
+  "first_try": "Subscribe in the app",
+  "next_try": "A plan bought for the laptop does not count. The phone needs its own",
+  "sources": [
+   {
+    "title": "rekordbox: iOS FAQ",
+    "url": "https://rekordbox.com/en/support/faq/ios/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-rbsplit",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-rbsplit",
+  "symptom": "iPad: DJM-REC stops, or XDJ-AN control dies",
+  "likely_cause": "Split View",
+  "first_try": "Run the apps full screen, one at a time",
+  "next_try": "Open DJM-REC first, then rekordbox",
+  "sources": [
+   {
+    "title": "rekordbox: connecting to DJ units, iOS",
+    "url": "https://rekordbox.com/en/support/faq/connecting-to-dj-units/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-serneed",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-serneed",
+  "symptom": "Serato DJ will not install on an iPhone or iPad",
+  "likely_cause": "It needs iOS 26 or later",
+  "first_try": "Update the device before the day of the show",
+  "next_try": "Serato also asks for 2 GB free",
+  "sources": [
+   {
+    "title": "Serato DJ for iOS: getting started",
+    "url": "https://serato.com/dj/for-ios/getting-started",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Serato gives a list of over 120 controllers it takes. Some need a paid license."
+  ],
+  "more_sources": [
+   "https://serato.com/dj/for-ios/getting-started"
+  ]
+ },
+ {
+  "id": "tab-seroff",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-seroff",
+  "symptom": "Serato DJ on an iPad with no internet",
+  "likely_cause": "Streaming needs it. Files do not",
+  "first_try": "Sign in once at home and move the songs over",
+  "next_try": "On the iPad tap Transfer & Files. On the laptop use iOS Transfer",
+  "sources": [
+   {
+    "title": "Serato DJ for iOS: getting started",
+    "url": "https://serato.com/dj/for-ios/getting-started",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "You need the internet to sign in and start the license. After that, files play without it."
+  ],
+  "more_to_try": [
+   "Cue points come across with the songs.",
+   "For a long set, charge by MagSafe or a powered USB-C adapter."
+  ],
+  "more_sources": [
+   "https://serato.com/dj/for-ios/getting-started",
+   "https://serato.com/dj/for-ios"
+  ]
+ },
+ {
+  "id": "tab-nics",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-nics",
+  "symptom": "Traktor controller and an iPhone",
+  "likely_cause": "Some work with an iPad and not an iPhone",
+  "first_try": "S2 MK2, S4 MK2: both. S2 MK3, S3: iPad only",
+  "next_try": "Plug in the controller's power. These need it",
+  "sources": [
+   {
+    "title": "Native Instruments: NI controller to an iOS device",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879456-how-to-connect-your-ni-controller-audio-interface-to-an-ios-device",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Only controllers that need no driver work with an iPhone or iPad."
+  ],
+  "more_to_try": [
+   "The S5, S8 and Z2 work with an iPad as a sound card only. The app does not see their knobs."
+  ],
+  "more_sources": [
+   "https://support.native-instruments.com/support/solutions/articles/69000879456-how-to-connect-your-ni-controller-audio-interface-to-an-ios-device"
+  ]
+ }
+]

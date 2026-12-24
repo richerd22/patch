@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-2326 rows, 210 tables, 996 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
+2855 rows, 252 tables, 1241 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -13,6 +13,8 @@
 - [Hum, buzz and hiss](https://patch.cold.fyi/hum-and-buzz/): Hum, buzz and hiss in a PA: open mics, ground loops, laptop chargers, turntable earths, dimmers.
 - [Microphones, wired and wireless](https://patch.cold.fyi/mics/): Mic not working, feedback, wireless mic cutting out, flat batteries, frequencies by country.
 - [The PA, the amps and the booth](https://patch.cold.fyi/pa-and-amps/): Amp in protect, clip lights, limiters, a dead sub or a dead booth monitor, and what the front-panel lights mean.
+- [Speaker and amp lights](https://patch.cold.fyi/speaker-amp-lights/): What the light or message on a speaker or amp means, by maker and model, and what to do about it.
+- [House system, zones and background music](https://patch.cold.fyi/house-system/): Ceiling speakers, zones, wall panels, bar TVs and background music. When the building has its own sound system.
 - [Mixing desks](https://patch.cold.fyi/mixing-desks/): Digital mixing desks and the tablet that runs them. No sound, wrong scene, lost Wi-Fi, by maker.
 - [Live acts](https://patch.cold.fyi/live-acts/): Bands, singers with tracks, keyboards, in-ears, Ableton Live, QLab. What fails when somebody plays live in a DJ room.
 - [Everything stopped at once](https://patch.cold.fyi/everything-stopped/): The whole PA went silent at once. How to tell a noise limiter from a fire alarm from a breaker, and who resets it.
@@ -21,6 +23,8 @@
 - [The deck is acting up](https://patch.cold.fyi/deck-acting-up/): CDJ error codes, emergency loop, jog and tempo faults, frozen or blank screens.
 - [A mixer button does nothing](https://patch.cold.fyi/mixer-button/): DJ mixer effects, send/return, crossfader or EQ doing nothing, and the switch that is usually the reason.
 - [The controller is acting up](https://patch.cold.fyi/controllers/): DJ controllers, standalone units and effects boxes. Pioneer DJ, Rane, Numark, Hercules, Denon DJ.
+- [Samplers, drum machines and synths](https://patch.cold.fyi/samplers-synths/): Samplers, drum machines, grooveboxes and synths: no sound, out of time, lost projects, and how to plug them in.
+- [Phones and tablets](https://patch.cold.fyi/phones-tablets/): DJing or playing music from a phone or tablet: adapters, calls, notifications, sharing a file fast.
 - [The laptop will not connect](https://patch.cold.fyi/laptop-wont-connect/): DJ software not seeing the mixer, controller or decks: cable, port, driver, permission, mode.
 - [New laptop, or it updated last night](https://patch.cold.fyi/new-or-updated-laptop/): The laptop is new or was just updated and the DJ gear stopped working: permissions, drivers, Windows on Arm, macOS.
 - [The DJ app is doing something odd](https://patch.cold.fyi/dj-software/): Missing tracks, wrong grids, buttons pressed by accident. rekordbox, Serato, Traktor, VirtualDJ, Engine DJ, djay, Mixxx.
@@ -258,6 +262,48 @@
 - Booth and crowd trouble: https://patch.cold.fyi/pp-people.json
 - Stopping the show and clearing the room: https://patch.cold.fyi/on-stop.json
 - Closing down, in order: https://patch.cold.fyi/on-close.json
+- Same light, different meaning: https://patch.cold.fyi/spk-diff.json
+- QSC speakers and amps: https://patch.cold.fyi/spk-qsc.json
+- Yamaha speakers and amps: https://patch.cold.fyi/spk-yam.json
+- Yamaha PX messages: https://patch.cold.fyi/spk-ypxmsg.json
+- JBL speakers and Crown amps: https://patch.cold.fyi/spk-jbl.json
+- Powered speakers by other makers: https://patch.cold.fyi/spk-pow.json
+- Big system amps and speakers: https://patch.cold.fyi/spk-tour.json
+- d&b error messages: https://patch.cold.fyi/spk-dbcode.json
+- Channel lights on touring amps: https://patch.cold.fyi/spk-la-lights.json
+- Battery speakers and Bluetooth party speakers: https://patch.cold.fyi/spk-batt.json
+- A zone is silent or wrong: https://patch.cold.fyi/zon-tree.json
+- 70 and 100 volt speaker lines: https://patch.cold.fyi/zon-line.json
+- Zones and wall panels: https://patch.cold.fyi/zon-zone.json
+- Paging, priority and the DJ feed: https://patch.cold.fyi/zon-page.json
+- Sonos and streaming boxes: https://patch.cold.fyi/zon-sonos.json
+- Sonos status lights: https://patch.cold.fyi/zon-lights.json
+- Background music services: https://patch.cold.fyi/zon-music.json
+- Bar TVs into the sound system: https://patch.cold.fyi/zon-tv.json
+- Locks, limits and lost passwords: https://patch.cold.fyi/zon-locked.json
+- The box is on and nobody can hear it: https://patch.cold.fyi/smp-start.json
+- No sound, or one part missing: https://patch.cold.fyi/smp-silent.json
+- Too quiet, distorted, one side or humming: https://patch.cold.fyi/smp-level.json
+- Out of time, or it will not start with the others: https://patch.cold.fyi/smp-time.json
+- Sync settings on the way out: https://patch.cold.fyi/smp-ppqn.json
+- Wrong sound plays, notes stuck, knobs jump: https://patch.cold.fyi/smp-midi.json
+- Lost patterns, locked banks and card errors: https://patch.cold.fyi/smp-lost.json
+- Will not switch on, or stuck updating: https://patch.cold.fyi/smp-start2.json
+- Which power supply fits: https://patch.cold.fyi/smp-power.json
+- What a reset wipes: https://patch.cold.fyi/smp-wipe.json
+- Eurorack: https://patch.cold.fyi/smp-euro.json
+- Phone is plugged in or paired and something is wrong: https://patch.cold.fyi/tab-start.json
+- Calls, alerts and noises in the PA: https://patch.cold.fyi/tab-calls.json
+- No sound, too quiet, one side: https://patch.cold.fyi/tab-sound.json
+- Bluetooth: https://patch.cold.fyi/tab-btt.json
+- Adapters, cables and power: https://patch.cold.fyi/tab-wire.json
+- It locks, stops or shuts down: https://patch.cold.fyi/tab-stop.json
+- Music apps: https://patch.cold.fyi/tab-music.json
+- Send a song or a video, and files that will not play: https://patch.cold.fyi/tab-send.json
+- DJ apps and controllers: https://patch.cold.fyi/tab-dj.json
+- Handing it over, hotspots and screens: https://patch.cold.fyi/tab-hand.json
+- Dead or wet: https://patch.cold.fyi/tab-dead.json
+- Before the set: where each setting is: https://patch.cold.fyi/tab-where.json
 - 25 things to check first: https://patch.cold.fyi/suspects.json
 - Where to go next: https://patch.cold.fyi/elsewhere.json
 - Words used here: https://patch.cold.fyi/glossary.json

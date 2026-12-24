@@ -2,7 +2,7 @@
 
 Find the name on the box. Each link goes to the row.
 
-[Ableton Live](#ableton-live) · [ADJ](#adj) · [Allen & Heath digital desks](#allen-amp-heath-digital-desks) · [Allen & Heath Xone:23](#allen-amp-heath-xone-23) · [Android phones](#android-phones) · [Avolites Titan](#avolites-titan) · [Behringer X32 and Midas M32](#behringer-x32-and-midas-m32) · [Blackmagic](#blackmagic) · [CDJ-2000 and CDJ-2000NXS2](#cdj-2000-and-cdj-2000nxs2) · [CDJ-3000](#cdj-3000) · [CDJ-3000X](#cdj-3000x) · [ChamSys MagicQ](#chamsys-magicq) · [Chauvet](#chauvet) · [Clay Paky](#clay-paky) · [CO2 effects](#co2-effects) · [Cold sparks](#cold-sparks) · [Colorlight and Linsn](#colorlight-and-linsn) · [Confetti](#confetti) · [Dante](#dante) · [Daslight](#daslight) · [DDJ controllers](#ddj-controllers) · [Denon DJ and Engine DJ](#denon-dj-and-engine-dj) · [djay](#djay) · [DJM-250MK2](#djm-250mk2) · [DJM-750MK2](#djm-750mk2) · [DJM-900NXS2](#djm-900nxs2) · [DJM-A9](#djm-a9) · [DJM-V5](#djm-v5) · [DJUCED and Hercules](#djuced-and-hercules) · [Elation](#elation) · [Electro-Voice](#electro-voice) · [ENTTEC nodes](#enttec-nodes) · [Epson projectors](#epson-projectors) · [ETC Eos and ColorSource](#etc-eos-and-colorsource) · [ETC Hog](#etc-hog) · [Generators and power stations](#generators-and-power-stations) · [grandMA3](#grandma3) · [iPhone](#iphone) · [JBL speakers](#jbl-speakers) · [Lasers, any make](#lasers-any-make) · [Lightkey](#lightkey) · [Mac](#mac) · [MadMapper](#madmapper) · [MADRIX](#madrix) · [MainStage](#mainstage) · [Martin and High End Systems haze](#martin-and-high-end-systems-haze) · [Martin moving lights](#martin-moving-lights) · [Millumin](#millumin) · [Mixing Station](#mixing-station) · [Mixxx](#mixxx) · [NDI](#ndi) · [Numark](#numark) · [OBS](#obs) · [Obsidian Onyx](#obsidian-onyx) · [OMNIS-DUO](#omnis-duo) · [OPUS-QUAD](#opus-quad) · [PowerPoint and Keynote](#powerpoint-and-keynote) · [PreSonus](#presonus) · [ProPresenter](#propresenter) · [QLab](#qlab) · [QLC+](#qlc) · [QSC speakers and amps](#qsc-speakers-and-amps) · [Rane](#rane) · [RCF](#rcf) · [rekordbox](#rekordbox) · [Reloop](#reloop) · [Resolume](#resolume) · [RMX-1000 and RMX-IGNITE](#rmx-1000-and-rmx-ignite) · [Robe](#robe) · [Safety Curtain](#safety-curtain) · [Sennheiser](#sennheiser) · [Serato](#serato) · [Shure wireless](#shure-wireless) · [Soundcraft](#soundcraft) · [SoundSwitch](#soundswitch) · [Technics and other turntables](#technics-and-other-turntables) · [TouchDesigner](#touchdesigner) · [Traktor](#traktor) · [UPS, any make](#ups-any-make) · [VDMX](#vdmx) · [VirtualDJ](#virtualdj) · [vMix](#vmix) · [Windows laptops](#windows-laptops) · [Wireless DMX](#wireless-dmx) · [XDJ-1000MK2](#xdj-1000mk2) · [XDJ-AN](#xdj-an) · [XDJ-AZ](#xdj-az) · [XDJ-RX3 and XDJ-RX](#xdj-rx3-and-xdj-rx) · [Yamaha digital desks](#yamaha-digital-desks) · [Yamaha speakers](#yamaha-speakers)
+[Ableton Live](#ableton-live) · [ADJ](#adj) · [Allen & Heath digital desks](#allen-amp-heath-digital-desks) · [Allen & Heath Xone:23](#allen-amp-heath-xone-23) · [Android phones](#android-phones) · [Avolites Titan](#avolites-titan) · [Behringer X32 and Midas M32](#behringer-x32-and-midas-m32) · [Blackmagic](#blackmagic) · [CDJ-2000 and CDJ-2000NXS2](#cdj-2000-and-cdj-2000nxs2) · [CDJ-3000](#cdj-3000) · [CDJ-3000X](#cdj-3000x) · [ChamSys MagicQ](#chamsys-magicq) · [Chauvet](#chauvet) · [Clay Paky](#clay-paky) · [CO2 effects](#co2-effects) · [Cold sparks](#cold-sparks) · [Colorlight and Linsn](#colorlight-and-linsn) · [Confetti](#confetti) · [Crown amps](#crown-amps) · [Dante](#dante) · [Daslight](#daslight) · [DDJ controllers](#ddj-controllers) · [Denon DJ and Engine DJ](#denon-dj-and-engine-dj) · [djay](#djay) · [DJM-250MK2](#djm-250mk2) · [DJM-750MK2](#djm-750mk2) · [DJM-900NXS2](#djm-900nxs2) · [DJM-A9](#djm-a9) · [DJM-V5](#djm-v5) · [DJUCED and Hercules](#djuced-and-hercules) · [Elation](#elation) · [Electro-Voice](#electro-voice) · [ENTTEC nodes](#enttec-nodes) · [Epson projectors](#epson-projectors) · [ETC Eos and ColorSource](#etc-eos-and-colorsource) · [ETC Hog](#etc-hog) · [Generators and power stations](#generators-and-power-stations) · [grandMA3](#grandma3) · [iPhone](#iphone) · [JBL speakers](#jbl-speakers) · [Lasers, any make](#lasers-any-make) · [Lightkey](#lightkey) · [Mac](#mac) · [MadMapper](#madmapper) · [MADRIX](#madrix) · [MainStage](#mainstage) · [Martin and High End Systems haze](#martin-and-high-end-systems-haze) · [Martin moving lights](#martin-moving-lights) · [Millumin](#millumin) · [Mixing Station](#mixing-station) · [Mixxx](#mixxx) · [NDI](#ndi) · [Numark](#numark) · [OBS](#obs) · [Obsidian Onyx](#obsidian-onyx) · [OMNIS-DUO](#omnis-duo) · [OPUS-QUAD](#opus-quad) · [PowerPoint and Keynote](#powerpoint-and-keynote) · [PreSonus](#presonus) · [ProPresenter](#propresenter) · [QLab](#qlab) · [QLC+](#qlc) · [QSC speakers and amps](#qsc-speakers-and-amps) · [Rane](#rane) · [RCF](#rcf) · [rekordbox](#rekordbox) · [Reloop](#reloop) · [Resolume](#resolume) · [RMX-1000 and RMX-IGNITE](#rmx-1000-and-rmx-ignite) · [Robe](#robe) · [Safety Curtain](#safety-curtain) · [Sennheiser](#sennheiser) · [Serato](#serato) · [Shure wireless](#shure-wireless) · [Soundcraft](#soundcraft) · [SoundSwitch](#soundswitch) · [Technics and other turntables](#technics-and-other-turntables) · [TouchDesigner](#touchdesigner) · [Traktor](#traktor) · [UPS, any make](#ups-any-make) · [VDMX](#vdmx) · [VirtualDJ](#virtualdj) · [vMix](#vmix) · [Windows laptops](#windows-laptops) · [Wireless DMX](#wireless-dmx) · [XDJ-1000MK2](#xdj-1000mk2) · [XDJ-AN](#xdj-an) · [XDJ-AZ](#xdj-az) · [XDJ-RX3 and XDJ-RX](#xdj-rx3-and-xdj-rx) · [Yamaha digital desks](#yamaha-digital-desks) · [Yamaha speakers](#yamaha-speakers)
 
 ### Ableton Live
 
@@ -10,6 +10,10 @@ Find the name on the box. Each link goes to the row.
 - [Ableton: the metronome is in the PA](/live-acts/#la-clickmet)
 - [Ableton: no metronome](/live-acts/#la-clickgone)
 - [Traktor or djay will not run scripted tracks](/lighting-software/#lw2-ssapps)
+- [Ableton Move speakers went silent](/samplers-synths/#smp-movespk)
+- [Maschine+ will not let you pick Receive Clock](/samplers-synths/#smp-maslink)
+- [Ableton Move or Push standalone is frozen](/samplers-synths/#smp-moveoff)
+- [Ableton Move plays nothing without the computer](/samplers-synths/#smp-movectl)
 
 ### ADJ
 
@@ -88,6 +92,25 @@ Find the name on the box. Each link goes to the row.
 - [Phone does not find the mixer](/odd-nights/#on-ph-bt2)
 - [Streaming tracks stopped, venue internet is dead](/odd-nights/#on-hotspot)
 - [Android phone is missing](/odd-nights/#on-android-gone)
+- [Android: alerts come through the PA](/phones-tablets/#tab-aalert)
+- [Android: Do Not Disturb is on and a call still rings](/phones-tablets/#tab-arepeat)
+- [Key clicks and lock sounds in the speakers](/phones-tablets/#tab-clicks)
+- [Volume buttons do nothing to the music](/phones-tablets/#tab-novol)
+- [Music came out of someone's earbuds or a car](/phones-tablets/#tab-wrongbt)
+- [Android will not connect to the speaker](/phones-tablets/#tab-btpair)
+- [Android phone charges very slowly](/phones-tablets/#tab-aslow)
+- [Android screen goes dark in the middle of a set](/phones-tablets/#tab-alock)
+- [Android phone is full](/phones-tablets/#tab-afull)
+- [Android phone is frozen](/phones-tablets/#tab-afrozen)
+- [Android phone to an iPhone](/phones-tablets/#tab-cross)
+- [Android will not open the audio file](/phones-tablets/#tab-fmt)
+- [djay on Android does not see the controller](/phones-tablets/#tab-anodev)
+- [rekordbox on a phone ignores the controller](/phones-tablets/#tab-rbwhich)
+- [Android: need to hand over the phone with one app open](/phones-tablets/#tab-apin)
+- [Android phone is stuck in one app](/phones-tablets/#tab-aunpin)
+- [One more person cannot join the hotspot](/phones-tablets/#tab-hotmany)
+- [Android phone on a USB cable will not give a Mac internet](/phones-tablets/#tab-hotmac)
+- [iPhone hotspot will not pass on the venue Wi-Fi](/phones-tablets/#tab-hotwifi)
 
 ### Avolites Titan
 
@@ -314,6 +337,18 @@ Find the name on the box. Each link goes to the row.
 - [Confetti or streamers could reach power lines](/special-effects/#fx-cf-power)
 - [Confetti has left color behind](/special-effects/#fx-cf-stain)
 
+### Crown amps
+
+- [Crown I-Tech HD: red Fault light flashes](/speaker-amp-lights/#spk-cith-fault)
+- [Crown I-Tech HD: blue Power light flashes](/speaker-amp-lights/#spk-cith-pwr)
+- [Crown I-Tech HD: signal shows, Ready light is off, no sound](/speaker-amp-lights/#spk-cith-ready)
+- [Crown I-Tech HD: screen says LOCKOUT or N/A](/speaker-amp-lights/#spk-cith-lock)
+- [Crown XTi: Thermal light on, no sound](/speaker-amp-lights/#spk-cxti-therm)
+- [Crown XTi: silent for a few seconds after switch-on](/speaker-amp-lights/#spk-cxti-wait)
+- [Crown ComTech D: one channel light flashes red](/speaker-amp-lights/#spk-cctd-ch)
+- [Crown ComTech D: middle light flashes yellow or red](/speaker-amp-lights/#spk-cctd-dante)
+- [Crown ComTech D: every light flashes](/speaker-amp-lights/#spk-cctd-all)
+
 ### Dante
 
 - [Dante audio clicks and pops](/cutting-out/#ms-co-dclick)
@@ -323,6 +358,7 @@ Find the name on the box. Each link goes to the row.
 - [Dante Controller shows orange icons](/network-and-wifi/#nw-orange)
 - [TF says Wrong Word Clock!](/mixing-desks/#md-tfclock)
 - [TF says Linked at 10/100Mbps](/mixing-desks/#md-gigabit)
+- [Crown ComTech D: middle light flashes yellow or red](/speaker-amp-lights/#spk-cctd-dante)
 
 ### Daslight
 
@@ -365,6 +401,8 @@ Find the name on the box. Each link goes to the row.
 - [DDJ-FLX10 display is dark for a while in a cold room](/controllers/#ct2-coldlcd)
 - [DDJ-FLX10 cannot control rekordbox](/controllers/#ct2-export)
 - [Serato is open with the controller plugged in, but shows no decks for it](/controllers/#ct2-practice)
+- [rekordbox on a phone ignores the controller](/phones-tablets/#tab-rbwhich)
+- [DDJ-FLX4 or GRV6 dies, or will not start, from a phone](/phones-tablets/#tab-rbpow)
 
 ### Denon DJ and Engine DJ
 
@@ -434,6 +472,11 @@ Find the name on the box. Each link goes to the row.
 - [You downloaded songs in Spotify, TIDAL or Apple Music and djay will not play them offline](/dj-software/#nd-sm-offapp)
 - [Stems do nothing on a streaming track](/dj-software/#nd-sm-stems)
 - [Traktor or djay will not run scripted tracks](/lighting-software/#lw2-ssapps)
+- [iPhone or iPad: text and app alerts come through the PA](/phones-tablets/#tab-focus)
+- [Sound is late when you mix or scratch on a phone](/phones-tablets/#tab-btlate)
+- [djay will not cue in headphones over Bluetooth](/phones-tablets/#tab-btcue)
+- [djay on an iPhone or iPad does not see the controller](/phones-tablets/#tab-nodev)
+- [djay on Android does not see the controller](/phones-tablets/#tab-anodev)
 
 ### DJM-250MK2
 
@@ -593,6 +636,8 @@ Find the name on the box. Each link goes to the row.
 
 - [Electro-Voice EKX says AMP HOT!](/pa-and-amps/#gf-ev-hot)
 - [Powered speaker cuts out on a hot day](/odd-nights/#on-sun-speaker)
+- [Electro-Voice ELX200: front light is off](/speaker-amp-lights/#spk-ev-dark)
+- [Electro-Voice ELX200: front light on all the time and it is set to LIMIT](/speaker-amp-lights/#spk-ev-lim)
 
 ### ENTTEC nodes
 
@@ -642,6 +687,8 @@ Find the name on the box. Each link goes to the row.
 - [EcoFlow DELTA Pro will not charge on a cold night](/power/#gf-eco-cold)
 - [EcoFlow DELTA Pro alarm is still there after a restart](/power/#gf-eco-stays)
 - [EcoFlow DELTA 2 Max at an outdoor party and it starts to rain](/power/#gf-eco-rain)
+- [Crown I-Tech HD: blue Power light flashes](/speaker-amp-lights/#spk-cith-pwr)
+- [L-Acoustics LA12X: STATUS red and a blinking message](/speaker-amp-lights/#spk-la12-status)
 
 ### grandMA3
 
@@ -670,12 +717,70 @@ Find the name on the box. Each link goes to the row.
 - [iPhone 15 or later, and a headphone cable](/odd-nights/#on-ph-iphonec)
 - [Streaming tracks stopped, venue internet is dead](/odd-nights/#on-hotspot)
 - [iPhone or iPad is missing](/odd-nights/#on-iphone-gone)
+- [iPhone rings during the set](/phones-tablets/#tab-call)
+- [iPhone or iPad: text and app alerts come through the PA](/phones-tablets/#tab-focus)
+- [iPhone on silent and the alarm went off in the PA](/phones-tablets/#tab-alarm)
+- [Key clicks and lock sounds in the speakers](/phones-tablets/#tab-clicks)
+- [iPhone will not go loud enough through headphones](/phones-tablets/#tab-limit)
+- [iPhone's own speaker is quieter than it should be](/phones-tablets/#tab-spklimit)
+- [iPhone volume dropped by itself when you plugged in](/phones-tablets/#tab-autodown)
+- [One side is louder, or missing, on an iPhone](/phones-tablets/#tab-balance)
+- [iPhone sounds mono, or you need it mono](/phones-tablets/#tab-monoon)
+- [Music came out of someone's earbuds or a car](/phones-tablets/#tab-wrongbt)
+- [Walked off with the phone and the music moved to its own speaker](/phones-tablets/#tab-btout)
+- [iPhone gets the level or tone wrong on a Bluetooth speaker](/phones-tablets/#tab-bttype)
+- [Headphones cut in and out in an iPhone or iPad](/phones-tablets/#tab-loose)
+- ["Accessory not supported" on an iPhone](/phones-tablets/#tab-fake)
+- [Need power and a DJ controller on one iPhone or iPad port](/phones-tablets/#tab-both)
+- [Need a screen and power on one iPhone port](/phones-tablets/#tab-hdmi)
+- [Port is taken and the iPhone is running down](/phones-tablets/#tab-magsafe)
+- [iPhone stops charging at 80 percent](/phones-tablets/#tab-80)
+- [iPhone does not read a USB stick or SD card](/phones-tablets/#tab-usbstick)
+- [iPhone or iPad screen locks in the middle of a set](/phones-tablets/#tab-lock)
+- [Storage Almost Full on an iPhone or iPad](/phones-tablets/#tab-full)
+- [iPhone is frozen with the music still going, or gone](/phones-tablets/#tab-frozen)
+- [Spotify does not show the speaker](/phones-tablets/#tab-noconn)
+- [AirDrop does not see the other iPhone](/phones-tablets/#tab-airdrop)
+- [Android phone to an iPhone](/phones-tablets/#tab-cross)
+- [Video sent by WhatsApp looks soft on the big screen](/phones-tablets/#tab-wa)
+- [The song is in a chat and the DJ app cannot see it](/phones-tablets/#tab-chat)
+- [iPhone voice memo stopped by itself](/phones-tablets/#tab-memo)
+- [djay on an iPhone or iPad does not see the controller](/phones-tablets/#tab-nodev)
+- [iPhone or iPad does not see the controller and no question popped up](/phones-tablets/#tab-allow)
+- [rekordbox on a phone ignores the controller](/phones-tablets/#tab-rbwhich)
+- [rekordbox on iPhone: sound comes from the phone and the controller is silent](/phones-tablets/#tab-rbspk)
+- [rekordbox on iPhone: cable into the deck and nothing happens](/phones-tablets/#tab-rbusba)
+- [Serato DJ will not install on an iPhone or iPad](/phones-tablets/#tab-serneed)
+- [Traktor controller and an iPhone](/phones-tablets/#tab-nics)
+- [Volume buttons are dead on an iPhone or iPad](/phones-tablets/#tab-kioskvol)
+- [Laptop sees the iPhone hotspot and will not join](/phones-tablets/#tab-hotold)
+- [One more person cannot join the hotspot](/phones-tablets/#tab-hotmany)
+- [iPhone hotspot will not pass on the venue Wi-Fi](/phones-tablets/#tab-hotwifi)
+- [iPhone will not show on the TV by AirPlay](/phones-tablets/#tab-mirror)
+- [iPad rings when somebody calls the iPhone](/phones-tablets/#tab-ipadring)
+- [iPhone is black and will not turn on](/phones-tablets/#tab-black)
 
 ### JBL speakers
 
 - [Mic into a JBL EON700 is very faint](/mics/#mi-eon-gain)
 - [Music drops every time the mic picks something up](/mics/#mi-duck)
 - [One powered speaker or one input is silent](/pa-and-amps/#pa-one-mute)
+- [JBL PRX815: yellow Limit light](/speaker-amp-lights/#spk-jprx-lim)
+- [JBL SRX800: green power light, no screen, no sound](/speaker-amp-lights/#spk-jsrx-green)
+- [JBL SRX800: LIMIT or PEAK lit most of the time and it sounds bad](/speaker-amp-lights/#spk-jsrx-lim)
+- [JBL SRX800 distorts and LIMIT is dark](/speaker-amp-lights/#spk-jsrx-dist)
+- [JBL portable speaker cuts out when hot](/speaker-amp-lights/#spk-j-therm)
+- [JBL EON ONE Compact charger light is red](/speaker-amp-lights/#spk-eon-chg)
+- [JBL EON ONE Compact charger light is solid yellow](/speaker-amp-lights/#spk-eon-yel)
+- [JBL EON ONE Pro: last battery light keeps flashing and it never fills](/speaker-amp-lights/#spk-eon-false)
+- [JBL EON ONE Pro: every battery light flashes red](/speaker-amp-lights/#spk-eon-dead)
+- [JBL PartyBox 310 battery light flashes red quickly](/speaker-amp-lights/#spk-pb-batt)
+- [JBL PartyBox 310 stopped and its power light is amber](/speaker-amp-lights/#spk-pb-sleep)
+- [JBL PartyBox 310: some buttons do nothing](/speaker-amp-lights/#spk-pb-demo)
+- [JBL PartyBox 310 will not pair, somebody else's phone has it](/speaker-amp-lights/#spk-pb-bt)
+- [JBL CSMA mixer amp on ceiling speakers: no sound or very low](/house-system/#zon-hiz)
+- [JBL CSMA mixer amp: only the mic on channel 1 comes through](/house-system/#zon-pagestuck)
+- [DJ feed into the house mixer sounds distorted](/house-system/#zon-djrough)
 
 ### Lasers, any make
 
@@ -802,6 +907,8 @@ Find the name on the box. Each link goes to the row.
 - [Mac laptop in a hot booth](/odd-nights/#on-mac-hot)
 - [Mac laptop is missing](/odd-nights/#on-mac-gone)
 - [The laptop is gone for good](/odd-nights/#on-accounts)
+- [iPhone does not read a USB stick or SD card](/phones-tablets/#tab-usbstick)
+- [Android phone on a USB cable will not give a Mac internet](/phones-tablets/#tab-hotmac)
 
 ### MadMapper
 
@@ -840,6 +947,10 @@ Find the name on the box. Each link goes to the row.
 - [Atomic 3000 LED strobe stops, with BEAM TMP CUTOFF, PSU TEMP CUT OFF, UI TEMP CUT OFF or SAFETY LOOP](/moving-lights/#mv-strobehot)
 - [Martin ERA 800 display is black but the light works](/moving-lights/#mv-dark)
 - [Display is flashing, with no error](/moving-lights/#mv-flash)
+- [Martin Audio iK42: a mute button flashes](/speaker-amp-lights/#spk-mik-flash)
+- [Martin Audio iK42: front switch is on, amp looks dead](/speaker-amp-lights/#spk-mik-dark)
+- [Martin Audio iK42: screen says SECURE](/speaker-amp-lights/#spk-mik-lock)
+- [Martin Audio MA1.3 amp: Protect light](/speaker-amp-lights/#spk-mma-prot)
 
 ### Millumin
 
@@ -1019,6 +1130,18 @@ Find the name on the box. Each link goes to the row.
 - [Sub and tops do not blend](/pa-and-amps/#ms-xover)
 - [QSC KS118 menu says locked](/pa-and-amps/#ms-cardlock)
 - [How much delay for the rear speakers](/pa-and-amps/#ms-dl-sum)
+- [QSC CP8 or CP12: red LIMITER light](/speaker-amp-lights/#spk-qcp-lim)
+- [QSC CP: yellow MIC BOOST light and it is loud and rough](/speaker-amp-lights/#spk-qcp-mic)
+- [QSC CP: power light green, SIG light dark, no sound](/speaker-amp-lights/#spk-qcp-sig)
+- [QSC CXD or PLD amp: power button solid red, screen dark, no sound](/speaker-amp-lights/#spk-qcxd-red)
+- [QSC CXD or PLD amp: power button flashes red](/speaker-amp-lights/#spk-qcxd-flash)
+- [QSC CXD or PLD amp: power button not lit at all](/speaker-amp-lights/#spk-qcxd-dark)
+- [QSC CXD amp went silent after someone changed the output setup](/speaker-amp-lights/#spk-qcxd-mutes)
+- [QSC PLD amp: buttons and menus do nothing](/speaker-amp-lights/#spk-qpld-lock)
+- [QSC GX amp: red CLIP light stays on, no sound](/speaker-amp-lights/#spk-qgx-red)
+- [QSC GX amp gets quieter during the night](/speaker-amp-lights/#spk-qgx-quiet)
+- [QSC GX amp: no lights, no fan](/speaker-amp-lights/#spk-qgx-breaker)
+- [QSC GX amp: channel 1 plays only deep bass, channel 2 is dead](/speaker-amp-lights/#spk-qgx-xover)
 
 ### Rane
 
@@ -1053,6 +1176,8 @@ Find the name on the box. Each link goes to the row.
 ### RCF
 
 - [A speaker hangs by its handle](/odd-nights/#on-hung)
+- [RCF HDL 10-A or 20-A: limiter light turns red](/speaker-amp-lights/#spk-rcf-lim)
+- [RCF XPS 4K amp: power light is yellow, no sound](/speaker-amp-lights/#spk-rxps-start)
 
 ### rekordbox
 
@@ -1127,6 +1252,21 @@ Find the name on the box. Each link goes to the row.
 - [Offline SoundCloud or TIDAL tracks are gone or will not play in rekordbox](/dj-software/#nd-sm-expire)
 - [CDJ-3000X has no Beatport or TIDAL to log in to](/dj-software/#nd-sm-3000x)
 - [rekordbox will not link to SoundSwitch](/lighting-software/#lw2-ssrb)
+- [Phone call while rekordbox is feeding the decks by Wi-Fi](/phones-tablets/#tab-callapp)
+- [rekordbox on a phone says a track cannot be played in your region, and names explicit content](/phones-tablets/#tab-rbexp)
+- [rekordbox: "track is playing on another device"](/phones-tablets/#tab-otherdev)
+- [The song is in a chat and the DJ app cannot see it](/phones-tablets/#tab-chat)
+- [rekordbox on a phone ignores the controller](/phones-tablets/#tab-rbwhich)
+- [rekordbox on iPhone: sound comes from the phone and the controller is silent](/phones-tablets/#tab-rbspk)
+- [rekordbox on iPhone: cable into the deck and nothing happens](/phones-tablets/#tab-rbusba)
+- [rekordbox on a phone will not link to the decks over Wi-Fi](/phones-tablets/#tab-rbwifi)
+- [rekordbox: (Non-secure connection) screen](/phones-tablets/#tab-rbsec)
+- [rekordbox on a phone: titles are gray](/phones-tablets/#tab-grayrb)
+- [rekordbox on a phone will not record](/phones-tablets/#tab-rbrec)
+- [Want to make a USB stick from the phone](/phones-tablets/#tab-rbusb)
+- [rekordbox on a phone will not turn into the DJ screen](/phones-tablets/#tab-rbturn)
+- [rekordbox on a phone: no headphone cue without a controller](/phones-tablets/#tab-rbcue)
+- [iPad: DJM-REC stops, or XDJ-AN control dies](/phones-tablets/#tab-rbsplit)
 
 ### Reloop
 
@@ -1247,6 +1387,9 @@ Find the name on the box. Each link goes to the row.
 - [Crossfader works backward in Serato or VirtualDJ](/dj-software/#sw2-xf-rev)
 - [Serato turntable or player dies mid-track](/dj-software/#sw2-safety)
 - [Keyboard shortcuts do nothing](/dj-software/#sw2-keysdead)
+- [Port is taken and the iPhone is running down](/phones-tablets/#tab-magsafe)
+- [Serato DJ will not install on an iPhone or iPad](/phones-tablets/#tab-serneed)
+- [Serato DJ on an iPad with no internet](/phones-tablets/#tab-seroff)
 
 ### Shure wireless
 
@@ -1297,6 +1440,7 @@ Find the name on the box. Each link goes to the row.
 - [Serato turntable or player dies mid-track](/dj-software/#sw2-safety)
 - [Gear has just come in from the cold](/odd-nights/#on-cold-in)
 - [Turntable or deck acts up in a hot, damp room](/odd-nights/#pp-sweat)
+- [Turntable hums into an MPC](/samplers-synths/#smp-mpcgnd)
 
 ### TouchDesigner
 
@@ -1357,6 +1501,7 @@ Find the name on the box. Each link goes to the row.
 - [Traktor skips while you play](/dj-software/#sw2-analyzing)
 - [Stems take a long time in Traktor](/dj-software/#sw2-stemslow)
 - [Traktor or djay will not run scripted tracks](/lighting-software/#lw2-ssapps)
+- [Traktor controller and an iPhone](/phones-tablets/#tab-nics)
 
 ### UPS, any make
 
@@ -1522,6 +1667,8 @@ Find the name on the box. Each link goes to the row.
 - [Bluetooth audio cuts out while Wi-Fi is on, XDJ-AN](/cutting-out/#co-bt-wifi)
 - ["rekordbox OneLibrary (Device Library Plus) not found!" or no playlists on a CDJ-3000X, CDJ-1500X, OPUS-QUAD, OMNIS-DUO, XDJ-AZ or XDJ-AN](/usb-not-reading/#us-onelib)
 - [Bluetooth audio to an all-in-one drops out](/deck-acting-up/#dk-bt)
+- [rekordbox on a phone ignores the controller](/phones-tablets/#tab-rbwhich)
+- [iPad: DJM-REC stops, or XDJ-AN control dies](/phones-tablets/#tab-rbsplit)
 
 ### XDJ-AZ
 
@@ -1588,3 +1735,8 @@ Find the name on the box. Each link goes to the row.
 - [Turned the sub down and the tops went down too](/pa-and-amps/#ms-linked)
 - [Yamaha DXS: LIMIT light is on a lot and there is no more bass](/pa-and-amps/#ms-limit)
 - [Tops still get all the deep bass with a sub connected](/pa-and-amps/#ms-hpf)
+- [Original Yamaha DXR or DXS: PROTECTION light is on, no sound](/speaker-amp-lights/#spk-ydxr-prot)
+- [Original Yamaha DXR or DXS: LIMIT light stays on](/speaker-amp-lights/#spk-ydxr-lim)
+- [Yamaha DZR or DXS-XLF: power light flashes green, no sound](/speaker-amp-lights/#spk-ydzr-green)
+- [Yamaha DZR or DXS-XLF suddenly quieter, screen says THERMAL](/speaker-amp-lights/#spk-ydzr-therm)
+- [Yamaha DZR or DXS-XLF does not come on when you flip the switch](/speaker-amp-lights/#spk-ydzr-slow)

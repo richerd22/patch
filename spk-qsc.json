@@ -1,0 +1,372 @@
+[
+ {
+  "id": "spk-qcp-lim",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qcp-lim",
+  "symptom": "QSC CP8 or CP12: red LIMITER light",
+  "likely_cause": "Level is too high, or the amp inside is too hot",
+  "first_try": "Turn down what you send it",
+  "next_try": "Let it cool",
+  "sources": [
+   {
+    "title": "QSC: CP series LED definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-cp-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The limiter works when any one frequency is too loud, or when the amp inside is too hot. The light is the same for both."
+  ],
+  "other_causes": [
+   {
+    "cause": "The input is boosted",
+    "how_to_tell": "The yellow MIC BOOST light is on",
+    "what_to_do": "Set it to line unless a mic is plugged straight in"
+   }
+  ],
+  "see_rows": [
+   "spk-qcp-mic",
+   "pa-clip-always"
+  ],
+  "more_sources": [
+   "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-cp-series-led-indicator-definitions"
+  ]
+ },
+ {
+  "id": "spk-qcp-mic",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qcp-mic",
+  "symptom": "QSC CP: yellow MIC BOOST light and it is loud and rough",
+  "likely_cause": "That input has 25 dB of extra gain for a mic",
+  "first_try": "Switch the input to line for a mixer or a player",
+  "next_try": "Use the boost only for a mic plugged straight in",
+  "sources": [
+   {
+    "title": "QSC: CP series LED definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-cp-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "MIC BOOST adds 25 dB for a mic that needs it. With the light off the input takes line level, and that includes mics with a strong output."
+  ],
+  "see_rows": [
+   "sw-line-phono",
+   "spk-qcp-lim"
+  ],
+  "more_sources": [
+   "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-cp-series-led-indicator-definitions"
+  ]
+ },
+ {
+  "id": "spk-qcp-sig",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qcp-sig",
+  "symptom": "QSC CP: power light green, SIG light dark, no sound",
+  "likely_cause": "Nothing is arriving, or it is too low to see",
+  "first_try": "Turn up the source and check the cable",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "QSC: CP series LED definitions",
+    "url": "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-cp-series-led-indicator-definitions",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Green SIG means sound is arriving at that input. Inputs A and B each have their own light."
+  ],
+  "other_causes": [
+   {
+    "cause": "The switch is off",
+    "how_to_tell": "The power light is dark too",
+    "what_to_do": "The green power light needs both mains and the switch"
+   }
+  ],
+  "see_rows": [
+   "pa-powered-nosignal"
+  ],
+  "more_sources": [
+   "https://support.qsc.com/en_US/errorstatus-messages/error-status-%7C-cp-series-led-indicator-definitions"
+  ]
+ },
+ {
+  "id": "spk-qcxd-red",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qcxd-red",
+  "symptom": "QSC CXD or PLD amp: power button solid red, screen dark, no sound",
+  "likely_cause": "Standby",
+  "first_try": "Press the power button and let go. Blue means running",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "QSC: CXD series user manual",
+    "url": "https://www.qscaudio.com/resource-files/productresources/amp/cxd/q_amp_cxd_series_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QSC: PLD series user manual",
+    "url": "https://www.qsys.com/resource-files/productresources/amp/pld/q_amp_pld_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The power button has three states. Blue is running. Flashing red is Mute All. Solid red is standby, which somebody gets by holding the button for two or three seconds."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something else put it there",
+    "how_to_tell": "It goes back to standby by itself",
+    "what_to_do": "The amp can be told to sleep through a contact on the back. Ask the installer"
+   }
+  ],
+  "see_rows": [
+   "spk-qcxd-flash",
+   "spk-qcxd-dark"
+  ],
+  "more_sources": [
+   "https://www.qscaudio.com/resource-files/productresources/amp/cxd/q_amp_cxd_series_usermanual.pdf"
+  ]
+ },
+ {
+  "id": "spk-qcxd-flash",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qcxd-flash",
+  "symptom": "QSC CXD or PLD amp: power button flashes red",
+  "likely_cause": "Mute All. Every output is muted",
+  "first_try": "Press the power button and let go",
+  "next_try": "If it comes back by itself, something wired to the amp may be asking for it. Ask the installer",
+  "sources": [
+   {
+    "title": "QSC: CXD series user manual",
+    "url": "https://www.qscaudio.com/resource-files/productresources/amp/cxd/q_amp_cxd_series_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QSC: PLD series user manual",
+    "url": "https://www.qsys.com/resource-files/productresources/amp/pld/q_amp_pld_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One quick press while it runs puts it in Mute All. The outputs are off and the screen and menus still work."
+  ],
+  "other_causes": [
+   {
+    "cause": "A wired contact is asking for it",
+    "how_to_tell": "Pressing the button does not hold",
+    "what_to_do": "The amp has contact inputs an installer can set to Mute All. Find out what is connected"
+   }
+  ],
+  "see_rows": [
+   "spk-qcxd-red",
+   "spk-qcxd-mutes"
+  ],
+  "more_sources": [
+   "https://www.qscaudio.com/resource-files/productresources/amp/cxd/q_amp_cxd_series_usermanual.pdf"
+  ]
+ },
+ {
+  "id": "spk-qcxd-dark",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qcxd-dark",
+  "symptom": "QSC CXD or PLD amp: power button not lit at all",
+  "likely_cause": "The switch on the back is off, or there is no mains",
+  "first_try": "Check the rear switch",
+  "next_try": "Check the outlet",
+  "sources": [
+   {
+    "title": "QSC: CXD series user manual",
+    "url": "https://www.qscaudio.com/resource-files/productresources/amp/cxd/q_amp_cxd_series_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "QSC: PLD series user manual",
+    "url": "https://www.qsys.com/resource-files/productresources/amp/pld/q_amp_pld_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-qcxd-mutes",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qcxd-mutes",
+  "symptom": "QSC CXD amp went silent after someone changed the output setup",
+  "likely_cause": "Changing the output configuration mutes every channel",
+  "first_try": "Press each red MUTE button",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "QSC: CXD series user manual",
+    "url": "https://www.qscaudio.com/resource-files/productresources/amp/cxd/q_amp_cxd_series_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp mutes all four channels whenever its output configuration changes. They do not come back by themselves."
+  ],
+  "see_rows": [
+   "spk-qcxd-flash"
+  ],
+  "more_sources": [
+   "https://www.qscaudio.com/resource-files/productresources/amp/cxd/q_amp_cxd_series_usermanual.pdf"
+  ]
+ },
+ {
+  "id": "spk-qpld-lock",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qpld-lock",
+  "symptom": "QSC PLD amp: buttons and menus do nothing",
+  "likely_cause": "Lockout is on",
+  "first_try": "The mute buttons and the power button still work",
+  "next_try": "The rest needs the password. Ask whoever set the amp up",
+  "sources": [
+   {
+    "title": "QSC: PLD series user manual",
+    "url": "https://www.qsys.com/resource-files/productresources/amp/pld/q_amp_pld_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Lockout leaves the mutes, both power switches and the way to enter the password. Everything else is off limits on purpose."
+  ],
+  "see_rows": [
+   "zon-nopass"
+  ],
+  "more_sources": [
+   "https://www.qsys.com/resource-files/productresources/amp/pld/q_amp_pld_usermanual.pdf"
+  ]
+ },
+ {
+  "id": "spk-qgx-red",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qgx-red",
+  "symptom": "QSC GX amp: red CLIP light stays on, no sound",
+  "likely_cause": "Overheated and muted. A second or so at switch-on is normal",
+  "first_try": "Let the fan run at full speed. Sound should be back in under a minute",
+  "next_try": "Hot and the fan is not turning means service",
+  "sources": [
+   {
+    "title": "QSC: GX series user manual",
+    "url": "https://www.qscaudio.com/resource-files/productresources/amp/gx/q_amp_gx_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Flashing red is overdrive, and the amp turns itself down for that. Red that stays on with no sound is heat. It mutes until it has cooled."
+  ],
+  "other_causes": [
+   {
+    "cause": "It has just been switched on",
+    "how_to_tell": "Red goes out after a second or two",
+    "what_to_do": "Normal"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal",
+   "spk-qgx-quiet"
+  ],
+  "more_to_try": [
+   "Keep the vent clear and the back of the rack open."
+  ],
+  "when_to_stop": [
+   "If the amp is hot and the fan is still, it needs service."
+  ],
+  "more_sources": [
+   "https://www.qscaudio.com/resource-files/productresources/amp/gx/q_amp_gx_usermanual.pdf"
+  ]
+ },
+ {
+  "id": "spk-qgx-quiet",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qgx-quiet",
+  "symptom": "QSC GX amp gets quieter during the night",
+  "likely_cause": "GuardRail is pulling the level down to stay cool",
+  "first_try": "Turn the input down a bit",
+  "next_try": "It should recover in a minute or two",
+  "sources": [
+   {
+    "title": "QSC: GX series user manual",
+    "url": "https://www.qscaudio.com/resource-files/productresources/amp/gx/q_amp_gx_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "GuardRail lowers the volume so the amp does not have to mute. The fan should be at full speed while it does."
+  ],
+  "see_rows": [
+   "spk-qgx-red",
+   "pa-thermal"
+  ],
+  "when_to_stop": [
+   "Hot with no fan means service."
+  ],
+  "more_sources": [
+   "https://www.qscaudio.com/resource-files/productresources/amp/gx/q_amp_gx_usermanual.pdf"
+  ]
+ },
+ {
+  "id": "spk-qgx-breaker",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qgx-breaker",
+  "symptom": "QSC GX amp: no lights, no fan",
+  "likely_cause": "Cord, outlet, or the breaker button on the back",
+  "first_try": "Test the outlet with something else. Switch the amp off and wait 30 seconds, then push the breaker button in",
+  "next_try": "If it trips again, the amp needs service",
+  "sources": [
+   {
+    "title": "QSC: GX series user manual",
+    "url": "https://www.qscaudio.com/resource-files/productresources/amp/gx/q_amp_gx_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp has its own breaker button on the back. It can go after a long burst of power. It needs about 30 seconds to cool before it will push in."
+  ],
+  "see_rows": [
+   "es-breaker",
+   "es-breaker-again"
+  ],
+  "when_to_stop": [
+   "A breaker that keeps going is a sign the amp needs service."
+  ],
+  "more_sources": [
+   "https://www.qscaudio.com/resource-files/productresources/amp/gx/q_amp_gx_usermanual.pdf"
+  ]
+ },
+ {
+  "id": "spk-qgx-xover",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-qgx-xover",
+  "symptom": "QSC GX amp: channel 1 plays only deep bass, channel 2 is dead",
+  "likely_cause": "The CROSSOVER switch on the back is on",
+  "first_try": "Set it to FULL RANGE",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "QSC: GX series user manual",
+    "url": "https://www.qscaudio.com/resource-files/productresources/amp/gx/q_amp_gx_usermanual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With the crossover on, channel 1 gets only the lows from 20 to 100 Hz for a sub and channel 2 gets the rest. Only the channel 1 input is used."
+  ],
+  "other_causes": [
+   {
+    "cause": "You do run a sub and tops from this amp",
+    "how_to_tell": "Both come from one input",
+    "what_to_do": "Leave it on, plug into channel 1, and balance them with the two Gain knobs"
+   }
+  ],
+  "see_rows": [
+   "ms-nosub"
+  ],
+  "more_sources": [
+   "https://www.qscaudio.com/resource-files/productresources/amp/gx/q_amp_gx_usermanual.pdf"
+  ]
+ }
+]

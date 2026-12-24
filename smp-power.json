@@ -1,0 +1,272 @@
+[
+ {
+  "id": "smp-w-mpc19",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-mpc19",
+  "unit": "MPC X series, MPC Live series, MPC One, Force",
+  "supply_it_needs": "19 V DC, 3.42 A",
+  "watch_out": "The MPC One+ is different",
+  "sources": [
+   {
+    "title": "Akai Professional: MPC firmware update walkthrough",
+    "url": "https://support.akaipro.com/en/support/solutions/articles/69000816160-akai-pro-mpc-firmware-update-walkthrough",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Akai Professional Force user guide v3.9",
+    "url": "https://cdn.inmusicbrands.com/Software/15JM26PSBC/Force%20-%20User%20Guide%20-%20v3.9.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-mpc12",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-mpc12",
+  "unit": "MPC One+, One G2, Key 37, Key 37 G2",
+  "supply_it_needs": "12 V, 3.0 A",
+  "watch_out": "The first MPC One takes 19 V",
+  "sources": [
+   {
+    "title": "Akai Professional: MPC firmware update walkthrough",
+    "url": "https://support.akaipro.com/en/support/solutions/articles/69000816160-akai-pro-mpc-firmware-update-walkthrough",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-mpc61",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-mpc61",
+  "unit": "MPC Key 61",
+  "supply_it_needs": "Mains cable",
+  "watch_out": "No adapter",
+  "sources": [
+   {
+    "title": "Akai Professional: MPC firmware update walkthrough",
+    "url": "https://support.akaipro.com/en/support/solutions/articles/69000816160-akai-pro-mpc-firmware-update-walkthrough",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-elk12",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-elk12",
+  "unit": "Digitakt, Digitone, Syntakt, Octatrack MKII, Analog Rytm, Analog Four, Analog Heat",
+  "supply_it_needs": "12 V DC, 2 A or more, 5.5 / 2.5 mm, center positive",
+  "watch_out": "-",
+  "sources": [
+   {
+    "title": "Elektron support: Octatrack MKII",
+    "url": "https://www.elektron.se/support-downloads/octatrack-mkii",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-elk5",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-elk5",
+  "unit": "Model:Samples, Model:Cycles",
+  "supply_it_needs": "5 V DC, 1.2 A or more, 3.5 / 1.35 mm, center positive",
+  "watch_out": "Not the 12 V supply",
+  "sources": [
+   {
+    "title": "Elektron support: Octatrack MKII",
+    "url": "https://www.elektron.se/support-downloads/octatrack-mkii",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-ot1",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-ot1",
+  "unit": "Octatrack MKI, Machinedrum MKII, Monomachine MKII",
+  "supply_it_needs": "6 V DC, 3 A or more",
+  "watch_out": "The Octatrack MKII takes 12 V",
+  "sources": [
+   {
+    "title": "Elektron support: Octatrack MKII",
+    "url": "https://www.elektron.se/support-downloads/octatrack-mkii",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-md1",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-md1",
+  "unit": "Machinedrum MKI, Monomachine MKI",
+  "supply_it_needs": "6 V AC, 2.5 A",
+  "watch_out": "AC, not DC",
+  "sources": [
+   {
+    "title": "Elektron support: Octatrack MKII",
+    "url": "https://www.elektron.se/support-downloads/octatrack-mkii",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-volca",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-volca",
+  "unit": "Korg volca sample 2, volca drum, volca fm 2",
+  "supply_it_needs": "Korg 9 V DC adapter, or batteries",
+  "watch_out": "Korg says other adapters can cause faults. No power from USB on the sample 2",
+  "sources": [
+   {
+    "title": "Korg volca sample2 owner's manual",
+    "url": "https://www.adorama.com/col/productManuals/KOVOLCASPLE2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Korg volca drum owner's manual",
+    "url": "https://www.adorama.com/col/productManuals/KOVOLCADRUM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Korg volca fm2 owner's manual",
+    "url": "https://www.fullcompass.com/common/files/85527-VOLCAFM2OwnersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-e2",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-e2",
+  "unit": "Korg electribe",
+  "supply_it_needs": "9 V DC, or six AA",
+  "watch_out": "-",
+  "sources": [
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-404",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-404",
+  "unit": "SP-404MKII",
+  "supply_it_needs": "Its own adapter, USB-C 5 V 1.5 A, or six AA",
+  "watch_out": "About 2.5 to 3.5 hours on batteries",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: powering the unit via USB",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7876916378439563.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Roland SP-404MKII Reference Manual: using batteries",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7876327578438795.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-mc101",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-mc101",
+  "unit": "MC-101",
+  "supply_it_needs": "USB, or four AA",
+  "watch_out": "-",
+  "sources": [
+   {
+    "title": "Roland MC-101 owner's manual",
+    "url": "https://static.roland.com/assets/media/pdf/MC-101_eng01_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-ct",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-ct",
+  "unit": "Circuit Tracks",
+  "supply_it_needs": "5 V DC, 2 A over USB-C, or its battery",
+  "watch_out": "Up to 4 hours on battery",
+  "sources": [
+   {
+    "title": "Novation Circuit Tracks user guide",
+    "url": "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-ko",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-ko",
+  "unit": "EP-133 K.O. II",
+  "supply_it_needs": "USB-C 5 V, 1 A or more, or four AAA",
+  "watch_out": "-",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: power on",
+    "url": "https://teenage.engineering/guides/ep-133/power-on",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-op",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-op",
+  "unit": "OP-1, OP-Z",
+  "supply_it_needs": "5 V USB, or the internal battery",
+  "watch_out": "Only 5 V",
+  "sources": [
+   {
+    "title": "teenage engineering OP-1 guide",
+    "url": "https://teenage.engineering/guides/op-1/original",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "teenage engineering OP-Z guide",
+    "url": "https://teenage.engineering/guides/op-z",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-mini",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-mini",
+  "unit": "MiniFreak",
+  "supply_it_needs": "The Arturia 12 V, 1 A adapter",
+  "watch_out": "Arturia says no other",
+  "sources": [
+   {
+    "title": "Arturia MiniFreak user manual 4.0.0",
+    "url": "https://www.adorama.com/col/productManuals/AR571001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-w-rc",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-w-rc",
+  "unit": "Boss RC-505mkII",
+  "supply_it_needs": "Boss PSB-1U adapter only",
+  "watch_out": "Other adapters may have the opposite polarity",
+  "sources": [
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,817 @@
+[
+ {
+  "id": "spk-my-upa",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-my-upa",
+  "symptom": "Meyer UPA-1P: On/Temp light is red",
+  "likely_cause": "The heatsink has reached 85 C. It has turned itself down",
+  "first_try": "Turn it down and get air to the back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Meyer Sound UPA-1P manual on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/120811/meyer-sound-upa-1p.html?page=11",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The safe power level has dropped because the heatsink is hot, so it plays quieter."
+  ],
+  "other_causes": [
+   {
+    "cause": "The room is hot",
+    "how_to_tell": "It happens often and the air is above 30 C",
+    "what_to_do": "Meyer sells a fan kit for it"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal"
+  ],
+  "when_to_stop": [
+   "No sound, the light dim or off, and the fan racing is a fault in the power supply. Meyer calls it very rare."
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/120811/meyer-sound-upa-1p.html?page=11"
+  ]
+ },
+ {
+  "id": "spk-my-upm",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-my-upm",
+  "symptom": "Meyer UPM: limit lights stay on",
+  "likely_cause": "Too loud. Up to two seconds lit with a second dark between is all right",
+  "first_try": "Turn it down",
+  "next_try": "A red On/Temp light means hot, 75 C",
+  "sources": [
+   {
+    "title": "Meyer Sound: UPM operating instructions",
+    "url": "https://docs.meyersound.com/products/pdf/upm-oi_d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-my-upq",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-my-upq",
+  "symptom": "Meyer UPQ-D: On/Status light flashes red",
+  "likely_cause": "A fault or too hot. It may still play, with less output",
+  "first_try": "Turn it down and cool it",
+  "next_try": "Red and silent: Meyer support",
+  "sources": [
+   {
+    "title": "Meyer Sound: UPQ-D operating instructions",
+    "url": "https://docs.meyersound.com/pdf/upq-d_oi_a.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The same red flash covers a hardware fault and heat. The speaker may keep playing with its limit set lower."
+  ],
+  "see_rows": [
+   "spk-my-upa"
+  ],
+  "more_sources": [
+   "https://docs.meyersound.com/pdf/upq-d_oi_a.pdf"
+  ]
+ },
+ {
+  "id": "spk-my-boot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-my-boot",
+  "symptom": "Meyer ULTRA-X80: light has not gone solid green 15 seconds after switch-on",
+  "likely_cause": "Wrong mains voltage, a wiring fault in the power connector, or a fault inside",
+  "first_try": "Take the power off it",
+  "next_try": "If the light blinks red, count the blinks and use the red blink row in this table",
+  "sources": [
+   {
+    "title": "Meyer Sound: ULTRA-X80 and X82 operating instructions",
+    "url": "https://docs.meyersound.com/products/pdf/05.330.005.01_A_ultra_x80_82_operating_instructions_locked.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lights blink many times during a normal start and then settle to green. Meyer allows 15 seconds."
+  ],
+  "see_rows": [
+   "spk-my-x80r"
+  ],
+  "more_to_try": [
+   "With the power off, have the supply voltage and the wiring in the power connector checked by whoever is allowed to do it. The operating range in the manual is 200 to 240 V."
+  ],
+  "more_sources": [
+   "https://docs.meyersound.com/products/pdf/05.330.005.01_A_ultra_x80_82_operating_instructions_locked.pdf"
+  ]
+ },
+ {
+  "id": "spk-my-x80",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-my-x80",
+  "symptom": "Meyer ULTRA-X80: light turns from green to pulsing yellow",
+  "likely_cause": "Limiting. Fast is the highs, slow is the lows",
+  "first_try": "Turn it down",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Meyer Sound: ULTRA-X80 and X82 operating instructions",
+    "url": "https://docs.meyersound.com/products/pdf/05.330.005.01_A_ultra_x80_82_operating_instructions_locked.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-my-x80r",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-my-x80r",
+  "symptom": "Meyer ULTRA-X80: light blinks red",
+  "likely_cause": "A fault. The number of blinks between pauses is the code",
+  "first_try": "Count the blinks and look them up in the fault table in the manual",
+  "next_try": "A restart clears some of them. The rest go to Meyer service",
+  "sources": [
+   {
+    "title": "Meyer Sound: ULTRA-X80 and X82 operating instructions",
+    "url": "https://docs.meyersound.com/products/pdf/05.330.005.01_A_ultra_x80_82_operating_instructions_locked.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The faults also show by name in Meyer's Nebra software, and can be saved as a log."
+  ],
+  "see_rows": [
+   "spk-my-boot"
+  ],
+  "when_to_stop": [
+   "The table marks each fault as clearable or not. For the ones that are not, Meyer wants the model, the serial number and the fault."
+  ],
+  "more_sources": [
+   "https://docs.meyersound.com/products/pdf/05.330.005.01_A_ultra_x80_82_operating_instructions_locked.pdf"
+  ]
+ },
+ {
+  "id": "spk-db-ovl",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-db-ovl",
+  "symptom": "d&b D6 or D12: OVL light flashes and a message swaps with the amp's name",
+  "likely_cause": "A fault or a protection. The message names it",
+  "first_try": "Read the message, then the table below",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "d&b: D6 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-software-d6-1.4-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b: D12 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-db-prot12",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-db-prot12",
+  "symptom": "d&b D12: Amp. Protect",
+  "likely_cause": "Too much current. A short in a speaker or cable",
+  "first_try": "Amp to standby, then fix the cable or speaker",
+  "next_try": "It stays until the amp has been in standby",
+  "sources": [
+   {
+    "title": "d&b: D12 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The channel mutes and disconnects the speaker. Too much current is the reason, and a shorted cable is the usual suspect."
+  ],
+  "see_rows": [
+   "ns-speakon",
+   "spk-e-words"
+  ],
+  "more_sources": [
+   "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf"
+  ]
+ },
+ {
+  "id": "spk-db-lock",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-db-lock",
+  "symptom": "d&b D6 or D12: Unlock: Press knob 2s",
+  "likely_cause": "The front is locked against accidents, or against you",
+  "first_try": "Ask whoever runs the system before you touch it",
+  "next_try": "If it asks for a password, that person has it",
+  "sources": [
+   {
+    "title": "d&b: D6 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-software-d6-1.4-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b: D12 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-db-sync",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-db-sync",
+  "symptom": "d&b D6 or D12: digital sync? or 44kHz?",
+  "likely_cause": "No usable digital signal. It takes 48 or 96 kHz, not 44.1",
+  "first_try": "Check the digital cable",
+  "next_try": "Set the desk to 48 or 96 kHz",
+  "sources": [
+   {
+    "title": "d&b: D6 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-software-d6-1.4-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "d&b: D12 software manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The question mark means the amp sees something digital and cannot use it. Brief dropouts show as flashing ISP lights with \"sync?\". No number at all means no signal or a very poor one."
+  ],
+  "see_rows": [
+   "nw-all"
+  ],
+  "more_sources": [
+   "https://www.dbaudio.com/assets/products/downloads/md/dbaudio-manual-software-d12-5.5-en.pdf",
+   "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-software-d6-1.4-en.pdf"
+  ]
+ },
+ {
+  "id": "spk-db-excl",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-db-excl",
+  "symptom": "d&b D20: exclamation mark on a channel's mute button",
+  "likely_cause": "That channel has an error",
+  "first_try": "Open the Channel view and read it",
+  "next_try": "Look up the number below",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-la-red",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-la-red",
+  "symptom": "L-Acoustics LA4X: POWER light is red",
+  "likely_cause": "Plugged in and switched off",
+  "first_try": "Press POWER for one second. Green means ready",
+  "next_try": "Always red, or it keeps restarting: L-Acoustics",
+  "sources": [
+   {
+    "title": "L-Acoustics: LA4X owner's manual 16.1",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Standby is orange on this amp, so red and orange are not the same thing."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is starting",
+    "how_to_tell": "Orange, and the screen reads Initializing Controller",
+    "what_to_do": "Six seconds, then green"
+   }
+  ],
+  "see_rows": [
+   "spk-d-orange1"
+  ],
+  "when_to_stop": [
+   "An amp that stays red, or restarts over and over, goes to L-Acoustics."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf"
+  ]
+ },
+ {
+  "id": "spk-la-mute",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-la-mute",
+  "symptom": "L-Acoustics LA4X: Error on channel, Channel muted",
+  "likely_cause": "Usually a short in a cable",
+  "first_try": "Check the speaker cables, the link cables, then the speakers",
+  "next_try": "It unmutes by itself when the fault is gone",
+  "sources": [
+   {
+    "title": "L-Acoustics: LA4X owner's manual 16.1",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp has seen a fault outside itself on that output."
+  ],
+  "other_causes": [
+   {
+    "cause": "The message is Speaker fault",
+    "how_to_tell": "It names the channel",
+    "what_to_do": "A short in a driver or inside the box. Disconnect that box or swap it before you unmute"
+   }
+  ],
+  "see_rows": [
+   "ns-speakon",
+   "spk-la-heat"
+  ],
+  "when_to_stop": [
+   "If the error is still there with every cable out and after a restart, the amp needs service."
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf"
+  ]
+ },
+ {
+  "id": "spk-la-heat",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-la-heat",
+  "symptom": "L-Acoustics LA4X: High temp or Over temp",
+  "likely_cause": "Above 60 C it turns that channel down. Above 65 C it mutes it",
+  "first_try": "Clear the front and back, and turn down",
+  "next_try": "Clean or replace the foam filter. Fan blocked means a bad fan",
+  "sources": [
+   {
+    "title": "L-Acoustics: LA4X owner's manual 16.1",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp works on each output by itself, so one channel can drop while the rest carry on."
+  ],
+  "see_rows": [
+   "pa-thermal"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf"
+  ]
+ },
+ {
+  "id": "spk-la12-fuse",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-la12-fuse",
+  "symptom": "L-Acoustics LA12X: Fuseprotect",
+  "likely_cause": "It is drawing a lot of power and is holding the output back",
+  "first_try": "Turn the level down a little",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "L-Acoustics: LA12X user manual",
+    "url": "https://www.babbel-haeger.de/fileadmin/babbel-haeger/downloads/LA12X_UM_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp keeps its own mains draw down, so it does not take more than the supply can give."
+  ],
+  "other_causes": [
+   {
+    "cause": "The mains is weak",
+    "how_to_tell": "A message about mains under voltage",
+    "what_to_do": "Shorter or thicker mains cable, or fewer amps on that feed. That is for whoever runs the power"
+   }
+  ],
+  "see_rows": [
+   "es-amps"
+  ],
+  "more_sources": [
+   "https://www.babbel-haeger.de/fileadmin/babbel-haeger/downloads/LA12X_UM_EN.pdf"
+  ]
+ },
+ {
+  "id": "spk-la12-status",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-la12-status",
+  "symptom": "L-Acoustics LA12X: STATUS red and a blinking message",
+  "likely_cause": "A protection is active. The message names it",
+  "first_try": "Read it. Mains voltage messages belong to whoever runs the power or generator",
+  "next_try": "Unit service required: it goes back to L-Acoustics",
+  "sources": [
+   {
+    "title": "L-Acoustics: LA12X user manual",
+    "url": "https://www.babbel-haeger.de/fileadmin/babbel-haeger/downloads/LA12X_UM_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-mik-flash",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-mik-flash",
+  "symptom": "Martin Audio iK42: a mute button flashes",
+  "likely_cause": "Protection muted that channel. All of them flashing is a mute from Vu-Net or the AUX port",
+  "first_try": "Turn down and check that speaker and its cable",
+  "next_try": "All of them: look in Vu-Net",
+  "sources": [
+   {
+    "title": "Martin Audio: iK42 user guide",
+    "url": "https://martin-audio.com/downloads/userguides/iK42_User_Guide_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Martin Audio: XE series user guide",
+    "url": "https://martin-audio.com/downloads/userguides/xe-series-user-guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The protection flashes the button on the channel it muted. A mute sent from outside flashes the buttons as well, and nothing on the front will undo that one."
+  ],
+  "see_rows": [
+   "spk-mik-lock",
+   "spk-mik-dark"
+  ],
+  "more_sources": [
+   "https://martin-audio.com/downloads/userguides/iK42_User_Guide_en.pdf",
+   "https://martin-audio.com/downloads/userguides/xe-series-user-guide.pdf"
+  ]
+ },
+ {
+  "id": "spk-mik-dark",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-mik-dark",
+  "symptom": "Martin Audio iK42: front switch is on, amp looks dead",
+  "likely_cause": "Sleep mode. Sound going in does not wake it",
+  "first_try": "Someone has to wake it by hand. Ask whoever runs the system",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Martin Audio: iK42 user guide",
+    "url": "https://martin-audio.com/downloads/userguides/iK42_User_Guide_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-mik-lock",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-mik-lock",
+  "symptom": "Martin Audio iK42: screen says SECURE",
+  "likely_cause": "Front panel is locked",
+  "first_try": "Ask whoever runs the system",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Martin Audio: iK42 user guide",
+    "url": "https://martin-audio.com/downloads/userguides/iK42_User_Guide_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-mma-prot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-mma-prot",
+  "symptom": "Martin Audio MA1.3 amp: Protect light",
+  "likely_cause": "Too hot, above 90 C. First a warning, then it mutes",
+  "first_try": "Turn down and check the cooling",
+  "next_try": "Loud steady sound above 12 kHz sets it off too. Look for feedback",
+  "sources": [
+   {
+    "title": "Martin Audio: MA1.3 user guide",
+    "url": "https://martin-audio.com/downloads/userguides/MA13_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light comes on first as a warning. If nothing changes, the amp mutes its input."
+  ],
+  "see_rows": [
+   "pa-thermal"
+  ],
+  "more_to_try": [
+   "Do not put doors or covers on a rack with this amp in it. It pulls air from the front and pushes it out of the back."
+  ],
+  "more_sources": [
+   "https://martin-audio.com/downloads/userguides/MA13_EN.pdf"
+  ]
+ },
+ {
+  "id": "spk-nx-out",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-nx-out",
+  "symptom": "Nexo NXAMPmk2: Amplifier muting output",
+  "likely_cause": "Every channel is muted. Heat or overload",
+  "first_try": "Turn down and check the airflow",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Nexo: NXAMPmk2 user manual",
+    "url": "https://www.nexo-sa.com/wp-content/uploads/NXAMPmk2-User-Manual-Rev01a-EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This one comes last, after the limiter, single mutes and full fan speed did not help."
+  ],
+  "see_rows": [
+   "spk-nx-hot"
+  ],
+  "more_sources": [
+   "https://www.nexo-sa.com/wp-content/uploads/NXAMPmk2-User-Manual-Rev01a-EN.pdf"
+  ]
+ },
+ {
+  "id": "spk-nx-hot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-nx-hot",
+  "symptom": "Nexo NXAMPmk2 gets quieter in steps and shows a temperature alert",
+  "likely_cause": "It takes 1 dB off, then 3 dB, then mutes",
+  "first_try": "Clear the front and back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Nexo: NXAMPmk2 user manual",
+    "url": "https://www.nexo-sa.com/wp-content/uploads/NXAMPmk2-User-Manual-Rev01a-EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the 4x1 and 4x2 models it takes 1 dB off at 65 C, 3 dB at 75 C and mutes at 80 C. The 4x4 starts at 70 C."
+  ],
+  "see_rows": [
+   "spk-nx-out",
+   "spk-nx-fan"
+  ],
+  "more_sources": [
+   "https://www.nexo-sa.com/wp-content/uploads/NXAMPmk2-User-Manual-Rev01a-EN.pdf"
+  ]
+ },
+ {
+  "id": "spk-nx-fan",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-nx-fan",
+  "symptom": "Nexo NXAMPmk2: fan error",
+  "likely_cause": "One bad fan of three is only a message. Two or more and it shuts down and restarts",
+  "first_try": "Give it air",
+  "next_try": "Service center",
+  "sources": [
+   {
+    "title": "Nexo: NXAMPmk2 user manual",
+    "url": "https://www.nexo-sa.com/wp-content/uploads/NXAMPmk2-User-Manual-Rev01a-EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-nx-mains",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-nx-mains",
+  "symptom": "Nexo NXAMPmk2 shuts down and restarts with a mains voltage error",
+  "likely_cause": "Mains is out of range or unstable",
+  "first_try": "Check the power connection",
+  "next_try": "Tell whoever runs the power",
+  "sources": [
+   {
+    "title": "Nexo: NXAMPmk2 user manual",
+    "url": "https://www.nexo-sa.com/wp-content/uploads/NXAMPmk2-User-Manual-Rev01a-EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It restarts, looks again, and stays on an error screen until the mains is right."
+  ],
+  "other_causes": [
+   {
+    "cause": "The message is about the power supply, not the mains",
+    "how_to_tell": "The screen names POWER SUPPLY voltage",
+    "what_to_do": "Service center"
+   }
+  ],
+  "see_rows": [
+   "pa-restart"
+  ],
+  "more_sources": [
+   "https://www.nexo-sa.com/wp-content/uploads/NXAMPmk2-User-Manual-Rev01a-EN.pdf"
+  ]
+ },
+ {
+  "id": "spk-px-ch",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-ch",
+  "symptom": "Powersoft X or Void Bias Q5: center of a channel button and its ring blink red",
+  "likely_cause": "That channel has a fault",
+  "first_try": "Move the speaker to another channel",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Powersoft: X4L user guide",
+    "url": "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Void Acoustics: Bias Q5 user guide",
+    "url": "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Center and ring together, blinking red, is the only pattern on a channel button that means a fault. A steady red ring is only clipping."
+  ],
+  "see_rows": [
+   "spk-l-px-psu",
+   "spk-l-px-fan"
+  ],
+  "more_sources": [
+   "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+   "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf"
+  ]
+ },
+ {
+  "id": "spk-px-or",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-or",
+  "symptom": "Powersoft X or Void Bias Q5: channel button is orange",
+  "likely_cause": "Muted. Solid is the output, blinking is the input",
+  "first_try": "Press the button to unmute",
+  "next_try": "On an X amp run from ArmoniaPlus the buttons do nothing. Unmute it there",
+  "sources": [
+   {
+    "title": "Powersoft: X4L user guide",
+    "url": "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Void Acoustics: Bias Q5 user guide",
+    "url": "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The center of the button is the output and the ring is the input. Read them apart and most of the lights make sense."
+  ],
+  "see_rows": [
+   "spk-l-px-blue",
+   "spk-l-px-ring"
+  ],
+  "more_sources": [
+   "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+   "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf"
+  ]
+ },
+ {
+  "id": "spk-px-white",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-white",
+  "symptom": "Powersoft X or Void Bias Q5: center ring pulses white, no sound",
+  "likely_cause": "Standby",
+  "first_try": "Press the center button",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Powersoft: X4L user guide",
+    "url": "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Void Acoustics: Bias Q5 user guide",
+    "url": "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-px-yel",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-yel",
+  "symptom": "Powersoft X or Void Bias Q5: center light blinks yellow",
+  "likely_cause": "The power supply is too hot",
+  "first_try": "Get air to it and turn down",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Powersoft: X4L user guide",
+    "url": "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Void Acoustics: Bias Q5 user guide",
+    "url": "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-lab-lm",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-lab-lm",
+  "symptom": "Lab.gruppen LM 26 or LM 44: faults and warnings light is red or yellow",
+  "likely_cause": "Red is a fault or a mute. Yellow is a warning",
+  "first_try": "Read the message on the screen",
+  "next_try": "PROTECTIVE MUTE comes from a device wired to it. Find out what is asking for it",
+  "sources": [
+   {
+    "title": "Lab.gruppen LM 26 and LM 44 manual, faults, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/738561/labgruppen-lm-44-lm-26.html?page=55",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Lab.gruppen LM 26 and LM 44 manual, lights, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/738561/labgruppen-lm-44-lm-26.html?page=25",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light has two colors for a whole list of conditions, and the screen gives the name."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something outside is muting it",
+    "how_to_tell": "The screen reads PROTECTIVE MUTE",
+    "what_to_do": "It comes in through the GPIO contacts. It can only be changed at the device that sends it"
+   }
+  ],
+  "see_rows": [
+   "es-alarm"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/738561/labgruppen-lm-44-lm-26.html?page=55",
+   "https://www.manualsdir.com/manuals/738561/labgruppen-lm-44-lm-26.html?page=25"
+  ]
+ },
+ {
+  "id": "spk-lin-mains",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-lin-mains",
+  "symptom": "Linea Research M amp says Mains out of range",
+  "likely_cause": "The voltage left the range it chose at start-up",
+  "first_try": "Tell whoever runs the power",
+  "next_try": "It mutes and comes back by itself when the mains settles",
+  "sources": [
+   {
+    "title": "Linea Research: M and C series mains requirement and messages",
+    "url": "https://s3.eu-central-3.ionoscloud.com/solution-one/1b5acbc3b15c1fcd00f80611a29037dee9dbd9f4/lr-m-26-c-series-power-reqs-26-warnings.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "At switch-on the amp decides whether it is on 115 V or 230 V and stays with that. If the mains leaves that range while it runs, it mutes."
+  ],
+  "other_causes": [
+   {
+    "cause": "It never got going",
+    "how_to_tell": "Mains too low, too high or unstable at start-up",
+    "what_to_do": "It is waiting for the mains to settle"
+   }
+  ],
+  "see_rows": [
+   "pa-restart"
+  ],
+  "more_sources": [
+   "https://s3.eu-central-3.ionoscloud.com/solution-one/1b5acbc3b15c1fcd00f80611a29037dee9dbd9f4/lr-m-26-c-series-power-reqs-26-warnings.pdf"
+  ]
+ },
+ {
+  "id": "spk-lin-c",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-lin-c",
+  "symptom": "Linea Research C amp: SIG and CLIP lights on inputs C and F flash in turn",
+  "likely_cause": "It is showing a fault code. The number of lit output lights is the code",
+  "first_try": "Count them. Seven is the mains supply",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Linea Research: M and C series mains requirement and messages",
+    "url": "https://s3.eu-central-3.ionoscloud.com/solution-one/1b5acbc3b15c1fcd00f80611a29037dee9dbd9f4/lr-m-26-c-series-power-reqs-26-warnings.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-pm-alarm",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-pm-alarm",
+  "symptom": "Bose PM8500 amp: FAULT shows",
+  "likely_cause": "The alarm log says why",
+  "first_try": "Menu, Utility, Alarm Log. It opens even with the fault showing",
+  "next_try": "Fan, power supply and temperature alarms mean service",
+  "sources": [
+   {
+    "title": "Bose Professional: PM8500 alarm log and fault information",
+    "url": "https://assets.boseprofessional.com/m/207ad02ad04bf43f/original/PM8500_Alarm_Log_v1-0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

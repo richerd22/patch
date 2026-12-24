@@ -1,0 +1,74 @@
+[
+ {
+  "id": "smp-pvolca",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-pvolca",
+  "box": "Korg volca fm 2, volca sample 2",
+  "what_the_sync_jack_sends": "A 5 V pulse at the start of each step. Sample 2 ships on one pulse every two steps",
+  "where_to_change_it": "Global settings: hold FUNC while you switch on",
+  "sources": [
+   {
+    "title": "Korg volca sample2 owner's manual",
+    "url": "https://www.adorama.com/col/productManuals/KOVOLCASPLE2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Korg volca fm2 owner's manual",
+    "url": "https://www.fullcompass.com/common/files/85527-VOLCAFM2OwnersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-pcirc",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-pcirc",
+  "box": "Circuit Tracks",
+  "what_the_sync_jack_sends": "5 V, 2 pulses per quarter note. It can be 1, 2, 4, 8 or 24",
+  "where_to_change_it": "Setup View, third row of pads",
+  "sources": [
+   {
+    "title": "Novation Circuit Tracks user guide",
+    "url": "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-pko",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-pko",
+  "box": "EP-133 K.O. II",
+  "what_the_sync_jack_sends": "3.3 V. 1/8, 1/16 or 24 ppqn, start and stop on the ring",
+  "where_to_change_it": "System settings",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: technical specifications",
+    "url": "https://teenage.engineering/guides/ep-133/tech-specs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "teenage engineering EP-133 guide: system",
+    "url": "https://teenage.engineering/guides/ep-133/system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-pdoe",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-pdoe",
+  "box": "Doepfer A-100 inputs",
+  "what_the_sync_jack_sends": "Above about 3 V counts as on. Below 1 V counts as off",
+  "where_to_change_it": "The clock at the other end",
+  "sources": [
+   {
+    "title": "Doepfer A-100 technical details",
+    "url": "https://doepfer.de/a100_man/a100t_e.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

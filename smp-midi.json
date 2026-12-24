@@ -1,0 +1,336 @@
+[
+ {
+  "id": "smp-stuckmpc",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-stuckmpc",
+  "symptom": "MPC note will not stop",
+  "likely_cause": "A hanging note",
+  "first_try": "Press STOP twice",
+  "next_try": "Press STOP three times quickly. That is the MIDI panic and it stops all audio",
+  "sources": [
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One STOP ends the sequence. Two ends the tails. Three ends every voice and all audio processing"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf"
+  ]
+ },
+ {
+  "id": "smp-stucktr",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-stucktr",
+  "symptom": "TR-8S keeps ringing after stop",
+  "likely_cause": "A long sample or tail",
+  "first_try": "With it stopped, press SHIFT + START/STOP",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Roland says a sample may not stop by itself, depending on the instrument settings"
+  ],
+  "more_sources": [
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "smp-stuckdt",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-stuckdt",
+  "symptom": "Digitakt keeps ringing after stop",
+  "likely_cause": "The end of a sample, or the effects",
+  "first_try": "Press STOP twice quickly",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-stucknord",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-stucknord",
+  "symptom": "Nord Electro 6 notes hang",
+  "likely_cause": "It happens in MIDI setups",
+  "first_try": "Press SHIFT + REVERB ON. That is PANIC",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Nord Electro 6 user manual",
+    "url": "https://www.nordkeyboards.com/wt/documents/778/Nord%20Electro%206%20English%20User%20Manual%20v2.6x%20Edition%20J.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-stuckopz",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-stuckopz",
+  "symptom": "OP-Z note rings on after a stop",
+  "likely_cause": "A hanging note, or the effects are still sounding",
+  "first_try": "Press stop again while it is stopped",
+  "next_try": "Press stop twice while stopped to clear the effects too",
+  "sources": [
+   {
+    "title": "teenage engineering OP-Z guide: general operation",
+    "url": "https://teenage.engineering/guides/op-z/general-operation",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-ctch",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-ctch",
+  "symptom": "Keyboard plays the wrong part of a Circuit Tracks",
+  "likely_cause": "Each part has its own MIDI channel: synths 1 and 2, MIDI tracks 3 and 4, all drums 10",
+  "first_try": "Set the keyboard to the channel of the part you want",
+  "next_try": "Change it in Setup View: SHIFT + SAVE",
+  "sources": [
+   {
+    "title": "Novation Circuit Tracks user guide",
+    "url": "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "No two tracks can send on the same channel. Channel 16 is kept for the project",
+   "Nothing gets through at all: in Setup View, the eight pads in the bottom row should be bright. They switch notes, CC, program change and clock in and out"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf"
+  ]
+ },
+ {
+  "id": "smp-dtnotes",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-dtnotes",
+  "symptom": "Digitakt does not react to a MIDI keyboard",
+  "likely_cause": "RECEIVE NOTES is off, or the channel is different",
+  "first_try": "Turn on RECEIVE NOTES in PORT CONFIG",
+  "next_try": "Send on the AUTO CHANNEL. It plays whichever track is selected",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The keyboard is on USB and the box listens to the jack",
+    "how_to_tell": "INPUT FROM says MIDI",
+    "what_to_do": "Set it to USB or MIDI + USB"
+   }
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf"
+  ]
+ },
+ {
+  "id": "smp-dtext",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-dtext",
+  "symptom": "Digitakt pads play the other synth but not the Digitakt",
+  "likely_cause": "TRIG KEY DEST is set to EXT",
+  "first_try": "Set it back to INT or INT + EXT",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-kochan",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-kochan",
+  "symptom": "EP-133 answers to every keyboard on stage",
+  "likely_cause": "It is set to listen on all channels",
+  "first_try": "In system settings, codes 111 to 126 pick channel 1 to 16",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: system",
+    "url": "https://teenage.engineering/guides/ep-133/system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-e2chan",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-e2chan",
+  "symptom": "Electribe ignores MIDI notes",
+  "likely_cause": "The MIDI channel differs",
+  "first_try": "Set MIDI GLOBAL CH in the global menu",
+  "next_try": "Press Write, or the setting is gone at power off",
+  "sources": [
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-midicable",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-midicable",
+  "symptom": "TR-8S says MIDI Offline!, or Boss RC-505mkII says OFFLINE",
+  "likely_cause": "It lost the connection on its MIDI IN",
+  "first_try": "Check the MIDI cable at both ends",
+  "next_try": "Swap the cable",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-jump",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-jump",
+  "symptom": "Sound leaps when you touch a knob",
+  "likely_cause": "The knob is not where the sound's setting is",
+  "first_try": "SP-404MKII: set Knob mode to Catch",
+  "next_try": "MiniFreak: set Knob Catch to Hook or Scale. AS-1: set Pot Mode to Relative or Passthru",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: system settings",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7964634778545547.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Arturia MiniFreak user manual 4.0.0",
+    "url": "https://www.adorama.com/col/productManuals/AR571001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ TORAIZ AS-1 operating instructions",
+    "url": "https://www.scan.co.uk/PDFs/Products/78316.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The sound was saved with its own settings and the knob stayed where the last sound left it. A direct knob jumps the sound to where it is now"
+  ],
+  "more_to_try": [
+   "In SP-404MKII DJ mode the knobs always catch, whatever the setting",
+   "TR-8S has the same choice, KnobMode, with DIRECT and CATCH"
+  ],
+  "more_sources": [
+   "https://www.scan.co.uk/PDFs/Products/78316.pdf",
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7964634778545547.html",
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "smp-pitch",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-pitch",
+  "symptom": "Nord Electro 6 plays in the wrong key",
+  "likely_cause": "Transpose is on, or Global Transpose is set in the System menu. The two add up",
+  "first_try": "Turn off TRANSPOSE on the panel",
+  "next_try": "Set Global Transpose to none",
+  "sources": [
+   {
+    "title": "Nord Electro 6 user manual",
+    "url": "https://www.nordkeyboards.com/wt/documents/778/Nord%20Electro%206%20English%20User%20Manual%20v2.6x%20Edition%20J.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The panel transpose is saved in each program. The global one covers all of them, and it adds to the first"
+  ],
+  "other_causes": [
+   {
+    "cause": "It is slightly off, not a whole key",
+    "how_to_tell": "It beats against the others",
+    "what_to_do": "Check Fine Tune in the System menu"
+   }
+  ],
+  "more_sources": [
+   "https://www.nordkeyboards.com/wt/documents/778/Nord%20Electro%206%20English%20User%20Manual%20v2.6x%20Edition%20J.pdf"
+  ]
+ },
+ {
+  "id": "smp-pedal",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-pedal",
+  "symptom": "Nord Electro 6 or MiniFreak sustain works backwards",
+  "likely_cause": "The pedal is the opposite type",
+  "first_try": "Nord: set Sustain Pedal Type to Auto, Open or Closed",
+  "next_try": "MiniFreak: change Sustain Polarity in Utility, Controls",
+  "sources": [
+   {
+    "title": "Nord Electro 6 user manual",
+    "url": "https://www.nordkeyboards.com/wt/documents/778/Nord%20Electro%206%20English%20User%20Manual%20v2.6x%20Edition%20J.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Arturia MiniFreak user manual 4.0.0",
+    "url": "https://www.adorama.com/col/productManuals/AR571001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-tune",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-tune",
+  "symptom": "Analog synth is out of tune",
+  "likely_cause": "It may be cold, or need a calibration",
+  "first_try": "Let it warm up. Moog asks for 15 minutes on a Sub 37 before it is calibrated",
+  "next_try": "Calibrate before doors. A MiniFreak cannot be played while it runs",
+  "sources": [
+   {
+    "title": "Moog: Subsequent 37 troubleshooting",
+    "url": "https://moogmusic-help.freshdesk.com/en/support/solutions/articles/69000840571-general-troubleshooting-subsequent-37-sub-37",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Arturia MiniFreak user manual 4.0.0",
+    "url": "https://www.adorama.com/col/productManuals/AR571001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "MiniFreak: Calib Analog and Calib Cutoff are in the Utility audio menu. They take up to two minutes and cannot be stopped"
+  ],
+  "when_to_stop": [
+   "An Analog Rytm makes loud, unpleasant sounds on its individual outputs during calibration. Unplug them first"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AR571001.pdf",
+   "https://www.elektron.se/media/2026/10/Analog-Rytm-MKII-User-Manual_ENG_OS1.74_260930.pdf"
+  ]
+ }
+]

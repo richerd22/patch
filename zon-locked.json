@@ -1,0 +1,96 @@
+[
+ {
+  "id": "zon-nopass",
+  "url": "https://patch.cold.fyi/house-system/#zon-nopass",
+  "symptom": "Nobody has the password for the sound processor",
+  "likely_cause": "The installer kept it",
+  "first_try": "Call the installer. Look for the name on the rack",
+  "next_try": "A reset is not a way round it. It wipes the setup as well",
+  "sources": [
+   {
+    "title": "Biamp: Tesira security best practices",
+    "url": "https://support.biamp.com/Tesira/Control/Tesira_security_best_practices",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On a Biamp Tesira a lost admin password comes back only with a factory reset, and that clears the configuration too."
+  ],
+  "see_rows": [
+   "zon-reset"
+  ],
+  "when_to_stop": [
+   "Do not let anyone reset it without the configuration file in hand."
+  ],
+  "more_sources": [
+   "https://support.biamp.com/Tesira/Control/Tesira_security_best_practices",
+   "https://support.biamp.com/Tesira/Miscellaneous/How_to_reset_a_Tesira_device_to_factory_defaults"
+  ]
+ },
+ {
+  "id": "zon-reset",
+  "url": "https://patch.cold.fyi/house-system/#zon-reset",
+  "symptom": "Somebody wants to factory reset the processor",
+  "likely_cause": "A reset wipes the configuration. The building has no sound until it is loaded again",
+  "first_try": "Do not. Find the installer's file first",
+  "next_try": "On Biamp Tesira the file cannot be recovered from the box after a reset",
+  "sources": [
+   {
+    "title": "Biamp: reset a Tesira device to factory defaults",
+    "url": "https://support.biamp.com/Tesira/Miscellaneous/How_to_reset_a_Tesira_device_to_factory_defaults",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Biamp: Tesira security best practices",
+    "url": "https://support.biamp.com/Tesira/Control/Tesira_security_best_practices",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A factory reset clears everything the installer put in, for good. A Tesira with no configuration shows a red Activity light and passes no sound."
+  ],
+  "see_rows": [
+   "zon-nopass",
+   "zon-tscreset"
+  ],
+  "more_sources": [
+   "https://support.biamp.com/Tesira/Miscellaneous/How_to_reset_a_Tesira_device_to_factory_defaults",
+   "https://support.biamp.com/Tesira/Control/Tesira_front-panel_indicators"
+  ]
+ },
+ {
+  "id": "zon-tscreset",
+  "url": "https://patch.cold.fyi/house-system/#zon-tscreset",
+  "symptom": "Somebody wants to factory reset a Q-SYS touch screen",
+  "likely_cause": "It wipes the network settings and the access control",
+  "first_try": "Leave it to the installer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Q-SYS: Factory reset touch screens",
+    "url": "https://support.qsys.com/factory-reset/factory-reset-%7C-q-sys-touch-screen-controllers-all-models",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-crpass",
+  "url": "https://patch.cold.fyi/house-system/#zon-crpass",
+  "symptom": "Crestron TSW-70 admin password is lost",
+  "likely_cause": "It only comes back with a factory reset",
+  "first_try": "Installer or IT",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Crestron: TSW-70 series product manual",
+    "url": "https://www.crestron.com/getmedia/d86b9173-735e-4bfd-b9ba-9ad5175287d4/mg_pm_tsw-70-series",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

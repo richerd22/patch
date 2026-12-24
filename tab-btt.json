@@ -1,0 +1,231 @@
+[
+ {
+  "id": "tab-wrongbt",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-wrongbt",
+  "symptom": "Music came out of someone's earbuds or a car",
+  "likely_cause": "The phone joined a device it knows",
+  "first_try": "iPhone: tap the AirPlay button in the player and pick the speaker",
+  "next_try": "Android: press volume, tap the menu, then Play media to",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: play audio on a Bluetooth accessory",
+    "url": "https://support.apple.com/guide/iphone/play-audio-iphone-a-bluetooth-accessory-iph01b6ea9a3/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: change volume, sound and vibration",
+    "url": "https://support.google.com/android/answer/9082609?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Android lets you pick the output when more than one Bluetooth device is paired."
+  ],
+  "see_rows": [
+   "tab-connect"
+  ],
+  "more_to_try": [
+   "On an iPhone you can also change it from the lock screen or Control Center while the song plays."
+  ],
+  "more_sources": [
+   "https://support.google.com/android/answer/9082609?hl=en",
+   "https://support.apple.com/guide/iphone/play-audio-iphone-a-bluetooth-accessory-iph01b6ea9a3/ios"
+  ]
+ },
+ {
+  "id": "tab-two",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-two",
+  "symptom": "Two phones are fighting for one speaker",
+  "likely_cause": "The speaker holds two phones at once",
+  "first_try": "Stop the music on the first phone, then play on the second",
+  "next_try": "Turn Bluetooth off on the phone you are not using",
+  "sources": [
+   {
+    "title": "Sony SRS-XG300 guide: two Bluetooth devices at once",
+    "url": "https://helpguide.sony.net/speaker/srs-xg300/v1/en/contents/TP1000669949.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sony's guide for the SRS-XG300 says the first phone may keep playing after you press play on the second. Stopping the first one clears it."
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/speaker/srs-xg300/v1/en/contents/TP1000669949.html"
+  ]
+ },
+ {
+  "id": "tab-third",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-third",
+  "symptom": "A third phone connected and somebody dropped off",
+  "likely_cause": "The speaker keeps two and lets one go",
+  "first_try": "Decide which two. Turn Bluetooth off on the rest",
+  "next_try": "Not every speaker takes two. Check its manual",
+  "sources": [
+   {
+    "title": "Sony SRS-XG300 guide: two Bluetooth devices at once",
+    "url": "https://helpguide.sony.net/speaker/srs-xg300/v1/en/contents/TP1000669949.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the Sony SRS-XG300, a third device pushes one of the two off. The one used last for music or a call stays."
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/speaker/srs-xg300/v1/en/contents/TP1000669949.html"
+  ]
+ },
+ {
+  "id": "tab-btcall",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-btcall",
+  "symptom": "A call rang out of the Bluetooth speaker",
+  "likely_cause": "The speaker waits for calls from any phone that is connected",
+  "first_try": "Take that phone off the speaker",
+  "next_try": "Turn on Do Not Disturb on every phone that stays",
+  "sources": [
+   {
+    "title": "Sony SRS-XG300 guide: two Bluetooth devices at once",
+    "url": "https://helpguide.sony.net/speaker/srs-xg300/v1/en/contents/TP1000669949.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-btlate",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-btlate",
+  "symptom": "Sound is late when you mix or scratch on a phone",
+  "likely_cause": "Bluetooth adds delay",
+  "first_try": "Use a cable",
+  "next_try": "No setting in djay removes it. AirPlay is late too",
+  "sources": [
+   {
+    "title": "Algoriddim: reduce audio and MIDI latency in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/reduce-audio-midi-latency",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "djay's maker says Bluetooth and AirPlay always add delay, on every platform."
+  ],
+  "more_to_try": [
+   "Use wired headphones, a USB-C or Lightning audio output, or a controller with sound built in.",
+   "On an iPhone or iPad, turn off Low Power Mode as well."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/reduce-audio-midi-latency"
+  ]
+ },
+ {
+  "id": "tab-btcue",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-btcue",
+  "symptom": "djay will not cue in headphones over Bluetooth",
+  "likely_cause": "It does not support cueing over Bluetooth or AirPlay",
+  "first_try": "Use a wired controller, or a split cable",
+  "next_try": "Split Output needs a mono split cable and a PRO subscription",
+  "sources": [
+   {
+    "title": "Algoriddim: How to set up audio and pre-cueing in djay",
+    "url": "https://help.algoriddim.com/topic/first-steps/audio-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The controller is on Bluetooth",
+    "how_to_tell": "The buttons work and it has no sound",
+    "what_to_do": "Bluetooth on a controller carries buttons only. Use the USB cable"
+   }
+  ],
+  "more_to_try": [
+   "Split Output sends the mix down one side of the cable and the cue down the other. Both are mono.",
+   "An iPad can also send the mix out by HDMI with Apple's Digital AV Adapter, and the cue to its headphone socket."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/bluetooth-controller-no-audio",
+   "https://help.algoriddim.com/topic/first-steps/audio-setup"
+  ]
+ },
+ {
+  "id": "tab-btout",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-btout",
+  "symptom": "Walked off with the phone and the music moved to its own speaker",
+  "likely_cause": "Out of range. An iPhone goes back to itself",
+  "first_try": "Take the phone back and pick the speaker again",
+  "next_try": "Leave the phone by the speaker, or use a cable",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: play audio on a Bluetooth accessory",
+    "url": "https://support.apple.com/guide/iphone/play-audio-iphone-a-bluetooth-accessory-iph01b6ea9a3/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-btpair",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-btpair",
+  "symptom": "Android will not connect to the speaker",
+  "likely_cause": "An old pairing is stuck",
+  "first_try": "Turn Bluetooth off and on, then restart both",
+  "next_try": "Forget the speaker on the phone, clear the phone on the speaker, pair again",
+  "sources": [
+   {
+    "title": "Google: fix Bluetooth problems",
+    "url": "https://support.google.com/android/answer/9769184?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "On the phone: Settings > Connected devices > Saved devices, tap the gear by the name, Forget.",
+   "Clear old phones out of the speaker the way its manual says, then pair from the start."
+  ],
+  "more_sources": [
+   "https://support.google.com/android/answer/9769184?hl=en"
+  ]
+ },
+ {
+  "id": "tab-bttype",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-bttype",
+  "symptom": "iPhone gets the level or tone wrong on a Bluetooth speaker",
+  "likely_cause": "It may not know what kind of device it is",
+  "first_try": "Settings > Bluetooth, tap the info button by the name, Device Type",
+  "next_try": "Pick speaker",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: play audio on a Bluetooth accessory",
+    "url": "https://support.apple.com/guide/iphone/play-audio-iphone-a-bluetooth-accessory-iph01b6ea9a3/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-sepapp",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-sepapp",
+  "symptom": "Samsung: music goes to the speaker and other apps stay on the phone",
+  "likely_cause": "That is Separate app sound, and it can be useful",
+  "first_try": "Settings > Sounds and vibration > Separate app sound",
+  "next_try": "Pick the music app and the speaker. Turn it off if the music went to the wrong place",
+  "sources": [
+   {
+    "title": "Samsung: useful audio settings, Separate app sound",
+    "url": "https://www.samsung.com/uk/support/mobile-devices/useful-audio-settings-on-the-galaxy-phone-including-separate-app-sound/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The setting only works when the device you pick is not the phone's main output."
+  ],
+  "more_sources": [
+   "https://www.samsung.com/uk/support/mobile-devices/useful-audio-settings-on-the-galaxy-phone-including-separate-app-sound/"
+  ]
+ }
+]

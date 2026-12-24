@@ -1,0 +1,296 @@
+[
+ {
+  "id": "zon-what",
+  "url": "https://patch.cold.fyi/house-system/#zon-what",
+  "symptom": "One amp feeds twenty ceiling speakers. How can that work",
+  "likely_cause": "It is a 70 or 100 volt line. Each speaker has a small transformer",
+  "first_try": "Leave the wiring as it is",
+  "next_try": "100 volts is usual in Europe, 70 in the US",
+  "sources": [
+   {
+    "title": "Yamaha: 100 V line tutorial",
+    "url": "https://usa.yamaha.com/business/audio/resources/self-training/micro-tutorial/20171130/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Harman: guide to constant voltage systems",
+    "url": "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp sends a high voltage at low current and each speaker takes the watts its tap is set to. Many speakers share one pair of wires."
+  ],
+  "other_causes": [
+   {
+    "cause": "You want one speaker quieter",
+    "how_to_tell": "The rest are right",
+    "what_to_do": "The next tap down is usually 3 dB less"
+   }
+  ],
+  "see_rows": [
+   "zon-normal",
+   "zon-toomany"
+  ],
+  "when_to_stop": [
+   "The voltage on this line is enough to hurt. The cover stays on the terminals."
+  ],
+  "more_sources": [
+   "https://usa.yamaha.com/business/audio/resources/self-training/micro-tutorial/20171130/",
+   "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems"
+  ]
+ },
+ {
+  "id": "zon-normal",
+  "url": "https://patch.cold.fyi/house-system/#zon-normal",
+  "symptom": "You want to add a normal speaker to the ceiling speaker line",
+  "likely_cause": "A plain 4 or 8 ohm speaker has no transformer and does not belong on that line",
+  "first_try": "Do not connect it",
+  "next_try": "An installer can fit a speaker with a transformer, set to a tap the amp has room for",
+  "sources": [
+   {
+    "title": "Harman: guide to constant voltage systems",
+    "url": "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: 100 V line tutorial",
+    "url": "https://usa.yamaha.com/business/audio/resources/self-training/micro-tutorial/20171130/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Twenty plain 8 ohm speakers in parallel make 0.4 ohm. Most amps see that as a short and shut down. The transformers are what make it work."
+  ],
+  "see_rows": [
+   "zon-toomany",
+   "zon-lowtap"
+  ],
+  "more_to_try": [
+   "Before anything is added, somebody adds up the taps and measures the line."
+  ],
+  "more_sources": [
+   "https://usa.yamaha.com/business/audio/resources/self-training/micro-tutorial/20171130/",
+   "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems"
+  ]
+ },
+ {
+  "id": "zon-toomany",
+  "url": "https://patch.cold.fyi/house-system/#zon-toomany",
+  "symptom": "House amp overheats, distorts or shuts off since speakers were added",
+  "likely_cause": "Too much load. The taps on the speakers add up to more watts than the amp has",
+  "first_try": "Turn it down",
+  "next_try": "Installer sets lower taps, or fits a bigger amp",
+  "sources": [
+   {
+    "title": "Harman: guide to constant voltage systems",
+    "url": "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is a myth that a 70 volt line takes any number of speakers. The taps added together must stay under what the amp can give."
+  ],
+  "other_causes": [
+   {
+    "cause": "Monoprice mixer amps",
+    "how_to_tell": "The manual gives a lower ceiling",
+    "what_to_do": "No more than 80 percent of the rated watts"
+   }
+  ],
+  "see_rows": [
+   "zon-prot",
+   "zon-oneloud"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems",
+   "https://downloads.monoprice.com/files/manuals/14886_Manual_170109.pdf"
+  ]
+ },
+ {
+  "id": "zon-prot",
+  "url": "https://patch.cold.fyi/house-system/#zon-prot",
+  "symptom": "House amp shows PROT and the ceiling speakers are silent",
+  "likely_cause": "A short on the line, too much load or heat",
+  "first_try": "Off, then on, once. On a Monoprice mixer amp that is how it resets",
+  "next_try": "It comes back: leave it off and call the installer",
+  "sources": [
+   {
+    "title": "Monoprice: 70 V and 100 V mixer amp manual",
+    "url": "https://downloads.monoprice.com/files/manuals/14886_Manual_170109.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "D.A.S. CSA manual, troubleshooting, on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/672703/das-audio-csa-series.html?page=30",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "PROT means the amp has let go of the speakers because of a short, too much load or heat."
+  ],
+  "other_causes": [
+   {
+    "cause": "Heat only",
+    "how_to_tell": "On a D.A.S. CSA the power light is on and the others are off",
+    "what_to_do": "Let it cool"
+   },
+   {
+    "cause": "The clip light is on with nothing playing",
+    "how_to_tell": "On a D.A.S. CSA",
+    "what_to_do": "A short in the cables or the speakers"
+   }
+  ],
+  "see_rows": [
+   "zon-toomany",
+   "zon-damp"
+  ],
+  "when_to_stop": [
+   "If it still trips with nothing connected, the amp needs service."
+  ],
+  "more_sources": [
+   "https://downloads.monoprice.com/files/manuals/14886_Manual_170109.pdf",
+   "https://www.manualsdir.com/manuals/672703/das-audio-csa-series.html?page=30"
+  ]
+ },
+ {
+  "id": "zon-onedead",
+  "url": "https://patch.cold.fyi/house-system/#zon-onedead",
+  "symptom": "One ceiling speaker is dead and the rest play",
+  "likely_cause": "That speaker or its transformer has failed open. The others carry on",
+  "first_try": "Note which one it is for the installer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Parts Express: 70 volt systems",
+    "url": "https://www.parts-express.com/70-volt-systems",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-oneloud",
+  "url": "https://patch.cold.fyi/house-system/#zon-oneloud",
+  "symptom": "One ceiling speaker is much louder or quieter than its neighbors",
+  "likely_cause": "It is on a different tap",
+  "first_try": "Installer changes the tap. Half the watts is 3 dB quieter",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Harman: guide to constant voltage systems",
+    "url": "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: 100 V line tutorial",
+    "url": "https://usa.yamaha.com/business/audio/resources/self-training/micro-tutorial/20171130/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-raspy",
+  "url": "https://patch.cold.fyi/house-system/#zon-raspy",
+  "symptom": "Ceiling speakers rasp on bass-heavy music",
+  "likely_cause": "Strong lows overload the small transformers",
+  "first_try": "Turn the bass down",
+  "next_try": "The installer can switch in a low cut on the amp, 70 Hz on some",
+  "sources": [
+   {
+    "title": "Harman: guide to constant voltage systems",
+    "url": "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Small transformers run out of room on deep bass and the sound breaks up. Filtering the lows before the amp is the normal cure."
+  ],
+  "see_rows": [
+   "zon-toomany"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems"
+  ]
+ },
+ {
+  "id": "zon-hiz",
+  "url": "https://patch.cold.fyi/house-system/#zon-hiz",
+  "symptom": "JBL CSMA mixer amp on ceiling speakers: no sound or very low",
+  "likely_cause": "The Hi-Z switch is off. It must be on for a 70 or 100 volt line",
+  "first_try": "Ask the installer to check it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "JBL CSMA mixer amp manual, on ManualsOnline",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/jbl/csma2120.html?p=24",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On a CSMA the outputs work in two ways and the Hi-Z switch picks which."
+  ],
+  "other_causes": [
+   {
+    "cause": "A wall knob is down",
+    "how_to_tell": "There is a CSR-V plate in the room",
+    "what_to_do": "Turn it up"
+   },
+   {
+    "cause": "The amp is asleep",
+    "how_to_tell": "The ring around the volume is green, not blue",
+    "what_to_do": "Switch it on"
+   }
+  ],
+  "see_rows": [
+   "zon-lowtap",
+   "zon-pagestuck"
+  ],
+  "more_sources": [
+   "https://kitchen.manualsonline.com/manuals/mfg/jbl/csma2120.html?p=24"
+  ]
+ },
+ {
+  "id": "zon-lowtap",
+  "url": "https://patch.cold.fyi/house-system/#zon-lowtap",
+  "symptom": "House amp plays and the ceiling speakers are very quiet",
+  "likely_cause": "The amp is set to low impedance and the speakers are the high impedance kind",
+  "first_try": "Installer checks which output the line is on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Episode: ECA-70MIXAMP user manual",
+    "url": "https://www.snapav.com/wcsstore/ExtendedSitesCatalogAssetStore/attachments/documents/Amplifiers/SupportDocuments/ECA-70MIXAMP-1-60D_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-damp",
+  "url": "https://patch.cold.fyi/house-system/#zon-damp",
+  "symptom": "Ceiling line was fine and acts up after a leak",
+  "likely_cause": "A 70 volt line is sensitive to partial shorts. Water in a conduit can do it",
+  "first_try": "Call the installer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Harman: guide to constant voltage systems",
+    "url": "https://harman.helpjuice.com/en_US/guide-to-constant-voltage-systems",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

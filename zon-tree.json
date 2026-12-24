@@ -1,0 +1,86 @@
+[
+ {
+  "id": "zon-t1",
+  "url": "https://patch.cold.fyi/house-system/#zon-t1",
+  "ask": "Is a red mute light lit on the zone mixer?",
+  "yes": "The fire system or another outside contact may be muting the music. Find out why. Do not work around it",
+  "no": "go to zon-t2: Go on",
+  "sources": [
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cloud: Z4MK4 and Z8MK4 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/128dfe4976bcf81a86cfa814ae6091ec.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-t2",
+  "url": "https://patch.cold.fyi/house-system/#zon-t2",
+  "ask": "Is every zone silent?",
+  "yes": "go to zon-t3: Look at the source and the processor",
+  "no": "go to zon-t4: Look at that one zone",
+  "sources": [
+   {
+    "title": "Activaire: music stopped playing",
+    "url": "https://activaire.com/help/music-stopped",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Q-SYS: Core passes no audio",
+    "url": "https://support.qsys.com/en_US/troubleshooting/troubleshooting-%7C-q-sys-core-processor-passes-no-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-t3",
+  "url": "https://patch.cold.fyi/house-system/#zon-t3",
+  "ask": "Do you hear music on headphones plugged into the player?",
+  "yes": "The player is fine. The fault is in the zone mixer, the amp or the wiring",
+  "no": "The player is the fault. Restart it and check its network",
+  "sources": [
+   {
+    "title": "Activaire: Epicentre player offline",
+    "url": "https://activaire.com/help/epicentre-offline",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Activaire: music stopped playing",
+    "url": "https://activaire.com/help/music-stopped",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-t4",
+  "url": "https://patch.cold.fyi/house-system/#zon-t4",
+  "ask": "Does another source play in that zone?",
+  "yes": "The first source is the fault, or it is not reaching the mixer",
+  "no": "Volume at the panel, then the amp, then the speaker line. The line is for the installer",
+  "sources": [
+   {
+    "title": "Cloud: CX261 installation and user guide",
+    "url": "https://cloud.co.uk/uploads/2022/01/CX261%20Install%20and%20User%20Guide%20v1.5_cl4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "JBL CSMA mixer amp manual, on ManualsOnline",
+    "url": "https://kitchen.manualsonline.com/manuals/mfg/jbl/csma2120.html?p=24",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

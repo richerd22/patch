@@ -1,0 +1,459 @@
+[
+ {
+  "id": "smp-usbmain",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-usbmain",
+  "symptom": "Digitakt, Digitone or Syntakt goes silent at the main outputs when a computer is connected",
+  "likely_cause": "INT TO MAIN is on AUTO or OFF. On AUTO the main output stops while the computer is streaming audio",
+  "first_try": "Close Overbridge, or stop the computer using it as a sound card",
+  "next_try": "Set INT TO MAIN to ON in the audio routing settings",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Elektron Digitone user manual, OS 1.44",
+    "url": "https://www.elektron.se/media/2026/10/Digitone-User-Manual_ENG_OS1.44_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Elektron Syntakt user manual, OS 1.42",
+    "url": "https://www.elektron.se/media/2026/10/Syntakt-User-Manual_ENG_OS1.42_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The boxes treat a computer that is streaming audio as the new destination. Overbridge counts even if nobody is recording"
+  ],
+  "other_causes": [
+   {
+    "cause": "The mode is wrong",
+    "how_to_tell": "The box shows up as audio in the computer but you only wanted MIDI",
+    "what_to_do": "Change USB CONFIG in the SYSTEM menu. Picking one mode turns the others off"
+   }
+  ],
+  "see_rows": [
+   "la-busb"
+  ],
+  "more_to_try": [
+   "On the Digitone and Syntakt the AUTO setting works the same way. On stage, ON is the safe one, because sound then always goes to the main output {smp-dnman}"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+   "https://www.elektron.se/media/2026/10/Syntakt-User-Manual_ENG_OS1.42_260930.pdf"
+  ]
+ },
+ {
+  "id": "smp-mute",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mute",
+  "symptom": "Digitakt pattern runs but a track is silent",
+  "likely_cause": "The track is muted",
+  "first_try": "Press FUNC + BANK. Lit keys play, unlit keys are muted. Press the key to unmute",
+  "next_try": "Check pattern mute as well: FUNC + BANK pressed twice",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mute stops the trigs, not the pattern, so the lights keep running"
+  ],
+  "other_causes": [
+   {
+    "cause": "The pads are set to play other gear only",
+    "how_to_tell": "Pressing a TRIG key sends notes out and makes no sound here",
+    "what_to_do": "Set TRIG KEY DEST to INT or INT + EXT"
+   }
+  ],
+  "see_rows": [
+   "la-bmute",
+   "smp-dtext"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf"
+  ]
+ },
+ {
+  "id": "smp-mute2",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mute2",
+  "symptom": "Digitone or Syntakt track still silent after you unmuted it",
+  "likely_cause": "There are two kinds of mute. One is for every pattern, the other is only for this one",
+  "first_try": "FUNC + BANK opens global mute",
+  "next_try": "FUNC + BANK pressed twice opens pattern mute",
+  "sources": [
+   {
+    "title": "Elektron Digitone user manual, OS 1.44",
+    "url": "https://www.elektron.se/media/2026/10/Digitone-User-Manual_ENG_OS1.44_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Elektron Syntakt user manual, OS 1.42",
+    "url": "https://www.elektron.se/media/2026/10/Syntakt-User-Manual_ENG_OS1.42_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The global mute is saved with the project and the pattern mute is saved with the pattern. A pattern can come back muted because it was saved like that"
+  ],
+  "other_causes": [
+   {
+    "cause": "Both are on",
+    "how_to_tell": "On the Digitone the track key blinks magenta in both modes",
+    "what_to_do": "Clear one, then the other"
+   }
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/10/Digitone-User-Manual_ENG_OS1.44_260930.pdf"
+  ]
+ },
+ {
+  "id": "smp-local",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-local",
+  "symptom": "TR-8S pads and patterns make no sound of their own",
+  "likely_cause": "LocalSw is set to OFF or SURFACE",
+  "first_try": "Set LocalSw to ON in the MIDI utility settings",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "OFF cuts the pads and the pattern from the sound engine, so only outside MIDI makes sound. SURFACE cuts everything, so the box only controls other gear"
+  ],
+  "more_to_try": [
+   "Find it under MIDI in the UTILITY menu. ON is the normal setting"
+  ],
+  "more_sources": [
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "smp-local2",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-local2",
+  "symptom": "MiniFreak, Nord Electro 6 or TORAIZ AS-1 keys do nothing but send MIDI",
+  "likely_cause": "Local Control is off",
+  "first_try": "Turn Local Control on",
+  "next_try": "On the Nord, switching off and on also puts it back to on",
+  "sources": [
+   {
+    "title": "Arturia MiniFreak user manual 4.0.0",
+    "url": "https://www.adorama.com/col/productManuals/AR571001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Nord Electro 6 user manual",
+    "url": "https://www.nordkeyboards.com/wt/documents/778/Nord%20Electro%206%20English%20User%20Manual%20v2.6x%20Edition%20J.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ TORAIZ AS-1 operating instructions",
+    "url": "https://www.scan.co.uk/PDFs/Products/78316.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Local Control is the link between the keys and the sound inside the same box. Off is for people who route the keys through a computer and back"
+  ],
+  "other_causes": [
+   {
+    "cause": "On the AS-1 the knobs do nothing either",
+    "how_to_tell": "Turning a control changes no sound",
+    "what_to_do": "Set Local Control to On in GLOBAL SETTING"
+   }
+  ],
+  "see_rows": [
+   "la-koff"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AR571001.pdf",
+   "https://www.scan.co.uk/PDFs/Products/78316.pdf"
+  ]
+ },
+ {
+  "id": "smp-assign",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-assign",
+  "symptom": "TR-8S instrument missing from the main mix",
+  "likely_cause": "It is sent to an ASSIGNABLE OUT. Sounds sent there do not come out of MIX OUT",
+  "first_try": "Set that instrument's output back to MIX",
+  "next_try": "Or run a cable from that output to the mixer",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A jack set to NORMAL or BOOST takes the instrument out of the main mix. A jack set to TRIGGER leaves it in"
+  ],
+  "more_to_try": [
+   "The VOLUME knob does not change these jacks. Set their level at the mixer"
+  ],
+  "more_sources": [
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "smp-mpcroute",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcroute",
+  "symptom": "MPC track plays on the meters but not from the main outputs",
+  "likely_cause": "Its program is routed to another pair of outputs",
+  "first_try": "In the Channel Mixer, set the program to Out 1,2",
+  "next_try": "Check the pad and track mutes. Red pads are muted",
+  "sources": [
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Every program can go to its own pair of outputs, so one track can leave by jacks 3/4 while the rest use the main pair"
+  ],
+  "other_causes": [
+   {
+    "cause": "The track or pad is muted",
+    "how_to_tell": "The pad is lit red in the mute screen",
+    "what_to_do": "Press it again"
+   }
+  ],
+  "more_to_try": [
+   "On the MPC X the Master L/R outputs are the same signal as outputs 1,2"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf"
+  ]
+ },
+ {
+  "id": "smp-mpcspk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcspk",
+  "symptom": "MPC Live II speakers are silent",
+  "likely_cause": "The speaker switch on the back is off, or the master volume is down",
+  "first_try": "Set the switch to on",
+  "next_try": "Turn up Master Vol. It sets the outputs, headphones and speakers together",
+  "sources": [
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-404dj1",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404dj1",
+  "symptom": "SP-404MKII in DJ mode: the sample plays and nothing comes out",
+  "likely_cause": "The channel level is down",
+  "first_try": "Turn up CTRL 1 for channel 1 or CTRL 2 for channel 2",
+  "next_try": "Press START/END until CTRL 3 is the crossfader, then bring it to your channel",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: DJ mode",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7937626778510219.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DJ mode has two channels with their own level, and CTRL 3 can do two jobs. START/END switches it between headphone mix and crossfader"
+  ],
+  "other_causes": [
+   {
+    "cause": "You can hear it only in the headphones",
+    "how_to_tell": "CUE is on for that channel and the crossfader is on the other side",
+    "what_to_do": "Move the crossfader"
+   }
+  ],
+  "more_sources": [
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7937626778510219.html"
+  ]
+ },
+ {
+  "id": "smp-404bank",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404bank",
+  "symptom": "SP-404MKII sample cuts off when you play one from another bank",
+  "likely_cause": "Bank Mute is on",
+  "first_try": "Turn Bank Mute off in the system settings",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: system settings",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7964634778545547.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-po",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-po",
+  "symptom": "PO-133 is silent when you press the keys",
+  "likely_cause": "It may be in write mode, or the volume is down",
+  "first_try": "Press WRITE once",
+  "next_try": "Volume: hold BPM and press a key from 1 to 16",
+  "sources": [
+   {
+    "title": "teenage engineering PO-133 guide",
+    "url": "https://teenage.engineering/guides/po-133/en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-e2pad",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-e2pad",
+  "symptom": "Electribe trigger pads make no sound",
+  "likely_cause": "The Keyboard button is off, or a motion sequence is changing the part",
+  "first_try": "Turn the Keyboard button on",
+  "next_try": "Turn the motion sequence off for that part",
+  "sources": [
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The part was not saved after editing",
+    "how_to_tell": "It worked before you changed pattern",
+    "what_to_do": "Load it again, then write it"
+   },
+   {
+    "cause": "Volume is down",
+    "how_to_tell": "No part makes sound",
+    "what_to_do": "Turn up the Volume knob"
+   },
+   {
+    "cause": "The amp or mixer is off or set wrong",
+    "how_to_tell": "The headphones on the unit work",
+    "what_to_do": "Check that end"
+   }
+  ],
+  "more_sources": [
+   "https://img.audiomania.ru/data/korg_electribe2.pdf"
+  ]
+ },
+ {
+  "id": "smp-circr",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-circr",
+  "symptom": "Circuit Tracks: only one speaker plays",
+  "likely_cause": "Only one of the two outputs is connected and it carries both sides only when the other is empty",
+  "first_try": "Connect both L/Mono and R",
+  "next_try": "With one cable, use L/Mono and leave R empty",
+  "sources": [
+   {
+    "title": "Novation Circuit Tracks user guide",
+    "url": "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-movespk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-movespk",
+  "symptom": "Ableton Move speakers went silent",
+  "likely_cause": "USB-C Audio is set to Main Out, which switches the speakers off",
+  "first_try": "Set USB-C Audio back to Mic in the Setup menu",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ableton Move manual",
+    "url": "https://www.ableton.com/en/move/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Main Out sends the main mix to the computer over USB-C and Move mutes its own speakers while it does"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/move/manual/"
+  ]
+ },
+ {
+  "id": "smp-movusb",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-movusb",
+  "symptom": "Live hears nothing from Move over USB",
+  "likely_cause": "Live is not set to 44,100 Hz",
+  "first_try": "Set Live's sample rate to 44,100 Hz",
+  "next_try": "In Control Live mode only Move's input is sent, not its main mix",
+  "sources": [
+   {
+    "title": "Ableton Move manual",
+    "url": "https://www.ableton.com/en/move/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Live has the wrong input device",
+    "how_to_tell": "Move is not listed as the input",
+    "what_to_do": "Pick Move as the audio input device in Live's settings"
+   },
+   {
+    "cause": "Windows has no driver",
+    "how_to_tell": "Move does not show up at all",
+    "what_to_do": "Installing Live 12.1 or newer also installs the driver"
+   }
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/move/manual/"
+  ]
+ },
+ {
+  "id": "smp-ctusb",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-ctusb",
+  "symptom": "No sound from Circuit Tracks over USB",
+  "likely_cause": "Its USB port does not carry audio",
+  "first_try": "Use the audio outputs",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Novation Circuit Tracks user guide",
+    "url": "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-as1scr",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-as1scr",
+  "symptom": "TORAIZ AS-1 lights are on but the screen is blank",
+  "likely_cause": "The screen saver has started",
+  "first_try": "Press any button on the panel",
+  "next_try": "Set Screen Saver to Off in the global settings",
+  "sources": [
+   {
+    "title": "Pioneer DJ TORAIZ AS-1 operating instructions",
+    "url": "https://www.scan.co.uk/PDFs/Products/78316.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

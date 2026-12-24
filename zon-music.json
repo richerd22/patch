@@ -1,0 +1,141 @@
+[
+ {
+  "id": "zon-mstop",
+  "url": "https://patch.cold.fyi/house-system/#zon-mstop",
+  "symptom": "Background music stopped in one zone",
+  "likely_cause": "An off period in the schedule, no program, or the player lost its network",
+  "first_try": "Open the service's dashboard and look at that zone",
+  "next_try": "Restart the player",
+  "sources": [
+   {
+    "title": "Activaire: music stopped playing",
+    "url": "https://activaire.com/help/music-stopped",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The service can be doing what it was told. A scheduled off period looks just like a fault."
+  ],
+  "other_causes": [
+   {
+    "cause": "The player lost its source",
+    "how_to_tell": "Sonos or Q-SYS plays the service",
+    "what_to_do": "Check that the service is the chosen source"
+   },
+   {
+    "cause": "Music in the headphones, none in the room",
+    "how_to_tell": "Plug headphones into the player",
+    "what_to_do": "The fault is in the amp or the mixer"
+   }
+  ],
+  "see_rows": [
+   "zon-mhours",
+   "zon-mplayer"
+  ],
+  "more_sources": [
+   "https://activaire.com/help/music-stopped"
+  ]
+ },
+ {
+  "id": "zon-mhours",
+  "url": "https://patch.cold.fyi/house-system/#zon-mhours",
+  "symptom": "Background music goes off early or comes on at the wrong time",
+  "likely_cause": "A schedule is doing it",
+  "first_try": "Look at the schedule in the service first",
+  "next_try": "Then the zone processor. dbx ZonePRO can change scenes by day and time as well",
+  "sources": [
+   {
+    "title": "Activaire: music stopped playing",
+    "url": "https://activaire.com/help/music-stopped",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "dbx: ZonePRO user manual",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/109806_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-mwrong",
+  "url": "https://patch.cold.fyi/house-system/#zon-mwrong",
+  "symptom": "Wrong music in a zone",
+  "likely_cause": "Each zone has its own program and schedule",
+  "first_try": "Check which program that zone is on in the dashboard",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Activaire: music stopped playing",
+    "url": "https://activaire.com/help/music-stopped",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Activaire: help center",
+    "url": "https://activaire.com/help",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-mplayer",
+  "url": "https://patch.cold.fyi/house-system/#zon-mplayer",
+  "symptom": "Music player looks on, nothing in the speakers",
+  "likely_cause": "Wrong socket on the player, or the fault is after it",
+  "first_try": "Plug headphones into the player",
+  "next_try": "Nothing: power off for 30 seconds, then allow four minutes. Music in the headphones: look at the amp",
+  "sources": [
+   {
+    "title": "Activaire: Epicentre player offline",
+    "url": "https://activaire.com/help/epicentre-offline",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Epicentre player has a headphone socket and a mic socket. A cable in the mic socket gives silence."
+  ],
+  "see_rows": [
+   "zon-mstop"
+  ],
+  "more_sources": [
+   "https://activaire.com/help/epicentre-offline"
+  ]
+ },
+ {
+  "id": "zon-mbrowser",
+  "url": "https://patch.cold.fyi/house-system/#zon-mbrowser",
+  "symptom": "Music runs from a browser tab and it stopped",
+  "likely_cause": "The tab was closed, or the computer is muted or asleep",
+  "first_try": "Open the tab and wake the computer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Activaire: music stopped playing",
+    "url": "https://activaire.com/help/music-stopped",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "zon-mbuffer",
+  "url": "https://patch.cold.fyi/house-system/#zon-mbuffer",
+  "symptom": "Music service keeps dropping out",
+  "likely_cause": "Not enough bandwidth, or a firewall",
+  "first_try": "Try another channel, then restart the app",
+  "next_try": "Ask whoever runs the network",
+  "sources": [
+   {
+    "title": "Music Choice: playback troubleshooting",
+    "url": "https://www.musicchoice.com/help-center/commercial/playback-troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

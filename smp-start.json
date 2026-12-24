@@ -1,0 +1,107 @@
+[
+ {
+  "id": "smp-s1",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-s1",
+  "ask": "Does it make sound in its own headphones?",
+  "yes": "go to smp-s2: The box is fine. Look at the way out",
+  "no": "go to smp-s4: Look at the box",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: DJ mode",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7937626778510219.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-s2",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-s2",
+  "ask": "Is the cable in the main output, and not in an assignable, cue or track output?",
+  "yes": "go to smp-s3: Look at the mixer end",
+  "no": "Move it to the main output. Some track outputs carry only what you send to them",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-s3",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-s3",
+  "ask": "Does the mixer channel meter move?",
+  "yes": "The trouble is after the mixer channel. Look at the fader and the master",
+  "no": "Set the channel to line, turn the volume up on the box, then swap the cable",
+  "sources": [
+   {
+    "title": "Elektron support: Octatrack MKII",
+    "url": "https://www.elektron.se/support-downloads/octatrack-mkii",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-s4",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-s4",
+  "ask": "Do the pads make sound with every MIDI and USB cable unplugged?",
+  "yes": "A cable was the cause. See out of time and local off",
+  "no": "go to smp-s5: Check mutes and level",
+  "sources": [
+   {
+    "title": "Elektron support: Octatrack MKII",
+    "url": "https://www.elektron.se/support-downloads/octatrack-mkii",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-s5",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-s5",
+  "ask": "Is a track or pad muted, or its level at zero?",
+  "yes": "Unmute it or turn it up",
+  "no": "Save, then load a project that you know makes sound",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

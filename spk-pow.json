@@ -1,0 +1,566 @@
+[
+ {
+  "id": "spk-rcf-lim",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-rcf-lim",
+  "symptom": "RCF HDL 10-A or 20-A: limiter light turns red",
+  "likely_cause": "It is limiting to save itself",
+  "first_try": "Turn it down now",
+  "next_try": "Blinking orange now and then is fine. Orange all the time is too loud",
+  "sources": [
+   {
+    "title": "RCF: HDL 20-A and HDL 10-A owner's manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/RCF_HDL_20-A_Owners_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Orange is peak clipping. Red is a second limiter that protects the drivers, and RCF says never to run the speaker with it on."
+  ],
+  "see_rows": [
+   "pa-blown",
+   "pa-clip-always"
+  ],
+  "more_sources": [
+   "https://leisuretec.co.uk/cdn/shop/files/RCF_HDL_20-A_Owners_Manual.pdf"
+  ]
+ },
+ {
+  "id": "spk-rxps-start",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-rxps-start",
+  "symptom": "RCF XPS 4K amp: power light is yellow, no sound",
+  "likely_cause": "Still starting",
+  "first_try": "Wait for green",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RCF: XPS 4K user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XPS_4K_and_XPS_4KD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-db-prot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-db-prot",
+  "symptom": "dBTechnologies VIO L210: MUTE/PROT stays on and READY is dark",
+  "likely_cause": "It has shut down after a malfunction. A few seconds of MUTE/PROT at switch-on is normal",
+  "first_try": "Swap in another box if you have one",
+  "next_try": "Service. A MUTE/PROT that only flashes now and then is a warning",
+  "sources": [
+   {
+    "title": "dBTechnologies: VIO L210 manual",
+    "url": "https://www.dbtechnologies.com/docs/299/2871/VIO-L210_MAN_REV1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One light has three patterns. A few seconds at switch-on is normal, short flashes are a warning, and steady with READY dark is a shutdown. The LIMITER light flashes without stopping at the same time."
+  ],
+  "see_rows": [
+   "gf-db-prot",
+   "spk-db-net"
+  ],
+  "when_to_stop": [
+   "After a malfunction dBTechnologies says to cut the power to the module and call an authorized technician."
+  ],
+  "more_sources": [
+   "https://www.dbtechnologies.com/docs/299/2871/VIO-L210_MAN_REV1.2.pdf"
+  ]
+ },
+ {
+  "id": "spk-db-net",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-db-net",
+  "symptom": "dBTechnologies VIO L210 is on, lights look normal, no sound",
+  "likely_cause": "Input cable, the source, the Audio Attenuation knob, or a mute sent over the network",
+  "first_try": "Check the cable and set Audio Attenuation to 0 dB",
+  "next_try": "Look for a mute in the dBTechnologies Network software",
+  "sources": [
+   {
+    "title": "dBTechnologies: VIO L210 manual",
+    "url": "https://www.dbtechnologies.com/docs/299/2871/VIO-L210_MAN_REV1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The list in the manual is short. Check the input and link cables, check that Audio Attenuation is at 0 dB, check that the mixer is on and connected."
+  ],
+  "other_causes": [
+   {
+    "cause": "The network is in charge",
+    "how_to_tell": "The Remote Preset Active light is on",
+    "what_to_do": "The controls on the box are ignored. Change it in the software"
+   }
+  ],
+  "see_rows": [
+   "spk-db-prot"
+  ],
+  "more_sources": [
+   "https://www.dbtechnologies.com/docs/299/2871/VIO-L210_MAN_REV1.2.pdf"
+  ]
+ },
+ {
+  "id": "spk-fbt-fix",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-fbt-fix",
+  "symptom": "FBT X-LITE 108A: PRT/LMT light stays on with no signal",
+  "likely_cause": "An internal fault. Flashing with the music only means full power",
+  "first_try": "Off for five seconds or more, then on",
+  "next_try": "Still on: FBT support",
+  "sources": [
+   {
+    "title": "FBT: X-LITE 108A manual",
+    "url": "https://www.fbt.it/wp-content/uploads/2026/01/47612_Manuale-X-LITE-108A_rev.24-09-2025_A4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One light does two jobs. Flashing in time with the music is the limiter. Fixed with nothing playing is protection against an internal malfunction."
+  ],
+  "see_rows": [
+   "spk-fbt-therm"
+  ],
+  "more_sources": [
+   "https://www.fbt.it/wp-content/uploads/2026/01/47612_Manuale-X-LITE-108A_rev.24-09-2025_A4.pdf"
+  ]
+ },
+ {
+  "id": "spk-fbt-therm",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-fbt-therm",
+  "symptom": "FBT Verve: red Thermal light and it got quieter",
+  "likely_cause": "It is hot and has turned itself down",
+  "first_try": "Turn it down and get air to it",
+  "next_try": "It comes back when it cools",
+  "sources": [
+   {
+    "title": "FBT Verve manual on ManualsDir",
+    "url": "https://www.manualsdir.com/manuals/636464/fbt-verve-powered.html?page=9",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp lowers its own level bit by bit until it is cool enough."
+  ],
+  "other_causes": [
+   {
+    "cause": "The orange Limiter light is on",
+    "how_to_tell": "It stays lit",
+    "what_to_do": "Too loud. It can also mean a short at the output"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/636464/fbt-verve-powered.html?page=9"
+  ]
+ },
+ {
+  "id": "spk-hk-red",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-hk-red",
+  "symptom": "HK Audio Linear 5 or Premium PR:O: Status light stays red",
+  "likely_cause": "Overloaded",
+  "first_try": "Turn it down until red only blinks",
+  "next_try": "Red with nothing plugged in is a fault. Dealer",
+  "sources": [
+   {
+    "title": "HK Audio: Linear 5 manual",
+    "url": "https://www.bax-shop.nl/downloads/products/9000-0004-1017/hk_audio_linear_5__manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HK Audio: Premium PR:O manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/385820m.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light is also red for a moment while the speaker checks itself at switch-on. Then it turns green, or on the Linear 5 sub goes out."
+  ],
+  "see_rows": [
+   "spk-hk-sleep"
+  ],
+  "when_to_stop": [
+   "Red with no signal going in means the speaker has found a fault. Do not keep running it."
+  ],
+  "more_sources": [
+   "https://www.bax-shop.nl/downloads/products/9000-0004-1017/hk_audio_linear_5__manual.pdf",
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/385820m.pdf"
+  ]
+ },
+ {
+  "id": "spk-hk-sleep",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-hk-sleep",
+  "symptom": "HK Audio PR:O 118 Sub D2 went silent after a quiet stretch",
+  "likely_cause": "Auto standby after 180 minutes without signal",
+  "first_try": "Power off for five seconds, then on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "HK Audio: Premium PR:O manual with D2 subs",
+    "url": "https://r2.gear4music.com/media/58/584675/download_584675.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The sub sleeps after 180 minutes without signal. The mid and high boxes in the same range do it after about four hours. Each has an Auto Standby button."
+  ],
+  "see_rows": [
+   "pa-standby"
+  ],
+  "more_to_try": [
+   "Set Auto Standby to Off before a night with a long quiet stretch."
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/58/584675/download_584675.pdf"
+  ]
+ },
+ {
+  "id": "spk-ld-prot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ld-prot",
+  "symptom": "LD Systems DAVE G3, Stinger G3 or MAUI 44: PROTECT light and no sound",
+  "likely_cause": "Overloaded or too hot",
+  "first_try": "Turn down and wait. It returns after a few minutes",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "LD Systems: DAVE G3 manual",
+    "url": "https://cf3.zzounds.com/media/LD-6bb1ff2dc98686e183b7a33cbe6e963f.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "LD Systems: Stinger G3 manual",
+    "url": "https://www.prozic.com/www2/media/files/S/T/58245.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "LD Systems: MAUI 44 user's manual",
+    "url": "https://www.fullcompass.com/common/files/32284-LDSystemsMAUI44ActiveColumnPASystemUsersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "PROTECT means the amps have muted. LIMIT is the step before it. A short flash of LIMIT is fine, and LIMIT that stays on means turn it down."
+  ],
+  "see_rows": [
+   "pa-thermal-mute"
+  ],
+  "more_sources": [
+   "https://cf3.zzounds.com/media/LD-6bb1ff2dc98686e183b7a33cbe6e963f.pdf",
+   "https://www.fullcompass.com/common/files/32284-LDSystemsMAUI44ActiveColumnPASystemUsersManual.pdf"
+  ]
+ },
+ {
+  "id": "spk-bnx-prot",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-bnx-prot",
+  "symptom": "Behringer NX amp: PROTECT light, one channel silent",
+  "likely_cause": "Too much current or too hot",
+  "first_try": "Turn down and check that channel's speakers and cable",
+  "next_try": "It unmutes when the problem is gone",
+  "sources": [
+   {
+    "title": "Behringer: NX series quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/BENX3000D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The amp mutes the channel for too much current, too much heat and similar errors. It clears itself when the error is gone."
+  ],
+  "see_rows": [
+   "ns-speakon",
+   "pa-one-mute"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BENX3000D.pdf"
+  ]
+ },
+ {
+  "id": "spk-bnx-lim",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-bnx-lim",
+  "symptom": "Behringer NX amp: LIMIT light solid red",
+  "likely_cause": "Input is too loud",
+  "first_try": "Turn the channel's gain down",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Behringer: NX series quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/BENX3000D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-ts-ultra",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ts-ultra",
+  "symptom": "Turbosound iQ: sent sound by ULTRANET and it is silent",
+  "likely_cause": "No valid ULTRANET signal",
+  "first_try": "Look for two green lights at the ULTRANET input",
+  "next_try": "Swap the network cable and check the sending mixer",
+  "sources": [
+   {
+    "title": "Turbosound: iQ series quick start guide",
+    "url": "https://www.fullcompass.com/common/files/45858-iQSeriesQuickStartGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The input has two green lights and both come on together when a cable is in and the signal is valid."
+  ],
+  "other_causes": [
+   {
+    "cause": "The speaker is listening to the wrong input",
+    "how_to_tell": "The input setting reads Analogue",
+    "what_to_do": "Set it to Ultranet or Auto"
+   }
+  ],
+  "see_rows": [
+   "pa-signal-nosound"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/45858-iQSeriesQuickStartGuide.pdf"
+  ]
+ },
+ {
+  "id": "spk-mk-red",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-mk-red",
+  "symptom": "Mackie Thump V4: SIG/OL light stays red",
+  "likely_cause": "Limiting. Next it will cut out from heat",
+  "first_try": "Turn the mixer down",
+  "next_try": "Leave 6 inches clear behind it",
+  "sources": [
+   {
+    "title": "Mackie: Thump V4 owner's manual",
+    "url": "https://mackie.com/img/file_resources/MACKIE_THUMPV4_LOUDSPEAKER_SERIES_OM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mackie says a lot of limiting can lead to overheating, and overheating stops the sound."
+  ],
+  "other_causes": [
+   {
+    "cause": "The sound is distorted before it gets there",
+    "how_to_tell": "It is loud and distorted",
+    "what_to_do": "Look for an overload earlier in the chain"
+   }
+  ],
+  "see_rows": [
+   "spk-mk-cut"
+  ],
+  "more_sources": [
+   "https://mackie.com/img/file_resources/MACKIE_THUMPV4_LOUDSPEAKER_SERIES_OM.pdf"
+  ]
+ },
+ {
+  "id": "spk-mk-cut",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-mk-cut",
+  "symptom": "Mackie Thump BST cuts out and comes back by itself",
+  "likely_cause": "A heat switch muted the amp",
+  "first_try": "Turn it down",
+  "next_try": "Move it out of the sun and away from stage lights",
+  "sources": [
+   {
+    "title": "Mackie: Thump BST owner's manual",
+    "url": "https://mackie.com/img/file_resources/Thump12BST&Thump15BST_OM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The switch resets itself once the amp is cool, and the sound comes back with no help. Mackie names direct sun and hot stage lights as likely causes."
+  ],
+  "see_rows": [
+   "pa-thermal-mute",
+   "spk-mk-red"
+  ],
+  "more_to_try": [
+   "Bring the level down a notch or two on the mixer."
+  ],
+  "more_sources": [
+   "https://mackie.com/img/file_resources/Thump12BST&Thump15BST_OM.pdf"
+  ]
+ },
+ {
+  "id": "spk-mk-link",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-mk-link",
+  "symptom": "Mackie Thump V4: two speakers will not link",
+  "likely_cause": "Both are already paired to a phone over Bluetooth",
+  "first_try": "Unpair one of the speakers and link again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mackie: Thump V4 owner's manual",
+    "url": "https://mackie.com/img/file_resources/MACKIE_THUMPV4_LOUDSPEAKER_SERIES_OM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Speakers that are both paired over Bluetooth will not link to each other. It can be one phone and two linked speakers, or two phones and no link."
+  ],
+  "see_rows": [
+   "pa-bt"
+  ],
+  "more_sources": [
+   "https://mackie.com/img/file_resources/MACKIE_THUMPV4_LOUDSPEAKER_SERIES_OM.pdf"
+  ]
+ },
+ {
+  "id": "spk-al-red",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-al-red",
+  "symptom": "Alto TS4 or TX3: Signal/Limit light turns red",
+  "likely_cause": "Limiting or protecting itself",
+  "first_try": "Turn it down",
+  "next_try": "If it stays red, turn it down more",
+  "sources": [
+   {
+    "title": "Alto: TS4 series user guide",
+    "url": "https://www.fullcompass.com/common/files/84308-TS4SeriesUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Alto: TX3 series manual",
+    "url": "https://www.fullcompass.com/common/files/87107-TX312Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-ev-dark",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ev-dark",
+  "symptom": "Electro-Voice ELX200: front light is off",
+  "likely_cause": "The menu can turn it off, or set it to show the limiter only",
+  "first_try": "Look at the screen on the back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Electro-Voice: ELX200 user manual",
+    "url": "https://cf3.zzounds.com/media/ELX200-3e562916cac96e1174b8a4ade0a42536.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The LED menu has three settings. ON is lit whenever it has power, OFF is never lit, LIMIT is dark until the limiter works."
+  ],
+  "see_rows": [
+   "spk-ev-lim",
+   "gf-ev-hot"
+  ],
+  "more_sources": [
+   "https://cf3.zzounds.com/media/ELX200-3e562916cac96e1174b8a4ade0a42536.pdf"
+  ]
+ },
+ {
+  "id": "spk-ev-lim",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-ev-lim",
+  "symptom": "Electro-Voice ELX200: front light on all the time and it is set to LIMIT",
+  "likely_cause": "Too much level",
+  "first_try": "Check the back screen for LIMIT and turn the input down",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Electro-Voice: ELX200 user manual",
+    "url": "https://cf3.zzounds.com/media/ELX200-3e562916cac96e1174b8a4ade0a42536.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Short blinks are nothing to worry about. A steady light means the sound is suffering."
+  ],
+  "see_rows": [
+   "spk-ev-dark"
+  ],
+  "more_sources": [
+   "https://cf3.zzounds.com/media/ELX200-3e562916cac96e1174b8a4ade0a42536.pdf"
+  ]
+ },
+ {
+  "id": "spk-bf1-red",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-bf1-red",
+  "symptom": "Bose F1: POWER/FAULT light on the back is red",
+  "likely_cause": "It shut down from heat",
+  "first_try": "Turn it off and let it cool",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Bose: F1 Model 812 owner's guide",
+    "url": "https://images.equipboard.com/uploads/item/manual/71894/bose-f1-model-812-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bose: F1 Model 812 and F1 Subwoofer owner's guide",
+    "url": "https://static.pcrichard.com/docs/F1SUB_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Steady red on the back is thermal shutdown. The LIMIT light next to it goes amber earlier, while the speaker is protecting itself."
+  ],
+  "other_causes": [
+   {
+    "cause": "The front light pulses blue",
+    "how_to_tell": "There is still sound",
+    "what_to_do": "It is limiting. Turn it down"
+   }
+  ],
+  "see_rows": [
+   "gf-bose-fault",
+   "pa-thermal"
+  ],
+  "more_sources": [
+   "https://images.equipboard.com/uploads/item/manual/71894/bose-f1-model-812-manual.pdf"
+  ]
+ },
+ {
+  "id": "spk-bf1-bass",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-bf1-bass",
+  "symptom": "Bose F1 Model 812 sounds thin without its sub",
+  "likely_cause": "The EQ switch is set for use with a sub",
+  "first_try": "Set the EQ switch to FULL RANGE",
+  "next_try": "With a sub, try the POLARITY switch on the sub",
+  "sources": [
+   {
+    "title": "Bose: F1 Model 812 owner's guide",
+    "url": "https://images.equipboard.com/uploads/item/manual/71894/bose-f1-model-812-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Bose: F1 Model 812 and F1 Subwoofer owner's guide",
+    "url": "https://static.pcrichard.com/docs/F1SUB_Owners-Manual_01.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "WITH SUB cuts everything below 100 Hz from the top speaker, because the sub is meant to play it."
+  ],
+  "see_rows": [
+   "ms-nosub"
+  ],
+  "more_sources": [
+   "https://static.pcrichard.com/docs/F1SUB_Owners-Manual_01.pdf"
+  ]
+ }
+]

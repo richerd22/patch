@@ -1,0 +1,96 @@
+[
+ {
+  "id": "tab-black",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-black",
+  "symptom": "iPhone is black and will not turn on",
+  "likely_cause": "Flat battery, or it hung",
+  "first_try": "Press volume up, then volume down, then hold the side button. The logo can take more than 10 seconds",
+  "next_try": "Charge it for an hour and try again",
+  "sources": [
+   {
+    "title": "Apple: iPhone will not turn on or is frozen",
+    "url": "https://support.apple.com/en-us/116940",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Low battery sign on the screen",
+    "how_to_tell": "It shows a battery and nothing else",
+    "what_to_do": "Charge for 30 minutes or until it starts"
+   }
+  ],
+  "more_to_try": [
+   "iPhone 7: hold the side button and volume down. 6s and older: hold Home and the side or top button."
+  ],
+  "when_to_stop": [
+   "Nothing after an hour on a good charger means service."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/116940"
+  ]
+ },
+ {
+  "id": "tab-ipblack",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-ipblack",
+  "symptom": "iPad shows nothing when you plug it in",
+  "likely_cause": "Very flat battery",
+  "first_try": "Wait. The screen can stay blank for up to 2 minutes",
+  "next_try": "It may need 10 minutes on charge before you can use it",
+  "sources": [
+   {
+    "title": "Apple iPad guide: charge the battery",
+    "url": "https://support.apple.com/guide/ipad/charge-the-battery-ipad997da965/ipados",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-swet",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-swet",
+  "symptom": "Samsung shows a water drop and will not charge",
+  "likely_cause": "Water, or damp air, in the port",
+  "first_try": "Unplug it. Wipe it and shake it gently with the port down",
+  "next_try": "Dry air or a fan. If it is dry and the drop stays, clear the USB Settings cache",
+  "sources": [
+   {
+    "title": "Samsung: water drop icon",
+    "url": "https://www.samsung.com/uk/support/mobile-devices/my-device-displays-a-water-drop-icon-and-will-not-charge",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The phone stops charging so the wet port does not corrode. Damp air can set it off with no spill."
+  ],
+  "more_to_try": [
+   "The water can be in the cable. Try a dry one.",
+   "A wireless charger still works."
+  ],
+  "when_to_stop": [
+   "Do not charge it by cable while it is wet, and do not hold the plug with wet hands."
+  ],
+  "more_sources": [
+   "https://www.samsung.com/uk/support/mobile-devices/my-device-displays-a-water-drop-icon-and-will-not-charge",
+   "https://www.samsung.com/ph/support/mobile-devices/what-to-do-if-your-galaxy-phone-is-not-charging/"
+  ]
+ },
+ {
+  "id": "tab-schg",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-schg",
+  "symptom": "Samsung will not charge, no water drop",
+  "likely_cause": "Cable, charger or dirt in the port",
+  "first_try": "Try another cable and charger",
+  "next_try": "Turn it off and look in the port with a light. Blow gently. Put nothing in it",
+  "sources": [
+   {
+    "title": "Samsung: Galaxy phone not charging",
+    "url": "https://www.samsung.com/ph/support/mobile-devices/what-to-do-if-your-galaxy-phone-is-not-charging/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

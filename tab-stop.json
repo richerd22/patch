@@ -1,0 +1,262 @@
+[
+ {
+  "id": "tab-lock",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-lock",
+  "symptom": "iPhone or iPad screen locks in the middle of a set",
+  "likely_cause": "Auto-Lock",
+  "first_try": "Settings > Display & Brightness > Auto-Lock, Never",
+  "next_try": "Put it back after. Keep the phone on power",
+  "sources": [
+   {
+    "title": "Algoriddim: preparing your device for uninterrupted DJing in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple iPhone guide: keep the display on longer",
+    "url": "https://support.apple.com/guide/iphone/keep-the-iphone-display-on-longer-iph7117338a8/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The screen dims and locks when nobody looks at it or touches it for a while."
+  ],
+  "see_rows": [
+   "tab-kiosk2"
+  ],
+  "more_to_try": [
+   "A tablet in Guided Access has a lock time of its own."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/iphone/keep-the-iphone-display-on-longer-iph7117338a8/ios",
+   "https://support.apple.com/en-us/111795"
+  ]
+ },
+ {
+  "id": "tab-alock",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-alock",
+  "symptom": "Android screen goes dark in the middle of a set",
+  "likely_cause": "Screen timeout",
+  "first_try": "Make the screen timeout as long as it goes, or turn it off",
+  "next_try": "Keep it on power",
+  "sources": [
+   {
+    "title": "Algoriddim: preparing your device for uninterrupted DJing in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/preparing-your-device-for-uninterrupted-djing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-sleepapp",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-sleepapp",
+  "symptom": "Samsung: app stops when you leave it",
+  "likely_cause": "The phone put the app to sleep",
+  "first_try": "Settings > Battery > Background usage limits > Never sleeping apps, add it",
+  "next_try": "Older phones: Battery and device care > Battery first",
+  "sources": [
+   {
+    "title": "Samsung: sleeping apps",
+    "url": "https://www.samsung.com/ca/support/mobile-devices/galaxy-phone-sleeping-apps/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Deep sleeping apps never run in the background. Sleeping apps may."
+  ],
+  "more_to_try": [
+   "Check that the app is not on the Deep sleeping list, then add it to Never sleeping.",
+   "Samsung's steps differ by country and model. Search Settings for Background usage limits."
+  ],
+  "more_sources": [
+   "https://www.samsung.com/ca/support/mobile-devices/galaxy-phone-sleeping-apps/"
+  ]
+ },
+ {
+  "id": "tab-saver",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-saver",
+  "symptom": "App pauses or loses the network when Battery Saver is on",
+  "likely_cause": "Battery Saver limits what runs in the background",
+  "first_try": "Settings > Battery > Battery Saver, off",
+  "next_try": "Check its schedule so it does not turn itself back on",
+  "sources": [
+   {
+    "title": "Google: battery and charging problems",
+    "url": "https://support.google.com/android/answer/7664692?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "For djay on Android, also set Settings > Apps > djay > Battery to Unrestricted."
+  ],
+  "more_sources": [
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
+  ]
+ },
+ {
+  "id": "tab-ytbg",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-ytbg",
+  "symptom": "YouTube Music stops when the screen goes off",
+  "likely_cause": "Playing in the background is a paid feature",
+  "first_try": "Keep the app open and the screen on",
+  "next_try": "YouTube Music Premium plays with the screen off",
+  "sources": [
+   {
+    "title": "YouTube Music Help: Premium benefits",
+    "url": "https://support.google.com/youtubemusic/answer/9266556?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-hot",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-hot",
+  "symptom": "Phone is hot, the screen dimmed and it stopped charging",
+  "likely_cause": "It is protecting itself",
+  "first_try": "Shade, moving air, case off. Close the camera and games",
+  "next_try": "Stop wireless charging until it cools",
+  "sources": [
+   {
+    "title": "Apple: If your iPhone or iPad gets too hot or too cold",
+    "url": "https://support.apple.com/en-us/118431",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Apple rates iPhones and iPads for rooms from 0 to 35 C (32 to 95 F). Past that they slow down, dim and stop charging."
+  ],
+  "see_rows": [
+   "on-phone-hot"
+  ],
+  "more_to_try": [
+   "In djay, pause heavy screen effects if you use video."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/118431",
+   "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts"
+  ]
+ },
+ {
+  "id": "tab-full",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-full",
+  "symptom": "Storage Almost Full on an iPhone or iPad",
+  "likely_cause": "Video and apps, most of the time",
+  "first_try": "Settings > General > iPhone Storage. Look at the list",
+  "next_try": "Offload an app. It goes, its files stay",
+  "sources": [
+   {
+    "title": "Apple: check storage",
+    "url": "https://support.apple.com/en-us/108429",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Offloading removes the app and keeps its documents. Deleting removes both."
+  ],
+  "when_to_stop": [
+   "Do not delete a DJ app to make room. Its music and cue points can go with it."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/108429"
+  ]
+ },
+ {
+  "id": "tab-afull",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-afull",
+  "symptom": "Android phone is full",
+  "likely_cause": "Video, photos and downloads",
+  "first_try": "Settings > Storage > Free up space",
+  "next_try": "Check what is in the list before you move it to Trash",
+  "sources": [
+   {
+    "title": "Google: free up space",
+    "url": "https://support.google.com/android/answer/7431795?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-frozen",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-frozen",
+  "symptom": "iPhone is frozen with the music still going, or gone",
+  "likely_cause": "The system hung",
+  "first_try": "Let the song finish if it plays. Press and let go of volume up, then volume down, then hold the side button until the Apple logo",
+  "next_try": "iPhone 7: hold side and volume down. 6s and older: hold Home and the power button",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: force restart",
+    "url": "https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: iPhone will not turn on or is frozen",
+    "url": "https://support.apple.com/en-us/116940",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "On a phone with a Home button older than iPhone 8 the buttons are different. See the row."
+  ],
+  "when_to_stop": [
+   "If it does not come back, charge it for an hour, then get it serviced."
+  ],
+  "more_sources": [
+   "https://support.apple.com/en-us/116940"
+  ]
+ },
+ {
+  "id": "tab-ipfrozen",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-ipfrozen",
+  "symptom": "iPad is frozen",
+  "likely_cause": "The system hung",
+  "first_try": "No Home button: press the volume button nearest the top button, then the other, then hold the top button until the logo",
+  "next_try": "With a Home button: hold it and the top button together",
+  "sources": [
+   {
+    "title": "Apple iPad guide: force restart",
+    "url": "https://support.apple.com/guide/ipad/force-restart-ipad-ipad9955c007/ipados",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-afrozen",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-afrozen",
+  "symptom": "Android phone is frozen",
+  "likely_cause": "The system hung",
+  "first_try": "Hold the power button for about 30 seconds",
+  "next_try": "Samsung: on most, hold power and volume down",
+  "sources": [
+   {
+    "title": "Google: battery and charging problems",
+    "url": "https://support.google.com/android/answer/7664692?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung: Galaxy phone not charging",
+    "url": "https://www.samsung.com/ph/support/mobile-devices/what-to-do-if-your-galaxy-phone-is-not-charging/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

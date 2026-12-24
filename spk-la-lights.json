@@ -1,0 +1,240 @@
+[
+ {
+  "id": "spk-l-la-lim",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-la-lim",
+  "device": "L-Acoustics LA4X",
+  "light": "LIMIT/CLIP",
+  "color_or_pattern": "Orange, red",
+  "meaning": "Orange is limiting by 3 dB or more. Red is clipping",
+  "sources": [
+   {
+    "title": "L-Acoustics: LA4X owner's manual 16.1",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-la-out",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-la-out",
+  "device": "L-Acoustics LA4X",
+  "light": "OUT",
+  "color_or_pattern": "White",
+  "meaning": "That output is muted",
+  "sources": [
+   {
+    "title": "L-Acoustics: LA4X owner's manual 16.1",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-la-load",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-la-load",
+  "device": "L-Acoustics LA4X",
+  "light": "LOAD",
+  "color_or_pattern": "Green",
+  "meaning": "A speaker is connected and drawing power",
+  "sources": [
+   {
+    "title": "L-Acoustics: LA4X owner's manual 16.1",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f67a69bbd7bc8a.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-db-ring",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-db-ring",
+  "device": "d&b D20",
+  "light": "Input ring",
+  "color_or_pattern": "White, green, red",
+  "meaning": "No signal, signal, overload",
+  "sources": [
+   {
+    "title": "d&b: D20 manual",
+    "url": "https://www.dbaudio.com/assets/products/downloads/manuals-documentation/electronics/dbaudio-manual-d20-1.9-en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-px-blue",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-px-blue",
+  "device": "Powersoft X, Void Bias Q5",
+  "light": "Center of a channel button",
+  "color_or_pattern": "Blue, yellow",
+  "meaning": "Ready, limiting",
+  "sources": [
+   {
+    "title": "Powersoft: X4L user guide",
+    "url": "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Void Acoustics: Bias Q5 user guide",
+    "url": "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-px-ring",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-px-ring",
+  "device": "Powersoft X, Void Bias Q5",
+  "light": "Ring of a channel button",
+  "color_or_pattern": "Blinking white, red",
+  "meaning": "Signal arriving, input clipping",
+  "sources": [
+   {
+    "title": "Powersoft: X4L user guide",
+    "url": "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Void Acoustics: Bias Q5 user guide",
+    "url": "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-px-fan",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-px-fan",
+  "device": "Powersoft X, Void Bias Q5",
+  "light": "Ring of the central button",
+  "color_or_pattern": "Red, pulsing",
+  "meaning": "A fan has failed",
+  "sources": [
+   {
+    "title": "Powersoft: X4L user guide",
+    "url": "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Void Acoustics: Bias Q5 user guide",
+    "url": "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-px-psu",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-px-psu",
+  "device": "Powersoft X, Void Bias Q5",
+  "light": "Center of the central button",
+  "color_or_pattern": "Red, blinking",
+  "meaning": "Power supply or its fan has failed",
+  "sources": [
+   {
+    "title": "Powersoft: X4L user guide",
+    "url": "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Void Acoustics: Bias Q5 user guide",
+    "url": "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-px-all",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-px-all",
+  "device": "Powersoft X, Void Bias Q5",
+  "light": "Every channel button",
+  "color_or_pattern": "Blinking",
+  "meaning": "Someone is locating the amp from the Armonia software",
+  "sources": [
+   {
+    "title": "Powersoft: X4L user guide",
+    "url": "https://www.la-bs.com/Objets/X4L-DSP-D_me.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Void Acoustics: Bias Q5 user guide",
+    "url": "https://voidacoustics.com/wp-content/uploads/UG11068-1-1-Void-Acousics-Bias-Q5-User-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-rxps",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-rxps",
+  "device": "RCF XPS 4K",
+  "light": "General fault",
+  "color_or_pattern": "Yellow",
+  "meaning": "A fault has been detected",
+  "sources": [
+   {
+    "title": "RCF: XPS 4K user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XPS_4K_and_XPS_4KD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-rxpso",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-rxpso",
+  "device": "RCF XPS 4K",
+  "light": "Output status",
+  "color_or_pattern": "Yellow, red",
+  "meaning": "Close to clipping, clipping",
+  "sources": [
+   {
+    "title": "RCF: XPS 4K user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/XPS_4K_and_XPS_4KD_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-cctd-ch",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-cctd-ch",
+  "device": "Crown ComTech D",
+  "light": "Channel",
+  "color_or_pattern": "Green, amber, red",
+  "meaning": "Signal, limiting, clipping",
+  "sources": [
+   {
+    "title": "Crown: ComTech D front panel indicators",
+    "url": "https://harman.helpjuice.com/comtech-d-video-manual-series/front-panel-indicators-%7C-crown-comtech-d-series-amplifiers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-l-cctd-h",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-l-cctd-h",
+  "device": "Crown ComTech D",
+  "light": "Right-hand light",
+  "color_or_pattern": "Yellow, red, flashing red",
+  "meaning": "Limiting from heat, hardware or power supply fault, pilot tone or load monitoring error",
+  "sources": [
+   {
+    "title": "Crown: ComTech D front panel indicators",
+    "url": "https://harman.helpjuice.com/comtech-d-video-manual-series/front-panel-indicators-%7C-crown-comtech-d-series-amplifiers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

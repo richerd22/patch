@@ -1,0 +1,347 @@
+[
+ {
+  "id": "spk-jprx-lim",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-jprx-lim",
+  "symptom": "JBL PRX815: yellow Limit light",
+  "likely_cause": "Peaks have reached the top and the limiter is working",
+  "first_try": "Turn down what you send it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "JBL: PRX815 spec sheet",
+    "url": "https://r2.gear4music.com/media/47/471302/download_471302.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-jsrx-green",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-jsrx-green",
+  "symptom": "JBL SRX800: green power light, no screen, no sound",
+  "likely_cause": "Green only means it is plugged in",
+  "first_try": "Press the Power button. The screen takes a few seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "JBL: SRX800 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/jbl_srx800_series_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light is green when the speaker is plugged into live power and the Power button is off."
+  ],
+  "see_rows": [
+   "pa-powered-nosignal"
+  ],
+  "more_sources": [
+   "https://vintageking.com/cdn/shop/files/jbl_srx800_series_manual.pdf"
+  ]
+ },
+ {
+  "id": "spk-jsrx-lim",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-jsrx-lim",
+  "symptom": "JBL SRX800: LIMIT or PEAK lit most of the time and it sounds bad",
+  "likely_cause": "The source is too loud for it",
+  "first_try": "Turn the source down",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "JBL: SRX800 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/jbl_srx800_series_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-jsrx-dist",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-jsrx-dist",
+  "symptom": "JBL SRX800 distorts and LIMIT is dark",
+  "likely_cause": "The sound was already distorted when it arrived",
+  "first_try": "Look for the overload in the mixer or the player",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "JBL: SRX800 user guide",
+    "url": "https://vintageking.com/cdn/shop/files/jbl_srx800_series_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-j-therm",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-j-therm",
+  "symptom": "JBL portable speaker cuts out when hot",
+  "likely_cause": "Thermal protection",
+  "first_try": "Off for 10 to 20 minutes with air around it",
+  "next_try": "Leave 10 to 15 cm behind it. If it happens at a normal level, it needs a technician",
+  "sources": [
+   {
+    "title": "JBL: thermal protection on portable PA speakers",
+    "url": "https://harman.helpjuice.com/en_US/thermal-protection-on-jbl-portable-pa-loudspeakers-",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "JBL says to allow 10 to 20 minutes for the heat to leave, and to improve the air before you use it again."
+  ],
+  "other_causes": [
+   {
+    "cause": "Something is draped over it",
+    "how_to_tell": "Cloth or a banner touches the back",
+    "what_to_do": "Take it off. JBL warns against both"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal",
+   "pa-shuts"
+  ],
+  "when_to_stop": [
+   "Shutting down at a moderate level with good air and a clean signal is a job for a certified technician."
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/en_US/thermal-protection-on-jbl-portable-pa-loudspeakers-"
+  ]
+ },
+ {
+  "id": "spk-cith-fault",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-cith-fault",
+  "symptom": "Crown I-Tech HD: red Fault light flashes",
+  "likely_cause": "That channel has stopped",
+  "first_try": "Move the speakers to a working channel",
+  "next_try": "Crown service",
+  "sources": [
+   {
+    "title": "Crown: I-Tech HD manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/436142_crown_i_tech_hd.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each channel has its own Fault light and it flashes when that channel has stopped working."
+  ],
+  "other_causes": [
+   {
+    "cause": "Thermal is lit instead",
+    "how_to_tell": "That channel shut down from heat",
+    "what_to_do": "Get air to it and let it cool"
+   }
+  ],
+  "see_rows": [
+   "pa-one-mute"
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/436142_crown_i_tech_hd.pdf"
+  ]
+ },
+ {
+  "id": "spk-cith-pwr",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-cith-pwr",
+  "symptom": "Crown I-Tech HD: blue Power light flashes",
+  "likely_cause": "Mains is more than 15 percent too high or too low",
+  "first_try": "Tell whoever runs the power, or the generator",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Crown: I-Tech HD manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/436142_crown_i_tech_hd.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The blue light flashes when the mains is 15 percent above or below what the amp is rated for."
+  ],
+  "see_rows": [
+   "pa-restart"
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/436142_crown_i_tech_hd.pdf"
+  ]
+ },
+ {
+  "id": "spk-cith-ready",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-cith-ready",
+  "symptom": "Crown I-Tech HD: signal shows, Ready light is off, no sound",
+  "likely_cause": "It is in standby from the software. Or the amp's lights are blacked out",
+  "first_try": "Press or turn a knob to wake the lights",
+  "next_try": "Ask whoever runs the amp software",
+  "sources": [
+   {
+    "title": "Crown: I-Tech HD manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/436142_crown_i_tech_hd.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Ready is green when the channel can make sound. It goes off when the control software puts the channel in standby. Blackout mode turns lights off as well, and then the amp is still playing."
+  ],
+  "see_rows": [
+   "spk-cith-lock",
+   "pa-standby"
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/436142_crown_i_tech_hd.pdf"
+  ]
+ },
+ {
+  "id": "spk-cith-lock",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-cith-lock",
+  "symptom": "Crown I-Tech HD: screen says LOCKOUT or N/A",
+  "likely_cause": "Locked in the control software",
+  "first_try": "Ask whoever set it up",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Crown: I-Tech HD manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/436142_crown_i_tech_hd.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "LOCKOUT covers every screen. N/A covers one setting. Both are set from the software."
+  ],
+  "see_rows": [
+   "zon-nopass"
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/436142_crown_i_tech_hd.pdf"
+  ]
+ },
+ {
+  "id": "spk-cxti-therm",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-cxti-therm",
+  "symptom": "Crown XTi: Thermal light on, no sound",
+  "likely_cause": "Too hot, or a protection circuit has tripped",
+  "first_try": "Take the speakers off that channel one at a time to find a short",
+  "next_try": "No short: off, and let it cool. Still dead after a restart: Crown service",
+  "sources": [
+   {
+    "title": "Crown: XTi Series manual",
+    "url": "https://c3.zzounds.com/media/139548-61d16dcb1523d21c0ec2f557e9411553.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Thermal light on an XTi covers both heat and a fault. Heat starts it when the heatsink passes 90 C, and it resets once it cools."
+  ],
+  "other_causes": [
+   {
+    "cause": "Poor air in the rack",
+    "how_to_tell": "The rack is closed, vents are blocked or the heatsink is dirty",
+    "what_to_do": "Open it up, clear it, and find the cause or it will do it again"
+   },
+   {
+    "cause": "The fan has stopped",
+    "how_to_tell": "No air comes out",
+    "what_to_do": "Crown service"
+   }
+  ],
+  "see_rows": [
+   "pa-thermal",
+   "ns-speakon"
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/139548-61d16dcb1523d21c0ec2f557e9411553.pdf"
+  ]
+ },
+ {
+  "id": "spk-cxti-wait",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-cxti-wait",
+  "symptom": "Crown XTi: silent for a few seconds after switch-on",
+  "likely_cause": "Normal. It waits four seconds",
+  "first_try": "Wait",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Crown: XTi Series manual",
+    "url": "https://c3.zzounds.com/media/139548-61d16dcb1523d21c0ec2f557e9411553.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-cctd-ch",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-cctd-ch",
+  "symptom": "Crown ComTech D: one channel light flashes red",
+  "likely_cause": "That channel is faulty",
+  "first_try": "Move the speakers to a spare channel",
+  "next_try": "Service",
+  "sources": [
+   {
+    "title": "Crown: ComTech D front panel indicators",
+    "url": "https://harman.helpjuice.com/comtech-d-video-manual-series/front-panel-indicators-%7C-crown-comtech-d-series-amplifiers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The colors on a channel light go green, amber, red. Green is signal, amber is limiting, steady red is clipping. Only flashing red is a fault."
+  ],
+  "see_rows": [
+   "spk-d-red3"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/comtech-d-video-manual-series/front-panel-indicators-%7C-crown-comtech-d-series-amplifiers"
+  ]
+ },
+ {
+  "id": "spk-cctd-dante",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-cctd-dante",
+  "symptom": "Crown ComTech D: middle light flashes yellow or red",
+  "likely_cause": "Yellow: Dante cannot sync. Red: packets are being lost",
+  "first_try": "Look at the network and the clock",
+  "next_try": "Shared audio network",
+  "sources": [
+   {
+    "title": "Crown: ComTech D front panel indicators",
+    "url": "https://harman.helpjuice.com/comtech-d-video-manual-series/front-panel-indicators-%7C-crown-comtech-d-series-amplifiers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The middle light is about digital sound only. Steady yellow is starting up or syncing, green is good."
+  ],
+  "other_causes": [
+   {
+    "cause": "The light is steady red",
+    "how_to_tell": "It does not flash",
+    "what_to_do": "That is a hardware failure. Service"
+   }
+  ],
+  "see_rows": [
+   "nw-all",
+   "nw-self"
+  ],
+  "more_sources": [
+   "https://harman.helpjuice.com/comtech-d-video-manual-series/front-panel-indicators-%7C-crown-comtech-d-series-amplifiers"
+  ]
+ },
+ {
+  "id": "spk-cctd-all",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-cctd-all",
+  "symptom": "Crown ComTech D: every light flashes",
+  "likely_cause": "Someone pressed Locate in the software",
+  "first_try": "Ask them to turn it off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Crown: ComTech D front panel indicators",
+    "url": "https://harman.helpjuice.com/comtech-d-video-manual-series/front-panel-indicators-%7C-crown-comtech-d-series-amplifiers",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

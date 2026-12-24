@@ -1,0 +1,279 @@
+[
+ {
+  "id": "smp-trsmono",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-trsmono",
+  "symptom": "Elektron box sounds thin, hollow or nearly silent in one mixer channel",
+  "likely_cause": "A stereo (TRS) cable went from a stereo output into one balanced mono input. The mixer plays left minus right",
+  "first_try": "Use a splitter cable to two channels, left and right",
+  "next_try": "Or use the two main outputs with two cables",
+  "sources": [
+   {
+    "title": "Elektron support: Octatrack MKII",
+    "url": "https://www.elektron.se/support-downloads/octatrack-mkii",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A balanced input expects the same signal twice, one copy flipped, and subtracts them. Feed it left and right and it subtracts one side from the other. Anything in the middle, like a kick, vanishes"
+  ],
+  "other_causes": [
+   {
+    "cause": "The plug has three rings",
+    "how_to_tell": "The plug is a small headset type (TRRS)",
+    "what_to_do": "Use a plain stereo plug and adapter. Headset plugs can give no sound at all"
+   }
+  ],
+  "see_rows": [
+   "la-thin"
+  ],
+  "more_to_try": [
+   "A mono (TS) cable in a balanced Elektron output is safe. The signal just stops being balanced"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/support-downloads/octatrack-mkii"
+  ]
+ },
+ {
+  "id": "smp-trboost",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-trboost",
+  "symptom": "TR-8S is far louder than the decks",
+  "likely_cause": "The MIX OUT mode may be set to BOOST",
+  "first_try": "Turn the mixer channel down, then set the mode to NORMAL",
+  "next_try": "ASSIGN OUT has the same setting for each jack",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Roland says to turn the next device right down, or off, before you change this setting"
+  ],
+  "more_sources": [
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "smp-mpcx",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcx",
+  "symptom": "MPC X: one pair of outputs is very loud and the master does nothing",
+  "likely_cause": "Outputs 3/4, 5/6 and 7/8 run at full level. Master volume does not touch them",
+  "first_try": "Turn down the gain on the mixer channel",
+  "next_try": "Send the program to Out 1,2 instead",
+  "sources": [
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Those outputs always send at 0 dB. They are meant for a mixer that sets the level"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf"
+  ]
+ },
+ {
+  "id": "smp-as1low",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-as1low",
+  "symptom": "TORAIZ AS-1 is quiet or silent on one sound",
+  "likely_cause": "The filters are closed, or the sound's own level is low",
+  "first_try": "Open LPF CUTOFF and lower HPF CUTOFF",
+  "next_try": "Play another program. If that is loud, it is the sound",
+  "sources": [
+   {
+    "title": "Pioneer DJ TORAIZ AS-1 operating instructions",
+    "url": "https://www.scan.co.uk/PDFs/Products/78316.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-tronemono",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-tronemono",
+  "symptom": "TR-8S or MC-101 with only one cable",
+  "likely_cause": "Mono comes from the L/MONO jack",
+  "first_try": "Put the cable in L/MONO",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Roland MC-101 owner's manual",
+    "url": "https://static.roland.com/assets/media/pdf/MC-101_eng01_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-nordone",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-nordone",
+  "symptom": "Nord Electro 6: piano on one side and organ on the other",
+  "likely_cause": "Output Routing is set to Main:L Organ:R",
+  "first_try": "Set Output Routing to Stereo in the System menu",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Nord Electro 6 user manual",
+    "url": "https://www.nordkeyboards.com/wt/documents/778/Nord%20Electro%206%20English%20User%20Manual%20v2.6x%20Edition%20J.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-eurohot",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-eurohot",
+  "symptom": "Modular is far too loud and distorts in the DJ mixer",
+  "likely_cause": "Doepfer lists 10 volts peak to peak as typical for audio in its A-100. The EP-133 sampler puts out 1.4 volts RMS at most",
+  "first_try": "Turn down the gain on the mixer channel",
+  "next_try": "Turn the level down in the case, at its last module",
+  "sources": [
+   {
+    "title": "Doepfer A-100 technical details",
+    "url": "https://doepfer.de/a100_man/a100t_e.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "teenage engineering EP-133 guide: technical specifications",
+    "url": "https://teenage.engineering/guides/ep-133/tech-specs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The level inside a modular case is set for the modules, not for a mixer. Doepfer sells an input module just to bring a normal signal up to it"
+  ],
+  "more_sources": [
+   "https://doepfer.de/a100_man/a100t_e.htm"
+  ]
+ },
+ {
+  "id": "smp-usbhum",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-usbhum",
+  "symptom": "Whine or buzz from an Octatrack starts when USB goes in",
+  "likely_cause": "Noise from the computer comes in over USB",
+  "first_try": "Use balanced cables to the mixer",
+  "next_try": "Run the laptop on its battery. Never remove the safety ground",
+  "sources": [
+   {
+    "title": "Elektron Octatrack MKII user manual, OS 1.40C",
+    "url": "https://www.elektron.se/media/2026/08/Octatrack-MKII-User-Manual_ENG_OS1.40C_260827.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Elektron says the USB connection can bring computer noise into the outputs"
+  ],
+  "other_causes": [
+   {
+    "cause": "It is the laptop's power supply",
+    "how_to_tell": "The noise stops when the laptop runs on battery",
+    "what_to_do": "Leave it on battery for the set"
+   }
+  ],
+  "see_rows": [
+   "la-belek"
+  ],
+  "when_to_stop": [
+   "The safety ground protects you from a shock. Do not take it off to cure a hum"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/08/Octatrack-MKII-User-Manual_ENG_OS1.40C_260827.pdf"
+  ]
+ },
+ {
+  "id": "smp-opznoise",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-opznoise",
+  "symptom": "OP-Z whines while USB is connected",
+  "likely_cause": "Noise that comes with USB charging",
+  "first_try": "Hold SCREEN and press the right-most piano key. That turns charging off",
+  "next_try": "A ground loop isolator",
+  "sources": [
+   {
+    "title": "teenage engineering OP-Z guide: hardware overview",
+    "url": "https://teenage.engineering/guides/op-z/hardware-overview",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Hold SCREEN again to check. The track lights are yellow while charging is off",
+   "It will run its battery down while charging is off. Track lights 1 to 16 show the level when you hold SCREEN"
+  ],
+  "more_sources": [
+   "https://teenage.engineering/guides/op-z/hardware-overview"
+  ]
+ },
+ {
+  "id": "smp-mpcgnd",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcgnd",
+  "symptom": "Turntable hums into an MPC",
+  "likely_cause": "The turntable's ground wire is loose",
+  "first_try": "Connect it to the grounding terminal on the MPC",
+  "next_try": "Set the input switch to Phono for a turntable and Line for everything else",
+  "sources": [
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The turntable is in the wrong kind of input",
+    "how_to_tell": "It is far too quiet and thin, or far too loud",
+    "what_to_do": "Phono for a turntable, Line for a mixer or synth"
+   }
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf"
+  ]
+ },
+ {
+  "id": "smp-phantom",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-phantom",
+  "symptom": "OP-1 or OP-Z is about to go into a mic input",
+  "likely_cause": "Phantom power on that input could destroy its ports",
+  "first_try": "Turn 48 V phantom power off, or use a line input",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "teenage engineering OP-1 guide",
+    "url": "https://teenage.engineering/guides/op-1/original",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "teenage engineering OP-Z guide",
+    "url": "https://teenage.engineering/guides/op-z",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Teenage Engineering warns about both the input and the output jacks, and the OP-Z guide says the damage is not covered by warranty {smp-op1}"
+  ],
+  "more_to_try": [
+   "Plug the cable into the unit first, then into the other gear"
+  ],
+  "more_sources": [
+   "https://teenage.engineering/guides/op-z/hardware-overview",
+   "https://teenage.engineering/guides/op-1/original"
+  ]
+ }
+]

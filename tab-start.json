@@ -1,0 +1,107 @@
+[
+ {
+  "id": "tab-s1",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-s1",
+  "ask": "Is the song moving on the screen?",
+  "yes": "go to tab-s2: The app is playing",
+  "no": "Check the app itself: signal, download, gray titles. See music apps",
+  "sources": [
+   {
+    "title": "Spotify: Listen offline",
+    "url": "https://support.spotify.com/us/article/listen-offline/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: operation hints, iOS",
+    "url": "https://rekordbox.com/en/support/faq/operation-hints-mobile/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-s2",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-s2",
+  "ask": "Unplug it and turn Bluetooth off. Does the phone's own speaker play?",
+  "yes": "go to tab-s3: The phone is fine",
+  "no": "Turn up the media volume while the song plays. See no sound",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: adjust the volume",
+    "url": "https://support.apple.com/guide/iphone/adjust-the-volume-iphb71f9b54d/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: change volume, sound and vibration",
+    "url": "https://support.google.com/android/answer/9082609?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-s3",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-s3",
+  "ask": "Are you using a cable or adapter?",
+  "yes": "go to tab-s4: Cable",
+  "no": "go to tab-s5: Bluetooth",
+  "sources": [
+   {
+    "title": "Apple: headphones do not work with iPhone or iPad",
+    "url": "https://support.apple.com/en-gb/102449",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-s4",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-s4",
+  "ask": "Take the case off and push the plug all the way in. Does a second pair of headphones work in the same adapter?",
+  "yes": "The phone and adapter are good. Look at the cable to the mixer and the mixer input",
+  "no": "Look in the port for lint, then try another adapter. See Android adapters",
+  "sources": [
+   {
+    "title": "Apple: headphones do not work with iPhone or iPad",
+    "url": "https://support.apple.com/en-gb/102449",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung: 3.5 mm headphones over USB-C",
+    "url": "https://www.samsung.com/uk/support/mobile-devices/connecting-a-35mm-headphone-jack-via-usb-c-to-your-samsung-galaxy-device/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tab-s5",
+  "url": "https://patch.cold.fyi/phones-tablets/#tab-s5",
+  "ask": "Does the phone show the right speaker as the output?",
+  "yes": "Another phone may hold the speaker. See two phones",
+  "no": "Pick it by hand. See wrong speaker",
+  "sources": [
+   {
+    "title": "Apple iPhone guide: play audio on a Bluetooth accessory",
+    "url": "https://support.apple.com/guide/iphone/play-audio-iphone-a-bluetooth-accessory-iph01b6ea9a3/ios",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: change volume, sound and vibration",
+    "url": "https://support.google.com/android/answer/9082609?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony SRS-XG300 guide: two Bluetooth devices at once",
+    "url": "https://helpguide.sony.net/speaker/srs-xg300/v1/en/contents/TP1000669949.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

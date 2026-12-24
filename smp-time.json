@@ -1,0 +1,719 @@
+[
+ {
+  "id": "smp-404clk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404clk",
+  "symptom": "SP-404MKII changes tempo by itself",
+  "likely_cause": "MIDI Sync is on Auto, and it follows any clock coming in on MIDI or USB",
+  "first_try": "Set MIDI Sync to Internal",
+  "next_try": "Or set it to MIDI or USB so it listens to one of them",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: system settings",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7964634778545547.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On Auto it follows any clock that arrives. A laptop or a deck controller on USB may be sending one"
+  ],
+  "more_to_try": [
+   "MIDI Sync Out decides whether it also passes a clock on. Turn it off if two boxes are fighting"
+  ],
+  "more_sources": [
+   "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7964634778545547.html"
+  ]
+ },
+ {
+  "id": "smp-404late",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404late",
+  "symptom": "SP-404MKII is in time but always a little early",
+  "likely_cause": "Its MIDI timing does not match your other box",
+  "first_try": "Raise SYNC Delay, from 0 up to 20 ms",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: system settings",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7964634778545547.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-404bend",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-404bend",
+  "symptom": "Boxes synced to the SP-404MKII do not follow when you bend the tempo in DJ mode",
+  "likely_cause": "Bend SYNC is off, so it sends a fixed clock",
+  "first_try": "Set Bend SYNC(DJ) to ON",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: system settings",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7964634778545547.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-trtemp",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-trtemp",
+  "symptom": "TR-8S tempo knob does nothing",
+  "likely_cause": "TempoSync is following an outside clock. On AUTO, USB wins over MIDI",
+  "first_try": "Set TempoSync to INT",
+  "next_try": "Unplug USB and MIDI to prove it",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On AUTO it follows a clock on MIDI or USB. When both arrive, USB wins"
+  ],
+  "other_causes": [
+   {
+    "cause": "It follows the tempo but does not start",
+    "how_to_tell": "The knob is dead and START on the other box does nothing",
+    "what_to_do": "Turn on RxStartStop"
+   },
+   {
+    "cause": "You want it to lead",
+    "how_to_tell": "Other boxes stand still",
+    "what_to_do": "Turn on Sync Out"
+   }
+  ],
+  "see_rows": [
+   "la-btr"
+  ],
+  "more_sources": [
+   "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf"
+  ]
+ },
+ {
+  "id": "smp-trnudge",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-trnudge",
+  "symptom": "TR-8S has the right tempo but runs early or late next to the deck",
+  "likely_cause": "The start did not line up",
+  "first_try": "Nudge it: SHIFT + COPY for earlier, SHIFT + UTILITY for later",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-dtclk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-dtclk",
+  "symptom": "Digitakt ignores the clock from another box",
+  "likely_cause": "CLOCK RECEIVE is off, or the wrong port is selected",
+  "first_try": "Turn on CLOCK RECEIVE in MIDI CONFIG",
+  "next_try": "In PORT CONFIG, set INPUT FROM to the port you use",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The clock is there but the port is off",
+    "how_to_tell": "INPUT FROM says DISABLED, or USB while you use the MIDI jack",
+    "what_to_do": "Set INPUT FROM to MIDI, USB or both"
+   },
+   {
+    "cause": "The other box does not send clock",
+    "how_to_tell": "Nothing else follows it either",
+    "what_to_do": "Turn on clock out on that box"
+   }
+  ],
+  "see_rows": [
+   "la-bsync",
+   "smp-dttrans"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf"
+  ]
+ },
+ {
+  "id": "smp-dttrans",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-dttrans",
+  "symptom": "Digitakt follows the tempo but does not start",
+  "likely_cause": "TRANSPORT RECEIVE is off",
+  "first_try": "Turn on TRANSPORT RECEIVE",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-dtdin",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-dtdin",
+  "symptom": "Nothing arrives from the Digitakt's MIDI OUT",
+  "likely_cause": "OUT PORT is set to DIN 24 or DIN 48. Then it sends old-style sync and no MIDI",
+  "first_try": "Set the out port to MIDI in PORT CONFIG",
+  "next_try": "Check OUTPUT TO is set to MIDI, not only USB",
+  "sources": [
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "DIN 24 and DIN 48 use the MIDI plug for pulses that old drum machines understand. The port cannot do both"
+  ],
+  "more_to_try": [
+   "The THRU port has the same choice, so one port can send MIDI and the other sync"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf"
+  ]
+ },
+ {
+  "id": "smp-otwait",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-otwait",
+  "symptom": "Octatrack MKII waits after you press start on the other box",
+  "likely_cause": "It received a start and is waiting for MIDI clock. It waits 16 seconds",
+  "first_try": "Check that the other box sends clock as well as start",
+  "next_try": "With only TRANSPORT RECEIVE on, it starts right away on its own tempo",
+  "sources": [
+   {
+    "title": "Elektron Octatrack MKII user manual, OS 1.40C",
+    "url": "https://www.elektron.se/media/2026/08/Octatrack-MKII-User-Manual_ENG_OS1.40C_260827.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Some sequencers send start first and the clock later, after a count-in. The wait is there for them"
+  ],
+  "more_sources": [
+   "https://www.elektron.se/media/2026/08/Octatrack-MKII-User-Manual_ENG_OS1.40C_260827.pdf"
+  ]
+ },
+ {
+  "id": "smp-mpcin",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcin",
+  "symptom": "MPC or Force will not follow another box",
+  "likely_cause": "Receive is off",
+  "first_try": "In Preferences, MIDI / Sync, set Receive to MIDI Clock",
+  "next_try": "Check the port is listed under Input Ports",
+  "sources": [
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Akai Professional Force user guide v3.9",
+    "url": "https://cdn.inmusicbrands.com/Software/15JM26PSBC/Force%20-%20User%20Guide%20-%20v3.9.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The other box uses Ableton Link",
+    "how_to_tell": "Both are on the same network and there is no MIDI cable",
+    "what_to_do": "Set Receive to Ableton Link"
+   },
+   {
+    "cause": "A clock arrives but playback does not start",
+    "how_to_tell": "Tempo is right",
+    "what_to_do": "With Link, turn on Ableton Start/Stop Sync"
+   }
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/akai/MPC3-NI/MPC%20Standalone%20OS%20-%20User%20Guide%20-%20v3.4.pdf",
+   "https://cdn.inmusicbrands.com/Software/15JM26PSBC/Force%20-%20User%20Guide%20-%20v3.9.pdf"
+  ]
+ },
+ {
+  "id": "smp-mpcout",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcout",
+  "symptom": "Gear connected to an MPC or Force does not follow it",
+  "likely_cause": "The clock is not switched on for that port",
+  "first_try": "Set Send to MIDI Clock",
+  "next_try": "Turn on Sync next to the output port you use",
+  "sources": [
+   {
+    "title": "Akai Professional MPC user guide 2.10",
+    "url": "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Akai Professional Force user guide v3.9",
+    "url": "https://cdn.inmusicbrands.com/Software/15JM26PSBC/Force%20-%20User%20Guide%20-%20v3.9.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sending is set in two places. Send picks the kind of sync, and each port has its own Sync switch"
+  ],
+  "more_sources": [
+   "https://cdn.inmusicbrands.com/akai/M2P10CUP/MPCX-MPCLive-MPCLiveII-MPCOne-MPC%20Touch-UserGuide-v2.10.pdf"
+  ]
+ },
+ {
+  "id": "smp-mpcrec",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-mpcrec",
+  "symptom": "MPC or Force will not record audio while it follows another box",
+  "likely_cause": "Audio recording is off while it receives MIDI Clock",
+  "first_try": "Use MIDI Time Code if the other box can send it",
+  "next_try": "Or let the MPC send the clock",
+  "sources": [
+   {
+    "title": "Akai Professional MPC Standalone OS user guide 3.4",
+    "url": "https://cdn.inmusicbrands.com/akai/MPC3-NI/MPC%20Standalone%20OS%20-%20User%20Guide%20-%20v3.4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Akai Professional Force user guide v3.9",
+    "url": "https://cdn.inmusicbrands.com/Software/15JM26PSBC/Force%20-%20User%20Guide%20-%20v3.9.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-maslink",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-maslink",
+  "symptom": "Maschine+ will not let you pick Receive Clock",
+  "likely_cause": "Ableton Link is active and takes priority",
+  "first_try": "Turn Link off, then set MIDI Sync to Receive Clock",
+  "next_try": "It can still send clock while Link is on",
+  "sources": [
+   {
+    "title": "Native Instruments Maschine+ manual",
+    "url": "https://www.fullcompass.com/common/files/86592-MASCHINEPLUSManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual says Link takes priority over receiving MIDI Clock"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/86592-MASCHINEPLUSManual.pdf"
+  ]
+ },
+ {
+  "id": "smp-maslate",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-maslate",
+  "symptom": "Boxes synced to Maschine+ run late",
+  "likely_cause": "The clock is delayed on the way",
+  "first_try": "Raise Clock Offset in the MIDI settings. It sends the clock ahead of time",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Native Instruments Maschine+ manual",
+    "url": "https://www.fullcompass.com/common/files/86592-MASCHINEPLUSManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-ctsyn",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-ctsyn",
+  "symptom": "Circuit Tracks shows SYN and stops",
+  "likely_cause": "Its outside clock was lost, or is outside 30 to 300 BPM",
+  "first_try": "Press Play. It goes back to the tempo saved in the project",
+  "next_try": "Turn MIDI Clock Rx off in Setup View if it should lead",
+  "sources": [
+   {
+    "title": "Novation Circuit Tracks user guide",
+    "url": "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With clock receive on, it takes any valid clock by itself on MIDI In or USB, with no switch to press"
+  ],
+  "other_causes": [
+   {
+    "cause": "It ignores the clock",
+    "how_to_tell": "SYN never shows",
+    "what_to_do": "Turn MIDI Clock Rx on in Setup View, pad 31"
+   }
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf"
+  ]
+ },
+ {
+  "id": "smp-volcaclk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-volcaclk",
+  "symptom": "Volca runs at the wrong speed or stands still with a cable in SYNC IN",
+  "likely_cause": "A cable in SYNC IN switches the internal clock off. It moves only on pulses",
+  "first_try": "Pull the SYNC IN cable",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Korg volca sample2 owner's manual",
+    "url": "https://www.adorama.com/col/productManuals/KOVOLCASPLE2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The volca steps once for each pulse, and never moves by itself while the jack is in use"
+  ],
+  "more_to_try": [
+   "For MIDI clock, step 6 in the global settings chooses Auto or Internal"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/KOVOLCASPLE2.pdf"
+  ]
+ },
+ {
+  "id": "smp-volcahalf",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-volcahalf",
+  "symptom": "Volca sample 2 runs at half or double speed on sync",
+  "likely_cause": "One box works on one pulse per step and the other on one every two steps",
+  "first_try": "Change step 8 in the global settings: hold FUNC while you switch on, press step 8, then REC",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Korg volca sample2 owner's manual",
+    "url": "https://www.adorama.com/col/productManuals/KOVOLCASPLE2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-volcapol",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-volcapol",
+  "symptom": "Volca feels late or wrong on analog sync",
+  "likely_cause": "The polarity is set the wrong way",
+  "first_try": "Change Sync In polarity between Rise and Fall in the global settings",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Korg volca sample2 owner's manual",
+    "url": "https://www.adorama.com/col/productManuals/KOVOLCASPLE2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Korg volca fm2 owner's manual",
+    "url": "https://www.fullcompass.com/common/files/85527-VOLCAFM2OwnersManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-koclk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-koclk",
+  "symptom": "EP-133 K.O. II ignores MIDI clock",
+  "likely_cause": "MIDI clock is off when it ships",
+  "first_try": "Press SHIFT + ERASE for system settings, then 101 and ENTER. That is clock in",
+  "next_try": "102 is clock out. 100 is off",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: system",
+    "url": "https://teenage.engineering/guides/ep-133/system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Channels do not match",
+    "how_to_tell": "Clock works but notes do not",
+    "what_to_do": "Codes 111 to 126 set the channel"
+   }
+  ],
+  "more_to_try": [
+   "The USB-C port also carries MIDI with clock and start"
+  ],
+  "more_sources": [
+   "https://teenage.engineering/guides/ep-133/system",
+   "https://teenage.engineering/guides/ep-133/hardware-overview"
+  ]
+ },
+ {
+  "id": "smp-kosync",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-kosync",
+  "symptom": "EP-133 runs at double or half speed on a sync cable",
+  "likely_cause": "The two ends use different pulse rates. It ships on 1/16",
+  "first_try": "Set sync in to 1/8, 1/16 or 24 ppqn to match the other box",
+  "next_try": "A Pocket Operator needs 1/8",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: system",
+    "url": "https://teenage.engineering/guides/ep-133/system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "teenage engineering EP-133 guide: how to",
+    "url": "https://teenage.engineering/guides/ep-133/how-to",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "For a Pocket Operator that follows the EP-133: set the Pocket Operator to SY2, set EP-133 sync out to 1/8, press play on the Pocket Operator first, then on the EP-133",
+   "Two EP-133 units: both on 1/16, sync out of one to sync in of the other"
+  ],
+  "more_sources": [
+   "https://teenage.engineering/guides/ep-133/how-to"
+  ]
+ },
+ {
+  "id": "smp-kodin",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-kodin",
+  "symptom": "EP-133 will not sync an old drum machine with a MIDI cable",
+  "likely_cause": "Its Sync24 comes from the sync jack. A MIDI cable will not work",
+  "first_try": "Use a 3.5 mm to DIN sync cable",
+  "next_try": "Set sync to 24 ppqn",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: hardware overview",
+    "url": "https://teenage.engineering/guides/ep-133/hardware-overview",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "teenage engineering EP-133 guide: system",
+    "url": "https://teenage.engineering/guides/ep-133/system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-opzclk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-opzclk",
+  "symptom": "OP-Z ignores MIDI clock",
+  "likely_cause": "Clock in is off when it ships",
+  "first_try": "Hold TEMPO and SCREEN together and press key 4",
+  "next_try": "Four green track lights blink when it is following",
+  "sources": [
+   {
+    "title": "teenage engineering OP-Z guide: tempo",
+    "url": "https://teenage.engineering/guides/op-z/tempo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "teenage engineering OP-Z guide: midi",
+    "url": "https://teenage.engineering/guides/op-z/midi",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Clock out is key 5 in the same menu. Hold TEMPO and SCREEN, then press it",
+   "Not synced at all: while it plays, hold TEMPO and tap plus or minus to nudge it into line"
+  ],
+  "more_sources": [
+   "https://teenage.engineering/guides/op-z/midi",
+   "https://teenage.engineering/guides/op-z/tempo"
+  ]
+ },
+ {
+  "id": "smp-op1clk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-op1clk",
+  "symptom": "OP-1 will not follow or send clock",
+  "likely_cause": "It is in free mode, which does neither",
+  "first_try": "Open tempo and turn the green knob to sync to follow, or beat match to lead",
+  "next_try": "It uses MIDI over USB",
+  "sources": [
+   {
+    "title": "teenage engineering OP-1 guide: tempo",
+    "url": "https://teenage.engineering/guides/op-1/original/tempo",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "With sync on, the left and right arrow keys shift the beat one clock at a time",
+   "For Pocket Operators use PO sync. Left carries the click and right carries the music in mono, so do not send both to the PA"
+  ],
+  "more_sources": [
+   "https://teenage.engineering/guides/op-1/original/tempo"
+  ]
+ },
+ {
+  "id": "smp-sp16clk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-sp16clk",
+  "symptom": "TORAIZ SP-16 ignores the decks",
+  "likely_cause": "SYNC is not set to PRO DJ LINK",
+  "first_try": "SHIFT + HOME for UTILITY, then set SYNC to PRO DJ LINK",
+  "next_try": "Check the network cable at both ends",
+  "sources": [
+   {
+    "title": "Pioneer DJ TORAIZ SP-16 operating instructions",
+    "url": "https://c3.zzounds.com/media/TORAIZ_SP-16_manual_EN-00b3b0f93009218e60d7de7e7bcfd45e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It should lead over MIDI",
+    "how_to_tell": "Synths next to it stand still",
+    "what_to_do": "Set SYNC to the INTERNAL option that names the port you use, USB MIDI or DIN MIDI"
+   }
+  ],
+  "see_rows": [
+   "la-bdjs"
+  ],
+  "more_to_try": [
+   "Do not pull the network cable while it is sharing. Pioneer DJ warns against it"
+  ],
+  "more_sources": [
+   "https://c3.zzounds.com/media/TORAIZ_SP-16_manual_EN-00b3b0f93009218e60d7de7e7bcfd45e.pdf"
+  ]
+ },
+ {
+  "id": "smp-as1seq",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-as1seq",
+  "symptom": "TORAIZ AS-1 sequencer or arpeggiator will not run",
+  "likely_cause": "It is waiting for a MIDI clock",
+  "first_try": "Set MIDI Clock Mode to Master or Off",
+  "next_try": "If it should follow, check MIDI Clock Cable is set to the port you use",
+  "sources": [
+   {
+    "title": "Pioneer DJ TORAIZ AS-1 operating instructions",
+    "url": "https://www.scan.co.uk/PDFs/Products/78316.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Internal clock is chosen and it still will not run",
+    "how_to_tell": "MIDI Clock Mode is on a slave setting",
+    "what_to_do": "Master or Off lets it run by itself"
+   }
+  ],
+  "more_to_try": [
+   "If it acts oddly with other gear, Reset Globals puts the global settings back. Your sounds are not in that menu"
+  ],
+  "more_sources": [
+   "https://www.scan.co.uk/PDFs/Products/78316.pdf"
+  ]
+ },
+ {
+  "id": "smp-e2clk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-e2clk",
+  "symptom": "Electribe ignores its own tempo knob",
+  "likely_cause": "CLOCK MODE is Auto or an outside source",
+  "first_try": "Set CLOCK MODE to Internal in the global menu, then press Write to keep it",
+  "next_try": "Pull the Sync In cable",
+  "sources": [
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-rcclk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-rcclk",
+  "symptom": "Boss RC-505mkII tempo will not change",
+  "likely_cause": "MIDI clock is coming in on MIDI IN or USB",
+  "first_try": "Set SYNC CLOCK to INTERNAL",
+  "next_try": "Turn on TEMPO SYNC for the track, or the loop keeps its old speed",
+  "sources": [
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Boss says it follows any MIDI clock on MIDI IN or USB while sync is on"
+  ],
+  "other_causes": [
+   {
+    "cause": "You are recording or overdubbing",
+    "how_to_tell": "The tempo is locked only while the light is on",
+    "what_to_do": "Change it when the tracks are stopped or playing"
+   }
+  ],
+  "see_rows": [
+   "la-lptempo",
+   "la-lpstop"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf"
+  ]
+ },
+ {
+  "id": "smp-minclk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-minclk",
+  "symptom": "MiniFreak will not follow the drum machine",
+  "likely_cause": "Clock Source points at the wrong port",
+  "first_try": "Set Clock Source in the Utility sync settings: USB, MIDI, Clock In or auto",
+  "next_try": "On the Clock In jack, set Clock In Type to the pulses the other box sends",
+  "sources": [
+   {
+    "title": "Arturia MiniFreak user manual 4.0.0",
+    "url": "https://www.adorama.com/col/productManuals/AR571001.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It has tempo but does not start",
+    "how_to_tell": "The arpeggiator waits",
+    "what_to_do": "Turn on Transport Receive"
+   },
+   {
+    "cause": "The tempo changes with every preset",
+    "how_to_tell": "No clock is connected",
+    "what_to_do": "Change Global Tempo in the same menu"
+   }
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AR571001.pdf"
+  ]
+ },
+ {
+  "id": "smp-pushclk",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-pushclk",
+  "symptom": "Push standalone does not follow a drum machine",
+  "likely_cause": "Sync is off for the MIDI input",
+  "first_try": "Turn on Sync for that input in the MIDI settings",
+  "next_try": "Use Sync Delay if it is steadily early or late",
+  "sources": [
+   {
+    "title": "Ableton Push 3 manual",
+    "url": "https://www.ableton.com/en/push/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

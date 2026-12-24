@@ -1,0 +1,99 @@
+[
+ {
+  "id": "smp-eurorev",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-eurorev",
+  "symptom": "New module does not work after you connected its ribbon cable",
+  "likely_cause": "The cable may be on the wrong way round",
+  "first_try": "Switch off and unplug the case. Leave that module out tonight",
+  "next_try": "On a Doepfer A-100SSB the red wire points to the bottom. The wrong way can damage the module and the supply",
+  "sources": [
+   {
+    "title": "Doepfer small supply bus manual",
+    "url": "https://doepfer.de/a100_man/A100SSB_A100LC1_V2_Anleitung_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The socket has a gap that takes the nose on the plug. Doepfer says to check where the red wire points and not to connect the module if it is wrong"
+  ],
+  "when_to_stop": [
+   "Do not swap modules with the power on, and do not open the supply"
+  ],
+  "more_sources": [
+   "https://doepfer.de/a100_man/A100SSB_A100LC1_V2_Anleitung_Manual.pdf"
+  ]
+ },
+ {
+  "id": "smp-eurocur",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-eurocur",
+  "symptom": "You want to add a module and do not know if the case can feed it",
+  "likely_cause": "Every supply has a current limit",
+  "first_try": "Add up the current of every module on +12 V and on -12 V",
+  "next_try": "The small Doepfer A-100SSB gives 340 mA on each, and 50 mA on +5 V",
+  "sources": [
+   {
+    "title": "Doepfer small supply bus manual",
+    "url": "https://doepfer.de/a100_man/A100SSB_A100LC1_V2_Anleitung_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-eurotrig",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-eurotrig",
+  "symptom": "Modular does not react to a clock from another box",
+  "likely_cause": "The pulse may be too low. Doepfer A-100 inputs count more than about 3 V as on",
+  "first_try": "Look up what the box sends. The EP-133 sends 3.3 V, Circuit Tracks 5 V",
+  "next_try": "Try one that sends 5 V",
+  "sources": [
+   {
+    "title": "Doepfer A-100 technical details",
+    "url": "https://doepfer.de/a100_man/a100t_e.htm",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "teenage engineering EP-133 guide: technical specifications",
+    "url": "https://teenage.engineering/guides/ep-133/tech-specs",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Novation Circuit Tracks user guide",
+    "url": "https://www.fullcompass.com/common/files/60911-CIRCUITTRACKSUserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Doepfer treats anything above about 3 V as on, and anything below 1 V as off"
+  ],
+  "more_sources": [
+   "https://doepfer.de/a100_man/a100t_e.htm"
+  ]
+ },
+ {
+  "id": "smp-eurocv",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-eurocv",
+  "symptom": "Push does not send CV",
+  "likely_cause": "The pedal jacks are set for pedals",
+  "first_try": "Set each jack to CV Out in Pedals & CV",
+  "next_try": "One jack carries two outputs. It needs a stereo to two mono splitter",
+  "sources": [
+   {
+    "title": "Ableton Push 3 manual",
+    "url": "https://www.ableton.com/en/push/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Pedal 1 is outputs 5 and 6. Pedal 2 is outputs 7 and 8"
+  ],
+  "more_sources": [
+   "https://www.ableton.com/en/push/manual/"
+  ]
+ }
+]

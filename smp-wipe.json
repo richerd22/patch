@@ -1,0 +1,302 @@
+[
+ {
+  "id": "smp-r-404",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-404",
+  "unit": "SP-404MKII",
+  "how_you_get_there": "SHIFT + pad 13, FACTORY",
+  "what_goes": "ALL DATA: samples, patterns and settings",
+  "what_stays": "SYSTEM DATA: samples and patterns stay",
+  "sources": [
+   {
+    "title": "Roland SP-404MKII Reference Manual: factory reset",
+    "url": "https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7963175578543243.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-tr8s",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-tr8s",
+  "unit": "TR-8S",
+  "how_you_get_there": "UTILITY, Factory Reset",
+  "what_goes": "ALL: every setting, kit and pattern, and your own samples. KIT or PTN: only those",
+  "what_stays": "A backup on the SD card",
+  "sources": [
+   {
+    "title": "Roland TR-8S reference manual",
+    "url": "https://static.roland.com/assets/media/pdf/TR-8S_Reference_eng03_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-mc101",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-mc101",
+  "unit": "MC-101",
+  "how_you_get_there": "SHIFT + FILTER, FACTORY RESET",
+  "what_goes": "Settings on the unit",
+  "what_stays": "It does not put back what was on the SD card",
+  "sources": [
+   {
+    "title": "Roland MC-101 owner's manual",
+    "url": "https://static.roland.com/assets/media/pdf/MC-101_eng01_W.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-mpc",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-mpc",
+  "unit": "MPC, Force",
+  "how_you_get_there": "Preferences, Reset Preferences",
+  "what_goes": "Preferences",
+  "what_stays": "Save the open project when it asks",
+  "sources": [
+   {
+    "title": "Akai Professional MPC Standalone OS user guide 3.4",
+    "url": "https://cdn.inmusicbrands.com/akai/MPC3-NI/MPC%20Standalone%20OS%20-%20User%20Guide%20-%20v3.4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Akai Professional Force user guide v3.9",
+    "url": "https://cdn.inmusicbrands.com/Software/15JM26PSBC/Force%20-%20User%20Guide%20-%20v3.9.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-dt",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-dt",
+  "unit": "Digitakt",
+  "how_you_get_there": "Startup menu: hold FUNC while you switch on, then TRIG 3",
+  "what_goes": "The open project, project slot 1 and sound bank A",
+  "what_stays": "Other projects, other banks and your samples",
+  "sources": [
+   {
+    "title": "Elektron support: factory reset",
+    "url": "https://support.elektron.se/support/solutions/articles/43000659822",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Elektron Digitakt user manual, OS 1.54",
+    "url": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-dn",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-dn",
+  "unit": "Digitone",
+  "how_you_get_there": "Startup menu",
+  "what_goes": "The open project, slot 1, banks A and B",
+  "what_stays": "Other projects and banks",
+  "sources": [
+   {
+    "title": "Elektron support: factory reset",
+    "url": "https://support.elektron.se/support/solutions/articles/43000659822",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-syn",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-syn",
+  "unit": "Syntakt",
+  "how_you_get_there": "Startup menu",
+  "what_goes": "The open project, slot 1, banks A to E",
+  "what_stays": "Other projects and banks",
+  "sources": [
+   {
+    "title": "Elektron support: factory reset",
+    "url": "https://support.elektron.se/support/solutions/articles/43000659822",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-ar",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-ar",
+  "unit": "Analog Rytm",
+  "how_you_get_there": "Startup menu",
+  "what_goes": "The open project, slot 1, bank A",
+  "what_stays": "Other projects and banks",
+  "sources": [
+   {
+    "title": "Elektron support: factory reset",
+    "url": "https://support.elektron.se/support/solutions/articles/43000659822",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-ot",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-ot",
+  "unit": "Octatrack MKII",
+  "how_you_get_there": "Startup menu: hold FUNC while you switch on, then TRIG 2, empty reset",
+  "what_goes": "Everything in its memory",
+  "what_stays": "The CF card",
+  "sources": [
+   {
+    "title": "Elektron Octatrack MKII user manual, OS 1.40C",
+    "url": "https://www.elektron.se/media/2026/08/Octatrack-MKII-User-Manual_ENG_OS1.40C_260827.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-e2",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-e2",
+  "unit": "Electribe",
+  "how_you_get_there": "DATA utility, Factory Reset",
+  "what_goes": "All your patterns",
+  "what_stays": "-",
+  "sources": [
+   {
+    "title": "Korg electribe manual",
+    "url": "https://img.audiomania.ru/data/korg_electribe2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-ko",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-ko",
+  "unit": "EP-133 K.O. II",
+  "how_you_get_there": "SHIFT + ERASE while you switch on",
+  "what_goes": "All your work and all factory sounds",
+  "what_stays": "Nothing. The EP sample tool puts the factory sounds back",
+  "sources": [
+   {
+    "title": "teenage engineering EP-133 guide: erase drive",
+    "url": "https://teenage.engineering/guides/ep-133/erase-drive",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-po",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-po",
+  "unit": "PO-133",
+  "how_you_get_there": "Hold PATTERN + WRITE while you put the batteries in",
+  "what_goes": "A factory reset",
+  "what_stays": "-",
+  "sources": [
+   {
+    "title": "teenage engineering PO-133 guide",
+    "url": "https://teenage.engineering/guides/po-133/en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-op1",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-op1",
+  "unit": "OP-1",
+  "how_you_get_there": "Hold COM while you switch on, then 7",
+  "what_goes": "All user content",
+  "what_stays": "-",
+  "sources": [
+   {
+    "title": "teenage engineering OP-1 guide: te-boot",
+    "url": "https://teenage.engineering/guides/op-1/original/te-boot",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-opz",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-opz",
+  "unit": "OP-Z",
+  "how_you_get_there": "Upgrade mode: hold SCREEN while you switch on, then SCREEN + STOP",
+  "what_goes": "All custom content",
+  "what_stays": "-",
+  "sources": [
+   {
+    "title": "teenage engineering OP-Z guide: disk modes",
+    "url": "https://teenage.engineering/guides/op-z/disk-modes",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-move",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-move",
+  "unit": "Ableton Move",
+  "how_you_get_there": "Setup, Advanced, Factory Reset",
+  "what_goes": "Sets, samples, recordings and settings",
+  "what_stays": "Sets in Ableton Cloud",
+  "sources": [
+   {
+    "title": "Ableton Move manual",
+    "url": "https://www.ableton.com/en/move/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-push",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-push",
+  "unit": "Push standalone",
+  "how_you_get_there": "Setup, Software, hold SHIFT, Reset Push",
+  "what_goes": "User data, Sets and the Live license",
+  "what_stays": "-",
+  "sources": [
+   {
+    "title": "Ableton Push 3 manual",
+    "url": "https://www.ableton.com/en/push/manual/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-mas",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-mas",
+  "unit": "Maschine+",
+  "how_you_get_there": "SETTINGS, System, SHIFT, RESET",
+  "what_goes": "Settings and preferences",
+  "what_stays": "-",
+  "sources": [
+   {
+    "title": "Native Instruments Maschine+ manual",
+    "url": "https://www.fullcompass.com/common/files/86592-MASCHINEPLUSManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "smp-r-rc",
+  "url": "https://patch.cold.fyi/samplers-synths/#smp-r-rc",
+  "unit": "Boss RC-505mkII",
+  "how_you_get_there": "MENU, FACTORY RESET",
+  "what_goes": "Your choice: memories, system settings or both",
+  "what_stays": "-",
+  "sources": [
+   {
+    "title": "Boss RC-505mkII manual",
+    "url": "https://www.adorama.com/col/productManuals/BSRC505MK2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

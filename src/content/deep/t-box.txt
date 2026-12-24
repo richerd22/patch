@@ -1,0 +1,581 @@
+@smp-usbmain
+why: The boxes treat a computer that is streaming audio as the new destination. Overbridge counts even if nobody is recording {smp-dtman}
+also: The mode is wrong :: The box shows up as audio in the computer but you only wanted MIDI :: Change USB CONFIG in the SYSTEM menu. Picking one mode turns the others off {smp-dtman}
+fix: On the Digitone and Syntakt the AUTO setting works the same way. On stage, ON is the safe one, because sound then always goes to the main output {smp-dnman} {smp-stman}
+see: la-busb
+
+@smp-mute
+why: Mute stops the trigs, not the pattern, so the lights keep running {smp-dtman}
+also: The pads are set to play other gear only :: Pressing a TRIG key sends notes out and makes no sound here :: Set TRIG KEY DEST to INT or INT + EXT {smp-dtman}
+see: la-bmute smp-dtext
+
+@smp-mute2
+why: The global mute is saved with the project and the pattern mute is saved with the pattern. A pattern can come back muted because it was saved like that {smp-dnman}
+also: Both are on :: On the Digitone the track key blinks magenta in both modes :: Clear one, then the other {smp-dnman}
+
+@smp-local
+why: OFF cuts the pads and the pattern from the sound engine, so only outside MIDI makes sound. SURFACE cuts everything, so the box only controls other gear {smp-tr8ref}
+fix: Find it under MIDI in the UTILITY menu. ON is the normal setting {smp-tr8ref}
+
+@smp-local2
+why: Local Control is the link between the keys and the sound inside the same box. Off is for people who route the keys through a computer and back {smp-minif}
+also: On the AS-1 the knobs do nothing either :: Turning a control changes no sound :: Set Local Control to On in GLOBAL SETTING {smp-as1man}
+see: la-koff
+
+@smp-assign
+why: A jack set to NORMAL or BOOST takes the instrument out of the main mix. A jack set to TRIGGER leaves it in {smp-tr8ref}
+fix: The VOLUME knob does not change these jacks. Set their level at the mixer {smp-tr8ref}
+
+@smp-mpcroute
+why: Every program can go to its own pair of outputs, so one track can leave by jacks 3/4 while the rest use the main pair {smp-mpcman}
+also: The track or pad is muted :: The pad is lit red in the mute screen :: Press it again {smp-mpcman}
+fix: On the MPC X the Master L/R outputs are the same signal as outputs 1,2 {smp-mpcman}
+
+@smp-404dj1
+why: DJ mode has two channels with their own level, and CTRL 3 can do two jobs. START/END switches it between headphone mix and crossfader {smp-404dj}
+also: You can hear it only in the headphones :: CUE is on for that channel and the crossfader is on the other side :: Move the crossfader {smp-404dj}
+
+@smp-e2pad
+also: The part was not saved after editing :: It worked before you changed pattern :: Load it again, then write it {smp-e2}
+also: Volume is down :: No part makes sound :: Turn up the Volume knob {smp-e2}
+also: The amp or mixer is off or set wrong :: The headphones on the unit work :: Check that end {smp-e2}
+
+@smp-movespk
+why: Main Out sends the main mix to the computer over USB-C and Move mutes its own speakers while it does {smp-move}
+
+@smp-movusb
+also: Live has the wrong input device :: Move is not listed as the input :: Pick Move as the audio input device in Live's settings {smp-move}
+also: Windows has no driver :: Move does not show up at all :: Installing Live 12.1 or newer also installs the driver {smp-move}
+
+@smp-trsmono
+why: A balanced input expects the same signal twice, one copy flipped, and subtracts them. Feed it left and right and it subtracts one side from the other. Anything in the middle, like a kick, vanishes {smp-elotfaq}
+also: The plug has three rings :: The plug is a small headset type (TRRS) :: Use a plain stereo plug and adapter. Headset plugs can give no sound at all {smp-elotfaq}
+fix: A mono (TS) cable in a balanced Elektron output is safe. The signal just stops being balanced {smp-elotfaq}
+see: la-thin
+
+@smp-trboost
+why: Roland says to turn the next device right down, or off, before you change this setting {smp-tr8ref}
+
+@smp-mpcx
+why: Those outputs always send at 0 dB. They are meant for a mixer that sets the level {smp-mpcman}
+
+@smp-eurohot
+why: The level inside a modular case is set for the modules, not for a mixer. Doepfer sells an input module just to bring a normal signal up to it {smp-doet}
+
+@smp-usbhum
+why: Elektron says the USB connection can bring computer noise into the outputs {smp-otman}
+also: It is the laptop's power supply :: The noise stops when the laptop runs on battery :: Leave it on battery for the set {smp-otman}
+stop: The safety ground protects you from a shock. Do not take it off to cure a hum {smp-otman}
+see: la-belek
+
+@smp-opznoise
+fix: Hold SCREEN again to check. The track lights are yellow while charging is off {smp-opzhw}
+fix: It will run its battery down while charging is off. Track lights 1 to 16 show the level when you hold SCREEN {smp-opzhw}
+
+@smp-mpcgnd
+also: The turntable is in the wrong kind of input :: It is far too quiet and thin, or far too loud :: Phono for a turntable, Line for a mixer or synth {smp-mpcman}
+
+@smp-phantom
+why: Teenage Engineering warns about both the input and the output jacks, and the OP-Z guide says the damage is not covered by warranty {smp-op1} {smp-opzhw}
+fix: Plug the cable into the unit first, then into the other gear {smp-op1}
+
+@smp-404clk
+why: On Auto it follows any clock that arrives. A laptop or a deck controller on USB may be sending one {smp-404sys}
+fix: MIDI Sync Out decides whether it also passes a clock on. Turn it off if two boxes are fighting {smp-404sys}
+
+@smp-trtemp
+why: On AUTO it follows a clock on MIDI or USB. When both arrive, USB wins {smp-tr8ref}
+also: It follows the tempo but does not start :: The knob is dead and START on the other box does nothing :: Turn on RxStartStop {smp-tr8ref}
+also: You want it to lead :: Other boxes stand still :: Turn on Sync Out {smp-tr8ref}
+see: la-btr
+
+@smp-dtclk
+also: The clock is there but the port is off :: INPUT FROM says DISABLED, or USB while you use the MIDI jack :: Set INPUT FROM to MIDI, USB or both {smp-dtman}
+also: The other box does not send clock :: Nothing else follows it either :: Turn on clock out on that box {smp-dtman}
+see: la-bsync smp-dttrans
+
+@smp-dtdin
+why: DIN 24 and DIN 48 use the MIDI plug for pulses that old drum machines understand. The port cannot do both {smp-dtman}
+fix: The THRU port has the same choice, so one port can send MIDI and the other sync {smp-dtman}
+
+@smp-otwait
+why: Some sequencers send start first and the clock later, after a count-in. The wait is there for them {smp-otman}
+
+@smp-mpcin
+also: The other box uses Ableton Link :: Both are on the same network and there is no MIDI cable :: Set Receive to Ableton Link {smp-mpc3}
+also: A clock arrives but playback does not start :: Tempo is right :: With Link, turn on Ableton Start/Stop Sync {smp-force}
+
+@smp-mpcout
+why: Sending is set in two places. Send picks the kind of sync, and each port has its own Sync switch {smp-mpcman}
+
+@smp-maslink
+why: The manual says Link takes priority over receiving MIDI Clock {smp-niman}
+
+@smp-ctsyn
+why: With clock receive on, it takes any valid clock by itself on MIDI In or USB, with no switch to press {smp-ctman}
+also: It ignores the clock :: SYN never shows :: Turn MIDI Clock Rx on in Setup View, pad 31 {smp-ctman}
+
+@smp-volcaclk
+why: The volca steps once for each pulse, and never moves by itself while the jack is in use {smp-vsam2}
+fix: For MIDI clock, step 6 in the global settings chooses Auto or Internal {smp-vsam2}
+
+@smp-koclk
+also: Channels do not match :: Clock works but notes do not :: Codes 111 to 126 set the channel {smp-133sys}
+fix: The USB-C port also carries MIDI with clock and start {smp-133hw}
+
+@smp-kosync
+fix: For a Pocket Operator that follows the EP-133: set the Pocket Operator to SY2, set EP-133 sync out to 1/8, press play on the Pocket Operator first, then on the EP-133 {smp-133how}
+fix: Two EP-133 units: both on 1/16, sync out of one to sync in of the other {smp-133how}
+
+@smp-op1clk
+fix: With sync on, the left and right arrow keys shift the beat one clock at a time {smp-op1tp}
+fix: For Pocket Operators use PO sync. Left carries the click and right carries the music in mono, so do not send both to the PA {smp-op1tp}
+
+@smp-opzclk
+fix: Clock out is key 5 in the same menu. Hold TEMPO and SCREEN, then press it {smp-opzmd}
+fix: Not synced at all: while it plays, hold TEMPO and tap plus or minus to nudge it into line {smp-opztp}
+
+@smp-sp16clk
+also: It should lead over MIDI :: Synths next to it stand still :: Set SYNC to the INTERNAL option that names the port you use, USB MIDI or DIN MIDI {smp-sp16}
+fix: Do not pull the network cable while it is sharing. Pioneer DJ warns against it {smp-sp16}
+see: la-bdjs
+
+@smp-as1seq
+also: Internal clock is chosen and it still will not run :: MIDI Clock Mode is on a slave setting :: Master or Off lets it run by itself {smp-as1man}
+fix: If it acts oddly with other gear, Reset Globals puts the global settings back. Your sounds are not in that menu {smp-as1man}
+
+@smp-rcclk
+why: Boss says it follows any MIDI clock on MIDI IN or USB while sync is on {la-rc505}
+also: You are recording or overdubbing :: The tempo is locked only while the light is on :: Change it when the tracks are stopped or playing {la-rc505}
+see: la-lptempo la-lpstop
+
+@smp-minclk
+also: It has tempo but does not start :: The arpeggiator waits :: Turn on Transport Receive {smp-minif}
+also: The tempo changes with every preset :: No clock is connected :: Change Global Tempo in the same menu {smp-minif}
+
+@smp-stuckmpc
+why: One STOP ends the sequence. Two ends the tails. Three ends every voice and all audio processing {smp-mpcman}
+
+@smp-stucktr
+why: Roland says a sample may not stop by itself, depending on the instrument settings {smp-tr8ref}
+
+@smp-ctch
+fix: No two tracks can send on the same channel. Channel 16 is kept for the project {smp-ctman}
+fix: Nothing gets through at all: in Setup View, the eight pads in the bottom row should be bright. They switch notes, CC, program change and clock in and out {smp-ctman}
+
+@smp-dtnotes
+also: The keyboard is on USB and the box listens to the jack :: INPUT FROM says MIDI :: Set it to USB or MIDI + USB {smp-dtman}
+
+@smp-jump
+why: The sound was saved with its own settings and the knob stayed where the last sound left it. A direct knob jumps the sound to where it is now {smp-as1man}
+fix: In SP-404MKII DJ mode the knobs always catch, whatever the setting {smp-404sys}
+fix: TR-8S has the same choice, KnobMode, with DIRECT and CATCH {smp-tr8ref}
+
+@smp-pitch
+why: The panel transpose is saved in each program. The global one covers all of them, and it adds to the first {smp-ne6}
+also: It is slightly off, not a whole key :: It beats against the others :: Check Fine Tune in the System menu {smp-ne6}
+
+@smp-tune
+fix: MiniFreak: Calib Analog and Calib Cutoff are in the Utility audio menu. They take up to two minutes and cannot be stopped {smp-minif}
+stop: An Analog Rytm makes loud, unpleasant sounds on its individual outputs during calibration. Unplug them first {smp-arman}
+
+@smp-trlost
+fix: Hold WRITE and press PTN SELECT to save the pattern. Hold WRITE and press KIT to save the kit {smp-tr8ref}
+fix: A backup does not include a pattern or kit you are still editing. Save first {smp-tr8ref}
+
+@smp-otcard
+why: The project lives in the box while you work. Syncing copies it to the card {smp-otman}
+fix: FUNC + PROJ is the quick save. It writes a saved state you can reload to {smp-otman}
+stop: Never switch it off or eject while CARD STATUS blinks. Data is being written {smp-otman}
+
+@smp-otdemo
+why: Bent or missing pins stop the slot from telling the box that a card is there {smp-elotfaq}
+fix: Take a photo of the slot and zoom in. It is easier than looking {smp-elotfaq}
+fix: The factory sounds are a download from your Elektron account for the MKII. Owners of the first version ask Elektron support {smp-elotfaq}
+stop: Damaged pins are a repair. Elektron asks you to contact support {smp-elotfaq}
+
+@smp-otbatt
+why: Part of its memory is kept alive by a battery. The empty reset clears that memory and leaves the card alone, so the card is the safe place {smp-otman}
+stop: The battery sits on a circuit board under the top panel. Leave it to a repair shop {smp-elotfaq}
+
+@smp-404prot
+why: The lock works on a whole bank. It stops copying, editing over and deleting {smp-404ps}
+fix: Banks F to J: press the bank button twice so it blinks, then do the same steps {smp-404ps}
+
+@smp-404sdun
+fix: Do not switch off or pull the card while it says Working... It says Operation Completed! when it is done {smp-404fmt}
+
+@smp-404stor
+fix: Backup: card in, SHIFT + pad 13, BACKUP, pick a number from 01 to 64. The same number on the card is written over {smp-404bk}
+fix: Internal Storage Full! is a different message. That one only wants you to delete data {smp-404e}
+
+@smp-trsys
+fix: Hold CLEAR while you switch it on to reach the reset menu {smp-tr8ref}
+stop: Do not switch off until it says it is complete {smp-tr8ref}
+
+@smp-trsd
+also: Read Error! :: The card is loose or the file is damaged :: Push the card in again. If one file still fails, do not use it {smp-tr8ref}
+also: Write Error! :: The card is loose or its format is wrong :: Push it in again, then format it in the TR-8S. That erases it {smp-tr8ref}
+also: The card lock is on :: You can load but not save :: Slide the switch on the side of the card away from LOCK {smp-tr8ref}
+
+@smp-e2card
+also: Card Error :: The message is on the screen :: Korg says the card is damaged. Back up its files on a computer, then format it in the Electribe {smp-e2}
+also: Protected :: You can read but not save :: Slide the card's lock switch to unlock {smp-e2}
+
+@smp-koerr
+why: Teenage Engineering lists all three as file system errors whose cure is a format {smp-133sys}
+fix: The screen shows FMT for about 10 seconds, then it starts empty {smp-133er}
+stop: Do not do this at the show if you can play from something else. Nothing on it survives {smp-133er}
+
+@smp-kolock
+why: Lock mode is there so nobody can change your set. Changes work until the restart, then they are gone {smp-133sys}
+
+@smp-ctsave
+why: It is meant for shows, so you cannot save over a set by accident {smp-ctman}
+
+@smp-ctbad
+stop: Bootloader mode is not the cure. Novation says to use it only when its support team tells you to {smp-ctman}
+
+@smp-opzsave
+why: Holding PROJECT while you switch on also starts manual save mode. The guide suggests it for lending the unit to friends {smp-opzpj}
+fix: Hold PROJECT and minus to go back to the last snapshot. It replaces everything since then {smp-opzpj}
+
+@smp-rcfull
+also: NOT EMPTY :: You are saving onto a memory that already holds a phrase :: Clear it or pick an empty one {la-rc505}
+also: TOO BUSY :: Loop effects on a track that runs much slower than it was recorded :: Go back to the recorded tempo, or save {la-rc505}
+see: la-lpmem
+
+@smp-404pow
+why: It runs from the first of these it finds: the DC jack, USB, batteries {smp-404pw}
+fix: Roland does not promise that every USB charger, computer or power bank works. Test yours at home {smp-404usb}
+fix: Six AA last about 2.5 hours alkaline, 3.5 hours rechargeable {smp-404bat}
+stop: Switch it off and unplug everything before you change batteries {smp-404bat}
+
+@smp-mpclive
+why: It is there so the unit does not switch on in a bag and drain itself {smp-mpcman}
+fix: The setting has Never, When On Battery and Always {smp-mpc3}
+fix: The charging light sits behind the vent on the back. It goes off when the battery is full or the mains is out {smp-mpcman}
+
+@smp-mpcupd
+fix: Match the numbers on the adapter with the numbers printed at the power input on the back {smp-mpcfw}
+fix: Unplug all other USB and MIDI gear first {smp-mpcfw}
+stop: Akai says do not update to cure a unit that will not power on, has audio trouble or shows strange graphics. Contact support {smp-mpcfw}
+
+@smp-mpcstuck
+stop: A broken update can be hard to recover, and now and then impossible. Do not update on the day of a show {smp-mpcfw}
+
+@smp-mpclag
+why: Akai says some of the newer instruments are the heaviest things the box has ever run {smp-mpc1}
+also: Storage or memory is nearly full :: The same screen shows RAM and drives :: Remove what you do not use {smp-mpc1}
+
+@smp-moveoff
+fix: The normal way on Move: press the power button, then press the wheel. On Push hold power for three seconds {smp-move} {smp-push3}
+fix: If the battery runs out, both save the current Set and shut down by themselves {smp-move} {smp-push3}
+
+@smp-pushdim
+fix: In Standalone mode its battery lasts about 2.5 hours. A battery icon shows below 7 percent {smp-push3}
+
+@smp-mgblank
+stop: Moog's next step after the firmware is inside the case. Leave that to a repair shop {smp-mgblank}
+
+@smp-sp16off
+fix: The USB STOP button is lit while it is in standby {smp-sp16}
+fix: If the screen reacts in the wrong place, UTILITY has a touch panel calibration {smp-sp16}
+
+@smp-eurorev
+why: The socket has a gap that takes the nose on the plug. Doepfer says to check where the red wire points and not to connect the module if it is wrong {smp-doeb}
+stop: Do not swap modules with the power on, and do not open the supply {smp-doeb}
+
+@smp-eurotrig
+why: Doepfer treats anything above about 3 V as on, and anything below 1 V as off {smp-doet}
+
+@smp-eurocv
+fix: Pedal 1 is outputs 5 and 6. Pedal 2 is outputs 7 and 8 {smp-push3}
+
+@tab-call
+why: Pressing the side button once only stops the ring. The caller hears it ring until voicemail. Two quick presses decline the call. {tab-gcall}
+fix: In some countries a declined call is cut off and does not go to voicemail. {tab-gcall}
+see: tab-ipadring
+
+@tab-focus
+why: A Focus blocks by person and by app. Anything left on the allowed list still makes a sound. {tab-gfoc}
+fix: Press the Action button on iPhone 15 and later, or flip the side switch on older ones, so ringtones are off too. {tab-djprep}
+fix: The Focus copies to other devices on the same Apple Account when Share Across Devices is on. {tab-gsetf}
+
+@tab-through
+why: Emergency Bypass lets one contact ring even when the phone is silenced. {tab-gfoc}
+also: Time Sensitive Notifications are on :: It is an app and not a person :: Turn them off in that Focus {tab-djprep}
+
+@tab-aalert
+why: Each mode has its own filters for people, apps, and alarms and other sounds. Names can differ by phone. {tab-dnd}
+fix: djay's guide sets People and Apps to None, and turns off media and touch sounds. {tab-djprep}
+fix: Samsung and Pixel phones can turn it on by themselves when the DJ app opens, with Routines. {tab-djprep}
+
+@tab-callapp
+why: On Wi-Fi the phone is feeding the decks. When another app takes over, iOS decides how much rekordbox may do. {tab-rbdj}
+fix: Set up a Focus before you link, so calls do not show. {tab-djprep}
+
+@tab-novol
+why: The buttons move whatever is playing. With nothing playing, they move the ringer and alerts. {tab-gvol}
+also: Android is sending the sound to another device :: Open the volume menu and look under Media volume :: Tap Play media to {tab-avol}
+see: tab-wrongbt
+
+@tab-limit
+why: Reduce Loud Audio pulls the headphone level down when it goes over the number you set. {tab-hsafe}
+fix: Drag the slider in the same menu if you want to keep it on. {tab-gvol}
+stop: It is there to protect your ears. Put it back on before you use the phone with headphones again. {tab-hsafe}
+
+@tab-spklimit
+fix: Screen Time can lock this setting. The place is Screen Time > Content & Privacy Restrictions > Speaker Volume Limit. The person who set it has to change it. {tab-gvol}
+
+@tab-autodown
+why: Apple counts seven days of listening. The example it gives is over 80 dB for 40 hours in a week. After the alert, the next headphones you connect start at a lower level. {tab-hsafe}
+fix: Some countries do not let you turn the alerts off. Check the level each time you plug in. {tab-hsafe}
+
+@tab-balance
+also: Dirt in the earbud or the port :: A second pair sounds right on both sides :: Clean or replace the first pair {tab-hpfix}
+stop: If a second pair has the same dead side, the phone needs service. {tab-hpfix}
+
+@tab-songvol
+why: Sound Check evens out Apple Music. Spotify calls it volume normalization, and has Loud, Normal and Quiet levels. {tab-gsq tab-spvol}
+fix: Spotify's Loud setting has less difference between soft and loud parts. {tab-spvol}
+
+@tab-eqon
+why: On Android phones with their own equalizer, a change in Spotify also changes the sound of other apps. {tab-speq}
+fix: Samsung's Adapt sound is tuned to one person's hearing test. Turn it off when the phone feeds a PA. {tab-ssep}
+
+@tab-lowq
+why: Low quality on Spotify is about 24 kbit/s. Very high is about 320. {tab-spaq}
+fix: There is one setting for Wi-Fi, one for mobile data and one for downloads. Check all three. {tab-spaq}
+
+@tab-wrongbt
+why: Android lets you pick the output when more than one Bluetooth device is paired. {tab-avol}
+fix: On an iPhone you can also change it from the lock screen or Control Center while the song plays. {tab-gbt}
+see: tab-connect
+
+@tab-two
+why: Sony's guide for the SRS-XG300 says the first phone may keep playing after you press play on the second. Stopping the first one clears it. {tab-mp}
+
+@tab-third
+why: On the Sony SRS-XG300, a third device pushes one of the two off. The one used last for music or a call stays. {tab-mp}
+
+@tab-btlate
+why: djay's maker says Bluetooth and AirPlay always add delay, on every platform. {tab-djlat}
+fix: Use wired headphones, a USB-C or Lightning audio output, or a controller with sound built in. {tab-djlat}
+fix: On an iPhone or iPad, turn off Low Power Mode as well. {tab-djlat}
+
+@tab-btcue
+fix: Split Output sends the mix down one side of the cable and the cue down the other. Both are mono. {tab-djbt}
+fix: An iPad can also send the mix out by HDMI with Apple's Digital AV Adapter, and the cue to its headphone socket. {djay-audio}
+also: The controller is on Bluetooth :: The buttons work and it has no sound :: Bluetooth on a controller carries buttons only. Use the USB cable {tab-djbt}
+
+@tab-btpair
+fix: On the phone: Settings > Connected devices > Saved devices, tap the gear by the name, Forget. {tab-abtfix}
+fix: Clear old phones out of the speaker the way its manual says, then pair from the start. {tab-abtfix}
+
+@tab-sepapp
+why: The setting only works when the device you pick is not the phone's main output. {tab-ssep}
+
+@tab-loose
+fix: Restart the phone if a clean port and a second pair change nothing. {tab-hpfix}
+stop: If the second pair fails too, contact Apple. {tab-hpfix}
+
+@tab-fake
+why: Apple lists a dirty or damaged port, a faulty accessory, and a charger that is not made for these devices. {tab-wontchg}
+fix: Certified Lightning accessories have the MFi badge on the box. A fake can get very hot or damage the phone. {tab-ipchg}
+
+@tab-both
+why: djay will not list a controller that is short of power. {tab-djhw}
+fix: Full-size controllers often will not run from a small adapter with no power input. Use the controller's own charger as well. {tab-djhw}
+
+@tab-drain
+fix: Turn the screen brightness down and close what you do not need. {tab-slow djay-drop}
+also: It is charging through a keyboard :: The charger is not in the iPad :: Use a Magic Keyboard with its own charger, or go straight to the wall {tab-pchg}
+
+@tab-80
+why: The phone holds at 80 percent when it expects a long time on the charger, or when the battery is too warm. {tab-wontchg}
+fix: It starts again when the temperature drops. {tab-wontchg}
+
+@tab-aslow
+also: Dirt in the port :: You can see lint on the contacts :: Turn it off and blow gently. A repair shop cleans the rest {tab-schg}
+stop: Stop using a charger or cable with damage you can see. {tab-schg}
+
+@tab-usbstick
+why: iPhones read a drive only if it has one data partition. {tab-gext}
+fix: Lightning models need Apple's camera adapter or card reader. {tab-gext}
+fix: Look in the Files app under Browse, Locations. {tab-gext}
+
+@tab-lock
+why: The screen dims and locks when nobody looks at it or touches it for a while. {tab-gdisp}
+fix: A tablet in Guided Access has a lock time of its own. {tab-guided}
+see: tab-kiosk2
+
+@tab-sleepapp
+why: Deep sleeping apps never run in the background. Sleeping apps may. {tab-ssleep}
+fix: Check that the app is not on the Deep sleeping list, then add it to Never sleeping. {tab-ssleep}
+fix: Samsung's steps differ by country and model. Search Settings for Background usage limits. {tab-ssleep}
+
+@tab-saver
+fix: For djay on Android, also set Settings > Apps > djay > Battery to Unrestricted. {djay-drop}
+
+@tab-hot
+why: Apple rates iPhones and iPads for rooms from 0 to 35 C (32 to 95 F). Past that they slow down, dim and stop charging. {on-ap-temp}
+fix: In djay, pause heavy screen effects if you use video. {djay-drop}
+see: on-phone-hot
+
+@tab-full
+why: Offloading removes the app and keeps its documents. Deleting removes both. {tab-store}
+stop: Do not delete a DJ app to make room. Its music and cue points can go with it. {tab-store}
+
+@tab-frozen
+fix: On a phone with a Home button older than iPhone 8 the buttons are different. See the row. {tab-dead}
+stop: If it does not come back, charge it for an hour, then get it serviced. {tab-dead}
+
+@tab-gap
+why: Gapless only removes silence. Crossfade overlaps two songs. Automix mixes, on some Spotify playlists only. {tab-spcf}
+
+@tab-xfade
+why: AutoMix needs an Apple Music subscription. Without one you only get Crossfade. {tab-trans}
+fix: With Crossfade, drag the slider to set the seconds. {tab-trans}
+
+@tab-explicit
+why: Songs marked explicit are gray, will not play and are skipped. {on-sp-expl}
+fix: If the music is playing on another device by Spotify Connect, the change starts with the next song. {on-sp-expl}
+
+@tab-amdl
+why: Adding a song puts it in the library. It still streams until you download it. {tab-goff}
+fix: See what is on the phone under Library > Downloaded. {tab-goff}
+see: on-ph-nosignal
+
+@tab-ytdl
+why: YouTube checks from time to time that the video is still allowed. If it is not, the download is removed. {tab-ytoff}
+fix: YouTube Music has its own limit of 30 days. {tab-ytm}
+
+@tab-connect
+why: Spotify can control any device signed in to the account. A speaker used on a shared network can show up too. {tab-spconn}
+fix: Remove one you do not know: tap the three dots by its name, Log out of this device. {tab-spconn}
+
+@tab-noconn
+fix: Paused for more than 10 minutes, it may need connecting again. {tab-spconn}
+fix: If the speaker is on another Wi-Fi and you are signed in on it, turn Local device visibility off. {tab-spconn}
+
+@tab-airdrop
+fix: On iOS 17 or later, hold the two phones together. {tab-airdrop}
+fix: To send a song file, open the Files app, tap More, Select, pick it, then Share, AirDrop. {tab-airdrop}
+fix: The other person has to tap Accept. {tab-airdrop}
+
+@tab-qshare
+why: Older phones call it Nearby Share. It works on Android 6 and later, Chromebooks and some Windows PCs. {tab-quick}
+fix: Search Settings for Quick Share if you do not find it in the Share menu. {tab-quick}
+
+@tab-cross
+why: As of December 2026, Google lists Pixel 8a and later, and certain Samsung, Oppo, OnePlus, Vivo, Xiaomi, Honor, Transsion and Motorola phones. {tab-quick}
+fix: With the QR code the file goes by the internet. In a basement with no signal it will not work. {tab-quick}
+
+@tab-big
+fix: Mail Drop does not use up iCloud storage. {tab-maildrop}
+fix: The link can stop working early if too many people download it. {tab-maildrop}
+
+@tab-wa
+why: The HD choice in WhatsApp still squeezes the video. Sending it as a document does not. {tab-waorig}
+fix: The other person sees no preview. They tap the file to open it. {tab-waorig}
+
+@tab-chat
+fix: Local files in Spotify: Settings and privacy > Apps and devices > Local audio files, on. They show in Your Library under Local Files. {tab-sploc2}
+fix: If the Spotify folder is missing from On My iPhone, restart Spotify. {tab-sploc2}
+fix: The [File] choice in rekordbox came with version 4.4.0. {tab-rbhint}
+
+@tab-fmt
+why: Android's list has AAC, MP3, FLAC, Opus, Vorbis, MIDI and WAV. A phone maker or an app can add more. {tab-afmt}
+fix: WAV on that list is 8 and 16 bit. Ask for 16 bit. {tab-afmt}
+
+@tab-memo
+why: Voice Memos carries on while you use another app, until that app plays sound. {tab-recg}
+fix: Set the level by moving the phone closer or farther away. {tab-recg}
+fix: An outside mic or audio interface made for iPhone can record in stereo. {tab-recg}
+
+@tab-nodev
+why: Without full power the controller does not show up in djay at all. {tab-djhw}
+fix: Lightning devices need Apple's Lightning to USB 3 Camera Adapter. USB-C ones need the AV Multiport adapter or a hub with its own power. {tab-djhw}
+fix: Check the controller is on djay's list for iPhone and iPad. The lists differ by system. {tab-djhw}
+also: Old firmware in the controller :: Cable and power are good :: Update it from a Mac or Windows laptop {tab-djhw}
+
+@tab-anodev
+fix: If the question never comes up, reset the USB permission under Settings > Apps > Special Access > USB. {tab-djhw}
+fix: Use the controller's own charger, or a cable that takes power from a second plug. {tab-djhw}
+
+@tab-driver
+why: Phones and tablets do not let you add a driver. A controller that needs one can light up and still do nothing. {tab-djhw}
+
+@tab-rbpow
+why: AlphaTheta says to put power into the controller first, then connect the phone. {tab-rbdj}
+also: The battery pack switched itself off :: It works, then dies while it is quiet :: Use one without power saving {tab-rbdj}
+fix: The DDJ-GRV6 can skip the charger if the phone gives enough power. {tab-rbdj}
+
+@tab-rbspk
+why: The setting sends the main mix to the phone's speaker for quick practice. The mic on the controller is not heard from the phone either. {tab-rbdj}
+
+@tab-rbusba
+why: From version 3 the link moved to the deck's USB-B or USB-C port so it can carry WAV, AIFF, FLAC and ALAC. {tab-rbtr}
+fix: Not every deck takes a cable. The CDJ-2000NXS, XDJ-1000 and XDJ-700 link by Wi-Fi or a network adapter. {tab-rbdj}
+fix: Lightning phones need a Lightning to USB A adapter and an A-B or A-C cable. {tab-rbdj}
+
+@tab-rbwifi
+fix: A firewall can also block it. Use the booth's own router and not the guest Wi-Fi. {tab-rbtr}
+fix: Hold the phone upright. The connect button shows in portrait. {tab-rbdj}
+
+@tab-rbsec
+why: rekordbox 4.6.36 warns when a deck does not have the fix for a security hole in PRO DJ LINK. {tab-rbtr}
+fix: Cancel stops file sharing, so you cannot load songs from the phone. {tab-rbtr}
+fix: Update the firmware on the decks before the next night. {tab-rbtr}
+stop: If a name on the screen is not your gear, find it before you go on. {tab-rbtr}
+
+@tab-grayrb
+why: The list synced and the song did not. {tab-rbhint}
+fix: The phone and the laptop need the same Wi-Fi. On the phone tap [Connect to rekordbox (Mac/Win)], held upright. {tab-rbhint}
+
+@tab-rbrec
+fix: Set the format before you start. Without a plan it records in AAC at 64 kbps only. {tab-rband}
+
+@tab-serneed
+fix: Serato gives a list of over 120 controllers it takes. Some need a paid license. {tab-serios}
+
+@tab-seroff
+why: You need the internet to sign in and start the license. After that, files play without it. {tab-serios}
+fix: Cue points come across with the songs. {tab-seri}
+fix: For a long set, charge by MagSafe or a powered USB-C adapter. {tab-serios}
+
+@tab-nics
+why: Only controllers that need no driver work with an iPhone or iPad. {tab-nic}
+fix: The S5, S8 and Z2 work with an iPad as a sound card only. The app does not see their knobs. {tab-nic}
+
+@tab-kiosk
+fix: On an iPhone press the side button three times. With a Home button, press that. {tab-guided}
+fix: In Session Settings you can turn off the volume buttons, motion and touch. Circle a part of the screen to block only that. {tab-guided}
+stop: Emergency calls and Crash Detection do not work in Guided Access. Do not use it on somebody's own phone. {tab-guided}
+
+@tab-kioskvol
+fix: On iOS 18 or earlier, press twice, not three times, to pause it. {tab-guided}
+fix: Only the person with the passcode, or their face or finger, can end it. {tab-guided}
+
+@tab-aunpin
+fix: With two buttons, hold Back and Home. {tab-pin}
+
+@tab-hotold
+fix: Turn on Allow Others to Join. If there is a Maximize Compatibility switch, try it on. It can slow the link. {tab-hotfix}
+fix: Neither device can be in Airplane Mode. {tab-hotfix}
+stop: If the hotspot is gray, ask the carrier. Some plans do not include it. {tab-hotfix}
+
+@tab-ipadring
+why: Calls ring on devices near the iPhone, on the same Wi-Fi and the same Apple Account. {tab-gother}
+
+@tab-black
+also: Low battery sign on the screen :: It shows a battery and nothing else :: Charge for 30 minutes or until it starts {tab-dead}
+fix: iPhone 7: hold the side button and volume down. 6s and older: hold Home and the side or top button. {tab-dead}
+stop: Nothing after an hour on a good charger means service. {tab-dead}
+
+@tab-swet
+why: The phone stops charging so the wet port does not corrode. Damp air can set it off with no spill. {tab-swet}
+fix: The water can be in the cable. Try a dry one. {tab-swet}
+fix: A wireless charger still works. {tab-swet}
+stop: Do not charge it by cable while it is wet, and do not hold the plug with wet hands. {tab-schg}

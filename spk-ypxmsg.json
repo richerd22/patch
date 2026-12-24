@@ -1,0 +1,122 @@
+[
+ {
+  "id": "spk-px-01",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-01",
+  "number": "01 to 06",
+  "message": "SYSTEM ERROR",
+  "what_to_do": "Off, wait six seconds or more, on. Yamaha's next step is to initialize the memory, which wipes the settings. Then the dealer",
+  "sources": [
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-px-07",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-07",
+  "number": "07, 08",
+  "message": "SP PRESET DATA LOST, WRONG SP PRESET DATA",
+  "what_to_do": "Load the speaker preset file again from a USB stick",
+  "sources": [
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-px-20",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-20",
+  "number": "20",
+  "message": "OUTPUT CURRENT OVER",
+  "what_to_do": "Short, or too much load. Check speakers and cables",
+  "sources": [
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-px-21",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-21",
+  "number": "21",
+  "message": "AMP TEMP TOO HIGH",
+  "what_to_do": "Turn down. Move load off channel A. Check the fan for dirt",
+  "sources": [
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-px-22",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-22",
+  "number": "22 to 25",
+  "message": "LIMITED BY OVERHEAT, MUTED BY OVERHEAT",
+  "what_to_do": "Turn down and check the fan for dirt",
+  "sources": [
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-px-26",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-26",
+  "number": "26, 27",
+  "message": "POWER SUPPLY TEMP TOO HIGH",
+  "what_to_do": "Stop using it, or turn it down. Check the fan",
+  "sources": [
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-px-33",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-33",
+  "number": "33",
+  "message": "SPEAKER IMPEDANCE TOO LOW",
+  "what_to_do": "Too many speakers on the channel, a damaged speaker, or a bad cable",
+  "sources": [
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "spk-px-50",
+  "url": "https://patch.cold.fyi/speaker-amp-lights/#spk-px-50",
+  "number": "50 to 58",
+  "message": "USB messages",
+  "what_to_do": "Use a stick formatted FAT32 or FAT16. Do not pull it while the USB light flashes",
+  "sources": [
+   {
+    "title": "Yamaha: PX series reference manual",
+    "url": "https://data.yamaha.com/files/download/other_assets/8/792728/px10_en_rm_f0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]
