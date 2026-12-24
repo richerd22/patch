@@ -1,0 +1,31 @@
+[
+ {
+  "id": "walk-back",
+  "title": "Walk it back, one stage at a time",
+  "kind": "tree",
+  "chapter": "master-knob",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/walk-back.json",
+  "url": "https://patch.cold.fyi/master-knob/#walk-back"
+ },
+ {
+  "id": "master-knob",
+  "title": "The same walk, flat",
+  "kind": "table",
+  "chapter": "master-knob",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/master-knob.json",
+  "url": "https://patch.cold.fyi/master-knob/#master-knob"
+ }
+]

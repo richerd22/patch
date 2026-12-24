@@ -1,0 +1,216 @@
+[
+ {
+  "id": "master-down",
+  "url": "https://patch.cold.fyi/master-knob/#master-down",
+  "symptom": "Meters are moving on the mixer, nothing from the PA",
+  "likely_cause": "Master knob or fader is down, or the master is muted",
+  "first_try": "Bring the master up slowly",
+  "next_try": "Check for a master mute, then the volume on the amps or powered speakers",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "master-att",
+  "url": "https://patch.cold.fyi/master-knob/#master-att",
+  "symptom": "The PA is much quieter than the meters suggest",
+  "likely_cause": "An output attenuator is set in the mixer's menu. On a DJM it is [ATT.] under [MASTER OUT]",
+  "first_try": "Open the Utility settings and read the [ATT.] value",
+  "next_try": "Set it back if nobody can say why it is there",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "AlphaTheta: DJM-V5 instruction manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/AlphaTheta_DJM-V5_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-250MK2 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/642661-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wrong-output",
+  "url": "https://patch.cold.fyi/master-knob/#wrong-output",
+  "symptom": "Master is up, meters are up, the PA is silent",
+  "likely_cause": "The PA cable is in the monitor or booth output, or the two were swapped",
+  "first_try": "Follow the cable from the mixer's master output by hand",
+  "next_try": "Swap it back with the amps off",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "channel-input",
+  "url": "https://patch.cold.fyi/master-knob/#channel-input",
+  "symptom": "One channel dead, the rest fine",
+  "likely_cause": "The input selector on that channel is on the wrong input",
+  "first_try": "Set the selector to the source in use",
+  "next_try": "Clean and reseat the plugs, then try the source on another channel",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-250MK2 operating instructions",
+    "url": "https://imagescdn.juno.co.uk/manual/642661-01U.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "channel-trim",
+  "url": "https://patch.cold.fyi/master-knob/#channel-trim",
+  "symptom": "Channel meter barely moves",
+  "likely_cause": "Input level or trim is down",
+  "first_try": "Turn the trim up until the peaks sit around 0 dB",
+  "next_try": "If the trim changes nothing, check the source is on the right input type, line or phono",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "crossfader-side",
+  "url": "https://patch.cold.fyi/master-knob/#crossfader-side",
+  "symptom": "Channel meter moves, the master meter does not",
+  "likely_cause": "Crossfader is over on the other side",
+  "first_try": "Move the crossfader to the centre",
+  "next_try": "Set the crossfader assign switch for the channel to THRU",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "eq-killed",
+  "url": "https://patch.cold.fyi/master-knob/#eq-killed",
+  "symptom": "Channel plays, very faint or missing a whole band",
+  "likely_cause": "EQ knobs left all the way down",
+  "first_try": "Put the EQ knobs in the centre",
+  "next_try": "Check the filter or color knob is centred too",
+  "sources": [
+   {
+    "title": "Allen & Heath: Xone:23 user guide",
+    "url": "https://www.adorama.com/col/productManuals/AHXONE23.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "source-stopped",
+  "url": "https://patch.cold.fyi/master-knob/#source-stopped",
+  "symptom": "No channel meter at all, the deck looks like it is playing",
+  "likely_cause": "The cable between the deck and the mixer",
+  "first_try": "Reseat both ends",
+  "next_try": "Swap the cable with the deck next to it",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "power-loose",
+  "url": "https://patch.cold.fyi/master-knob/#power-loose",
+  "symptom": "A box has no lights at all",
+  "likely_cause": "A detachable power cable has worked loose",
+  "first_try": "Push the power cable home at the back of the unit",
+  "next_try": "Check the strip's switch and its own small breaker",
+  "sources": [
+   {
+    "title": "Yamaha: Live sound troubleshooting tips, part 1",
+    "url": "https://hub.yamaha.com/proaudio/livesound/live-sound-troubleshooting-tips-part-1",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "turn-off-on",
+  "url": "https://patch.cold.fyi/master-knob/#turn-off-on",
+  "symptom": "A deck or mixer is doing something that makes no sense",
+  "likely_cause": "The unit is in a bad state",
+  "first_try": "If nothing is playing through it, turn it off and on again",
+  "next_try": "If it comes back, stop using it and get it serviced",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]
