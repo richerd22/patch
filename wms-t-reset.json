@@ -1,0 +1,77 @@
+[
+ {
+  "id": "wms-z-glx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-glx",
+  "model": "Shure GLX-D+ receiver",
+  "how": "Hold link while turning it on until RE shows",
+  "what_goes": "Gain and locks go back to default. The mic must be linked again",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-z-qlxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-qlxd",
+  "model": "Shure QLX-D receiver",
+  "how": "From the home screen hold enter and press menu, press menu to the reset screen, then enter",
+  "what_goes": "Factory settings come back",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-z-ulxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-ulxd",
+  "model": "Shure ULX-D receiver",
+  "how": "DEVICE UTILITIES, SYSTEM RESET, RESTORE, DEFAULT SETTINGS",
+  "what_goes": "The receiver's current settings",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-z-g4",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-g4",
+  "model": "Sennheiser ew 100 G4 transmitter",
+  "how": "Advanced, Reset",
+  "what_goes": "Everything but the pilot tone and the U bank",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-z-dji",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-dji",
+  "model": "DJI Mic 2",
+  "how": "Factory Reset in the receiver settings",
+  "what_goes": "All settings on the receiver. It restarts",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 user manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

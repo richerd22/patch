@@ -1,0 +1,86 @@
+[
+ {
+  "id": "tlk-far1",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-far1",
+  "ask": "Is the mic button in the call showing a line through it?",
+  "yes": "Unmute it",
+  "no": "go to tlk-far2: Look at the mic it uses",
+  "sources": [
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-far2",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-far2",
+  "ask": "Is the call set to the input your desk feeds, and not the laptop's own mic?",
+  "yes": "go to tlk-far3: Look at the permission",
+  "no": "Pick the right one in the call's audio settings",
+  "sources": [
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Zoom Community: hybrid meeting audio",
+    "url": "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-far3",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-far3",
+  "ask": "Is the app allowed to use the microphone in the computer's privacy settings?",
+  "yes": "go to tlk-far4: Look at the feed",
+  "no": "Switch it on, close the app and open it again",
+  "sources": [
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: fix microphone problems",
+    "url": "https://support.microsoft.com/en-us/windows/fix-microphone-problems-5f230348-106d-bfa4-1db5-336f35576011",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: control access to the microphone on Mac",
+    "url": "https://support.apple.com/guide/mac-help/control-access-to-the-microphone-on-mac-mchla1b1e1fe/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-far4",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-far4",
+  "ask": "Does the computer's input meter move when someone talks into a room mic?",
+  "yes": "The room side works. Make a test call in the app",
+  "no": "Check the cable from the desk and the input volume",
+  "sources": [
+   {
+    "title": "Microsoft: fix microphone problems",
+    "url": "https://support.microsoft.com/en-us/windows/fix-microphone-problems-5f230348-106d-bfa4-1db5-336f35576011",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

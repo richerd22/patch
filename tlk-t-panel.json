@@ -1,0 +1,286 @@
+[
+ {
+  "id": "tlk-pn-howl",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-howl",
+  "symptom": "Panel rings when all the mics are open",
+  "likely_cause": "Every open mic brings it closer to feedback",
+  "first_try": "Mute the mics nobody is using",
+  "next_try": "From four mics up, use an automatic mixer",
+  "sources": [
+   {
+    "title": "Shure: automatic mixers, when you need them",
+    "url": "https://www.shure.com/en-US/insights/automatic-microphone-mixers-when-your-need-them",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Eight open mics bring in 9 dB more room noise than one. An automatic mixer opens the mic that is spoken into and turns the others down."
+  ],
+  "other_causes": [
+   {
+    "cause": "One voice sounds hollow",
+    "how_to_tell": "Two mics pick up the same person",
+    "what_to_do": "Mute the one next to them"
+   }
+  ],
+  "see_rows": [
+   "ms-sp-hug",
+   "mi-feedback"
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-US/insights/automatic-microphone-mixers-when-your-need-them"
+  ]
+ },
+ {
+  "id": "tlk-pn-goose",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-goose",
+  "symptom": "Table mic is faint or picks up the speakers",
+  "likely_cause": "It is too far from the mouth or aimed wrong",
+  "first_try": "Tip 15 to 30 cm (6 to 12 in) from the talker, aimed at them",
+  "next_try": "Point it away from the loudspeaker. Keep the foam on",
+  "sources": [
+   {
+    "title": "Shure: MX412 MX418 gooseneck guide",
+    "url": "https://pubs.shure.com/view/guide/MX400/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It has been muted at the mic",
+    "how_to_tell": "S and D models have a mute button and a light",
+    "what_to_do": "Press it"
+   }
+  ],
+  "see_rows": [
+   "ms-sp-lect",
+   "ms-sp-two"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/MX400/en-US.pdf"
+  ]
+ },
+ {
+  "id": "tlk-pn-man",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-man",
+  "symptom": "SCM820 howls after switching to Manual",
+  "likely_cause": "Manual opens every mic to full gain",
+  "first_try": "Go back to Classic",
+  "next_try": "Extreme gives the most gain before feedback",
+  "sources": [
+   {
+    "title": "Shure: SCM820 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM820/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Manual turns the automixer off. All the mics are open at once."
+  ],
+  "see_rows": [
+   "tlk-pn-howl"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SCM820/en-US.pdf"
+  ]
+ },
+ {
+  "id": "tlk-pn-ring",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-ring",
+  "symptom": "SCM820 channel is silent, its status light is solid red",
+  "likely_cause": "The channel is muted",
+  "first_try": "Press and hold the channel knob",
+  "next_try": "Not red: check cable, gain, and phantom for a condenser mic",
+  "sources": [
+   {
+    "title": "Shure: SCM820 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM820/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The whole mix is muted",
+    "how_to_tell": "The mix light is red too",
+    "what_to_do": "Press and hold the mix knob"
+   },
+   {
+    "cause": "The input is too hot",
+    "how_to_tell": "The light flickers red and the sound is rough",
+    "what_to_do": "Turn the input down"
+   }
+  ],
+  "see_rows": [
+   "tlk-pn-lock"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SCM820/en-US.pdf"
+  ]
+ },
+ {
+  "id": "tlk-pn-lock",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-lock",
+  "symptom": "SCM820 front panel does nothing, lockout light red",
+  "likely_cause": "The panel is locked",
+  "first_try": "Hold the rear lockout button for 5 seconds",
+  "next_try": "Untick Hardware Lockout in its web page",
+  "sources": [
+   {
+    "title": "Shure: SCM820 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM820/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-pn-dark",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-dark",
+  "symptom": "SCM820 is on, only its power light is lit",
+  "likely_cause": "No Lights Mode is on",
+  "first_try": "Untick it in Preferences in its web page",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure: SCM820 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM820/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-pn-410",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-410",
+  "symptom": "SCM410 opens mics when nobody talks",
+  "likely_cause": "Noise sets it off, such as a call on a speaker",
+  "first_try": "Put a spare mic by the noise, on a muted channel of its own",
+  "next_try": "An installer wires the mute on the rear logic connector",
+  "sources": [
+   {
+    "title": "Shure: SCM410 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM410/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A mic stays open when everyone stops talking",
+    "how_to_tell": "It is the last one used",
+    "what_to_do": "That is normal. Last Mic Lock-On keeps the room sound steady"
+   }
+  ],
+  "see_rows": [
+   "tlk-pn-howl"
+  ],
+  "more_to_try": [
+   "Raise that channel's gain just past the point where the noise stops opening the other mics. Too high, and talkers may not open theirs."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SCM410/en-US.pdf"
+  ]
+ },
+ {
+  "id": "tlk-pn-cube",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-cube",
+  "symptom": "Catchbox light is orange, no sound",
+  "likely_cause": "It is not paired with the Hub",
+  "first_try": "Press and hold the pairing button for 10 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Catchbox: Plus user manual page",
+    "url": "https://catchbox.com/user-manuals/catchbox-plus",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Green is on and paired. Orange is on and not paired. Orange blinking is looking for the Hub."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is muted on its charger",
+    "how_to_tell": "It is still on the base",
+    "what_to_do": "Take it off"
+   }
+  ],
+  "see_rows": [
+   "tlk-pn-cflat"
+  ],
+  "more_sources": [
+   "https://catchbox.com/user-manuals/catchbox-plus"
+  ]
+ },
+ {
+  "id": "tlk-pn-cflat",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-cflat",
+  "symptom": "Catchbox Cube will not charge on its base",
+  "likely_cause": "It is off center, or very flat",
+  "first_try": "Put it fully on the base, capsule in its cover",
+  "next_try": "Take the capsule out and charge it by USB-C for 1 to 2 hours",
+  "sources": [
+   {
+    "title": "Catchbox: Plus user manual page",
+    "url": "https://catchbox.com/user-manuals/catchbox-plus",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The capsule alone will not charge on the base. A full charge takes 6 hours and lasts 22."
+  ],
+  "see_rows": [
+   "tlk-pn-cblink"
+  ],
+  "more_sources": [
+   "https://catchbox.com/user-manuals/catchbox-plus"
+  ]
+ },
+ {
+  "id": "tlk-pn-cblink",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-cblink",
+  "symptom": "All the lights on the Catchbox Cube blink",
+  "likely_cause": "It may be too hot",
+  "first_try": "Take the capsule out of the cover and let it cool",
+  "next_try": "Keep the room below 30 C (86 F)",
+  "sources": [
+   {
+    "title": "Catchbox: Plus user manual page",
+    "url": "https://catchbox.com/user-manuals/catchbox-plus",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-pn-throw",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-throw",
+  "symptom": "Throwing the Catchbox into the crowd",
+  "likely_cause": "-",
+  "first_try": "Tell people first. Never at a head, never over 5 m (16 ft)",
+  "next_try": "Turn it upside down before you throw. The capsule must stay in",
+  "sources": [
+   {
+    "title": "Catchbox: Plus user manual page",
+    "url": "https://catchbox.com/user-manuals/catchbox-plus",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-pn-cube"
+  ],
+  "when_to_stop": [
+   "The cube has strong magnets in it. The maker says to warn anyone with an electronic implant to keep a safe distance."
+  ],
+  "more_sources": [
+   "https://catchbox.com/user-manuals/catchbox-plus"
+  ]
+ }
+]

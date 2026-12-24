@@ -1,0 +1,140 @@
+[
+ {
+  "id": "tlk-rm-far",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-far",
+  "symptom": "Callers hear a distant, boomy room",
+  "likely_cause": "The call is listening through a mic in the room",
+  "first_try": "Feed the call straight from the desk, by a USB audio interface",
+  "next_try": "Record a test with someone talking in each part of the room",
+  "sources": [
+   {
+    "title": "Zoom Community: hybrid meeting audio",
+    "url": "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This advice comes from a user on Zoom's own forum, not from Zoom's manual. A mic in front of a loudspeaker picks up the room and an echo with it."
+  ],
+  "see_rows": [
+   "tlk-rm-echo"
+  ],
+  "more_sources": [
+   "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488"
+  ]
+ },
+ {
+  "id": "tlk-rm-echo",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-echo",
+  "symptom": "Callers hear their own voice come back",
+  "likely_cause": "Room mics pick up the call from the speakers",
+  "first_try": "One computer only with mic and speaker on",
+  "next_try": "Send the call every mic but not the call itself. That is a mix-minus. Or use echo cancellation",
+  "sources": [
+   {
+    "title": "Zoom Community: hybrid meeting audio",
+    "url": "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The call comes out of the room speakers, into the room mics, and back to the person who spoke."
+  ],
+  "other_causes": [
+   {
+    "cause": "Two laptops have sound on",
+    "how_to_tell": "It stops when one is muted",
+    "what_to_do": "Leave one on"
+   },
+   {
+    "cause": "Echo cancellation was switched off for music",
+    "how_to_tell": "It began with Original Sound in Zoom",
+    "what_to_do": "Tick it again"
+   }
+  ],
+  "see_rows": [
+   "tlk-rm-howl",
+   "tlk-zm-echo"
+  ],
+  "more_sources": [
+   "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+   "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+   "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance"
+  ]
+ },
+ {
+  "id": "tlk-rm-howl",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-howl",
+  "symptom": "Echo starts when a second laptop joins",
+  "likely_cause": "Two devices in the room have sound on",
+  "first_try": "Join the second one with audio off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-rm-room",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-room",
+  "symptom": "The room cannot hear the callers",
+  "likely_cause": "The call plays out of another output, such as a monitor",
+  "first_try": "Pick the output that feeds the desk, in the call and on the computer",
+  "next_try": "Turn up the app's own volume too",
+  "sources": [
+   {
+    "title": "Google: fix audio issues in Meet",
+    "url": "https://support.google.com/meet/answer/10620276?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: fix sound problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop is muted",
+    "how_to_tell": "The output is right and there is no meter",
+    "what_to_do": "Unmute it and turn it up"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-sound"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8"
+  ]
+ },
+ {
+  "id": "tlk-rm-bt",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-bt",
+  "symptom": "Sound to the call lags over Bluetooth",
+  "likely_cause": "Bluetooth adds delay",
+  "first_try": "Use a cable from the desk",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Zoom Community: hybrid meeting audio",
+    "url": "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

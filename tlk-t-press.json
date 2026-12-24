@@ -1,0 +1,133 @@
+[
+ {
+  "id": "tlk-cd-stage",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cd-stage",
+  "symptom": "Speaker needs a countdown on the stage screen",
+  "likely_cause": "-",
+  "first_try": "Stagetimer: open the Viewer link full screen on that screen",
+  "next_try": "Run it from the Controller page on your own laptop",
+  "sources": [
+   {
+    "title": "Stagetimer: docs",
+    "url": "https://stagetimer.io/docs/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-count"
+  ],
+  "more_to_try": [
+   "You can also send the speaker a message on that screen, such as two minutes left."
+  ],
+  "more_sources": [
+   "https://stagetimer.io/docs/"
+  ]
+ },
+ {
+  "id": "tlk-pr-faint",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pr-faint",
+  "symptom": "Press box gives almost nothing with a mic plugged in",
+  "likely_cause": "A passive box needs line level in",
+  "first_try": "Feed it from the desk's line output",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Whirlwind: press conference audio distribution",
+    "url": "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A passive box loses at least 40 dB, which turns a line signal into a mic signal. A mic put in comes out as almost nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is an active box",
+    "how_to_tell": "It has a power switch and a mic and line switch",
+    "what_to_do": "Set the switch to what you plug in"
+   }
+  ],
+  "see_rows": [
+   "ms-rec-line"
+  ],
+  "more_sources": [
+   "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+   "https://cdn.shopify.com/s/files/1/1539/2789/files/APB-116P-manual.pdf"
+  ]
+ },
+ {
+  "id": "tlk-pr-hum",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pr-hum",
+  "symptom": "One press feed brings hum onto the others",
+  "likely_cause": "Something plugged into the box is noisy",
+  "first_try": "Listen to one output and plug the feeds in one at a time",
+  "next_try": "Leave the bad one out",
+  "sources": [
+   {
+    "title": "Whirlwind: press conference audio distribution",
+    "url": "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A good box keeps its outputs apart with transformers. Enough noise on one can still leak into the rest."
+  ],
+  "see_rows": [
+   "tlk-pr-tone"
+  ],
+  "more_sources": [
+   "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution"
+  ]
+ },
+ {
+  "id": "tlk-pr-tone",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pr-tone",
+  "symptom": "Camera crews ask for a level before the speech",
+  "likely_cause": "-",
+  "first_try": "Send the press box's test tone, let them set their level, then turn it off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "PSC: Press Bridge user guide",
+    "url": "https://fullcompass.com/common/files/61396-PressBridgeUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audio Press Box: APB-116 P manual",
+    "url": "https://cdn.shopify.com/s/files/1/1539/2789/files/APB-116P-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-pr-cam",
+   "ms-rec-level"
+  ],
+  "more_to_try": [
+   "On a PSC Press Bridge, turn the three inputs off while the tone plays."
+  ],
+  "more_sources": [
+   "https://fullcompass.com/common/files/61396-PressBridgeUserGuide.pdf"
+  ]
+ },
+ {
+  "id": "tlk-pr-cam",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pr-cam",
+  "symptom": "Cameras get a bad sound from a PSC Press Bridge",
+  "likely_cause": "Their inputs are not at mic level, or phantom is on",
+  "first_try": "Ask crews to set mic level, dynamic, with mic power off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "PSC: Press Bridge user guide",
+    "url": "https://fullcompass.com/common/files/61396-PressBridgeUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

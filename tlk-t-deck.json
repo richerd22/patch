@@ -1,0 +1,480 @@
+[
+ {
+  "id": "tlk-dk-nopv",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-nopv",
+  "symptom": "No speaker notes, both screens show the slide",
+  "likely_cause": "The laptop is duplicating, or Presenter View is off",
+  "first_try": "Windows: press Windows and P, choose Extend",
+  "next_try": "PowerPoint: Slide Show tab, tick Use Presenter View",
+  "sources": [
+   {
+    "title": "Microsoft: use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: present on multiple monitors",
+    "url": "https://support.microsoft.com/en-us/office/present-on-multiple-monitors-and-view-speaker-notes-privately-ccfa1894-e3ef-4955-9c3a-444d58248093",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Notes are on the wall, not the laptop",
+    "how_to_tell": "Presenter View is there, on the wrong screen",
+    "what_to_do": "Swap them"
+   }
+  ],
+  "see_rows": [
+   "vs-pp-swap",
+   "vs-pp-mac",
+   "vs-key-swap",
+   "vs-gs-swap"
+  ],
+  "more_to_try": [
+   "With one screen only, press Alt and F5 in PowerPoint on Windows to see Presenter View."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/help/4de90e28-487e-435c-9401-eb49a3801257",
+   "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0"
+  ]
+ },
+ {
+  "id": "tlk-dk-swap",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-swap",
+  "symptom": "Next speaker's laptop gives no picture after the swap",
+  "likely_cause": "It is set to its own screen only, or has not seen the projector",
+  "first_try": "Windows: press Windows and P, choose Extend or Duplicate",
+  "next_try": "Settings, System, Display, Multiple displays, Detect",
+  "sources": [
+   {
+    "title": "Microsoft: use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The cable is not all the way in",
+    "how_to_tell": "Detect finds nothing",
+    "what_to_do": "Check both ends, and the dock if there is one"
+   }
+  ],
+  "see_rows": [
+   "bs-pconly",
+   "tlk-dk-min"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a"
+  ]
+ },
+ {
+  "id": "tlk-dk-min",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-min",
+  "symptom": "Slides vanished when the screen cable came out",
+  "likely_cause": "Windows minimizes windows when a monitor goes",
+  "first_try": "Plug it back in. Windows puts them back",
+  "next_try": "Settings, System, Display, Multiple displays, untick the minimize box",
+  "sources": [
+   {
+    "title": "Microsoft: use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-dk-font",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-font",
+  "symptom": "PowerPoint fonts are wrong, or letters are empty boxes",
+  "likely_cause": "The font is not on this computer",
+  "first_try": "On the speaker's laptop: File, Options, Save, tick Embed fonts in the file",
+  "next_try": "Pick Embed all characters. Some fonts do not allow it",
+  "sources": [
+   {
+    "title": "Microsoft: embed fonts",
+    "url": "https://support.microsoft.com/en-us/office/benefits-of-embedding-custom-fonts-cb3982aa-ea76-4323-b008-86670f222dbc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "When the font is missing PowerPoint uses another one, so lines get longer or shorter."
+  ],
+  "see_rows": [
+   "tlk-dk-kfont"
+  ],
+  "more_to_try": [
+   "Office's own cloud fonts download by themselves if the computer is online.",
+   "On a Mac the setting is in PowerPoint's Preferences."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/benefits-of-embedding-custom-fonts-cb3982aa-ea76-4323-b008-86670f222dbc"
+  ]
+ },
+ {
+  "id": "tlk-dk-kfont",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-kfont",
+  "symptom": "Keynote says fonts are missing",
+  "likely_cause": "The font is not on this Mac",
+  "first_try": "Click Show in the message and pick a replacement",
+  "next_try": "Too late for the message: Format, Font, Replace Fonts",
+  "sources": [
+   {
+    "title": "Apple: change the font in Keynote on Mac",
+    "url": "https://support.apple.com/guide/keynote/change-the-font-or-font-size-tane1c9a464f/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-dk-font"
+  ],
+  "more_to_try": [
+   "If you have the font file, install it with Font Book. A deck that already uses a replacement keeps it until you replace that too."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/keynote/change-the-font-or-font-size-tane1c9a464f/mac"
+  ]
+ },
+ {
+  "id": "tlk-dk-43",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-43",
+  "symptom": "Slides are square on a wide screen",
+  "likely_cause": "They were made in 4:3",
+  "first_try": "PowerPoint: Design, Slide Size, Widescreen",
+  "next_try": "Asked about scaling: Ensure Fit keeps everything on the slide",
+  "sources": [
+   {
+    "title": "Microsoft: change the size of your slides",
+    "url": "https://support.microsoft.com/en-us/office/change-the-size-of-your-slides-040a811c-be43-40b9-8d04-0de5ed79987e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "New PowerPoint files are 16:9. The change only touches the file you have open."
+  ],
+  "see_rows": [
+   "tlk-dk-crop"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/change-the-size-of-your-slides-040a811c-be43-40b9-8d04-0de5ed79987e"
+  ]
+ },
+ {
+  "id": "tlk-dk-crop",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-crop",
+  "symptom": "Text runs off the slide after changing the size",
+  "likely_cause": "Maximize was picked",
+  "first_try": "Change it again and pick Ensure Fit",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: change the size of your slides",
+    "url": "https://support.microsoft.com/en-us/office/change-the-size-of-your-slides-040a811c-be43-40b9-8d04-0de5ed79987e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-dk-mute",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-mute",
+  "symptom": "Video in PowerPoint plays with no sound",
+  "likely_cause": "It is muted or turned down in the slide show, or the laptop sends sound elsewhere",
+  "first_try": "Windows: press Alt and U, then Alt and Up",
+  "next_try": "Speaker icon on the taskbar, arrow, pick the right output",
+  "sources": [
+   {
+    "title": "Microsoft: keys for delivering a PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: fix sound problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The file is linked and missing",
+    "how_to_tell": "The picture does not play either",
+    "what_to_do": "Go to the linked video row"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-sound",
+   "tlk-zm-share"
+  ],
+  "more_to_try": [
+   "The Alt keys work on videos in the file, not on online ones."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint",
+   "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0"
+  ]
+ },
+ {
+  "id": "tlk-dk-link",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-link",
+  "symptom": "Video in PowerPoint will not play on the show laptop",
+  "likely_cause": "The file is only linked, and it stayed on the other laptop",
+  "first_try": "Copy the video into the same folder as the slides",
+  "next_try": "Embed it. Online video needs a network",
+  "sources": [
+   {
+    "title": "Microsoft: tips for audio and video in PowerPoint",
+    "url": "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An embedded video travels inside the file. A linked one is only a note of where the file was."
+  ],
+  "see_rows": [
+   "tlk-dk-wmv"
+  ],
+  "more_to_try": [
+   "An embedded video makes the file bigger."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint"
+  ]
+ },
+ {
+  "id": "tlk-dk-wmv",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-wmv",
+  "symptom": "Video in PowerPoint will not play on a Mac",
+  "likely_cause": "It is a Windows Media file",
+  "first_try": "Convert it to .mp4 with H.264 video and AAC sound",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: video and audio formats PowerPoint supports",
+    "url": "https://support.microsoft.com/en-us/office/video-and-audio-file-formats-supported-in-powerpoint-d8b12450-26db-4c7b-a5c1-593d3418fb59",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "PowerPoint on a Mac does not support .wmv or .wma."
+  ],
+  "see_rows": [
+   "tlk-dk-link"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/video-and-audio-file-formats-supported-in-powerpoint-d8b12450-26db-4c7b-a5c1-593d3418fb59"
+  ]
+ },
+ {
+  "id": "tlk-dk-lag",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-lag",
+  "symptom": "Video in PowerPoint stutters",
+  "likely_cause": "The laptop cannot keep up",
+  "first_try": "Close every other program",
+  "next_try": "Compress the media in the file",
+  "sources": [
+   {
+    "title": "Microsoft: tips for audio and video in PowerPoint",
+    "url": "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-dk-wmv"
+  ],
+  "more_to_try": [
+   "Check there is free space on the disk.",
+   "File, Options, Advanced, Display: hardware graphics acceleration should not be disabled."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint"
+  ]
+ },
+ {
+  "id": "tlk-dk-gvid",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-gvid",
+  "symptom": "Google Slides video will not start on the click",
+  "likely_cause": "It is set to manual, which needs a click on the video itself",
+  "first_try": "Click the video",
+  "next_try": "Format options, Video playback, Play (on click)",
+  "sources": [
+   {
+    "title": "Google: insert images and videos in Slides",
+    "url": "https://support.google.com/docs/answer/97447?hl=en&co=GENIE.Platform%3DDesktop",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On click, the video starts when you go forward. Automatic starts with no click. Manual waits for the mouse on the video."
+  ],
+  "more_to_try": [
+   "Older decks may still be set the old way. Check each video before the talk."
+  ],
+  "more_sources": [
+   "https://support.google.com/docs/answer/97447?hl=en&co=GENIE.Platform%3DDesktop"
+  ]
+ },
+ {
+  "id": "tlk-dk-goff",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-goff",
+  "symptom": "Google Slides will not open without internet",
+  "likely_cause": "Offline access was never set up",
+  "first_try": "Get online once in Chrome or Edge, then Drive, Settings, Offline",
+  "next_try": "In the file: File, Make available offline",
+  "sources": [
+   {
+    "title": "Google: work on Docs, Sheets and Slides offline",
+    "url": "https://support.google.com/docs/answer/6388102?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A private window",
+    "how_to_tell": "The browser is in private or incognito mode",
+    "what_to_do": "Offline does not work there. Open a normal window"
+   },
+   {
+    "cause": "The wrong browser",
+    "how_to_tell": "It is not Chrome or Edge",
+    "what_to_do": "Offline works in those two"
+   }
+  ],
+  "see_rows": [
+   "tlk-dk-gadm",
+   "tlk-dk-gwho"
+  ],
+  "more_sources": [
+   "https://support.google.com/docs/answer/6388102?hl=en"
+  ]
+ },
+ {
+  "id": "tlk-dk-gwho",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-gwho",
+  "symptom": "Google says another user has already enabled offline",
+  "likely_cause": "One account per browser profile",
+  "first_try": "Make a second browser profile and turn offline on there",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Google: work on Docs, Sheets and Slides offline",
+    "url": "https://support.google.com/docs/answer/6388102?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-dk-gadm",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-gadm",
+  "symptom": "Google says offline sync is disabled by your administrator",
+  "likely_cause": "The account's admin has switched it off",
+  "first_try": "Download it while online, as PPTX or PDF",
+  "next_try": "Use another account",
+  "sources": [
+   {
+    "title": "Google: work on Docs, Sheets and Slides offline",
+    "url": "https://support.google.com/docs/answer/6388102?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-dk-white",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-white",
+  "symptom": "Slide turned blank white in the talk",
+  "likely_cause": "Someone pressed W, or a comma in PowerPoint",
+  "first_try": "PowerPoint: press W again",
+  "next_try": "Google Slides: press any key",
+  "sources": [
+   {
+    "title": "Microsoft: keys for delivering a PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-dk-dark",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-dark",
+  "symptom": "Windows laptop screen goes off in the talk",
+  "likely_cause": "The screen timer. As of December 2026 some laptops start at 5 minutes plugged in, 3 on battery",
+  "first_try": "Touch a key",
+  "next_try": "Settings, System, Power & battery, Screen, sleep & hibernate timeouts",
+  "sources": [
+   {
+    "title": "Microsoft: power settings in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/power-settings-in-windows-11-0d6a2b6b-2e87-4611-9980-ac9ea2175734",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop is on battery",
+    "how_to_tell": "The charger is out",
+    "what_to_do": "Plug it in. The time on battery is shorter"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-saver",
+   "fz-sleep"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/power-settings-in-windows-11-0d6a2b6b-2e87-4611-9980-ac9ea2175734"
+  ]
+ },
+ {
+  "id": "tlk-dk-mdark",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-mdark",
+  "symptom": "MacBook goes to sleep in the talk",
+  "likely_cause": "Its display timer",
+  "first_try": "Touch a key and plug the charger in",
+  "next_try": "System Settings, Battery, Options: prevent automatic sleeping on the adapter when the display is off",
+  "sources": [
+   {
+    "title": "Apple: set sleep and wake settings",
+    "url": "https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "vs-saver",
+   "sb-mac-sleep"
+  ],
+  "more_to_try": [
+   "System Settings, Lock Screen sets when the display turns off, on battery and on the adapter."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac"
+  ]
+ }
+]

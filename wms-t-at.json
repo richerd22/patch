@@ -1,0 +1,154 @@
+[
+ {
+  "id": "wms-at10-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-at10-lock",
+  "symptom": "System 10 mic will not mute",
+  "likely_cause": "Mute lock is on. There is no dot beside the System ID",
+  "first_try": "Turn it off, then hold the pairing switch and the power button until it comes on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Audio-Technica: System 10 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/ATATW1101H.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-k-at10"
+  ]
+ },
+ {
+  "id": "wms-at10-pair",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-at10-pair",
+  "symptom": "System 10 mic is not found by its receiver",
+  "likely_cause": "It is not paired",
+  "first_try": "Pick a System ID, press pair on the receiver, then pair on the mic within 30 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Audio-Technica: System 10 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/ATATW1101H.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The receiver waits 15 seconds for the pair button after you pick an ID. Hold it for about a second."
+  ],
+  "see_rows": [
+   "wms-at10-old"
+  ],
+  "more_to_try": [
+   "One receiver can hold up to eight transmitters. Only one can be on at a time."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/ATATW1101H.pdf",
+   "https://audio-technica.com/en-us/support/audio-solutions-question-week-clear-pairing-system-10-wireless-system"
+  ]
+ },
+ {
+  "id": "wms-at10-old",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-at10-old",
+  "symptom": "System 10 receiver still knows a mic you no longer use",
+  "likely_cause": "An old pairing is stored",
+  "first_try": "Clear that ID: hold Pair and the ID button until a blinking o shows",
+  "next_try": "Clear all pairings, then pair each mic again",
+  "sources": [
+   {
+    "title": "Audio-Technica: clear the pairing on a System 10",
+    "url": "https://audio-technica.com/en-us/support/audio-solutions-question-week-clear-pairing-system-10-wireless-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "To clear everything, hold Pair and ID until o blinks, let go, then within 3 seconds hold both again until A blinks."
+  ],
+  "see_rows": [
+   "wms-at10-pair"
+  ],
+  "more_sources": [
+   "https://audio-technica.com/en-us/support/audio-solutions-question-week-clear-pairing-system-10-wireless-system"
+  ]
+ },
+ {
+  "id": "wms-akg-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-akg-lock",
+  "symptom": "WMS 470 says LOCK",
+  "likely_cause": "The controls are locked",
+  "first_try": "Press and hold the key that opens SETUP until LOCK goes away",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AKG: WMS 470 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/AKHT470D5BD8.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-k-akg"
+  ],
+  "more_to_try": [
+   "A long press on the same key locks it again."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AKHT470D5BD8.pdf"
+  ]
+ },
+ {
+  "id": "wms-akg-ir",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-akg-ir",
+  "symptom": "WMS 470 says IR ERR or TXBAND",
+  "likely_cause": "IR ERR: the transfer failed. TXBAND: the mic is from another band",
+  "first_try": "IR ERR: line up the infrared windows and send again",
+  "next_try": "TXBAND: get a mic of the receiver's band",
+  "sources": [
+   {
+    "title": "AKG: WMS 470 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/AKHT470D5BD8.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "gf-akg-none"
+  ]
+ },
+ {
+  "id": "wms-sony-tone",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-sony-tone",
+  "symptom": "Sony UWP-D says NO TONE",
+  "likely_cause": "Mic and receiver are in different compander modes",
+  "first_try": "Set the same mode on both",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sony: UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "gf-sony-none"
+  ]
+ },
+ {
+  "id": "wms-sony-err",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-sony-err",
+  "symptom": "Sony UWP-D says PLL ERROR or EEP ERROR",
+  "likely_cause": "An internal fault",
+  "first_try": "PLL: turn it off and on",
+  "next_try": "Still there, or EEP: Sony service",
+  "sources": [
+   {
+    "title": "Sony: UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

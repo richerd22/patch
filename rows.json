@@ -70543,6 +70543,2323 @@
   ]
  },
  {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-blx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-blx",
+  "unit": "Shure BLX",
+  "linked_or_ready": "Receiver ready light green. Transmitter green",
+  "battery": "Solid red, under an hour on alkaline. Flashing red, then off: dead",
+  "muted": "-",
+  "locked_searching_or_error": "Fast red flashing on the transmitter: locked. Receiver display flashes when you press a key: locked",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-slxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-slxd",
+  "unit": "Shure SLX-D",
+  "linked_or_ready": "Transmitter green is on. SLXD5 RF light blue: receiving",
+  "battery": "Transmitter red: low",
+  "muted": "-",
+  "locked_searching_or_error": "SLXD4 sync light flashing: sync mode is on. Solid: the ports are lined up",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-qlxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-qlxd",
+  "unit": "Shure QLX-D",
+  "linked_or_ready": "Receiver RF light blue",
+  "battery": "The receiver display flashes under 30 minutes if that alert is switched on",
+  "muted": "-",
+  "locked_searching_or_error": "RF light red: too much signal. OL and TxOL: too much level. Err and a number: see the rows below",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-ulxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-ulxd",
+  "unit": "Shure ULX-D",
+  "linked_or_ready": "One RF diversity light blue. Neither blue: no transmitter and no sound",
+  "battery": "Transmitter red: low, or a battery error",
+  "muted": "Transmitter red in Mute Mode, with AUDIO MUTED",
+  "locked_searching_or_error": "RF diversity red: interference. Transmitter amber: its power switch is disabled",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-glx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-glx",
+  "unit": "Shure GLX-D+",
+  "linked_or_ready": "Receiver RF light on. Transmitter green",
+  "battery": "Transmitter red under an hour, flashing red under 30 minutes",
+  "muted": "-",
+  "locked_searching_or_error": "RF light flashing: searching. Transmitter amber flashing: battery error. Three flashes at the power switch: locked",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-pgx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-pgx",
+  "unit": "Shure PGX-D",
+  "linked_or_ready": "Ready light and transmitter green",
+  "battery": "Solid red low, flashing red dead",
+  "muted": "Amber",
+  "locked_searching_or_error": "Flashing green: locked. Flashing red for 7 seconds after a sync: the two do not match. A dash and a number on the receiver: an error, contact your Shure reseller",
+  "sources": [
+   {
+    "title": "Shure: PGX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/PGXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-ewd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-ewd",
+  "unit": "Sennheiser EW-D receiver",
+  "linked_or_ready": "LINK green",
+  "battery": "LINK flashing red",
+  "muted": "LINK yellow, or the mic head is off",
+  "locked_searching_or_error": "Steady red: no link. Flashing yellow: clipping. DATA flashing blue: syncing",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-D receiver lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-d/ew-d-em-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-dx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-dx",
+  "unit": "Sennheiser EW-DX handheld",
+  "linked_or_ready": "LINK green",
+  "battery": "Flashing red low, steady red dead",
+  "muted": "LINK yellow, or the mic head is off",
+  "locked_searching_or_error": "LINK off: no link, or switched off. Flashing yellow: clipping",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX SKM, meaning of the lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-d-skm-s-led-meaning-ew-dx-skm.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-at10",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-at10",
+  "unit": "Audio-Technica System 10",
+  "linked_or_ready": "Transmitter green",
+  "battery": "The same light blinks",
+  "muted": "Red",
+  "locked_searching_or_error": "The dot beside the System ID goes out: mute lock is on",
+  "sources": [
+   {
+    "title": "Audio-Technica: System 10 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/ATATW1101H.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-re3",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-re3",
+  "unit": "Electro-Voice RE3 handheld",
+  "linked_or_ready": "Solid green",
+  "battery": "Solid red",
+  "muted": "Flashing green",
+  "locked_searching_or_error": "Flashing blue: syncing. Solid blue for 3 seconds: synced",
+  "sources": [
+   {
+    "title": "Electro-Voice: RE3 user manual",
+    "url": "https://goknight.com/content/documentation/F01U362808_EN%20(1).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-xdv",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-xdv",
+  "unit": "Line 6 XD-V75",
+  "linked_or_ready": "Pack battery light blue. Receiver RF ladder green",
+  "battery": "Pack light red, then flashing. Receiver: the bottom light turns red at 1 hour",
+  "muted": "Receiver MUTE light red",
+  "locked_searching_or_error": "RF ladder red with the transmitter off: interference on that channel",
+  "sources": [
+   {
+    "title": "Line 6: XD-V75 pilot's guide",
+    "url": "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-g10",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-g10",
+  "unit": "Line 6 Relay G10 receiver",
+  "linked_or_ready": "Steady white",
+  "battery": "Red, slow flash under 30 minutes",
+  "muted": "-",
+  "locked_searching_or_error": "White pulse: no transmitter. White flicker: dropout or changing channel",
+  "sources": [
+   {
+    "title": "Line 6: manual",
+    "url": "https://cf3.zzounds.com/media/Product_Manual-ea8d2c7e6768064affcd050b36924c5b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-dji",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-dji",
+  "unit": "DJI Mic 2 transmitter",
+  "linked_or_ready": "Status light solid green",
+  "battery": "Solid red at 10 percent or less",
+  "muted": "Recording light pulses red",
+  "locked_searching_or_error": "Green, slow blink: not linked. Fast blink: linking. Yellow: noise cancelling is on. Blue: Bluetooth",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 user manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-rode",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-rode",
+  "unit": "Rode Wireless GO II transmitter",
+  "linked_or_ready": "Blue link light not flashing",
+  "battery": "Battery light flashes, faster when very low. It also flashes while charging",
+  "muted": "-",
+  "locked_searching_or_error": "Blue link light flashing: the link is lost",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-sony",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-sony",
+  "unit": "Sony UWP-D transmitter",
+  "linked_or_ready": "POWER light green",
+  "battery": "POWER light flashing green",
+  "muted": "AUDIO light flashes orange. On the handheld it is the POWER light",
+  "locked_searching_or_error": "AUDIO light red: input too loud",
+  "sources": [
+   {
+    "title": "Sony: UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-lamp",
+  "chapter": "wireless-by-model",
+  "id": "wms-k-akg",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-akg",
+  "unit": "AKG WMS 470 transmitter",
+  "linked_or_ready": "Green",
+  "battery": "Red: under an hour, or muted, or both",
+  "muted": "Red",
+  "locked_searching_or_error": "Flashing red: read the error on the display",
+  "sources": [
+   {
+    "title": "AKG: WMS 470 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/AKHT470D5BD8.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-blx-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-blx-lock",
+  "symptom": "BLX mic will not turn off, light flashes red fast",
+  "likely_cause": "The controls are locked",
+  "first_try": "Hold group, then press channel for about 2 seconds",
+  "next_try": "On the receiver, hold group and channel together",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock keeps someone from changing the settings or turning the mic off. The same steps lock it and unlock it."
+  ],
+  "see_rows": [
+   "wms-k-blx",
+   "mi-wl-locked"
+  ],
+  "more_to_try": [
+   "A two-channel BLX88 locks both sides at once, whichever side you lock."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/BLX/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-blx-off",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-blx-off",
+  "symptom": "BLX receiver is on, ready light stays off, no sound",
+  "likely_cause": "The mic is off, flat or on another group and channel",
+  "first_try": "Turn the mic on, then fit fresh batteries",
+  "next_try": "Set the mic's group and channel by hand to match the receiver. BLX does not send them across for you",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The batteries are finished",
+    "how_to_tell": "The transmitter light is solid red, or flashes red and then goes out",
+    "what_to_do": "Fit fresh ones. A red light with rechargeable batteries means they are dead"
+   },
+   {
+    "cause": "The radio is fine and the cable is not",
+    "how_to_tell": "The ready light is green",
+    "what_to_do": "Check the cable from receiver to desk, then the gain"
+   }
+  ],
+  "see_rows": [
+   "wms-blx-drop"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/BLX/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-blx-dist",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-blx-dist",
+  "symptom": "BLX sounds distorted, audio light is red",
+  "likely_cause": "The transmitter gain is too high",
+  "first_try": "Handheld: hold channel for 5 seconds until a dot shows. That is 10 dB less",
+  "next_try": "Pack: turn the gain wheel toward minus",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The handheld has two gain settings, normal and 10 dB lower. Holding channel for 5 seconds again goes back to normal."
+  ],
+  "see_rows": [
+   "mi-wl-level"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/BLX/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-blx-drop",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-blx-drop",
+  "symptom": "BLX drops out, ready light flickers",
+  "likely_cause": "Interference, distance or a metal rack in the way",
+  "first_try": "Move both units to another group or channel",
+  "next_try": "Lift the receiver to the top of the rack, in sight of the mic",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Another wireless set is on the same channel",
+    "how_to_tell": "It clears when the other one is off",
+    "what_to_do": "Set up one system at a time and leave each transmitter on"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-drop"
+  ],
+  "more_to_try": [
+   "Keep mics more than 2 m from each other and more than 5 m from the receiver while you set up."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/BLX/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-slxd-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-slxd-lock",
+  "symptom": "SLX-D mic buttons do nothing, or it will not switch off",
+  "likely_cause": "Auto Lock is on. Set to Menu & Power, it blocks the switch too",
+  "first_try": "Press enter, then menu",
+  "next_try": "In the menu set Auto Lock to Off, or it locks again at the home screen",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Auto Lock has more than one level. One locks the menu. One locks the menu and the power switch."
+  ],
+  "see_rows": [
+   "wms-r-slxd"
+  ],
+  "more_to_try": [
+   "The receiver has a lock of its own, called Device Lock, at 5.1 in its menu."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SLXD/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-slxd-two",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-slxd-two",
+  "symptom": "SLX-D works until the second mic is switched on",
+  "likely_cause": "Two mics are synced to one receiver, and only one may be on",
+  "first_try": "Turn one of them off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One receiver can be synced to two transmitters so that a handheld and a pack can take turns."
+  ],
+  "see_rows": [
+   "mi-wl-two"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SLXD/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-qlxd-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-lock",
+  "symptom": "QLX-D lock icon flashes and nothing changes",
+  "likely_cause": "The mic or receiver is locked",
+  "first_try": "Mic: hold menu until OFF and the open lock show, then enter",
+  "next_try": "Receiver: hold menu on the home screen until the open lock shows, then enter",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mic's lock stays on when it is switched off and on."
+  ],
+  "see_rows": [
+   "wms-z-qlxd"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/QLXD/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-qlxd-ol",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-ol",
+  "symptom": "QLX-D shows OL on the RF meter or a red RF light",
+  "likely_cause": "The mic is too close or its radio power is too high",
+  "first_try": "Take the mic at least 6 m (20 ft) from the receiver",
+  "next_try": "Set the mic's RF power from Hi to Lo",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-overload"
+  ],
+  "more_to_try": [
+   "With active antennas, turn down the antenna or amplifier gain."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/QLXD/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-qlxd-enc",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-enc",
+  "symptom": "QLX-D shows Err.002 or Err.003, no sound",
+  "likely_cause": "The encryption settings do not match",
+  "first_try": "Sync mic and receiver again",
+  "next_try": "Err.002, QLX-D with ULX-D: encryption off on both",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The receiver and the mic share a key at the sync. If one of them changes, the other needs a new sync."
+  ],
+  "see_rows": [
+   "mi-wl-fail"
+  ],
+  "more_to_try": [
+   "If the sync itself fails, line up the infrared windows closer than 15 cm (6 in) and repeat."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/QLXD/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-qlxd-band",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-band",
+  "symptom": "QLX-D shows Err.004 or Err.005",
+  "likely_cause": "Mic and receiver are from different bands",
+  "first_try": "Compare the band printed on both labels",
+  "next_try": "Use a mic of the receiver's own band",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Err.004 means different bands that overlap. Err.005 means bands with no shared frequencies at all."
+  ],
+  "see_rows": [
+   "wms-qlxd-enc"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/QLXD/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-qlxd-hot",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-hot",
+  "symptom": "QLX-D shows Err.010 or Err.011",
+  "likely_cause": "The battery is hot. On 011 it shuts down",
+  "first_try": "Take the mic away from the heat and let it cool",
+  "next_try": "Swap the battery",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-ulxd-mute",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ulxd-mute",
+  "symptom": "ULX-D switch is on, receiver says Tx Muted",
+  "likely_cause": "Mute Mode has turned the power switch into a mute switch",
+  "first_try": "Slide the switch the other way",
+  "next_try": "Set UTILITY, MUTE MODE to OFF to get a power switch back",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In Mute Mode the transmitter stays on and only the sound stops, so the receiver keeps its radio link."
+  ],
+  "other_causes": [
+   {
+    "cause": "The receiver is muted, not the mic",
+    "how_to_tell": "The receiver says Rx MUTED",
+    "what_to_do": "Go to that row"
+   }
+  ],
+  "see_rows": [
+   "wms-ulxd-rx"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/ULXD/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-ulxd-rx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ulxd-rx",
+  "symptom": "ULX-D has signal, receiver says Rx MUTED",
+  "likely_cause": "The receiver output is muted, on the unit or by remote",
+  "first_try": "On the receiver press up and down together",
+  "next_try": "It can be muted from Wireless Workbench or a controller too, so look there",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-ulxd-mute"
+  ],
+  "more_to_try": [
+   "Turning the receiver off and on also takes this mute away."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/ULXD/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-ulxd-int",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ulxd-int",
+  "symptom": "ULX-D RF light turns red, interference warning on the display",
+  "likely_cause": "Something else is on that frequency",
+  "first_try": "If the warning stays or the sound drops, scan and sync at the first gap in the show",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The channel was busy before the mic was on",
+    "how_to_tell": "With the mic off, more than one or two amber lights are lit on the RF meter",
+    "what_to_do": "Try another channel"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-noise"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/ULXD/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-glx-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-glx-lock",
+  "symptom": "GLX-D+ shows LK, or the mic will not turn off",
+  "likely_cause": "The controls are locked",
+  "first_try": "Receiver: hold group and channel until UN shows",
+  "next_try": "Mic: turn it off, hold link while turning it on, and let go as soon as it powers up",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mic can also be locked from the receiver, so a locked mic may not be the singer's doing."
+  ],
+  "see_rows": [
+   "wms-k-glx"
+  ],
+  "more_to_try": [
+   "If the mic will not turn off, unlock it from the receiver: hold group and link for about 2 seconds, until the lock icon flashes."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-glx-link",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-glx-link",
+  "symptom": "GLX-D+ RF light keeps flashing blue",
+  "likely_cause": "The receiver cannot find its mic",
+  "first_try": "Turn the mic on and wait. It may be relinking",
+  "next_try": "Link by hand: hold link on the mic within 5 seconds of turning it on, until it flashes green, then hold link on the receiver",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Two sets are being linked at once",
+    "how_to_tell": "More than one GLX-D+ set is on",
+    "what_to_do": "Link one pair at a time with the others off"
+   }
+  ],
+  "see_rows": [
+   "wms-z-glx",
+   "mi-wl-nolink"
+  ],
+  "more_to_try": [
+   "If the link starts and then fails, the two may need the same firmware. Update them."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-glx-usb",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-glx-usb",
+  "symptom": "GLX-D+ mic is silent while it charges by cable",
+  "likely_cause": "It sends no radio and no audio on the charging cable",
+  "first_try": "Pull the cable out",
+  "next_try": "Swap in a charged battery from the receiver's bay",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The battery itself has failed",
+    "how_to_tell": "The receiver shows Err for the battery",
+    "what_to_do": "Replace the battery"
+   }
+  ],
+  "see_rows": [
+   "wms-k-glx"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-shure",
+  "chapter": "wireless-by-model",
+  "id": "wms-glx-wifi",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-glx-wifi",
+  "symptom": "GLX-D+ crackles or drops near a router",
+  "likely_cause": "It shares 2.4 and 5.8 GHz with Wi-Fi",
+  "first_try": "Put the receiver 3 m (10 ft) or more from access points and computers",
+  "next_try": "Press channel to scan again, with the Wi-Fi already on",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The system looks for clear frequencies by itself. Turn the venue's Wi-Fi on before the receivers, so the scan can hear it."
+  ],
+  "see_rows": [
+   "mi-wl-drop"
+  ],
+  "more_to_try": [
+   "Keep the receiver in sight of the mics, at the top of a rack or above the crowd."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-g4-rxmute",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-rxmute",
+  "symptom": "ew 100 G4 has signal, receiver says MUTE",
+  "likely_cause": "The receiver output or the transmitter is muted",
+  "first_try": "Receiver: short press STANDBY, then SET",
+  "next_try": "Check the pack's MUTE switch",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The pack has its radio muted",
+    "how_to_tell": "The transmission icon is off on the pack's display",
+    "what_to_do": "On the pack, short press ON/OFF, then SET at RF Mute Off?"
+   }
+  ],
+  "see_rows": [
+   "wms-g4-head"
+  ],
+  "more_sources": [
+   "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-g4-head",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-head",
+  "symptom": "ew 100 G4 handheld says MUTE after a battery change",
+  "likely_cause": "The mic head or the body is not screwed home. It mutes itself when opened",
+  "first_try": "Screw it back together. MUTE clears by itself",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-g4-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-lock",
+  "symptom": "ew 100 G4 says Locked",
+  "likely_cause": "Auto Lock is on",
+  "first_try": "Press SET, then UP or DOWN until Unlock? shows, then SET",
+  "next_try": "It locks again after 10 seconds. Turn Auto Lock off in the menu",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-g4-x",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-x",
+  "symptom": "ew 100 G4 sync ends with a cross",
+  "likely_cause": "No transmitter was found, or it does not fit this receiver",
+  "first_try": "Turn the transmitter on, line up the infrared windows and sync again",
+  "next_try": "Compare the frequency range on both",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The receiver gives up after 30 seconds if nothing answers."
+  ],
+  "see_rows": [
+   "wms-r-g4"
+  ],
+  "more_sources": [
+   "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-g4-hiss",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-hiss",
+  "symptom": "ew 100 G4 blasts hiss with the mic off",
+  "likely_cause": "The squelch is set very low",
+  "first_try": "Turn that receiver's output down at once",
+  "next_try": "Raise the squelch between acts, never during a live show",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With the squelch threshold set very low, the receiver can let out a very loud hiss."
+  ],
+  "see_rows": [
+   "wms-g3-pilot"
+  ],
+  "when_to_stop": [
+   "Turn the volume down before anyone changes squelch. Sennheiser warns the noise can be loud enough to harm hearing."
+  ],
+  "more_sources": [
+   "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-g3-pilot",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g3-pilot",
+  "symptom": "ew 100 G3 has radio signal, shows MUTE, no sound",
+  "likely_cause": "The squelch is too high, or the mic sends no pilot tone",
+  "first_try": "Lower the squelch threshold on the receiver",
+  "next_try": "Turn pilot tone on or off so both units match",
+  "sources": [
+   {
+    "title": "Sennheiser: EM 100 G3 manual, hosted by Gear4music",
+    "url": "https://r2.gear4music.com/media/23/230439/download_230439.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mic sends an extra tone you cannot hear. A receiver set to listen for it stays muted until it arrives."
+  ],
+  "see_rows": [
+   "wms-g4-hiss",
+   "mi-wl-audio-rf"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/23/230439/download_230439.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-dx-rfpeak",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-rfpeak",
+  "symptom": "EW-DX says RF Peak",
+  "likely_cause": "The mic is too close to the antenna",
+  "first_try": "Take the mic further away",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX receiver, display warnings",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em-display-warnings.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-dx-low",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-low",
+  "symptom": "EW-DX says Low Signal",
+  "likely_cause": "Weak or poor radio",
+  "first_try": "Check the antenna is on properly and look over the wiring",
+  "next_try": "Bring the mic into range and turn the antenna",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX receiver, display warnings",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em-display-warnings.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-dx-nolink",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-nolink",
+  "symptom": "EW-DX says No Link",
+  "likely_cause": "The mic is off, out of range or RF muted",
+  "first_try": "Turn it on and bring it close",
+  "next_try": "Look for RF Mute on the mic",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX receiver, display warnings",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em-display-warnings.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The two are on different frequency ranges",
+    "how_to_tell": "They never link, even side by side",
+    "what_to_do": "Compare the range on both. They have to match"
+   }
+  ],
+  "see_rows": [
+   "gf-sen-red"
+  ],
+  "more_sources": [
+   "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-dx-connecting-synchronizing-em.html"
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-dx-ink",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-ink",
+  "symptom": "EW-DX mic shows its settings and still does nothing",
+  "likely_cause": "The E-Ink display keeps its picture after power off",
+  "first_try": "Look at the LINK light, not the display",
+  "next_try": "Short press ON/OFF to turn it on",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX SKM, switching on and off",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-dx-skm-s-switching-transmitter.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sennheiser: EW-DX SKM, meaning of the lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-d-skm-s-led-meaning-ew-dx-skm.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The E-Ink display is permanent. It keeps showing the last settings after the mic is switched off."
+  ],
+  "see_rows": [
+   "wms-k-dx"
+  ],
+  "more_sources": [
+   "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-dx-skm-s-switching-transmitter.html"
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-dx-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-lock",
+  "symptom": "EW-DX receiver says Locked",
+  "likely_cause": "The lock-off function is on",
+  "first_try": "Press the jog dial, turn it to Unlock?, press again",
+  "next_try": "It comes back after 10 seconds. Turn off Device Lock under This Device",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX EM 2, lock-off function",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em2-activating-lock.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-g4-lock"
+  ],
+  "more_to_try": [
+   "The handheld and the pack have their own lock. Press SET, then UP or DOWN until Unlock? shows, then SET."
+  ],
+  "more_sources": [
+   "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-dx-skm-s-locking.html"
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-dx-red",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-red",
+  "symptom": "EW-DX receiver light is steady red",
+  "likely_cause": "Sennheiser's pages differ: clipping on the EW-DX receiver, no link on the EW-D receiver",
+  "first_try": "Read the words on the EW-DX display",
+  "next_try": "On EW-D, turn the mic on and sync",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX EM 2, meaning of the lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em2-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sennheiser: EW-D receiver lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-d/ew-d-em-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-senn",
+  "chapter": "wireless-by-model",
+  "id": "wms-xsw-sync",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-xsw-sync",
+  "symptom": "XSW 1 or 2 stopped working after a new channel",
+  "likely_cause": "The mic is still on the old frequency",
+  "first_try": "Hold SYNC on the mic until it flashes red and green, then short press SYNC on the receiver",
+  "next_try": "Check both are the same frequency range",
+  "sources": [
+   {
+    "title": "Sennheiser: XS Wireless instruction manual",
+    "url": "https://docs.cloud.sennheiser.com/en-us/xsw/xsw_instruction_manual_05_2026_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Squelch is set too high",
+    "how_to_tell": "It works close by and dies further off",
+    "what_to_do": "Lower the squelch"
+   }
+  ],
+  "more_to_try": [
+   "With several receivers, use one bank for all of them and one channel each."
+  ],
+  "more_sources": [
+   "https://docs.cloud.sennheiser.com/en-us/xsw/xsw_instruction_manual_05_2026_en.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-at",
+  "chapter": "wireless-by-model",
+  "id": "wms-at10-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-at10-lock",
+  "symptom": "System 10 mic will not mute",
+  "likely_cause": "Mute lock is on. There is no dot beside the System ID",
+  "first_try": "Turn it off, then hold the pairing switch and the power button until it comes on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Audio-Technica: System 10 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/ATATW1101H.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-k-at10"
+  ]
+ },
+ {
+  "table": "wms-t-at",
+  "chapter": "wireless-by-model",
+  "id": "wms-at10-pair",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-at10-pair",
+  "symptom": "System 10 mic is not found by its receiver",
+  "likely_cause": "It is not paired",
+  "first_try": "Pick a System ID, press pair on the receiver, then pair on the mic within 30 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Audio-Technica: System 10 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/ATATW1101H.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The receiver waits 15 seconds for the pair button after you pick an ID. Hold it for about a second."
+  ],
+  "see_rows": [
+   "wms-at10-old"
+  ],
+  "more_to_try": [
+   "One receiver can hold up to eight transmitters. Only one can be on at a time."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/ATATW1101H.pdf",
+   "https://audio-technica.com/en-us/support/audio-solutions-question-week-clear-pairing-system-10-wireless-system"
+  ]
+ },
+ {
+  "table": "wms-t-at",
+  "chapter": "wireless-by-model",
+  "id": "wms-at10-old",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-at10-old",
+  "symptom": "System 10 receiver still knows a mic you no longer use",
+  "likely_cause": "An old pairing is stored",
+  "first_try": "Clear that ID: hold Pair and the ID button until a blinking o shows",
+  "next_try": "Clear all pairings, then pair each mic again",
+  "sources": [
+   {
+    "title": "Audio-Technica: clear the pairing on a System 10",
+    "url": "https://audio-technica.com/en-us/support/audio-solutions-question-week-clear-pairing-system-10-wireless-system",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "To clear everything, hold Pair and ID until o blinks, let go, then within 3 seconds hold both again until A blinks."
+  ],
+  "see_rows": [
+   "wms-at10-pair"
+  ],
+  "more_sources": [
+   "https://audio-technica.com/en-us/support/audio-solutions-question-week-clear-pairing-system-10-wireless-system"
+  ]
+ },
+ {
+  "table": "wms-t-at",
+  "chapter": "wireless-by-model",
+  "id": "wms-akg-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-akg-lock",
+  "symptom": "WMS 470 says LOCK",
+  "likely_cause": "The controls are locked",
+  "first_try": "Press and hold the key that opens SETUP until LOCK goes away",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "AKG: WMS 470 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/AKHT470D5BD8.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-k-akg"
+  ],
+  "more_to_try": [
+   "A long press on the same key locks it again."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/AKHT470D5BD8.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-at",
+  "chapter": "wireless-by-model",
+  "id": "wms-akg-ir",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-akg-ir",
+  "symptom": "WMS 470 says IR ERR or TXBAND",
+  "likely_cause": "IR ERR: the transfer failed. TXBAND: the mic is from another band",
+  "first_try": "IR ERR: line up the infrared windows and send again",
+  "next_try": "TXBAND: get a mic of the receiver's band",
+  "sources": [
+   {
+    "title": "AKG: WMS 470 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/AKHT470D5BD8.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "gf-akg-none"
+  ]
+ },
+ {
+  "table": "wms-t-at",
+  "chapter": "wireless-by-model",
+  "id": "wms-sony-tone",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-sony-tone",
+  "symptom": "Sony UWP-D says NO TONE",
+  "likely_cause": "Mic and receiver are in different compander modes",
+  "first_try": "Set the same mode on both",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sony: UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "gf-sony-none"
+  ]
+ },
+ {
+  "table": "wms-t-at",
+  "chapter": "wireless-by-model",
+  "id": "wms-sony-err",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-sony-err",
+  "symptom": "Sony UWP-D says PLL ERROR or EEP ERROR",
+  "likely_cause": "An internal fault",
+  "first_try": "PLL: turn it off and on",
+  "next_try": "Still there, or EEP: Sony service",
+  "sources": [
+   {
+    "title": "Sony: UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-cam",
+  "chapter": "wireless-by-model",
+  "id": "wms-rode-link",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-rode-link",
+  "symptom": "Wireless GO II blue light flashes",
+  "likely_cause": "The transmitter has lost its receiver",
+  "first_try": "Bring it closer and check the receiver is on",
+  "next_try": "Pair again: hold the receiver's pair button 3 seconds, then click the transmitter's power button",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It is no longer paired",
+    "how_to_tell": "It never comes back, even close up",
+    "what_to_do": "Pair the two again"
+   }
+  ],
+  "see_rows": [
+   "wms-rode-mute"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-cam",
+  "chapter": "wireless-by-model",
+  "id": "wms-rode-mute",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-rode-mute",
+  "symptom": "Wireless GO II button does not mute",
+  "likely_cause": "The button can be set to something else in Rode Central",
+  "first_try": "Mute on the receiver: pick the channel, press the gain button",
+  "next_try": "Set the button to Mute in Rode Central",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-k-rode"
+  ],
+  "more_to_try": [
+   "Muting at the receiver works whatever the transmitter's button is set to."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-cam",
+  "chapter": "wireless-by-model",
+  "id": "wms-rode-side",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-rode-side",
+  "symptom": "Wireless GO II: one speaker left, one right",
+  "likely_cause": "It is in split mode",
+  "first_try": "Hold both receiver buttons for 3 seconds to merge",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In split mode each transmitter gets its own side, so a camera can record them apart. Merged puts both on both sides."
+  ],
+  "see_rows": [
+   "wms-rode-cable"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-cam",
+  "chapter": "wireless-by-model",
+  "id": "wms-rode-cable",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-rode-cable",
+  "symptom": "Wireless GO II gives nothing on an iPhone with a Lightning port",
+  "likely_cause": "Ordinary USB-C to Lightning cables do not work with it",
+  "first_try": "Use Rode's SC15 or SC19 cable",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-cam",
+  "chapter": "wireless-by-model",
+  "id": "wms-dji-blue",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dji-blue",
+  "symptom": "DJI Mic 2 light is blue, receiver finds nothing",
+  "likely_cause": "It is in Bluetooth mode",
+  "first_try": "Hold the record button 3 seconds to go back to the receiver",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 user manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-dji-link"
+  ]
+ },
+ {
+  "table": "wms-t-cam",
+  "chapter": "wireless-by-model",
+  "id": "wms-dji-link",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dji-link",
+  "symptom": "DJI Mic 2 light blinks green slowly",
+  "likely_cause": "It is not linked to the receiver",
+  "first_try": "Put mic and receiver in the charging case together",
+  "next_try": "By hand: hold the linking button 2 seconds, then Link Device on the receiver",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 user manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Tapping Link Device on the receiver makes it forget the devices linked before."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is an older DJI Mic",
+    "how_to_tell": "It never links",
+    "what_to_do": "The first DJI Mic and the Mic 2 do not work together"
+   }
+  ],
+  "see_rows": [
+   "wms-dji-blue"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+   "https://www.dji.com/mic-2/faq"
+  ]
+ },
+ {
+  "table": "wms-t-cam",
+  "chapter": "wireless-by-model",
+  "id": "wms-dji-xlr",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dji-xlr",
+  "symptom": "DJI Mic 2 into the desk by XLR",
+  "likely_cause": "DJI says it cannot feed an XLR input",
+  "first_try": "Take it in through a phone, camera or computer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 questions and answers",
+    "url": "https://www.dji.com/mic-2/faq",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-re3-nosync",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-re3-nosync",
+  "symptom": "RE3 receiver says NoSYNC",
+  "likely_cause": "No synced mic is on",
+  "first_try": "Turn the mic on",
+  "next_try": "Sync again with the two ports 5 to 30 cm (2 to 12 in) apart",
+  "sources": [
+   {
+    "title": "Electro-Voice: RE3 user manual",
+    "url": "https://goknight.com/content/documentation/F01U362808_EN%20(1).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The mic is off",
+    "how_to_tell": "It has no light",
+    "what_to_do": "Turn it on. If it shows BATTLo, change the batteries"
+   }
+  ],
+  "see_rows": [
+   "wms-re3-lock"
+  ],
+  "more_to_try": [
+   "With several systems, scan and sync one at a time. Leave each mic on once it is synced."
+  ],
+  "more_sources": [
+   "https://goknight.com/content/documentation/F01U362808_EN%20(1).pdf"
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-re3-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-re3-lock",
+  "symptom": "RE3 buttons do nothing, a lock shows",
+  "likely_cause": "The keys are locked",
+  "first_try": "Receiver: hold SET for two seconds, then choose OFF",
+  "next_try": "Handheld: hold SET until On starts to flash, then change it",
+  "sources": [
+   {
+    "title": "Electro-Voice: RE3 user manual",
+    "url": "https://goknight.com/content/documentation/F01U362808_EN%20(1).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-mip-act",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-mip-act",
+  "symptom": "Mipro channel and frequency blink and nothing happens",
+  "likely_cause": "The receiver is waiting for the mic to sync",
+  "first_try": "Hold the mic within 30 cm (12 in) of the receiver's infrared port",
+  "next_try": "Press ACT again and repeat",
+  "sources": [
+   {
+    "title": "Mipro: ACT-300 receivers",
+    "url": "https://www.starfelt.se/manualer/1310721129man.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ACT sends the receiver's channel to the mic by infrared. The mic has to be on."
+  ],
+  "see_rows": [
+   "wms-r-mip"
+  ],
+  "more_sources": [
+   "https://www.starfelt.se/manualer/1310721129man.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-mip-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-mip-lock",
+  "symptom": "Mipro ACT-3 receiver ignores its buttons",
+  "likely_cause": "It is locked. The lock icon shows",
+  "first_try": "Hold SET for about 3 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mipro: ACT-300 receivers",
+    "url": "https://www.starfelt.se/manualer/1310721129man.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-xdv-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-xdv-lock",
+  "symptom": "XD-V75 mic says LOCKED",
+  "likely_cause": "A small switch by the battery is set to lock",
+  "first_try": "Open the mic and flip the switch to the left",
+  "next_try": "Pack: hold SELECT and VALUE for 2 seconds",
+  "sources": [
+   {
+    "title": "Line 6: XD-V75 pilot's guide",
+    "url": "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock blocks the mute and the power switch as well as the menu."
+  ],
+  "see_rows": [
+   "wms-xdv-none"
+  ],
+  "more_sources": [
+   "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf"
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-xdv-none",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-xdv-none",
+  "symptom": "XD-V75 is on and silent",
+  "likely_cause": "The channel, the RF mode or the encryption code differs",
+  "first_try": "Hold SELECT on the mic for 2 seconds and set the receiver's channel",
+  "next_try": "Set the same RF mode. On the mic's CRYPTO page, OFF takes encryption away",
+  "sources": [
+   {
+    "title": "Line 6: XD-V75 pilot's guide",
+    "url": "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Interference on that channel",
+    "how_to_tell": "The receiver's RF lights are red with the mic off",
+    "what_to_do": "Pick another channel on both"
+   }
+  ],
+  "see_rows": [
+   "wms-k-xdv"
+  ],
+  "more_to_try": [
+   "The receiver shows BLOCKED when it does not have the code.",
+   "The mic makes a new encryption code when encryption is turned on. The receiver has to be given that code."
+  ],
+  "more_sources": [
+   "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf"
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-g70-notx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g70-notx",
+  "symptom": "Relay G70 says NO TX!",
+  "likely_cause": "There is no wireless link",
+  "first_try": "Turn the transmitter on and match the channel",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Line 6: Relay guide",
+    "url": "https://r2.gear4music.com/media/14/140397/download_140397_1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-ld-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ld-lock",
+  "symptom": "LD Systems U500 says DISPLAY IS LOCKED",
+  "likely_cause": "Panel lock is on",
+  "first_try": "Hold the MENU encoder for about 3 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "LD Systems: U500 manual, hosted by Thomann",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/ldu500_ldsystems_bedienungsanleitung_en_de_fr_es_pl_it.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-ld-stby",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ld-stby",
+  "symptom": "LD Systems U300 pack is on with no sound",
+  "likely_cause": "The switch is on STANDBY, which is on but muted",
+  "first_try": "Slide it to ON",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "LD Systems: U300 manual",
+    "url": "https://r2.gear4music.com/media/41/414481/download_414481.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-oth",
+  "chapter": "wireless-by-model",
+  "id": "wms-ulm-off",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ulm-off",
+  "symptom": "Behringer ULM mic keeps turning off",
+  "likely_cause": "It powers down 10 seconds after losing its receiver, or 60 seconds after a mute",
+  "first_try": "Check the USB receiver is in its port",
+  "next_try": "Turn it on again: hold the up button",
+  "sources": [
+   {
+    "title": "Behringer: ULM202USB quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/BEULM202USBB.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It switches off by itself when its receiver is gone, and after a minute of mute."
+  ],
+  "more_to_try": [
+   "Unmuted within 10 seconds, it comes back at its lowest volume. Turn it up again."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEULM202USBB.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-iem",
+  "chapter": "wireless-by-model",
+  "id": "wms-p3-one",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p3-one",
+  "symptom": "PSM300 plays in one ear with one cable in",
+  "likely_cause": "Only one side is being fed",
+  "first_try": "Plug into LEFT/CH1 and set the rear switch to MONO",
+  "next_try": "Or hold GROUP while you turn the pack on. MixMode puts each input in both ears",
+  "sources": [
+   {
+    "title": "Shure: PSM300 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM300/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In MixMode the knob blends the two inputs into one mono mix. In stereo the inputs are left and right."
+  ],
+  "see_rows": [
+   "la-iemmono"
+  ],
+  "more_to_try": [
+   "Switching the pack off puts it back in stereo."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM300/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-iem",
+  "chapter": "wireless-by-model",
+  "id": "wms-p3-way",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p3-way",
+  "symptom": "PSM300 sync changes the wrong unit",
+  "likely_cause": "If the pack's blue light is flashing, the pack sends. If not, the transmitter sends",
+  "first_try": "Wait until the blue light stops, then press SYNC",
+  "next_try": "Hold the windows 6 to 11 cm apart",
+  "sources": [
+   {
+    "title": "Shure: PSM300 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM300/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The PSM300 can send settings either way. The blue light tells you which unit is about to be copied."
+  ],
+  "see_rows": [
+   "la-iemsync"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM300/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-iem",
+  "chapter": "wireless-by-model",
+  "id": "wms-p9-rf",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p9-rf",
+  "symptom": "PSM900 pack finds nothing, transmitter looks fine",
+  "likely_cause": "The RF switch on the rack unit is off",
+  "first_try": "Turn the RF switch on",
+  "next_try": "Look for the blue light on the pack",
+  "sources": [
+   {
+    "title": "Shure: PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The switch was moved while the unit was locked",
+    "how_to_tell": "The panel shows a lock",
+    "what_to_do": "While locked, the radio is held on. Unlock it and it goes to wherever the switch is"
+   }
+  ],
+  "see_rows": [
+   "la-iemnone"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM900/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-iem",
+  "chapter": "wireless-by-model",
+  "id": "wms-p9-hiss",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p9-hiss",
+  "symptom": "PSM900 pack hisses in bursts",
+  "likely_cause": "Squelch has been lowered",
+  "first_try": "Turn the pack's volume to its lowest",
+  "next_try": "Between acts, find a cleaner channel and put squelch back up",
+  "sources": [
+   {
+    "title": "Shure: PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "la-iemloud"
+  ],
+  "when_to_stop": [
+   "Do not change squelch during a show, and turn the earphones down before you do. Shure warns that more noise gets through and can be uncomfortable."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM900/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-iem",
+  "chapter": "wireless-by-model",
+  "id": "wms-p9-hot",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p9-hot",
+  "symptom": "PSM900 or PSM1000 says Battery Hot",
+  "likely_cause": "It will shut down if it does not cool",
+  "first_try": "Let it cool, away from heat",
+  "next_try": "Swap the battery",
+  "sources": [
+   {
+    "title": "Shure: PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: PSM1000 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM1000/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "la-iembatt"
+  ]
+ },
+ {
+  "table": "wms-t-iem",
+  "chapter": "wireless-by-model",
+  "id": "wms-p10-cue",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p10-cue",
+  "symptom": "PSM1000 pack plays someone else's mix",
+  "likely_cause": "It is in CueMode, which steps through a stored list of mixes",
+  "first_try": "Press enter and pick EXIT CUEMODE",
+  "next_try": "CueMode keeps its list after power off",
+  "sources": [
+   {
+    "title": "Shure: PSM1000 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM1000/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It stores the settings of several rack units in one pack, so the wearer can go through every mix."
+  ],
+  "see_rows": [
+   "la-iemnone"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM1000/en-US.pdf"
+  ]
+ },
+ {
+  "table": "wms-t-iem",
+  "chapter": "wireless-by-model",
+  "id": "wms-ig4-peak",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ig4-peak",
+  "symptom": "IEM G4 transmitter says AF Peak",
+  "likely_cause": "Too much level in",
+  "first_try": "Send it less level from the desk",
+  "next_try": "Adjust Sensitivity in the transmitter's menu",
+  "sources": [
+   {
+    "title": "Sennheiser: ew IEM G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40953-en-ew_iem_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "la-iemdist"
+  ]
+ },
+ {
+  "table": "wms-t-pair",
+  "chapter": "wireless-by-model",
+  "id": "wms-r-slxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-r-slxd",
+  "model": "Shure SLX-D",
+  "pair_or_sync": "Press sync on the receiver and line up the infrared ports",
+  "find_a_clear_channel": "Your mics off, other gear on. Menu 1.1 Guided Frequency Setup",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-pair",
+  "chapter": "wireless-by-model",
+  "id": "wms-r-glx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-r-glx",
+  "model": "Shure GLX-D+",
+  "pair_or_sync": "Hold link on the mic, then on the receiver",
+  "find_a_clear_channel": "Press channel on the receiver",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-pair",
+  "chapter": "wireless-by-model",
+  "id": "wms-r-p9",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-r-p9",
+  "model": "Shure PSM900",
+  "pair_or_sync": "Press scan on the pack, line up the windows, press sync on the rack unit at SYNC NOW. Then turn its RF switch on",
+  "find_a_clear_channel": "RF off on all rack units, then hold scan on the pack for 2 seconds",
+  "sources": [
+   {
+    "title": "Shure: PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-pair",
+  "chapter": "wireless-by-model",
+  "id": "wms-r-g4",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-r-g4",
+  "model": "Sennheiser ew 100 G4",
+  "pair_or_sync": "Press SYNC on the receiver and hold the mic to the infrared window",
+  "find_a_clear_channel": "All mics off. Easy Setup, Scan New List",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-pair",
+  "chapter": "wireless-by-model",
+  "id": "wms-r-dx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-r-dx",
+  "model": "Sennheiser EW-DX",
+  "pair_or_sync": "Pick the channel, press SYNC on the receiver, short press SYNC on the mic",
+  "find_a_clear_channel": "Scan / Auto Setup in the channel menu",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX, connecting and synchronizing",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-dx-connecting-synchronizing-em.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-pair",
+  "chapter": "wireless-by-model",
+  "id": "wms-r-re3",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-r-re3",
+  "model": "Electro-Voice RE3",
+  "pair_or_sync": "Press SYNC, ports 5 to 30 cm apart",
+  "find_a_clear_channel": "All mics off. Hold SCAN for 3 seconds, then SET",
+  "sources": [
+   {
+    "title": "Electro-Voice: RE3 user manual",
+    "url": "https://goknight.com/content/documentation/F01U362808_EN%20(1).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-pair",
+  "chapter": "wireless-by-model",
+  "id": "wms-r-mip",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-r-mip",
+  "model": "Mipro ACT-3 series",
+  "pair_or_sync": "Press ACT, mic within 30 cm of the port",
+  "find_a_clear_channel": "Press SET until the channel blinks, then press and release up or down",
+  "sources": [
+   {
+    "title": "Mipro: ACT-300 receivers",
+    "url": "https://www.starfelt.se/manualer/1310721129man.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-pair",
+  "chapter": "wireless-by-model",
+  "id": "wms-r-xdv",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-r-xdv",
+  "model": "Line 6 XD-V75",
+  "pair_or_sync": "Set the same channel number on both",
+  "find_a_clear_channel": "Channel scan in the setup menu. No sound while it runs",
+  "sources": [
+   {
+    "title": "Line 6: XD-V75 pilot's guide",
+    "url": "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-pair",
+  "chapter": "wireless-by-model",
+  "id": "wms-r-ld5",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-r-ld5",
+  "model": "LD Systems U500",
+  "pair_or_sync": "IR SYNC, RUN, about 10 cm apart",
+  "find_a_clear_channel": "Your mics off. FREQ AUTO, RUN, about 30 seconds",
+  "sources": [
+   {
+    "title": "LD Systems: U500 manual, hosted by Thomann",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/ldu500_ldsystems_bedienungsanleitung_en_de_fr_es_pl_it.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-life",
+  "chapter": "wireless-by-model",
+  "id": "wms-l-blx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-l-blx",
+  "model": "Shure BLX",
+  "batteries_and_time": "2 AA, up to 14 hours",
+  "how_many_together": "Up to 12, depending on band and place",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-life",
+  "chapter": "wireless-by-model",
+  "id": "wms-l-slxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-l-slxd",
+  "model": "Shure SLX-D",
+  "batteries_and_time": "2 AA up to 8 hours, SB903 over 8 hours",
+  "how_many_together": "10 in a 6 MHz TV channel, 12 in 8 MHz",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-life",
+  "chapter": "wireless-by-model",
+  "id": "wms-l-qlxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-l-qlxd",
+  "model": "Shure QLX-D",
+  "batteries_and_time": "2 AA about 8 hours, Shure battery over 11, on most UHF bands",
+  "how_many_together": "17 in 6 MHz, 22 in 8 MHz",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-life",
+  "chapter": "wireless-by-model",
+  "id": "wms-l-glx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-l-glx",
+  "model": "Shure GLX-D+",
+  "batteries_and_time": "SB904, up to 17 hours at 2.4 GHz, 12 at 5.8 GHz",
+  "how_many_together": "Up to 4 in a typical room",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-life",
+  "chapter": "wireless-by-model",
+  "id": "wms-l-g4",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-l-g4",
+  "model": "Sennheiser ew 100 G4",
+  "batteries_and_time": "2 AA, about 8 hours",
+  "how_many_together": "Up to 12 in one bank",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-life",
+  "chapter": "wireless-by-model",
+  "id": "wms-l-at10",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-l-at10",
+  "model": "Audio-Technica System 10",
+  "batteries_and_time": "2 AA, over 7 hours",
+  "how_many_together": "Up to 8",
+  "sources": [
+   {
+    "title": "Audio-Technica: System 10 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/ATATW1101H.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-life",
+  "chapter": "wireless-by-model",
+  "id": "wms-l-dji",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-l-dji",
+  "model": "DJI Mic 2",
+  "batteries_and_time": "About 6 hours, transmitter and receiver",
+  "how_many_together": "2 transmitters to a receiver",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 user manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-life",
+  "chapter": "wireless-by-model",
+  "id": "wms-l-rode",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-l-rode",
+  "model": "Rode Wireless GO II",
+  "batteries_and_time": "Up to 7 hours",
+  "how_many_together": "2 transmitters to a receiver",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-reset",
+  "chapter": "wireless-by-model",
+  "id": "wms-z-glx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-glx",
+  "model": "Shure GLX-D+ receiver",
+  "how": "Hold link while turning it on until RE shows",
+  "what_goes": "Gain and locks go back to default. The mic must be linked again",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-reset",
+  "chapter": "wireless-by-model",
+  "id": "wms-z-qlxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-qlxd",
+  "model": "Shure QLX-D receiver",
+  "how": "From the home screen hold enter and press menu, press menu to the reset screen, then enter",
+  "what_goes": "Factory settings come back",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-reset",
+  "chapter": "wireless-by-model",
+  "id": "wms-z-ulxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-ulxd",
+  "model": "Shure ULX-D receiver",
+  "how": "DEVICE UTILITIES, SYSTEM RESET, RESTORE, DEFAULT SETTINGS",
+  "what_goes": "The receiver's current settings",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-reset",
+  "chapter": "wireless-by-model",
+  "id": "wms-z-g4",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-g4",
+  "model": "Sennheiser ew 100 G4 transmitter",
+  "how": "Advanced, Reset",
+  "what_goes": "Everything but the pilot tone and the U bank",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "wms-t-reset",
+  "chapter": "wireless-by-model",
+  "id": "wms-z-dji",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-z-dji",
+  "model": "DJI Mic 2",
+  "how": "Factory Reset in the receiver settings",
+  "what_goes": "All settings on the receiver. It restarts",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 user manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
   "table": "smp-start",
   "chapter": "samplers-synths",
   "id": "smp-s1",
@@ -89542,6 +91859,2545 @@
    {
     "title": "ViewSonic ViewBoard troubleshooting",
     "url": "https://manuals.viewsonic.com/ViewBoard_Troubleshooting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-tree-far",
+  "chapter": "talks-and-calls",
+  "id": "tlk-far1",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-far1",
+  "ask": "Is the mic button in the call showing a line through it?",
+  "yes": "Unmute it",
+  "no": "go to tlk-far2: Look at the mic it uses",
+  "sources": [
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-tree-far",
+  "chapter": "talks-and-calls",
+  "id": "tlk-far2",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-far2",
+  "ask": "Is the call set to the input your desk feeds, and not the laptop's own mic?",
+  "yes": "go to tlk-far3: Look at the permission",
+  "no": "Pick the right one in the call's audio settings",
+  "sources": [
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Zoom Community: hybrid meeting audio",
+    "url": "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-tree-far",
+  "chapter": "talks-and-calls",
+  "id": "tlk-far3",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-far3",
+  "ask": "Is the app allowed to use the microphone in the computer's privacy settings?",
+  "yes": "go to tlk-far4: Look at the feed",
+  "no": "Switch it on, close the app and open it again",
+  "sources": [
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: fix microphone problems",
+    "url": "https://support.microsoft.com/en-us/windows/fix-microphone-problems-5f230348-106d-bfa4-1db5-336f35576011",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: control access to the microphone on Mac",
+    "url": "https://support.apple.com/guide/mac-help/control-access-to-the-microphone-on-mac-mchla1b1e1fe/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-tree-far",
+  "chapter": "talks-and-calls",
+  "id": "tlk-far4",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-far4",
+  "ask": "Does the computer's input meter move when someone talks into a room mic?",
+  "yes": "The room side works. Make a test call in the app",
+  "no": "Check the cable from the desk and the input volume",
+  "sources": [
+   {
+    "title": "Microsoft: fix microphone problems",
+    "url": "https://support.microsoft.com/en-us/windows/fix-microphone-problems-5f230348-106d-bfa4-1db5-336f35576011",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-dead",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-dead",
+  "symptom": "Logitech R400 clicker does nothing",
+  "likely_cause": "Flat batteries, or its power switch is off",
+  "first_try": "Check the switch, then the batteries and which way round they are",
+  "next_try": "Check the receiver is plugged in, then restart the computer",
+  "sources": [
+   {
+    "title": "Logitech: R400 setup guide",
+    "url": "https://www.ifixit.com/Document/PkCDCB5dQHSxGgfm/Logitech-R400-Laser-Presentation-Remote-Setup-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-range"
+  ],
+  "more_to_try": [
+   "Run the slides from the keyboard while you look. Right arrow goes forward, left arrow goes back."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-range",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-range",
+  "symptom": "Clicker only works near the laptop",
+  "likely_cause": "Too far away, or the receiver is hidden. R400 reaches 15 m, R500 20 m, a Kensington 33374 10 m",
+  "first_try": "Get the receiver and the clicker in sight of each other",
+  "next_try": "R500: move cables and dongles away from the receiver",
+  "sources": [
+   {
+    "title": "Logitech: R400 setup guide",
+    "url": "https://www.ifixit.com/Document/PkCDCB5dQHSxGgfm/Logitech-R400-Laser-Presentation-Remote-Setup-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Logitech: R500 operating distance",
+    "url": "https://support.logi.com/hc/en-ca/articles/360023361853-Logitech-R500-R500s-Laser-Presentation-Remote-operating-distance",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Kensington: Wireless Presenter 33374 manual",
+    "url": "https://www.laptopsdirect.co.uk/PDFs/33374EU_UserManual1.PDF",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Something nearby is making radio noise",
+    "how_to_tell": "It works better in another room",
+    "what_to_do": "Move phones, routers and radios away from the laptop"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-drops"
+  ],
+  "more_to_try": [
+   "Try connecting the R500 over Bluetooth instead."
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-ca/articles/360023361853-Logitech-R500-R500s-Laser-Presentation-Remote-operating-distance"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-drops",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-drops",
+  "symptom": "Logitech R700 keeps losing its connection",
+  "likely_cause": "Low battery, a USB hub in the way, or radio noise",
+  "first_try": "Plug the receiver straight into the computer",
+  "next_try": "Keep other electrical devices 20 cm (8 in) from it, or use another USB port",
+  "sources": [
+   {
+    "title": "Logitech: R700 frequently loses connection",
+    "url": "https://support.logi.com/hc/en-hk/articles/360023251514-My-R700-presenter-frequently-loses-connection",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Logitech lists wireless speakers, power supplies, monitors and phones as things that can knock it out."
+  ],
+  "other_causes": [
+   {
+    "cause": "The receiver is in a hub or a KVM switch",
+    "how_to_tell": "It is not plugged into the computer itself",
+    "what_to_do": "Plug it straight in"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-range"
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-hk/articles/360023251514-My-R700-presenter-frequently-loses-connection"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-spot",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-spot",
+  "symptom": "Logitech Spotlight will not connect",
+  "likely_cause": "It is flat, or the receiver is loose",
+  "first_try": "Charge it, turn it on, and move the receiver to another USB port",
+  "next_try": "Use Bluetooth, and check Logi Options+ is running",
+  "sources": [
+   {
+    "title": "Logitech: Spotlight not connecting",
+    "url": "https://support.logi.com/hc/en-us/articles/360023347713-Logitech-Spotlight-Presentation-Remote-not-connecting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-noport"
+  ],
+  "more_to_try": [
+   "Try the Spotlight on another laptop. If it works there, the first laptop is the problem."
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-us/articles/360023347713-Logitech-Spotlight-Presentation-Remote-not-connecting"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-noport",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-noport",
+  "symptom": "No USB port for the R500 receiver",
+  "likely_cause": "The laptop has no matching port",
+  "first_try": "Hold the laser and back buttons for 3 seconds, then pair by Bluetooth",
+  "next_try": "Press nothing else for 20 seconds, or pairing stops",
+  "sources": [
+   {
+    "title": "Logitech: connect R500 by receiver or Bluetooth",
+    "url": "https://support.logi.com/hc/en-gb/articles/360023361973-Connect-Logitech-R500-Laser-Presentation-Remote-to-a-device-using-the-USB-receiver-or-Bluetooth",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light blinks fast while it can be paired. That lasts three minutes."
+  ],
+  "see_rows": [
+   "tlk-cl-dead"
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-gb/articles/360023361973-Connect-Logitech-R500-Laser-Presentation-Remote-to-a-device-using-the-USB-receiver-or-Bluetooth"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-laser",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-laser",
+  "symptom": "R500 changes slides, laser is dead",
+  "likely_cause": "The battery is low and the laser is off to save it",
+  "first_try": "Fit a new AAA",
+  "next_try": "Until then the clicks last about a week more",
+  "sources": [
+   {
+    "title": "Logitech: getting started with R500",
+    "url": "https://support.logi.com/hc/en-ch/articles/360023459813-Getting-Started-R500",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Hold the laser button and look at the light. Steady white is a good battery. Pulsing red is a low one."
+  ],
+  "see_rows": [
+   "tlk-cl-dead"
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-ch/articles/360023459813-Getting-Started-R500"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-kred",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-kred",
+  "symptom": "Kensington 33374 receiver flashes red at each press",
+  "likely_cause": "The clicker's battery is low",
+  "first_try": "Change the batteries",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Kensington: Wireless Presenter 33374 manual",
+    "url": "https://www.laptopsdirect.co.uk/PDFs/33374EU_UserManual1.PDF",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-cue",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-cue",
+  "symptom": "PerfectCue light ignores the remote",
+  "likely_cause": "The channel switches do not match",
+  "first_try": "Set all 8 small switches the same on the remote and the light",
+  "next_try": "Two lights wired together: the one nearest the remote is MASTER, the other SLAVE",
+  "sources": [
+   {
+    "title": "D'San: PerfectCue manual",
+    "url": "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "D'San: PerfectCue guide (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The coin batteries are flat",
+    "how_to_tell": "The channels match and still nothing",
+    "what_to_do": "It takes two CR2032. A laser model also has a CR123A, for the laser"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-auto"
+  ],
+  "more_sources": [
+   "https://www.rentex.com/wp-content/uploads/2023/05/PC-Micro-UserGuide.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-auto",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-auto",
+  "symptom": "PerfectCue light comes on, slides stay put",
+  "likely_cause": "The AUTO switch has cut the USB link",
+  "first_try": "Set AUTO to the laptop's port, A or B",
+  "next_try": "Check the USB cable to the laptop",
+  "sources": [
+   {
+    "title": "D'San: PerfectCue manual",
+    "url": "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light has two USB ports and works two computers at once, so a backup can follow the main one. AUTO connects or cuts each."
+  ],
+  "see_rows": [
+   "tlk-cl-cue"
+  ],
+  "more_to_try": [
+   "The laptop sees it as a keyboard. It needs no driver."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-12v",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-12v",
+  "symptom": "About to plug a PerfectCue XLR into the sound desk",
+  "likely_cause": "That socket carries 12 V for other cue lights",
+  "first_try": "Do not. Never connect it to audio gear or a network port",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "D'San: PerfectCue manual",
+    "url": "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "D'San: PerfectCue guide (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-cue"
+  ],
+  "more_to_try": [
+   "To hear the cue sound, use its headphone socket."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-skip",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-skip",
+  "symptom": "Slides move or skip by themselves",
+  "likely_cause": "A second remote on the same channel, or auto-advance is on",
+  "first_try": "PerfectCue: move the light and its remote to another channel",
+  "next_try": "Google Slides: Options, Auto advance options",
+  "sources": [
+   {
+    "title": "D'San: PerfectCue guide (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Several PerfectCue remotes can work one light, and one remote can work several lights. That happens whenever the channel switches match."
+  ],
+  "see_rows": [
+   "tlk-cl-jump"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-build",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-build",
+  "symptom": "One click and the slide does not change",
+  "likely_cause": "The click plays the next animation first",
+  "first_try": "Click again",
+  "next_try": "Keynote: wait for the bar on the presenter display to go from red to green",
+  "sources": [
+   {
+    "title": "Microsoft: keys for delivering a PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: play a Keynote show on a separate display",
+    "url": "https://support.apple.com/guide/keynote/tana4da2681/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In PowerPoint, forward means the next animation or the next slide, whichever comes first."
+  ],
+  "see_rows": [
+   "tlk-cl-jump"
+  ],
+  "more_to_try": [
+   "In Keynote a red bar means a transition or an animation is still playing."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+   "https://support.apple.com/guide/keynote/tana4da2681/mac"
+  ]
+ },
+ {
+  "table": "tlk-t-click",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cl-jump",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-jump",
+  "symptom": "Need to get to slide 12 fast",
+  "likely_cause": "-",
+  "first_try": "Type 12 and press Enter. Works in PowerPoint, Google Slides and Keynote",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: keys for delivering a PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: play a Keynote show on a separate display",
+    "url": "https://support.apple.com/guide/keynote/tana4da2681/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-nopv",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-nopv",
+  "symptom": "No speaker notes, both screens show the slide",
+  "likely_cause": "The laptop is duplicating, or Presenter View is off",
+  "first_try": "Windows: press Windows and P, choose Extend",
+  "next_try": "PowerPoint: Slide Show tab, tick Use Presenter View",
+  "sources": [
+   {
+    "title": "Microsoft: use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: present on multiple monitors",
+    "url": "https://support.microsoft.com/en-us/office/present-on-multiple-monitors-and-view-speaker-notes-privately-ccfa1894-e3ef-4955-9c3a-444d58248093",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Notes are on the wall, not the laptop",
+    "how_to_tell": "Presenter View is there, on the wrong screen",
+    "what_to_do": "Swap them"
+   }
+  ],
+  "see_rows": [
+   "vs-pp-swap",
+   "vs-pp-mac",
+   "vs-key-swap",
+   "vs-gs-swap"
+  ],
+  "more_to_try": [
+   "With one screen only, press Alt and F5 in PowerPoint on Windows to see Presenter View."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/help/4de90e28-487e-435c-9401-eb49a3801257",
+   "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-swap",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-swap",
+  "symptom": "Next speaker's laptop gives no picture after the swap",
+  "likely_cause": "It is set to its own screen only, or has not seen the projector",
+  "first_try": "Windows: press Windows and P, choose Extend or Duplicate",
+  "next_try": "Settings, System, Display, Multiple displays, Detect",
+  "sources": [
+   {
+    "title": "Microsoft: use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The cable is not all the way in",
+    "how_to_tell": "Detect finds nothing",
+    "what_to_do": "Check both ends, and the dock if there is one"
+   }
+  ],
+  "see_rows": [
+   "bs-pconly",
+   "tlk-dk-min"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-min",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-min",
+  "symptom": "Slides vanished when the screen cable came out",
+  "likely_cause": "Windows minimizes windows when a monitor goes",
+  "first_try": "Plug it back in. Windows puts them back",
+  "next_try": "Settings, System, Display, Multiple displays, untick the minimize box",
+  "sources": [
+   {
+    "title": "Microsoft: use multiple monitors in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-font",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-font",
+  "symptom": "PowerPoint fonts are wrong, or letters are empty boxes",
+  "likely_cause": "The font is not on this computer",
+  "first_try": "On the speaker's laptop: File, Options, Save, tick Embed fonts in the file",
+  "next_try": "Pick Embed all characters. Some fonts do not allow it",
+  "sources": [
+   {
+    "title": "Microsoft: embed fonts",
+    "url": "https://support.microsoft.com/en-us/office/benefits-of-embedding-custom-fonts-cb3982aa-ea76-4323-b008-86670f222dbc",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "When the font is missing PowerPoint uses another one, so lines get longer or shorter."
+  ],
+  "see_rows": [
+   "tlk-dk-kfont"
+  ],
+  "more_to_try": [
+   "Office's own cloud fonts download by themselves if the computer is online.",
+   "On a Mac the setting is in PowerPoint's Preferences."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/benefits-of-embedding-custom-fonts-cb3982aa-ea76-4323-b008-86670f222dbc"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-kfont",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-kfont",
+  "symptom": "Keynote says fonts are missing",
+  "likely_cause": "The font is not on this Mac",
+  "first_try": "Click Show in the message and pick a replacement",
+  "next_try": "Too late for the message: Format, Font, Replace Fonts",
+  "sources": [
+   {
+    "title": "Apple: change the font in Keynote on Mac",
+    "url": "https://support.apple.com/guide/keynote/change-the-font-or-font-size-tane1c9a464f/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-dk-font"
+  ],
+  "more_to_try": [
+   "If you have the font file, install it with Font Book. A deck that already uses a replacement keeps it until you replace that too."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/keynote/change-the-font-or-font-size-tane1c9a464f/mac"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-43",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-43",
+  "symptom": "Slides are square on a wide screen",
+  "likely_cause": "They were made in 4:3",
+  "first_try": "PowerPoint: Design, Slide Size, Widescreen",
+  "next_try": "Asked about scaling: Ensure Fit keeps everything on the slide",
+  "sources": [
+   {
+    "title": "Microsoft: change the size of your slides",
+    "url": "https://support.microsoft.com/en-us/office/change-the-size-of-your-slides-040a811c-be43-40b9-8d04-0de5ed79987e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "New PowerPoint files are 16:9. The change only touches the file you have open."
+  ],
+  "see_rows": [
+   "tlk-dk-crop"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/change-the-size-of-your-slides-040a811c-be43-40b9-8d04-0de5ed79987e"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-crop",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-crop",
+  "symptom": "Text runs off the slide after changing the size",
+  "likely_cause": "Maximize was picked",
+  "first_try": "Change it again and pick Ensure Fit",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: change the size of your slides",
+    "url": "https://support.microsoft.com/en-us/office/change-the-size-of-your-slides-040a811c-be43-40b9-8d04-0de5ed79987e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-mute",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-mute",
+  "symptom": "Video in PowerPoint plays with no sound",
+  "likely_cause": "It is muted or turned down in the slide show, or the laptop sends sound elsewhere",
+  "first_try": "Windows: press Alt and U, then Alt and Up",
+  "next_try": "Speaker icon on the taskbar, arrow, pick the right output",
+  "sources": [
+   {
+    "title": "Microsoft: keys for delivering a PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: fix sound problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The file is linked and missing",
+    "how_to_tell": "The picture does not play either",
+    "what_to_do": "Go to the linked video row"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-sound",
+   "tlk-zm-share"
+  ],
+  "more_to_try": [
+   "The Alt keys work on videos in the file, not on online ones."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint",
+   "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-link",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-link",
+  "symptom": "Video in PowerPoint will not play on the show laptop",
+  "likely_cause": "The file is only linked, and it stayed on the other laptop",
+  "first_try": "Copy the video into the same folder as the slides",
+  "next_try": "Embed it. Online video needs a network",
+  "sources": [
+   {
+    "title": "Microsoft: tips for audio and video in PowerPoint",
+    "url": "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An embedded video travels inside the file. A linked one is only a note of where the file was."
+  ],
+  "see_rows": [
+   "tlk-dk-wmv"
+  ],
+  "more_to_try": [
+   "An embedded video makes the file bigger."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-wmv",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-wmv",
+  "symptom": "Video in PowerPoint will not play on a Mac",
+  "likely_cause": "It is a Windows Media file",
+  "first_try": "Convert it to .mp4 with H.264 video and AAC sound",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: video and audio formats PowerPoint supports",
+    "url": "https://support.microsoft.com/en-us/office/video-and-audio-file-formats-supported-in-powerpoint-d8b12450-26db-4c7b-a5c1-593d3418fb59",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "PowerPoint on a Mac does not support .wmv or .wma."
+  ],
+  "see_rows": [
+   "tlk-dk-link"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/video-and-audio-file-formats-supported-in-powerpoint-d8b12450-26db-4c7b-a5c1-593d3418fb59"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-lag",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-lag",
+  "symptom": "Video in PowerPoint stutters",
+  "likely_cause": "The laptop cannot keep up",
+  "first_try": "Close every other program",
+  "next_try": "Compress the media in the file",
+  "sources": [
+   {
+    "title": "Microsoft: tips for audio and video in PowerPoint",
+    "url": "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-dk-wmv"
+  ],
+  "more_to_try": [
+   "Check there is free space on the disk.",
+   "File, Options, Advanced, Display: hardware graphics acceleration should not be disabled."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/powerpoint/tips-for-improving-audio-and-video-playback-and-compatibility-in-powerpoint"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-gvid",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-gvid",
+  "symptom": "Google Slides video will not start on the click",
+  "likely_cause": "It is set to manual, which needs a click on the video itself",
+  "first_try": "Click the video",
+  "next_try": "Format options, Video playback, Play (on click)",
+  "sources": [
+   {
+    "title": "Google: insert images and videos in Slides",
+    "url": "https://support.google.com/docs/answer/97447?hl=en&co=GENIE.Platform%3DDesktop",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On click, the video starts when you go forward. Automatic starts with no click. Manual waits for the mouse on the video."
+  ],
+  "more_to_try": [
+   "Older decks may still be set the old way. Check each video before the talk."
+  ],
+  "more_sources": [
+   "https://support.google.com/docs/answer/97447?hl=en&co=GENIE.Platform%3DDesktop"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-goff",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-goff",
+  "symptom": "Google Slides will not open without internet",
+  "likely_cause": "Offline access was never set up",
+  "first_try": "Get online once in Chrome or Edge, then Drive, Settings, Offline",
+  "next_try": "In the file: File, Make available offline",
+  "sources": [
+   {
+    "title": "Google: work on Docs, Sheets and Slides offline",
+    "url": "https://support.google.com/docs/answer/6388102?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A private window",
+    "how_to_tell": "The browser is in private or incognito mode",
+    "what_to_do": "Offline does not work there. Open a normal window"
+   },
+   {
+    "cause": "The wrong browser",
+    "how_to_tell": "It is not Chrome or Edge",
+    "what_to_do": "Offline works in those two"
+   }
+  ],
+  "see_rows": [
+   "tlk-dk-gadm",
+   "tlk-dk-gwho"
+  ],
+  "more_sources": [
+   "https://support.google.com/docs/answer/6388102?hl=en"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-gwho",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-gwho",
+  "symptom": "Google says another user has already enabled offline",
+  "likely_cause": "One account per browser profile",
+  "first_try": "Make a second browser profile and turn offline on there",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Google: work on Docs, Sheets and Slides offline",
+    "url": "https://support.google.com/docs/answer/6388102?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-gadm",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-gadm",
+  "symptom": "Google says offline sync is disabled by your administrator",
+  "likely_cause": "The account's admin has switched it off",
+  "first_try": "Download it while online, as PPTX or PDF",
+  "next_try": "Use another account",
+  "sources": [
+   {
+    "title": "Google: work on Docs, Sheets and Slides offline",
+    "url": "https://support.google.com/docs/answer/6388102?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-white",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-white",
+  "symptom": "Slide turned blank white in the talk",
+  "likely_cause": "Someone pressed W, or a comma in PowerPoint",
+  "first_try": "PowerPoint: press W again",
+  "next_try": "Google Slides: press any key",
+  "sources": [
+   {
+    "title": "Microsoft: keys for delivering a PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-dark",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-dark",
+  "symptom": "Windows laptop screen goes off in the talk",
+  "likely_cause": "The screen timer. As of December 2026 some laptops start at 5 minutes plugged in, 3 on battery",
+  "first_try": "Touch a key",
+  "next_try": "Settings, System, Power & battery, Screen, sleep & hibernate timeouts",
+  "sources": [
+   {
+    "title": "Microsoft: power settings in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/power-settings-in-windows-11-0d6a2b6b-2e87-4611-9980-ac9ea2175734",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop is on battery",
+    "how_to_tell": "The charger is out",
+    "what_to_do": "Plug it in. The time on battery is shorter"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-saver",
+   "fz-sleep"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/power-settings-in-windows-11-0d6a2b6b-2e87-4611-9980-ac9ea2175734"
+  ]
+ },
+ {
+  "table": "tlk-t-deck",
+  "chapter": "talks-and-calls",
+  "id": "tlk-dk-mdark",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-dk-mdark",
+  "symptom": "MacBook goes to sleep in the talk",
+  "likely_cause": "Its display timer",
+  "first_try": "Touch a key and plug the charger in",
+  "next_try": "System Settings, Battery, Options: prevent automatic sleeping on the adapter when the display is off",
+  "sources": [
+   {
+    "title": "Apple: set sleep and wake settings",
+    "url": "https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "vs-saver",
+   "sb-mac-sleep"
+  ],
+  "more_to_try": [
+   "System Settings, Lock Screen sets when the display turns off, on battery and on the adapter."
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac"
+  ]
+ },
+ {
+  "table": "tlk-t-zoom",
+  "chapter": "talks-and-calls",
+  "id": "tlk-zm-share",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-share",
+  "symptom": "Zoom callers see the video, no sound",
+  "likely_cause": "Share Sound was not ticked",
+  "first_try": "While sharing: Share menu, More, Share computer sound",
+  "next_try": "Next time tick Share Sound before you press Share",
+  "sources": [
+   {
+    "title": "USC: sharing a video in Zoom",
+    "url": "https://chan.usc.edu/uploads/resources/Sharing-a-Video-in-Zoom.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Toronto: Zoom share sound",
+    "url": "https://edtech.engineering.utoronto.ca/faculty-question-of-the-week-june-18-2026/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop itself is muted",
+    "how_to_tell": "You cannot hear the video in the room either",
+    "what_to_do": "Turn the computer up and check its output"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-share",
+   "tlk-mt-share"
+  ],
+  "more_sources": [
+   "https://edtech.engineering.utoronto.ca/faculty-question-of-the-week-june-18-2026/"
+  ]
+ },
+ {
+  "table": "tlk-t-zoom",
+  "chapter": "talks-and-calls",
+  "id": "tlk-zm-music",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-music",
+  "symptom": "Live music sounds thin or drops out on Zoom",
+  "likely_cause": "Zoom filters it out as background noise",
+  "first_try": "Settings, Audio, Original sound for musicians",
+  "next_try": "Then turn Original Sound on at the top left of the meeting",
+  "sources": [
+   {
+    "title": "University of Colorado: Zoom high-fidelity music mode",
+    "url": "https://oit.colorado.edu/node/26441",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Berklee: Zoom audio settings for music",
+    "url": "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-music",
+   "tlk-mt-music"
+  ],
+  "more_to_try": [
+   "High-fidelity music mode is in the same place. It wants a wired network.",
+   "No Original Sound button in the meeting: sign out of Zoom and in again."
+  ],
+  "more_sources": [
+   "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance",
+   "https://oit.colorado.edu/node/26441"
+  ]
+ },
+ {
+  "table": "tlk-t-zoom",
+  "chapter": "talks-and-calls",
+  "id": "tlk-zm-echo",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-echo",
+  "symptom": "Echo on Zoom once Original Sound is on",
+  "likely_cause": "Echo cancellation is not ticked and the sound is on speakers",
+  "first_try": "Settings, Audio, tick Echo cancellation",
+  "next_try": "Listen on headphones",
+  "sources": [
+   {
+    "title": "Berklee: Zoom audio settings for music",
+    "url": "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Colorado: Zoom high-fidelity music mode",
+    "url": "https://oit.colorado.edu/node/26441",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-rm-echo"
+  ]
+ },
+ {
+  "table": "tlk-t-zoom",
+  "chapter": "talks-and-calls",
+  "id": "tlk-zm-level",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-level",
+  "symptom": "Zoom keeps changing the mic level",
+  "likely_cause": "Zoom adjusts it automatically",
+  "first_try": "Settings, Audio, switch off Automatically adjust microphone volume",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Berklee: Zoom audio settings for music",
+    "url": "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-zoom",
+  "chapter": "talks-and-calls",
+  "id": "tlk-zm-dev",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-dev",
+  "symptom": "Zoom uses the laptop mic, not the desk",
+  "likely_cause": "The wrong microphone is picked",
+  "first_try": "Arrow next to Mute, pick the desk's input",
+  "next_try": "Check the speaker in the same list",
+  "sources": [
+   {
+    "title": "University of Maryland: Zoom cheat sheet",
+    "url": "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-rm-far"
+  ]
+ },
+ {
+  "table": "tlk-t-zoom",
+  "chapter": "talks-and-calls",
+  "id": "tlk-zm-wait",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-wait",
+  "symptom": "Guest speaker is stuck in the Zoom waiting room",
+  "likely_cause": "The host has to let them in",
+  "first_try": "Host: admit them, one by one or all together",
+  "next_try": "Join Before Host does nothing while the waiting room is on",
+  "sources": [
+   {
+    "title": "University of Maryland: Zoom cheat sheet",
+    "url": "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-lobby"
+  ],
+  "more_to_try": [
+   "From the participants list the host can hand the job to somebody else, or make co-hosts."
+  ],
+  "more_sources": [
+   "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-zoom",
+  "chapter": "talks-and-calls",
+  "id": "tlk-zm-rec",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-rec",
+  "symptom": "Someone cannot record the Zoom meeting",
+  "likely_cause": "The host has not allowed it",
+  "first_try": "Host: Participants, point at the name, Allow Record",
+  "next_try": "The host's account must allow local recording. Attendees cannot start a cloud recording",
+  "sources": [
+   {
+    "title": "University of Maryland: Zoom cheat sheet",
+    "url": "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-zoom",
+  "chapter": "talks-and-calls",
+  "id": "tlk-zm-take",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-take",
+  "symptom": "A stranger shares their screen onto your wall",
+  "likely_cause": "Everyone may share",
+  "first_try": "Arrow next to Share Screen, Advanced Sharing Options, Only Host",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "University of Maryland: Zoom cheat sheet",
+    "url": "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-share",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-share",
+  "symptom": "Teams callers see the video, no sound",
+  "likely_cause": "Sound is not included in the share",
+  "first_try": "Point at the top of the shared window, Share audio",
+  "next_try": "Windows: set Teams and the computer to the same speaker",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sharing in Teams sends the picture alone until Include sound is on."
+  ],
+  "see_rows": [
+   "tlk-tm-low",
+   "tlk-tm-mac",
+   "tlk-tm-ping"
+  ],
+  "more_to_try": [
+   "Pause the video and play it again after you turn sound on."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b"
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-mac",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-mac",
+  "symptom": "Teams on a Mac will not share sound",
+  "likely_cause": "The Teams audio driver is missing",
+  "first_try": "Install it when Teams offers",
+  "next_try": "Restart the Mac",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-low",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-low",
+  "symptom": "Sound shared in Teams is far too quiet, on Windows",
+  "likely_cause": "Windows turns other sounds down in a call",
+  "first_try": "Sound Control Panel, Communications, Do nothing",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Windows is set to lower other sounds while you are in a call. The video you share counts as another sound."
+  ],
+  "see_rows": [
+   "tlk-tm-share"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b"
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-hdmi",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-hdmi",
+  "symptom": "Laptop on the Teams room cable: picture, no sound",
+  "likely_cause": "Teams room consoles do not take computer sound by cable",
+  "first_try": "Join on the laptop with Audio off, then share with Include sound",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Audio off keeps the laptop from playing the call a second time in the room."
+  ],
+  "see_rows": [
+   "tlk-rm-howl"
+  ],
+  "when_to_stop": [
+   "Only one device in the room should have its mic and speaker on."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b"
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-ping",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-ping",
+  "symptom": "Callers hear your pings and pop-ups in Teams",
+  "likely_cause": "Include sound sends every sound the computer makes",
+  "first_try": "Turn on do not disturb",
+  "next_try": "In a browser: share one tab with tab audio",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: notifications and do not disturb in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/notifications-and-do-not-disturb-in-windows-feeca47f-0baf-5680-16f0-8801db1a8466",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-mic",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-mic",
+  "symptom": "Teams callers cannot hear you",
+  "likely_cause": "Muted, or the wrong mic",
+  "first_try": "Unmute, then look for a mute switch on the mic",
+  "next_try": "Arrow next to Mic, More audio settings, pick the mic",
+  "sources": [
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Windows or macOS is blocking it",
+    "how_to_tell": "The mic is missing or stays flat in Teams",
+    "what_to_do": "Allow Teams in the microphone privacy settings, then restart it"
+   },
+   {
+    "cause": "The mic is plugged in and not listed",
+    "how_to_tell": "It is not in the menu",
+    "what_to_do": "Unplug it and plug it in again"
+   }
+  ],
+  "see_rows": [
+   "tlk-rm-far"
+  ],
+  "more_to_try": [
+   "Settings, Devices, Make a test call plays your own voice back. It is in English only."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a"
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-music",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-music",
+  "symptom": "Music sounds bad on Teams",
+  "likely_cause": "Teams cleans up everything that is not speech",
+  "first_try": "Arrow next to Mic, More audio settings, High fidelity music mode",
+  "next_try": "Turn off noise suppression. Avoid Bluetooth",
+  "sources": [
+   {
+    "title": "Microsoft: high-fidelity music mode in Teams",
+    "url": "https://support.microsoft.com/en-us/teams/notifications-settings/use-high-fidelity-music-mode-to-play-music-in-microsoft-teams",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: reduce background noise in Teams",
+    "url": "https://support.microsoft.com/en-us/teams/meetings/reduce-background-noise-in-microsoft-teams-meetings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mode is for music, not speech. Turn it off afterwards."
+  ],
+  "see_rows": [
+   "tlk-zm-music"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/teams/notifications-settings/use-high-fidelity-music-mode-to-play-music-in-microsoft-teams"
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-one",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-one",
+  "symptom": "Teams sends one voice and drops the rest of the panel",
+  "likely_cause": "Voice isolation is on for that person",
+  "first_try": "Arrow next to Mic, Background noise only",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: voice isolation in Teams",
+    "url": "https://support.microsoft.com/en-us/teams/meetings/voice-isolation-in-microsoft-teams-calls-and-meetings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Voice isolation knows one person's voice and filters out other people near that mic."
+  ],
+  "see_rows": [
+   "tlk-rm-far"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/teams/meetings/voice-isolation-in-microsoft-teams-calls-and-meetings"
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-lobby",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-lobby",
+  "symptom": "Guest speaker is stuck in the Teams lobby",
+  "likely_cause": "Someone has to admit them",
+  "first_try": "An organizer, co-organizer or presenter lets them in",
+  "next_try": "Meeting options: Who can bypass the lobby",
+  "sources": [
+   {
+    "title": "Microsoft: the lobby in Teams meetings",
+    "url": "https://support.microsoft.com/en-us/teams/meetings/using-the-lobby-in-microsoft-teams-meetings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-rec",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-rec",
+  "symptom": "You cannot start a Teams recording",
+  "likely_cause": "Guests and people from another organization cannot",
+  "first_try": "Ask someone in the organizer's organization",
+  "next_try": "Their admin has to allow recording",
+  "sources": [
+   {
+    "title": "Microsoft: record a meeting in Teams",
+    "url": "https://support.microsoft.com/en-us/office/record-a-meeting-in-microsoft-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-zm-rec",
+   "tlk-mt-rec"
+  ],
+  "more_to_try": [
+   "The recording does not catch videos inside a PowerPoint Live share.",
+   "The file goes to the organizer's OneDrive, not to the person who pressed Record."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/record-a-meeting-in-microsoft-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24"
+  ]
+ },
+ {
+  "table": "tlk-t-teams",
+  "chapter": "talks-and-calls",
+  "id": "tlk-tm-cap",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-cap",
+  "symptom": "Teams captions are nonsense",
+  "likely_cause": "The spoken language is set wrong",
+  "first_try": "Point at the captions, Open caption settings, Meeting spoken language",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: live captions in Teams",
+    "url": "https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-cp-ppt"
+  ],
+  "more_to_try": [
+   "While a transcript is running, only the organizer, a co-organizer or the person who started it can change the language."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260"
+  ]
+ },
+ {
+  "table": "tlk-t-meet",
+  "chapter": "talks-and-calls",
+  "id": "tlk-mt-share",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-share",
+  "symptom": "Meet callers see the video, no sound",
+  "likely_cause": "Sound is not included in the share",
+  "first_try": "Present a tab with Also share tab audio on",
+  "next_try": "Window or whole screen: turn on Also share system audio",
+  "sources": [
+   {
+    "title": "Google: present in Meet",
+    "url": "https://support.google.com/meet/answer/9308856?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The share echoes",
+    "how_to_tell": "Callers hear it twice",
+    "what_to_do": "Send the sound to the computer's default output"
+   }
+  ],
+  "see_rows": [
+   "tlk-zm-share"
+  ],
+  "more_to_try": [
+   "Sound cannot be shared from a phone. Use a computer."
+  ],
+  "more_sources": [
+   "https://support.google.com/meet/answer/9308856?hl=en",
+   "https://support.google.com/meet/answer/10620276?hl=en"
+  ]
+ },
+ {
+  "table": "tlk-t-meet",
+  "chapter": "talks-and-calls",
+  "id": "tlk-mt-comp",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-comp",
+  "symptom": "No mic and no speaker in Meet",
+  "likely_cause": "You are in Companion mode",
+  "first_try": "Leave and join again the normal way",
+  "next_try": "Do not use Present on the page before the meeting. It joins in Companion mode",
+  "sources": [
+   {
+    "title": "Google: fix audio issues in Meet",
+    "url": "https://support.google.com/meet/answer/10620276?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present in Meet",
+    "url": "https://support.google.com/meet/answer/9308856?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-meet",
+  "chapter": "talks-and-calls",
+  "id": "tlk-mt-mic",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-mic",
+  "symptom": "Meet cannot hear you",
+  "likely_cause": "The browser has no permission for the mic",
+  "first_try": "Site information in the address bar, turn on Microphone",
+  "next_try": "Allow the browser in the computer's own privacy settings",
+  "sources": [
+   {
+    "title": "Google: fix audio issues in Meet",
+    "url": "https://support.google.com/meet/answer/10620276?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody muted you",
+    "how_to_tell": "The mic button is off",
+    "what_to_do": "Turn it on yourself. Others can mute you but cannot unmute you"
+   },
+   {
+    "cause": "The wrong mic is picked",
+    "how_to_tell": "Your voice indicator does not move",
+    "what_to_do": "Pick the right one in the call's settings"
+   }
+  ],
+  "see_rows": [
+   "tlk-mt-comp"
+  ],
+  "more_sources": [
+   "https://support.google.com/meet/answer/10620276?hl=en"
+  ]
+ },
+ {
+  "table": "tlk-t-meet",
+  "chapter": "talks-and-calls",
+  "id": "tlk-mt-music",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-music",
+  "symptom": "Music vanishes on Meet",
+  "likely_cause": "Noise cancellation takes out what is not speech",
+  "first_try": "More options, Settings, Audio, noise cancellation off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Google: filter noise in Meet",
+    "url": "https://support.google.com/meet/answer/9919960?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-music"
+  ],
+  "more_to_try": [
+   "Sound that you share with a tab or a screen is not touched by it."
+  ],
+  "more_sources": [
+   "https://support.google.com/meet/answer/9919960?hl=en"
+  ]
+ },
+ {
+  "table": "tlk-t-meet",
+  "chapter": "talks-and-calls",
+  "id": "tlk-mt-mac",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-mac",
+  "symptom": "Meet cannot show a Mac's screen",
+  "likely_cause": "macOS has not given Chrome permission",
+  "first_try": "Press Allow when macOS asks",
+  "next_try": "Missed it: allow Chrome in screen and system audio recording in System Settings",
+  "sources": [
+   {
+    "title": "Google: present in Meet",
+    "url": "https://support.google.com/meet/answer/9308856?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-meet",
+  "chapter": "talks-and-calls",
+  "id": "tlk-mt-rec",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-rec",
+  "symptom": "You cannot record the Meet call",
+  "likely_cause": "The host has no right to record, or recording is off for the account",
+  "first_try": "Ask the host to record",
+  "next_try": "A Workspace admin has to turn it on",
+  "sources": [
+   {
+    "title": "Google: record a video meeting",
+    "url": "https://support.google.com/meet/answer/9308681?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-rec"
+  ],
+  "more_to_try": [
+   "The recording lands in the organizer's Drive."
+  ],
+  "more_sources": [
+   "https://support.google.com/meet/answer/9308681?hl=en"
+  ]
+ },
+ {
+  "table": "tlk-t-room",
+  "chapter": "talks-and-calls",
+  "id": "tlk-rm-far",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-far",
+  "symptom": "Callers hear a distant, boomy room",
+  "likely_cause": "The call is listening through a mic in the room",
+  "first_try": "Feed the call straight from the desk, by a USB audio interface",
+  "next_try": "Record a test with someone talking in each part of the room",
+  "sources": [
+   {
+    "title": "Zoom Community: hybrid meeting audio",
+    "url": "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "This advice comes from a user on Zoom's own forum, not from Zoom's manual. A mic in front of a loudspeaker picks up the room and an echo with it."
+  ],
+  "see_rows": [
+   "tlk-rm-echo"
+  ],
+  "more_sources": [
+   "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488"
+  ]
+ },
+ {
+  "table": "tlk-t-room",
+  "chapter": "talks-and-calls",
+  "id": "tlk-rm-echo",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-echo",
+  "symptom": "Callers hear their own voice come back",
+  "likely_cause": "Room mics pick up the call from the speakers",
+  "first_try": "One computer only with mic and speaker on",
+  "next_try": "Send the call every mic but not the call itself. That is a mix-minus. Or use echo cancellation",
+  "sources": [
+   {
+    "title": "Zoom Community: hybrid meeting audio",
+    "url": "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The call comes out of the room speakers, into the room mics, and back to the person who spoke."
+  ],
+  "other_causes": [
+   {
+    "cause": "Two laptops have sound on",
+    "how_to_tell": "It stops when one is muted",
+    "what_to_do": "Leave one on"
+   },
+   {
+    "cause": "Echo cancellation was switched off for music",
+    "how_to_tell": "It began with Original Sound in Zoom",
+    "what_to_do": "Tick it again"
+   }
+  ],
+  "see_rows": [
+   "tlk-rm-howl",
+   "tlk-zm-echo"
+  ],
+  "more_sources": [
+   "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+   "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+   "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance"
+  ]
+ },
+ {
+  "table": "tlk-t-room",
+  "chapter": "talks-and-calls",
+  "id": "tlk-rm-howl",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-howl",
+  "symptom": "Echo starts when a second laptop joins",
+  "likely_cause": "Two devices in the room have sound on",
+  "first_try": "Join the second one with audio off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-room",
+  "chapter": "talks-and-calls",
+  "id": "tlk-rm-room",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-room",
+  "symptom": "The room cannot hear the callers",
+  "likely_cause": "The call plays out of another output, such as a monitor",
+  "first_try": "Pick the output that feeds the desk, in the call and on the computer",
+  "next_try": "Turn up the app's own volume too",
+  "sources": [
+   {
+    "title": "Google: fix audio issues in Meet",
+    "url": "https://support.google.com/meet/answer/10620276?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: fix sound problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop is muted",
+    "how_to_tell": "The output is right and there is no meter",
+    "what_to_do": "Unmute it and turn it up"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-sound"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8"
+  ]
+ },
+ {
+  "table": "tlk-t-room",
+  "chapter": "talks-and-calls",
+  "id": "tlk-rm-bt",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-rm-bt",
+  "symptom": "Sound to the call lags over Bluetooth",
+  "likely_cause": "Bluetooth adds delay",
+  "first_try": "Use a cable from the desk",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Zoom Community: hybrid meeting audio",
+    "url": "https://community.zoom.com/meetings-2/hybrid-meeting-audio-11488",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-howl",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-howl",
+  "symptom": "Panel rings when all the mics are open",
+  "likely_cause": "Every open mic brings it closer to feedback",
+  "first_try": "Mute the mics nobody is using",
+  "next_try": "From four mics up, use an automatic mixer",
+  "sources": [
+   {
+    "title": "Shure: automatic mixers, when you need them",
+    "url": "https://www.shure.com/en-US/insights/automatic-microphone-mixers-when-your-need-them",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Eight open mics bring in 9 dB more room noise than one. An automatic mixer opens the mic that is spoken into and turns the others down."
+  ],
+  "other_causes": [
+   {
+    "cause": "One voice sounds hollow",
+    "how_to_tell": "Two mics pick up the same person",
+    "what_to_do": "Mute the one next to them"
+   }
+  ],
+  "see_rows": [
+   "ms-sp-hug",
+   "mi-feedback"
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-US/insights/automatic-microphone-mixers-when-your-need-them"
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-goose",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-goose",
+  "symptom": "Table mic is faint or picks up the speakers",
+  "likely_cause": "It is too far from the mouth or aimed wrong",
+  "first_try": "Tip 15 to 30 cm (6 to 12 in) from the talker, aimed at them",
+  "next_try": "Point it away from the loudspeaker. Keep the foam on",
+  "sources": [
+   {
+    "title": "Shure: MX412 MX418 gooseneck guide",
+    "url": "https://pubs.shure.com/view/guide/MX400/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It has been muted at the mic",
+    "how_to_tell": "S and D models have a mute button and a light",
+    "what_to_do": "Press it"
+   }
+  ],
+  "see_rows": [
+   "ms-sp-lect",
+   "ms-sp-two"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/MX400/en-US.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-man",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-man",
+  "symptom": "SCM820 howls after switching to Manual",
+  "likely_cause": "Manual opens every mic to full gain",
+  "first_try": "Go back to Classic",
+  "next_try": "Extreme gives the most gain before feedback",
+  "sources": [
+   {
+    "title": "Shure: SCM820 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM820/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Manual turns the automixer off. All the mics are open at once."
+  ],
+  "see_rows": [
+   "tlk-pn-howl"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SCM820/en-US.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-ring",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-ring",
+  "symptom": "SCM820 channel is silent, its status light is solid red",
+  "likely_cause": "The channel is muted",
+  "first_try": "Press and hold the channel knob",
+  "next_try": "Not red: check cable, gain, and phantom for a condenser mic",
+  "sources": [
+   {
+    "title": "Shure: SCM820 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM820/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The whole mix is muted",
+    "how_to_tell": "The mix light is red too",
+    "what_to_do": "Press and hold the mix knob"
+   },
+   {
+    "cause": "The input is too hot",
+    "how_to_tell": "The light flickers red and the sound is rough",
+    "what_to_do": "Turn the input down"
+   }
+  ],
+  "see_rows": [
+   "tlk-pn-lock"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SCM820/en-US.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-lock",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-lock",
+  "symptom": "SCM820 front panel does nothing, lockout light red",
+  "likely_cause": "The panel is locked",
+  "first_try": "Hold the rear lockout button for 5 seconds",
+  "next_try": "Untick Hardware Lockout in its web page",
+  "sources": [
+   {
+    "title": "Shure: SCM820 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM820/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-dark",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-dark",
+  "symptom": "SCM820 is on, only its power light is lit",
+  "likely_cause": "No Lights Mode is on",
+  "first_try": "Untick it in Preferences in its web page",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure: SCM820 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM820/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-410",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-410",
+  "symptom": "SCM410 opens mics when nobody talks",
+  "likely_cause": "Noise sets it off, such as a call on a speaker",
+  "first_try": "Put a spare mic by the noise, on a muted channel of its own",
+  "next_try": "An installer wires the mute on the rear logic connector",
+  "sources": [
+   {
+    "title": "Shure: SCM410 automatic mixer guide",
+    "url": "https://pubs.shure.com/view/guide/SCM410/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "A mic stays open when everyone stops talking",
+    "how_to_tell": "It is the last one used",
+    "what_to_do": "That is normal. Last Mic Lock-On keeps the room sound steady"
+   }
+  ],
+  "see_rows": [
+   "tlk-pn-howl"
+  ],
+  "more_to_try": [
+   "Raise that channel's gain just past the point where the noise stops opening the other mics. Too high, and talkers may not open theirs."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SCM410/en-US.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-cube",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-cube",
+  "symptom": "Catchbox light is orange, no sound",
+  "likely_cause": "It is not paired with the Hub",
+  "first_try": "Press and hold the pairing button for 10 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Catchbox: Plus user manual page",
+    "url": "https://catchbox.com/user-manuals/catchbox-plus",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Green is on and paired. Orange is on and not paired. Orange blinking is looking for the Hub."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is muted on its charger",
+    "how_to_tell": "It is still on the base",
+    "what_to_do": "Take it off"
+   }
+  ],
+  "see_rows": [
+   "tlk-pn-cflat"
+  ],
+  "more_sources": [
+   "https://catchbox.com/user-manuals/catchbox-plus"
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-cflat",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-cflat",
+  "symptom": "Catchbox Cube will not charge on its base",
+  "likely_cause": "It is off center, or very flat",
+  "first_try": "Put it fully on the base, capsule in its cover",
+  "next_try": "Take the capsule out and charge it by USB-C for 1 to 2 hours",
+  "sources": [
+   {
+    "title": "Catchbox: Plus user manual page",
+    "url": "https://catchbox.com/user-manuals/catchbox-plus",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The capsule alone will not charge on the base. A full charge takes 6 hours and lasts 22."
+  ],
+  "see_rows": [
+   "tlk-pn-cblink"
+  ],
+  "more_sources": [
+   "https://catchbox.com/user-manuals/catchbox-plus"
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-cblink",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-cblink",
+  "symptom": "All the lights on the Catchbox Cube blink",
+  "likely_cause": "It may be too hot",
+  "first_try": "Take the capsule out of the cover and let it cool",
+  "next_try": "Keep the room below 30 C (86 F)",
+  "sources": [
+   {
+    "title": "Catchbox: Plus user manual page",
+    "url": "https://catchbox.com/user-manuals/catchbox-plus",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-panel",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pn-throw",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pn-throw",
+  "symptom": "Throwing the Catchbox into the crowd",
+  "likely_cause": "-",
+  "first_try": "Tell people first. Never at a head, never over 5 m (16 ft)",
+  "next_try": "Turn it upside down before you throw. The capsule must stay in",
+  "sources": [
+   {
+    "title": "Catchbox: Plus user manual page",
+    "url": "https://catchbox.com/user-manuals/catchbox-plus",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-pn-cube"
+  ],
+  "when_to_stop": [
+   "The cube has strong magnets in it. The maker says to warn anyone with an electronic implant to keep a safe distance."
+  ],
+  "more_sources": [
+   "https://catchbox.com/user-manuals/catchbox-plus"
+  ]
+ },
+ {
+  "table": "tlk-t-lang",
+  "chapter": "talks-and-calls",
+  "id": "tlk-in-none",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-none",
+  "symptom": "Williams Digi-Wave receiver is silent or on the wrong language",
+  "likely_cause": "The Master is off, or the receiver is on another group",
+  "first_try": "Turn the Master on and set the same group number",
+  "next_try": "Push the headphone plug in and move closer",
+  "sources": [
+   {
+    "title": "Williams AV: Digi-Wave 400 series manual",
+    "url": "https://www.adorama.com/col/productManuals/WSDLT400AIM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Something is in the way",
+    "how_to_tell": "It works when you move",
+    "what_to_do": "Stand somewhere else"
+   },
+   {
+    "cause": "Two units have the same address, or there are two Masters",
+    "how_to_tell": "Look at the address and the mode on each unit",
+    "what_to_do": "Give each its own address and leave one Master"
+   }
+  ],
+  "see_rows": [
+   "tlk-in-off"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/WSDLT400AIM.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-lang",
+  "chapter": "talks-and-calls",
+  "id": "tlk-in-off",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-off",
+  "symptom": "Williams Digi-Wave unit keeps turning off",
+  "likely_cause": "It cannot find the Master",
+  "first_try": "Turn the Master unit on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Williams AV: Digi-Wave 400 series manual",
+    "url": "https://www.adorama.com/col/productManuals/WSDLT400AIM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-lang",
+  "chapter": "talks-and-calls",
+  "id": "tlk-in-tx",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-tx",
+  "symptom": "Interpreter's Williams DLT 400 will not transmit",
+  "likely_cause": "The mode is wrong, or there are two Masters",
+  "first_try": "Set simultaneous interpretation mode",
+  "next_try": "Leave one unit as Master",
+  "sources": [
+   {
+    "title": "Williams AV: Digi-Wave 400 series manual",
+    "url": "https://www.adorama.com/col/productManuals/WSDLT400AIM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-in-none"
+  ]
+ },
+ {
+  "table": "tlk-t-lang",
+  "chapter": "talks-and-calls",
+  "id": "tlk-in-lt",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-lt",
+  "symptom": "ListenTALK receiver is silent",
+  "likely_cause": "Low volume, a loose plug, or another group",
+  "first_try": "Volume to at least a quarter, headset pushed right in",
+  "next_try": "Check it is in the leader's group",
+  "sources": [
+   {
+    "title": "Listen Technologies: ListenTALK user manual",
+    "url": "https://www.fullcompass.com/common/files/34084-ListenTechnologiesLKR11A0UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The leader is muted",
+    "how_to_tell": "The leader unit's status light is red",
+    "what_to_do": "Press Talk on it"
+   },
+   {
+    "cause": "It is out of reach",
+    "how_to_tell": "The sound comes and goes",
+    "what_to_do": "Move closer to the leader"
+   }
+  ],
+  "see_rows": [
+   "tlk-in-none"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/34084-ListenTechnologiesLKR11A0UserManual.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-lang",
+  "chapter": "talks-and-calls",
+  "id": "tlk-in-tm",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-tm",
+  "symptom": "No interpreter option in the Teams meeting",
+  "likely_cause": "It has to be set up before the meeting starts",
+  "first_try": "Meeting options, Roles, Enable language interpretation, before the start",
+  "next_try": "Use the app. Teams in a browser does not have it",
+  "sources": [
+   {
+    "title": "Microsoft: language interpretation in Teams",
+    "url": "https://support.microsoft.com/en-us/office/use-language-interpretation-in-microsoft-teams-meetings-b9fdde0f-1896-48ba-8540-efc99f5f4b2e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-in-loud"
+  ],
+  "more_to_try": [
+   "If it was enabled in time, you can make someone an interpreter during the meeting from the People list.",
+   "The recording has the original speaker only, not the interpreter."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/use-language-interpretation-in-microsoft-teams-meetings-b9fdde0f-1896-48ba-8540-efc99f5f4b2e"
+  ]
+ },
+ {
+  "table": "tlk-t-lang",
+  "chapter": "talks-and-calls",
+  "id": "tlk-in-loud",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-loud",
+  "symptom": "Interpreter and speaker are equally loud in Teams",
+  "likely_cause": "Spatial audio is on",
+  "first_try": "Turn spatial audio off and join again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: language interpretation in Teams",
+    "url": "https://support.microsoft.com/en-us/office/use-language-interpretation-in-microsoft-teams-meetings-b9fdde0f-1896-48ba-8540-efc99f5f4b2e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "table": "tlk-t-lang",
+  "chapter": "talks-and-calls",
+  "id": "tlk-lp-none",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-lp-none",
+  "symptom": "Hearing loop gives nothing",
+  "likely_cause": "Often it is off, or a cable is out",
+  "first_try": "Check power, cables and volume or gain",
+  "next_try": "Fresh batteries in the listener, then a loop installer",
+  "sources": [
+   {
+    "title": "RNID: how to check a hearing loop is working",
+    "url": "https://rnid.org.uk/employers-and-professionals/providing-communication-support/check-hearing-loop/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The listener is the problem",
+    "how_to_tell": "Its batteries are old",
+    "what_to_do": "Change them and listen again"
+   }
+  ],
+  "see_rows": [
+   "tlk-lp-test"
+  ],
+  "more_to_try": [
+   "Have someone talk straight into the mic while you listen."
+  ],
+  "more_sources": [
+   "https://rnid.org.uk/employers-and-professionals/providing-communication-support/check-hearing-loop/"
+  ]
+ },
+ {
+  "table": "tlk-t-lang",
+  "chapter": "talks-and-calls",
+  "id": "tlk-lp-test",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-lp-test",
+  "symptom": "Is the hearing loop working?",
+  "likely_cause": "You cannot hear a loop without a receiver",
+  "first_try": "Hold a loop listener at head height, volume at minimum, and raise it while someone talks into the mic",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RNID: how to check a hearing loop is working",
+    "url": "https://rnid.org.uk/employers-and-professionals/providing-communication-support/check-hearing-loop/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "People with a hearing aid use its T or loop setting to pick it up."
+  ],
+  "see_rows": [
+   "tlk-lp-none"
+  ],
+  "more_sources": [
+   "https://rnid.org.uk/information-and-support/technology-and-products/assistive-listening/hearing-loops/"
+  ]
+ },
+ {
+  "table": "tlk-t-lang",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cp-ppt",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cp-ppt",
+  "symptom": "PowerPoint live subtitles do not show",
+  "likely_cause": "They are off, or there is no steady internet",
+  "first_try": "Press J in the slide show. On a Mac, use the Toggle Subtitles button",
+  "next_try": "Slide Show, Subtitle Settings, pick the right microphone",
+  "sources": [
+   {
+    "title": "Microsoft: live captions in PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The words go to Microsoft's speech service and back, so it needs a good connection the whole time."
+  ],
+  "other_causes": [
+   {
+    "cause": "The spoken language is wrong",
+    "how_to_tell": "Words appear and make no sense",
+    "what_to_do": "Subtitle Settings, Spoken Language"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-cap"
+  ],
+  "more_to_try": [
+   "Microsoft suggests a headset mic plugged into that computer.",
+   "Google Slides has captions too, in English only."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f",
+   "https://support.google.com/docs/answer/1696787?hl=en"
+  ]
+ },
+ {
+  "table": "tlk-t-press",
+  "chapter": "talks-and-calls",
+  "id": "tlk-cd-stage",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cd-stage",
+  "symptom": "Speaker needs a countdown on the stage screen",
+  "likely_cause": "-",
+  "first_try": "Stagetimer: open the Viewer link full screen on that screen",
+  "next_try": "Run it from the Controller page on your own laptop",
+  "sources": [
+   {
+    "title": "Stagetimer: docs",
+    "url": "https://stagetimer.io/docs/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-count"
+  ],
+  "more_to_try": [
+   "You can also send the speaker a message on that screen, such as two minutes left."
+  ],
+  "more_sources": [
+   "https://stagetimer.io/docs/"
+  ]
+ },
+ {
+  "table": "tlk-t-press",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pr-faint",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pr-faint",
+  "symptom": "Press box gives almost nothing with a mic plugged in",
+  "likely_cause": "A passive box needs line level in",
+  "first_try": "Feed it from the desk's line output",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Whirlwind: press conference audio distribution",
+    "url": "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A passive box loses at least 40 dB, which turns a line signal into a mic signal. A mic put in comes out as almost nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is an active box",
+    "how_to_tell": "It has a power switch and a mic and line switch",
+    "what_to_do": "Set the switch to what you plug in"
+   }
+  ],
+  "see_rows": [
+   "ms-rec-line"
+  ],
+  "more_sources": [
+   "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+   "https://cdn.shopify.com/s/files/1/1539/2789/files/APB-116P-manual.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-press",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pr-hum",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pr-hum",
+  "symptom": "One press feed brings hum onto the others",
+  "likely_cause": "Something plugged into the box is noisy",
+  "first_try": "Listen to one output and plug the feeds in one at a time",
+  "next_try": "Leave the bad one out",
+  "sources": [
+   {
+    "title": "Whirlwind: press conference audio distribution",
+    "url": "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A good box keeps its outputs apart with transformers. Enough noise on one can still leak into the rest."
+  ],
+  "see_rows": [
+   "tlk-pr-tone"
+  ],
+  "more_sources": [
+   "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution"
+  ]
+ },
+ {
+  "table": "tlk-t-press",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pr-tone",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pr-tone",
+  "symptom": "Camera crews ask for a level before the speech",
+  "likely_cause": "-",
+  "first_try": "Send the press box's test tone, let them set their level, then turn it off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "PSC: Press Bridge user guide",
+    "url": "https://fullcompass.com/common/files/61396-PressBridgeUserGuide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Audio Press Box: APB-116 P manual",
+    "url": "https://cdn.shopify.com/s/files/1/1539/2789/files/APB-116P-manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-pr-cam",
+   "ms-rec-level"
+  ],
+  "more_to_try": [
+   "On a PSC Press Bridge, turn the three inputs off while the tone plays."
+  ],
+  "more_sources": [
+   "https://fullcompass.com/common/files/61396-PressBridgeUserGuide.pdf"
+  ]
+ },
+ {
+  "table": "tlk-t-press",
+  "chapter": "talks-and-calls",
+  "id": "tlk-pr-cam",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-pr-cam",
+  "symptom": "Cameras get a bad sound from a PSC Press Bridge",
+  "likely_cause": "Their inputs are not at mic level, or phantom is on",
+  "first_try": "Ask crews to set mic level, dynamic, with mic power off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "PSC: Press Bridge user guide",
+    "url": "https://fullcompass.com/common/files/61396-PressBridgeUserGuide.pdf",
     "kind": "maker",
     "opened": "2026-12-24"
    }

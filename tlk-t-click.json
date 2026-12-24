@@ -1,0 +1,383 @@
+[
+ {
+  "id": "tlk-cl-dead",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-dead",
+  "symptom": "Logitech R400 clicker does nothing",
+  "likely_cause": "Flat batteries, or its power switch is off",
+  "first_try": "Check the switch, then the batteries and which way round they are",
+  "next_try": "Check the receiver is plugged in, then restart the computer",
+  "sources": [
+   {
+    "title": "Logitech: R400 setup guide",
+    "url": "https://www.ifixit.com/Document/PkCDCB5dQHSxGgfm/Logitech-R400-Laser-Presentation-Remote-Setup-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-range"
+  ],
+  "more_to_try": [
+   "Run the slides from the keyboard while you look. Right arrow goes forward, left arrow goes back."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0"
+  ]
+ },
+ {
+  "id": "tlk-cl-range",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-range",
+  "symptom": "Clicker only works near the laptop",
+  "likely_cause": "Too far away, or the receiver is hidden. R400 reaches 15 m, R500 20 m, a Kensington 33374 10 m",
+  "first_try": "Get the receiver and the clicker in sight of each other",
+  "next_try": "R500: move cables and dongles away from the receiver",
+  "sources": [
+   {
+    "title": "Logitech: R400 setup guide",
+    "url": "https://www.ifixit.com/Document/PkCDCB5dQHSxGgfm/Logitech-R400-Laser-Presentation-Remote-Setup-Guide.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Logitech: R500 operating distance",
+    "url": "https://support.logi.com/hc/en-ca/articles/360023361853-Logitech-R500-R500s-Laser-Presentation-Remote-operating-distance",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Kensington: Wireless Presenter 33374 manual",
+    "url": "https://www.laptopsdirect.co.uk/PDFs/33374EU_UserManual1.PDF",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Something nearby is making radio noise",
+    "how_to_tell": "It works better in another room",
+    "what_to_do": "Move phones, routers and radios away from the laptop"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-drops"
+  ],
+  "more_to_try": [
+   "Try connecting the R500 over Bluetooth instead."
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-ca/articles/360023361853-Logitech-R500-R500s-Laser-Presentation-Remote-operating-distance"
+  ]
+ },
+ {
+  "id": "tlk-cl-drops",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-drops",
+  "symptom": "Logitech R700 keeps losing its connection",
+  "likely_cause": "Low battery, a USB hub in the way, or radio noise",
+  "first_try": "Plug the receiver straight into the computer",
+  "next_try": "Keep other electrical devices 20 cm (8 in) from it, or use another USB port",
+  "sources": [
+   {
+    "title": "Logitech: R700 frequently loses connection",
+    "url": "https://support.logi.com/hc/en-hk/articles/360023251514-My-R700-presenter-frequently-loses-connection",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Logitech lists wireless speakers, power supplies, monitors and phones as things that can knock it out."
+  ],
+  "other_causes": [
+   {
+    "cause": "The receiver is in a hub or a KVM switch",
+    "how_to_tell": "It is not plugged into the computer itself",
+    "what_to_do": "Plug it straight in"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-range"
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-hk/articles/360023251514-My-R700-presenter-frequently-loses-connection"
+  ]
+ },
+ {
+  "id": "tlk-cl-spot",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-spot",
+  "symptom": "Logitech Spotlight will not connect",
+  "likely_cause": "It is flat, or the receiver is loose",
+  "first_try": "Charge it, turn it on, and move the receiver to another USB port",
+  "next_try": "Use Bluetooth, and check Logi Options+ is running",
+  "sources": [
+   {
+    "title": "Logitech: Spotlight not connecting",
+    "url": "https://support.logi.com/hc/en-us/articles/360023347713-Logitech-Spotlight-Presentation-Remote-not-connecting",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-noport"
+  ],
+  "more_to_try": [
+   "Try the Spotlight on another laptop. If it works there, the first laptop is the problem."
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-us/articles/360023347713-Logitech-Spotlight-Presentation-Remote-not-connecting"
+  ]
+ },
+ {
+  "id": "tlk-cl-noport",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-noport",
+  "symptom": "No USB port for the R500 receiver",
+  "likely_cause": "The laptop has no matching port",
+  "first_try": "Hold the laser and back buttons for 3 seconds, then pair by Bluetooth",
+  "next_try": "Press nothing else for 20 seconds, or pairing stops",
+  "sources": [
+   {
+    "title": "Logitech: connect R500 by receiver or Bluetooth",
+    "url": "https://support.logi.com/hc/en-gb/articles/360023361973-Connect-Logitech-R500-Laser-Presentation-Remote-to-a-device-using-the-USB-receiver-or-Bluetooth",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light blinks fast while it can be paired. That lasts three minutes."
+  ],
+  "see_rows": [
+   "tlk-cl-dead"
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-gb/articles/360023361973-Connect-Logitech-R500-Laser-Presentation-Remote-to-a-device-using-the-USB-receiver-or-Bluetooth"
+  ]
+ },
+ {
+  "id": "tlk-cl-laser",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-laser",
+  "symptom": "R500 changes slides, laser is dead",
+  "likely_cause": "The battery is low and the laser is off to save it",
+  "first_try": "Fit a new AAA",
+  "next_try": "Until then the clicks last about a week more",
+  "sources": [
+   {
+    "title": "Logitech: getting started with R500",
+    "url": "https://support.logi.com/hc/en-ch/articles/360023459813-Getting-Started-R500",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Hold the laser button and look at the light. Steady white is a good battery. Pulsing red is a low one."
+  ],
+  "see_rows": [
+   "tlk-cl-dead"
+  ],
+  "more_sources": [
+   "https://support.logi.com/hc/en-ch/articles/360023459813-Getting-Started-R500"
+  ]
+ },
+ {
+  "id": "tlk-cl-kred",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-kred",
+  "symptom": "Kensington 33374 receiver flashes red at each press",
+  "likely_cause": "The clicker's battery is low",
+  "first_try": "Change the batteries",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Kensington: Wireless Presenter 33374 manual",
+    "url": "https://www.laptopsdirect.co.uk/PDFs/33374EU_UserManual1.PDF",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-cl-cue",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-cue",
+  "symptom": "PerfectCue light ignores the remote",
+  "likely_cause": "The channel switches do not match",
+  "first_try": "Set all 8 small switches the same on the remote and the light",
+  "next_try": "Two lights wired together: the one nearest the remote is MASTER, the other SLAVE",
+  "sources": [
+   {
+    "title": "D'San: PerfectCue manual",
+    "url": "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "D'San: PerfectCue guide (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The coin batteries are flat",
+    "how_to_tell": "The channels match and still nothing",
+    "what_to_do": "It takes two CR2032. A laser model also has a CR123A, for the laser"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-auto"
+  ],
+  "more_sources": [
+   "https://www.rentex.com/wp-content/uploads/2023/05/PC-Micro-UserGuide.pdf"
+  ]
+ },
+ {
+  "id": "tlk-cl-auto",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-auto",
+  "symptom": "PerfectCue light comes on, slides stay put",
+  "likely_cause": "The AUTO switch has cut the USB link",
+  "first_try": "Set AUTO to the laptop's port, A or B",
+  "next_try": "Check the USB cable to the laptop",
+  "sources": [
+   {
+    "title": "D'San: PerfectCue manual",
+    "url": "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The light has two USB ports and works two computers at once, so a backup can follow the main one. AUTO connects or cuts each."
+  ],
+  "see_rows": [
+   "tlk-cl-cue"
+  ],
+  "more_to_try": [
+   "The laptop sees it as a keyboard. It needs no driver."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf"
+  ]
+ },
+ {
+  "id": "tlk-cl-12v",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-12v",
+  "symptom": "About to plug a PerfectCue XLR into the sound desk",
+  "likely_cause": "That socket carries 12 V for other cue lights",
+  "first_try": "Do not. Never connect it to audio gear or a network port",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "D'San: PerfectCue manual",
+    "url": "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "D'San: PerfectCue guide (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-cl-cue"
+  ],
+  "more_to_try": [
+   "To hear the cue sound, use its headphone socket."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/DSAPCSYSAS4.pdf",
+   "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf"
+  ]
+ },
+ {
+  "id": "tlk-cl-skip",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-skip",
+  "symptom": "Slides move or skip by themselves",
+  "likely_cause": "A second remote on the same channel, or auto-advance is on",
+  "first_try": "PerfectCue: move the light and its remote to another channel",
+  "next_try": "Google Slides: Options, Auto advance options",
+  "sources": [
+   {
+    "title": "D'San: PerfectCue guide (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Several PerfectCue remotes can work one light, and one remote can work several lights. That happens whenever the channel switches match."
+  ],
+  "see_rows": [
+   "tlk-cl-jump"
+  ],
+  "more_sources": [
+   "https://cdn01.4wall.com/cms/rentals/files/f59640d6fc0a64.pdf"
+  ]
+ },
+ {
+  "id": "tlk-cl-build",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-build",
+  "symptom": "One click and the slide does not change",
+  "likely_cause": "The click plays the next animation first",
+  "first_try": "Click again",
+  "next_try": "Keynote: wait for the bar on the presenter display to go from red to green",
+  "sources": [
+   {
+    "title": "Microsoft: keys for delivering a PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: play a Keynote show on a separate display",
+    "url": "https://support.apple.com/guide/keynote/tana4da2681/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In PowerPoint, forward means the next animation or the next slide, whichever comes first."
+  ],
+  "see_rows": [
+   "tlk-cl-jump"
+  ],
+  "more_to_try": [
+   "In Keynote a red bar means a transition or an animation is still playing."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+   "https://support.apple.com/guide/keynote/tana4da2681/mac"
+  ]
+ },
+ {
+  "id": "tlk-cl-jump",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cl-jump",
+  "symptom": "Need to get to slide 12 fast",
+  "likely_cause": "-",
+  "first_try": "Type 12 and press Enter. Works in PowerPoint, Google Slides and Keynote",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: keys for delivering a PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present slides",
+    "url": "https://support.google.com/docs/answer/1696787?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: play a Keynote show on a separate display",
+    "url": "https://support.apple.com/guide/keynote/tana4da2681/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

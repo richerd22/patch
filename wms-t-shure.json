@@ -1,0 +1,498 @@
+[
+ {
+  "id": "wms-blx-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-blx-lock",
+  "symptom": "BLX mic will not turn off, light flashes red fast",
+  "likely_cause": "The controls are locked",
+  "first_try": "Hold group, then press channel for about 2 seconds",
+  "next_try": "On the receiver, hold group and channel together",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock keeps someone from changing the settings or turning the mic off. The same steps lock it and unlock it."
+  ],
+  "see_rows": [
+   "wms-k-blx",
+   "mi-wl-locked"
+  ],
+  "more_to_try": [
+   "A two-channel BLX88 locks both sides at once, whichever side you lock."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/BLX/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-blx-off",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-blx-off",
+  "symptom": "BLX receiver is on, ready light stays off, no sound",
+  "likely_cause": "The mic is off, flat or on another group and channel",
+  "first_try": "Turn the mic on, then fit fresh batteries",
+  "next_try": "Set the mic's group and channel by hand to match the receiver. BLX does not send them across for you",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The batteries are finished",
+    "how_to_tell": "The transmitter light is solid red, or flashes red and then goes out",
+    "what_to_do": "Fit fresh ones. A red light with rechargeable batteries means they are dead"
+   },
+   {
+    "cause": "The radio is fine and the cable is not",
+    "how_to_tell": "The ready light is green",
+    "what_to_do": "Check the cable from receiver to desk, then the gain"
+   }
+  ],
+  "see_rows": [
+   "wms-blx-drop"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/BLX/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-blx-dist",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-blx-dist",
+  "symptom": "BLX sounds distorted, audio light is red",
+  "likely_cause": "The transmitter gain is too high",
+  "first_try": "Handheld: hold channel for 5 seconds until a dot shows. That is 10 dB less",
+  "next_try": "Pack: turn the gain wheel toward minus",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The handheld has two gain settings, normal and 10 dB lower. Holding channel for 5 seconds again goes back to normal."
+  ],
+  "see_rows": [
+   "mi-wl-level"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/BLX/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-blx-drop",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-blx-drop",
+  "symptom": "BLX drops out, ready light flickers",
+  "likely_cause": "Interference, distance or a metal rack in the way",
+  "first_try": "Move both units to another group or channel",
+  "next_try": "Lift the receiver to the top of the rack, in sight of the mic",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Another wireless set is on the same channel",
+    "how_to_tell": "It clears when the other one is off",
+    "what_to_do": "Set up one system at a time and leave each transmitter on"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-drop"
+  ],
+  "more_to_try": [
+   "Keep mics more than 2 m from each other and more than 5 m from the receiver while you set up."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/BLX/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-slxd-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-slxd-lock",
+  "symptom": "SLX-D mic buttons do nothing, or it will not switch off",
+  "likely_cause": "Auto Lock is on. Set to Menu & Power, it blocks the switch too",
+  "first_try": "Press enter, then menu",
+  "next_try": "In the menu set Auto Lock to Off, or it locks again at the home screen",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Auto Lock has more than one level. One locks the menu. One locks the menu and the power switch."
+  ],
+  "see_rows": [
+   "wms-r-slxd"
+  ],
+  "more_to_try": [
+   "The receiver has a lock of its own, called Device Lock, at 5.1 in its menu."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SLXD/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-slxd-two",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-slxd-two",
+  "symptom": "SLX-D works until the second mic is switched on",
+  "likely_cause": "Two mics are synced to one receiver, and only one may be on",
+  "first_try": "Turn one of them off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One receiver can be synced to two transmitters so that a handheld and a pack can take turns."
+  ],
+  "see_rows": [
+   "mi-wl-two"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/SLXD/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-qlxd-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-lock",
+  "symptom": "QLX-D lock icon flashes and nothing changes",
+  "likely_cause": "The mic or receiver is locked",
+  "first_try": "Mic: hold menu until OFF and the open lock show, then enter",
+  "next_try": "Receiver: hold menu on the home screen until the open lock shows, then enter",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mic's lock stays on when it is switched off and on."
+  ],
+  "see_rows": [
+   "wms-z-qlxd"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/QLXD/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-qlxd-ol",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-ol",
+  "symptom": "QLX-D shows OL on the RF meter or a red RF light",
+  "likely_cause": "The mic is too close or its radio power is too high",
+  "first_try": "Take the mic at least 6 m (20 ft) from the receiver",
+  "next_try": "Set the mic's RF power from Hi to Lo",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-overload"
+  ],
+  "more_to_try": [
+   "With active antennas, turn down the antenna or amplifier gain."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/QLXD/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-qlxd-enc",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-enc",
+  "symptom": "QLX-D shows Err.002 or Err.003, no sound",
+  "likely_cause": "The encryption settings do not match",
+  "first_try": "Sync mic and receiver again",
+  "next_try": "Err.002, QLX-D with ULX-D: encryption off on both",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The receiver and the mic share a key at the sync. If one of them changes, the other needs a new sync."
+  ],
+  "see_rows": [
+   "mi-wl-fail"
+  ],
+  "more_to_try": [
+   "If the sync itself fails, line up the infrared windows closer than 15 cm (6 in) and repeat."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/QLXD/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-qlxd-band",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-band",
+  "symptom": "QLX-D shows Err.004 or Err.005",
+  "likely_cause": "Mic and receiver are from different bands",
+  "first_try": "Compare the band printed on both labels",
+  "next_try": "Use a mic of the receiver's own band",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Err.004 means different bands that overlap. Err.005 means bands with no shared frequencies at all."
+  ],
+  "see_rows": [
+   "wms-qlxd-enc"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/QLXD/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-qlxd-hot",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-qlxd-hot",
+  "symptom": "QLX-D shows Err.010 or Err.011",
+  "likely_cause": "The battery is hot. On 011 it shuts down",
+  "first_try": "Take the mic away from the heat and let it cool",
+  "next_try": "Swap the battery",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-ulxd-mute",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ulxd-mute",
+  "symptom": "ULX-D switch is on, receiver says Tx Muted",
+  "likely_cause": "Mute Mode has turned the power switch into a mute switch",
+  "first_try": "Slide the switch the other way",
+  "next_try": "Set UTILITY, MUTE MODE to OFF to get a power switch back",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In Mute Mode the transmitter stays on and only the sound stops, so the receiver keeps its radio link."
+  ],
+  "other_causes": [
+   {
+    "cause": "The receiver is muted, not the mic",
+    "how_to_tell": "The receiver says Rx MUTED",
+    "what_to_do": "Go to that row"
+   }
+  ],
+  "see_rows": [
+   "wms-ulxd-rx"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/ULXD/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-ulxd-rx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ulxd-rx",
+  "symptom": "ULX-D has signal, receiver says Rx MUTED",
+  "likely_cause": "The receiver output is muted, on the unit or by remote",
+  "first_try": "On the receiver press up and down together",
+  "next_try": "It can be muted from Wireless Workbench or a controller too, so look there",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-ulxd-mute"
+  ],
+  "more_to_try": [
+   "Turning the receiver off and on also takes this mute away."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/ULXD/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-ulxd-int",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ulxd-int",
+  "symptom": "ULX-D RF light turns red, interference warning on the display",
+  "likely_cause": "Something else is on that frequency",
+  "first_try": "If the warning stays or the sound drops, scan and sync at the first gap in the show",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The channel was busy before the mic was on",
+    "how_to_tell": "With the mic off, more than one or two amber lights are lit on the RF meter",
+    "what_to_do": "Try another channel"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-noise"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/ULXD/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-glx-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-glx-lock",
+  "symptom": "GLX-D+ shows LK, or the mic will not turn off",
+  "likely_cause": "The controls are locked",
+  "first_try": "Receiver: hold group and channel until UN shows",
+  "next_try": "Mic: turn it off, hold link while turning it on, and let go as soon as it powers up",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mic can also be locked from the receiver, so a locked mic may not be the singer's doing."
+  ],
+  "see_rows": [
+   "wms-k-glx"
+  ],
+  "more_to_try": [
+   "If the mic will not turn off, unlock it from the receiver: hold group and link for about 2 seconds, until the lock icon flashes."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf"
+  ]
+ },
+ {
+  "id": "wms-glx-link",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-glx-link",
+  "symptom": "GLX-D+ RF light keeps flashing blue",
+  "likely_cause": "The receiver cannot find its mic",
+  "first_try": "Turn the mic on and wait. It may be relinking",
+  "next_try": "Link by hand: hold link on the mic within 5 seconds of turning it on, until it flashes green, then hold link on the receiver",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Two sets are being linked at once",
+    "how_to_tell": "More than one GLX-D+ set is on",
+    "what_to_do": "Link one pair at a time with the others off"
+   }
+  ],
+  "see_rows": [
+   "wms-z-glx",
+   "mi-wl-nolink"
+  ],
+  "more_to_try": [
+   "If the link starts and then fails, the two may need the same firmware. Update them."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf"
+  ]
+ },
+ {
+  "id": "wms-glx-usb",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-glx-usb",
+  "symptom": "GLX-D+ mic is silent while it charges by cable",
+  "likely_cause": "It sends no radio and no audio on the charging cable",
+  "first_try": "Pull the cable out",
+  "next_try": "Swap in a charged battery from the receiver's bay",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The battery itself has failed",
+    "how_to_tell": "The receiver shows Err for the battery",
+    "what_to_do": "Replace the battery"
+   }
+  ],
+  "see_rows": [
+   "wms-k-glx"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf"
+  ]
+ },
+ {
+  "id": "wms-glx-wifi",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-glx-wifi",
+  "symptom": "GLX-D+ crackles or drops near a router",
+  "likely_cause": "It shares 2.4 and 5.8 GHz with Wi-Fi",
+  "first_try": "Put the receiver 3 m (10 ft) or more from access points and computers",
+  "next_try": "Press channel to scan again, with the Wi-Fi already on",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The system looks for clear frequencies by itself. Turn the venue's Wi-Fi on before the receivers, so the scan can hear it."
+  ],
+  "see_rows": [
+   "mi-wl-drop"
+  ],
+  "more_to_try": [
+   "Keep the receiver in sight of the mics, at the top of a rack or above the crowd."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf"
+  ]
+ }
+]

@@ -1,0 +1,284 @@
+[
+ {
+  "id": "tlk-tm-share",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-share",
+  "symptom": "Teams callers see the video, no sound",
+  "likely_cause": "Sound is not included in the share",
+  "first_try": "Point at the top of the shared window, Share audio",
+  "next_try": "Windows: set Teams and the computer to the same speaker",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sharing in Teams sends the picture alone until Include sound is on."
+  ],
+  "see_rows": [
+   "tlk-tm-low",
+   "tlk-tm-mac",
+   "tlk-tm-ping"
+  ],
+  "more_to_try": [
+   "Pause the video and play it again after you turn sound on."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b"
+  ]
+ },
+ {
+  "id": "tlk-tm-mac",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-mac",
+  "symptom": "Teams on a Mac will not share sound",
+  "likely_cause": "The Teams audio driver is missing",
+  "first_try": "Install it when Teams offers",
+  "next_try": "Restart the Mac",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-tm-low",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-low",
+  "symptom": "Sound shared in Teams is far too quiet, on Windows",
+  "likely_cause": "Windows turns other sounds down in a call",
+  "first_try": "Sound Control Panel, Communications, Do nothing",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Windows is set to lower other sounds while you are in a call. The video you share counts as another sound."
+  ],
+  "see_rows": [
+   "tlk-tm-share"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b"
+  ]
+ },
+ {
+  "id": "tlk-tm-hdmi",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-hdmi",
+  "symptom": "Laptop on the Teams room cable: picture, no sound",
+  "likely_cause": "Teams room consoles do not take computer sound by cable",
+  "first_try": "Join on the laptop with Audio off, then share with Include sound",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Audio off keeps the laptop from playing the call a second time in the room."
+  ],
+  "see_rows": [
+   "tlk-rm-howl"
+  ],
+  "when_to_stop": [
+   "Only one device in the room should have its mic and speaker on."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b"
+  ]
+ },
+ {
+  "id": "tlk-tm-ping",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-ping",
+  "symptom": "Callers hear your pings and pop-ups in Teams",
+  "likely_cause": "Include sound sends every sound the computer makes",
+  "first_try": "Turn on do not disturb",
+  "next_try": "In a browser: share one tab with tab audio",
+  "sources": [
+   {
+    "title": "Microsoft: share sound from your computer in Teams",
+    "url": "https://support.microsoft.com/en-us/office/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events-dddede9f-e3d0-4330-873a-fa061a0d8e3b",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: notifications and do not disturb in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/notifications-and-do-not-disturb-in-windows-feeca47f-0baf-5680-16f0-8801db1a8466",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-tm-mic",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-mic",
+  "symptom": "Teams callers cannot hear you",
+  "likely_cause": "Muted, or the wrong mic",
+  "first_try": "Unmute, then look for a mute switch on the mic",
+  "next_try": "Arrow next to Mic, More audio settings, pick the mic",
+  "sources": [
+   {
+    "title": "Microsoft: my microphone is not working in Teams",
+    "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Windows or macOS is blocking it",
+    "how_to_tell": "The mic is missing or stays flat in Teams",
+    "what_to_do": "Allow Teams in the microphone privacy settings, then restart it"
+   },
+   {
+    "cause": "The mic is plugged in and not listed",
+    "how_to_tell": "It is not in the menu",
+    "what_to_do": "Unplug it and plug it in again"
+   }
+  ],
+  "see_rows": [
+   "tlk-rm-far"
+  ],
+  "more_to_try": [
+   "Settings, Devices, Make a test call plays your own voice back. It is in English only."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a"
+  ]
+ },
+ {
+  "id": "tlk-tm-music",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-music",
+  "symptom": "Music sounds bad on Teams",
+  "likely_cause": "Teams cleans up everything that is not speech",
+  "first_try": "Arrow next to Mic, More audio settings, High fidelity music mode",
+  "next_try": "Turn off noise suppression. Avoid Bluetooth",
+  "sources": [
+   {
+    "title": "Microsoft: high-fidelity music mode in Teams",
+    "url": "https://support.microsoft.com/en-us/teams/notifications-settings/use-high-fidelity-music-mode-to-play-music-in-microsoft-teams",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: reduce background noise in Teams",
+    "url": "https://support.microsoft.com/en-us/teams/meetings/reduce-background-noise-in-microsoft-teams-meetings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mode is for music, not speech. Turn it off afterwards."
+  ],
+  "see_rows": [
+   "tlk-zm-music"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/teams/notifications-settings/use-high-fidelity-music-mode-to-play-music-in-microsoft-teams"
+  ]
+ },
+ {
+  "id": "tlk-tm-one",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-one",
+  "symptom": "Teams sends one voice and drops the rest of the panel",
+  "likely_cause": "Voice isolation is on for that person",
+  "first_try": "Arrow next to Mic, Background noise only",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: voice isolation in Teams",
+    "url": "https://support.microsoft.com/en-us/teams/meetings/voice-isolation-in-microsoft-teams-calls-and-meetings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Voice isolation knows one person's voice and filters out other people near that mic."
+  ],
+  "see_rows": [
+   "tlk-rm-far"
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/teams/meetings/voice-isolation-in-microsoft-teams-calls-and-meetings"
+  ]
+ },
+ {
+  "id": "tlk-tm-lobby",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-lobby",
+  "symptom": "Guest speaker is stuck in the Teams lobby",
+  "likely_cause": "Someone has to admit them",
+  "first_try": "An organizer, co-organizer or presenter lets them in",
+  "next_try": "Meeting options: Who can bypass the lobby",
+  "sources": [
+   {
+    "title": "Microsoft: the lobby in Teams meetings",
+    "url": "https://support.microsoft.com/en-us/teams/meetings/using-the-lobby-in-microsoft-teams-meetings",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-tm-rec",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-rec",
+  "symptom": "You cannot start a Teams recording",
+  "likely_cause": "Guests and people from another organization cannot",
+  "first_try": "Ask someone in the organizer's organization",
+  "next_try": "Their admin has to allow recording",
+  "sources": [
+   {
+    "title": "Microsoft: record a meeting in Teams",
+    "url": "https://support.microsoft.com/en-us/office/record-a-meeting-in-microsoft-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-zm-rec",
+   "tlk-mt-rec"
+  ],
+  "more_to_try": [
+   "The recording does not catch videos inside a PowerPoint Live share.",
+   "The file goes to the organizer's OneDrive, not to the person who pressed Record."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/record-a-meeting-in-microsoft-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24"
+  ]
+ },
+ {
+  "id": "tlk-tm-cap",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tm-cap",
+  "symptom": "Teams captions are nonsense",
+  "likely_cause": "The spoken language is set wrong",
+  "first_try": "Point at the captions, Open caption settings, Meeting spoken language",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: live captions in Teams",
+    "url": "https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-cp-ppt"
+  ],
+  "more_to_try": [
+   "While a transcript is running, only the organizer, a co-organizer or the person who started it can change the language."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260"
+  ]
+ }
+]

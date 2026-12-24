@@ -1,0 +1,222 @@
+[
+ {
+  "id": "wms-re3-nosync",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-re3-nosync",
+  "symptom": "RE3 receiver says NoSYNC",
+  "likely_cause": "No synced mic is on",
+  "first_try": "Turn the mic on",
+  "next_try": "Sync again with the two ports 5 to 30 cm (2 to 12 in) apart",
+  "sources": [
+   {
+    "title": "Electro-Voice: RE3 user manual",
+    "url": "https://goknight.com/content/documentation/F01U362808_EN%20(1).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The mic is off",
+    "how_to_tell": "It has no light",
+    "what_to_do": "Turn it on. If it shows BATTLo, change the batteries"
+   }
+  ],
+  "see_rows": [
+   "wms-re3-lock"
+  ],
+  "more_to_try": [
+   "With several systems, scan and sync one at a time. Leave each mic on once it is synced."
+  ],
+  "more_sources": [
+   "https://goknight.com/content/documentation/F01U362808_EN%20(1).pdf"
+  ]
+ },
+ {
+  "id": "wms-re3-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-re3-lock",
+  "symptom": "RE3 buttons do nothing, a lock shows",
+  "likely_cause": "The keys are locked",
+  "first_try": "Receiver: hold SET for two seconds, then choose OFF",
+  "next_try": "Handheld: hold SET until On starts to flash, then change it",
+  "sources": [
+   {
+    "title": "Electro-Voice: RE3 user manual",
+    "url": "https://goknight.com/content/documentation/F01U362808_EN%20(1).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-mip-act",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-mip-act",
+  "symptom": "Mipro channel and frequency blink and nothing happens",
+  "likely_cause": "The receiver is waiting for the mic to sync",
+  "first_try": "Hold the mic within 30 cm (12 in) of the receiver's infrared port",
+  "next_try": "Press ACT again and repeat",
+  "sources": [
+   {
+    "title": "Mipro: ACT-300 receivers",
+    "url": "https://www.starfelt.se/manualer/1310721129man.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "ACT sends the receiver's channel to the mic by infrared. The mic has to be on."
+  ],
+  "see_rows": [
+   "wms-r-mip"
+  ],
+  "more_sources": [
+   "https://www.starfelt.se/manualer/1310721129man.pdf"
+  ]
+ },
+ {
+  "id": "wms-mip-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-mip-lock",
+  "symptom": "Mipro ACT-3 receiver ignores its buttons",
+  "likely_cause": "It is locked. The lock icon shows",
+  "first_try": "Hold SET for about 3 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Mipro: ACT-300 receivers",
+    "url": "https://www.starfelt.se/manualer/1310721129man.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-xdv-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-xdv-lock",
+  "symptom": "XD-V75 mic says LOCKED",
+  "likely_cause": "A small switch by the battery is set to lock",
+  "first_try": "Open the mic and flip the switch to the left",
+  "next_try": "Pack: hold SELECT and VALUE for 2 seconds",
+  "sources": [
+   {
+    "title": "Line 6: XD-V75 pilot's guide",
+    "url": "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The lock blocks the mute and the power switch as well as the menu."
+  ],
+  "see_rows": [
+   "wms-xdv-none"
+  ],
+  "more_sources": [
+   "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf"
+  ]
+ },
+ {
+  "id": "wms-xdv-none",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-xdv-none",
+  "symptom": "XD-V75 is on and silent",
+  "likely_cause": "The channel, the RF mode or the encryption code differs",
+  "first_try": "Hold SELECT on the mic for 2 seconds and set the receiver's channel",
+  "next_try": "Set the same RF mode. On the mic's CRYPTO page, OFF takes encryption away",
+  "sources": [
+   {
+    "title": "Line 6: XD-V75 pilot's guide",
+    "url": "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Interference on that channel",
+    "how_to_tell": "The receiver's RF lights are red with the mic off",
+    "what_to_do": "Pick another channel on both"
+   }
+  ],
+  "see_rows": [
+   "wms-k-xdv"
+  ],
+  "more_to_try": [
+   "The receiver shows BLOCKED when it does not have the code.",
+   "The mic makes a new encryption code when encryption is turned on. The receiver has to be given that code."
+  ],
+  "more_sources": [
+   "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf"
+  ]
+ },
+ {
+  "id": "wms-g70-notx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g70-notx",
+  "symptom": "Relay G70 says NO TX!",
+  "likely_cause": "There is no wireless link",
+  "first_try": "Turn the transmitter on and match the channel",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Line 6: Relay guide",
+    "url": "https://r2.gear4music.com/media/14/140397/download_140397_1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-ld-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ld-lock",
+  "symptom": "LD Systems U500 says DISPLAY IS LOCKED",
+  "likely_cause": "Panel lock is on",
+  "first_try": "Hold the MENU encoder for about 3 seconds",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "LD Systems: U500 manual, hosted by Thomann",
+    "url": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/ldu500_ldsystems_bedienungsanleitung_en_de_fr_es_pl_it.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-ld-stby",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ld-stby",
+  "symptom": "LD Systems U300 pack is on with no sound",
+  "likely_cause": "The switch is on STANDBY, which is on but muted",
+  "first_try": "Slide it to ON",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "LD Systems: U300 manual",
+    "url": "https://r2.gear4music.com/media/41/414481/download_414481.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-ulm-off",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ulm-off",
+  "symptom": "Behringer ULM mic keeps turning off",
+  "likely_cause": "It powers down 10 seconds after losing its receiver, or 60 seconds after a mute",
+  "first_try": "Check the USB receiver is in its port",
+  "next_try": "Turn it on again: hold the up button",
+  "sources": [
+   {
+    "title": "Behringer: ULM202USB quick start guide",
+    "url": "https://www.adorama.com/col/productManuals/BEULM202USBB.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It switches off by itself when its receiver is gone, and after a minute of mute."
+  ],
+  "more_to_try": [
+   "Unmuted within 10 seconds, it comes back at its lowest volume. Turn it up again."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/BEULM202USBB.pdf"
+  ]
+ }
+]

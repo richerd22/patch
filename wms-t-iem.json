@@ -1,0 +1,178 @@
+[
+ {
+  "id": "wms-p3-one",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p3-one",
+  "symptom": "PSM300 plays in one ear with one cable in",
+  "likely_cause": "Only one side is being fed",
+  "first_try": "Plug into LEFT/CH1 and set the rear switch to MONO",
+  "next_try": "Or hold GROUP while you turn the pack on. MixMode puts each input in both ears",
+  "sources": [
+   {
+    "title": "Shure: PSM300 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM300/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In MixMode the knob blends the two inputs into one mono mix. In stereo the inputs are left and right."
+  ],
+  "see_rows": [
+   "la-iemmono"
+  ],
+  "more_to_try": [
+   "Switching the pack off puts it back in stereo."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM300/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-p3-way",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p3-way",
+  "symptom": "PSM300 sync changes the wrong unit",
+  "likely_cause": "If the pack's blue light is flashing, the pack sends. If not, the transmitter sends",
+  "first_try": "Wait until the blue light stops, then press SYNC",
+  "next_try": "Hold the windows 6 to 11 cm apart",
+  "sources": [
+   {
+    "title": "Shure: PSM300 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM300/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The PSM300 can send settings either way. The blue light tells you which unit is about to be copied."
+  ],
+  "see_rows": [
+   "la-iemsync"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM300/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-p9-rf",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p9-rf",
+  "symptom": "PSM900 pack finds nothing, transmitter looks fine",
+  "likely_cause": "The RF switch on the rack unit is off",
+  "first_try": "Turn the RF switch on",
+  "next_try": "Look for the blue light on the pack",
+  "sources": [
+   {
+    "title": "Shure: PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The switch was moved while the unit was locked",
+    "how_to_tell": "The panel shows a lock",
+    "what_to_do": "While locked, the radio is held on. Unlock it and it goes to wherever the switch is"
+   }
+  ],
+  "see_rows": [
+   "la-iemnone"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM900/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-p9-hiss",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p9-hiss",
+  "symptom": "PSM900 pack hisses in bursts",
+  "likely_cause": "Squelch has been lowered",
+  "first_try": "Turn the pack's volume to its lowest",
+  "next_try": "Between acts, find a cleaner channel and put squelch back up",
+  "sources": [
+   {
+    "title": "Shure: PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "la-iemloud"
+  ],
+  "when_to_stop": [
+   "Do not change squelch during a show, and turn the earphones down before you do. Shure warns that more noise gets through and can be uncomfortable."
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM900/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-p9-hot",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p9-hot",
+  "symptom": "PSM900 or PSM1000 says Battery Hot",
+  "likely_cause": "It will shut down if it does not cool",
+  "first_try": "Let it cool, away from heat",
+  "next_try": "Swap the battery",
+  "sources": [
+   {
+    "title": "Shure: PSM900 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM900/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: PSM1000 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM1000/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "la-iembatt"
+  ]
+ },
+ {
+  "id": "wms-p10-cue",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-p10-cue",
+  "symptom": "PSM1000 pack plays someone else's mix",
+  "likely_cause": "It is in CueMode, which steps through a stored list of mixes",
+  "first_try": "Press enter and pick EXIT CUEMODE",
+  "next_try": "CueMode keeps its list after power off",
+  "sources": [
+   {
+    "title": "Shure: PSM1000 user guide",
+    "url": "https://pubs.shure.com/view/guide/PSM1000/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It stores the settings of several rack units in one pack, so the wearer can go through every mix."
+  ],
+  "see_rows": [
+   "la-iemnone"
+  ],
+  "more_sources": [
+   "https://pubs.shure.com/view/guide/PSM1000/en-US.pdf"
+  ]
+ },
+ {
+  "id": "wms-ig4-peak",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-ig4-peak",
+  "symptom": "IEM G4 transmitter says AF Peak",
+  "likely_cause": "Too much level in",
+  "first_try": "Send it less level from the desk",
+  "next_try": "Adjust Sensitivity in the transmitter's menu",
+  "sources": [
+   {
+    "title": "Sennheiser: ew IEM G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40953-en-ew_iem_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "la-iemdist"
+  ]
+ }
+]

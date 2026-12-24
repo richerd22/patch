@@ -3352,6 +3352,154 @@
   "url": "https://patch.cold.fyi/house-system/#zon-locked"
  },
  {
+  "id": "wms-t-lamp",
+  "title": "What the lights say, by model",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Unit",
+   "Linked or ready",
+   "Battery",
+   "Muted",
+   "Locked, searching or error"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/wms-t-lamp.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-lamp"
+ },
+ {
+  "id": "wms-t-shure",
+  "title": "Shure handhelds and packs",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/wms-t-shure.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-shure"
+ },
+ {
+  "id": "wms-t-senn",
+  "title": "Sennheiser",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/wms-t-senn.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-senn"
+ },
+ {
+  "id": "wms-t-at",
+  "title": "Audio-Technica, AKG and Sony",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/wms-t-at.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-at"
+ },
+ {
+  "id": "wms-t-cam",
+  "title": "Clip-on sets: Rode, DJI, Relay G10",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/wms-t-cam.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-cam"
+ },
+ {
+  "id": "wms-t-oth",
+  "title": "Electro-Voice, Mipro, Line 6, LD Systems, Behringer",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/wms-t-oth.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-oth"
+ },
+ {
+  "id": "wms-t-iem",
+  "title": "In-ear packs",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/wms-t-iem.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-iem"
+ },
+ {
+  "id": "wms-t-pair",
+  "title": "Pair it and find a clear channel",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Model",
+   "Pair or sync",
+   "Find a clear channel"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/wms-t-pair.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-pair"
+ },
+ {
+  "id": "wms-t-life",
+  "title": "Battery life and how many run together",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Model",
+   "Batteries and time",
+   "How many together"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/wms-t-life.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-life"
+ },
+ {
+  "id": "wms-t-reset",
+  "title": "Factory reset, and what it wipes",
+  "kind": "table",
+  "chapter": "wireless-by-model",
+  "columns": [
+   "Model",
+   "How",
+   "What goes"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/wms-t-reset.json",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-t-reset"
+ },
+ {
   "id": "smp-start",
   "title": "The box is on and nobody can hear it",
   "kind": "tree",
@@ -4154,6 +4302,155 @@
   "rows": 8,
   "json": "https://patch.cold.fyi/prj-touch.json",
   "url": "https://patch.cold.fyi/projectors-led-by-maker/#prj-touch"
+ },
+ {
+  "id": "tlk-tree-far",
+  "title": "The people on the call cannot hear the room",
+  "kind": "tree",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/tlk-tree-far.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-tree-far"
+ },
+ {
+  "id": "tlk-t-click",
+  "title": "Clickers and cue lights",
+  "kind": "table",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/tlk-t-click.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-click"
+ },
+ {
+  "id": "tlk-t-deck",
+  "title": "Slides that come up wrong",
+  "kind": "table",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/tlk-t-deck.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-deck"
+ },
+ {
+  "id": "tlk-t-zoom",
+  "title": "Zoom",
+  "kind": "table",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/tlk-t-zoom.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-zoom"
+ },
+ {
+  "id": "tlk-t-teams",
+  "title": "Microsoft Teams",
+  "kind": "table",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/tlk-t-teams.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-teams"
+ },
+ {
+  "id": "tlk-t-meet",
+  "title": "Google Meet",
+  "kind": "table",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/tlk-t-meet.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-meet"
+ },
+ {
+  "id": "tlk-t-room",
+  "title": "The room and the call together",
+  "kind": "table",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/tlk-t-room.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-room"
+ },
+ {
+  "id": "tlk-t-panel",
+  "title": "Panel mics, automixers and throwable mics",
+  "kind": "table",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/tlk-t-panel.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-panel"
+ },
+ {
+  "id": "tlk-t-lang",
+  "title": "Interpreters, hearing loops and captions",
+  "kind": "table",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/tlk-t-lang.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-lang"
+ },
+ {
+  "id": "tlk-t-press",
+  "title": "Speaker timer and press feed",
+  "kind": "table",
+  "chapter": "talks-and-calls",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/tlk-t-press.json",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-press"
  },
  {
   "id": "set-connect",

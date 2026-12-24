@@ -735,6 +735,8 @@ Find the name on the box. Each link goes to the row.
 - [Powered speaker cuts out on a hot day](/odd-nights/#on-sun-speaker)
 - [Electro-Voice ELX200: front light is off](/speaker-amp-lights/#spk-ev-dark)
 - [Electro-Voice ELX200: front light on all the time and it is set to LIMIT](/speaker-amp-lights/#spk-ev-lim)
+- [RE3 receiver says NoSYNC](/wireless-by-model/#wms-re3-nosync)
+- [RE3 buttons do nothing, a lock shows](/wireless-by-model/#wms-re3-lock)
 
 ### ENTTEC nodes
 
@@ -856,6 +858,7 @@ Find the name on the box. Each link goes to the row.
 - [iPhone 15 or later, and a headphone cable](/odd-nights/#on-ph-iphonec)
 - [Streaming tracks stopped, venue internet is dead](/odd-nights/#on-hotspot)
 - [iPhone or iPad is missing](/odd-nights/#on-iphone-gone)
+- [Wireless GO II gives nothing on an iPhone with a Lightning port](/wireless-by-model/#wms-rode-cable)
 - [iPhone rings during the set](/phones-tablets/#tab-call)
 - [iPhone or iPad: text and app alerts come through the PA](/phones-tablets/#tab-focus)
 - [iPhone on silent and the alarm went off in the PA](/phones-tablets/#tab-alarm)
@@ -950,6 +953,8 @@ Find the name on the box. Each link goes to the row.
 - [Vivitek laser: POWER blinks seven times](/projectors-led-by-maker/#prj-viv-open)
 - [Vivitek laser: FILTER light on, picture fine](/projectors-led-by-maker/#prj-viv-flt)
 - [A laser projector fails once and is fine after a restart](/projectors-led-by-maker/#prj-pj-unp)
+- [No USB port for the R500 receiver](/talks-and-calls/#tlk-cl-noport)
+- [R500 changes slides, laser is dead](/talks-and-calls/#tlk-cl-laser)
 
 ### Lightkey
 
@@ -1066,6 +1071,11 @@ Find the name on the box. Each link goes to the row.
 - [Android phone on a USB cable will not give a Mac internet](/phones-tablets/#tab-hotmac)
 - [DJM-S5: the laptop does not see the mixer](/gear-by-model/#mdl-s5-usb)
 - [Mixstream Pro or Pro+: laptop sound is crunchy on Windows after an Engine update](/gear-by-model/#mdl-mi-win)
+- [Keynote says fonts are missing](/talks-and-calls/#tlk-dk-kfont)
+- [Video in PowerPoint will not play on a Mac](/talks-and-calls/#tlk-dk-wmv)
+- [Teams on a Mac will not share sound](/talks-and-calls/#tlk-tm-mac)
+- [Meet cannot show a Mac's screen](/talks-and-calls/#tlk-mt-mac)
+- [PowerPoint live subtitles do not show](/talks-and-calls/#tlk-cp-ppt)
 
 ### MadMapper
 
@@ -1251,6 +1261,18 @@ Find the name on the box. Each link goes to the row.
 - [Same, Keynote](/video-software/#vs-key-swap)
 - [Desktop or laptop screen appears when the slideshow ends](/video-software/#vs-pp-end)
 - [Slides went black, app still running](/video-software/#vs-sl-black)
+- [One click and the slide does not change](/talks-and-calls/#tlk-cl-build)
+- [Need to get to slide 12 fast](/talks-and-calls/#tlk-cl-jump)
+- [No speaker notes, both screens show the slide](/talks-and-calls/#tlk-dk-nopv)
+- [PowerPoint fonts are wrong, or letters are empty boxes](/talks-and-calls/#tlk-dk-font)
+- [Keynote says fonts are missing](/talks-and-calls/#tlk-dk-kfont)
+- [Slides are square on a wide screen](/talks-and-calls/#tlk-dk-43)
+- [Video in PowerPoint plays with no sound](/talks-and-calls/#tlk-dk-mute)
+- [Video in PowerPoint will not play on the show laptop](/talks-and-calls/#tlk-dk-link)
+- [Video in PowerPoint will not play on a Mac](/talks-and-calls/#tlk-dk-wmv)
+- [Video in PowerPoint stutters](/talks-and-calls/#tlk-dk-lag)
+- [Slide turned blank white in the talk](/talks-and-calls/#tlk-dk-white)
+- [PowerPoint live subtitles do not show](/talks-and-calls/#tlk-cp-ppt)
 
 ### PreSonus
 
@@ -1550,6 +1572,20 @@ Find the name on the box. Each link goes to the row.
 - [Sennheiser G4: one side only with one send](/live-acts/#la-iemmono)
 - [Pack or rack will not take settings](/live-acts/#la-iemlock)
 - [Performer says the ears are painfully loud](/live-acts/#la-iemloud)
+- [ew 100 G4 has signal, receiver says MUTE](/wireless-by-model/#wms-g4-rxmute)
+- [ew 100 G4 handheld says MUTE after a battery change](/wireless-by-model/#wms-g4-head)
+- [ew 100 G4 says Locked](/wireless-by-model/#wms-g4-lock)
+- [ew 100 G4 sync ends with a cross](/wireless-by-model/#wms-g4-x)
+- [ew 100 G4 blasts hiss with the mic off](/wireless-by-model/#wms-g4-hiss)
+- [ew 100 G3 has radio signal, shows MUTE, no sound](/wireless-by-model/#wms-g3-pilot)
+- [EW-DX says RF Peak](/wireless-by-model/#wms-dx-rfpeak)
+- [EW-DX says Low Signal](/wireless-by-model/#wms-dx-low)
+- [EW-DX says No Link](/wireless-by-model/#wms-dx-nolink)
+- [EW-DX mic shows its settings and still does nothing](/wireless-by-model/#wms-dx-ink)
+- [EW-DX receiver says Locked](/wireless-by-model/#wms-dx-lock)
+- [EW-DX receiver light is steady red](/wireless-by-model/#wms-dx-red)
+- [XSW 1 or 2 stopped working after a new channel](/wireless-by-model/#wms-xsw-sync)
+- [IEM G4 transmitter says AF Peak](/wireless-by-model/#wms-ig4-peak)
 
 ### Serato
 
@@ -1595,6 +1631,17 @@ Find the name on the box. Each link goes to the row.
 - [Shure QLX-D receiver shows FAIL](/mics/#mi-wl-fail)
 - [Shure PSM300: no sound in the pack](/live-acts/#la-iemnone)
 - [Pack or rack will not take settings](/live-acts/#la-iemlock)
+- [BLX mic will not turn off, light flashes red fast](/wireless-by-model/#wms-blx-lock)
+- [BLX receiver is on, ready light stays off, no sound](/wireless-by-model/#wms-blx-off)
+- [BLX sounds distorted, audio light is red](/wireless-by-model/#wms-blx-dist)
+- [BLX drops out, ready light flickers](/wireless-by-model/#wms-blx-drop)
+- [SLX-D mic buttons do nothing, or it will not switch off](/wireless-by-model/#wms-slxd-lock)
+- [SLX-D works until the second mic is switched on](/wireless-by-model/#wms-slxd-two)
+- [QLX-D lock icon flashes and nothing changes](/wireless-by-model/#wms-qlxd-lock)
+- [QLX-D shows OL on the RF meter or a red RF light](/wireless-by-model/#wms-qlxd-ol)
+- [QLX-D shows Err.002 or Err.003, no sound](/wireless-by-model/#wms-qlxd-enc)
+- [QLX-D shows Err.004 or Err.005](/wireless-by-model/#wms-qlxd-band)
+- [QLX-D shows Err.010 or Err.011](/wireless-by-model/#wms-qlxd-hot)
 
 ### Soundcraft
 
@@ -1853,6 +1900,14 @@ Find the name on the box. Each link goes to the row.
 - [Windows laptop is missing](/odd-nights/#on-win-gone)
 - [Mixstream Pro or Pro+: laptop sound is crunchy on Windows after an Engine update](/gear-by-model/#mdl-mi-win)
 - [grandMA3 onPC: the command wing is not found](/lighting-desks/#ldk-ma3-wing)
+- [No speaker notes, both screens show the slide](/talks-and-calls/#tlk-dk-nopv)
+- [Next speaker's laptop gives no picture after the swap](/talks-and-calls/#tlk-dk-swap)
+- [Slides vanished when the screen cable came out](/talks-and-calls/#tlk-dk-min)
+- [Video in PowerPoint plays with no sound](/talks-and-calls/#tlk-dk-mute)
+- [Video in PowerPoint will not play on a Mac](/talks-and-calls/#tlk-dk-wmv)
+- [Windows laptop screen goes off in the talk](/talks-and-calls/#tlk-dk-dark)
+- [Teams callers see the video, no sound](/talks-and-calls/#tlk-tm-share)
+- [Sound shared in Teams is far too quiet, on Windows](/talks-and-calls/#tlk-tm-low)
 - [A cheap USB stick loses tracks](/set-up-and-test/#set-k-stick)
 - [Projector says no signal](/set-up-and-test/#set-k-proj)
 

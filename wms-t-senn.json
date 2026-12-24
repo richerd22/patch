@@ -1,0 +1,310 @@
+[
+ {
+  "id": "wms-g4-rxmute",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-rxmute",
+  "symptom": "ew 100 G4 has signal, receiver says MUTE",
+  "likely_cause": "The receiver output or the transmitter is muted",
+  "first_try": "Receiver: short press STANDBY, then SET",
+  "next_try": "Check the pack's MUTE switch",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The pack has its radio muted",
+    "how_to_tell": "The transmission icon is off on the pack's display",
+    "what_to_do": "On the pack, short press ON/OFF, then SET at RF Mute Off?"
+   }
+  ],
+  "see_rows": [
+   "wms-g4-head"
+  ],
+  "more_sources": [
+   "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf"
+  ]
+ },
+ {
+  "id": "wms-g4-head",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-head",
+  "symptom": "ew 100 G4 handheld says MUTE after a battery change",
+  "likely_cause": "The mic head or the body is not screwed home. It mutes itself when opened",
+  "first_try": "Screw it back together. MUTE clears by itself",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-g4-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-lock",
+  "symptom": "ew 100 G4 says Locked",
+  "likely_cause": "Auto Lock is on",
+  "first_try": "Press SET, then UP or DOWN until Unlock? shows, then SET",
+  "next_try": "It locks again after 10 seconds. Turn Auto Lock off in the menu",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-g4-x",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-x",
+  "symptom": "ew 100 G4 sync ends with a cross",
+  "likely_cause": "No transmitter was found, or it does not fit this receiver",
+  "first_try": "Turn the transmitter on, line up the infrared windows and sync again",
+  "next_try": "Compare the frequency range on both",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The receiver gives up after 30 seconds if nothing answers."
+  ],
+  "see_rows": [
+   "wms-r-g4"
+  ],
+  "more_sources": [
+   "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf"
+  ]
+ },
+ {
+  "id": "wms-g4-hiss",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g4-hiss",
+  "symptom": "ew 100 G4 blasts hiss with the mic off",
+  "likely_cause": "The squelch is set very low",
+  "first_try": "Turn that receiver's output down at once",
+  "next_try": "Raise the squelch between acts, never during a live show",
+  "sources": [
+   {
+    "title": "Sennheiser: ew 100 G4 manual",
+    "url": "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "With the squelch threshold set very low, the receiver can let out a very loud hiss."
+  ],
+  "see_rows": [
+   "wms-g3-pilot"
+  ],
+  "when_to_stop": [
+   "Turn the volume down before anyone changes squelch. Sennheiser warns the noise can be loud enough to harm hearing."
+  ],
+  "more_sources": [
+   "https://www.sennheiser.com/globalassets/digizuite/40917-en-ew_100_g4_manual_v2-2_10_2019_en.pdf"
+  ]
+ },
+ {
+  "id": "wms-g3-pilot",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-g3-pilot",
+  "symptom": "ew 100 G3 has radio signal, shows MUTE, no sound",
+  "likely_cause": "The squelch is too high, or the mic sends no pilot tone",
+  "first_try": "Lower the squelch threshold on the receiver",
+  "next_try": "Turn pilot tone on or off so both units match",
+  "sources": [
+   {
+    "title": "Sennheiser: EM 100 G3 manual, hosted by Gear4music",
+    "url": "https://r2.gear4music.com/media/23/230439/download_230439.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mic sends an extra tone you cannot hear. A receiver set to listen for it stays muted until it arrives."
+  ],
+  "see_rows": [
+   "wms-g4-hiss",
+   "mi-wl-audio-rf"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/23/230439/download_230439.pdf"
+  ]
+ },
+ {
+  "id": "wms-dx-rfpeak",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-rfpeak",
+  "symptom": "EW-DX says RF Peak",
+  "likely_cause": "The mic is too close to the antenna",
+  "first_try": "Take the mic further away",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX receiver, display warnings",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em-display-warnings.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-dx-low",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-low",
+  "symptom": "EW-DX says Low Signal",
+  "likely_cause": "Weak or poor radio",
+  "first_try": "Check the antenna is on properly and look over the wiring",
+  "next_try": "Bring the mic into range and turn the antenna",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX receiver, display warnings",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em-display-warnings.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-dx-nolink",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-nolink",
+  "symptom": "EW-DX says No Link",
+  "likely_cause": "The mic is off, out of range or RF muted",
+  "first_try": "Turn it on and bring it close",
+  "next_try": "Look for RF Mute on the mic",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX receiver, display warnings",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em-display-warnings.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The two are on different frequency ranges",
+    "how_to_tell": "They never link, even side by side",
+    "what_to_do": "Compare the range on both. They have to match"
+   }
+  ],
+  "see_rows": [
+   "gf-sen-red"
+  ],
+  "more_sources": [
+   "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-dx-connecting-synchronizing-em.html"
+  ]
+ },
+ {
+  "id": "wms-dx-ink",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-ink",
+  "symptom": "EW-DX mic shows its settings and still does nothing",
+  "likely_cause": "The E-Ink display keeps its picture after power off",
+  "first_try": "Look at the LINK light, not the display",
+  "next_try": "Short press ON/OFF to turn it on",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX SKM, switching on and off",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-dx-skm-s-switching-transmitter.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sennheiser: EW-DX SKM, meaning of the lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-d-skm-s-led-meaning-ew-dx-skm.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The E-Ink display is permanent. It keeps showing the last settings after the mic is switched off."
+  ],
+  "see_rows": [
+   "wms-k-dx"
+  ],
+  "more_sources": [
+   "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-dx-skm-s-switching-transmitter.html"
+  ]
+ },
+ {
+  "id": "wms-dx-lock",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-lock",
+  "symptom": "EW-DX receiver says Locked",
+  "likely_cause": "The lock-off function is on",
+  "first_try": "Press the jog dial, turn it to Unlock?, press again",
+  "next_try": "It comes back after 10 seconds. Turn off Device Lock under This Device",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX EM 2, lock-off function",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em2-activating-lock.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-g4-lock"
+  ],
+  "more_to_try": [
+   "The handheld and the pack have their own lock. Press SET, then UP or DOWN until Unlock? shows, then SET."
+  ],
+  "more_sources": [
+   "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-dx-skm-s-locking.html"
+  ]
+ },
+ {
+  "id": "wms-dx-red",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dx-red",
+  "symptom": "EW-DX receiver light is steady red",
+  "likely_cause": "Sennheiser's pages differ: clipping on the EW-DX receiver, no link on the EW-D receiver",
+  "first_try": "Read the words on the EW-DX display",
+  "next_try": "On EW-D, turn the mic on and sync",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX EM 2, meaning of the lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-dx-em2-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sennheiser: EW-D receiver lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-d/ew-d-em-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-xsw-sync",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-xsw-sync",
+  "symptom": "XSW 1 or 2 stopped working after a new channel",
+  "likely_cause": "The mic is still on the old frequency",
+  "first_try": "Hold SYNC on the mic until it flashes red and green, then short press SYNC on the receiver",
+  "next_try": "Check both are the same frequency range",
+  "sources": [
+   {
+    "title": "Sennheiser: XS Wireless instruction manual",
+    "url": "https://docs.cloud.sennheiser.com/en-us/xsw/xsw_instruction_manual_05_2026_en.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Squelch is set too high",
+    "how_to_tell": "It works close by and dies further off",
+    "what_to_do": "Lower the squelch"
+   }
+  ],
+  "more_to_try": [
+   "With several receivers, use one bank for all of them and one channel each."
+  ],
+  "more_sources": [
+   "https://docs.cloud.sennheiser.com/en-us/xsw/xsw_instruction_manual_05_2026_en.pdf"
+  ]
+ }
+]

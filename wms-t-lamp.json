@@ -1,0 +1,274 @@
+[
+ {
+  "id": "wms-k-blx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-blx",
+  "unit": "Shure BLX",
+  "linked_or_ready": "Receiver ready light green. Transmitter green",
+  "battery": "Solid red, under an hour on alkaline. Flashing red, then off: dead",
+  "muted": "-",
+  "locked_searching_or_error": "Fast red flashing on the transmitter: locked. Receiver display flashes when you press a key: locked",
+  "sources": [
+   {
+    "title": "Shure: BLX wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/BLX/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-slxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-slxd",
+  "unit": "Shure SLX-D",
+  "linked_or_ready": "Transmitter green is on. SLXD5 RF light blue: receiving",
+  "battery": "Transmitter red: low",
+  "muted": "-",
+  "locked_searching_or_error": "SLXD4 sync light flashing: sync mode is on. Solid: the ports are lined up",
+  "sources": [
+   {
+    "title": "Shure: SLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/SLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-qlxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-qlxd",
+  "unit": "Shure QLX-D",
+  "linked_or_ready": "Receiver RF light blue",
+  "battery": "The receiver display flashes under 30 minutes if that alert is switched on",
+  "muted": "-",
+  "locked_searching_or_error": "RF light red: too much signal. OL and TxOL: too much level. Err and a number: see the rows below",
+  "sources": [
+   {
+    "title": "Shure: QLX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/QLXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-ulxd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-ulxd",
+  "unit": "Shure ULX-D",
+  "linked_or_ready": "One RF diversity light blue. Neither blue: no transmitter and no sound",
+  "battery": "Transmitter red: low, or a battery error",
+  "muted": "Transmitter red in Mute Mode, with AUDIO MUTED",
+  "locked_searching_or_error": "RF diversity red: interference. Transmitter amber: its power switch is disabled",
+  "sources": [
+   {
+    "title": "Shure: ULX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/ULXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-glx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-glx",
+  "unit": "Shure GLX-D+",
+  "linked_or_ready": "Receiver RF light on. Transmitter green",
+  "battery": "Transmitter red under an hour, flashing red under 30 minutes",
+  "muted": "-",
+  "locked_searching_or_error": "RF light flashing: searching. Transmitter amber flashing: battery error. Three flashes at the power switch: locked",
+  "sources": [
+   {
+    "title": "Shure: GLX-D+ user guide, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/SHGD2B87AZ3.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-pgx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-pgx",
+  "unit": "Shure PGX-D",
+  "linked_or_ready": "Ready light and transmitter green",
+  "battery": "Solid red low, flashing red dead",
+  "muted": "Amber",
+  "locked_searching_or_error": "Flashing green: locked. Flashing red for 7 seconds after a sync: the two do not match. A dash and a number on the receiver: an error, contact your Shure reseller",
+  "sources": [
+   {
+    "title": "Shure: PGX-D wireless user guide",
+    "url": "https://pubs.shure.com/view/guide/PGXD/en-US.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-ewd",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-ewd",
+  "unit": "Sennheiser EW-D receiver",
+  "linked_or_ready": "LINK green",
+  "battery": "LINK flashing red",
+  "muted": "LINK yellow, or the mic head is off",
+  "locked_searching_or_error": "Steady red: no link. Flashing yellow: clipping. DATA flashing blue: syncing",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-D receiver lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/ew-d/ew-d-em-led-meaning.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-dx",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-dx",
+  "unit": "Sennheiser EW-DX handheld",
+  "linked_or_ready": "LINK green",
+  "battery": "Flashing red low, steady red dead",
+  "muted": "LINK yellow, or the mic head is off",
+  "locked_searching_or_error": "LINK off: no link, or switched off. Flashing yellow: clipping",
+  "sources": [
+   {
+    "title": "Sennheiser: EW-DX SKM, meaning of the lights",
+    "url": "https://docs.cloud.sennheiser.com/en-us/ew-d/reusable/ew-d-skm-s-led-meaning-ew-dx-skm.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-at10",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-at10",
+  "unit": "Audio-Technica System 10",
+  "linked_or_ready": "Transmitter green",
+  "battery": "The same light blinks",
+  "muted": "Red",
+  "locked_searching_or_error": "The dot beside the System ID goes out: mute lock is on",
+  "sources": [
+   {
+    "title": "Audio-Technica: System 10 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/ATATW1101H.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-re3",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-re3",
+  "unit": "Electro-Voice RE3 handheld",
+  "linked_or_ready": "Solid green",
+  "battery": "Solid red",
+  "muted": "Flashing green",
+  "locked_searching_or_error": "Flashing blue: syncing. Solid blue for 3 seconds: synced",
+  "sources": [
+   {
+    "title": "Electro-Voice: RE3 user manual",
+    "url": "https://goknight.com/content/documentation/F01U362808_EN%20(1).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-xdv",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-xdv",
+  "unit": "Line 6 XD-V75",
+  "linked_or_ready": "Pack battery light blue. Receiver RF ladder green",
+  "battery": "Pack light red, then flashing. Receiver: the bottom light turns red at 1 hour",
+  "muted": "Receiver MUTE light red",
+  "locked_searching_or_error": "RF ladder red with the transmitter off: interference on that channel",
+  "sources": [
+   {
+    "title": "Line 6: XD-V75 pilot's guide",
+    "url": "https://line6.com/data/6/0a064339457b54fa0539221bf/application/pdf/XD-V75%20Pilot's%20Guide%20-%20English%20(%20Rev%20i%20).pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-g10",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-g10",
+  "unit": "Line 6 Relay G10 receiver",
+  "linked_or_ready": "Steady white",
+  "battery": "Red, slow flash under 30 minutes",
+  "muted": "-",
+  "locked_searching_or_error": "White pulse: no transmitter. White flicker: dropout or changing channel",
+  "sources": [
+   {
+    "title": "Line 6: manual",
+    "url": "https://cf3.zzounds.com/media/Product_Manual-ea8d2c7e6768064affcd050b36924c5b.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-dji",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-dji",
+  "unit": "DJI Mic 2 transmitter",
+  "linked_or_ready": "Status light solid green",
+  "battery": "Solid red at 10 percent or less",
+  "muted": "Recording light pulses red",
+  "locked_searching_or_error": "Green, slow blink: not linked. Fast blink: linking. Yellow: noise cancelling is on. Blue: Bluetooth",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 user manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-rode",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-rode",
+  "unit": "Rode Wireless GO II transmitter",
+  "linked_or_ready": "Blue link light not flashing",
+  "battery": "Battery light flashes, faster when very low. It also flashes while charging",
+  "muted": "-",
+  "locked_searching_or_error": "Blue link light flashing: the link is lost",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-sony",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-sony",
+  "unit": "Sony UWP-D transmitter",
+  "linked_or_ready": "POWER light green",
+  "battery": "POWER light flashing green",
+  "muted": "AUDIO light flashes orange. On the handheld it is the POWER light",
+  "locked_searching_or_error": "AUDIO light red: input too loud",
+  "sources": [
+   {
+    "title": "Sony: UWP-D21 operating instructions",
+    "url": "https://www.lensrentals.com/product-assets/61acf1fb-090e-4ed7-ae63-c8626881da28/UWP-D21_UWP-D22_UWP-D26_UWP-D27_UTX-B40_UTX-M40_UTX-P40_URX-P40_URX-P41D.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-k-akg",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-k-akg",
+  "unit": "AKG WMS 470 transmitter",
+  "linked_or_ready": "Green",
+  "battery": "Red: under an hour, or muted, or both",
+  "muted": "Red",
+  "locked_searching_or_error": "Flashing red: read the error on the display",
+  "sources": [
+   {
+    "title": "AKG: WMS 470 manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/AKHT470D5BD8.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

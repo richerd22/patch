@@ -1,0 +1,483 @@
+@wms-blx-lock
+why: The lock keeps someone from changing the settings or turning the mic off. The same steps lock it and unlock it. {=}
+fix: A two-channel BLX88 locks both sides at once, whichever side you lock. {=}
+see: wms-k-blx mi-wl-locked
+
+@wms-blx-off
+also: The batteries are finished :: The transmitter light is solid red, or flashes red and then goes out :: Fit fresh ones. A red light with rechargeable batteries means they are dead {=}
+also: The radio is fine and the cable is not :: The ready light is green :: Check the cable from receiver to desk, then the gain {=}
+see: wms-blx-drop
+
+@wms-blx-dist
+why: The handheld has two gain settings, normal and 10 dB lower. Holding channel for 5 seconds again goes back to normal. {=}
+see: mi-wl-level
+
+@wms-blx-drop
+also: Another wireless set is on the same channel :: It clears when the other one is off :: Set up one system at a time and leave each transmitter on {=}
+fix: Keep mics more than 2 m from each other and more than 5 m from the receiver while you set up. {=}
+see: mi-wl-drop
+
+@wms-slxd-lock
+why: Auto Lock has more than one level. One locks the menu. One locks the menu and the power switch. {=}
+fix: The receiver has a lock of its own, called Device Lock, at 5.1 in its menu. {=}
+see: wms-r-slxd
+
+@wms-slxd-two
+why: One receiver can be synced to two transmitters so that a handheld and a pack can take turns. {=}
+see: mi-wl-two
+
+@wms-qlxd-lock
+why: The mic's lock stays on when it is switched off and on. {=}
+see: wms-z-qlxd
+
+@wms-qlxd-ol
+fix: With active antennas, turn down the antenna or amplifier gain. {=}
+see: mi-wl-overload
+
+@wms-qlxd-enc
+why: The receiver and the mic share a key at the sync. If one of them changes, the other needs a new sync. {=}
+fix: If the sync itself fails, line up the infrared windows closer than 15 cm (6 in) and repeat. {=}
+see: mi-wl-fail
+
+@wms-qlxd-band
+why: Err.004 means different bands that overlap. Err.005 means bands with no shared frequencies at all. {=}
+see: wms-qlxd-enc
+
+@wms-ulxd-mute
+why: In Mute Mode the transmitter stays on and only the sound stops, so the receiver keeps its radio link. {=}
+also: The receiver is muted, not the mic :: The receiver says Rx MUTED :: Go to that row {=}
+see: wms-ulxd-rx
+
+@wms-ulxd-rx
+fix: Turning the receiver off and on also takes this mute away. {=}
+see: wms-ulxd-mute
+
+@wms-ulxd-int
+also: The channel was busy before the mic was on :: With the mic off, more than one or two amber lights are lit on the RF meter :: Try another channel {=}
+see: mi-wl-noise
+
+@wms-glx-lock
+why: The mic can also be locked from the receiver, so a locked mic may not be the singer's doing. {=}
+fix: If the mic will not turn off, unlock it from the receiver: hold group and link for about 2 seconds, until the lock icon flashes. {=}
+see: wms-k-glx
+
+@wms-glx-link
+also: Two sets are being linked at once :: More than one GLX-D+ set is on :: Link one pair at a time with the others off {=}
+fix: If the link starts and then fails, the two may need the same firmware. Update them. {=}
+see: wms-z-glx mi-wl-nolink
+
+@wms-glx-usb
+also: The battery itself has failed :: The receiver shows Err for the battery :: Replace the battery {=}
+see: wms-k-glx
+
+@wms-glx-wifi
+why: The system looks for clear frequencies by itself. Turn the venue's Wi-Fi on before the receivers, so the scan can hear it. {=}
+fix: Keep the receiver in sight of the mics, at the top of a rack or above the crowd. {=}
+see: mi-wl-drop
+
+@wms-g4-rxmute
+also: The pack has its radio muted :: The transmission icon is off on the pack's display :: On the pack, short press ON/OFF, then SET at RF Mute Off? {=}
+see: wms-g4-head
+
+@wms-g4-hiss
+why: With the squelch threshold set very low, the receiver can let out a very loud hiss. {=}
+stop: Turn the volume down before anyone changes squelch. Sennheiser warns the noise can be loud enough to harm hearing. {=}
+see: wms-g3-pilot
+
+@wms-g4-x
+why: The receiver gives up after 30 seconds if nothing answers. {=}
+see: wms-r-g4
+
+@wms-g3-pilot
+why: The mic sends an extra tone you cannot hear. A receiver set to listen for it stays muted until it arrives. {=}
+see: wms-g4-hiss mi-wl-audio-rf
+
+@wms-dx-nolink
+also: The two are on different frequency ranges :: They never link, even side by side :: Compare the range on both. They have to match {wms-dxsync}
+see: gf-sen-red
+
+@wms-dx-ink
+why: The E-Ink display is permanent. It keeps showing the last settings after the mic is switched off. {wms-dxsnd}
+see: wms-k-dx
+
+@wms-dx-lock
+fix: The handheld and the pack have their own lock. Press SET, then UP or DOWN until Unlock? shows, then SET. {wms-dxtlock}
+see: wms-g4-lock
+
+@wms-xsw-sync
+also: Squelch is set too high :: It works close by and dies further off :: Lower the squelch {=}
+fix: With several receivers, use one bank for all of them and one channel each. {=}
+
+@wms-at10-lock
+see: wms-k-at10
+
+@wms-at10-pair
+why: The receiver waits 15 seconds for the pair button after you pick an ID. Hold it for about a second. {=}
+fix: One receiver can hold up to eight transmitters. Only one can be on at a time. {wms-at10c}
+see: wms-at10-old
+
+@wms-at10-old
+why: To clear everything, hold Pair and ID until o blinks, let go, then within 3 seconds hold both again until A blinks. {=}
+see: wms-at10-pair
+
+@wms-akg-lock
+fix: A long press on the same key locks it again. {=}
+see: wms-k-akg
+
+@wms-akg-ir
+see: gf-akg-none
+
+@wms-sony-tone
+see: gf-sony-none
+
+@wms-rode-link
+also: It is no longer paired :: It never comes back, even close up :: Pair the two again {=}
+see: wms-rode-mute
+
+@wms-rode-mute
+fix: Muting at the receiver works whatever the transmitter's button is set to. {=}
+see: wms-k-rode
+
+@wms-rode-side
+why: In split mode each transmitter gets its own side, so a camera can record them apart. Merged puts both on both sides. {=}
+see: wms-rode-cable
+
+@wms-dji-blue
+see: wms-dji-link
+
+@wms-dji-link
+why: Tapping Link Device on the receiver makes it forget the devices linked before. {=}
+also: It is an older DJI Mic :: It never links :: The first DJI Mic and the Mic 2 do not work together {wms-djifaq}
+see: wms-dji-blue
+
+@wms-re3-nosync
+fix: With several systems, scan and sync one at a time. Leave each mic on once it is synced. {=}
+also: The mic is off :: It has no light :: Turn it on. If it shows BATTLo, change the batteries {=}
+see: wms-re3-lock
+
+@wms-mip-act
+why: ACT sends the receiver's channel to the mic by infrared. The mic has to be on. {=}
+see: wms-r-mip
+
+@wms-xdv-lock
+why: The lock blocks the mute and the power switch as well as the menu. {=}
+see: wms-xdv-none
+
+@wms-xdv-none
+also: Interference on that channel :: The receiver's RF lights are red with the mic off :: Pick another channel on both {=}
+fix: The receiver shows BLOCKED when it does not have the code. {=}
+fix: The mic makes a new encryption code when encryption is turned on. The receiver has to be given that code. {=}
+see: wms-k-xdv
+
+@wms-ulm-off
+why: It switches off by itself when its receiver is gone, and after a minute of mute. {=}
+fix: Unmuted within 10 seconds, it comes back at its lowest volume. Turn it up again. {=}
+
+@wms-p3-one
+why: In MixMode the knob blends the two inputs into one mono mix. In stereo the inputs are left and right. {=}
+fix: Switching the pack off puts it back in stereo. {=}
+see: la-iemmono
+
+@wms-p3-way
+why: The PSM300 can send settings either way. The blue light tells you which unit is about to be copied. {=}
+see: la-iemsync
+
+@wms-p9-rf
+also: The switch was moved while the unit was locked :: The panel shows a lock :: While locked, the radio is held on. Unlock it and it goes to wherever the switch is {=}
+see: la-iemnone
+
+@wms-p9-hiss
+stop: Do not change squelch during a show, and turn the earphones down before you do. Shure warns that more noise gets through and can be uncomfortable. {=}
+see: la-iemloud
+
+@wms-p9-hot
+see: la-iembatt
+
+@wms-p10-cue
+why: It stores the settings of several rack units in one pack, so the wearer can go through every mix. {=}
+see: la-iemnone
+
+@wms-ig4-peak
+see: la-iemdist
+
+@tlk-cl-dead
+fix: Run the slides from the keyboard while you look. Right arrow goes forward, left arrow goes back. {tlk-pptkeys}
+see: tlk-cl-range
+
+@tlk-cl-range
+also: Something nearby is making radio noise :: It works better in another room :: Move phones, routers and radios away from the laptop {tlk-r500range}
+fix: Try connecting the R500 over Bluetooth instead. {tlk-r500range}
+see: tlk-cl-drops
+
+@tlk-cl-drops
+why: Logitech lists wireless speakers, power supplies, monitors and phones as things that can knock it out. {=}
+also: The receiver is in a hub or a KVM switch :: It is not plugged into the computer itself :: Plug it straight in {=}
+see: tlk-cl-range
+
+@tlk-cl-spot
+fix: Try the Spotlight on another laptop. If it works there, the first laptop is the problem. {=}
+see: tlk-cl-noport
+
+@tlk-cl-noport
+why: The light blinks fast while it can be paired. That lasts three minutes. {=}
+see: tlk-cl-dead
+
+@tlk-cl-laser
+why: Hold the laser button and look at the light. Steady white is a good battery. Pulsing red is a low one. {=}
+see: tlk-cl-dead
+
+@tlk-cl-cue
+also: The coin batteries are flat :: The channels match and still nothing :: It takes two CR2032. A laser model also has a CR123A, for the laser {tlk-dsanm}
+see: tlk-cl-auto
+
+@tlk-cl-auto
+why: The light has two USB ports and works two computers at once, so a backup can follow the main one. AUTO connects or cuts each. {=}
+fix: The laptop sees it as a keyboard. It needs no driver. {=}
+see: tlk-cl-cue
+
+@tlk-cl-12v
+fix: To hear the cue sound, use its headphone socket. {=}
+see: tlk-cl-cue
+
+@tlk-cl-skip
+why: Several PerfectCue remotes can work one light, and one remote can work several lights. That happens whenever the channel switches match. {tlk-dsan3}
+see: tlk-cl-jump
+
+@tlk-cl-build
+why: In PowerPoint, forward means the next animation or the next slide, whichever comes first. {tlk-pptkeys}
+fix: In Keynote a red bar means a transition or an animation is still playing. {tlk-keypres}
+see: tlk-cl-jump
+
+@tlk-dk-nopv
+fix: With one screen only, press Alt and F5 in PowerPoint on Windows to see Presenter View. {tlk-pptkeys}
+also: Notes are on the wall, not the laptop :: Presenter View is there, on the wrong screen :: Swap them {tlk-pptpv}
+see: vs-pp-swap vs-pp-mac vs-key-swap vs-gs-swap
+
+@tlk-dk-swap
+also: The cable is not all the way in :: Detect finds nothing :: Check both ends, and the dock if there is one {=}
+see: bs-pconly tlk-dk-min
+
+@tlk-dk-font
+why: When the font is missing PowerPoint uses another one, so lines get longer or shorter. {=}
+fix: Office's own cloud fonts download by themselves if the computer is online. {=}
+fix: On a Mac the setting is in PowerPoint's Preferences. {=}
+see: tlk-dk-kfont
+
+@tlk-dk-kfont
+fix: If you have the font file, install it with Font Book. A deck that already uses a replacement keeps it until you replace that too. {=}
+see: tlk-dk-font
+
+@tlk-dk-43
+why: New PowerPoint files are 16:9. The change only touches the file you have open. {=}
+see: tlk-dk-crop
+
+@tlk-dk-mute
+also: The file is linked and missing :: The picture does not play either :: Go to the linked video row {tlk-pptav}
+fix: The Alt keys work on videos in the file, not on online ones. {tlk-pptkeys}
+see: ov-sh-sound tlk-zm-share
+
+@tlk-dk-link
+why: An embedded video travels inside the file. A linked one is only a note of where the file was. {=}
+fix: An embedded video makes the file bigger. {=}
+see: tlk-dk-wmv
+
+@tlk-dk-wmv
+why: PowerPoint on a Mac does not support .wmv or .wma. {=}
+see: tlk-dk-link
+
+@tlk-dk-lag
+fix: Check there is free space on the disk. {=}
+fix: File, Options, Advanced, Display: hardware graphics acceleration should not be disabled. {=}
+see: tlk-dk-wmv
+
+@tlk-dk-gvid
+why: On click, the video starts when you go forward. Automatic starts with no click. Manual waits for the mouse on the video. {=}
+fix: Older decks may still be set the old way. Check each video before the talk. {=}
+
+@tlk-dk-goff
+also: A private window :: The browser is in private or incognito mode :: Offline does not work there. Open a normal window {=}
+also: The wrong browser :: It is not Chrome or Edge :: Offline works in those two {=}
+see: tlk-dk-gadm tlk-dk-gwho
+
+@tlk-dk-dark
+also: The laptop is on battery :: The charger is out :: Plug it in. The time on battery is shorter {=}
+see: ov-sh-saver fz-sleep
+
+@tlk-dk-mdark
+fix: System Settings, Lock Screen sets when the display turns off, on battery and on the adapter. {=}
+see: vs-saver sb-mac-sleep
+
+@tlk-zm-share
+also: The laptop itself is muted :: You cannot hear the video in the room either :: Turn the computer up and check its output {tlk-ztor}
+see: tlk-tm-share tlk-mt-share
+
+@tlk-zm-music
+fix: High-fidelity music mode is in the same place. It wants a wired network. {tlk-zorig4}
+fix: No Original Sound button in the meeting: sign out of Zoom and in again. {tlk-zorig3}
+see: tlk-tm-music tlk-mt-music
+
+@tlk-zm-echo
+see: tlk-rm-echo
+
+@tlk-zm-dev
+see: tlk-rm-far
+
+@tlk-zm-wait
+fix: From the participants list the host can hand the job to somebody else, or make co-hosts. {=}
+see: tlk-tm-lobby
+
+@tlk-tm-share
+why: Sharing in Teams sends the picture alone until Include sound is on. {=}
+fix: Pause the video and play it again after you turn sound on. {=}
+see: tlk-tm-low tlk-tm-mac tlk-tm-ping
+
+@tlk-tm-low
+why: Windows is set to lower other sounds while you are in a call. The video you share counts as another sound. {=}
+see: tlk-tm-share
+
+@tlk-tm-hdmi
+why: Audio off keeps the laptop from playing the call a second time in the room. {=}
+stop: Only one device in the room should have its mic and speaker on. {=}
+see: tlk-rm-howl
+
+@tlk-tm-mic
+also: Windows or macOS is blocking it :: The mic is missing or stays flat in Teams :: Allow Teams in the microphone privacy settings, then restart it {=}
+also: The mic is plugged in and not listed :: It is not in the menu :: Unplug it and plug it in again {=}
+fix: Settings, Devices, Make a test call plays your own voice back. It is in English only. {=}
+see: tlk-rm-far
+
+@tlk-tm-music
+why: The mode is for music, not speech. Turn it off afterwards. {tlk-tmusic}
+see: tlk-zm-music
+
+@tlk-tm-one
+why: Voice isolation knows one person's voice and filters out other people near that mic. {=}
+see: tlk-rm-far
+
+@tlk-tm-rec
+fix: The recording does not catch videos inside a PowerPoint Live share. {=}
+fix: The file goes to the organizer's OneDrive, not to the person who pressed Record. {=}
+see: tlk-zm-rec tlk-mt-rec
+
+@tlk-tm-cap
+fix: While a transcript is running, only the organizer, a co-organizer or the person who started it can change the language. {=}
+see: tlk-cp-ppt
+
+@tlk-mt-share
+fix: Sound cannot be shared from a phone. Use a computer. {tlk-mandr}
+also: The share echoes :: Callers hear it twice :: Send the sound to the computer's default output {tlk-mpres}
+see: tlk-zm-share
+
+@tlk-mt-mic
+also: Somebody muted you :: The mic button is off :: Turn it on yourself. Others can mute you but cannot unmute you {=}
+also: The wrong mic is picked :: Your voice indicator does not move :: Pick the right one in the call's settings {=}
+see: tlk-mt-comp
+
+@tlk-mt-music
+fix: Sound that you share with a tab or a screen is not touched by it. {=}
+see: tlk-tm-music
+
+@tlk-mt-rec
+fix: The recording lands in the organizer's Drive. {=}
+see: tlk-tm-rec
+
+@tlk-rm-far
+why: This advice comes from a user on Zoom's own forum, not from Zoom's manual. A mic in front of a loudspeaker picks up the room and an echo with it. {=}
+see: tlk-rm-echo
+
+@tlk-rm-echo
+why: The call comes out of the room speakers, into the room mics, and back to the person who spoke. {=}
+also: Two laptops have sound on :: It stops when one is muted :: Leave one on {tlk-tshare}
+also: Echo cancellation was switched off for music :: It began with Original Sound in Zoom :: Tick it again {tlk-zorig4}
+see: tlk-rm-howl tlk-zm-echo
+
+@tlk-rm-room
+also: The laptop is muted :: The output is right and there is no meter :: Unmute it and turn it up {tlk-winsound}
+see: ov-sh-sound
+
+@tlk-pn-howl
+why: Eight open mics bring in 9 dB more room noise than one. An automatic mixer opens the mic that is spoken into and turns the others down. {=}
+also: One voice sounds hollow :: Two mics pick up the same person :: Mute the one next to them {=}
+see: ms-sp-hug mi-feedback
+
+@tlk-pn-goose
+also: It has been muted at the mic :: S and D models have a mute button and a light :: Press it {=}
+see: ms-sp-lect ms-sp-two
+
+@tlk-pn-man
+why: Manual turns the automixer off. All the mics are open at once. {=}
+see: tlk-pn-howl
+
+@tlk-pn-ring
+also: The whole mix is muted :: The mix light is red too :: Press and hold the mix knob {=}
+also: The input is too hot :: The light flickers red and the sound is rough :: Turn the input down {=}
+see: tlk-pn-lock
+
+@tlk-pn-410
+fix: Raise that channel's gain just past the point where the noise stops opening the other mics. Too high, and talkers may not open theirs. {=}
+also: A mic stays open when everyone stops talking :: It is the last one used :: That is normal. Last Mic Lock-On keeps the room sound steady {=}
+see: tlk-pn-howl
+
+@tlk-pn-cube
+why: Green is on and paired. Orange is on and not paired. Orange blinking is looking for the Hub. {=}
+also: It is muted on its charger :: It is still on the base :: Take it off {=}
+see: tlk-pn-cflat
+
+@tlk-pn-cflat
+why: The capsule alone will not charge on the base. A full charge takes 6 hours and lasts 22. {=}
+see: tlk-pn-cblink
+
+@tlk-pn-throw
+stop: The cube has strong magnets in it. The maker says to warn anyone with an electronic implant to keep a safe distance. {=}
+see: tlk-pn-cube
+
+@tlk-in-none
+also: Something is in the way :: It works when you move :: Stand somewhere else {=}
+also: Two units have the same address, or there are two Masters :: Look at the address and the mode on each unit :: Give each its own address and leave one Master {=}
+see: tlk-in-off
+
+@tlk-in-tx
+see: tlk-in-none
+
+@tlk-in-lt
+also: The leader is muted :: The leader unit's status light is red :: Press Talk on it {=}
+also: It is out of reach :: The sound comes and goes :: Move closer to the leader {=}
+see: tlk-in-none
+
+@tlk-in-tm
+fix: If it was enabled in time, you can make someone an interpreter during the meeting from the People list. {=}
+fix: The recording has the original speaker only, not the interpreter. {=}
+see: tlk-in-loud
+
+@tlk-lp-none
+also: The listener is the problem :: Its batteries are old :: Change them and listen again {=}
+fix: Have someone talk straight into the mic while you listen. {=}
+see: tlk-lp-test
+
+@tlk-lp-test
+why: People with a hearing aid use its T or loop setting to pick it up. {tlk-loop}
+see: tlk-lp-none
+
+@tlk-cp-ppt
+why: The words go to Microsoft's speech service and back, so it needs a good connection the whole time. {=}
+also: The spoken language is wrong :: Words appear and make no sense :: Subtitle Settings, Spoken Language {=}
+fix: Microsoft suggests a headset mic plugged into that computer. {=}
+fix: Google Slides has captions too, in English only. {tlk-gspres}
+see: tlk-tm-cap
+
+@tlk-cd-stage
+fix: You can also send the speaker a message on that screen, such as two minutes left. {=}
+see: ov-sh-count
+
+@tlk-pr-faint
+why: A passive box loses at least 40 dB, which turns a line signal into a mic signal. A mic put in comes out as almost nothing. {=}
+also: It is an active box :: It has a power switch and a mic and line switch :: Set the switch to what you plug in {tlk-apb}
+see: ms-rec-line
+
+@tlk-pr-hum
+why: A good box keeps its outputs apart with transformers. Enough noise on one can still leak into the rest. {=}
+see: tlk-pr-tone
+
+@tlk-pr-tone
+fix: On a PSC Press Bridge, turn the three inputs off while the tone plays. {tlk-pressbr}
+see: tlk-pr-cam ms-rec-level

@@ -1,0 +1,165 @@
+[
+ {
+  "id": "wms-rode-link",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-rode-link",
+  "symptom": "Wireless GO II blue light flashes",
+  "likely_cause": "The transmitter has lost its receiver",
+  "first_try": "Bring it closer and check the receiver is on",
+  "next_try": "Pair again: hold the receiver's pair button 3 seconds, then click the transmitter's power button",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "It is no longer paired",
+    "how_to_tell": "It never comes back, even close up",
+    "what_to_do": "Pair the two again"
+   }
+  ],
+  "see_rows": [
+   "wms-rode-mute"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf"
+  ]
+ },
+ {
+  "id": "wms-rode-mute",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-rode-mute",
+  "symptom": "Wireless GO II button does not mute",
+  "likely_cause": "The button can be set to something else in Rode Central",
+  "first_try": "Mute on the receiver: pick the channel, press the gain button",
+  "next_try": "Set the button to Mute in Rode Central",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-k-rode"
+  ],
+  "more_to_try": [
+   "Muting at the receiver works whatever the transmitter's button is set to."
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf"
+  ]
+ },
+ {
+  "id": "wms-rode-side",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-rode-side",
+  "symptom": "Wireless GO II: one speaker left, one right",
+  "likely_cause": "It is in split mode",
+  "first_try": "Hold both receiver buttons for 3 seconds to merge",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In split mode each transmitter gets its own side, so a camera can record them apart. Merged puts both on both sides."
+  ],
+  "see_rows": [
+   "wms-rode-cable"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf"
+  ]
+ },
+ {
+  "id": "wms-rode-cable",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-rode-cable",
+  "symptom": "Wireless GO II gives nothing on an iPhone with a Lightning port",
+  "likely_cause": "Ordinary USB-C to Lightning cables do not work with it",
+  "first_try": "Use Rode's SC15 or SC19 cable",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Rode: Wireless GO II user guide",
+    "url": "https://www.adorama.com/col/productManuals/RDWIGOIID.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "wms-dji-blue",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dji-blue",
+  "symptom": "DJI Mic 2 light is blue, receiver finds nothing",
+  "likely_cause": "It is in Bluetooth mode",
+  "first_try": "Hold the record button 3 seconds to go back to the receiver",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 user manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "wms-dji-link"
+  ]
+ },
+ {
+  "id": "wms-dji-link",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dji-link",
+  "symptom": "DJI Mic 2 light blinks green slowly",
+  "likely_cause": "It is not linked to the receiver",
+  "first_try": "Put mic and receiver in the charging case together",
+  "next_try": "By hand: hold the linking button 2 seconds, then Link Device on the receiver",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 user manual, hosted by Adorama",
+    "url": "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Tapping Link Device on the receiver makes it forget the devices linked before."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is an older DJI Mic",
+    "how_to_tell": "It never links",
+    "what_to_do": "The first DJI Mic and the Mic 2 do not work together"
+   }
+  ],
+  "see_rows": [
+   "wms-dji-blue"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/DJIMIC21TX.pdf",
+   "https://www.dji.com/mic-2/faq"
+  ]
+ },
+ {
+  "id": "wms-dji-xlr",
+  "url": "https://patch.cold.fyi/wireless-by-model/#wms-dji-xlr",
+  "symptom": "DJI Mic 2 into the desk by XLR",
+  "likely_cause": "DJI says it cannot feed an XLR input",
+  "first_try": "Take it in through a phone, camera or computer",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "DJI: Mic 2 questions and answers",
+    "url": "https://www.dji.com/mic-2/faq",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

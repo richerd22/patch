@@ -1,0 +1,157 @@
+[
+ {
+  "id": "tlk-mt-share",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-share",
+  "symptom": "Meet callers see the video, no sound",
+  "likely_cause": "Sound is not included in the share",
+  "first_try": "Present a tab with Also share tab audio on",
+  "next_try": "Window or whole screen: turn on Also share system audio",
+  "sources": [
+   {
+    "title": "Google: present in Meet",
+    "url": "https://support.google.com/meet/answer/9308856?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The share echoes",
+    "how_to_tell": "Callers hear it twice",
+    "what_to_do": "Send the sound to the computer's default output"
+   }
+  ],
+  "see_rows": [
+   "tlk-zm-share"
+  ],
+  "more_to_try": [
+   "Sound cannot be shared from a phone. Use a computer."
+  ],
+  "more_sources": [
+   "https://support.google.com/meet/answer/9308856?hl=en",
+   "https://support.google.com/meet/answer/10620276?hl=en"
+  ]
+ },
+ {
+  "id": "tlk-mt-comp",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-comp",
+  "symptom": "No mic and no speaker in Meet",
+  "likely_cause": "You are in Companion mode",
+  "first_try": "Leave and join again the normal way",
+  "next_try": "Do not use Present on the page before the meeting. It joins in Companion mode",
+  "sources": [
+   {
+    "title": "Google: fix audio issues in Meet",
+    "url": "https://support.google.com/meet/answer/10620276?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Google: present in Meet",
+    "url": "https://support.google.com/meet/answer/9308856?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-mt-mic",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-mic",
+  "symptom": "Meet cannot hear you",
+  "likely_cause": "The browser has no permission for the mic",
+  "first_try": "Site information in the address bar, turn on Microphone",
+  "next_try": "Allow the browser in the computer's own privacy settings",
+  "sources": [
+   {
+    "title": "Google: fix audio issues in Meet",
+    "url": "https://support.google.com/meet/answer/10620276?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody muted you",
+    "how_to_tell": "The mic button is off",
+    "what_to_do": "Turn it on yourself. Others can mute you but cannot unmute you"
+   },
+   {
+    "cause": "The wrong mic is picked",
+    "how_to_tell": "Your voice indicator does not move",
+    "what_to_do": "Pick the right one in the call's settings"
+   }
+  ],
+  "see_rows": [
+   "tlk-mt-comp"
+  ],
+  "more_sources": [
+   "https://support.google.com/meet/answer/10620276?hl=en"
+  ]
+ },
+ {
+  "id": "tlk-mt-music",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-music",
+  "symptom": "Music vanishes on Meet",
+  "likely_cause": "Noise cancellation takes out what is not speech",
+  "first_try": "More options, Settings, Audio, noise cancellation off",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Google: filter noise in Meet",
+    "url": "https://support.google.com/meet/answer/9919960?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-music"
+  ],
+  "more_to_try": [
+   "Sound that you share with a tab or a screen is not touched by it."
+  ],
+  "more_sources": [
+   "https://support.google.com/meet/answer/9919960?hl=en"
+  ]
+ },
+ {
+  "id": "tlk-mt-mac",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-mac",
+  "symptom": "Meet cannot show a Mac's screen",
+  "likely_cause": "macOS has not given Chrome permission",
+  "first_try": "Press Allow when macOS asks",
+  "next_try": "Missed it: allow Chrome in screen and system audio recording in System Settings",
+  "sources": [
+   {
+    "title": "Google: present in Meet",
+    "url": "https://support.google.com/meet/answer/9308856?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-mt-rec",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-mt-rec",
+  "symptom": "You cannot record the Meet call",
+  "likely_cause": "The host has no right to record, or recording is off for the account",
+  "first_try": "Ask the host to record",
+  "next_try": "A Workspace admin has to turn it on",
+  "sources": [
+   {
+    "title": "Google: record a video meeting",
+    "url": "https://support.google.com/meet/answer/9308681?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-rec"
+  ],
+  "more_to_try": [
+   "The recording lands in the organizer's Drive."
+  ],
+  "more_sources": [
+   "https://support.google.com/meet/answer/9308681?hl=en"
+  ]
+ }
+]

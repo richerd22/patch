@@ -1,0 +1,189 @@
+[
+ {
+  "id": "tlk-zm-share",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-share",
+  "symptom": "Zoom callers see the video, no sound",
+  "likely_cause": "Share Sound was not ticked",
+  "first_try": "While sharing: Share menu, More, Share computer sound",
+  "next_try": "Next time tick Share Sound before you press Share",
+  "sources": [
+   {
+    "title": "USC: sharing a video in Zoom",
+    "url": "https://chan.usc.edu/uploads/resources/Sharing-a-Video-in-Zoom.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Toronto: Zoom share sound",
+    "url": "https://edtech.engineering.utoronto.ca/faculty-question-of-the-week-june-18-2026/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The laptop itself is muted",
+    "how_to_tell": "You cannot hear the video in the room either",
+    "what_to_do": "Turn the computer up and check its output"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-share",
+   "tlk-mt-share"
+  ],
+  "more_sources": [
+   "https://edtech.engineering.utoronto.ca/faculty-question-of-the-week-june-18-2026/"
+  ]
+ },
+ {
+  "id": "tlk-zm-music",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-music",
+  "symptom": "Live music sounds thin or drops out on Zoom",
+  "likely_cause": "Zoom filters it out as background noise",
+  "first_try": "Settings, Audio, Original sound for musicians",
+  "next_try": "Then turn Original Sound on at the top left of the meeting",
+  "sources": [
+   {
+    "title": "University of Colorado: Zoom high-fidelity music mode",
+    "url": "https://oit.colorado.edu/node/26441",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Berklee: Zoom audio settings for music",
+    "url": "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-music",
+   "tlk-mt-music"
+  ],
+  "more_to_try": [
+   "High-fidelity music mode is in the same place. It wants a wired network.",
+   "No Original Sound button in the meeting: sign out of Zoom and in again."
+  ],
+  "more_sources": [
+   "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance",
+   "https://oit.colorado.edu/node/26441"
+  ]
+ },
+ {
+  "id": "tlk-zm-echo",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-echo",
+  "symptom": "Echo on Zoom once Original Sound is on",
+  "likely_cause": "Echo cancellation is not ticked and the sound is on speakers",
+  "first_try": "Settings, Audio, tick Echo cancellation",
+  "next_try": "Listen on headphones",
+  "sources": [
+   {
+    "title": "Berklee: Zoom audio settings for music",
+    "url": "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Colorado: Zoom high-fidelity music mode",
+    "url": "https://oit.colorado.edu/node/26441",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-rm-echo"
+  ]
+ },
+ {
+  "id": "tlk-zm-level",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-level",
+  "symptom": "Zoom keeps changing the mic level",
+  "likely_cause": "Zoom adjusts it automatically",
+  "first_try": "Settings, Audio, switch off Automatically adjust microphone volume",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Berklee: Zoom audio settings for music",
+    "url": "https://online.berklee.edu/help/en_US/zoom/1793280-how-to-configure-zoom-audio-settings-for-music-performance",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-zm-dev",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-dev",
+  "symptom": "Zoom uses the laptop mic, not the desk",
+  "likely_cause": "The wrong microphone is picked",
+  "first_try": "Arrow next to Mute, pick the desk's input",
+  "next_try": "Check the speaker in the same list",
+  "sources": [
+   {
+    "title": "University of Maryland: Zoom cheat sheet",
+    "url": "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-rm-far"
+  ]
+ },
+ {
+  "id": "tlk-zm-wait",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-wait",
+  "symptom": "Guest speaker is stuck in the Zoom waiting room",
+  "likely_cause": "The host has to let them in",
+  "first_try": "Host: admit them, one by one or all together",
+  "next_try": "Join Before Host does nothing while the waiting room is on",
+  "sources": [
+   {
+    "title": "University of Maryland: Zoom cheat sheet",
+    "url": "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-lobby"
+  ],
+  "more_to_try": [
+   "From the participants list the host can hand the job to somebody else, or make co-hosts."
+  ],
+  "more_sources": [
+   "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf"
+  ]
+ },
+ {
+  "id": "tlk-zm-rec",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-rec",
+  "symptom": "Someone cannot record the Zoom meeting",
+  "likely_cause": "The host has not allowed it",
+  "first_try": "Host: Participants, point at the name, Allow Record",
+  "next_try": "The host's account must allow local recording. Attendees cannot start a cloud recording",
+  "sources": [
+   {
+    "title": "University of Maryland: Zoom cheat sheet",
+    "url": "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-zm-take",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-zm-take",
+  "symptom": "A stranger shares their screen onto your wall",
+  "likely_cause": "Everyone may share",
+  "first_try": "Arrow next to Share Screen, Advanced Sharing Options, Only Host",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "University of Maryland: Zoom cheat sheet",
+    "url": "https://ccjs.umd.edu/sites/ccjs.umd.edu/files/Zoom%20Instructions%20Cheat%20Sheet.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

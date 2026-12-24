@@ -1,0 +1,241 @@
+[
+ {
+  "id": "tlk-in-none",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-none",
+  "symptom": "Williams Digi-Wave receiver is silent or on the wrong language",
+  "likely_cause": "The Master is off, or the receiver is on another group",
+  "first_try": "Turn the Master on and set the same group number",
+  "next_try": "Push the headphone plug in and move closer",
+  "sources": [
+   {
+    "title": "Williams AV: Digi-Wave 400 series manual",
+    "url": "https://www.adorama.com/col/productManuals/WSDLT400AIM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "Something is in the way",
+    "how_to_tell": "It works when you move",
+    "what_to_do": "Stand somewhere else"
+   },
+   {
+    "cause": "Two units have the same address, or there are two Masters",
+    "how_to_tell": "Look at the address and the mode on each unit",
+    "what_to_do": "Give each its own address and leave one Master"
+   }
+  ],
+  "see_rows": [
+   "tlk-in-off"
+  ],
+  "more_sources": [
+   "https://www.adorama.com/col/productManuals/WSDLT400AIM.pdf"
+  ]
+ },
+ {
+  "id": "tlk-in-off",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-off",
+  "symptom": "Williams Digi-Wave unit keeps turning off",
+  "likely_cause": "It cannot find the Master",
+  "first_try": "Turn the Master unit on",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Williams AV: Digi-Wave 400 series manual",
+    "url": "https://www.adorama.com/col/productManuals/WSDLT400AIM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-in-tx",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-tx",
+  "symptom": "Interpreter's Williams DLT 400 will not transmit",
+  "likely_cause": "The mode is wrong, or there are two Masters",
+  "first_try": "Set simultaneous interpretation mode",
+  "next_try": "Leave one unit as Master",
+  "sources": [
+   {
+    "title": "Williams AV: Digi-Wave 400 series manual",
+    "url": "https://www.adorama.com/col/productManuals/WSDLT400AIM.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-in-none"
+  ]
+ },
+ {
+  "id": "tlk-in-lt",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-lt",
+  "symptom": "ListenTALK receiver is silent",
+  "likely_cause": "Low volume, a loose plug, or another group",
+  "first_try": "Volume to at least a quarter, headset pushed right in",
+  "next_try": "Check it is in the leader's group",
+  "sources": [
+   {
+    "title": "Listen Technologies: ListenTALK user manual",
+    "url": "https://www.fullcompass.com/common/files/34084-ListenTechnologiesLKR11A0UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The leader is muted",
+    "how_to_tell": "The leader unit's status light is red",
+    "what_to_do": "Press Talk on it"
+   },
+   {
+    "cause": "It is out of reach",
+    "how_to_tell": "The sound comes and goes",
+    "what_to_do": "Move closer to the leader"
+   }
+  ],
+  "see_rows": [
+   "tlk-in-none"
+  ],
+  "more_sources": [
+   "https://www.fullcompass.com/common/files/34084-ListenTechnologiesLKR11A0UserManual.pdf"
+  ]
+ },
+ {
+  "id": "tlk-in-tm",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-tm",
+  "symptom": "No interpreter option in the Teams meeting",
+  "likely_cause": "It has to be set up before the meeting starts",
+  "first_try": "Meeting options, Roles, Enable language interpretation, before the start",
+  "next_try": "Use the app. Teams in a browser does not have it",
+  "sources": [
+   {
+    "title": "Microsoft: language interpretation in Teams",
+    "url": "https://support.microsoft.com/en-us/office/use-language-interpretation-in-microsoft-teams-meetings-b9fdde0f-1896-48ba-8540-efc99f5f4b2e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "tlk-in-loud"
+  ],
+  "more_to_try": [
+   "If it was enabled in time, you can make someone an interpreter during the meeting from the People list.",
+   "The recording has the original speaker only, not the interpreter."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/use-language-interpretation-in-microsoft-teams-meetings-b9fdde0f-1896-48ba-8540-efc99f5f4b2e"
+  ]
+ },
+ {
+  "id": "tlk-in-loud",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-in-loud",
+  "symptom": "Interpreter and speaker are equally loud in Teams",
+  "likely_cause": "Spatial audio is on",
+  "first_try": "Turn spatial audio off and join again",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Microsoft: language interpretation in Teams",
+    "url": "https://support.microsoft.com/en-us/office/use-language-interpretation-in-microsoft-teams-meetings-b9fdde0f-1896-48ba-8540-efc99f5f4b2e",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tlk-lp-none",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-lp-none",
+  "symptom": "Hearing loop gives nothing",
+  "likely_cause": "Often it is off, or a cable is out",
+  "first_try": "Check power, cables and volume or gain",
+  "next_try": "Fresh batteries in the listener, then a loop installer",
+  "sources": [
+   {
+    "title": "RNID: how to check a hearing loop is working",
+    "url": "https://rnid.org.uk/employers-and-professionals/providing-communication-support/check-hearing-loop/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The listener is the problem",
+    "how_to_tell": "Its batteries are old",
+    "what_to_do": "Change them and listen again"
+   }
+  ],
+  "see_rows": [
+   "tlk-lp-test"
+  ],
+  "more_to_try": [
+   "Have someone talk straight into the mic while you listen."
+  ],
+  "more_sources": [
+   "https://rnid.org.uk/employers-and-professionals/providing-communication-support/check-hearing-loop/"
+  ]
+ },
+ {
+  "id": "tlk-lp-test",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-lp-test",
+  "symptom": "Is the hearing loop working?",
+  "likely_cause": "You cannot hear a loop without a receiver",
+  "first_try": "Hold a loop listener at head height, volume at minimum, and raise it while someone talks into the mic",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "RNID: how to check a hearing loop is working",
+    "url": "https://rnid.org.uk/employers-and-professionals/providing-communication-support/check-hearing-loop/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "People with a hearing aid use its T or loop setting to pick it up."
+  ],
+  "see_rows": [
+   "tlk-lp-none"
+  ],
+  "more_sources": [
+   "https://rnid.org.uk/information-and-support/technology-and-products/assistive-listening/hearing-loops/"
+  ]
+ },
+ {
+  "id": "tlk-cp-ppt",
+  "url": "https://patch.cold.fyi/talks-and-calls/#tlk-cp-ppt",
+  "symptom": "PowerPoint live subtitles do not show",
+  "likely_cause": "They are off, or there is no steady internet",
+  "first_try": "Press J in the slide show. On a Mac, use the Toggle Subtitles button",
+  "next_try": "Slide Show, Subtitle Settings, pick the right microphone",
+  "sources": [
+   {
+    "title": "Microsoft: live captions in PowerPoint",
+    "url": "https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The words go to Microsoft's speech service and back, so it needs a good connection the whole time."
+  ],
+  "other_causes": [
+   {
+    "cause": "The spoken language is wrong",
+    "how_to_tell": "Words appear and make no sense",
+    "what_to_do": "Subtitle Settings, Spoken Language"
+   }
+  ],
+  "see_rows": [
+   "tlk-tm-cap"
+  ],
+  "more_to_try": [
+   "Microsoft suggests a headset mic plugged into that computer.",
+   "Google Slides has captions too, in English only."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f",
+   "https://support.google.com/docs/answer/1696787?hl=en"
+  ]
+ }
+]

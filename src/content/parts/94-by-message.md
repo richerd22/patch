@@ -6,6 +6,25 @@ What the screen says or the light does. Type the words into the box to cut the l
 
 - [VirtualDJ says "Error in ASIO Sound Driver"](/no-sound/#ns-vdj-asio) Connect the sound card before starting VirtualDJ, then check CONFIG > Sound Setup
 
+### Wireless mics and in-ears by model
+
+- [AKG WMS 470 transmitter - Green](/wireless-by-model/#wms-k-akg) Red: under an hour, or muted, or both
+- [Audio-Technica System 10 - Transmitter green](/wireless-by-model/#wms-k-at10) The same light blinks
+- [DJI Mic 2 transmitter - Status light solid green](/wireless-by-model/#wms-k-dji) Solid red at 10 percent or less
+- [Electro-Voice RE3 handheld - Solid green](/wireless-by-model/#wms-k-re3) Solid red
+- [Line 6 Relay G10 receiver - Steady white](/wireless-by-model/#wms-k-g10) Red, slow flash under 30 minutes
+- [Line 6 XD-V75 - Pack battery light blue. Receiver RF ladder green](/wireless-by-model/#wms-k-xdv) Pack light red, then flashing. Receiver: the bottom light turns red at 1 hour
+- [Rode Wireless GO II transmitter - Blue link light not flashing](/wireless-by-model/#wms-k-rode) Battery light flashes, faster when very low. It also flashes while charging
+- [Sennheiser EW-D receiver - LINK green](/wireless-by-model/#wms-k-ewd) LINK flashing red
+- [Sennheiser EW-DX handheld - LINK green](/wireless-by-model/#wms-k-dx) Flashing red low, steady red dead
+- [Shure BLX - Receiver ready light green. Transmitter green](/wireless-by-model/#wms-k-blx) Solid red, under an hour on alkaline. Flashing red, then off: dead
+- [Shure GLX-D+ - Receiver RF light on. Transmitter green](/wireless-by-model/#wms-k-glx) Transmitter red under an hour, flashing red under 30 minutes
+- [Shure PGX-D - Ready light and transmitter green](/wireless-by-model/#wms-k-pgx) Solid red low, flashing red dead
+- [Shure QLX-D - Receiver RF light blue](/wireless-by-model/#wms-k-qlxd) The receiver display flashes under 30 minutes if that alert is switched on
+- [Shure SLX-D - Transmitter green is on. SLXD5 RF light blue: receiving](/wireless-by-model/#wms-k-slxd) Transmitter red: low
+- [Shure ULX-D - One RF diversity light blue. Neither blue: no transmitter and no sound](/wireless-by-model/#wms-k-ulxd) Transmitter red: low, or a battery error
+- [Sony UWP-D transmitter - POWER light green](/wireless-by-model/#wms-k-sony) POWER light flashing green
+
 ### The PA, the amps and the booth
 
 - [Behringer B115D or B112D - CLIP](/pa-and-amps/#gf-pl-ber) On
