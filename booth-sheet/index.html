@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Booth sheet | The Patch</title><meta name="description" content="One page to print, fill in and tape up by the mixer."><link rel="canonical" href="https://patch.cold.fyi/booth-sheet/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101010"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Booth sheet | The Patch"><meta property="og:description" content="One page to print, fill in and tape up by the mixer."><meta property="og:url" content="https://patch.cold.fyi/booth-sheet/">
+<meta property="og:image" content="https://patch.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('patch-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Patch","item":"https://patch.cold.fyi/"},{"@type":"ListItem","position":2,"name":"Booth sheet","item":"https://patch.cold.fyi/booth-sheet/"}]}</script><style>@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Patch: read in the dark, one thumb. Amber on black. */
+:root{
+  color-scheme:dark;
+  --bg:#101010; --paper:#181818; --paper2:#232323; --ink:#f2f2ee; --muted:#a3a39b; --line:rgba(242,242,238,.13); --beam:#ffb000; --beam-ink:#101010; --red:#ffb000; --blue:#58a6ff; --link:#ffc64d; --hl:#3a2a00; --case:#0a0a0a; --case2:#141414; --etch:#b0b0a8; --glow:rgba(255,176,0,.2);
+  --f-display:"Anton","Oswald",Impact,"Arial Narrow",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#efede6; --paper:#f8f7f2; --paper2:#e0ddd2; --ink:#121212; --muted:#5e5c55; --line:rgba(18,18,18,.16); --beam:#8a5200; --beam-ink:#ffffff; --red:#c0391b; --blue:#1d4fd8; --link:#7a4700; --hl:#ffe3a3; --glow:rgba(214,51,26,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* front page: the finder comes first */
+.hero{max-width:54rem;margin:0 auto;padding:1.2rem max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px))}
+.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(2.4rem,9vw,4.4rem)/1 var(--f-display);text-transform:uppercase;margin:0 0 .5rem}
+.title span{color:var(--beam)}
+.dek{font:400 1.12rem/1.4 var(--f-body);margin:0 0 .9rem;color:var(--muted)}
+.finder input{width:100%;font:400 1.15rem/1.2 var(--f-body);padding:.95rem 1rem;border:2px solid var(--beam);border-radius:8px;background:var(--paper);color:var(--ink)}
+.btns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem;margin:.6rem 0}
+.btns button{font:600 1rem/1.15 var(--f-body);min-height:3.4rem;padding:.5rem;border-radius:8px;border:1px solid var(--line);background:var(--paper2);color:var(--ink);cursor:pointer}
+.btns button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+@media (max-width:620px){.btns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hit{display:block;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--beam);border-radius:6px;padding:.75rem .95rem;margin:.5rem 0;color:var(--ink);text-decoration:none}
+.hit b{display:block;font:600 1.1rem/1.3 var(--f-body)}
+.hit span{display:block;font-size:1rem;line-height:1.45;margin-top:.2rem}
+.hit i{font:600 .7rem/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:.35rem}
+.hit .in{font:400 .76rem/1.4 var(--f-mono);color:var(--muted)}
+.more{font:600 .9rem/1 var(--f-body);padding:.8rem 1rem;border:1px solid var(--line);border-radius:6px;background:var(--paper2);color:var(--ink);cursor:pointer}
+.start a{font-weight:600}
+.stats{font:400 .8rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.1em/.82 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.35rem/1.1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1rem/1.25 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th,article td{overflow-wrap:normal}.dc th,.dc td{overflow-wrap:break-word}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ffb000;--paper:#161412;--beam:#ffb000;--beam-ink:#101010}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.15rem/1.25 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.mast .mr{display:flex;gap:.6rem;align-items:center}.mast .find{border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;font-size:.68rem}
+.mod{background:var(--paper);color:var(--ink);border-color:var(--line);--ink:inherit;padding:1rem clamp(.8rem,2vw,1.2rem)}
+:root .mod{--ink:#f2f2ee;--muted:#a3a39b;--line:rgba(242,242,238,.15);--link:#ffc64d;--paper:#181818;--beam:#ffb000;background:#181818;color:#f2f2ee}
+:root[data-theme="light"] .mod{--ink:#121212;--muted:#5e5c55;--line:rgba(18,18,18,.18);--link:#7a4700;--beam:#8a5200;background:#f8f7f2;color:#121212}
+.mod-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.mod-head h2{font:400 1.25rem/1.2 var(--f-display);text-transform:uppercase;margin:.2rem 0 .5rem}.mod-head p.meta{font:400 .74rem/1.4 var(--f-mono);color:var(--muted);margin:0}
+.mod-head p.meta a{color:inherit}
+article table.dc{display:table;margin:0;font-size:1rem;line-height:1.45;min-width:0;table-layout:auto}
+.dc th{color:var(--muted)}.dc td.nm{color:var(--ink);min-width:9rem}
+.dc tr{scroll-margin-top:1rem}.dc tr:target{background:var(--hl);outline:2px solid var(--beam)}
+.dc td.sc{white-space:normal;min-width:3.2rem}
+.rl{display:block;width:max-content;font:400 .72rem/1 var(--f-mono);color:var(--muted);padding:.45rem .5rem .3rem 0}
+.soft{display:block;font:400 .7rem/1.3 var(--f-mono);color:var(--muted);margin-top:.3rem}
+.sk{font:400 .74rem/1.4 var(--f-mono);color:var(--muted)}
+.jump{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .6rem}.jump a{font:600 .85rem/1.2 var(--f-body);text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:.55rem .7rem;background:var(--paper)}
+article p,article ul,article ol{max-width:var(--measure)}
+article h3{margin-top:2rem}
+.go{font-weight:600}
+.step{border:2px solid var(--beam);border-radius:8px;padding:1rem;margin:.4rem 0 1.2rem}
+.step p{font:600 1.25rem/1.35 var(--f-body);margin:0 0 .8rem}.step .yn{display:flex;gap:.6rem;flex-wrap:wrap}
+.step button{font:600 1.1rem/1.2 var(--f-body);min-height:3.2rem;flex:1 1 7rem;border-radius:8px;border:1px solid var(--line);background:var(--beam);color:#101010;cursor:pointer;padding:.5rem 1rem}
+.step button.back{background:transparent;color:var(--ink);flex:0 0 auto}
+:root[data-theme="light"] .step button:not(.back){color:#fff}
+@media (max-width:820px){
+  .dc,.dc tbody,.dc tr,.dc td{display:block;width:100%}.dc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  article table.dc{display:block}
+  .dc tr{padding:.8rem 0;border-bottom:2px solid var(--line)}.dc td{border:0;padding:.25rem .2rem}
+  .dc td.nil{display:none}
+  .dc td::before{content:attr(data-h);display:block;font:600 .68rem/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .dc td.nm::before{display:none}.dc td.nm .sym{font-size:1.18rem}.dc td:empty{display:none}
+  .rl{margin:0}
+}
+.mast,.mast *{white-space:nowrap}.mast .sep{margin:0 .3rem}@media (max-width:420px){.mast{letter-spacing:.03em;gap:.4rem}.theme-btn,.mast .find{letter-spacing:.02em;padding:.5rem}}
+
+.dc tr.hasdeep td{border-bottom:0}.dc tr.deep td{padding:0 .6rem .7rem}
+.deep summary{font:600 .92rem/1.3 var(--f-body);color:var(--link);cursor:pointer;padding:.7rem 0;min-height:2.6rem}
+.deep .dd{border-left:3px solid var(--beam);padding:.1rem 0 .4rem .9rem;max-width:var(--measure)}
+.deep h4{font:600 .74rem/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:.9rem 0 .3rem}
+.deep p{margin:.2rem 0 .5rem}.deep ul{margin:.2rem 0 .5rem;padding-left:1.1rem}.deep li{margin:.35rem 0}.deep i{color:var(--muted)}
+@media (max-width:820px){.dc tr.hasdeep{border-bottom:0;padding-bottom:0}.dc tr.deep{padding:0 0 .6rem}.dc tr.deep td{padding:.1rem .2rem}.dc tr.deep td::before{display:none}}
+.deep .ht{display:block}
+
+/* send, ticks, recent, offline */
+.nm .rl{display:inline-block;margin-right:.7rem}
+.tx{font:400 .72rem/1 var(--f-mono);color:var(--muted);background:none;border:0;padding:.45rem .5rem .3rem 0;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+.tick{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer}.tick input{flex:none;width:1.5rem;height:1.5rem;margin:.1rem 0 0;accent-color:var(--beam)}
+tr.done .sym{text-decoration:line-through;color:var(--muted)}
+.ticks{font:400 .8rem/1.4 var(--f-mono);color:var(--muted);margin:.2rem 0 .8rem}
+.ticks button{font:600 .8rem/1 var(--f-mono);margin-left:.6rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--paper2);color:var(--ink);cursor:pointer}
+.hit.sm{padding:.55rem .8rem;border-left-color:var(--line)}.hit.sm b{font-size:1rem;font-weight:400}
+#recent .k{margin:1.1rem 0 .4rem}
+.off{font:400 .8rem/1.5 var(--f-mono);color:var(--muted)}
+@media print{:root,:root[data-theme="light"],:root .mod{color-scheme:light;--ink:#000;--muted:#444;--bg:#fff;--paper:#fff;--line:#bbb;--link:#000;--beam:#000}
+  body,.mod{background:#fff!important;color:#000!important}.jump,.pn,.fix,.rl,.tx,.ticks button,tr.deep,.skip,.refs,td.sc,.mod-head .meta{display:none!important}.mod{break-inside:auto;border:0}tr{break-inside:avoid}}
+.flt{margin:0 0 1.2rem}.flt input{width:100%;font:400 1rem/1.4 var(--f-body,inherit);padding:.7rem .9rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.flt .cnt{margin:.4rem 0 0}.filtering .mod~p,.filtering>p,.filtering .step{display:none}[hidden]{display:none!important}
+.miss{margin:1rem 0 0;font-size:.95rem}
+@media print{.flt{display:none}}
+.own{font:400 .82rem/1.5 var(--f-mono);color:var(--muted);border-left:3px solid var(--beam);padding:.1rem 0 .1rem .8rem;margin:1rem 0 1.2rem}
+.sheet{background:#fff;color:#000;border:1px solid #bbb;border-radius:6px;padding:1rem;font:400 .95rem/1.35 var(--f-body)}.sheet a{color:#000;text-decoration:none}.sheet p{margin:.2rem 0;color:#000}
+.sheet .top{display:flex;justify-content:space-between;gap:1rem}.sheet .big{font:400 1.5rem/1.15 var(--f-display);text-transform:uppercase}.sheet .big2{font-weight:700;margin-top:.7rem}.sheet .small{font-size:.78rem}
+.sheet .qr{width:6rem;flex:none;text-align:center;font:400 .6rem/1.2 var(--f-mono)}.sheet .qr svg{width:100%;display:block}
+.sheet .gaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:0 1.2rem;margin:.5rem 0 .8rem}.sheet .gap{border-bottom:1.5px solid #000;height:2.9rem}.sheet .gap span{font:400 .68rem/1 var(--f-mono)}
+.sheet table{width:100%;border-collapse:collapse;display:table;font-size:.9rem;margin:0}.sheet th,.sheet td{text-align:left;vertical-align:top;padding:.3rem .5rem .3rem 0;border-top:1px solid #999;color:#000;background:none}.sheet tbody th{font-weight:700;width:26%}
+@media(max-width:620px){.sheet thead{display:none}.sheet tr,.sheet th,.sheet td{display:block;border:0;padding:.05rem 0;width:auto!important}.sheet tr{border-top:1px solid #999;padding:.45rem 0}}
+@media print{.noprint,main:has(.sheet)>h1{display:none}.sheet{border:0;padding:0;font-size:10pt}.sheet table{font-size:9pt}.sheet tr{display:table-row}.sheet th,.sheet td{display:table-cell;border-top:1px solid #999;padding:3pt 6pt 3pt 0}.sheet .gaps{grid-template-columns:1fr 1fr}.layout:has(.sheet){display:block;padding:0;margin:0}@page{margin:12mm}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Patch</a></span><span class="mr"><a href="/#q" class="find">Find</a><button class="theme-btn" id="theme-btn" type="button">House lights</button></span></header>
+<div class="layout"><nav class="tracks" aria-label="Chapters"><p class="sl">Chapters</p><ol><li class="part"><span>Start</span></li><li><a href="/master-knob/"><span class="tn">01</span><span class="tt">Start at the master knob</span></a></li><li class="part"><span>Sound</span></li><li><a href="/no-sound/"><span class="tn">02</span><span class="tt">No sound</span></a></li><li><a href="/headphones/"><span class="tn">03</span><span class="tt">Nothing in the headphones</span></a></li><li><a href="/sounds-wrong/"><span class="tn">04</span><span class="tt">It sounds wrong</span></a></li><li><a href="/cutting-out/"><span class="tn">05</span><span class="tt">It keeps cutting in and out</span></a></li><li><a href="/hum-and-buzz/"><span class="tn">06</span><span class="tt">Hum, buzz and hiss</span></a></li><li><a href="/mics/"><span class="tn">07</span><span class="tt">Microphones, wired and wireless</span></a></li><li><a href="/pa-and-amps/"><span class="tn">09</span><span class="tt">The PA, the amps and the booth</span></a></li><li><a href="/mixing-desks/"><span class="tn">12</span><span class="tt">Mixing desks</span></a></li><li><a href="/live-acts/"><span class="tn">13</span><span class="tt">Live acts</span></a></li><li><a href="/everything-stopped/"><span class="tn">14</span><span class="tt">Everything stopped at once</span></a></li><li class="part"><span>Decks and laptops</span></li><li><a href="/usb-not-reading/"><span class="tn">15</span><span class="tt">The deck will not read the USB</span></a></li><li><a href="/decks-not-linked/"><span class="tn">16</span><span class="tt">The decks are not linked</span></a></li><li><a href="/deck-acting-up/"><span class="tn">17</span><span class="tt">The deck is acting up</span></a></li><li><a href="/mixer-button/"><span class="tn">18</span><span class="tt">A mixer button does nothing</span></a></li><li><a href="/controllers/"><span class="tn">20</span><span class="tt">The controller is acting up</span></a></li><li><a href="/laptop-wont-connect/"><span class="tn">23</span><span class="tt">The laptop will not connect</span></a></li><li><a href="/new-or-updated-laptop/"><span class="tn">24</span><span class="tt">New laptop, or it updated last night</span></a></li><li><a href="/dj-software/"><span class="tn">25</span><span class="tt">The DJ app is doing something odd</span></a></li><li><a href="/turntables-dvs/"><span class="tn">27</span><span class="tt">Turntables and timecode</span></a></li><li class="part"><span>Lights</span></li><li><a href="/lights-not-responding/"><span class="tn">28</span><span class="tt">The lights are not responding</span></a></li><li><a href="/lights-flickering/"><span class="tn">29</span><span class="tt">Lights flickering or doing their own thing</span></a></li><li><a href="/moving-lights/"><span class="tn">30</span><span class="tt">Moving lights, pars and dimmers</span></a></li><li><a href="/lighting-software/"><span class="tn">31</span><span class="tt">Lighting software</span></a></li><li><a href="/haze-and-fog/"><span class="tn">33</span><span class="tt">Haze, fog and the smoke detector</span></a></li><li><a href="/lasers/"><span class="tn">34</span><span class="tt">Lasers</span></a></li><li><a href="/special-effects/"><span class="tn">35</span><span class="tt">Special effects</span></a></li><li class="part"><span>Video</span></li><li><a href="/black-screen/"><span class="tn">36</span><span class="tt">Screen is black</span></a></li><li><a href="/picture-wrong/"><span class="tn">37</span><span class="tt">The picture is wrong</span></a></li><li><a href="/video-in/"><span class="tn">39</span><span class="tt">The camera or other video is not arriving</span></a></li><li><a href="/video-software/"><span class="tn">40</span><span class="tt">Video software and boxes</span></a></li><li class="part"><span>Under everything</span></li><li><a href="/network-and-wifi/"><span class="tn">41</span><span class="tt">The network, and Wi-Fi in a full room</span></a></li><li><a href="/power/"><span class="tn">42</span><span class="tt">Power</span></a></li><li><a href="/sync-and-timecode/"><span class="tn">43</span><span class="tt">Sync and timecode</span></a></li><li><a href="/crashed/"><span class="tn">45</span><span class="tt">Crashed, froze, or will not open</span></a></li><li><a href="/stream/"><span class="tn">46</span><span class="tt">The stream</span></a></li><li class="part"><span>People</span></li><li><a href="/handover/"><span class="tn">47</span><span class="tt">The handover</span></a></li><li><a href="/before-doors/"><span class="tn">48</span><span class="tt">Before doors</span></a></li><li><a href="/odd-nights/"><span class="tn">49</span><span class="tt">Odd nights</span></a></li><li class="part"><span>Back matter</span></li><li><a href="/usual-suspects/"><span class="tn">-</span><span class="tt">The usual suspects</span></a></li><li><a href="/by-product/"><span class="tn">-</span><span class="tt">By product</span></a></li><li><a href="/other-sources/"><span class="tn">-</span><span class="tt">Not us, but a great source</span></a></li><li><a href="/glossary/"><span class="tn">-</span><span class="tt">Glossary</span></a></li><li><a href="/by-message/"><span class="tn">-</span><span class="tt">Codes and messages</span></a></li><li><a href="/booth-sheet/" aria-current=page class=on><span class="tn">-</span><span class="tt">Booth sheet to print</span></a></li><li><a href="/use/"><span class="tn">-</span><span class="tt">Before you use this</span></a></li><li><a href="/tables/"><span class="tn">-</span><span class="tt">Every table</span></a></li><li><a href="/gaps/"><span class="tn">-</span><span class="tt">Open questions and known gaps</span></a></li><li><a href="/sources/"><span class="tn">-</span><span class="tt">Every source</span></a></li><li><a href="/corrections/"><span class="tn">-</span><span class="tt">Corrections</span></a></li></ol></nav><main class="col" id="main"><h1>Booth sheet</h1><p class="noprint">Print it, fill it in with a pen, tape it up by the mixer. <button type="button" class="find" onclick="window.print()">Print</button></p><section class="sheet"><div class="top"><div><p class="big">Somebody hurt, or a fire</p><p>Music down, lights up, call. Read out the address below.</p></div><div class="qr"><svg role="img" aria-label="Code that opens patch.cold.fyi" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" class="segno"><path class="qrline" stroke="#000" d="M2 2.5h7m1 0h1m1 0h3m3 0h1m1 0h7m-25 1h1m5 0h1m1 0h1m2 0h2m5 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m2 0h2m2 0h1m4 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h2m3 0h1m4 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m2 0h1m3 0h4m1 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m3 0h1m1 0h1m1 0h1m3 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-17 1h1m1 0h1m3 0h3m-17 1h1m1 0h2m1 0h3m1 0h2m1 0h1m1 0h3m1 0h1m2 0h1m1 0h2m-25 1h1m1 0h1m4 0h1m1 0h1m6 0h1m2 0h1m3 0h1m-24 1h4m1 0h4m1 0h1m2 0h1m2 0h2m2 0h1m-19 1h2m1 0h1m1 0h2m1 0h1m1 0h2m1 0h3m1 0h1m1 0h2m-21 1h6m1 0h1m3 0h3m1 0h4m1 0h3m-21 1h2m1 0h2m2 0h1m1 0h1m1 0h2m1 0h3m3 0h1m-24 1h2m3 0h1m1 0h1m1 0h1m1 0h2m2 0h2m2 0h1m1 0h2m-24 1h1m1 0h1m1 0h1m3 0h1m3 0h1m1 0h1m1 0h1m1 0h3m3 0h1m-23 1h5m2 0h1m1 0h1m1 0h1m1 0h10m-17 1h1m3 0h1m3 0h1m3 0h1m1 0h1m1 0h1m-25 1h7m1 0h1m2 0h2m3 0h1m1 0h1m1 0h1m1 0h3m-25 1h1m5 0h1m1 0h3m1 0h1m3 0h1m3 0h1m3 0h1m-25 1h1m1 0h3m1 0h1m2 0h1m1 0h1m4 0h6m1 0h1m-24 1h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h1m1 0h2m1 0h5m-25 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m2 0h3m1 0h1m1 0h2m-24 1h1m5 0h1m3 0h1m2 0h2m5 0h1m1 0h1m-23 1h7m1 0h1m3 0h1m4 0h1m1 0h6"/></svg>
+<span>patch.cold.fyi</span></div></div><div class="gaps"><div class="gap"><span>Emergency number here</span></div><div class="gap"><span>Address to read out</span></div><div class="gap"><span>Door the ambulance uses</span></div><div class="gap"><span>First aider tonight</span></div><div class="gap"><span>Sound: name and phone</span></div><div class="gap"><span>Lights: name and phone</span></div><div class="gap"><span>Manager: name and phone</span></div><div class="gap"><span>Who may touch the panel and the limiter</span></div></div><table><thead><tr><th>What it is doing</th><th>First</th><th>Then</th></tr></thead><tbody><tr><th scope="row"><a href="/master-knob/#master-down">No sound from the PA</a></th><td>Bring the master up slowly</td><td>Check for a master mute, then the volume on the amps or powered speakers</td></tr><tr><th scope="row"><a href="/master-knob/#channel-input">One channel is dead</a></th><td>Set the selector to the source in use</td><td>Wipe and reseat the plugs, then try the source on another channel</td></tr><tr><th scope="row"><a href="/headphones/#hp-cue-off">No sound in the headphones</a></th><td>Press the cue button on the channel you want. It should light</td><td>Turn the headphone level up slowly</td></tr><tr><th scope="row"><a href="/mics/#mi-mic-button">Mic is silent</a></th><td>Press MIC so it lights, then raise the level knob for that input</td><td>Check which input it is in. MIC 1 and MIC 2 have separate knobs</td></tr><tr><th scope="row"><a href="/usb-not-reading/#us-nothing">Stick does not read</a></th><td>Take it out and put it back</td><td>Turn the deck off and on with the stick out. Then put it in</td></tr><tr><th scope="row"><a href="/deck-acting-up/#dk-loop">Deck repeats a few beats</a></th><td>Bring in another deck</td><td>Load any track to clear it</td></tr><tr><th scope="row"><a href="/lights-not-responding/#ln-gm">No lights</a></th><td>Push the grand master up. Turn blackout off</td><td>Check sub-masters too</td></tr><tr><th scope="row"><a href="/black-screen/#bs-input">Screen says No Signal</a></th><td>Press Source and wait a few seconds</td><td>Check the laptop is set to use a second screen</td></tr><tr><th scope="row"><a href="/everything-stopped/#es-limiter">Everything died in the loudest part</a></th><td>Turn the amps off and the master down before power comes back</td><td>The venue&#x27;s named person resets it, after checking it is safe</td></tr><tr><th scope="row"><a href="/power/#pp-out">Whole building lost power</a></th><td>Amps off, master down. Switch off most of the rest too</td><td>Leave one light on, so you see when it is back</td></tr><tr><th scope="row"><a href="/power/#pp-smoke">Smoke or a burning smell</a></th><td>Only if it is safe, pull the plug or have the power switched off at the panel</td><td>Never water. If there is fire, get out, stay out and call your local emergency number</td></tr></tbody></table><p class="big2">Off: amps and powered speakers first. On: amps and powered speakers last.</p><p class="small">Used at your own risk. Never open mains gear. Sources for every line are at the address above.</p></section></main></div><footer class="foot"><div class="foot-in"><p class="k">Why it works, not how to fix it</p><ul class="sis"><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://club.cold.fyi/">Club</a> <span>- the club guide</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li></ul>
+<p><a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker named here. Product names belong to their owners. General information, used at your own risk. We are not responsible for damage, injury or loss. Not electrical, fire, medical or legal advice. <a href="/use/">Before you use this</a>.
+<a href="/booth-sheet/">Booth sheet to print</a> · <a href="/corrections/">Corrections</a> · <a href="/gaps/">Open questions and known gaps</a> · <a href="/tables/">All 210 tables</a> · <a href="/sources/">All 996 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=patch.cold.fyi%20">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\u2019/g, "'").replace(/wi[- ]fi/g, "wifi"); };
+  var esc = function (s) { return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); };
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: dark unless the reader asks for light */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function label() { if (tb) tb.textContent = root.dataset.theme === "light" ? "Lights down" : "House lights"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = root.dataset.theme === "light" ? "dark" : "light"; root.dataset.theme = n; store("patch-theme", n); label(); }); }
+
+  all("sup.fn a").forEach(function (a) { var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim(); });
+
+  /* row links copy their address, so one tech can text a fix to another */
+  all(".rl").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(a.href).then(function () { a.textContent = "link copied"; setTimeout(function () { a.textContent = "link"; }, 1600); }, function () {});
+    });
+  });
+
+  /* a link to a row opens the part under it */
+  function openRow() { var r = location.hash.length > 1 && $(location.hash.slice(1)), n = r && r.nextElementSibling; if (n && n.className === "deep") n.querySelector("details").open = true; }
+  openRow(); window.addEventListener("hashchange", openRow);
+
+  /* the last few rows this device opened, shown on the front page. Kept on the device only */
+  function seen(tr) {
+    var s = tr && tr.querySelector(".sym"), l = [];
+    if (!s) return;
+    try { l = JSON.parse(store("patch-seen")) || []; } catch (e) {}
+    var u = location.pathname + "#" + tr.id;
+    l = l.filter(function (x) { return x.u !== u; }); l.unshift({ u: u, t: s.textContent });
+    store("patch-seen", JSON.stringify(l.slice(0, 5)));
+  }
+  function seenHash() { var r = location.hash.length > 1 && $(location.hash.slice(1)); if (r && r.tagName === "TR") seen(r); }
+  seenHash(); window.addEventListener("hashchange", seenHash);
+  all("tr.deep details").forEach(function (d) { d.addEventListener("toggle", function () { if (d.open) seen(d.closest("tr").previousElementSibling); }); });
+
+  /* send a fix to somebody as plain text */
+  all("table.rows").forEach(function (t) {
+    var h = [].map.call(t.tHead.rows[0].cells, function (c) { return c.textContent; });
+    if (h[0] !== "Symptom") return;
+    [].forEach.call(t.tBodies[0].rows, function (tr) {
+      var rl = tr.querySelector(".rl"); if (!rl) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "tx"; b.textContent = "send this fix";
+      b.addEventListener("click", function () {
+        var c = function (i) { return tr.children[i].textContent.trim(); };
+        var m = tr.querySelector(".sym").textContent + "\nFirst: " + c(2) + (c(3) && c(3) !== "-" ? "\nThen: " + c(3) : "") + "\n" + rl.href;
+        if (navigator.share) navigator.share({ text: m }).catch(function () {});
+        else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { b.textContent = "copied"; setTimeout(function () { b.textContent = "send this fix"; }, 1600); }, function () {});
+      });
+      rl.parentNode.insertBefore(b, rl.nextSibling);
+    });
+  });
+
+  /* checklists: ticks stay on this device until cleared */
+  ["doors", "freeze", "kit", "step-up"].forEach(function (id) {
+    var sec = $(id); if (!sec) return;
+    var key = "patch-tick-" + id, on = {}, trs = all("tbody tr:not(.deep)", sec), cl = document.createElement("p");
+    try { on = JSON.parse(store(key)) || {}; } catch (e) {}
+    cl.className = "ticks";
+    cl.innerHTML = '<span></span> <button type="button">Clear ticks</button> <button type="button">Print</button>';
+    function count() { cl.firstChild.textContent = trs.filter(function (r) { return on[r.id]; }).length + " of " + trs.length + " done"; }
+    trs.forEach(function (r) {
+      var s = r.querySelector(".sym"), l = document.createElement("label"), c = document.createElement("input");
+      c.type = "checkbox"; c.checked = !!on[r.id]; r.classList.toggle("done", c.checked);
+      c.addEventListener("change", function () { if (c.checked) on[r.id] = 1; else delete on[r.id]; r.classList.toggle("done", c.checked); store(key, JSON.stringify(on)); count(); });
+      s.parentNode.insertBefore(l, s); l.appendChild(c); l.appendChild(s); l.className = "tick";
+    });
+    var bs = cl.querySelectorAll("button");
+    bs[0].addEventListener("click", function () { on = {}; store(key, "{}"); trs.forEach(function (r) { r.classList.remove("done"); r.querySelector("input").checked = false; }); count(); });
+    bs[1].addEventListener("click", function () { window.print(); });
+    count(); sec.insertBefore(cl, sec.children[1]);
+  });
+
+  /* keep a copy of the whole guide, for rooms with no signal */
+  function off() { var o = $("off"); if (o) o.hidden = false; }
+  if ("serviceWorker" in navigator) window.addEventListener("load", function () {
+    navigator.serviceWorker.addEventListener("message", function (e) { if (e.data === "saved") { store("patch-off", "1"); off(); } });
+    navigator.serviceWorker.register("/sw.js").then(function () { return navigator.serviceWorker.ready; }).then(function (r) {
+      if (navigator.connection && navigator.connection.saveData) return;
+      setTimeout(function () { r.active.postMessage("fill"); }, 1500);
+    }).catch(function () {});
+  });
+
+  /* decision trees: one step at a time, with the flat table underneath */
+  all("table.tree").forEach(function (t) {
+    var box = document.createElement("div"), trail = [];
+    box.className = "step"; box.setAttribute("aria-live", "polite");
+    t.parentNode.parentNode.insertBefore(box, t.parentNode);
+    function show(tr) {
+      var td = tr.children, q = td[0].querySelector(".sym").textContent;
+      box.innerHTML = "<p>" + esc(q) + '</p><div class="yn"></div>';
+      var yn = box.lastChild;
+      ["Yes", "No"].forEach(function (w, i) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = w;
+        b.addEventListener("click", function () {
+          trail.push(tr);
+          var go = td[i + 1].querySelector("a.go");
+          if (go) return show($(go.getAttribute("href").slice(1)));
+          box.innerHTML = "<p>" + td[i + 1].innerHTML + '</p><div class="yn"></div>'; back(box.lastChild);
+        });
+        yn.appendChild(b);
+      });
+      back(yn);
+    }
+    function back(yn) {
+      if (!trail.length) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "back"; b.textContent = "Back";
+      b.addEventListener("click", function () { show(trail.pop()); }); yn.appendChild(b);
+    }
+    show(t.tBodies[0].rows[0]);
+  });
+
+  /* long pages get a box that hides every row without the words typed */
+  (function () {
+    var art = document.querySelector("article"), secs = all("article .mod"), trs = all("article table.rows tbody tr:not(.deep)"), lis = all("article h3 + ul li");
+    var list = trs.length > 24 ? trs : lis.length > 24 ? lis : null;
+    if (!art || !list || $("q")) return;
+    var d = document.createElement("div"); d.className = "flt";
+    d.innerHTML = '<label class="sr" for="flt">Filter this page</label><input id="flt" type="search" placeholder="filter this page" autocomplete="off" enterkeyhint="search"><p class="cnt" aria-live="polite"></p>';
+    var jp = document.querySelector(".jump") || art; jp.parentNode.insertBefore(d, jp);
+    var box = d.querySelector("input"), out = d.querySelector("p"), text = list.map(function (x) {
+      var n = x.nextElementSibling, h = x.closest("ul"); h = h && h.previousElementSibling;
+      return norm(x.textContent + (n && n.className === "deep" ? " " + n.textContent : "") + (h ? " " + h.textContent : ""));
+    });
+    function run() {
+      var w = norm(box.value).split(/\s+/).filter(Boolean), n = 0;
+      art.classList.toggle("filtering", !!w.length);
+      list.forEach(function (x, i) {
+        var ok = w.every(function (y) { return text[i].indexOf(y) > -1; }), dp = x.nextElementSibling;
+        x.hidden = !ok; if (dp && dp.className === "deep") dp.hidden = !ok; if (ok) n++;
+      });
+      secs.forEach(function (m) { m.hidden = !!w.length && !m.querySelector("table.rows tbody tr:not(.deep):not([hidden])"); });
+      if (list === lis) all("article h3 + ul").forEach(function (u) { u.hidden = u.previousElementSibling.hidden = !u.querySelector("li:not([hidden])"); });
+      out.textContent = !w.length ? "" : n ? n + (n === 1 ? " row" : " rows") : "Nothing on this page. ";
+      if (w.length && !n) out.insertAdjacentHTML("beforeend", '<a href="/#q">Search the whole guide</a>');
+    }
+    out.addEventListener("click", function () { try { sessionStorage.setItem("patch-q", box.value.trim()); } catch (e) {} });
+    box.addEventListener("input", run);
+    window.addEventListener("hashchange", function () { var r = $(location.hash.slice(1)); if (r && (r.hidden || (r.closest("[hidden]")))) { box.value = ""; run(); r.scrollIntoView(); } });
+  })();
+
+  /* the finder */
+  var q = $("q"), rd = $("rows-data");
+  if (!q || !rd) return;
+  var data = null, rows = [], ch = JSON.parse(rd.textContent), btn = "", shown = 25, failed = false;
+  var STOP = " a an and the is are it its in on of to my i no not wont won't will does doesnt doesn't do for with from at any there has didnt didn't isnt isn't cant can't dont don't up too get gets went working work works worked broken broke problem issue issues help please fix ";
+  var SAME = { cdj: "deck", cdjs: "deck", xdj: "deck", decks: "deck", player: "deck", dj: "", mic: "mic", microphone: "mic", mics: "mic", phones: "headphone", headphones: "headphone", cans: "headphone", stick: "usb", thumb: "usb", drive: "usb",
+    lights: "light", lighting: "light", speakers: "speaker", monitors: "monitor", projector: "projector", smoke: "haze", fogger: "fog", ethernet: "ethernet", lan: "ethernet", computer: "laptop", macbook: "mac", tv: "screen", led: "led", buzzing: "buzz", humming: "hum", flickering: "flicker", strobing: "flicker", silent: "sound", silence: "sound", sound: "silent", audio: "sound", laser: "laser", lasers: "laser", hazer: "haze", mixer: "mixer", dead: "dead", crackling: "crackl", crackle: "crackl",
+    beamer: "projector", static: "crackl", popping: "crackl", frozen: "froze", freezing: "froze", freeze: "froze", squeal: "howl", feedback: "howl", screech: "howl", movers: "moving", cord: "cable", lead: "cable", wire: "cable", pc: "laptop", iphone: "phone", android: "phone", thumbdrive: "usb", flashdrive: "usb", karaoke: "backing", breakers: "breaker", fuse: "breaker", wall: "led",
+    beatgrid: "grid", grid: "beatgrid", grids: "grid", sub: "bass", subs: "sub", subwoofer: "sub", woofer: "sub", eject: "remove", bluescreen: "restart", dongle: "adapter", karaoke: "words", police: "officer", neighbors: "neighbor", neighbours: "neighbor", vocalist: "sing", mc: "mic", overheating: "hot", overheat: "hot", smell: "smoke", upside: "flip", wallpaper: "desktop picture", background: "desktop", crashed: "crash", stagebox: "stage box", flooding: "water", flood: "water", leak: "water", froze: "frozen", hang: "frozen", beachball: "frozen", beach: "frozen", spinning: "frozen", hung: "frozen", iem: "in-ear", ears: "in-ear", inears: "in-ear", spilled: "drink", spill: "drink", beer: "drink", fainted: "faint", collapsed: "faint", passed: "faint", noshow: "arrived", powerpoint: "powerpoint", ppt: "powerpoint", keynote: "keynote", singer: "sing", movinghead: "moving", spark: "spark", sparkular: "spark", generator: "generator", genny: "generator", stolen: "lost", evacuate: "evacuat", police: "officer", neighbor: "neighbour", neighbour: "neighbor", quieter: "noise" };
+  /* a word counts for more when few rows have it, and when it starts a word */
+  /* whole word or plain ending 1, start of a longer word 0.6, inside a word 0.15 */
+  function at(hay, w) {
+    var i = hay.indexOf(w), b = 0;
+    while (i > -1) {
+      if (i && /[a-z0-9]/.test(hay[i - 1])) b = Math.max(b, 0.15);
+      else if (/^(s|es|ed|d|ing|er|ers|ning|ping|ting)?($|[^a-z0-9])/.test(hay.slice(i + w.length, i + w.length + 5))) return 1;
+      else b = 0.6;
+      i = hay.indexOf(w, i + 1);
+    }
+    return b;
+  }
+  var rcache = {}, ncache = {};
+  function rare(w) { if (rcache[w]) return rcache[w]; var n = 0; rows.forEach(function (r) { if (at(r.S, w) >= 0.6) n++; }); return (rcache[w] = 1 + Math.log(rows.length / (n + 1)) / 4); }
+  /* a word no row has is read as the closest one that some row does */
+  var vocab = {}, fixed = "", typed = "", unknown = [];
+  var words1 = [];
+  /* TR-8S is also tr8s, Xone:96 is also xone96: names typed without the hyphen still land */
+  function solid(s) { return s + " " + (s.match(/[a-z0-9]+(?:[-:][a-z0-9]+)+/g) || []).filter(function (w) { return w.length < 16; }).map(function (w) { return w.replace(/[-:]/g, ""); }).join(" "); }
+  function ready(d) {
+    data = d; rows = d.r;
+    rows.forEach(function (r) { r.N = norm(r.s); r.S = solid(r.N); r.A = solid(norm([r.w, r.f, r.n, r.d || ""].join(" "))) + " " + r.i.replace(/-/g, " "); r.Z = norm((r.z || []).map(function (n) { return data.z[n] || ""; }).join(" ")); r.T = norm((ch[r.c] || {}).t + " " + r.c); });
+    rows.forEach(function (r) { (r.S + " " + r.A + " " + r.T + " " + r.Z).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) vocab[w] = (vocab[w] || 0) + 1; }); });
+    words1 = Object.keys(vocab); draw();
+  }
+  function dist(a, b, m) {
+    if (Math.abs(a.length - b.length) > m) return 9;
+    var p = [], c, i, j, pp = [];
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      c = [i];
+      for (j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], pp[j - 2] + 1);
+      }
+      pp = p; p = c;
+    }
+    return p[b.length];
+  }
+  function near(w) { return ncache[w] || (ncache[w] = near1(w)); }
+  function near1(w) {
+    if (w.length < 4 || SAME[w] !== undefined || /\d/.test(w) || words1.some(function (v) { return v.indexOf(w) > -1; })) return w;
+    var m = w.length > 7 ? 2 : 1, best = w, bd = m + 1;
+    words1.forEach(function (v) { var d = dist(w, v, m); if (d < bd || (d === bd && d <= m && vocab[v] > (vocab[best] || 0))) { bd = d; best = v; } });
+    return bd <= m ? best : w;
+  }
+  /* set phrases go straight to their row, whatever the word count says */
+  var PIN = [
+    [/^(no (sound|music|audio)|(sound|music)( is)?( not| isn.?t| stopped)? ?work\w*|its? silent)$/, "master-down ns-everything channel-input wrong-output power-loose"],
+    [/^(the )?(mic|microphone)( is)?( not|n.?t| wont| won.?t| doesn.?t| isn.?t| stopped)? ?(work\w*|dead|silent|broken|on)?$|^no mic( sound)?$/, "mi-mic-button mi-dead-wired mi-cable"],
+    [/^(usb|stick|usb stick)( is)? ?(not|wont|won.?t|doesn.?t|isn.?t)? ?(read\w*|work\w*|show\w*|load\w*|recogni\w*)$/, "us-nothing us-hub us-exfat us-ntfs"],
+    [/^(black screen|(screen|projector|tv|led wall)( is| went)? (black|blank|dead|not working)|no (picture|signal|video|image))$/, "bs-input bs-mute bs-pconly bs-mac"],
+    [/^(no lights|lights?( are)?( not| won.?t| don.?t)? ?(work\w*|dead|respond\w*|come on|turn on))$/, "ln-gm ln-cable1 ln-blind"],
+    [/^headphones?( is)?( not|n.?t| wont| won.?t| doesn.?t| isn.?t| stopped)? ?(work\w*|dead|silent|broken|on)?$/, "hp-cue-off hp-mix-cue hp-level hp-ab"],
+    [/^(hum|humming|buzz|buzzing)$/, "hb-mic-on hb-find hb-charger hb-loop"],
+    [/^(decks?|cdjs?) (not|wont|won.?t|arent|aren.?t) link\w*$|^link not working$/, "ln-cable ln-hub-off ln-number"],
+    [/medical|ambulance|unconscious|passed out|collapsed|^emergency$/, "on-faint pp-nowake on-seizure pp-od"],
+    [/overdos|on drugs|took drugs|bad trip|\bod\b/, "pp-od pp-panic"],
+    [/spiked|drink spik/, "pp-spiked"],
+    [/chok(e|ing)/, "pp-choke"],
+    [/bleeding/, "pp-bleed pp-inwound"],
+    [/crush|crowd surge/, "pp-crushme pp-crushsign on-lean"],
+    [/electrocut|got a shock|got shocked/, "on-shock on-shock-ok"],
+    [/^fire$|on fire|flames?$|burning|smoke from|smells? (hot|of plastic)/, "pp-smoke pp-hotplug"],
+    [/\bfight/, "pp-fight"],
+    [/weapon|\bgun\b|\bknife\b/, "pp-weapon"],
+    [/lost (child|kid)|missing (child|kid)/, "pp-child pp-childgone"],
+    [/harass|grop/, "pp-grope pp-angela"],
+    [/\bdrunk/, "pp-drunk pp-drunk-ill"],
+    [/(power|electric\w*) (is |went |has gone )?(out|off|cut|gone)|power ?cut|power outage|lost power$|no power anywhere/, "pp-out"],
+    [/dj.*(won.?t|not|never|doesn.?t|refuses).*(get off|stop|leave|finish|end)|kick.*dj off/, "pp-wontstop"],
+    [/dj.*(late|delayed)\b/, "pp-late on-noshow"],
+    [/neighbou?r|noise complaint/, "on-quieter ms-nextdoor"],
+    [/noise limiter|limiter.*(power|cut|trip)/, "es-limiter es-limiter-again es-limiter-wait"],
+    [/stolen|robbed|nicked/, "pp-stolen on-mac-gone on-win-gone"],
+    [/beach ?ball|spinning (wheel|ball|cursor)|laptop.*(froze|frozen|hung)/, "cr-mac-hang cr-mac-dead"],
+    [/external (drive|disk|ssd).*(show|see|appear|missing|found)/, "nd-lt-drvgone"],
+    [/(turn|switch|power) ?(it )?(on|off|up|down)? ?order|order.*(turn|switch|power)/, "ms-thump"],
+    [/(cdj|xdj|deck|player).*(froze|frozen|freez|stuck|hung|locked up)/, "dk-weird dk-loop dk-static"],
+    [/^wind$|windy|\bwind (is|blow|outside)/, "pp-wind"],
+    [/(light\w*|lx) desk.*(crash|dead|boot|froze|lost)|show ?file/, "ov-ma3-back ov-avo-dead"]
+  ];
+  function hits(t) {
+    var pin = []; PIN.forEach(function (p) { if (p[0].test(norm(t))) pin = pin.concat(p[1].split(" ")); });
+    t = norm(t).replace(/\b(didn'?t|not|never|hasn'?t) (show|turn|shown|turned|come|arrive)d?\b(?! (on|off))( up)?|\bno[- ]?show\b/g, "not turned up");
+    var words = norm(t).split(/[^a-z0-9.\-]+/).filter(function (w) { return w && STOP.indexOf(" " + w + " ") < 0; });
+    typed = words.join(" "); unknown = [];
+    if (!words.length) return null;
+    words = words.map(near); fixed = words.join(" ");
+    var need = Math.max(1, Math.floor(words.length * 0.6)), out = [], wt = words.map(rare);
+    /* words no row uses: say so, rather than pass off the nearest rows as an answer */
+    if (!pin.length) unknown = words.filter(function (w) {
+      if (w.length < 3 || SAME[w] !== undefined) return false;
+      return !rows.some(function (r) { return at(r.S, w) >= 0.6 || at(r.A, w) >= 0.6 || at(r.T, w) >= 0.6 || at(r.Z, w) >= 0.6; });
+    });
+    var pairs = [], raw = norm(t).split(/[^a-z0-9.\-]+/).filter(Boolean);
+    for (var i = 1; i < raw.length; i++) pairs.push(raw[i - 1] + " " + raw[i]);
+    rows.forEach(function (r) {
+      if (btn && ch[r.c].b.indexOf(btn) < 0) return;
+      var sc = 0, n = 0;
+      words.forEach(function (w, j) {
+        var alt = SAME[w], s = Math.max(at(r.S, w), alt ? 0.9 * at(r.S, alt) : 0), a = Math.max(at(r.A, w), alt ? 0.9 * at(r.A, alt) : 0), c = Math.max(at(r.T, w), alt ? 0.9 * at(r.T, alt) : 0);
+        var z = Math.max(at(r.Z, w), 0) >= 0.6 ? 1 : 0, model = /\d/.test(w) && /[a-z]/.test(w);
+        if (s || a || c || z) { sc += (s ? 5 * s : a ? a * (model ? 4 : 1) : 0) * wt[j] * (model ? 1.5 : 1) + 2 * c + z * (model ? 4 / Math.max(1, r.z.length / 2) : 1); n++; }
+      });
+      var pn = pin.indexOf(r.i);
+      if (n < need && pn < 0) return;
+      if (pn > -1) sc += 500 - pn;
+      pairs.forEach(function (x) { if (r.S.indexOf(x) > -1) sc += 3; else if (r.A.indexOf(x) > -1) sc += 8 * (words.length === 2) + 1; });
+      out.push([sc + (n === words.length ? 4 : 0) + (norm(t) === r.N ? 20 : 0) - r.k * 2, r]);
+    });
+    out.sort(function (a, b) { return b[0] - a[0]; });
+    /* weak matches go once there is a strong one. Pinned rows do not count as the measure */
+    var top = 0; out.forEach(function (x) { var v = x[0] > 400 ? x[0] - 500 : x[0]; if (v > top) top = v; });
+    if (out.length > 12) out = out.filter(function (x, i) { return i < 12 || x[0] >= top * 0.45; });
+    return out.map(function (x) { return x[1]; });
+  }
+  function recent(show) {
+    var l = []; try { l = JSON.parse(store("patch-seen")) || []; } catch (e) {}
+    $("recent").innerHTML = show && l.length ? '<p class="k">You looked at</p>' + l.map(function (x) { return '<a class="hit sm" href="' + esc(x.u) + '"><b>' + esc(x.t) + "</b></a>"; }).join("") : "";
+  }
+  function draw() {
+    recent(!q.value.trim() && !btn);
+    var t = q.value.trim(), list = t ? hits(t) : null;
+    if (!list) list = btn ? rows.filter(function (r) { return ch[r.c].b.indexOf(btn) > -1; }).sort(function (a, b) { return a.k - b.k; }) : null;
+    if (!data && (t || btn)) { $("cnt").textContent = failed ? "Search could not load. Every chapter is listed below." : "Loading the search"; $("res").innerHTML = ""; return; }
+    if (!list) { $("res").innerHTML = ""; $("cnt").textContent = ""; return; }
+    $("cnt").textContent = list.length ? list.length + (list.length === 1 ? " match" : " matches") : "Nothing matches. Try fewer words, or start at the master knob.";
+    if (t && fixed !== typed && list.length) $("cnt").textContent += " for " + fixed;
+    if (t && unknown.length && list.length) $("cnt").textContent = 'No row mentions "' + unknown.join('" or "') + '". The nearest ones:';
+    $("res").innerHTML = list.slice(0, shown).map(function (r) {
+      var b = r.k ? "<span>" + [r.w, r.f, r.n].map(function (v, i) { return v && r.h[i + 1] ? "<i>" + esc(r.h[i + 1]) + "</i>" + esc(v) + " " : ""; }).join("") + "</span>"
+        : "<span><i>First</i>" + esc(r.f) + "</span>" + (r.n && r.n !== "-" ? "<span><i>Then</i>" + esc(r.n) + "</span>" : "");
+      return '<a class="hit" href="/' + r.c + "/#" + r.i + '"><b>' + esc(r.s) + "</b>" + b + '<span class="in">' + esc(ch[r.c].t) + "</span></a>";
+    }).join("") + (list.length > shown ? '<button type="button" class="more" id="more">Show more</button>' : "") + (t ? '<p class="miss"><a href="mailto:' + q.dataset.mail + "?subject=" + encodeURIComponent("The Patch: missing - " + t) + "&body=" + encodeURIComponent("I looked for: " + t + "\nWhat was happening:\nThe gear, make and model:\nWhat fixed it, if anything:\n") + '">Not here? Tell us what broke.</a></p>' : "");
+    var m = $("more"); if (m) m.addEventListener("click", function () { shown += 50; draw(); });
+  }
+  var wait;
+  q.addEventListener("input", function () {
+    shown = 25; draw(); clearTimeout(wait);
+    wait = setTimeout(function () { var t = q.value.trim(); try { history.replaceState(null, "", t ? "/?q=" + encodeURIComponent(t) : "/"); } catch (e) {} }, 400);
+  });
+  q.addEventListener("keydown", function (e) { if (e.key === "Enter") q.blur(); });
+  var asked = /[?&]q=([^&]*)/.exec(location.search);
+  if (asked) try { q.value = decodeURIComponent(asked[1].replace(/\+/g, " ")); } catch (e) {}
+  /* words carried over from a chapter's filter box, kept out of the address */
+  try { var carried = sessionStorage.getItem("patch-q"); if (carried) { q.value = carried; sessionStorage.removeItem("patch-q"); } } catch (e) {}
+  if (store("patch-off")) off();
+  all(".btns button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      btn = btn === b.dataset.b ? "" : b.dataset.b; shown = 25;
+      all(".btns button").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.b === btn ? "true" : "false"); });
+      draw();
+    });
+  });
+  if (location.hash === "#q") q.focus();
+  draw();
+  (function get(left) {
+    fetch(rd.dataset.src).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(ready, function () { if (left) setTimeout(function () { get(left - 1); }, 3000); else { failed = true; draw(); } });
+  })(3);
+})();
+</script></body></html>

@@ -135,8 +135,9 @@
       secs.forEach(function (m) { m.hidden = !!w.length && !m.querySelector("table.rows tbody tr:not(.deep):not([hidden])"); });
       if (list === lis) all("article h3 + ul").forEach(function (u) { u.hidden = u.previousElementSibling.hidden = !u.querySelector("li:not([hidden])"); });
       out.textContent = !w.length ? "" : n ? n + (n === 1 ? " row" : " rows") : "Nothing on this page. ";
-      if (w.length && !n) out.insertAdjacentHTML("beforeend", '<a href="/?q=' + encodeURIComponent(box.value.trim()) + '">Search the whole guide</a>');
+      if (w.length && !n) out.insertAdjacentHTML("beforeend", '<a href="/#q">Search the whole guide</a>');
     }
+    out.addEventListener("click", function () { try { sessionStorage.setItem("patch-q", box.value.trim()); } catch (e) {} });
     box.addEventListener("input", run);
     window.addEventListener("hashchange", function () { var r = $(location.hash.slice(1)); if (r && (r.hidden || (r.closest("[hidden]")))) { box.value = ""; run(); r.scrollIntoView(); } });
   })();
@@ -295,6 +296,8 @@
   q.addEventListener("keydown", function (e) { if (e.key === "Enter") q.blur(); });
   var asked = /[?&]q=([^&]*)/.exec(location.search);
   if (asked) try { q.value = decodeURIComponent(asked[1].replace(/\+/g, " ")); } catch (e) {}
+  /* words carried over from a chapter's filter box, kept out of the address */
+  try { var carried = sessionStorage.getItem("patch-q"); if (carried) { q.value = carried; sessionStorage.removeItem("patch-q"); } } catch (e) {}
   if (store("patch-off")) off();
   all(".btns button").forEach(function (b) {
     b.addEventListener("click", function () {

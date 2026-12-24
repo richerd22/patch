@@ -21,6 +21,7 @@ Read this first. Update it last.
 - ROUND 3, on request: about 350 more rows from testing 200 typed problems against the finder. Frags m-sound, n-decks, o-vis, p-people, q. Safety Curtain (same maker as the guide) is row bs-wallpaper and a disclosed note.
 - The search index is find.json, fetched by app.js; the front page only holds chapter names. Chapter pages with over 24 rows get a filter box. `gen_back.py` also writes 94-by-message.
 - ROUND 4, on request: fourteen new chapters, 40 to 53. Frags r-pa, s-talk, t-box, u-gear, v-ctl, w-nights, x-after.
+- /use/ (own risk, no liability, privacy) and /booth-sheet/ (one printed page) are written in build.py. RISK holds the warning strip per chapter; add new chapters that touch mains, health, rigging or law. The full terms are at thirdpolararch.com/terms.
 
 ## Next
 

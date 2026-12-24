@@ -250,6 +250,16 @@
   },
   {
    "n": 26,
+   "slug": "music-files",
+   "part": "Decks and laptops",
+   "buttons": [
+    "Decks",
+    "Sound is wrong"
+   ],
+   "desc": "Tracks that will not load, damaged files, missing files, duplicates, tags, grids, playlists and backups."
+  },
+  {
+   "n": 27,
    "slug": "turntables-dvs",
    "part": "Decks and laptops",
    "buttons": [
@@ -258,7 +268,7 @@
    "desc": "Turntable hum, one dead channel, skipping, and timecode that will not track."
   },
   {
-   "n": 27,
+   "n": 28,
    "slug": "lights-not-responding",
    "part": "Lights",
    "buttons": [
@@ -267,7 +277,7 @@
    "desc": "Stage lights not responding to the desk: grand master, blackout, patch, output, universe, IP, node."
   },
   {
-   "n": 28,
+   "n": 29,
    "slug": "lights-flickering",
    "part": "Lights",
    "buttons": [
@@ -276,7 +286,7 @@
    "desc": "DMX lights flickering or moving on their own: termination, address, mode, cable, two controllers."
   },
   {
-   "n": 29,
+   "n": 30,
    "slug": "moving-lights",
    "part": "Lights",
    "buttons": [
@@ -285,7 +295,7 @@
    "desc": "Moving heads, strobes, dimmers and wireless DMX. Error messages on the fixture and what they mean."
   },
   {
-   "n": 30,
+   "n": 31,
    "slug": "lighting-software",
    "part": "Lights",
    "buttons": [
@@ -294,7 +304,7 @@
    "desc": "QLC+, Lightkey, Onyx, Eos, Daslight and other lighting apps when they send nothing or the wrong thing."
   },
   {
-   "n": 31,
+   "n": 32,
    "slug": "lighting-desks",
    "part": "Lights",
    "buttons": [
@@ -303,7 +313,7 @@
    "desc": "Lighting desks by maker: locked, frozen, no output, lost show, wrong page, and the message on the screen."
   },
   {
-   "n": 32,
+   "n": 33,
    "slug": "haze-and-fog",
    "part": "Lights",
    "buttons": [
@@ -312,7 +322,7 @@
    "desc": "Hazer or fogger not working, and what haze does to smoke detectors. Who to talk to before switching it on."
   },
   {
-   "n": 33,
+   "n": 34,
    "slug": "lasers",
    "part": "Lights",
    "buttons": [
@@ -321,7 +331,7 @@
    "desc": "Show laser will not fire, or needs stopping. What the interlock, key and e-stop do, and who may touch them."
   },
   {
-   "n": 34,
+   "n": 35,
    "slug": "special-effects",
    "part": "Lights",
    "buttons": [
@@ -331,7 +341,7 @@
    "desc": "CO2, confetti, cold sparks, bubbles and low fog. What a fault means and who is allowed near it."
   },
   {
-   "n": 35,
+   "n": 36,
    "slug": "black-screen",
    "part": "Video",
    "buttons": [
@@ -340,7 +350,7 @@
    "desc": "Screen or projector black: source, cable, adapter, EDID, HDCP, docks, output not enabled."
   },
   {
-   "n": 36,
+   "n": 37,
    "slug": "picture-wrong",
    "part": "Video",
    "buttons": [
@@ -349,7 +359,7 @@
    "desc": "LED wall tiles out, scrambled picture, wrong resolution, tearing, projector lamp, focus and keystone."
   },
   {
-   "n": 37,
+   "n": 38,
    "slug": "projectors-led-by-maker",
    "part": "Video",
    "buttons": [
@@ -358,7 +368,7 @@
    "desc": "What the lights and codes on a projector, LED processor or TV mean, by maker."
   },
   {
-   "n": 38,
+   "n": 39,
    "slug": "video-in",
    "part": "Video",
    "buttons": [
@@ -367,7 +377,7 @@
    "desc": "Capture card, camera, NDI, Syphon or Spout source not arriving."
   },
   {
-   "n": 39,
+   "n": 40,
    "slug": "video-software",
    "part": "Video",
    "buttons": [
@@ -376,7 +386,7 @@
    "desc": "MadMapper, VDMX, TouchDesigner, vMix, PowerPoint, switchers and LED processors."
   },
   {
-   "n": 40,
+   "n": 41,
    "slug": "network-and-wifi",
    "part": "Under everything",
    "buttons": [
@@ -387,7 +397,7 @@
    "desc": "Show network faults and why Wi-Fi dies when the room fills: IP ranges, IGMP, green Ethernet, channels."
   },
   {
-   "n": 41,
+   "n": 42,
    "slug": "power",
    "part": "Under everything",
    "buttons": [
@@ -396,7 +406,7 @@
    "desc": "Breaker tripped, UPS beeping, generator trouble. What a tech can check and what an electrician does."
   },
   {
-   "n": 42,
+   "n": 43,
    "slug": "sync-and-timecode",
    "part": "Under everything",
    "buttons": [
@@ -407,7 +417,7 @@
    "desc": "MIDI clock, Ableton Link, SMPTE timecode, audio-reactive input and lost MIDI mappings."
   },
   {
-   "n": 43,
+   "n": 44,
    "slug": "set-up-and-test",
    "part": "Under everything",
    "buttons": [
@@ -416,7 +426,7 @@
    "desc": "How a booth, a mobile rig and a screen are meant to be connected, and how to test a cable, a socket or a speaker."
   },
   {
-   "n": 44,
+   "n": 45,
    "slug": "crashed",
    "part": "Under everything",
    "buttons": [
@@ -426,7 +436,7 @@
    "desc": "DJ, lighting or video software crashed, froze or will not open. What to do mid-show and what to save for later."
   },
   {
-   "n": 45,
+   "n": 46,
    "slug": "stream",
    "part": "Under everything",
    "buttons": [
@@ -435,7 +445,7 @@
    "desc": "Live stream dropping frames, out of sync, silent or muted."
   },
   {
-   "n": 46,
+   "n": 47,
    "slug": "handover",
    "part": "People",
    "buttons": [
@@ -445,7 +455,7 @@
    "desc": "DJ to DJ changeover without silence, and what to check when you step up."
   },
   {
-   "n": 47,
+   "n": 48,
    "slug": "before-doors",
    "part": "People",
    "buttons": [
@@ -454,7 +464,7 @@
    "desc": "The walk-round before doors, the update freeze and the spare kit."
   },
   {
-   "n": 48,
+   "n": 49,
    "slug": "odd-nights",
    "part": "People",
    "buttons": [
@@ -464,7 +474,7 @@
    "desc": "Drink in the mixer, no DJ, one song on a phone, rain, heat, a left stick. Nights when the gear is not the problem."
   },
   {
-   "n": 49,
+   "n": 50,
    "slug": "talks-and-calls",
    "part": "People",
    "buttons": [
@@ -475,7 +485,7 @@
    "desc": "Talks, slides, clickers, panels, questions from the floor, Zoom and Teams on the big screen."
   },
   {
-   "n": 50,
+   "n": 51,
    "slug": "hosted-nights",
    "part": "People",
    "buttons": [
@@ -485,7 +495,7 @@
    "desc": "Karaoke, quiz, comedy, drag, open mic, kids and fashion shows. What each one breaks."
   },
   {
-   "n": 51,
+   "n": 52,
    "slug": "odd-venues",
    "part": "People",
    "buttons": [
@@ -495,7 +505,26 @@
    "desc": "Festivals, beaches, boats, churches, theaters, house parties, marquees. What each place does to the gear."
   },
   {
-   "n": 52,
+   "n": 53,
+   "slug": "door-bar-building",
+   "part": "People",
+   "buttons": [
+    "Everything died",
+    "Before doors"
+   ],
+   "desc": "Ticket scanners, card machines, door radios, cameras, air conditioning, toilets, coolers and doors. The rest of the building."
+  },
+  {
+   "n": 54,
+   "slug": "guests-and-access",
+   "part": "People",
+   "buttons": [
+    "Before doors"
+   ],
+   "desc": "Deaf and blind guests, wheelchair users, strobe-sensitive guests, quiet space, captions. What the booth and the door can do."
+  },
+  {
+   "n": 55,
    "slug": "after-the-night",
    "part": "People",
    "buttons": [
@@ -504,7 +533,7 @@
    "desc": "Packing down, lost files, damaged gear, unpaid fees, sore ears, tired drivers."
   },
   {
-   "n": 53,
+   "n": 56,
    "slug": "by-country",
    "part": "People",
    "buttons": [
@@ -512,6 +541,15 @@
     "Everything died"
    ],
    "desc": "Emergency numbers, mains plugs, noise limits and mic frequencies, country by country."
+  },
+  {
+   "n": 57,
+   "slug": "travel-and-home",
+   "part": "People",
+   "buttons": [
+    "Before doors"
+   ],
+   "desc": "Flying with gear, customs, other plugs, lost bags, and the setup at home: small rooms, monitors, latency, headphones."
   }
  ],
  "back": {

@@ -384,8 +384,8 @@ SISTERS = [("showfile", "The Show File", "how a dance music show is made"), ("st
 def foot(slug=""):
     sis = "".join(f'<li><a href="https://{h}.cold.fyi/">{E(n)}</a> <span>- {E(d)}</span></li>' for h, n, d in SISTERS)
     return f"""<footer class="foot"><div class="foot-in"><p class="k">Why it works, not how to fix it</p><ul class="sis">{sis}</ul>
-<p><a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker named here. Product names belong to their owners. General information, not electrical, fire or legal advice.
-<a href="/corrections/">Corrections</a> · <a href="/gaps/">Open questions and known gaps</a> · <a href="/tables/">All {len(tables)} tables</a> · <a href="/sources/">All {len(nsrc)} sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:{MAIL}?subject=patch.cold.fyi%20{E(slug)}">{MAIL}</a></p></div></footer>
+<p><a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker named here. Product names belong to their owners. General information, used at your own risk. We are not responsible for damage, injury or loss. Not electrical, fire, medical or legal advice. <a href="/use/">Before you use this</a>.
+<a href="/booth-sheet/">Booth sheet to print</a> · <a href="/corrections/">Corrections</a> · <a href="/gaps/">Open questions and known gaps</a> · <a href="/tables/">All {len(tables)} tables</a> · <a href="/sources/">All {len(nsrc)} sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:{MAIL}?subject=patch.cold.fyi%20{E(slug)}">{MAIL}</a></p></div></footer>
 <script>{JS}</script></body></html>
 """
 
@@ -397,7 +397,7 @@ def crumbs(items):
 def article_ld(title, desc, path):
     org = {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}
     return {"@context": "https://schema.org", "@type": "TechArticle", "headline": title, "description": desc, "url": SITE + path, "inLanguage": "en", "datePublished": PUBLISHED, "dateModified": STAMP.isoformat(),
-            "image": SITE + "/og.png", "author": org, "publisher": org, "isPartOf": {"@type": "CreativeWork", "name": NAME, "url": SITE + "/"}}
+            "image": SITE + "/og.png", "author": org, "publisher": org, "usageInfo": SITE + "/use/", "isPartOf": {"@type": "CreativeWork", "name": NAME, "url": SITE + "/"}}
 
 
 WRITTEN = {}
@@ -422,7 +422,7 @@ def refs_list(nums, title="Sources for this chapter"):
     return f'<section class="refs"><h2>{E(title)}</h2><ol>{"".join(src_li(n) for n in nums)}</ol></section>' if nums else ""
 
 
-BACK = [("tables", "Every table"), ("gaps", "Open questions and known gaps"), ("sources", "Every source"), ("corrections", "Corrections")]
+BACK = [("booth-sheet", "Booth sheet to print"), ("use", "Before you use this"), ("tables", "Every table"), ("gaps", "Open questions and known gaps"), ("sources", "Every source"), ("corrections", "Corrections")]
 
 
 def tracklist(active=None):
@@ -438,6 +438,66 @@ def tracklist(active=None):
     return f'<nav class="tracks" aria-label="Chapters"><p class="sl">Chapters</p><ol>{out}</ol></nav>'
 
 
+MAINS = "Never open mains gear, a panel or an amp. That is for a qualified electrician or the maker's service."
+HEALTH = "This is not medical advice. If somebody is hurt or in danger, call your local emergency number first."
+RISK = {"power": MAINS, "speaker-amp-lights": MAINS, "pa-and-amps": MAINS, "set-up-and-test": MAINS, "projectors-led-by-maker": MAINS, "house-system": MAINS, "hum-and-buzz": MAINS + " Never lift or cut a ground.",
+        "lasers": "Only the laser operator changes a laser. Never defeat an interlock, a key or a safety limit.",
+        "special-effects": "Flame, gas and pyro are only for the trained operator on the permit. Everybody else stays clear and stops the effect if in doubt.",
+        "moving-lights": "Anything hung overhead is for the person who rigged it. Clear the floor below before anybody works on it.",
+        "haze-and-fog": "Never switch off or cover a fire detector. That is for the venue's named person.",
+        "odd-nights": HEALTH, "guests-and-access": HEALTH, "after-the-night": HEALTH + " Not legal advice either.", "hosted-nights": HEALTH,
+        "odd-venues": "Temporary structures, mains, gas and rigging are for qualified people. " + HEALTH,
+        "door-bar-building": "Mains, gas, lifts, refrigeration and fire systems are for qualified people. " + HEALTH,
+        "by-country": "Rules and numbers change, and local ones can differ. Check with the authority named in the row before you rely on it.",
+        "travel-and-home": "Airline, customs and visa rules change. Check with the airline or the authority before you travel."}
+
+USE = f"""<p>This is a free guide. It is general information. You decide what to do with it, and you do it at your own risk.</p>
+<h2>Who is responsible</h2>
+<ul><li>You are, for what you touch, unplug, open, lift, update or erase.</li>
+<li>We are not responsible for damage, injury, data loss, lost income, a canceled show, a fine, a voided warranty or anything else that follows from using this guide, as far as the law where you are allows. Some places do not allow every part of that. There, the rest still stands.</li>
+<li>If you do this for somebody else, you are responsible for telling them what you are about to do.</li>
+<li>If it is not your gear or your building, ask the person whose it is.</li></ul>
+<h2>What this guide is not</h2>
+<ul><li>Not electrical, fire, rigging, laser, medical, legal, tax or travel advice.</li>
+<li>Not a replacement for the manual, the venue's own rules, the law, or a qualified person standing in the room. If any of them says something different, follow them.</li>
+<li>Not an emergency service. If somebody is hurt or something is burning, call your local emergency number.</li></ul>
+<h2>Stop and get somebody qualified</h2>
+<ul><li>Anything behind a cover on mains power. Some parts hold a charge after the plug is out.</li>
+<li>Panels, distribution boards, generators and anything that tingles, smokes or smells hot.</li>
+<li>Anything hung overhead.</li><li>Lasers, flame, gas and pyro.</li><li>Fire alarms, noise limiters, lifts and refrigeration.</li></ul>
+<p>The rows on these say what is happening and who may fix it. They do not say how to get around a safety device.</p>
+<h2>How far to trust a row</h2>
+<ul><li>Every fix comes from the source linked beside it. We opened the source. We did not test every fix on every box.</li>
+<li>Menus, software and rules change. Rows say the month they were true. Check the source if it matters.</li>
+<li>A reset can wipe settings, shows and libraries. Back up first.</li>
+<li>Mistakes happen. If you find one, <a href="mailto:{MAIL}?subject=patch.cold.fyi%20correction">tell us</a>. It goes on the <a href="/corrections/">corrections page</a>.</li></ul>
+<h2>Names and money</h2>
+<ul><li>Independent. No maker named here has paid for, checked or approved any of it. Names and trademarks belong to their owners and are used to say which box a row is about.</li>
+<li>Safety Curtain, named in the black screen chapter, is a free plugin made by the same people as this guide.</li>
+<li>Outside links go to other people's sites. We do not control what is on them.</li></ul>
+<h2>What this site keeps</h2>
+<ul><li>On your device only: the last rows you opened, checklist ticks, light or dark, and a saved copy of the guide so it opens with no signal. Clear the site data in your browser and it is gone.</li>
+<li>Searches run on your device. The words you type in the box are not sent to us.</li>
+<li>A Meta pixel counts visits from our ads. That means Meta is told that a page was opened. A blocker or your browser's tracking protection stops it, and the guide still works.</li></ul>
+<p>This guide is run by Third Polar Arch. The full <a href="https://thirdpolararch.com/terms">terms</a> and <a href="https://thirdpolararch.com/privacy">privacy policy</a> apply here too.</p>"""
+
+SHEET = [("No sound from the PA", "master-down"), ("One channel is dead", "channel-input"), ("No sound in the headphones", "hp-cue-off"), ("Mic is silent", "mi-mic-button"), ("Stick does not read", "us-nothing"),
+         ("Deck repeats a few beats", "dk-loop"), ("No lights", "ln-gm"), ("Screen says No Signal", "bs-input"), ("Everything died in the loudest part", "es-limiter"), ("Whole building lost power", "pp-out"), ("Smoke or a burning smell", "pp-smoke")]
+
+
+def sheet():
+    by = {o["id"]: (t["slug"], o) for t in tables for o in t["rows"]}
+    gap = lambda n: f'<div class="gap"><span>{n}</span></div>'
+    rows = "".join(f'<tr><th scope="row"><a href="/{by[i][0]}/#{i}">{E(n)}</a></th><td>{E(by[i][1]["first_try"])}</td><td>{E(by[i][1]["next_try"])}</td></tr>' for n, i in SHEET)
+    qr = open(os.path.join(HERE, "img", "qr.svg"), encoding="utf-8").read().replace("<svg ", '<svg role="img" aria-label="Code that opens patch.cold.fyi" ', 1)
+    return (f'<p class="noprint">Print it, fill it in with a pen, tape it up by the mixer. <button type="button" class="find" onclick="window.print()">Print</button></p>'
+            f'<section class="sheet"><div class="top"><div><p class="big">Somebody hurt, or a fire</p><p>Music down, lights up, call. Read out the address below.</p></div><div class="qr">{qr}<span>{DOMAIN}</span></div></div>'
+            + '<div class="gaps">' + "".join(gap(n) for n in ["Emergency number here", "Address to read out", "Door the ambulance uses", "First aider tonight", "Sound: name and phone", "Lights: name and phone", "Manager: name and phone", "Who may touch the panel and the limiter"]) + "</div>"
+            f'<table><thead><tr><th>What it is doing</th><th>First</th><th>Then</th></tr></thead><tbody>{rows}</tbody></table>'
+            '<p class="big2">Off: amps and powered speakers first. On: amps and powered speakers last.</p>'
+            '<p class="small">Used at your own risk. Never open mains gear. Sources for every line are at the address above.</p></section>')
+
+
 # ------------------------------------------------------------ pages
 def section_page(i, s):
     prev_s = sections[i - 1] if i else None
@@ -447,11 +507,12 @@ def section_page(i, s):
     pn = ('<nav class="pn">' + (f'<a href="/{prev_s["slug"]}/"><span>Previous</span>{E(prev_s["title"])}</a>' if prev_s else "<span></span>")
           + (f'<a class="nx" href="/{next_s["slug"]}/"><span>Next</span>{E(next_s["title"])}</a>' if next_s else '<a class="nx" href="/"><span>Back to</span>The front page</a>') + "</nav>")
     ld = [article_ld(s["title"], s["desc"], f"/{s['slug']}/"), crumbs([(NAME, "/"), (s["title"], f"/{s['slug']}/")])]
+    own = f'<p class="own">{RISK[s["slug"]]} <a href="/use/">Before you use this</a></p>' if s["slug"] in RISK else ""
     kick = f'<span class="tn">{s["n"]:02d}</span> · {E(s["part"])}' if s["n"] else E(s["part"])
     body = f"""<div class="layout">{tracklist(s['slug'])}<main class="col wide" id="main">
 <p class="readmeta">{kick} · as of {ASOF}</p>
 <h1>{E(s['title'])}</h1>
-{toc}<article>{s['html']}</article>
+{own}{toc}<article>{s['html']}</article>
 <p class="fix"><a href="mailto:{MAIL}?subject=patch.cold.fyi%20correction%20-%20{E(s['slug'])}">Something here wrong? Report it.</a> · <a href="/corrections/">Corrections</a></p>
 {pn}
 {refs_list(s['refs'])}
@@ -475,7 +536,7 @@ def hub():
 <div class="btns" role="group" aria-label="Common symptoms">{btn}</div>
 <p class="cnt" id="cnt" aria-live="polite"></p><div id="res"></div><div id="recent"></div>
 <noscript><p>Search needs JavaScript. The chapters below do not.</p></noscript></div>
-<p class="start"><a href="/{first['slug']}/">No idea where to look? {E(first['title'])}.</a></p><p class="off" id="off" hidden>Saved on this device. It opens with no signal.</p></section>
+<p class="start"><a href="/{first['slug']}/">No idea where to look? {E(first['title'])}.</a></p><p class="own">You decide what to touch, and it is at your own risk. Somebody hurt or something burning: call your local emergency number first. <a href="/use/">Before you use this</a></p><p class="off" id="off" hidden>Saved on this device. It opens with no signal.</p></section>
 <section class="back">{tracklist()}
 <p class="stats"><b>{NROWS}</b> rows · <b>{len(tables)}</b> tables · <b>{len(sections)}</b> pages · <b>{len(nsrc)}</b> sources, each opened before it was cited · as of {ASOF}</p></section>
 <script type="application/json" id="rows-data" data-src="/find.json?v={hashlib.sha256(idx.encode()).hexdigest()[:10]}">{js_json(chap)}</script>
@@ -498,6 +559,8 @@ def main():
     cl = "".join(f"<li><b>{E(c['date'])}</b> · {E(c['what'])}</li>" for c in corrections) or "<li>None so far.</li>"
     simple("/corrections/", "Corrections", "Corrections to facts, dated, and how to report one.",
            f'<p>To report a mistake, mail <a href="mailto:{MAIL}?subject=patch.cold.fyi%20correction">{MAIL}</a> with the link from the row and what is wrong with it. A source helps.</p><ul>{cl}</ul>', "corrections")
+    simple("/use/", "Before you use this", "Who is responsible, what this guide is not, when to stop, and what the site keeps.", USE, "use")
+    simple("/booth-sheet/", "Booth sheet", "One page to print, fill in and tape up by the mixer.", sheet(), "booth-sheet")
     gl = "".join(f"<li>{inline(g, set())}</li>" for g in gaps)
     simple("/gaps/", "Open questions and known gaps", "What this guide does not cover, and claims that could not be checked.", f"<p>Not covered, or not settled. If you have a maker document that answers one, mail <a href=\"mailto:{MAIL}?subject=patch.cold.fyi%20gap\">{MAIL}</a>.</p><ul>{gl}</ul>", "gaps")
     tl = "".join(f'<li><a href="/{t["slug"]}/#{t["id"]}">{E(t["title"])}</a> - {len(t["rows"])} {"steps" if t["kind"] == "tree" else "rows"} - <a href="/{t["id"]}.json">JSON</a></li>' for t in tables)
@@ -513,7 +576,7 @@ def main():
     urls = ["/"] + [f"/{s['slug']}/" for s in sections] + [f"/{a}/" for a, _ in BACK]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{STAMP.isoformat()}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
-    llms = [f"# {seo['title']}", "", f"> {seo['description']}", "", f"{NROWS} rows, {len(tables)} tables, {len(nsrc)} sources. As of {ASOF}. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.", "", "## Chapters"]
+    llms = [f"# {seo['title']}", "", f"> {seo['description']}", "", f"{NROWS} rows, {len(tables)} tables, {len(nsrc)} sources. As of {ASOF}. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: {SITE}/use/", "", "## Chapters"]
     llms += [f"- [{s['title']}]({SITE}/{s['slug']}/): {s['desc']}" for s in sections] + ["", "## Data"] + [f"- {t['title']}: {SITE}/{t['id']}.json" for t in tables]
     llms += [f"- Every row: {SITE}/rows.json", f"- Table index: {SITE}/tables.json", f"- Sources: {SITE}/sources.json", "", "## Not covered", f"- {SITE}/gaps/", "", "## Sister guides"] + [f"- https://{h}.cold.fyi/ - {n}: {d}" for h, n, d in SISTERS]
     write("llms.txt", "\n".join(llms) + "\n")
