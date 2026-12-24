@@ -207,7 +207,7 @@
     [/^headphones?( is)?( not|n.?t| wont| won.?t| doesn.?t| isn.?t| stopped)? ?(work\w*|dead|silent|broken|on)?$/, "hp-cue-off hp-mix-cue hp-level hp-ab"],
     [/^(hum|humming|buzz|buzzing)$/, "hb-mic-on hb-find hb-charger hb-loop"],
     [/^(decks?|cdjs?) (not|wont|won.?t|arent|aren.?t) link\w*$|^link not working$/, "ln-cable ln-hub-off ln-number"],
-    [/medical|ambulance|unconscious|passed out|collapsed|^emergency$/, "on-faint pp-nowake on-seizure pp-od"],
+    [/medical|ambulance|^emergency$/, "em-cpr em-heart pp-nowake on-seizure pp-od"],
     [/overdos|\bdrugs?\b|bad trip|\bod\b|took (something|a pill|pills)/, "pp-od pp-panic"],
     [/spiked|drink spik/, "pp-spiked"],
     [/chok(e|ing)/, "pp-choke"],
