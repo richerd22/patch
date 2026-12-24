@@ -1,0 +1,159 @@
+[
+ {
+  "id": "aft-dr-tired",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dr-tired",
+  "symptom": "Worn out and about to drive home",
+  "likely_cause": "Being awake 17 hours is like a blood alcohol level of 0.05, one study found. 24 hours is like 0.10",
+  "first_try": "Do not start the trip. The UK Highway Code says the same",
+  "next_try": "Get a lift, a taxi, public transport or a bed nearby",
+  "sources": [
+   {
+    "title": "CCOHS: fatigue",
+    "url": "https://www.ccohs.ca/oshanswers/psychosocial/fatigue.html",
+    "kind": "health",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: the Highway Code, rules 89 to 102",
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NIOSH: light and driving home after a night shift",
+    "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod9/04.html",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Up at 10 in the morning and driving at 3 at night is 17 hours awake."
+  ],
+  "other_causes": [
+   {
+    "cause": "You also drank",
+    "how_to_tell": "Even a little",
+    "what_to_do": "Do not drive. Alcohol disturbs the sleep you get later too"
+   }
+  ],
+  "see_rows": [
+   "aft-dr-sign",
+   "aft-dr-drink"
+  ],
+  "more_to_try": [
+   "Ask someone to drive you, share a car, or find a room close by."
+  ],
+  "when_to_stop": [
+   "If you are very sleepy, do not drive."
+  ],
+  "more_sources": [
+   "https://www.ccohs.ca/oshanswers/psychosocial/fatigue.html",
+   "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod9/04.html"
+  ]
+ },
+ {
+  "id": "aft-dr-sign",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dr-sign",
+  "symptom": "Yawning, missed the exit, drifting out of the lane",
+  "likely_cause": "You are falling asleep",
+  "first_try": "Pull over somewhere safe like a rest area and nap for 15 to 20 minutes",
+  "next_try": "UK: not on the hard shoulder. Sleep is the only thing that works, says Georgia's driver manual",
+  "sources": [
+   {
+    "title": "California Office of Traffic Safety: drowsy driving",
+    "url": "https://www.ots.ca.gov/wp-content/uploads/sites/67/2019/02/OTS_Fact-Sheets_Drowsy-Driving_2019_Final.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: the Highway Code, rules 89 to 102",
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Georgia Department of Driver Services: staying alert and fit to drive",
+    "url": "https://dds.georgia.gov/node/34401",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Other signs: blinking a lot, wandering thoughts, not remembering the last few miles, hitting the rumble strip."
+  ],
+  "see_rows": [
+   "aft-dr-tired"
+  ],
+  "more_to_try": [
+   "A nap of half an hour does more than a half-hour coffee stop, says Georgia's driver manual."
+  ],
+  "when_to_stop": [
+   "No safe place to stop on a UK motorway? The hard shoulder and emergency areas are not for resting."
+  ],
+  "more_sources": [
+   "https://www.ots.ca.gov/wp-content/uploads/sites/67/2019/02/OTS_Fact-Sheets_Drowsy-Driving_2019_Final.pdf",
+   "https://dds.georgia.gov/node/34401",
+   "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+  ]
+ },
+ {
+  "id": "aft-dr-radio",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dr-radio",
+  "symptom": "Window down, radio up, coffee in hand",
+  "likely_cause": "These are signs you are tired, not cures",
+  "first_try": "Stop and sleep",
+  "next_try": "US advice for night workers: caffeine, then a short nap at once, before the drive",
+  "sources": [
+   {
+    "title": "Georgia Department of Driver Services: staying alert and fit to drive",
+    "url": "https://dds.georgia.gov/node/34401",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "California Office of Traffic Safety: drowsy driving",
+    "url": "https://www.ots.ca.gov/wp-content/uploads/sites/67/2019/02/OTS_Fact-Sheets_Drowsy-Driving_2019_Final.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NIOSH: light and driving home after a night shift",
+    "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod9/04.html",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-dr-long",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dr-long",
+  "symptom": "Long drive straight after the gig",
+  "likely_cause": "Midnight to 6 a.m. is when people are least alert",
+  "first_try": "Leave it until you have slept",
+  "next_try": "If you must: at least 15 minutes of rest every two hours",
+  "sources": [
+   {
+    "title": "GOV.UK: the Highway Code, rules 89 to 102",
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-dr-drink",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dr-drink",
+  "symptom": "Had a few, am I under the limit?",
+  "likely_cause": "Nobody can tell you how many drinks it takes. It differs from person to person",
+  "first_try": "Do not drive",
+  "next_try": "England, Wales and Northern Ireland: 80 mg per 100 ml of blood. Scotland: 50 mg",
+  "sources": [
+   {
+    "title": "GOV.UK: the drink drive limit",
+    "url": "https://www.gov.uk/drink-drive-limit",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

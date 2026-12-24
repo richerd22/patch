@@ -1,0 +1,102 @@
+[
+ {
+  "id": "kar-au-hear",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-au-hear",
+  "symptom": "Bidders at the back do not hear the auctioneer",
+  "likely_cause": "Speakers are low, or aimed at the walls",
+  "first_try": "Put the horns above head height and turn them in toward the middle",
+  "next_try": "Cut a little around 300 to 400 Hz. Keep background music far under the voice",
+  "sources": [
+   {
+    "title": "AuctionWriter: audio for small-venue auctions",
+    "url": "https://auctionwriter.com/the-essential-audio-equipment-setup-for-small-venue-auctions",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One auction guide wants the horns with their center 6 to 7 feet up, turned in about 15 degrees, so sound goes at people and not at walls."
+  ],
+  "see_rows": [
+   "kar-au-deep",
+   "ms-sp-choose"
+  ],
+  "more_to_try": [
+   "The same guide cuts a little around 300 to 400 Hz and adds a little near 4 kHz to make words clearer."
+  ],
+  "more_sources": [
+   "https://auctionwriter.com/the-essential-audio-equipment-setup-for-small-venue-auctions"
+  ]
+ },
+ {
+  "id": "kar-au-deep",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-au-deep",
+  "symptom": "Front tables are deafened and the back still misses the words",
+  "likely_cause": "One pair of speakers is doing a long room",
+  "first_try": "Add a small speaker halfway back, with delay",
+  "next_try": "About 1 millisecond for each extra foot from the main speakers",
+  "sources": [
+   {
+    "title": "AuctionWriter: audio for small-venue auctions",
+    "url": "https://auctionwriter.com/the-essential-audio-equipment-setup-for-small-venue-auctions",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-au-howl",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-au-howl",
+  "symptom": "Mic howls when the auctioneer walks into the room",
+  "likely_cause": "They walk in front of the speakers",
+  "first_try": "Before doors, walk the whole floor with the mic live and note where it rings",
+  "next_try": "Keep the speakers in front of the mic, never behind it",
+  "sources": [
+   {
+    "title": "AuctionWriter: audio for small-venue auctions",
+    "url": "https://auctionwriter.com/the-essential-audio-equipment-setup-for-small-venue-auctions",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One guide wants the mic turned at least 120 degrees away from the speaker's line."
+  ],
+  "see_rows": [
+   "mi-feedback",
+   "kar-sg-howl"
+  ],
+  "more_sources": [
+   "https://auctionwriter.com/the-essential-audio-equipment-setup-for-small-venue-auctions"
+  ]
+ },
+ {
+  "id": "kar-au-dead",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-au-dead",
+  "symptom": "Mic dies in the middle of a bid",
+  "likely_cause": "Battery or wireless",
+  "first_try": "Hand over the spare. Keep a wired mic plugged in on its own channel all night",
+  "next_try": "Start with fresh or full batteries",
+  "sources": [
+   {
+    "title": "AuctionWriter: audio for small-venue auctions",
+    "url": "https://auctionwriter.com/the-essential-audio-equipment-setup-for-small-venue-auctions",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A wired spare that is already plugged in costs one spoken sentence. Looking for a battery costs the bid."
+  ],
+  "see_rows": [
+   "mi-wl-batt",
+   "mi-wl-drop"
+  ],
+  "more_to_try": [
+   "Test the spare on its own channel in the sound check."
+  ],
+  "more_sources": [
+   "https://auctionwriter.com/the-essential-audio-equipment-setup-for-small-venue-auctions"
+  ]
+ }
+]

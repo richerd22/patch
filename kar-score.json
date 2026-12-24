@@ -1,0 +1,106 @@
+[
+ {
+  "id": "kar-sb-dead",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sb-dead",
+  "symptom": "Scoreboard is blank or ignores the console",
+  "likely_cause": "The console is on the wrong broadcast or channel",
+  "first_try": "Turn both off. Turn the scoreboard on and watch it. At the end of its start-up it shows something like b1 c1",
+  "next_try": "Turn on the console, press CLEAR, pick the sport code, press CLEAR again and enter the same two numbers",
+  "sources": [
+   {
+    "title": "Daktronics: wireless scoreboard not responding, radio settings",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD2006867",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The scoreboard only listens on its own broadcast group and channel."
+  ],
+  "see_rows": [
+   "kar-sb-gen",
+   "kar-sb-skip"
+  ],
+  "more_to_try": [
+   "b1 can look like 61 on the board.",
+   "One console for two boards on different channels: use the right broadcast group and channel 00.",
+   "Broadcast 0 channel 00 reaches every board. Daktronics says not to stay on it, because it can disturb other boards nearby."
+  ],
+  "more_sources": [
+   "https://www.daktronics.com/en-us/support/kb/DD2006867"
+  ]
+ },
+ {
+  "id": "kar-sb-gen",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sb-gen",
+  "symptom": "Broadcast and channel match and the board is still blank",
+  "likely_cause": "A Gen V console and a Gen VI receiver, or the other way round",
+  "first_try": "Use a console of the same generation as the receiver",
+  "next_try": "Ask Daktronics which ones match",
+  "sources": [
+   {
+    "title": "Daktronics: console and receiver do not match",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD2679559",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-sb-skip",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sb-skip",
+  "symptom": "Clock or score blanks, skips or pauses during the game",
+  "likely_cause": "The console has no clear view of the board",
+  "first_try": "Move the console to where you can see the board",
+  "next_try": "In a press box, open the window. Low-E glass gets in the way of the radio",
+  "sources": [
+   {
+    "title": "Daktronics: scoreboard skipping or blanking, line of sight",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD2870592",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "kar-sb-batt"
+  ],
+  "more_to_try": [
+   "Daktronics sells an antenna extension kit if the console cannot move."
+  ],
+  "more_sources": [
+   "https://www.daktronics.com/en-us/support/kb/DD2870592"
+  ]
+ },
+ {
+  "id": "kar-sb-batt",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sb-batt",
+  "symptom": "Scoreboard loses the console toward the end of the game",
+  "likely_cause": "The batteries of the 12 V console are weak",
+  "first_try": "Run the console from the 12 V adapter kit",
+  "next_try": "Replace the batteries",
+  "sources": [
+   {
+    "title": "Daktronics: console batteries",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD3146939",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-sb-recv",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sb-recv",
+  "symptom": "Scoreboard starts up but shows no broadcast or channel",
+  "likely_cause": "The radio receiver inside has come unplugged, or is in the wrong socket",
+  "first_try": "Call whoever services the board",
+  "next_try": "Tell them if the receiver has no power lights",
+  "sources": [
+   {
+    "title": "Daktronics: radio receiver unplugged",
+    "url": "https://www.daktronics.com/en-us/support/kb/DD2857902",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "id": "odv-we-wind",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-we-wind",
+  "what_you_see": "Banners snap, the stage roof or speaker towers move in the wind",
+  "risk": "It can go over. Wind on things hung up high has buckled the mast and brought part of it down",
+  "do_this": "Tell the stage manager now. Move people away. The named person stops the show",
+  "then": "Use the wind plan written for that structure. Its limits come from the maker's wind rating",
+  "sources": [
+   {
+    "title": "HSE: Outdoor equipment to support speakers and lights",
+    "url": "https://www.hse.gov.uk/event-safety/outdoor-equipment.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ticket Fairy: wind management for festivals",
+    "url": "https://www.ticketfairy.com/blog/wind-management-for-festivals-anemometers-and-action-tables",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Wind is stronger at the top of a stage than where you stand. Banners and big signs catch it like a sail."
+  ],
+  "see_rows": [
+   "pp-wind",
+   "on-hung"
+  ],
+  "more_to_try": [
+   "One guide has three steps: tie down and take banners off, then stop the show, then clear everybody away. The speeds come from the maker's limit for that structure.",
+   "The UK safety regulator suggests keeping people about one and a half times the tower's height away when there is no better plan."
+  ],
+  "when_to_stop": [
+   "If a stop is called, get off the stage at once. It is not up for discussion."
+  ],
+  "more_sources": [
+   "https://www.ticketfairy.com/blog/wind-management-for-festivals-anemometers-and-action-tables",
+   "https://www.hse.gov.uk/event-safety/outdoor-equipment.htm"
+  ]
+ },
+ {
+  "id": "odv-we-tower",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-we-tower",
+  "what_you_see": "A speaker tower outside with no fence, or with weights moved",
+  "risk": "The weights stop it from tipping",
+  "do_this": "Keep people out. Call the crew that built it",
+  "then": "The weights stay on for as long as it is in use",
+  "sources": [
+   {
+    "title": "HSE: Outdoor equipment to support speakers and lights",
+    "url": "https://www.hse.gov.uk/event-safety/outdoor-equipment.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-we-indoor",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-we-indoor",
+  "what_you_see": "A lift or stand made for indoor use is holding speakers outside",
+  "risk": "Most of them hold against a push from one side only. Wind can tip it over the back",
+  "do_this": "Bring the load down. The crew does it, not the DJ",
+  "then": "Rent one made for outdoors",
+  "sources": [
+   {
+    "title": "HSE: Outdoor equipment to support speakers and lights",
+    "url": "https://www.hse.gov.uk/event-safety/outdoor-equipment.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-we-gazebo",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-we-gazebo",
+  "what_you_see": "Pop-up tent lifts in a gust",
+  "risk": "It flies. One knocked a mixing desk to the floor",
+  "do_this": "Get people out from under it. Take the sides off, or take it down",
+  "then": "Weights on every leg. One guide says at least 18 to 23 kg a leg for a small 10 by 10 foot one, in a moderate wind",
+  "sources": [
+   {
+    "title": "Ticket Fairy: weather-proofing tents",
+    "url": "https://www.ticketfairy.com/blog/2025/07/09/weather-proofing-festival-tents-and-structures/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Side walls make a small tent into a sail."
+  ],
+  "see_rows": [
+   "pp-wind"
+  ],
+  "more_sources": [
+   "https://www.ticketfairy.com/blog/2025/07/09/weather-proofing-festival-tents-and-structures/"
+  ]
+ },
+ {
+  "id": "odv-we-thunder",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-we-thunder",
+  "what_you_see": "You hear thunder",
+  "risk": "You are close enough to be struck. Nowhere outside is safe",
+  "do_this": "Stop. Send people to a solid building or a car with a hard roof",
+  "then": "The US weather service says wait 30 minutes after the last thunder",
+  "sources": [
+   {
+    "title": "US National Weather Service: lightning safety overview",
+    "url": "https://www.weather.gov/safety/lightning-safety-overview",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If you can hear it, the storm can reach you."
+  ],
+  "see_rows": [
+   "on-thunder"
+  ],
+  "more_to_try": [
+   "Indoors, stay away from anything that is plugged in, and from plumbing. That means the decks too.",
+   "Someone who was struck holds no charge. It is safe to touch them. Call your local emergency number. Start CPR or use a defibrillator if needed.",
+   "Write it down before the event: when you stop, where people go, who decides, when you start again."
+  ],
+  "more_sources": [
+   "https://www.weather.gov/safety/lightning-safety-overview",
+   "https://www.weather.gov/safety/lightning-sports"
+  ]
+ },
+ {
+  "id": "odv-we-tentsafe",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-we-tentsafe",
+  "what_you_see": "Crowd shelters in the tent during a thunderstorm",
+  "risk": "Tents, sheds and open shelters do not protect from lightning",
+  "do_this": "Move them to a solid building or closed vehicles",
+  "then": "A big crowd needs longer, so start sooner",
+  "sources": [
+   {
+    "title": "US NWS lightning outdoors",
+    "url": "https://www.weather.gov/safety/lightning-outdoors",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "US National Weather Service: lightning safety overview",
+    "url": "https://www.weather.gov/safety/lightning-safety-overview",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-we-pool",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-we-pool",
+  "what_you_see": "Water sits in a bag on the tent roof",
+  "risk": "The roof can come down",
+  "do_this": "Keep people out from under it and call the tent crew",
+  "then": "-",
+  "sources": [
+   {
+    "title": "Ticket Fairy: weather-proofing tents",
+    "url": "https://www.ticketfairy.com/blog/2025/07/09/weather-proofing-festival-tents-and-structures/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Rain collects where the roof is slack and gets heavy until the structure gives way. The cure is a tight roof, and that is the tent crew's job."
+  ],
+  "see_rows": [
+   "pp-leak"
+  ],
+  "more_sources": [
+   "https://www.ticketfairy.com/blog/2025/07/09/weather-proofing-festival-tents-and-structures/"
+  ]
+ }
+]

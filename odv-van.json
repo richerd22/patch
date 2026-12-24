@@ -1,0 +1,170 @@
+[
+ {
+  "id": "odv-va-park",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-va-park",
+  "symptom": "There is nowhere to stop at the door",
+  "likely_cause": "Nobody asked",
+  "first_try": "One stays with the van, the others carry",
+  "next_try": "Ask how close the van can get when you visit the site",
+  "sources": [
+   {
+    "title": "Long & McQuade: protect your gear",
+    "url": "https://www.long-mcquade.com/blog/360/Stolen-Goods-How-to-Protect-Your-Gear.htm",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-va-stairs",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-va-stairs",
+  "symptom": "Sub will not go up the stairs with two people",
+  "likely_cause": "It is too heavy for that",
+  "first_try": "Do not try it. Ask for a ramp, an elevator or more people",
+  "next_try": "Move it on wheels where you can. Take a break about every 10 meters if you carry",
+  "sources": [
+   {
+    "title": "HSE: Manual handling at work, a brief guide (INDG143)",
+    "url": "https://www.hse.gov.uk/pubns/indg143.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: good handling technique",
+    "url": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The UK safety regulator's order is to avoid a risky lift if you can, then assess it, then cut the risk. Wheels and lifting aids come before muscle."
+  ],
+  "see_rows": [
+   "odv-va-back"
+  ],
+  "more_to_try": [
+   "Its first check, for a load held close at knuckle height, is 25 kg for men and 16 kg for women. These are figures for when to look closer, not safe limits.",
+   "One person gives the count when two people lift."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/pubns/indg143.pdf",
+   "https://www.chelmsfordtheatre.co.uk/media/x33hfxw4/backstage_safety_brief_2022.pdf"
+  ]
+ },
+ {
+  "id": "odv-va-back",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-va-back",
+  "symptom": "Your back hurts after load-in",
+  "likely_cause": "Lifting away from the body, or twisting",
+  "first_try": "Put it down. Never lift more than you can easily manage",
+  "next_try": "Feet apart, load close to the waist, turn with your feet. Ask for help",
+  "sources": [
+   {
+    "title": "HSE: good handling technique",
+    "url": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Chelmsford Theatre: backstage safety brief",
+    "url": "https://www.chelmsfordtheatre.co.uk/media/x33hfxw4/backstage_safety_brief_2022.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Do not twist while your back is bent. Look ahead, not down, once you have the load.",
+   "Put it down first, then slide it where it belongs."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm"
+  ]
+ },
+ {
+  "id": "odv-va-over",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-va-over",
+  "symptom": "Van is packed to the roof and nobody knows what it weighs",
+  "likely_cause": "It may be over its weight limit",
+  "first_try": "Weigh it, or take gear out",
+  "next_try": "The limit is on the plate or in the owner's manual. It counts the van and the load together",
+  "sources": [
+   {
+    "title": "GOV.UK: vehicle weights",
+    "url": "https://www.gov.uk/vehicle-weights-explained",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-va-theft",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-va-theft",
+  "symptom": "Gear was taken from the van while you were inside",
+  "likely_cause": "It was left alone for a few minutes",
+  "first_try": "Call the police and give them the serial numbers",
+  "next_try": "Lock it between every trip, or leave someone with it",
+  "sources": [
+   {
+    "title": "Long & McQuade: protect your gear",
+    "url": "https://www.long-mcquade.com/blog/360/Stolen-Goods-How-to-Protect-Your-Gear.htm",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sonicbids: keeping your gear safe on tour",
+    "url": "https://blog.sonicbids.com/8-essential-tips-for-keeping-your-gear-safe-while-on-tour",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pp-stolen"
+  ],
+  "more_to_try": [
+   "Take photos and serial numbers to pawn shops, and tell people on social media.",
+   "A small tracker hidden in the trailer can help you find it."
+  ],
+  "more_sources": [
+   "https://www.long-mcquade.com/blog/360/Stolen-Goods-How-to-Protect-Your-Gear.htm",
+   "https://blog.sonicbids.com/8-essential-tips-for-keeping-your-gear-safe-while-on-tour"
+  ]
+ },
+ {
+  "id": "odv-va-night",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-va-night",
+  "symptom": "It is 4 am and everybody wants to leave the gear in the van",
+  "likely_cause": "Most instrument thefts happen when someone comes home too tired to unload",
+  "first_try": "Carry it in",
+  "next_try": "If you cannot, back the doors against a wall under a light and take the valuable things in",
+  "sources": [
+   {
+    "title": "Long & McQuade: protect your gear",
+    "url": "https://www.long-mcquade.com/blog/360/Stolen-Goods-How-to-Protect-Your-Gear.htm",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sonicbids: keeping your gear safe on tour",
+    "url": "https://blog.sonicbids.com/8-essential-tips-for-keeping-your-gear-safe-while-on-tour",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pp-stolen"
+  ],
+  "more_to_try": [
+   "No logos on the van, nothing on the seats, a lock on the trailer coupling."
+  ],
+  "more_sources": [
+   "https://www.long-mcquade.com/blog/360/Stolen-Goods-How-to-Protect-Your-Gear.htm",
+   "https://blog.sonicbids.com/8-essential-tips-for-keeping-your-gear-safe-while-on-tour"
+  ]
+ }
+]

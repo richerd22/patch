@@ -1,0 +1,450 @@
+[
+ {
+  "id": "kar-rt-fair",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-fair",
+  "symptom": "The same people keep singing and others wait an hour",
+  "likely_cause": "Songs are played in the order they came in",
+  "first_try": "Use the rotation: one song each, then round again",
+  "next_try": "In KaraFun it is in the Queue menu under the player, on Pro plans",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: playback management",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_playback_management.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "KaraFun Help: Singer Rotation",
+    "url": "https://www.karafun.com/help/windows_448.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A rotation gives each singer one song before anyone gets a second."
+  ],
+  "see_rows": [
+   "kar-rt-group",
+   "kar-rt-twice"
+  ],
+  "more_to_try": [
+   "In Siglos the list shows how many songs each singer has waiting and when they last sang. Read it out when somebody complains.",
+   "In KaraFun, songs that are already waiting go into an unassigned group when you switch the rotation on. Sort those by hand."
+  ],
+  "more_sources": [
+   "https://www.powerkaraoke.com/help/siglospro/idh_playback_management.html",
+   "https://www.karafun.com/help/windows_448.html"
+  ]
+ },
+ {
+  "id": "kar-rt-group",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-group",
+  "symptom": "KaraFun: friends on one phone get one turn between them",
+  "likely_cause": "One phone counts as one group",
+  "first_try": "Give each singer their own group",
+  "next_try": "Tell friends to add songs from their own phones",
+  "sources": [
+   {
+    "title": "KaraFun Help: Singer Rotation",
+    "url": "https://www.karafun.com/help/windows_448.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "KaraFun gives each phone one group and goes round the groups."
+  ],
+  "see_rows": [
+   "kar-rt-fair"
+  ],
+  "more_to_try": [
+   "Right-click a group's name to merge groups. A table with four phones then counts as one."
+  ],
+  "more_sources": [
+   "https://www.karafun.com/help/windows_448.html"
+  ]
+ },
+ {
+  "id": "kar-rt-twice",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-twice",
+  "symptom": "KaraFun: a group sang twice in a row",
+  "likely_cause": "Someone used Play with priority after",
+  "first_try": "Use that option rarely. It beats the rotation",
+  "next_try": "Drag the song back in the Singer Rotation view",
+  "sources": [
+   {
+    "title": "KaraFun Help: Singer Rotation",
+    "url": "https://www.karafun.com/help/windows_448.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-rt-qr",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-qr",
+  "symptom": "KaraFun: guests cannot find where to add songs",
+  "likely_cause": "The code is not on the screen",
+  "first_try": "Click the remote control icon, turn on Remote control, then Link, then Display the QR code on the screen",
+  "next_try": "On iPhone and iPad it is in Settings, Remote controller",
+  "sources": [
+   {
+    "title": "KaraFun: dual screen on Windows",
+    "url": "https://www.karafun.com/help/windows_405.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "KaraFun Help: iPhone and iPad",
+    "url": "https://www.karafun.com/help/general-questions-iphone_455.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-rt-absent",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-absent",
+  "symptom": "Singer is called and does not come",
+  "likely_cause": "They are at the bar or outside",
+  "first_try": "Siglos: press Disable. The singer goes gray and is skipped but stays in the list",
+  "next_try": "Put them back when they turn up",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: playback management",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_playback_management.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "They are there but have no song in the list",
+    "how_to_tell": "The number by their name is 0",
+    "what_to_do": "Turn on Wait for songs, and Siglos asks you what to do"
+   }
+  ],
+  "see_rows": [
+   "kar-rt-fair"
+  ],
+  "more_to_try": [
+   "Move to next puts a singer at the front of the line when they come back."
+  ],
+  "more_sources": [
+   "https://www.powerkaraoke.com/help/siglospro/idh_playback_management.html"
+  ]
+ },
+ {
+  "id": "kar-rt-gone",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-gone",
+  "symptom": "PCDJ Karaoki: the singer vanished from the list during their song",
+  "likely_cause": "Auto Delete takes them off after 20 seconds of singing",
+  "first_try": "Nothing is lost. The song is in the played history",
+  "next_try": "Turn Auto Delete off in the rotation options",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-rt-early",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-early",
+  "symptom": "Song starts before the singer is at the mic",
+  "likely_cause": "The app starts it for you",
+  "first_try": "PCDJ Karaoki: turn on Pause on load",
+  "next_try": "Siglos: turn off Proceed automatically and 'Go to Next' starts the song",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Siglos Karaoke Professional help: playback management",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_playback_management.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Both programs can run without a host."
+  ],
+  "see_rows": [
+   "kar-rt-absent"
+  ],
+  "more_to_try": [
+   "Turn on Show announcements in Siglos. The screen shows the singer's name and the song before it starts."
+  ],
+  "more_sources": [
+   "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+   "https://www.powerkaraoke.com/help/siglospro/idh_playback_management.html"
+  ]
+ },
+ {
+  "id": "kar-rt-dead",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-dead",
+  "symptom": "Dead silence between singers",
+  "likely_cause": "No music is set for the gaps",
+  "first_try": "Siglos: add files to the Fill-In Playlist. It fades in when nobody sings",
+  "next_try": "PCDJ Karaoki: turn on Auto Fade for the background player",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: fill-in playlist",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_fill_in_playlist.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Siglos plays its Fill-In Playlist whenever no karaoke song runs, and fades between the two."
+  ],
+  "see_rows": [
+   "kar-rt-early"
+  ],
+  "more_sources": [
+   "https://www.powerkaraoke.com/help/siglospro/idh_fill_in_playlist.html"
+  ]
+ },
+ {
+  "id": "kar-rt-red",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-red",
+  "symptom": "Song is in red with an X, PCDJ Karaoki",
+  "likely_cause": "The link to the file is broken. The file was moved, or its drive is not plugged in",
+  "first_try": "Plug the drive in, or put the file back where it was",
+  "next_try": "Run Options, File Checking, Check Now before doors",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The program stores links, not songs. When a file moves, the link is dead."
+  ],
+  "see_rows": [
+   "kar-rt-find",
+   "kar-rt-okjempty"
+  ],
+  "more_to_try": [
+   "Links are checked when a song list loads, unless someone turned on Disable Automatic File Checking."
+  ],
+  "more_sources": [
+   "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf"
+  ]
+ },
+ {
+  "id": "kar-rt-find",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-find",
+  "symptom": "Search does not find a song you know you have",
+  "likely_cause": "The search wants an exact match",
+  "first_try": "PCDJ Karaoki: right-click the search box and pick All Words",
+  "next_try": "Type parts of the artist and the title. It shows 500 results at most",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Exact looks for the words just as you typed them. All Words finds each word or part of a word, in any order."
+  ],
+  "see_rows": [
+   "kar-rt-red"
+  ],
+  "more_sources": [
+   "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf"
+  ]
+ },
+ {
+  "id": "kar-rt-crash",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-crash",
+  "symptom": "PCDJ Karaoki closes when you play a video",
+  "likely_cause": "A video codec is missing or wrong. The app does not install any",
+  "first_try": "Play the MP3+G version of the song",
+  "next_try": "Codecs can be installed separately. Test at home, never during the show",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PCDJ Karaoki support",
+    "url": "https://pcdj.com/support/karaoki-support/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The manual says the program will crash on a video format with no working codec, and that it installs none."
+  ],
+  "see_rows": [
+   "kar-rt-stutter"
+  ],
+  "more_sources": [
+   "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf"
+  ]
+ },
+ {
+  "id": "kar-rt-stutter",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-stutter",
+  "symptom": "Song stutters or skips, PCDJ Karaoki",
+  "likely_cause": "The audio buffer is too small for the computer",
+  "first_try": "Raise the Audio Buffer Size in the stand-alone audio settings",
+  "next_try": "Keep fewer than 10,000 files in one case",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki support",
+    "url": "https://pcdj.com/support/karaoki-support/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "kar-rt-crash"
+  ],
+  "more_to_try": [
+   "Split a very large song list into several cases."
+  ],
+  "more_sources": [
+   "https://pcdj.com/support/karaoki-support/"
+  ]
+ },
+ {
+  "id": "kar-rt-lock",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-lock",
+  "symptom": "PCDJ Karaoki shows a password screen in the middle of the show",
+  "likely_cause": "Someone double-clicked the hand icon and turned on Drunk Lock",
+  "first_try": "Press Enter. With no password set, that clears it",
+  "next_try": "If a password was set, type it",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Drunk Lock hides the main screen so nobody can touch the show. A double-click on the hand icon by the logo at the bottom right turns it on."
+  ],
+  "more_to_try": [
+   "Set a password in the config screen if you mean to use it, and tell the other host."
+  ],
+  "more_sources": [
+   "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf"
+  ]
+ },
+ {
+  "id": "kar-rt-okjwarn",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-okjwarn",
+  "symptom": "OpenKJ install brings up a security warning",
+  "likely_cause": "An older build",
+  "first_try": "As of December 2026 the project offers build 2.1.39 and says the new Mac and Linux builds fix the warning",
+  "next_try": "Get it from the project's own site, not a copy",
+  "sources": [
+   {
+    "title": "OpenKJ: project home page",
+    "url": "https://openkj.org/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-rt-okjempty",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-okjempty",
+  "symptom": "OpenKJ opens with no songs",
+  "likely_cause": "It was not pointed at your song folder",
+  "first_try": "Check where the songs are. During install it asks for one folder and lists what is in it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "OpenKJ: documentation",
+    "url": "https://docs.openkj.org/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-rt-youtube",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-youtube",
+  "symptom": "Host wants to run karaoke at the bar from YouTube or home discs",
+  "likely_cause": "They are for private use. One UK karaoke company says the law does not allow it in a bar",
+  "first_try": "Use a service or tracks sold for business use",
+  "next_try": "Ask the maker of the tracks what your plan covers",
+  "sources": [
+   {
+    "title": "Singa: UK karaoke licences explained",
+    "url": "https://singa.com/blog/uk-karaoke-licences-explained",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "KaraFun: terms of use",
+    "url": "https://www.karafun.com/terms.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Paying for a home service or a disc covers playing it at home."
+  ],
+  "see_rows": [
+   "ov-mu-yt",
+   "kar-tv-film"
+  ],
+  "when_to_stop": [
+   "Do not take our word for the law. Ask the rights organization where you are."
+  ],
+  "more_sources": [
+   "https://singa.com/blog/uk-karaoke-licences-explained",
+   "https://www.karafun.com/terms.html"
+  ]
+ },
+ {
+  "id": "kar-rt-license",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rt-license",
+  "symptom": "You pay for the karaoke app and nobody knows if that is enough",
+  "likely_cause": "The app and the right to perform in public are two different things",
+  "first_try": "Ask the music rights organization in your country",
+  "next_try": "KaraFun says Pro and Business users have to pay public performance fees as well",
+  "sources": [
+   {
+    "title": "KaraFun: terms of use",
+    "url": "https://www.karafun.com/terms.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PPL PRS: pubs and bars",
+    "url": "https://pplprs.co.uk/business/pubs-bars/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "id": "cty-ls-ch",
+  "url": "https://patch.cold.fyi/by-country/#cty-ls-ch",
+  "place": "Switzerland",
+  "who_to_tell": "The Federal Office of Public Health, through its online portal. All laser classes, except class 1 and 2 kept out of the airspace",
+  "when": "At least 14 days before. Class 1M, 2M, 3R, 3B and 4 also need a person with a certificate, a higher one if beams enter the crowd",
+  "sources": [
+   {
+    "title": "Canton of Zurich: sound and laser at events",
+    "url": "https://www.zh.ch/en/umwelt-tiere/laerm-schall/schall-laser.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-ls-uk",
+  "url": "https://patch.cold.fyi/by-country/#cty-ls-uk",
+  "place": "United Kingdom, outdoors",
+  "who_to_tell": "The Civil Aviation Authority, with its notification form. It normally issues a notice to pilots",
+  "when": "At least 7 days before",
+  "sources": [
+   {
+    "title": "UK CAA: outdoor lasers, searchlights and fireworks",
+    "url": "https://www.caa.co.uk/commercial-industry/airspace/event-and-obstacle-notification/commercial-displays-and-events/outdoor-laser-lights-and-fireworks/",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-ls-us",
+  "url": "https://patch.cold.fyi/by-country/#cty-ls-us",
+  "place": "USA, outdoors",
+  "who_to_tell": "The Federal Aviation Administration reviews a notice of proposed outdoor laser operation and answers with an objection or none",
+  "when": "Not needed when the beams end inside the venue and never reach the airspace",
+  "sources": [
+   {
+    "title": "FAA: outdoor laser operations",
+    "url": "https://www.faa.gov/air_traffic/publications/atpubs/pham_html/chap29_section_1.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

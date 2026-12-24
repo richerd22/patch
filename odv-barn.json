@@ -1,0 +1,110 @@
+[
+ {
+  "id": "odv-ba-farm",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ba-farm",
+  "what_you_see": "Party is in a barn that was built for farming",
+  "risk": "Few barns meet the fire code for a crowd, says the fire marshal in Minnesota, US",
+  "do_this": "Ask the owner for the approval for events before you book",
+  "then": "Rules differ. In Kansas, US, a barn venue on more than one level has to have sprinklers",
+  "sources": [
+   {
+    "title": "Minnesota fire marshal: assembly occupancies",
+    "url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/assembly-occupancies",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Kansas fire marshal: agricultural venues",
+    "url": "https://firemarshal.ks.gov/337/Agricultural-Venue-Properties",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "odv-ho-permit",
+   "odv-ba-cap"
+  ],
+  "more_to_try": [
+   "Kansas also wants a manual fire alarm in a barn venue for more than 300 people, with an exception for some sprinkler systems.",
+   "The owner should ask the insurer. Farm insurance may not cover a party."
+  ],
+  "more_sources": [
+   "https://firemarshal.ks.gov/337/Agricultural-Venue-Properties",
+   "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/assembly-occupancies"
+  ]
+ },
+ {
+  "id": "odv-ba-cap",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ba-cap",
+  "what_you_see": "Barn fills up and there are only two doors",
+  "risk": "People cannot get out in time",
+  "do_this": "Stop the line and tell the organizer",
+  "then": "Minnesota counts 7 square feet a person on a dance floor and 15 at tables. It wants two exits for 50 to 500 people",
+  "sources": [
+   {
+    "title": "Minnesota fire marshal: assembly occupancies",
+    "url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/assembly-occupancies",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Minnesota counts 160 people for each exit door three feet wide. Your local fire service has its own numbers."
+  ],
+  "see_rows": [
+   "pp-full",
+   "pp-crushsign"
+  ],
+  "more_sources": [
+   "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/assembly-occupancies"
+  ]
+ },
+ {
+  "id": "odv-ba-candle",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ba-candle",
+  "what_you_see": "Candles or hot bulbs sit close to decorations",
+  "risk": "They easily set fire to things near them",
+  "do_this": "Use electric candles and LED lamps",
+  "then": "Minnesota keeps decorations at least 3 feet from heat",
+  "sources": [
+   {
+    "title": "Minnesota fire marshal: assembly occupancies",
+    "url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/assembly-occupancies",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-rf-load",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-rf-load",
+  "what_you_see": "Rooftop party, and nobody knows how many people the roof can hold",
+  "risk": "It may not have been checked for a crowd",
+  "do_this": "Do not open until the building owner shows you the number",
+  "then": "One US city wants it on a sign at the door to the roof, and permits and inspections for any use of a roof",
+  "sources": [
+   {
+    "title": "Los Angeles building department: rooftop garden",
+    "url": "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/IB-P-BC_2026-126_Rooftop_Garden.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-rf-edge",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-rf-edge",
+  "what_you_see": "Roof has a low rail or none",
+  "risk": "A fall",
+  "do_this": "Keep people and gear away from the edge and tell the building owner",
+  "then": "One US city asks for guards at least 42 inches high round a roof deck",
+  "sources": [
+   {
+    "title": "Los Angeles building department: rooftop garden",
+    "url": "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/IB-P-BC_2026-126_Rooftop_Garden.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

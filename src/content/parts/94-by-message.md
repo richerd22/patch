@@ -315,3 +315,17 @@ What the screen says or the light does. Type the words into the box to cut the l
 - [Windows blue or black screen: "Your device ran into a problem and needs to restart"](/crashed/#nd-lt-bsod) Let it restart. That is usually the end of it
 - [Windows says "Slow charger" or "PC isn't charging"](/crashed/#nd-lt-slowwin) Use the charger that came with it, straight into the charging port
 - [Windows says "USB device not recognized"](/crashed/#nd-lt-usbbad) Open Device Manager and find it. It has a yellow mark
+
+### Karaoke, quiz, comedy, drag and other hosted nights
+
+- ["First bit of track seven, then track four, stop after the da da da"](/hosted-nights/#kar-dr-verbal) Ask one person from the group to stand with you and call it
+
+### Festivals, boats, churches, houses and other places
+
+- [A lift or stand made for indoor use is holding speakers outside - Most of them hold against a push from one side only. Wind can tip it over the back](/odd-venues/#odv-we-indoor) Bring the load down. The crew does it, not the DJ
+- [A speaker tower outside with no fence, or with weights moved - The weights stop it from tipping](/odd-venues/#odv-we-tower) Keep people out. Call the crew that built it
+- [Banners snap, the stage roof or speaker towers move in the wind - It can go over. Wind on things hung up high has buckled the mast and brought part of it down](/odd-venues/#odv-we-wind) Tell the stage manager now. Move people away. The named person stops the show
+- [Crowd shelters in the tent during a thunderstorm - Tents, sheds and open shelters do not protect from lightning](/odd-venues/#odv-we-tentsafe) Move them to a solid building or closed vehicles
+- [Pop-up tent lifts in a gust - It flies. One knocked a mixing desk to the floor](/odd-venues/#odv-we-gazebo) Get people out from under it. Take the sides off, or take it down
+- [Water sits in a bag on the tent roof - The roof can come down](/odd-venues/#odv-we-pool) Keep people out from under it and call the tent crew
+- [You hear thunder - You are close enough to be struck. Nowhere outside is safe](/odd-venues/#odv-we-thunder) Stop. Send people to a solid building or a car with a hard roof

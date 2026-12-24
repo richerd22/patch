@@ -1,0 +1,104 @@
+[
+ {
+  "id": "aft-bk-321",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bk-321",
+  "question": "How many copies is enough?",
+  "answer": "Three copies, on two kinds of storage, with one kept somewhere else. The US cyber security agency calls it 3-2-1",
+  "sources": [
+   {
+    "title": "US-CERT: data backup options",
+    "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-bk-card",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bk-card",
+  "question": "When can I wipe the card?",
+  "answer": "When its files are in two places",
+  "sources": [
+   {
+    "title": "Lexar: recovering deleted files from a memory card",
+    "url": "https://americas.lexar.com/how-to-recover-deleted-files-from-memory-card/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-bk-tm",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bk-tm",
+  "question": "Mac: quickest way?",
+  "answer": "Plug in the backup drive, open the Time Machine menu, Back Up Now",
+  "sources": [
+   {
+    "title": "Apple Support: back up your Mac with Time Machine",
+    "url": "https://support.apple.com/en-us/104984",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-bk-tmsize",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bk-tmsize",
+  "question": "Mac: how big a backup drive?",
+  "answer": "At least twice the storage of the Mac. Use it for nothing else",
+  "sources": [
+   {
+    "title": "Apple Support: back up your Mac with Time Machine",
+    "url": "https://support.apple.com/en-us/104984",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-bk-tmerase",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bk-tmerase",
+  "question": "Mac wants to erase the drive I plugged in",
+  "answer": "It is setting up Time Machine. Erasing wipes the drive, so say no if it has files on it and use another",
+  "sources": [
+   {
+    "title": "Apple Support: back up your Mac with Time Machine",
+    "url": "https://support.apple.com/en-us/104984",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-bk-app",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bk-app",
+  "question": "My DJ software has its own backup",
+  "answer": "rekordbox, Traktor, VirtualDJ and Engine DJ each have one. Traktor makes one each time it closes. See restoring a library",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: How to Restore the TRAKTOR Track Collection from a Backup",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879494",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

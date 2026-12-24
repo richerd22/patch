@@ -1,0 +1,239 @@
+[
+ {
+  "id": "odv-sc-sag",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-sc-sag",
+  "symptom": "Inflatable screen goes soft in the middle of the film",
+  "likely_cause": "The blower lost power. It has to run all the time",
+  "first_try": "Check the blower's plug and lead. Keep people clear while it sags",
+  "next_try": "Plan power for the blower as well as the PA, the player and the projector",
+  "sources": [
+   {
+    "title": "Open Air Cinema: movie screening in a parking lot",
+    "url": "https://www.openaircinema.us/blogs/news/howto-set-up-an-outdoor-movie-screening-in-a-parking-lot",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An inflatable screen is held up by air only while the blower runs."
+  ],
+  "see_rows": [
+   "gn-stops",
+   "po-trip-load"
+  ],
+  "more_sources": [
+   "https://www.openaircinema.us/blogs/news/howto-set-up-an-outdoor-movie-screening-in-a-parking-lot"
+  ]
+ },
+ {
+  "id": "odv-sc-slide",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-sc-slide",
+  "symptom": "Inflatable screen slides or twists in the wind",
+  "likely_cause": "It is not held evenly",
+  "first_try": "Put the same weight on every strap, such as sandbags",
+  "next_try": "Before you blow it up, clear the ground and lay a tarp under it",
+  "sources": [
+   {
+    "title": "Open Air Cinema: movie screening in a parking lot",
+    "url": "https://www.openaircinema.us/blogs/news/howto-set-up-an-outdoor-movie-screening-in-a-parking-lot",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Held evenly, it cannot shift in the wind."
+  ],
+  "see_rows": [
+   "pp-wind"
+  ],
+  "more_sources": [
+   "https://www.openaircinema.us/blogs/news/howto-set-up-an-outdoor-movie-screening-in-a-parking-lot"
+  ]
+ },
+ {
+  "id": "odv-sc-hot",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-sc-hot",
+  "symptom": "Projector dims or switches off on a hot day",
+  "likely_cause": "It is over its temperature limit",
+  "first_try": "Shade it and give it air on all sides",
+  "next_try": "Epson says one of its big models may dim from about 45 C, or 35 C up high",
+  "sources": [
+   {
+    "title": "Epson Pro L30000UNL: environmental specifications",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59255/source/specifications/reference/pl30000unl/spex_environmental_pl30000unl.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony VPL-FHZ85: on installation",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435419.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Epson's big projector is rated for up to 50 C up to 7,500 feet and 45 C above 7,500 feet. It may dim before that and switch off past it."
+  ],
+  "see_rows": [
+   "on-heat",
+   "ov-pj-sun"
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd5/cpd59255/source/specifications/reference/pl30000unl/spex_environmental_pl30000unl.html"
+  ]
+ },
+ {
+  "id": "odv-sc-high",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-sc-high",
+  "symptom": "Projector runs hot in the mountains",
+  "likely_cause": "Thin air",
+  "first_try": "Turn on High Altitude Mode. Epson names 1,500 meters, one Sony model 1,000",
+  "next_try": "Look up the height in your own manual",
+  "sources": [
+   {
+    "title": "Epson: High Altitude Mode",
+    "url": "https://files.support.epson.com/docid/cpd6/cpd64101/source/menus/reference/ebpq2008b_2220b/extended_high_altitude_mode_ebpq2008b_2220b.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony VPL-FHZ85: on installation",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435419.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Thin air carries less heat away. The mode makes the fans turn faster."
+  ],
+  "more_to_try": [
+   "Sony warns that skipping it can make some parts less reliable."
+  ],
+  "more_sources": [
+   "https://files.support.epson.com/docid/cpd6/cpd64101/source/menus/reference/ebpq2008b_2220b/extended_high_altitude_mode_ebpq2008b_2220b.html",
+   "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435419.html"
+  ]
+ },
+ {
+  "id": "odv-sc-fog",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-sc-fog",
+  "symptom": "Projector stands in front of an air conditioner or heater and moisture forms in it",
+  "likely_cause": "Cold or warm air is blowing straight at it",
+  "first_try": "Move it out of the air stream",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sony VPL-FHZ85: on installation",
+    "url": "https://helpguide.sony.net/vpl/fhz85/v1/en/contents/TP1000435419.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-sd-none",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-sd-none",
+  "symptom": "Silent disco: no sound in any headphones",
+  "likely_cause": "Player, cable or volume before the transmitter",
+  "first_try": "Check that the player is playing, turned up and plugged in",
+  "next_try": "Try another device and another cable",
+  "sources": [
+   {
+    "title": "Silent Disco King HR20RFE guide",
+    "url": "https://sales.silentdiscoking.com/media/wysiwyg/Tom_HR20RFE_How_To_1_1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Retekess: FAQ for TA003 and TA004 silent disco headphones",
+    "url": "https://retekess.com/blog/FAQ-for-Retekess-TA003-TA004-Silent-Disco-Headphones",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-sd-one",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-sd-one",
+  "symptom": "Silent disco: one guest hears nothing, the rest are fine",
+  "likely_cause": "Wrong channel, volume down or flat battery",
+  "first_try": "Turn it up and change the channel. On Silent Disco King headphones, tap the power button",
+  "next_try": "Hand them a charged pair",
+  "sources": [
+   {
+    "title": "Silent Disco King HR20RFE guide",
+    "url": "https://sales.silentdiscoking.com/media/wysiwyg/Tom_HR20RFE_How_To_1_1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Silence: why is my silent disco audio cutting out",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "other_causes": [
+   {
+    "cause": "The headphones are off",
+    "how_to_tell": "No light on them",
+    "what_to_do": "On Silent Disco King sets, hold the power button for 2 seconds"
+   }
+  ],
+  "see_rows": [
+   "odv-sd-clash"
+  ],
+  "more_sources": [
+   "https://sales.silentdiscoking.com/media/wysiwyg/Tom_HR20RFE_How_To_1_1.pdf"
+  ]
+ },
+ {
+  "id": "odv-sd-clash",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-sd-clash",
+  "symptom": "Silent disco: two channels are both weak or silent",
+  "likely_cause": "Two transmitters are on the same channel and cancel each other",
+  "first_try": "Set each one to its own channel",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Silent Disco King HR20RFE guide",
+    "url": "https://sales.silentdiscoking.com/media/wysiwyg/Tom_HR20RFE_How_To_1_1.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-sd-cut",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-sd-cut",
+  "symptom": "Silent disco: sound cuts out at the far end",
+  "likely_cause": "Too far away, or something metal is in between",
+  "first_try": "Put the transmitter higher and nearer the middle",
+  "next_try": "Reseat its audio cable at both ends",
+  "sources": [
+   {
+    "title": "Silence: why is my silent disco audio cutting out",
+    "url": "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One maker gives about 50 yards indoors, and up to 500 yards outside in the best case. Another gives about 300 feet on its high setting."
+  ],
+  "other_causes": [
+   {
+    "cause": "The transmitter is on its low setting",
+    "how_to_tell": "It works close by only",
+    "what_to_do": "On Retekess sets, low reaches about 100 feet and high about 300"
+   }
+  ],
+  "more_to_try": [
+   "Turn the transmitter and headphones off for 10 to 15 seconds, then on again."
+  ],
+  "more_sources": [
+   "https://silenceactivations.com/support/setup-troubleshooting/why-is-my-silent-disco-audio-cutting-out/",
+   "https://retekess.com/blog/FAQ-for-Retekess-TA003-TA004-Silent-Disco-Headphones"
+  ]
+ }
+]

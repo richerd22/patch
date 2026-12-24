@@ -1,0 +1,156 @@
+[
+ {
+  "id": "odv-ge-co",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ge-co",
+  "what_you_see": "Generator in a tent, garage, doorway or under a window",
+  "risk": "Its exhaust has carbon monoxide. You cannot see or smell it, and it can kill in minutes",
+  "do_this": "Get everyone out to fresh air. It goes outside, far from doors, windows and vents",
+  "then": "Point the exhaust away from buildings too",
+  "sources": [
+   {
+    "title": "CPSC: portable generator safety alert",
+    "url": "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The gas builds up within minutes and stays for hours after the engine stops. Fans and open doors are not enough."
+  ],
+  "see_rows": [
+   "gn-indoors"
+  ],
+  "more_to_try": [
+   "One US university keeps generators 25 feet from any opening and 20 feet from exits and the crowd."
+  ],
+  "when_to_stop": [
+   "If anyone is weak, confused, passed out, short of breath or has chest or muscle pain, call your local emergency number. Do not go back in until you have medical advice."
+  ],
+  "more_sources": [
+   "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf",
+   "https://risk.uni.edu/generator-usage-and-safety",
+   "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
+  ]
+ },
+ {
+  "id": "odv-ge-sick",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ge-sick",
+  "what_you_see": "People near the generator feel dizzy, sick or weak",
+  "risk": "Carbon monoxide poisoning",
+  "do_this": "Go outside into fresh air and get medical advice as soon as you can. If someone is weak, confused, passed out, short of breath or has chest or muscle pain, call your local emergency number",
+  "then": "Do not go back in until you have that advice. The gas can stay for hours after the generator is off",
+  "sources": [
+   {
+    "title": "NHS: carbon monoxide poisoning",
+    "url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "CPSC: portable generator safety alert",
+    "url": "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-ge-fuel",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ge-fuel",
+  "what_you_see": "Someone is about to refuel a hot generator",
+  "risk": "Fuel spilled on hot engine parts can catch fire",
+  "do_this": "Stop them. Turn it off and let it cool first",
+  "then": "Fill it before the show. Many sites ban fuel cans",
+  "sources": [
+   {
+    "title": "CPSC: portable generator safety alert",
+    "url": "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of Northern Iowa: generator safety",
+    "url": "https://risk.uni.edu/generator-usage-and-safety",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sound On Sound: preparing your PA for outdoor gigs",
+    "url": "https://www.soundonsound.com/techniques/preparing-your-pa-outdoor-gigging",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "gn-stops",
+   "fx-fire"
+  ]
+ },
+ {
+  "id": "odv-ge-wet",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ge-wet",
+  "what_you_see": "Generator stands in the rain",
+  "risk": "A shock",
+  "do_this": "Do not touch it with wet hands. Get the person who runs it",
+  "then": "It runs outside under an open cover, on dry ground",
+  "sources": [
+   {
+    "title": "CPSC: portable generator safety alert",
+    "url": "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-ge-plug",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ge-plug",
+  "what_you_see": "Someone plans to feed a house or hall by plugging the generator into a wall socket",
+  "risk": "It can kill people working on the power lines, and neighbors",
+  "do_this": "Stop them",
+  "then": "Run leads made for outdoor use from the generator to the gear instead",
+  "sources": [
+   {
+    "title": "CPSC: portable generator safety alert",
+    "url": "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-ge-small",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ge-small",
+  "what_you_see": "Generator cuts out when the bass comes in",
+  "risk": "It is too small",
+  "do_this": "Turn down and unplug what you can",
+  "then": "Add up what the gear draws and use only 75 percent of what the generator gives. One sound engineer plans for twice the PA's output",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: portable power",
+    "url": "https://www.digitaldjtips.com/questions-dj-portable-power/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "gn-stops",
+   "gn-parallel",
+   "gn-noout"
+  ],
+  "more_to_try": [
+   "Size it for the whole rig: speakers, controller and laptop.",
+   "Rent from a reputable hire company. A qualified electrician checks the set-up before you use it."
+  ],
+  "more_sources": [
+   "https://www.digitaldjtips.com/questions-dj-portable-power/",
+   "https://www.soundonsound.com/techniques/running-open-air-concert"
+  ]
+ }
+]

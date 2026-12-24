@@ -1,0 +1,132 @@
+[
+ {
+  "id": "odv-pa-stand",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pa-stand",
+  "what_you_see": "People stand on the float with nothing to hold",
+  "risk": "They fall when it starts or stops",
+  "do_this": "Rails or handholds for each rider before it moves",
+  "then": "Nobody rides where they could fall under the wheels",
+  "sources": [
+   {
+    "title": "Salisbury: float safety guidelines",
+    "url": "https://res.cloudinary.com/simpleview/image/upload/v1/clients/salisbury/Float_Safety_Requirement_Guidelines_7c129fb3-d9c4-48f7-a101-56e84de02457.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "City of San Diego: parade and float requirements",
+    "url": "https://www.sandiego.gov/sites/default/files/legacy/specialevents/pdf/ParadeandFloatRequirements.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "on-lean"
+  ],
+  "more_to_try": [
+   "In one US set of parade rules, children sit down and have an adult with them the whole time."
+  ],
+  "when_to_stop": [
+   "Riders stay on while it moves."
+  ],
+  "more_sources": [
+   "https://res.cloudinary.com/simpleview/image/upload/v1/clients/salisbury/Float_Safety_Requirement_Guidelines_7c129fb3-d9c4-48f7-a101-56e84de02457.pdf"
+  ]
+ },
+ {
+  "id": "odv-pa-blind",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pa-blind",
+  "what_you_see": "Speakers or decoration block the driver's view",
+  "risk": "They cannot see people beside the wheels",
+  "do_this": "Move them, or use a spotter who can see",
+  "then": "Give the driver and the riders a way to talk",
+  "sources": [
+   {
+    "title": "Salisbury: float safety guidelines",
+    "url": "https://res.cloudinary.com/simpleview/image/upload/v1/clients/salisbury/Float_Safety_Requirement_Guidelines_7c129fb3-d9c4-48f7-a101-56e84de02457.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-pa-gen",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pa-gen",
+  "what_you_see": "Generator on the float next to paper or fabric",
+  "risk": "Fire and fumes",
+  "do_this": "Fix it down with a clear gap all round. No riders in the same closed space",
+  "then": "Parade rules differ, so ask first if a generator is allowed",
+  "sources": [
+   {
+    "title": "Salisbury: float safety guidelines",
+    "url": "https://res.cloudinary.com/simpleview/image/upload/v1/clients/salisbury/Float_Safety_Requirement_Guidelines_7c129fb3-d9c4-48f7-a101-56e84de02457.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "City of San Diego: parade and float requirements",
+    "url": "https://www.sandiego.gov/sites/default/files/legacy/specialevents/pdf/ParadeandFloatRequirements.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "gn-indoors",
+   "gn-earth"
+  ],
+  "more_to_try": [
+   "One US set of parade rules asks for 12 inches of clear space all round. Another wants a second extinguisher beside a gasoline generator."
+  ],
+  "when_to_stop": [
+   "The driver's cab needs fresh air so exhaust cannot build up in it."
+  ],
+  "more_sources": [
+   "https://res.cloudinary.com/simpleview/image/upload/v1/clients/salisbury/Float_Safety_Requirement_Guidelines_7c129fb3-d9c4-48f7-a101-56e84de02457.pdf",
+   "https://www.sandiego.gov/sites/default/files/legacy/specialevents/pdf/ParadeandFloatRequirements.pdf"
+  ]
+ },
+ {
+  "id": "odv-pa-closure",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pa-closure",
+  "what_you_see": "Cars still come down the street during the party",
+  "risk": "The road was never closed",
+  "do_this": "Get people off the road and turn the music down",
+  "then": "In Great Britain, almost always only the police or people they direct may stop traffic. The council grants the closure",
+  "sources": [
+   {
+    "title": "HSE: Vehicles and transport at events",
+    "url": "https://www.hse.gov.uk/event-safety/transport.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: Organising a street party",
+    "url": "https://www.gov.uk/organise-street-party",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-pa-reverse",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pa-reverse",
+  "what_you_see": "Van backs up through people",
+  "risk": "Someone gets hit. Moving vehicles kill and injure people at work",
+  "do_this": "Stop the van. One trained person guides it, everyone else stands clear",
+  "then": "Finish all van moves before doors",
+  "sources": [
+   {
+    "title": "HSE: Vehicles and transport at events",
+    "url": "https://www.hse.gov.uk/event-safety/transport.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Plan a one-way route so there is less backing up, and plan how ambulances get in and out."
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/event-safety/transport.htm"
+  ]
+ }
+]

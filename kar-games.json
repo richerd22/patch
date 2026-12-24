@@ -1,0 +1,190 @@
+[
+ {
+  "id": "kar-gm-lag",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-gm-lag",
+  "symptom": "Players say the game reacts late on a Samsung TV",
+  "likely_cause": "The TV is working on the picture first",
+  "first_try": "Turn on Game Mode in the TV settings",
+  "next_try": "If it is not offered, try another HDMI socket",
+  "sources": [
+   {
+    "title": "Samsung: Game Mode settings",
+    "url": "https://www.samsung.com/ae/support/tv-audio-video/game-mode-settings-on-your-samsung-tv",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Game Mode cuts the time between the controller and the screen. Some sets turn it on by themselves when they see a console."
+  ],
+  "other_causes": [
+   {
+    "cause": "The TV's software is old",
+    "how_to_tell": "Game Mode does not come on by itself",
+    "what_to_do": "Update the TV before the event"
+   }
+  ],
+  "see_rows": [
+   "kar-tv-late"
+  ],
+  "more_sources": [
+   "https://www.samsung.com/ae/support/tv-audio-video/game-mode-settings-on-your-samsung-tv"
+  ]
+ },
+ {
+  "id": "kar-gm-ps5",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-gm-ps5",
+  "symptom": "PlayStation 5 is black in the capture card or stream",
+  "likely_cause": "HDCP copy protection is on",
+  "first_try": "Plug it straight into a TV, go to Settings, System, HDMI and turn HDCP off",
+  "next_try": "Then connect the capture card",
+  "sources": [
+   {
+    "title": "Elgato: 4K S with PS5",
+    "url": "https://www.elgato.com/us/en/explorer/products/capture/how-to-set-up-game-capture-4k-s-with-playstation-5-and-playstation-5-pro/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "HDCP stops copying. While it is on, a capture card gets no picture. The setting can only be changed on a TV, because the card shows nothing."
+  ],
+  "see_rows": [
+   "vi-hdcp",
+   "vs-sw-hdcp"
+  ],
+  "more_sources": [
+   "https://www.elgato.com/us/en/explorer/products/capture/how-to-set-up-game-capture-4k-s-with-playstation-5-and-playstation-5-pro/"
+  ]
+ },
+ {
+  "id": "kar-gm-ps5snd",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-gm-ps5snd",
+  "symptom": "PlayStation 5 picture is in the stream, game sound is gone",
+  "likely_cause": "A headset is plugged into the controller, and it takes all the sound",
+  "first_try": "Unplug the headset from the controller",
+  "next_try": "Plug it into the streaming computer",
+  "sources": [
+   {
+    "title": "Elgato: 4K S with PS5",
+    "url": "https://www.elgato.com/us/en/explorer/products/capture/how-to-set-up-game-capture-4k-s-with-playstation-5-and-playstation-5-pro/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-gm-switch",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-gm-switch",
+  "symptom": "Nintendo Switch is in the dock, TV is blank",
+  "likely_cause": "The dock, the adapter or something in between",
+  "first_try": "Unplug the dock and adapter for 30 seconds, then plug the HDMI cable straight into the TV",
+  "next_try": "Take out splitters and sound bars. Try another cable and TV socket",
+  "sources": [
+   {
+    "title": "Nintendo Support: Switch, no image on the TV",
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/22264/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "kar-gm-lite",
+   "kar-gm-switch2"
+  ],
+  "more_to_try": [
+   "Test the adapter alone. Plug it straight into the console, not through the dock, and see if the console turns on.",
+   "Use a wall socket, not a power strip, while you test.",
+   "Take off any case before you put the console in the dock."
+  ],
+  "more_sources": [
+   "https://en-americas-support.nintendo.com/app/answers/detail/a_id/22264/"
+  ]
+ },
+ {
+  "id": "kar-gm-lite",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-gm-lite",
+  "symptom": "A Switch Lite will not show on the TV",
+  "likely_cause": "That model has no TV mode",
+  "first_try": "Use another Switch",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Nintendo Support: Switch, no image on the TV",
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/22264/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-gm-switch2",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-gm-switch2",
+  "symptom": "Switch 2 charges in the dock, no picture on the TV",
+  "likely_cause": "It is on the power adapter of the older Switch, model HAC-002",
+  "first_try": "Use the Switch 2 adapter",
+  "next_try": "Another adapter has to meet the power needs printed on the Switch 2 box",
+  "sources": [
+   {
+    "title": "Nintendo Support: Switch 2, no image on the TV",
+    "url": "https://nintendo.com/au/support/articles/blank-screen-or-no-image-displayed-on-the-tv-on-nintendo-switch-2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-gm-xbox",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-gm-xbox",
+  "symptom": "Xbox Series X is on, screen is black on this TV",
+  "likely_cause": "It is sending a picture the TV cannot show",
+  "first_try": "Try another HDMI cable, then another socket on the TV",
+  "next_try": "Start it in low resolution, then set the picture to match the TV",
+  "sources": [
+   {
+    "title": "iFixit: Xbox Series X black screen",
+    "url": "https://www.ifixit.com/Wiki/Xbox_Series_X_Black_Screen",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "iFixit lists the HDMI cable, the TV's socket and a video setting the screen cannot show."
+  ],
+  "see_rows": [
+   "vi-hdcp"
+  ],
+  "more_to_try": [
+   "Low resolution start: take the disc out, hold the power button for 10 seconds, then hold power and eject until the second beep.",
+   "Then go to Settings, General, TV & Display Options, Video Modes and pick what the TV can show."
+  ],
+  "more_sources": [
+   "https://www.ifixit.com/Wiki/Xbox_Series_X_Black_Screen"
+  ]
+ },
+ {
+  "id": "kar-gm-joy",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-gm-joy",
+  "symptom": "Joy-Con controllers keep dropping, original Switch",
+  "likely_cause": "The console is behind the TV, under metal or near other wireless gear",
+  "first_try": "Move the console into the open, four feet or more from other wireless gear",
+  "next_try": "Update the console and the controllers. If only one drops, that one needs repair",
+  "sources": [
+   {
+    "title": "Nintendo: Joy-Con repeatedly connects and disconnects",
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/26324",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "kar-gm-switch"
+  ],
+  "more_to_try": [
+   "Swap in another Joy-Con. If the new one stays connected, the first one is the problem."
+  ],
+  "more_sources": [
+   "https://en-americas-support.nintendo.com/app/answers/detail/a_id/26324"
+  ]
+ }
+]

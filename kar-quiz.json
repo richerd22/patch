@@ -1,0 +1,213 @@
+[
+ {
+  "id": "kar-qz-hear",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-qz-hear",
+  "symptom": "Teams keep shouting that they cannot hear the question",
+  "likely_cause": "The host talks too fast, or too far from the mic",
+  "first_try": "Mic close to the mouth, slower than feels natural. Read every question twice",
+  "next_try": "One quiz supplier says rooms over 600 square feet need a proper PA",
+  "sources": [
+   {
+    "title": "PubQS: 10 tips for a quiz master",
+    "url": "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Morning Advertiser: How to host a quiz night",
+    "url": "https://www.morningadvertiser.co.uk/Article/2013/10/21/How-to-host-a-quiz-night/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Bar noise covers the consonants, and those carry the words."
+  ],
+  "see_rows": [
+   "kar-sg-quiet",
+   "kar-co-boom"
+  ],
+  "more_to_try": [
+   "Pause between the question and the answer choices.",
+   "Test the mic while you set up. Pubs are hard rooms to hear in."
+  ],
+  "more_sources": [
+   "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/",
+   "https://pubquiz-ccj.pages.dev/blog/how-to-run-a-pub-quiz/"
+  ]
+ },
+ {
+  "id": "kar-qz-dead",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-qz-dead",
+  "symptom": "Quiz drags and people leave",
+  "likely_cause": "Marking takes too long",
+  "first_try": "Give the marking to someone else. Keep the gap between rounds under two minutes",
+  "next_try": "If you fall behind, read out the scores every two rounds",
+  "sources": [
+   {
+    "title": "PubQS: 10 tips for a quiz master",
+    "url": "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "kar-qz-argue"
+  ],
+  "more_to_try": [
+   "Collect the sheets after every round, so the marking never piles up.",
+   "Have the next round's questions open and water beside you before you start."
+  ],
+  "more_sources": [
+   "https://pubquiz-ccj.pages.dev/blog/how-to-run-a-pub-quiz/",
+   "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/"
+  ]
+ },
+ {
+  "id": "kar-qz-argue",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-qz-argue",
+  "symptom": "A team says your answer is wrong",
+  "likely_cause": "The question had two right answers, or your source is off",
+  "first_try": "Check a second source, say what you decided and move on",
+  "next_try": "If you cannot check it, drop the question and give every team the point",
+  "sources": [
+   {
+    "title": "PubQS: 10 tips for a quiz master",
+    "url": "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PubQS: how to run a pub quiz",
+    "url": "https://pubquiz-ccj.pages.dev/blog/how-to-run-a-pub-quiz/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "more_to_try": [
+   "Decide before the night which other answers count, such as a surname alone, and use the same rule for every team.",
+   "If you were wrong, say so on the mic and change the scores."
+  ],
+  "more_sources": [
+   "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/"
+  ]
+ },
+ {
+  "id": "kar-qz-phones",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-qz-phones",
+  "symptom": "Teams look up answers on their phones",
+  "likely_cause": "No rule was given at the start",
+  "first_try": "Say the rule before question one. Phones off the tables",
+  "next_try": "Walk round the room. Have a quiet word, no public shaming",
+  "sources": [
+   {
+    "title": "PubQS: 10 tips for a quiz master",
+    "url": "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-qz-screen",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-qz-screen",
+  "symptom": "Projector or screen dies during the picture round",
+  "likely_cause": "The round was only on the screen",
+  "first_try": "Keep a printed copy. Hand it out with the pictures numbered",
+  "next_try": "Next time hand the pictures out early in the night",
+  "sources": [
+   {
+    "title": "PubQS: 10 tips for a quiz master",
+    "url": "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "kar-wd-machine",
+   "vi-hdcp"
+  ],
+  "more_to_try": [
+   "Bring a printed answer key for the person who marks, and a charger for the laptop."
+  ],
+  "more_sources": [
+   "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/"
+  ]
+ },
+ {
+  "id": "kar-qz-tie",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-qz-tie",
+  "symptom": "Two teams finish level",
+  "likely_cause": "No tie-breaker was ready",
+  "first_try": "Ask one question where the nearest number wins",
+  "next_try": "Say at the start how ties are settled",
+  "sources": [
+   {
+    "title": "PubQS: 10 tips for a quiz master",
+    "url": "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-bg-pace",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-bg-pace",
+  "symptom": "Bingo players shout that you are going too fast",
+  "likely_cause": "The caller is ahead of the room",
+  "first_try": "Slow down. Games also speed up near the end, so watch faces",
+  "next_try": "Say the digits and then the number: six and three, sixty-three",
+  "sources": [
+   {
+    "title": "Arrow International: the bingo caller",
+    "url": "https://blog.arrowinternational.com/manage-your-bingo-hall-effectively-part-1-the-caller",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PTA+: bingo event step by step",
+    "url": "https://pta.co.uk/advice-hub/how-to-guides/step-by-step-bingo-event/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-bg-law",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-bg-law",
+  "symptom": "Nobody knows if the bingo night needs a license",
+  "likely_cause": "Gambling law, and it is different in each country",
+  "first_try": "Ask the gambling regulator where you are",
+  "next_try": "See the note under this table for Great Britain",
+  "sources": [
+   {
+    "title": "GOV.UK: The can do guide to organising voluntary events",
+    "url": "https://www.gov.uk/government/publications/can-do-guide-for-organisers-of-voluntary-events/the-can-do-guide-to-organising-and-running-voluntary-and-community-events",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-rf-early",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-rf-early",
+  "symptom": "Raffle tickets are being sold online before the night, Great Britain",
+  "likely_cause": "Raffles at events may only sell tickets there and then",
+  "first_try": "Stop the online sale. Sell at the event while it runs",
+  "next_try": "For sales before the day, another type of lottery and a registration may be needed",
+  "sources": [
+   {
+    "title": "Gambling Commission: raffles at events",
+    "url": "https://www.gamblingcommission.gov.uk/public-and-players/guide/page/how-to-run-a-fundraiser-with-lotteries-or-raffles-at-events",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Gambling Commission: types of lottery",
+    "url": "https://www.gamblingcommission.gov.uk/public-and-players/print/types-of-lotteries-and-their-regulations",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

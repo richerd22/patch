@@ -1,0 +1,380 @@
+[
+ {
+  "id": "kar-sg-quiet",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-quiet",
+  "symptom": "Nobody can hear the singer over the track",
+  "likely_cause": "The music is too loud for the mic",
+  "first_try": "Turn the music down at the phone, laptop or music fader",
+  "next_try": "Then raise the mic. On many karaoke speakers it has its own control",
+  "sources": [
+   {
+    "title": "Numark Sing Master user guide",
+    "url": "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony: Singing karaoke",
+    "url": "https://helpguide.sony.net/has/mhc-v73d/v1/en/contents/TP0002736298.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The mic is competing with the track. Numark's advice for its karaoke speaker is to turn the music down."
+  ],
+  "other_causes": [
+   {
+    "cause": "The singer holds the mic away from the mouth",
+    "how_to_tell": "It gets louder when they bring it in",
+    "what_to_do": "Show them once, before the song"
+   }
+  ],
+  "see_rows": [
+   "mi-cup",
+   "kar-sg-howl",
+   "kar-qz-hear"
+  ],
+  "when_to_stop": [
+   "If the mic howls when you raise it, go back down. Turn the music down instead."
+  ],
+  "more_sources": [
+   "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+   "https://pubquiz-ccj.pages.dev/blog/pub-quiz-master-tips/"
+  ]
+ },
+ {
+  "id": "kar-sg-howl",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-howl",
+  "symptom": "Karaoke mic squeals when a singer walks to the front",
+  "likely_cause": "The mic is pointing at the speaker, or is too close to it",
+  "first_try": "Move the singer behind the line of the speakers and turn the mic away",
+  "next_try": "Lower the mic, then the echo",
+  "sources": [
+   {
+    "title": "Numark Sing Master user guide",
+    "url": "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony: Singing karaoke",
+    "url": "https://helpguide.sony.net/has/mhc-v73d/v1/en/contents/TP0002736298.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sound from the speaker goes into the mic and round again. Closer and louder makes it worse."
+  ],
+  "see_rows": [
+   "mi-feedback",
+   "mi-cup",
+   "kar-sg-dip",
+   "kar-sg-off"
+  ],
+  "more_to_try": [
+   "Numark says to keep the mic away from the front of the speaker, and warns that the howl can do damage.",
+   "On the Sony MHC-V73D the maker's order is: move the mic away, turn it another way, lower the mic level, lower the echo."
+  ],
+  "more_sources": [
+   "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+   "https://www.manualsdir.com/manuals/808912/curtis-skar122bt.html?page=9",
+   "https://helpguide.sony.net/has/mhc-v73d/v1/en/contents/TP0002736298.html"
+  ]
+ },
+ {
+  "id": "kar-sg-dip",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-dip",
+  "symptom": "Sony MHC-V73D: mic goes quiet for a few seconds after a squeal",
+  "likely_cause": "The speaker turned the mic down by itself to stop the howl",
+  "first_try": "Move the mic away from the speaker and turn it another way",
+  "next_try": "Press MIC LEVEL - a few times",
+  "sources": [
+   {
+    "title": "Sony: Singing karaoke",
+    "url": "https://helpguide.sony.net/has/mhc-v73d/v1/en/contents/TP0002736298.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sony built this in. When it hears howling it lowers the mic for a few seconds."
+  ],
+  "other_causes": [
+   {
+    "cause": "Someone turned down the mic level",
+    "how_to_tell": "It does not come back after a few seconds",
+    "what_to_do": "Press MIC LEVEL +"
+   }
+  ],
+  "see_rows": [
+   "kar-sg-howl"
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/has/mhc-v73d/v1/en/contents/TP0002736298.html"
+  ]
+ },
+ {
+  "id": "kar-sg-off",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-off",
+  "symptom": "Sony ULT FIELD 7 switched off when the mic howled",
+  "likely_cause": "It protected itself",
+  "first_try": "Unplug it from the wall, wait a while, then turn it on again",
+  "next_try": "Keep the mic away from the speaker and the volume lower",
+  "sources": [
+   {
+    "title": "Sony: There is acoustic feedback",
+    "url": "https://helpguide.sony.net/speaker/7858/v1/en/contents/TP1001285992.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Sony says a mic close to this speaker can howl, and at some volumes the speaker may then shut itself off to protect itself."
+  ],
+  "see_rows": [
+   "kar-sg-howl",
+   "bs-prot"
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/speaker/7858/v1/en/contents/TP1001285992.html"
+  ]
+ },
+ {
+  "id": "kar-sg-dist",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-dist",
+  "symptom": "Loud singer sounds harsh and broken up",
+  "likely_cause": "The mic level is too high",
+  "first_try": "Turn the mic level down",
+  "next_try": "On a Numark Sing Master, bring the master down too",
+  "sources": [
+   {
+    "title": "Sony: Singing karaoke",
+    "url": "https://helpguide.sony.net/has/mhc-v73d/v1/en/contents/TP0002736298.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Numark Sing Master user guide",
+    "url": "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A very loud voice overloads the mic input. Sony says to lower the mic level. Numark says to lower the source or the mic, then the master."
+  ],
+  "see_rows": [
+   "mi-distort",
+   "mi-cup"
+  ],
+  "more_sources": [
+   "https://helpguide.sony.net/has/mhc-v73d/v1/en/contents/TP0002736298.html",
+   "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf"
+  ]
+ },
+ {
+  "id": "kar-sg-duet",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-duet",
+  "symptom": "One knob moves both duet mics, Gear4music karaoke speaker with four mic sockets",
+  "likely_cause": "One knob is for mics 1 and 3, the other for 2 and 4",
+  "first_try": "Plug the two singers into MIC 1 and MIC 2",
+  "next_try": "Now each voice has its own knob",
+  "sources": [
+   {
+    "title": "Gear4music: karaoke machine EKS468BT user manual",
+    "url": "https://r2.gear4music.com/media/80/805967/download_805967.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On this speaker, model EKS468BT, the knobs are printed MIC 1 & 3 VOLUME and MIC 2 & 4 VOLUME."
+  ],
+  "see_rows": [
+   "kar-sg-duet2"
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/80/805967/download_805967.pdf"
+  ]
+ },
+ {
+  "id": "kar-sg-duet2",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-duet2",
+  "symptom": "Duet on a Numark Sing Master: one voice is louder and the dial moves both",
+  "likely_cause": "There is one mic dial for both sockets",
+  "first_try": "Set the dial for the quieter voice and ask the louder one to hold back",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark Sing Master user guide",
+    "url": "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-sg-voice",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-voice",
+  "symptom": "Voice comes out as a robot, a baby or the wrong gender",
+  "likely_cause": "A voice effect is on",
+  "first_try": "Numark Sing Master: press Voice Effect On/Off. Gear4music speaker: press VOICE until it says OFF",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Numark Sing Master user guide",
+    "url": "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Gear4music: karaoke machine EKS468BT user manual",
+    "url": "https://r2.gear4music.com/media/80/805967/download_805967.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-sg-echo",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-echo",
+  "symptom": "Too much echo, words are lost",
+  "likely_cause": "The echo is turned up",
+  "first_try": "Turn the ECHO knob down, or press MIC ECHO",
+  "next_try": "Less echo also helps when the mic howls",
+  "sources": [
+   {
+    "title": "Gear4music: karaoke machine EKS468BT user manual",
+    "url": "https://r2.gear4music.com/media/80/805967/download_805967.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sony: Singing karaoke",
+    "url": "https://helpguide.sony.net/has/mhc-v73d/v1/en/contents/TP0002736298.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-sg-key",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-key",
+  "symptom": "Song is too high or too low for the singer",
+  "likely_cause": "It is in the key of the record",
+  "first_try": "Move the key up or down in the app, one step at a time",
+  "next_try": "Small moves sound better. Siglos says more than 5 steps may hurt the sound",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: adding singers",
+    "url": "https://powerkaraoke.com/help/siglospro/idh_adding_singers.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "KaraFun: dual screen",
+    "url": "https://www.karafun.com/blog/766-tip-of-the-month-dual-screen.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Tracks are made in one key and voices differ. Karaoke apps can move the key without changing the speed."
+  ],
+  "see_rows": [
+   "kar-sg-midi"
+  ],
+  "more_to_try": [
+   "Siglos moves up to 12 steps up or down. It says real voices on the track suffer more than instruments do.",
+   "In Siglos you can save the key with the singer when you add the song.",
+   "The Gear4music speaker has KEY+ and KEY- buttons, up to 12 levels each."
+  ],
+  "more_sources": [
+   "https://www.powerkaraoke.com/help/siglospro/idh_playing.html",
+   "https://www.karafun.com/blog/766-tip-of-the-month-dual-screen.html",
+   "https://powerkaraoke.com/help/siglospro/idh_adding_singers.html",
+   "https://r2.gear4music.com/media/80/805967/download_805967.pdf"
+  ]
+ },
+ {
+  "id": "kar-sg-midi",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-midi",
+  "symptom": "Key slider does nothing in Siglos",
+  "likely_cause": "The song is a MIDI karaoke file",
+  "first_try": "Find the same song as CDG or video",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: playing",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_playing.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-sg-lead",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-lead",
+  "symptom": "The original singer is on the track",
+  "likely_cause": "It is a multiplex track: one version with the lead voice, one without",
+  "first_try": "Siglos: move the Multiplex slider. PCDJ Karaoki: press L or R by the deck",
+  "next_try": "Karaoki shows those buttons only in stand-alone mode, and remembers them for that song",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: playing",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_playing.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Multiplex discs carry the song twice, once with the lead voice to learn from and once without."
+  ],
+  "see_rows": [
+   "kar-rt-find"
+  ],
+  "more_sources": [
+   "https://www.powerkaraoke.com/help/siglospro/idh_playing.html"
+  ]
+ },
+ {
+  "id": "kar-sg-dead",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-sg-dead",
+  "symptom": "Karaoke mic is silent",
+  "likely_cause": "Its switch is off, its level is down or the plug is not fully in",
+  "first_try": "Slide the switch on the mic to on",
+  "next_try": "Turn the mic level up and push the plug all the way in",
+  "sources": [
+   {
+    "title": "Numark Sing Master user guide",
+    "url": "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Curtis SKAR122BT karaoke machine: troubleshooting (manual copy)",
+    "url": "https://www.manualsdir.com/manuals/808912/curtis-skar122bt.html?page=9",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One karaoke machine maker lists exactly three causes: the mic is off, its volume is down, its plug is loose."
+  ],
+  "see_rows": [
+   "mi-wl-batt",
+   "mi-wl-nolink"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/808912/curtis-skar122bt.html?page=9"
+  ]
+ }
+]

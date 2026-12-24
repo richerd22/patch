@@ -1,0 +1,196 @@
+@aft-hot-lamp
+why: Robe tells you to turn the lamp off before you switch off the light, so it can cool for a while first. {=}
+also: It is an LED light and still hot :: The label or manual says LED :: Wait at least 10 minutes. The Martin Atomic 3000 LED can reach 80 C (176 F) {mv-atomled}
+fix: Do not switch the lamp on and off in short cycles while you decide. Robe says that shortens its life. {=}
+fix: Do not lift it by the head. Robe says so for the Esprite and Forte. Use the handles. {mv-resp mv-rforte}
+see: aft-hot-carry on-cl-amps
+
+@aft-hot-carry
+why: Both manuals tell you never to touch the lamp with bare hands and never to move the light until the lamp has cooled. {=}
+also: Oil from fingers on the lamp :: Somebody handled it bare-handed :: It shortens the life of the lamp. Leave lamp changes to whoever services the lights {=}
+fix: Avoid switching these lights on and off again in short intervals. {=}
+see: aft-hot-lamp
+
+@aft-proj-fan
+why: After power off the light flashes orange, the light source shuts down and the fans run on for about 90 seconds. {=}
+also: It is still cooling when you want it back on :: The fans run again after you press power :: Wait until the fans stop and the light is steady orange, then press power {=}
+see: aft-proj-lamp
+
+@aft-fog-leak
+why: Both manuals say to drain the machine before it is moved. {=}
+fix: Do not store the DNG-250's fluid where someone could drink it. Antari says it may harm you if swallowed. {fx-dng}
+see: aft-ice-left
+
+@aft-gas-tank
+why: MagicFX tells the crew to check the pressure on the tank before every trip. {=}
+stop: Do not move it, lift it or load it while the meter shows pressure. MagicFX warns of death or serious injury. Get the person trained on it. {=}
+
+@aft-laser-car
+why: High temperatures could seriously damage it, says Kvant. {=}
+also: It comes from the cold into a warm room :: Water can form on it and inside :: See the row on gear from the cold before you switch it on {=}
+stop: Do not open the case. The inside is for the maker. {=}
+see: on-cold-in
+
+@aft-hi-stick
+why: rekordbox takes the history off the stick by itself only if that is switched on. {sw2-rb-man}
+also: Automatic import is off :: Nothing new under Histories :: Preferences, DJ System, Device, History, then tick Import the play history automatically {sw2-rb-man}
+also: Lists disappear from the stick :: They are gone after you plugged it in at home :: Same page. Delete from the device after importing the play history is ticked {sw2-rb-man}
+fix: On the laptop, laptop sets are named HISTORY with the date and sets played over LINK EXPORT are named LINK HISTORY. {sw2-rb-man}
+see: aft-hi-short aft-hi-borrow
+
+@aft-hi-tr
+why: Traktor saves the list as a file when you close it, then starts with an empty one. {=}
+fix: On Windows look in My Documents, Native Instruments, Traktor, History. On a Mac look in your user folder, Native Instruments, Traktor, History. {=}
+see: sw2-history
+
+@aft-hi-se
+why: Each session is logged. The panel lets you view it, edit it and export it. {=}
+also: The set did not go to the website :: You picked another format :: Choose Serato Playlists as the format. It warns you, then opens the page where you can check the list before you post it {=}
+fix: Turn off Wi-Fi while you play. Serato says exporting online during a set can cause USB dropouts. {=}
+
+@aft-fi-del
+why: Deleting usually removes only the entry for the file. The data stays until something new is written over it. {=}
+also: There is a copy already :: Look on the other card, the laptop and the cloud :: Use that and leave the card alone {=}
+also: The card was used after the deletion :: New photos or recordings on it :: Some files may open, others will be damaged. Preview before you restore {=}
+fix: Put the recovery app on the computer, never on the card. {=}
+fix: Start with a quick scan. If it finds too little, run the deep scan. {=}
+fix: Never save the recovered files to the same card. {=}
+stop: If the files cannot be replaced and the scan finds nothing, stop and ask a recovery company. It is expensive and nothing is certain. {=}
+see: aft-fi-fmt aft-fi-win
+
+@aft-fi-fmt
+why: After a quick format with nothing new written, Lexar rates the chance as moderate. After a full format it rates it as low. {=}
+also: The camera did a secure format :: You picked a secure format option :: That writes zeros over everything. The files are gone {=}
+see: aft-fi-del
+
+@aft-fi-ask
+why: An app that reads the card block by block does not need the file list. That is why a scan can work where the computer sees nothing. {aft-lexar}
+also: The card is physically broken :: Bent, cracked, wet or burned :: No app can help. See the row on a dead card {aft-lexar}
+also: On Windows, the stick is one of your own and you have a copy :: Nothing on it matters :: Format it with the SD Association's tool. It wipes the card {aft-sdassoc}
+see: aft-fi-del aft-fi-dead
+
+@aft-fi-win
+why: Microsoft says the space of a deleted file is only marked as free, so the data can still be there. {=}
+also: You are saving to the same drive :: Source and destination letters match :: They must differ. Pick another drive {=}
+also: The drive is NTFS, not a card :: Right-click it, Properties :: Deleted a short while ago: use /regular. Otherwise /extensive {=}
+fix: To look for one kind of file, add /n and a pattern, for example /n *.wav. {=}
+fix: Type Y to start and press Ctrl and C to stop. A big drive takes a while. {=}
+fix: Use the computer as little as you can until it is done. {=}
+
+@aft-fi-mac
+why: Disk Utility checks and repairs the formatting and folder structure. It cannot find or fix every problem. {=}
+also: The drive is failing :: Disk Utility says it is about to fail :: Copy what you can and replace it. It cannot be repaired {=}
+see: aft-fi-del
+
+@aft-fi-aud
+why: The tools rebuild the project from what is still readable in the file. {=}
+also: You are on a Mac :: Audacity's tools do not run there yet :: Do the repair on a Windows or Linux computer {=}
+fix: The first tool to try drops the autosave. The second rebuilds the whole file and takes longer. Follow Audacity's page line by line. {=}
+fix: A message that the file was not saved properly is normal the first time you open the rescued project. {=}
+see: ms-rec-crash
+
+@aft-dn-claim
+why: Claims hit the video. They do not usually affect your channel. {=}
+also: It is a strike, not a claim :: The Restrictions column says Copyright - Takedown :: See the row on strikes {=}
+also: Blocked in one country only :: Friends abroad can see it, or the other way round :: The owner can choose per country. Nothing is broken {=}
+fix: Muting, cutting or replacing the claimed part clears the claim without a new upload. {=}
+see: aft-dn-cut aft-dn-strike ov-mu-yt
+
+@aft-dn-cut
+why: Cutting out all of the claimed part removes the claim by itself. If some of it stays, so does the claim. {=}
+fix: Replace song swaps in a track from YouTube's Audio Library. {=}
+fix: Erase song can mute the song only, or all the sound in that part. {=}
+see: aft-dn-claim
+
+@aft-dn-disp
+why: The dispute goes to the person who made the claim, not to YouTube. {=}
+also: They agree, or say nothing for 30 days :: The claim goes away :: Nothing more to do {=}
+also: They say no :: The claim is put back :: You may be able to appeal {=}
+stop: They can also send a legal removal request. If it is valid, the video goes and your channel gets a strike. Repeated false disputes can bring penalties. {=}
+see: aft-dn-strike
+
+@aft-dn-strike
+why: A strike means a legal request to remove the video looked valid to YouTube. {=}
+also: The request was only scheduled :: The email from YouTube says so :: You have 7 days to delete the video and avoid the strike {=}
+also: The owner made a mistake :: You have the rights :: Ask them to take the request back, or send a counter notification {=}
+stop: At three strikes in 90 days the account and channels tied to it can be closed, and you may not open new ones. {=}
+see: aft-dn-disp
+
+@aft-mo-late
+why: In the UK and the EU the law sets a date when nobody agreed one: 30 days. {=}
+also: They are waiting for a corrected invoice :: They wrote that something is missing :: Check it against the invoice row and send it again {aft-ukinv}
+fix: UK: if you add interest, send a new invoice with it on. {aft-uklate2}
+fix: EU: send an invoice with the interest and the flat fee on it. {aft-euyour}
+stop: Still nothing? A small claim is the next step in many places. In South Africa you must send a letter of demand first. {aft-ukmcol aft-zasmall}
+see: aft-lf-uk aft-lf-eu aft-mo-inv
+
+@aft-mo-word
+why: The Danish artists' union and a UK gig site both say a spoken deal can bind. Both say it is hard to prove. {=}
+fix: Put these in the next one: names and contacts, address, date, load-in, soundcheck and set times, fee, how and when it is paid, and who cancels under what terms. {aft-lmmcon}
+fix: Add who may record the night and who owns the recording. {aft-lmmcon}
+see: aft-mo-cancel aft-mo-dep
+
+@aft-mo-cancel
+why: The union says an artist gets the full agreed fee if the promoter cancels without good reason. {=}
+also: Illness or something nobody controls :: The contract names it :: It may count as a fair reason. Each contract is judged by itself {=}
+stop: If a lot of money is at stake, ask your union or a lawyer before you answer. {aft-lmmcon}
+see: aft-mo-word aft-mo-dep
+
+@aft-dm-dent
+why: A claim needs proof. One US insurer lists photos, police reports and other papers. {aft-inscan}
+also: It is wear, not an accident :: Rust, fading, a part that just stopped :: One US policy does not cover those {aft-insexc}
+also: One of a pair is broken :: One speaker of two :: One US insurer may pay for that one only {aft-insexc}
+fix: Keep a copy of the claim and everything you sent with it. {aft-inscan}
+stop: A cracked case, a bent plug or a cut cable: leave it unplugged until a competent person has checked it. {hse-inde}
+see: aft-dm-serial pp-stolen
+
+@aft-rm-injury
+why: Employers and people in charge of work premises must keep records of reportable injuries. {aft-ridwhat}
+also: A guest was taken to hospital :: Not staff :: In Great Britain that can be reportable too {aft-ridwhen}
+see: aft-rm-riddor aft-rm-osha pp-bleed
+
+@aft-rm-glass
+why: Most cuts can be treated at home. Some need a professional, because of infection or because they are serious. {=}
+fix: If blood comes through, put another cloth on top and keep pressing. {=}
+fix: Once it has stopped, rinse it with bottled or tap water, pat it dry and cover it. {=}
+stop: Call your local emergency number or go to emergency care if: you cannot stop the bleeding, blood comes out in spurts and is bright red, you lose feeling near the wound or have trouble moving it, it is a bad cut on the palm, it is very large or deep, or something is stuck in it. {=}
+see: pp-bleed
+
+@aft-rm-fake
+why: Google does not get involved in arguments between a business and a guest. {=}
+also: Somebody wants money to take bad reviews down :: A message with a threat :: That is a known scam. Google has a separate form for it {=}
+fix: You can see how it is going in the Reviews Management Tool. {=}
+see: aft-rm-review
+
+@aft-dr-tired
+why: Up at 10 in the morning and driving at 3 at night is 17 hours awake. {aft-ccohsdr}
+also: You also drank :: Even a little :: Do not drive. Alcohol disturbs the sleep you get later too {aft-ccohsdr}
+fix: Ask someone to drive you, share a car, or find a room close by. {aft-nioshcaf}
+stop: If you are very sleepy, do not drive. {aft-nioshcaf}
+see: aft-dr-sign aft-dr-drink
+
+@aft-dr-sign
+why: Other signs: blinking a lot, wandering thoughts, not remembering the last few miles, hitting the rumble strip. {aft-otsdr}
+fix: A nap of half an hour does more than a half-hour coffee stop, says Georgia's driver manual. {aft-gadr}
+stop: No safe place to stop on a UK motorway? The hard shoulder and emergency areas are not for resting. {aft-hcode}
+see: aft-dr-tired
+
+@aft-bo-back
+why: A common cause is an injury like a pulled muscle. It is not always clear what caused it. {=}
+fix: Do not stay in bed for long periods. {=}
+fix: The NHS suggests an anti-inflammatory medicine like ibuprofen, and says it may not suit everyone. Ask a pharmacist if you are unsure. {=}
+stop: The NHS says ask for an urgent doctor's appointment, or 111 in the UK, if you have back pain and feel hot, cold, shivery or generally unwell, or the pain is severe and starts suddenly or is getting worse quickly. {=}
+stop: Call your local emergency number if you have back pain and: pain, tingling, weakness or numbness in both legs, a loss of feeling around your genitals or anus, changes in your bladder or bowels, such as difficulty peeing, or peeing or pooing yourself, changes in how your penis or vagina feels during sex, not being able to get or keep an erection, or not being able to orgasm, chest pain, or it started after a serious accident, such as a car accident. Do not drive yourself. {=}
+see: odv-va-back
+
+@aft-bo-voice
+why: Your voice box or vocal cords are irritated or swollen. It usually goes away by itself within 1 to 2 weeks. {aft-nhsvoice}
+fix: Keep the air moist. No smoking, and stay out of smoky or dusty places. {aft-nhsvoice}
+fix: Not too much coffee or alcohol. Both can dry you out. {aft-nhsvoice}
+fix: Next time use a mic instead of shouting. Talking over noise strains the voice. {aft-nidcdv}
+stop: Very painful, or hard to swallow: get medical advice now. In the UK that is 111. Difficulty breathing: call your local emergency number. {aft-nhsvoice}
+
+@aft-bo-stress
+why: A little stress is normal. Too much can make you ill. {=}
+stop: If you think you might hurt yourself, call your local emergency number or a crisis line now. {aft-mmuk}
+see: aft-hp-uk aft-hp-us aft-hp-world

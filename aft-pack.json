@@ -1,0 +1,335 @@
+[
+ {
+  "id": "aft-hot-lamp",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hot-lamp",
+  "symptom": "Robe Pointe is off but too hot to take down",
+  "likely_cause": "It has a lamp and gets very hot",
+  "first_try": "Turn the lamp off first and let it cool for a while. Then switch the light off",
+  "next_try": "Robe asks for about 20 minutes before you work on it",
+  "sources": [
+   {
+    "title": "Robe Robin Pointe: user manual",
+    "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Robe tells you to turn the lamp off before you switch off the light, so it can cool for a while first."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is an LED light and still hot",
+    "how_to_tell": "The label or manual says LED",
+    "what_to_do": "Wait at least 10 minutes. The Martin Atomic 3000 LED can reach 80 C (176 F)"
+   }
+  ],
+  "see_rows": [
+   "aft-hot-carry",
+   "on-cl-amps"
+  ],
+  "more_to_try": [
+   "Do not switch the lamp on and off in short cycles while you decide. Robe says that shortens its life.",
+   "Do not lift it by the head. Robe says so for the Esprite and Forte. Use the handles."
+  ],
+  "more_sources": [
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Pointe.pdf",
+   "https://goknight.com/content/documentation/UM_AtomicLED_EN_C.pdf",
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Esprite.pdf",
+   "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Forte.pdf"
+  ]
+ },
+ {
+  "id": "aft-hot-carry",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hot-carry",
+  "symptom": "Lamp died after a hot moving light was moved (Elation Proteus Hybrid, ADJ Vizi Beam 12RX)",
+  "likely_cause": "A lamp that is still hot is easily damaged",
+  "first_try": "Do not move the light until the lamp has had ample time to cool",
+  "next_try": "Neither maker covers these lamps under warranty",
+  "sources": [
+   {
+    "title": "Elation Proteus Hybrid: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "ADJ Vizi Beam 12RX: user manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/ADJ_Vizi_Beam_12RX_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Both manuals tell you never to touch the lamp with bare hands and never to move the light until the lamp has cooled."
+  ],
+  "other_causes": [
+   {
+    "cause": "Oil from fingers on the lamp",
+    "how_to_tell": "Somebody handled it bare-handed",
+    "what_to_do": "It shortens the life of the lamp. Leave lamp changes to whoever services the lights"
+   }
+  ],
+  "see_rows": [
+   "aft-hot-lamp"
+  ],
+  "more_to_try": [
+   "Avoid switching these lights on and off again in short intervals."
+  ],
+  "more_sources": [
+   "https://www.elationlighting.eu/mwdownloads/download/link/id/9254",
+   "https://leisuretec.co.uk/cdn/shop/files/ADJ_Vizi_Beam_12RX_User_Manual.pdf"
+  ]
+ },
+ {
+  "id": "aft-hot-led",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hot-led",
+  "symptom": "LED light burns your hand at pack-down",
+  "likely_cause": "LEDs do not mean cold. Martin gives up to 80 C (176 F) for the Atomic 3000 LED",
+  "first_try": "Wait at least 10 minutes before you touch it. Martin and Cameo say the same for the Atomic 3000 LED and Auro Spot 300",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Martin Atomic 3000 LED: user manual",
+    "url": "https://goknight.com/content/documentation/UM_AtomicLED_EN_C.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cameo Auro Spot 300: user manual",
+    "url": "https://r2.gear4music.com/media/23/236862/download_236862.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-hot-fan",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hot-fan",
+  "symptom": "Elation Fuze Teatro: fans still running with the light off",
+  "likely_cause": "It is cooling itself",
+  "first_try": "Leave it connected to power until it has cooled",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Elation Fuze Teatro: user manual",
+    "url": "https://www.elationlighting.eu/mwdownloads/download/link/id/9377",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-proj-fan",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-proj-fan",
+  "symptom": "BenQ LU935: fan runs on and the remote does nothing after power off",
+  "likely_cause": "It cools for about 90 seconds and ignores commands until then",
+  "first_try": "Wait for steady orange and a quiet fan, then unplug",
+  "next_try": "Do not switch it straight back on. The heat can shorten the life of the light source",
+  "sources": [
+   {
+    "title": "BenQ LU935 user manual",
+    "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU935ST/LU935ST_UM_EN_231101135911.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "After power off the light flashes orange, the light source shuts down and the fans run on for about 90 seconds."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is still cooling when you want it back on",
+    "how_to_tell": "The fans run again after you press power",
+    "what_to_do": "Wait until the fans stop and the light is steady orange, then press power"
+   }
+  ],
+  "see_rows": [
+   "aft-proj-lamp"
+  ],
+  "more_sources": [
+   "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU935ST/LU935ST_UM_EN_231101135911.pdf"
+  ]
+ },
+ {
+  "id": "aft-proj-lamp",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-proj-lamp",
+  "symptom": "Acer H6815P: can I just pull the plug?",
+  "likely_cause": "It has a cooling cycle to finish",
+  "first_try": "Switch it off, wait for the fan to stop, then cut the power",
+  "next_try": "The lamp itself needs about 45 minutes before anyone changes it",
+  "sources": [
+   {
+    "title": "Acer H6815P projector manual",
+    "url": "https://dgduupz79pcvd.cloudfront.net/documents/fusion/fus_810932_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-fog-leak",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fog-leak",
+  "symptom": "Fluid leaked into the case (Antari DNG-250 low fog, S-500 snow)",
+  "likely_cause": "It was moved with fluid in the tank",
+  "first_try": "Drain the tank until it is empty before you move it",
+  "next_try": "For the S-500, Antari recommends the original packaging",
+  "sources": [
+   {
+    "title": "Antari: DNG-250 low fog manual",
+    "url": "https://antari.com/wp-content/uploads/DNG-250.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Antari: S-500 manual",
+    "url": "https://antari.com/wp-content/uploads/S-500.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Both manuals say to drain the machine before it is moved."
+  ],
+  "see_rows": [
+   "aft-ice-left"
+  ],
+  "more_to_try": [
+   "Do not store the DNG-250's fluid where someone could drink it. Antari says it may harm you if swallowed."
+  ],
+  "more_sources": [
+   "https://antari.com/wp-content/uploads/DNG-250.pdf",
+   "https://antari.com/wp-content/uploads/S-500.pdf"
+  ]
+ },
+ {
+  "id": "aft-ice-left",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-ice-left",
+  "symptom": "Antari ICE-101 low fog is full of water the next day",
+  "likely_cause": "Ice was left in the chamber and melted",
+  "first_try": "Take out all leftover ice and drain the water",
+  "next_try": "Tank and reservoir both empty before it moves",
+  "sources": [
+   {
+    "title": "Antari: ICE-101 low fog manual",
+    "url": "https://www.procom-me.com/cdn/shop/files/ICE-101_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-snow-dry",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-snow-dry",
+  "symptom": "Antari SW-250 or S-500 snow machine is going into storage with fluid in it",
+  "likely_cause": "Leftover snow fluid shortens the life of the pump",
+  "first_try": "Run pure water through it for 1 to 2 minutes first",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Antari: SW-250 manual",
+    "url": "https://www.elationlighting.com/cdn/shop/files/antari_sw250_sw250x_user_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Antari: S-500 manual",
+    "url": "https://antari.com/wp-content/uploads/S-500.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-bub-wet",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bub-wet",
+  "symptom": "Antari bubble machine is wet all over after the ride",
+  "likely_cause": "It was moved with liquid in it",
+  "first_try": "Pour the liquid out before you move it",
+  "next_try": "If it got wet, do not use it until it is completely dry",
+  "sources": [
+   {
+    "title": "Antari: bubble machine manual",
+    "url": "https://archive.org/download/manualsonline-id-f344f483-3ce0-4cc1-b25a-31d7d9da9724/f344f483-3ce0-4cc1-b25a-31d7d9da9724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-gas-tank",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-gas-tank",
+  "symptom": "MagicFX Stadium Shot III: ready for the van?",
+  "likely_cause": "The tank may still be under pressure. Moving it like that can kill",
+  "first_try": "Read the pressure meter on the tank first. Nobody lifts it while it shows pressure",
+  "next_try": "The trained operator empties it the way the manual says",
+  "sources": [
+   {
+    "title": "MagicFX: Stadium Shot III manual",
+    "url": "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "MagicFX tells the crew to check the pressure on the tank before every trip."
+  ],
+  "when_to_stop": [
+   "Do not move it, lift it or load it while the meter shows pressure. MagicFX warns of death or serious injury. Get the person trained on it."
+  ],
+  "more_sources": [
+   "https://images.static-thomann.de/pics/atg/atgdata/document/manual/606774_magicfx_stadiumshot_iii_manual.pdf"
+  ]
+ },
+ {
+  "id": "aft-laser-car",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-laser-car",
+  "symptom": "Laser is staying in the car until tomorrow",
+  "likely_cause": "Heat. Kvant warns about a car in direct sunlight",
+  "first_try": "Take it indoors",
+  "next_try": "It is not waterproof or dust-proof either. Cover it if you carry it out in rain or snow",
+  "sources": [
+   {
+    "title": "Kvant: Clubmax FB4 series manual",
+    "url": "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "High temperatures could seriously damage it, says Kvant."
+  ],
+  "other_causes": [
+   {
+    "cause": "It comes from the cold into a warm room",
+    "how_to_tell": "Water can form on it and inside",
+    "what_to_do": "See the row on gear from the cold before you switch it on"
+   }
+  ],
+  "see_rows": [
+   "on-cold-in"
+  ],
+  "when_to_stop": [
+   "Do not open the case. The inside is for the maker."
+  ],
+  "more_sources": [
+   "https://cdn.shopify.com/s/files/1/0311/3415/4891/files/Kvant_Clubmax_FB4_series_manual_v13012023_931ec27f-002e-43f2-902f-bc795a35965e.pdf"
+  ]
+ },
+ {
+  "id": "aft-rush",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-rush",
+  "symptom": "Everyone is tired and in a hurry at load-out",
+  "likely_cause": "The UK safety regulator says breakdown and load-out often hold the riskiest work of an event",
+  "first_try": "Somebody stays in charge until the last case is out",
+  "next_try": "Plan the order before the night. See load-in and lifting",
+  "sources": [
+   {
+    "title": "HSE: managing an event",
+    "url": "https://www.hse.gov.uk/event-safety/managing-an-event.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

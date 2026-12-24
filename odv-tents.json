@@ -1,0 +1,140 @@
+[
+ {
+  "id": "odv-te-sign",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-te-sign",
+  "what_you_see": "Tent is up, nobody can show you a handover paper",
+  "risk": "You do not know what it can take",
+  "do_this": "Hang nothing from it. Ask the hire company for a signed inspection",
+  "then": "In the UK, a larger tent is put up by the supplier's trained crew, who sign it over. Someone checks it every day",
+  "sources": [
+   {
+    "title": "The Purple Guide: temporary structures",
+    "url": "https://thepurpleguide.co.uk/temporary-demountable-structures",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "University of York: marquee fire safety procedure",
+    "url": "https://www.york.ac.uk/media/staffhome/working/healthandsafety/documents/Management%20Procedure%20-%20Fire%20Safety%20(Marquee)%20(VS2.4%20-%20Dec%2023).pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-te-exit",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-te-exit",
+  "what_you_see": "Exits are laced shut, or your cases are in front of one",
+  "risk": "People will not get out",
+  "do_this": "Clear it now and tell the organizer",
+  "then": "In one UK guide, a tent with one way out holds 60 people at most",
+  "sources": [
+   {
+    "title": "Cambridgeshire Fire: temporary structures",
+    "url": "https://www.cambsfire.gov.uk/media/1563/fire-safety-advice-for-temporary-structures-and-small-licensed-events.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Hereford and Worcester Fire: event guidance",
+    "url": "https://www.hwfire.org.uk/wp-content/uploads/2024/02/hereford-and-worcester-fire-and-rescue-service-sag-guidance-july-2022.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Exits have to open without a key, and people should not have far to walk to one."
+  ],
+  "see_rows": [
+   "pp-full"
+  ],
+  "more_to_try": [
+   "The same UK guides say two exits of 1.05 m each serve up to 200 people, and that exits should be apart from each other. Your local fire service has its own numbers."
+  ],
+  "more_sources": [
+   "https://www.hwfire.org.uk/wp-content/uploads/2024/02/hereford-and-worcester-fire-and-rescue-service-sag-guidance-july-2022.pdf",
+   "https://www.cambsfire.gov.uk/media/1563/fire-safety-advice-for-temporary-structures-and-small-licensed-events.pdf"
+  ]
+ },
+ {
+  "id": "odv-te-heater",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-te-heater",
+  "what_you_see": "Gas heater or cylinder is inside the tent with the crowd",
+  "risk": "Fire, and gas that is heavier than air",
+  "do_this": "Keep people away and tell the organizer. Do not touch the valve or the hose",
+  "then": "In UK and Irish guides, heaters and cylinders belong outside. A qualified gas engineer checks gas rigs",
+  "sources": [
+   {
+    "title": "University of York: marquee fire safety procedure",
+    "url": "https://www.york.ac.uk/media/staffhome/working/healthandsafety/documents/Management%20Procedure%20-%20Fire%20Safety%20(Marquee)%20(VS2.4%20-%20Dec%2023).pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Fingal County Council: guide to gas at events",
+    "url": "https://fingal.ie/sites/default/files/2019-09/guide_to_gas_2018.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One UK university wants tent heaters outside, other than electric ones, 6 meters away, with only warm air led in. Spare cylinders go 6 meters away too."
+  ],
+  "see_rows": [
+   "fx-fire"
+  ],
+  "more_sources": [
+   "https://www.york.ac.uk/media/staffhome/working/healthandsafety/documents/Management%20Procedure%20-%20Fire%20Safety%20(Marquee)%20(VS2.4%20-%20Dec%2023).pdf"
+  ]
+ },
+ {
+  "id": "odv-te-hiss",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-te-hiss",
+  "what_you_see": "Frost on a gas cylinder, or a shimmer in the air beside it",
+  "risk": "Gas is leaking",
+  "do_this": "Get people away. No flames, no smoking. Call your local emergency number",
+  "then": "In one Irish guide, a qualified gas engineer changes cylinders and nobody else",
+  "sources": [
+   {
+    "title": "Fingal County Council: guide to gas at events",
+    "url": "https://fingal.ie/sites/default/files/2019-09/guide_to_gas_2018.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Leaking gas can freeze at the hole and shimmer in the air. It is heavier than air, so it runs into drains and low places."
+  ],
+  "when_to_stop": [
+   "If the gas rig is on fire, one fire service in Ireland needs 150 meters clear all round it. Get people away and let the fire service work."
+  ],
+  "more_sources": [
+   "https://fingal.ie/sites/default/files/2019-09/guide_to_gas_2018.pdf"
+  ]
+ },
+ {
+  "id": "odv-te-alarm",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-te-alarm",
+  "what_you_see": "Fire alarm is going and the DJ plays on",
+  "risk": "Nobody hears the alarm",
+  "do_this": "Music off at once",
+  "then": "Learn the evacuation plan before doors. In one UK guide the sound mutes by hand or by itself when the alarm sounds",
+  "sources": [
+   {
+    "title": "Cambridgeshire Fire: temporary structures",
+    "url": "https://www.cambsfire.gov.uk/media/1563/fire-safety-advice-for-temporary-structures-and-small-licensed-events.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The sound system should be muted by hand or by itself the moment the alarm sounds."
+  ],
+  "see_rows": [
+   "pp-smoke"
+  ],
+  "more_sources": [
+   "https://www.cambsfire.gov.uk/media/1563/fire-safety-advice-for-temporary-structures-and-small-licensed-events.pdf"
+  ]
+ }
+]

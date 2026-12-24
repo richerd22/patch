@@ -1,0 +1,208 @@
+[
+ {
+  "id": "aft-rm-injury",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-rm-injury",
+  "symptom": "Great Britain: somebody was hurt at work tonight",
+  "likely_cause": "-",
+  "first_try": "Tell the venue and the employer tonight. It goes in the accident book",
+  "next_try": "They may have to report it too, see the next row",
+  "sources": [
+   {
+    "title": "HSE: accident book",
+    "url": "https://www.hse.gov.uk/pubns/books/accident-book.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: RIDDOR explained",
+    "url": "https://www.hse.gov.uk/riddor/key-definitions.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Employers and people in charge of work premises must keep records of reportable injuries."
+  ],
+  "other_causes": [
+   {
+    "cause": "A guest was taken to hospital",
+    "how_to_tell": "Not staff",
+    "what_to_do": "In Great Britain that can be reportable too"
+   }
+  ],
+  "see_rows": [
+   "aft-rm-riddor",
+   "aft-rm-osha",
+   "pp-bleed"
+  ],
+  "more_sources": [
+   "https://www.hse.gov.uk/riddor/key-definitions.htm",
+   "https://www.hse.gov.uk/riddor/when-do-i-report.htm"
+  ]
+ },
+ {
+  "id": "aft-rm-riddor",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-rm-riddor",
+  "symptom": "Great Britain: who reports the accident, and when?",
+  "likely_cause": "The employer or whoever runs the premises, not the injured person",
+  "first_try": "Without delay, online. The report must arrive within 10 days",
+  "next_try": "15 days if a worker is off for more than 7 days. The phone line is only for deaths and the listed serious injuries",
+  "sources": [
+   {
+    "title": "HSE: when to report an incident",
+    "url": "https://www.hse.gov.uk/riddor/when-do-i-report.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: RIDDOR explained",
+    "url": "https://www.hse.gov.uk/riddor/key-definitions.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-rm-osha",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-rm-osha",
+  "symptom": "USA: a worker was badly hurt",
+  "likely_cause": "The employer must tell OSHA",
+  "first_try": "Death: within 8 hours. A hospital stay, an amputation or a lost eye: within 24 hours",
+  "next_try": "1-800-321-6742, the nearest OSHA office or its website",
+  "sources": [
+   {
+    "title": "29 CFR 1904.39, reporting to OSHA, at Cornell",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1904.39",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-rm-glass",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-rm-glass",
+  "symptom": "Cut a hand on broken glass while clearing up",
+  "likely_cause": "-",
+  "first_try": "Wash and dry your hands. Nothing stuck in it: press on it with a clean, folded cloth and raise the hand above your head",
+  "next_try": "Something stuck in it: do not pull it out. Press on either side of it and get emergency care",
+  "sources": [
+   {
+    "title": "NHS: cuts and grazes",
+    "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Most cuts can be treated at home. Some need a professional, because of infection or because they are serious."
+  ],
+  "see_rows": [
+   "pp-bleed"
+  ],
+  "more_to_try": [
+   "If blood comes through, put another cloth on top and keep pressing.",
+   "Once it has stopped, rinse it with bottled or tap water, pat it dry and cover it."
+  ],
+  "when_to_stop": [
+   "Call your local emergency number or go to emergency care if: you cannot stop the bleeding, blood comes out in spurts and is bright red, you lose feeling near the wound or have trouble moving it, it is a bad cut on the palm, it is very large or deep, or something is stuck in it."
+  ],
+  "more_sources": [
+   "https://www.nhs.uk/conditions/cuts-and-grazes/"
+  ]
+ },
+ {
+  "id": "aft-rm-review",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-rm-review",
+  "symptom": "Bad review on Google about the sound",
+  "likely_cause": "A guest had a bad night",
+  "first_try": "Business Profile, Read reviews, Reply. Keep it helpful. The guest is told you answered",
+  "next_try": "It usually shows within 10 minutes. It can take up to 30 days",
+  "sources": [
+   {
+    "title": "Google Business Profile Help: manage reviews",
+    "url": "https://support.google.com/business/answer/3474050?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-rm-fake",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-rm-fake",
+  "symptom": "Review is a lie, can it be removed?",
+  "likely_cause": "Google removes only what breaks its rules. It does not pick a side",
+  "first_try": "Read reviews, Report, choose the reason",
+  "next_try": "It takes several days. If the answer is no, you can appeal once",
+  "sources": [
+   {
+    "title": "Google Business Profile Help: report reviews",
+    "url": "https://support.google.com/business/answer/4596773?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Google does not get involved in arguments between a business and a guest."
+  ],
+  "other_causes": [
+   {
+    "cause": "Somebody wants money to take bad reviews down",
+    "how_to_tell": "A message with a threat",
+    "what_to_do": "That is a known scam. Google has a separate form for it"
+   }
+  ],
+  "see_rows": [
+   "aft-rm-review"
+  ],
+  "more_to_try": [
+   "You can see how it is going in the Reviews Management Tool."
+  ],
+  "more_sources": [
+   "https://support.google.com/business/answer/4596773?hl=en"
+  ]
+ },
+ {
+  "id": "aft-rm-alone",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-rm-alone",
+  "symptom": "One person is left to lock up",
+  "likely_cause": "More goes wrong for people alone, with nobody to help",
+  "first_try": "Agree on someone you call when you are out",
+  "next_try": "UK employers must manage this risk first, for freelancers too. Raise it with whoever hired you",
+  "sources": [
+   {
+    "title": "HSE: protect those working alone",
+    "url": "https://www.hse.gov.uk/lone-working/employer/index.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "HSE: lone workers, your health and safety",
+    "url": "https://www.hse.gov.uk/lone-working/worker/index.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-rm-rest",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-rm-rest",
+  "symptom": "UK: closing at 4 and back at noon",
+  "likely_cause": "Workers have the right to 11 hours between working days",
+  "first_try": "Ask for a later start",
+  "next_try": "More than 6 hours of work also means a 20-minute break. Night workers average at most 8 hours in 24",
+  "sources": [
+   {
+    "title": "GOV.UK: rest breaks at work",
+    "url": "https://www.gov.uk/rest-breaks-work",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: night working hours",
+    "url": "https://www.gov.uk/night-working-hours",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

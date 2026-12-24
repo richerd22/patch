@@ -1,0 +1,132 @@
+[
+ {
+  "id": "odv-ho-trip",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ho-trip",
+  "symptom": "Everything goes dark at the house party when the lights and fridge run together",
+  "likely_cause": "It is all on one breaker. Two sockets can share one",
+  "first_try": "Unplug what you do not need, then ask the person who lives there to see to the breaker",
+  "next_try": "Run a lead from a room on another circuit. Test at full volume before guests come",
+  "sources": [
+   {
+    "title": "DJ TechTools: DJing in unique locations",
+    "url": "https://djtechtools.com/2017/04/19/tips-djing-unique-locations/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two sockets in different walls can still share one breaker."
+  ],
+  "see_rows": [
+   "po-trip-load",
+   "pp-daisy",
+   "pp-reel"
+  ],
+  "more_to_try": [
+   "With a big PA, run one side from one circuit and the other side from another."
+  ],
+  "more_sources": [
+   "https://djtechtools.com/2017/04/19/tips-djing-unique-locations/"
+  ]
+ },
+ {
+  "id": "odv-ho-neigh",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ho-neigh",
+  "symptom": "Neighbor is at the door",
+  "likely_cause": "Bass goes through walls and floors",
+  "first_try": "Turn down the bass. Take speakers off the floor and away from the shared wall",
+  "next_try": "Shut the windows. Go out to the street every hour and listen",
+  "sources": [
+   {
+    "title": "Ipswich Council: noisy parties",
+    "url": "https://www.ipswich.gov.uk/environmental-health/environmental-protection/noisy-parties",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Slough Council: parties at home",
+    "url": "https://www.slough.gov.uk/environment/noise-complaints/4",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ms-nextdoor",
+   "on-quieter"
+  ],
+  "more_to_try": [
+   "Put a card through the doors a week before: the date, the end time, a name and a phone number.",
+   "Music in the garden goes off first. One UK council says by 11 pm.",
+   "Give people one room away from the music with the windows open."
+  ],
+  "when_to_stop": [
+   "In England a council can order you to stop or cut the noise. If you ignore it, it can take the speakers."
+  ],
+  "more_sources": [
+   "https://www.slough.gov.uk/environment/noise-complaints/4",
+   "https://www.ipswich.gov.uk/environmental-health/environmental-protection/noisy-parties",
+   "https://www.gov.uk/guidance/noise-nuisances-how-councils-deal-with-complaints"
+  ]
+ },
+ {
+  "id": "odv-ho-spill",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ho-spill",
+  "symptom": "Bar or shop music leaks into the street",
+  "likely_cause": "Open doors, speakers aimed at the windows",
+  "first_try": "Shut doors and windows. Turn the speakers in toward the room",
+  "next_try": "Pads under the speakers, curtains, sealed gaps, a double door",
+  "sources": [
+   {
+    "title": "New Orleans: sound management best practices",
+    "url": "https://nola.gov/nola/media/Nighttime-Economy/Sound-Management-Best-Practices.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ms-nextdoor"
+  ],
+  "more_to_try": [
+   "Check the level often with a sound meter, or a free app such as NIOSH's."
+  ],
+  "more_sources": [
+   "https://nola.gov/nola/media/Nighttime-Economy/Sound-Management-Best-Practices.pdf"
+  ]
+ },
+ {
+  "id": "odv-ho-cap",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ho-cap",
+  "symptom": "Warehouse or shop is packed and the exits are not marked",
+  "likely_cause": "It was never set up for a crowd",
+  "first_try": "Stop the line. Clear, mark and light the exits",
+  "next_try": "Music off and make an announcement if anything goes wrong",
+  "sources": [
+   {
+    "title": "DJ TechTools: DJing in unique locations",
+    "url": "https://djtechtools.com/2017/04/19/tips-djing-unique-locations/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pp-full",
+   "pp-crushsign"
+  ]
+ },
+ {
+  "id": "odv-ho-permit",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ho-permit",
+  "symptom": "Fire service says the event cannot open",
+  "likely_cause": "The building is not approved for a crowd",
+  "first_try": "Do not open",
+  "next_try": "Ask what permit and inspection you need. One US city wants both before the first event",
+  "sources": [
+   {
+    "title": "Portland: temporary arts and cultural events",
+    "url": "https://www.portland.gov/ppd/codes-rules-and-guides/bcg-19-10-temporary-arts-and-cultural-events",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

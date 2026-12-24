@@ -1,0 +1,61 @@
+[
+ {
+  "id": "odv-dk-tingle",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-dk-tingle",
+  "what_you_see": "Someone in the water by a dock feels a tingle, or stops moving",
+  "risk": "Electricity in the water. It takes away muscle control",
+  "do_this": "Do not go in. Throw something that floats. Turn off the shore power. Call for help",
+  "then": "Tell the harbor staff",
+  "sources": [
+   {
+    "title": "Michigan DNR: electric shock drowning",
+    "url": "https://www.michigan.gov/dnr/things-to-do/boating/esd",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Low levels in the water take away muscle control, and people drown. It is worse in fresh water."
+  ],
+  "see_rows": [
+   "po-rcd-wet"
+  ],
+  "when_to_stop": [
+   "Never swim in a marina, and never let a guest do it."
+  ],
+  "more_sources": [
+   "https://nmma.org/certification/products/brochure/21405"
+  ]
+ },
+ {
+  "id": "odv-dk-cord",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-dk-cord",
+  "what_you_see": "A household extension lead runs from the dock to the boat",
+  "risk": "It is not made for that",
+  "do_this": "Do not plug in. Tell the crew or the marina",
+  "then": "Use a lead rated for shore power. A marine electrician checks the boat",
+  "sources": [
+   {
+    "title": "Michigan DNR: electric shock drowning",
+    "url": "https://www.michigan.gov/dnr/things-to-do/boating/esd",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NMMA: understanding the risks of water and electricity",
+    "url": "https://nmma.org/certification/products/brochure/21405",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "po-ext"
+  ],
+  "more_to_try": [
+   "The boat crew connects shore power, not the DJ. There is an order to it, and the breakers are off when they do it."
+  ],
+  "more_sources": [
+   "https://nmma.org/certification/products/brochure/21405"
+  ]
+ }
+]

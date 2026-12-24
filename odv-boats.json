@@ -1,0 +1,164 @@
+[
+ {
+  "id": "odv-bo-skip",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-bo-skip",
+  "symptom": "Needles jump on the boat",
+  "likely_cause": "The engine shakes the deck, or the dancers do",
+  "first_try": "Go to internal mode in the DVS software and lift the needle",
+  "next_try": "Use CDJs or a controller on boats. A table right above the propeller is the worst place",
+  "sources": [
+   {
+    "title": "Serato forum: boat party",
+    "url": "https://serato.com/forum/discussion/1023273",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One DJ who played boats every week had to jump to internal mode once or twice a night."
+  ],
+  "other_causes": [
+   {
+    "cause": "The floor bends when people jump",
+    "how_to_tell": "It gets worse with a full floor, even when the boat is tied up",
+    "what_to_do": "Move the table off the dance floor, or play without vinyl"
+   }
+  ],
+  "more_sources": [
+   "https://serato.com/forum/discussion/1023273"
+  ]
+ },
+ {
+  "id": "odv-bo-dim",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-bo-dim",
+  "symptom": "Lights dip and come back all night",
+  "likely_cause": "The generator on board goes up and down",
+  "first_try": "Use less of it. Battery speakers and lights take nothing from the boat",
+  "next_try": "Ask the crew what else is running on it",
+  "sources": [
+   {
+    "title": "Serato forum: boat party",
+    "url": "https://serato.com/forum/discussion/1023273",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Cosmic Production: yacht party production",
+    "url": "https://cosmic-production.pages.dev/blog/yacht-party-production-croatia",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-bo-start",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-bo-start",
+  "symptom": "Amps died when the captain started the engine",
+  "likely_cause": "A jump in the boat's power",
+  "first_try": "Leave them off and tell the crew",
+  "next_try": "Ask the crew when engines will start, before you switch on",
+  "sources": [
+   {
+    "title": "Serato forum: boat party",
+    "url": "https://serato.com/forum/discussion/1023273",
+    "kind": "forum",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One DJ lost half an amp rack when the captain started the boat."
+  ],
+  "see_rows": [
+   "gn-stops",
+   "pp-dim"
+  ],
+  "more_sources": [
+   "https://serato.com/forum/discussion/1023273"
+  ]
+ },
+ {
+  "id": "odv-bo-power",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-bo-power",
+  "symptom": "Boat has two or three sockets and the PA trips them",
+  "likely_cause": "There is little power for guests. One charter supplier says 2 to 3 kW on a 20 meter yacht",
+  "first_try": "Use battery speakers",
+  "next_try": "Ask the captain for the figure in writing before you pick gear",
+  "sources": [
+   {
+    "title": "Cosmic Production: yacht party production",
+    "url": "https://cosmic-production.pages.dev/blog/yacht-party-production-croatia",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "po-ext",
+   "gn-noout"
+  ],
+  "more_to_try": [
+   "On one supplier's list, a normal club PA needs 1.5 to 2 kW by itself.",
+   "Tied up, the boat may have shore power. Ask the captain."
+  ],
+  "more_sources": [
+   "https://cosmic-production.pages.dev/blog/yacht-party-production-croatia"
+  ]
+ },
+ {
+  "id": "odv-bo-smoke",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-bo-smoke",
+  "symptom": "Captain says no smoke machine",
+  "likely_cause": "Fluid leaves the deck slippery, and smoke sets off the alarm",
+  "first_try": "Leave it at home",
+  "next_try": "Bubbles or battery lights instead",
+  "sources": [
+   {
+    "title": "Cosmic Production: yacht party production",
+    "url": "https://cosmic-production.pages.dev/blog/yacht-party-production-croatia",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The fluid leaves a film on the deck, and the deck moves."
+  ],
+  "see_rows": [
+   "fx-fo-floor",
+   "pp-slip"
+  ],
+  "more_sources": [
+   "https://cosmic-production.pages.dev/blog/yacht-party-production-croatia"
+  ]
+ },
+ {
+  "id": "odv-bo-load",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-bo-load",
+  "symptom": "Flight case will not go through the boat's door",
+  "likely_cause": "Gangways are steep, doors and stairs are narrow",
+  "first_try": "Cases one or two people can lift",
+  "next_try": "Ask for door widths and whether a small boat takes you out",
+  "sources": [
+   {
+    "title": "Cosmic Production: yacht party production",
+    "url": "https://cosmic-production.pages.dev/blog/yacht-party-production-croatia",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-bo-late",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-bo-late",
+  "symptom": "Music has to stop although you are at sea or in harbor",
+  "likely_cause": "Sound goes a long way over calm water, and harbors have hours",
+  "first_try": "Turn it down when they ask",
+  "next_try": "Ask the harbor's rules before the night",
+  "sources": [
+   {
+    "title": "Cosmic Production: yacht party production",
+    "url": "https://cosmic-production.pages.dev/blog/yacht-party-production-croatia",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

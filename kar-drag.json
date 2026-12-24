@@ -1,0 +1,388 @@
+[
+ {
+  "id": "kar-dr-cue",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-cue",
+  "symptom": "Track started before the performer was ready, or far too late",
+  "likely_cause": "Nobody asked when it starts",
+  "first_try": "Ask each act: music first, or you on stage first? Write it next to the name",
+  "next_try": "Ask when you ask for the music, days ahead",
+  "sources": [
+   {
+    "title": "Showgirl Detritus: music for burlesque acts",
+    "url": "https://showgirldetritus.blogspot.com/search/label/TechEtiquette",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "kar-dr-order",
+   "pp-late"
+  ],
+  "more_to_try": [
+   "Ask for four things with the music: when it starts, set-up, cleanup, and whether they need a mic or a light."
+  ],
+  "more_sources": [
+   "https://showgirldetritus.blogspot.com/search/label/TechEtiquette"
+  ]
+ },
+ {
+  "id": "kar-dr-order",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-order",
+  "symptom": "The wrong track played for the second look",
+  "likely_cause": "Two files from one act, both badly named",
+  "first_try": "Stop, find the right one, start clean",
+  "next_try": "One folder for each entrance, named first costume, second costume",
+  "sources": [
+   {
+    "title": "Iana Dance: music for gigs",
+    "url": "https://www.ianadance.com/blogposts/music-for-gigs",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Two costumes mean two tracks, and nothing in the file name says which is which."
+  ],
+  "see_rows": [
+   "kar-dr-cue",
+   "kar-dr-verbal"
+  ],
+  "more_to_try": [
+   "One dancer sends a whole set as one track. There is only one thing to press, and the pauses are already in it."
+  ],
+  "more_sources": [
+   "https://www.ianadance.com/blogposts/music-for-gigs"
+  ]
+ },
+ {
+  "id": "kar-dr-nofile",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-nofile",
+  "symptom": "Act turns up at the last minute with the song on a phone",
+  "likely_cause": "The file was never sent",
+  "first_try": "Load the file onto the show laptop if there is time",
+  "next_try": "Keep a mini-jack lead at the desk. Ask for files days ahead next time",
+  "sources": [
+   {
+    "title": "Showgirl Detritus: music for burlesque acts",
+    "url": "https://showgirldetritus.blogspot.com/search/label/TechEtiquette",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In a small set-up there may be one input. Plugging in the phone means pulling out the computer with everybody else's music. That can freeze the screen, feed back or make the volume jump."
+  ],
+  "other_causes": [
+   {
+    "cause": "The file they sent will not open",
+    "how_to_tell": "The player says it is protected or broken",
+    "what_to_do": "Ask for it again in another form. Make sure it really will not play before you blame them"
+   }
+  ],
+  "see_rows": [
+   "la-btdrop",
+   "la-nodi",
+   "pp-hotplug"
+  ],
+  "more_sources": [
+   "https://showgirldetritus.blogspot.com/search/label/TechEtiquette"
+  ]
+ },
+ {
+  "id": "kar-dr-datacd",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-datacd",
+  "symptom": "Dance group's CD will not play",
+  "likely_cause": "It is a data disc, or it is scratched",
+  "first_try": "Ask for the same music on a phone or a USB stick",
+  "next_try": "Ask them to bring the music in more than one format",
+  "sources": [
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Dance Teacher: packing list for competitions",
+    "url": "https://dance-teacher.com/?p=4075",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-dr-verbal",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-verbal",
+  "symptom": "\"First bit of track seven, then track four, stop after the da da da\"",
+  "likely_cause": "The music was never cut into one file",
+  "first_try": "Ask one person from the group to stand with you and call it",
+  "next_try": "Ask for one finished track next time",
+  "sources": [
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Iana Dance: music for gigs",
+    "url": "https://www.ianadance.com/blogposts/music-for-gigs",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-dr-mess",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-mess",
+  "symptom": "Glitter, water or feathers on the floor before the next act",
+  "likely_cause": "The act needed a cleanup and nobody was told",
+  "first_try": "Hold the next track until the floor is clear",
+  "next_try": "Ask every act about set-up and cleanup when you ask for music",
+  "sources": [
+   {
+    "title": "Showgirl Detritus: music for burlesque acts",
+    "url": "https://showgirldetritus.blogspot.com/search/label/TechEtiquette",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-dr-tips",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-tips",
+  "symptom": "Guests walk onto the floor to tip in the middle of a number",
+  "likely_cause": "They do not know the custom",
+  "first_try": "Hold the money out where it can be seen, between numbers, and stay off the floor. The performer comes to you",
+  "next_try": "Nobody touches a performer or puts money in their clothes without a yes",
+  "sources": [
+   {
+    "title": "Charismatico: drag show etiquette",
+    "url": "https://charismatico.com/blog/drag-show-etiquette-pro-tips",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-dr-wig",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-wig",
+  "symptom": "Mic hidden in a wig or hairline sounds muffled",
+  "likely_cause": "It has slipped toward the ear, or it points the wrong way",
+  "first_try": "Put it just forward of the hairline between the temples, aimed at the mouth",
+  "next_try": "Three clips: one at the mic, one behind it, one at the nape for the cable",
+  "sources": [
+   {
+    "title": "Shure: mic placement for theater",
+    "url": "https://www.shure.com/en-EU/insights/top-mic-placement-tips-for-theater",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "On the bone just in front of the hairline the mic gets a fuller sound, says one theater engineer. Lower down by the ear it gets muddy and muffled."
+  ],
+  "see_rows": [
+   "gf-lav-place",
+   "gf-lav-rustle",
+   "kar-dr-fly"
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-EU/insights/top-mic-placement-tips-for-theater"
+  ]
+ },
+ {
+  "id": "kar-dr-fly",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-fly",
+  "symptom": "Ear hook mic flies off in the dance number",
+  "likely_cause": "It was not fixed for that much movement",
+  "first_try": "Clip the mic into the hair instead",
+  "next_try": "Talk to costumes and wigs before rehearsals. Movement, hats and hair decide where a mic can go",
+  "sources": [
+   {
+    "title": "Shure: mic placement for theater",
+    "url": "https://www.shure.com/en-EU/insights/top-mic-placement-tips-for-theater",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-dr-sweat",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-sweat",
+  "symptom": "Mic goes dull or cuts out when the performer sweats",
+  "likely_cause": "Moisture in the mic or the pack",
+  "first_try": "Use a headset that keeps the mic off the skin",
+  "next_try": "Cover the pack. Ask about latex allergy first",
+  "sources": [
+   {
+    "title": "ProSoundWeb: placing lavalier mics in theater",
+    "url": "https://www.prosoundweb.com/?p=172543",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "gf-pack-drop",
+   "mi-wl-drop"
+  ],
+  "more_to_try": [
+   "For heavy sweat, one theater engineer puts the pack in a nitrile glove, runs the antenna up a finger and closes it with a rubber band.",
+   "The glove also keeps the antenna off the skin, which causes dropouts."
+  ],
+  "when_to_stop": [
+   "Ask about latex before any cover goes on. Latex allergy is more common than people think. Use only nitrile gloves for them."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/?p=172543"
+  ]
+ },
+ {
+  "id": "kar-dr-tape",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-tape",
+  "symptom": "Tape on the face comes off halfway",
+  "likely_cause": "Oil and sweat on the skin",
+  "first_try": "Clean the skin with an alcohol wipe and let it dry, then tape",
+  "next_try": "Ask before you touch anyone's face, and ask about allergies",
+  "sources": [
+   {
+    "title": "ProSoundWeb: placing lavalier mics in theater",
+    "url": "https://www.prosoundweb.com/?p=172543",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "gf-lav-place"
+  ],
+  "more_to_try": [
+   "Clear film dressing holds better on sweaty skin than normal medical tape."
+  ],
+  "when_to_stop": [
+   "If somebody reacts to alcohol wipes, wool, glue or latex, do not use it on them. Write it down for the next show."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/?p=172543"
+  ]
+ },
+ {
+  "id": "kar-dr-quick",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-quick",
+  "symptom": "Mic pack comes off with the costume at each quick change",
+  "likely_cause": "It is fixed to a layer that comes off",
+  "first_try": "Put the pack on the innermost layer that stays on",
+  "next_try": "Talk to whoever does the costumes before the show",
+  "sources": [
+   {
+    "title": "ProSoundWeb: placing lavalier mics in theater",
+    "url": "https://www.prosoundweb.com/?p=172543",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-dr-swap",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-dr-swap",
+  "symptom": "Hidden mic dies in the middle of the show",
+  "likely_cause": "The mic, its cable or the pack",
+  "first_try": "Change only the part that failed, at the place backstage with the most time",
+  "next_try": "Watch the receiver. If the radio light stays steady, suspect the mic or cable",
+  "sources": [
+   {
+    "title": "ProSoundWeb: placing lavalier mics in theater",
+    "url": "https://www.prosoundweb.com/?p=172543",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Shure: Troubleshooting wireless dropouts, 10 steps",
+    "url": "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "If the radio signal holds steady, look at the mic, headset or cable. If it drops at the same moment as the sound, it is the radio side."
+  ],
+  "see_rows": [
+   "mi-wl-nolink",
+   "mi-wl-drop"
+  ],
+  "more_sources": [
+   "https://www.shure.com/en-US/insights/troubleshooting-wireless-dropouts-10-simple-steps"
+  ]
+ },
+ {
+  "id": "kar-fs-blind",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-fs-blind",
+  "symptom": "Front row of the fashion show squints",
+  "likely_cause": "Light spills off the runway",
+  "first_try": "Use lights with shutters or barn doors and cut the beam at the runway edge",
+  "next_try": "Watch out for hanging chandeliers. They throw light back",
+  "sources": [
+   {
+    "title": "Chauvet Professional: lighting fashion shows",
+    "url": "https://www.chauvetprofessional.com/news/style-setter-lighting-fashion-shows/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Ellipsoidals with shutters and Fresnels with barn doors keep the light on the models and off the guests."
+  ],
+  "see_rows": [
+   "kar-fs-ladder"
+  ],
+  "more_sources": [
+   "https://www.chauvetprofessional.com/news/style-setter-lighting-fashion-shows/"
+  ]
+ },
+ {
+  "id": "kar-fs-ladder",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-fs-ladder",
+  "symptom": "Photographer's ladder throws a shadow on the runway",
+  "likely_cause": "Nobody gave them a place",
+  "first_try": "Give photo and video one platform next to the desk",
+  "next_try": "Tell the person in charge before doors",
+  "sources": [
+   {
+    "title": "Chauvet Professional: lighting fashion shows",
+    "url": "https://www.chauvetprofessional.com/news/style-setter-lighting-fashion-shows/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It happened: an 8 foot ladder at the end of the runway blocked the front light."
+  ],
+  "see_rows": [
+   "kar-vc-forest"
+  ],
+  "more_sources": [
+   "https://www.chauvetprofessional.com/news/style-setter-lighting-fashion-shows/"
+  ]
+ },
+ {
+  "id": "kar-fs-order",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-fs-order",
+  "symptom": "Models walk to the wrong track",
+  "likely_cause": "No show caller, or no written order",
+  "first_try": "One person calls the show, from one written order",
+  "next_try": "Walk it once with music and lights, with every entrance and exit",
+  "sources": [
+   {
+    "title": "Fashion Capital: catwalk show checklist",
+    "url": "https://www.fashioncapital.co.uk/insights/catwalk-show-checklist/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,277 @@
+[
+ {
+  "id": "odv-ro-mush",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ro-mush",
+  "symptom": "Speech in a church is loud and nobody understands it",
+  "likely_cause": "The room rings on for seconds. More level feeds the ring",
+  "first_try": "Move the speakers closer to the people and aim them at people, not walls",
+  "next_try": "Use a few small speakers down the room, each one quiet",
+  "sources": [
+   {
+    "title": "SVC: Battling reverb",
+    "url": "https://www.svconline.com/?p=96440",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "PCMA: sound design in open spaces",
+    "url": "https://www.pcma.org/sound-design-open-air-spaces-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Small stone churches ring for about 1.5 seconds, ones with 200 to 300 seats about 2.5, cathedrals 4 to 6."
+  ],
+  "see_rows": [
+   "ms-sp-reverb",
+   "kar-co-boom"
+  ],
+  "more_to_try": [
+   "Clap once, or say hey, and listen. One clear repeat is an echo. A long tail is reverberation.",
+   "More speakers can make it worse if they point at stone. Each one adds to the ring."
+  ],
+  "more_sources": [
+   "https://www.svconline.com/?p=96440",
+   "https://www.pcma.org/sound-design-open-air-spaces-events/"
+  ]
+ },
+ {
+  "id": "odv-ro-slap",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ro-slap",
+  "symptom": "A clear second clap comes back from the far wall",
+  "likely_cause": "That is an echo, a single reflection",
+  "first_try": "Turn the speakers so they miss that wall",
+  "next_try": "Hang heavy drape there. Leave about a foot behind it, and use twice as much cloth as wall",
+  "sources": [
+   {
+    "title": "PCMA: sound design in open spaces",
+    "url": "https://www.pcma.org/sound-design-open-air-spaces-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ms-sp-reverb",
+   "odv-ro-mush"
+  ],
+  "more_to_try": [
+   "Drape over half of the wall already helps."
+  ],
+  "more_sources": [
+   "https://www.pcma.org/sound-design-open-air-spaces-events/"
+  ]
+ },
+ {
+  "id": "odv-ro-wall",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ro-wall",
+  "symptom": "The meeting next door comes through the ballroom's folding wall",
+  "likely_cause": "Sound gets round the ends and between the panels",
+  "first_try": "Turn down, and aim away from the wall",
+  "next_try": "Ask the hotel to leave the next section empty, or to move the times",
+  "sources": [
+   {
+    "title": "PCMA: sound design in open spaces",
+    "url": "https://www.pcma.org/sound-design-open-air-spaces-events/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "These walls have gaps, big ones at the ends and small ones between panels."
+  ],
+  "see_rows": [
+   "ms-nextdoor"
+  ],
+  "more_sources": [
+   "https://www.pcma.org/sound-design-open-air-spaces-events/"
+  ]
+ },
+ {
+  "id": "odv-ro-breaker",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ro-breaker",
+  "symptom": "Dance floor power dies when the kitchen gets busy",
+  "likely_cause": "The same circuit feeds both",
+  "first_try": "Ask the house engineer to reset it. Move your gear to another circuit",
+  "next_try": "Before the night, ask who can reach the breakers at 11 pm",
+  "sources": [
+   {
+    "title": "DJ Will Gill: venue sound requirements",
+    "url": "https://djwillgill.com/?p=34914",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "po-trip-load",
+   "pp-daisy"
+  ],
+  "more_to_try": [
+   "One corporate DJ asks for two circuits of his own at the DJ position."
+  ],
+  "when_to_stop": [
+   "Let the house engineer do the panel."
+  ],
+  "more_sources": [
+   "https://djwillgill.com/?p=34914"
+  ]
+ },
+ {
+  "id": "odv-ro-crew",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ro-crew",
+  "symptom": "You are not allowed to plug into the house system",
+  "likely_cause": "Some venues need their own engineer to do it",
+  "first_try": "Ask for the engineer",
+  "next_try": "Get fees, hours and access in writing before you sign",
+  "sources": [
+   {
+    "title": "DJ Will Gill: venue sound requirements",
+    "url": "https://djwillgill.com/?p=34914",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "es-limiter"
+  ],
+  "more_to_try": [
+   "Ask for these in writing: outside vendor fee, house engineer and minimum hours, loading times, insurance certificate, who can use the house speakers."
+  ],
+  "more_sources": [
+   "https://djwillgill.com/?p=34914"
+  ]
+ },
+ {
+  "id": "odv-ro-cut",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ro-cut",
+  "symptom": "Stage power cuts out in a loud chorus and comes back later",
+  "likely_cause": "A sound limiter. It cuts after a loud stretch, not one hit",
+  "first_try": "Turn the whole mix down and leave a margin",
+  "next_try": "Ask staff who resets it and what is on that supply",
+  "sources": [
+   {
+    "title": "Stage Supply: noise limiters in UK venues",
+    "url": "https://stagesupply.co.uk/?p=164667",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Most of these measure the average over some seconds. One hit passes. A long loud chorus does not."
+  ],
+  "other_causes": [
+   {
+    "cause": "The crowd set it off",
+    "how_to_tell": "You did not change anything and people were singing",
+    "what_to_do": "Leave 6 to 8 dB between your loudest song and the limit"
+   }
+  ],
+  "see_rows": [
+   "es-limiter",
+   "es-limiter-wait",
+   "wc-limiter",
+   "pp-ask-limit"
+  ],
+  "more_to_try": [
+   "Some switch back by themselves. Others need a key, and the person who has it may have gone home."
+  ],
+  "when_to_stop": [
+   "The limiter is a condition the venue has to meet. Do not try to get round it."
+  ],
+  "more_sources": [
+   "https://stagesupply.co.uk/?p=164667"
+  ]
+ },
+ {
+  "id": "odv-ro-squash",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ro-squash",
+  "symptom": "House system gets quieter and flatter the more you push",
+  "likely_cause": "An in-line limiter in the venue's rack",
+  "first_try": "Bring your level down until it opens up again",
+  "next_try": "Ask staff if your own PA is allowed. It may not be",
+  "sources": [
+   {
+    "title": "Stage Supply: noise limiters in UK venues",
+    "url": "https://stagesupply.co.uk/?p=164667",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-ro-sensor",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ro-sensor",
+  "symptom": "Limiter trips with the PA almost off",
+  "likely_cause": "Its mic is right over the stage and hears the drums and wedges",
+  "first_try": "Move the loud things away from the mic. Never touch the mic itself",
+  "next_try": "Quieter drums, and in-ears instead of wedges",
+  "sources": [
+   {
+    "title": "Stage Supply: noise limiters in UK venues",
+    "url": "https://stagesupply.co.uk/?p=164667",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The limiter only knows what its own mic hears. Three meters from a drum kit, it is measuring the drum kit."
+  ],
+  "see_rows": [
+   "es-limiter",
+   "pa-quiet-cap"
+  ],
+  "more_to_try": [
+   "Put your meter near the sensor in the sound check. The reading at the desk is not the one that counts."
+  ],
+  "when_to_stop": [
+   "Do not cover, move or unplug the mic. It can cost the venue its license."
+  ],
+  "more_sources": [
+   "https://stagesupply.co.uk/?p=164667"
+  ]
+ },
+ {
+  "id": "odv-gy-echo",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-gy-echo",
+  "symptom": "Speech in a school gym turns to mush",
+  "likely_cause": "Hard, flat floor, walls and ceiling throw the sound back",
+  "first_try": "Use speakers that send sound straight at the listeners, such as a line array",
+  "next_try": "For good, the school can fit wall panels or ceiling banners that soak up sound",
+  "sources": [
+   {
+    "title": "TOA: gymnasium sound",
+    "url": "https://www.toaelectronics.com/en-us/node/25281",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "odv-ro-mush",
+   "ms-sp-reverb"
+  ],
+  "more_to_try": [
+   "For a gym 30 meters deep, TOA puts its line array about 4 meters up and tilts it 0 to 3 degrees down.",
+   "In Biamp's design for a typical US high school gym, the bleachers get their own speakers, about 20 feet in front of the first row."
+  ],
+  "more_sources": [
+   "https://www.toaelectronics.com/en-us/node/25281",
+   "https://support.biamp.com/Design_Library/Large_Venues/Basketball_Gymnasium"
+  ]
+ },
+ {
+  "id": "odv-gy-floor",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-gy-floor",
+  "symptom": "School is worried about its wooden gym floor",
+  "likely_cause": "Spilled drinks, chairs and tables",
+  "first_try": "Roll vinyl floor cover over all of it. Overlap the strips by a few inches",
+  "next_try": "Tape the strips with vinyl floor tape so nothing slides",
+  "sources": [
+   {
+    "title": "Greatmats: how to cover a gym floor for an event",
+    "url": "https://www.greatmats.com/how-to-cover-a-gym-floor-for-an-event.php",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

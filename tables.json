@@ -4453,6 +4453,230 @@
   "url": "https://patch.cold.fyi/talks-and-calls/#tlk-t-press"
  },
  {
+  "id": "kar-tree",
+  "title": "A singer is on and the karaoke is wrong",
+  "kind": "tree",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/kar-tree.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-tree"
+ },
+ {
+  "id": "kar-words",
+  "title": "Karaoke words and screens",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/kar-words.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-words"
+ },
+ {
+  "id": "kar-voice",
+  "title": "Karaoke singers and sound",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/kar-voice.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-voice"
+ },
+ {
+  "id": "kar-queue",
+  "title": "Songs, singers and the queue",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 17,
+  "json": "https://patch.cold.fyi/kar-queue.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-queue"
+ },
+ {
+  "id": "kar-quiz",
+  "title": "Quiz, bingo and raffles",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/kar-quiz.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-quiz"
+ },
+ {
+  "id": "kar-auction",
+  "title": "Charity auctions",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/kar-auction.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-auction"
+ },
+ {
+  "id": "kar-comedy",
+  "title": "Comedy, poetry and open mic",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 12,
+  "json": "https://patch.cold.fyi/kar-comedy.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-comedy"
+ },
+ {
+  "id": "kar-drag",
+  "title": "Drag, burlesque, dance and fashion",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/kar-drag.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-drag"
+ },
+ {
+  "id": "kar-air",
+  "title": "Aerial, circus and fire acts: who may do it",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "What you see",
+   "Risk",
+   "Do this",
+   "Then"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/kar-air.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-air"
+ },
+ {
+  "id": "kar-family",
+  "title": "Children and family events",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 1,
+  "json": "https://patch.cold.fyi/kar-family.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-family"
+ },
+ {
+  "id": "kar-tv",
+  "title": "Watch parties, film nights and big screens",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/kar-tv.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-tv"
+ },
+ {
+  "id": "kar-games",
+  "title": "Game tournaments and consoles",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/kar-games.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-games"
+ },
+ {
+  "id": "kar-score",
+  "title": "Wireless scoreboards, Daktronics All Sport",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/kar-score.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-score"
+ },
+ {
+  "id": "kar-chat",
+  "title": "Chat on a live stream",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/kar-chat.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-chat"
+ },
+ {
+  "id": "kar-press",
+  "title": "Photo, video and press crews",
+  "kind": "table",
+  "chapter": "hosted-nights",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/kar-press.json",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-press"
+ },
+ {
   "id": "set-connect",
   "title": "What plugs into what",
   "kind": "table",
@@ -4613,6 +4837,650 @@
   "rows": 11,
   "json": "https://patch.cold.fyi/set-care.json",
   "url": "https://patch.cold.fyi/set-up-and-test/#set-care"
+ },
+ {
+  "id": "aft-pack",
+  "title": "What must cool, drain or empty first",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/aft-pack.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-pack"
+ },
+ {
+  "id": "aft-lists",
+  "title": "What did I play?",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/aft-lists.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-lists"
+ },
+ {
+  "id": "aft-files",
+  "title": "Deleted, formatted or unreadable",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/aft-files.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-files"
+ },
+ {
+  "id": "aft-backup",
+  "title": "Backing up the library and the recordings",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Question",
+   "Answer"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/aft-backup.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-backup"
+ },
+ {
+  "id": "aft-down",
+  "title": "Blocked, muted or removed",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/aft-down.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-down"
+ },
+ {
+  "id": "aft-money",
+  "title": "Not paid, paid late, canceled",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/aft-money.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-money"
+ },
+ {
+  "id": "aft-latefee",
+  "title": "Late payment, by region",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Region",
+   "When it is late",
+   "What you can add"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/aft-latefee.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-latefee"
+ },
+ {
+  "id": "aft-court",
+  "title": "Small claims, by region",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Region",
+   "Up to",
+   "Worth knowing"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/aft-court.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-court"
+ },
+ {
+  "id": "aft-damage",
+  "title": "Found the next day",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/aft-damage.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-damage"
+ },
+ {
+  "id": "aft-room",
+  "title": "People, reports and reviews",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 8,
+  "json": "https://patch.cold.fyi/aft-room.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-room"
+ },
+ {
+  "id": "aft-note",
+  "title": "A note for the next person",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Write down",
+   "Why"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/aft-note.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-note"
+ },
+ {
+  "id": "aft-drive",
+  "title": "Tired, or had a drink",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/aft-drive.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-drive"
+ },
+ {
+  "id": "aft-body",
+  "title": "Back, voice, sleep and food",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/aft-body.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-body"
+ },
+ {
+  "id": "aft-help",
+  "title": "Who to call when it is too much",
+  "kind": "table",
+  "chapter": "after-the-night",
+  "columns": [
+   "Where",
+   "Who",
+   "How"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/aft-help.json",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-help"
+ },
+ {
+  "id": "cty-em-eu",
+  "title": "Emergency numbers: Europe and the Caucasus",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Country",
+   "Police",
+   "Ambulance",
+   "Fire",
+   "Worth knowing",
+   "Checked with"
+  ],
+  "rows": 45,
+  "json": "https://patch.cold.fyi/cty-em-eu.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-em-eu"
+ },
+ {
+  "id": "cty-em-am",
+  "title": "Emergency numbers: the Americas and the Caribbean",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Country",
+   "Police",
+   "Ambulance",
+   "Fire",
+   "Worth knowing",
+   "Checked with"
+  ],
+  "rows": 21,
+  "json": "https://patch.cold.fyi/cty-em-am.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-em-am"
+ },
+ {
+  "id": "cty-em-as",
+  "title": "Emergency numbers: Asia and the Middle East",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Country",
+   "Police",
+   "Ambulance",
+   "Fire",
+   "Worth knowing",
+   "Checked with"
+  ],
+  "rows": 29,
+  "json": "https://patch.cold.fyi/cty-em-as.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-em-as"
+ },
+ {
+  "id": "cty-em-af",
+  "title": "Emergency numbers: Africa",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Country",
+   "Police",
+   "Ambulance",
+   "Fire",
+   "Worth knowing",
+   "Checked with"
+  ],
+  "rows": 14,
+  "json": "https://patch.cold.fyi/cty-em-af.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-em-af"
+ },
+ {
+  "id": "cty-em-oc",
+  "title": "Emergency numbers: Oceania",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Country",
+   "Police",
+   "Ambulance",
+   "Fire",
+   "Worth knowing",
+   "Checked with"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/cty-em-oc.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-em-oc"
+ },
+ {
+  "id": "cty-reach",
+  "title": "Where 112 and 911 reach",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Question",
+   "Answer"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/cty-reach.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-reach"
+ },
+ {
+  "id": "cty-text",
+  "title": "Emergency help without a voice call",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Country",
+   "How",
+   "Worth knowing"
+  ],
+  "rows": 31,
+  "json": "https://patch.cold.fyi/cty-text.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-text"
+ },
+ {
+  "id": "cty-mains",
+  "title": "Plugs, volts and hertz",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Country",
+   "Plug types",
+   "Volts",
+   "Frequency",
+   "Worth knowing"
+  ],
+  "rows": 47,
+  "json": "https://patch.cold.fyi/cty-mains.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-mains"
+ },
+ {
+  "id": "cty-work",
+  "title": "Workplace noise limits",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Place",
+   "Level",
+   "What it means",
+   "Kind of source"
+  ],
+  "rows": 11,
+  "json": "https://patch.cold.fyi/cty-work.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-work"
+ },
+ {
+  "id": "cty-venue",
+  "title": "Loudness limits for venues and shows",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Place",
+   "Level for the audience",
+   "What else",
+   "Law or advice"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/cty-venue.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-venue"
+ },
+ {
+  "id": "cty-laser",
+  "title": "Lasers: who to tell before the show",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Place",
+   "Who to tell",
+   "When"
+  ],
+  "rows": 3,
+  "json": "https://patch.cold.fyi/cty-laser.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-laser"
+ },
+ {
+  "id": "cty-mic",
+  "title": "Wireless mic bands, more countries",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Country",
+   "Band",
+   "License and power",
+   "Dated"
+  ],
+  "rows": 15,
+  "json": "https://patch.cold.fyi/cty-mic.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-mic"
+ },
+ {
+  "id": "cty-music",
+  "title": "Music license bodies",
+  "kind": "table",
+  "chapter": "by-country",
+  "columns": [
+   "Country",
+   "Who",
+   "Worth knowing"
+  ],
+  "rows": 37,
+  "json": "https://patch.cold.fyi/cty-music.json",
+  "url": "https://patch.cold.fyi/by-country/#cty-music"
+ },
+ {
+  "id": "odv-places",
+  "title": "What each kind of place does",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "Place",
+   "What it does",
+   "Plan for it",
+   "Ask first"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/odv-places.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-places"
+ },
+ {
+  "id": "odv-stage",
+  "title": "On a festival stage",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/odv-stage.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-stage"
+ },
+ {
+  "id": "odv-weather",
+  "title": "Wind, rain, lightning, sun, dust and sand",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "What you see",
+   "Risk",
+   "Do this",
+   "Then"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/odv-weather.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-weather"
+ },
+ {
+  "id": "odv-outside",
+  "title": "Outside: small things that go wrong",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/odv-outside.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-outside"
+ },
+ {
+  "id": "odv-tents",
+  "title": "Tents, heaters and gas",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "What you see",
+   "Risk",
+   "Do this",
+   "Then"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/odv-tents.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-tents"
+ },
+ {
+  "id": "odv-boats",
+  "title": "Boats and docks",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 7,
+  "json": "https://patch.cold.fyi/odv-boats.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-boats"
+ },
+ {
+  "id": "odv-dock",
+  "title": "Electricity near water",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "What you see",
+   "Risk",
+   "Do this",
+   "Then"
+  ],
+  "rows": 2,
+  "json": "https://patch.cold.fyi/odv-dock.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-dock"
+ },
+ {
+  "id": "odv-rooms",
+  "title": "Churches, theaters, hotels, school gyms",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/odv-rooms.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-rooms"
+ },
+ {
+  "id": "odv-theater",
+  "title": "In a theater: who may touch what",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "What you see",
+   "Risk",
+   "Do this",
+   "Then"
+  ],
+  "rows": 4,
+  "json": "https://patch.cold.fyi/odv-theater.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-theater"
+ },
+ {
+  "id": "odv-homes",
+  "title": "Houses, basements and warehouses",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/odv-homes.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-homes"
+ },
+ {
+  "id": "odv-barn",
+  "title": "Barns and rooftops",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "What you see",
+   "Risk",
+   "Do this",
+   "Then"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/odv-barn.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-barn"
+ },
+ {
+  "id": "odv-gen",
+  "title": "Silent sites and generators",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "What you see",
+   "Risk",
+   "Do this",
+   "Then"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/odv-gen.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-gen"
+ },
+ {
+  "id": "odv-screens",
+  "title": "Outdoor film nights and silent discos",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 9,
+  "json": "https://patch.cold.fyi/odv-screens.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-screens"
+ },
+ {
+  "id": "odv-parade",
+  "title": "Streets, parades and floats",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "What you see",
+   "Risk",
+   "Do this",
+   "Then"
+  ],
+  "rows": 5,
+  "json": "https://patch.cold.fyi/odv-parade.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-parade"
+ },
+ {
+  "id": "odv-van",
+  "title": "Van, load-in and lifting",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/odv-van.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-van"
+ },
+ {
+  "id": "odv-paper",
+  "title": "Permission, noise and first aid",
+  "kind": "table",
+  "chapter": "odd-venues",
+  "columns": [
+   "What you need",
+   "Why",
+   "Who gives it",
+   "How early"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/odv-paper.json",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-paper"
  },
  {
   "id": "suspects",

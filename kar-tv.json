@@ -1,0 +1,175 @@
+[
+ {
+  "id": "kar-tv-late",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-tv-late",
+  "symptom": "Commentary does not match the lips or the ball, LG or Samsung TV into the PA",
+  "likely_cause": "The TV needs time for the picture, and the sound takes another road",
+  "first_try": "LG: Sound, Additional Settings, AV Sync Adjustment. Samsung: Sound, Expert Settings, Digital Output Audio Delay",
+  "next_try": "On Samsung that setting works only over HDMI-eARC or SPDIF. The page is for its Australian models",
+  "sources": [
+   {
+    "title": "LG: audio out of sync with the picture",
+    "url": "https://www.lg.com/ca_en/support/product-help/CT20098005-1399374324873-audio-out-of-sync",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung: audio delays on your TV",
+    "url": "https://www.samsung.com/au/support/tv-audio-video/Audio-delay-on-tv",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A TV spends time on the picture. When sound leaves by another cable it arrives first."
+  ],
+  "other_causes": [
+   {
+    "cause": "The set-top box causes it",
+    "how_to_tell": "The TV's own apps are in step",
+    "what_to_do": "Look at the box, not the TV"
+   },
+   {
+    "cause": "The match is the only thing that is out",
+    "how_to_tell": "Another channel is fine",
+    "what_to_do": "It comes that way from the broadcaster"
+   }
+  ],
+  "see_rows": [
+   "ov-sh-sound",
+   "kar-tv-bt"
+  ],
+  "more_to_try": [
+   "Samsung: if the sound comes before the picture, move the slider to the right.",
+   "LG: if words come before the lips move, add audio delay. Bypass takes all delay out."
+  ],
+  "more_sources": [
+   "https://www.lg.com/ca_en/support/product-help/CT20098005-1399374324873-audio-out-of-sync",
+   "https://www.samsung.com/au/support/tv-audio-video/Audio-delay-on-tv"
+  ]
+ },
+ {
+  "id": "kar-tv-bt",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-tv-bt",
+  "symptom": "Sound is late from a Bluetooth speaker",
+  "likely_cause": "The wireless link is slow",
+  "first_try": "Use a cable. Samsung says no setting fixes this on its TVs",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Samsung: audio delays on your TV",
+    "url": "https://www.samsung.com/au/support/tv-audio-video/Audio-delay-on-tv",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-tv-ads",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-tv-ads",
+  "symptom": "Lips are out only on some adverts or one channel",
+  "likely_cause": "It was sent out that way",
+  "first_try": "Leave the settings alone",
+  "next_try": "If it is one box or player, look at that box",
+  "sources": [
+   {
+    "title": "LG: audio out of sync with the picture",
+    "url": "https://www.lg.com/ca_en/support/product-help/CT20098005-1399374324873-audio-out-of-sync",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Samsung: audio delays on your TV",
+    "url": "https://www.samsung.com/au/support/tv-audio-video/Audio-delay-on-tv",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-tv-rights",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-tv-rights",
+  "symptom": "Sports channel in the bar comes from somebody's home account",
+  "likely_cause": "Home subscriptions are not for public places",
+  "first_try": "Get the business subscription from each broadcaster",
+  "next_try": "A UK licensing lawyer says pubs that do it can be fined",
+  "sources": [
+   {
+    "title": "GOV.UK: Showing films and TV shows in public",
+    "url": "https://www.gov.uk/showing-films-in-public",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Morning Advertiser: showing the World Cup in a pub",
+    "url": "https://www.morningadvertiser.co.uk/Article/2026/02/20/do-uk-pubs-need-a-licence-to-show-the-2026-fifa-world-cup",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "kar-tv-film"
+  ]
+ },
+ {
+  "id": "kar-tv-film",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-tv-film",
+  "symptom": "Film night is planned from a home streaming account or a disc",
+  "likely_cause": "Buying or renting a film does not include showing it in public",
+  "first_try": "Ask the film's distributor or a licensing company before you advertise",
+  "next_try": "In the UK you need permission whether or not you sell tickets",
+  "sources": [
+   {
+    "title": "GOV.UK: Showing films and TV shows in public",
+    "url": "https://www.gov.uk/showing-films-in-public",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Filmbankmedia: How film licensing works",
+    "url": "https://www.filmbankmedia.com/faqs/how-film-licensing-works/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The rights holder decides who may show a film in public. A TV license does not cover it, and a personal streaming account may not allow it."
+  ],
+  "see_rows": [
+   "vs-sw-hdcp",
+   "vi-hdcp"
+  ],
+  "more_to_try": [
+   "In the UK, find who distributed the film first. They may send you to a licensing company."
+  ],
+  "more_sources": [
+   "https://www.gov.uk/showing-films-in-public"
+  ]
+ },
+ {
+  "id": "kar-tv-crowd",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-tv-crowd",
+  "symptom": "Everyone packs into one corner to see the match",
+  "likely_cause": "The screen is in the wrong place",
+  "first_try": "Put screens where people can stop without blocking a way through",
+  "next_try": "Use tickets for big games, and turn people away when you are full",
+  "sources": [
+   {
+    "title": "Bolton Council: World Cup guidance",
+    "url": "https://www.bolton.gov.uk/downloads/file/7770/world-cup-2026-guidance",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pp-full",
+   "pp-crushsign"
+  ],
+  "more_to_try": [
+   "Look at the calendar for games that bring a big local following, not only the home team."
+  ],
+  "more_sources": [
+   "https://www.bolton.gov.uk/downloads/file/7770/world-cup-2026-guidance"
+  ]
+ }
+]

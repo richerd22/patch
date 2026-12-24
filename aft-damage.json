@@ -1,0 +1,156 @@
+[
+ {
+  "id": "aft-dm-dent",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dm-dent",
+  "symptom": "Found a dent or a dead channel the next day",
+  "likely_cause": "Somebody dropped or knocked it",
+  "first_try": "Take photos and write down the serial number",
+  "next_try": "Tell the owner, the venue and the insurer. One US insurer asks for photos and police reports with a claim",
+  "sources": [
+   {
+    "title": "Insurance Canopy: DJ equipment insurance, USA",
+    "url": "https://www.insurancecanopy.com/entertainment-insurance/performers/dj/equipment-insurance",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A claim needs proof. One US insurer lists photos, police reports and other papers."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is wear, not an accident",
+    "how_to_tell": "Rust, fading, a part that just stopped",
+    "what_to_do": "One US policy does not cover those"
+   },
+   {
+    "cause": "One of a pair is broken",
+    "how_to_tell": "One speaker of two",
+    "what_to_do": "One US insurer may pay for that one only"
+   }
+  ],
+  "see_rows": [
+   "aft-dm-serial",
+   "pp-stolen"
+  ],
+  "more_to_try": [
+   "Keep a copy of the claim and everything you sent with it."
+  ],
+  "when_to_stop": [
+   "A cracked case, a bent plug or a cut cable: leave it unplugged until a competent person has checked it."
+  ],
+  "more_sources": [
+   "https://www.insurancecanopy.com/entertainment-insurance/performers/dj/equipment-insurance",
+   "https://www.specialtyinsuranceagency.com/sites/default/files/2025-07/im-exclusions_things-of-note.pdf",
+   "https://www.hse.gov.uk/pubns/indg247.pdf"
+  ]
+ },
+ {
+  "id": "aft-dm-car",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dm-car",
+  "symptom": "Gear stolen from the van",
+  "likely_cause": "It was left alone in there",
+  "first_try": "Call the police, then the insurer. See stolen gear",
+  "next_try": "Read your policy. One US policy pays only if the vehicle was closed and there are signs of a break-in. One UK insurer sells cover for an unattended vehicle as an extra",
+  "sources": [
+   {
+    "title": "Specialty Insurance Agency: exclusions of note, USA",
+    "url": "https://www.specialtyinsuranceagency.com/sites/default/files/2025-07/im-exclusions_things-of-note.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Lark Music: DJ equipment insurance, UK",
+    "url": "https://allianz.co.uk/insurance/musical-insurance/dj-equipment.html",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-dm-gone",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dm-gone",
+  "symptom": "A mic is missing and nobody saw anything",
+  "likely_cause": "Lost, taken or packed by someone else",
+  "first_try": "Ask the other acts and the venue first",
+  "next_try": "One US policy excludes things that vanish with no explanation. Count your gear before you leave",
+  "sources": [
+   {
+    "title": "Specialty Insurance Agency: exclusions of note, USA",
+    "url": "https://www.specialtyinsuranceagency.com/sites/default/files/2025-07/im-exclusions_things-of-note.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-dm-wear",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dm-wear",
+  "symptom": "Insurer says no to a dead amp",
+  "likely_cause": "Wear, power surges and breakdowns are common exclusions",
+  "first_try": "Read the list of exclusions, not the ad",
+  "next_try": "Lost files are often excluded too. That is what the backup is for",
+  "sources": [
+   {
+    "title": "Specialty Insurance Agency: exclusions of note, USA",
+    "url": "https://www.specialtyinsuranceagency.com/sites/default/files/2025-07/im-exclusions_things-of-note.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-dm-serial",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dm-serial",
+  "symptom": "Police ask for the serial numbers and nobody has them",
+  "likely_cause": "They were never written down",
+  "first_try": "Look for the box or the receipt",
+  "next_try": "UK: list your gear for free on Immobilise before the next gig. Police can see it there",
+  "sources": [
+   {
+    "title": "Immobilise: UK property register",
+    "url": "https://www.immobilise.com/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-dm-found",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dm-found",
+  "symptom": "Someone left a phone, a coat or a bag",
+  "likely_cause": "It happens",
+  "first_try": "Hand it to the manager and write it down. New Zealand police say the same for finds in pubs and clubs",
+  "next_try": "ID goes back to whoever issued it. For a bank card, follow the instructions on its back",
+  "sources": [
+   {
+    "title": "New Zealand Police: found property",
+    "url": "https://www.police.govt.nz/use-105/found-property",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Hillingdon Council theatres: lost property",
+    "url": "https://pre.hillingdon.gov.uk/theatres/hillingdon-box-office/3",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-dm-lost",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dm-lost",
+  "symptom": "You left something at the venue",
+  "likely_cause": "-",
+  "first_try": "Write or call with a description and where you sat or stood",
+  "next_try": "Do it soon. One UK theater keeps things for about 3 months",
+  "sources": [
+   {
+    "title": "Hillingdon Council theatres: lost property",
+    "url": "https://pre.hillingdon.gov.uk/theatres/hillingdon-box-office/3",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

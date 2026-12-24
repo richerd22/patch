@@ -1,0 +1,104 @@
+[
+ {
+  "id": "odv-th-bar",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-th-bar",
+  "what_you_see": "A flying bar is where you want your lights",
+  "risk": "It moves a heavy load over people",
+  "do_this": "Do not pull a rope or press a button. Ask the house technician",
+  "then": "Only people trained on that system move bars",
+  "sources": [
+   {
+    "title": "Chelmsford Theatre: backstage safety brief",
+    "url": "https://www.chelmsfordtheatre.co.uk/media/x33hfxw4/backstage_safety_brief_2022.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ontario: rigging systems",
+    "url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/rigging-systems-and-fall-arrest",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One UK theater puts it plainly in its safety talk: never move a flying bar unless you have been trained to."
+  ],
+  "see_rows": [
+   "on-hung",
+   "on-climb"
+  ],
+  "when_to_stop": [
+   "If someone shouts heads, look up at once."
+  ],
+  "more_sources": [
+   "https://www.chelmsfordtheatre.co.uk/media/x33hfxw4/backstage_safety_brief_2022.pdf"
+  ]
+ },
+ {
+  "id": "odv-th-iron",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-th-iron",
+  "what_you_see": "Your table, speaker or cable is on the line of the safety curtain",
+  "risk": "The curtain has to come all the way down in a fire",
+  "do_this": "Move it now, cables too",
+  "then": "If the show needs something there, ask the venue weeks ahead",
+  "sources": [
+   {
+    "title": "LCSD Hong Kong: Safety curtain",
+    "url": "https://www2.lcsd.gov.hk/en/tech/common/pdf/en/0%20-%20Practise%20-%20Safety%20Curtain%20-%20E.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "It is part of the fire system and keeps fire on the stage side. It has to be free to drop."
+  ],
+  "more_to_try": [
+   "One Hong Kong theater operator asks for such requests at least six weeks ahead, and wants to see it work with the set in place."
+  ],
+  "more_sources": [
+   "https://www2.lcsd.gov.hk/en/tech/common/pdf/en/0%20-%20Practise%20-%20Safety%20Curtain%20-%20E.pdf",
+   "https://theatrecrafts.com/pages/home/topics/theatre-space-design/safety-curtains/"
+  ]
+ },
+ {
+  "id": "odv-th-detector",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-th-detector",
+  "what_you_see": "Someone wants to cover a smoke detector for the haze",
+  "risk": "A real fire would not be seen",
+  "do_this": "Do not cover it. Ask the house technician",
+  "then": "They know what the system can be set to, and who may do it",
+  "sources": [
+   {
+    "title": "Chelmsford Theatre: backstage safety brief",
+    "url": "https://www.chelmsfordtheatre.co.uk/media/x33hfxw4/backstage_safety_brief_2022.pdf",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pp-smoke"
+  ],
+  "when_to_stop": [
+   "Do not haze until the house technician says the system is ready."
+  ],
+  "more_sources": [
+   "https://www.chelmsfordtheatre.co.uk/media/x33hfxw4/backstage_safety_brief_2022.pdf"
+  ]
+ },
+ {
+  "id": "odv-th-bond",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-th-bond",
+  "what_you_see": "Speaker or light overhead with no second safety bond",
+  "risk": "It falls if the clamp fails",
+  "do_this": "Keep people out from under it. Tell the house crew",
+  "then": "In Great Britain, the safety regulator says a power cable or connector does not count as a safety bond",
+  "sources": [
+   {
+    "title": "HSE: theatre safety",
+    "url": "https://www.hse.gov.uk/entertainment/theatre-tv/theatre.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

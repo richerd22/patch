@@ -1,0 +1,249 @@
+[
+ {
+  "id": "aft-hi-rb",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-rb",
+  "symptom": "rekordbox: need the list of what I played on the laptop",
+  "likely_cause": "It is kept by date",
+  "first_try": "Open Histories in the media browser, then the year and month",
+  "next_try": "Right-click one to copy it to a playlist or store its files. Only tracks played for a minute or more are there",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-hi-stick",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-stick",
+  "symptom": "Played on CDJs, need the list from the stick",
+  "likely_cause": "The deck wrote a history to the stick",
+  "first_try": "Plug the stick into the laptop with rekordbox open. It is saved under Histories by itself",
+  "next_try": "If not: Devices, open Histories on the stick, right-click the list, Import History",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "rekordbox takes the history off the stick by itself only if that is switched on."
+  ],
+  "other_causes": [
+   {
+    "cause": "Automatic import is off",
+    "how_to_tell": "Nothing new under Histories",
+    "what_to_do": "Preferences, DJ System, Device, History, then tick Import the play history automatically"
+   },
+   {
+    "cause": "Lists disappear from the stick",
+    "how_to_tell": "They are gone after you plugged it in at home",
+    "what_to_do": "Same page. Delete from the device after importing the play history is ticked"
+   }
+  ],
+  "see_rows": [
+   "aft-hi-short",
+   "aft-hi-borrow"
+  ],
+  "more_to_try": [
+   "On the laptop, laptop sets are named HISTORY with the date and sets played over LINK EXPORT are named LINK HISTORY."
+  ],
+  "more_sources": [
+   "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf"
+  ]
+ },
+ {
+  "id": "aft-hi-short",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-short",
+  "symptom": "rekordbox history has holes after an import",
+  "likely_cause": "Tracks that came from someone else's rekordbox, or that you deleted from yours, are left out",
+  "first_try": "Read the rest on the deck: BROWSE, then HISTORY",
+  "next_try": "A CDJ-3000 also leaves out what played for under about a minute",
+  "sources": [
+   {
+    "title": "rekordbox: 7.2.18 instruction manual",
+    "url": "https://cdn.rekordbox.com/files/20260807093645/rekordbox7.2.18_manual_EN.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-hi-borrow",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-borrow",
+  "symptom": "CDJ-3000: my set list is still on a stick I am giving back",
+  "likely_cause": "The deck saves it on the stick",
+  "first_try": "BROWSE, HISTORY, pick the list, press MENU/UTILITY, DELETE",
+  "next_try": "ALL DELETE removes every list on that stick, not only yours",
+  "sources": [
+   {
+    "title": "Pioneer DJ: CDJ-3000 instruction manual",
+    "url": "https://www.fullcompass.com/common/files/87303-CDJ3000UserManual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-hi-tr",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-tr",
+  "symptom": "Traktor Pro 4: history is empty after a restart",
+  "likely_cause": "It clears the list when you open it again and files the old one",
+  "first_try": "Explorer, then Archive. The lists carry date and time",
+  "next_try": "The same files are in the Native Instruments, Traktor, History folder of your user folder",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 manual",
+    "url": "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Traktor saves the list as a file when you close it, then starts with an empty one."
+  ],
+  "see_rows": [
+   "sw2-history"
+  ],
+  "more_to_try": [
+   "On Windows look in My Documents, Native Instruments, Traktor, History. On a Mac look in your user folder, Native Instruments, Traktor, History."
+  ],
+  "more_sources": [
+   "https://native-instruments.com/fileadmin/ni_media/downloads/manuals/traktor/Traktor-Pro-4-Manual-English-170724.pdf"
+  ]
+ },
+ {
+  "id": "aft-hi-vdj",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-vdj",
+  "symptom": "VirtualDJ: where is last night's list?",
+  "likely_cause": "It keeps lists by date",
+  "first_try": "Open the History folder and pick the date",
+  "next_try": "For a file you can open in a spreadsheet, show the list and use Export browser view. It makes a .csv or .html file",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-hi-vdjweb",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-vdjweb",
+  "symptom": "VirtualDJ: my set list is online and I did not put it there",
+  "likely_cause": "History goes to its website as Sets by default",
+  "first_try": "Look for it on the VirtualDJ website, under Sets",
+  "next_try": "Tracks count after 45 seconds unless you change historyDelay",
+  "sources": [
+   {
+    "title": "VirtualDJ: user manual",
+    "url": "https://virtualdj.com/files/VirtualDJ_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-hi-se",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-se",
+  "symptom": "Serato DJ Pro: send the promoter my set list",
+  "likely_cause": "It logs each session",
+  "first_try": "Open the History panel, pick the session, choose text, .csv or .m3u, press Export",
+  "next_try": "Look in the History Export folder inside your Serato folder. Tracks you typed in by hand do not go into the .m3u",
+  "sources": [
+   {
+    "title": "Serato DJ Pro software manual, older undated copy",
+    "url": "https://r2.gear4music.com/media/36/366330/download_366330.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Each session is logged. The panel lets you view it, edit it and export it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The set did not go to the website",
+    "how_to_tell": "You picked another format",
+    "what_to_do": "Choose Serato Playlists as the format. It warns you, then opens the page where you can check the list before you post it"
+   }
+  ],
+  "more_to_try": [
+   "Turn off Wi-Fi while you play. Serato says exporting online during a set can cause USB dropouts."
+  ],
+  "more_sources": [
+   "https://r2.gear4music.com/media/36/366330/download_366330.pdf"
+  ]
+ },
+ {
+  "id": "aft-hi-en",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-en",
+  "symptom": "Engine DJ desktop: played tracks from the drive are not in the list",
+  "likely_cause": "There are two lists",
+  "first_try": "Library History covers this computer and drives it has seen. Drives History covers the drive you picked",
+  "next_try": "We found no export button in the manual",
+  "sources": [
+   {
+    "title": "Engine DJ: desktop user guide v5.4.0",
+    "url": "https://cdn.inmusicbrands.com/engine/54/Engine%20DJ%20-%20User%20Guide%20-%20v5.4.0.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-hi-mx",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-mx",
+  "symptom": "Mixxx: one night is split into several histories",
+  "likely_cause": "It starts a new one each time it opens",
+  "first_try": "Right-click a history and choose Join with previous",
+  "next_try": "Export playlist makes .m3u, .txt or .csv",
+  "sources": [
+   {
+    "title": "Mixxx manual: Library",
+    "url": "https://manual.mixxx.org/2.5/en/chapters/library",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-hi-gema",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-hi-gema",
+  "symptom": "Germany: do I have to send in a set list?",
+  "likely_cause": "GEMA uses it to pay the writers",
+  "first_try": "For concerts, festivals and live music, send it within six weeks in the GEMA portal",
+  "next_try": "Usually the organizer's job. They can hand it to the musicians",
+  "sources": [
+   {
+    "title": "GEMA help: when users must submit a set list",
+    "url": "https://www.gema.de/en/w/help/users/use-music/setlist/when-do-i-need-to-submit-a-setlist-playlist",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GEMA help: when to submit a set list",
+    "url": "https://www.gema.de/en/help/creators/online-portal/setlist/when-to-submit-setlist",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

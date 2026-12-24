@@ -1,0 +1,129 @@
+[
+ {
+  "id": "kar-vc-line",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-vc-line",
+  "symptom": "Your feed distorts in the video crew's camera, and the PA hums",
+  "likely_cause": "Line level into a camera made for mic level, and its power supply is noisy",
+  "first_try": "Put a passive DI box between a spare aux output and the camera",
+  "next_try": "A press box (mult box) does the same for many crews",
+  "sources": [
+   {
+    "title": "ProSoundWeb: DIY press mult",
+    "url": "https://www.prosoundweb.com/diy-press-mult/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Many cameras clip on a line level feed, even with their pad on. The DI drops the level and its transformer cuts the hum."
+  ],
+  "other_causes": [
+   {
+    "cause": "The camera's own power supply makes the noise",
+    "how_to_tell": "The hum starts when they plug in",
+    "what_to_do": "The DI's transformer keeps it out of your PA"
+   }
+  ],
+  "see_rows": [
+   "la-hum",
+   "kar-vc-quiet"
+  ],
+  "more_to_try": [
+   "Several passive DI boxes can be linked, one for each camera."
+  ],
+  "more_sources": [
+   "https://www.prosoundweb.com/diy-press-mult/"
+  ]
+ },
+ {
+  "id": "kar-vc-quiet",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-vc-quiet",
+  "symptom": "Press box gives the crews almost nothing",
+  "likely_cause": "A mic is plugged straight into a passive box",
+  "first_try": "Feed it line level from the desk",
+  "next_try": "The box drops the level by 40 dB or so. The crews get mic level",
+  "sources": [
+   {
+    "title": "Whirlwind: press conference audio distribution",
+    "url": "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A passive box is a pad. It needs a strong line signal to give a usable mic signal."
+  ],
+  "see_rows": [
+   "kar-vc-level"
+  ],
+  "more_to_try": [
+   "No desk near? Put a mic preamp between the mic and the box."
+  ],
+  "more_sources": [
+   "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution"
+  ]
+ },
+ {
+  "id": "kar-vc-noise",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-vc-noise",
+  "symptom": "Every crew has the same buzz",
+  "likely_cause": "One bad plug or cable is feeding noise back",
+  "first_try": "Listen to one output and plug the crews in one at a time",
+  "next_try": "Keep spare cables and adapters in a bag by the box",
+  "sources": [
+   {
+    "title": "Whirlwind: press conference audio distribution",
+    "url": "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A good box keeps its outputs apart, but one crew can still inject enough noise to reach the others."
+  ],
+  "see_rows": [
+   "kar-vc-line"
+  ],
+  "more_sources": [
+   "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution"
+  ]
+ },
+ {
+  "id": "kar-vc-level",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-vc-level",
+  "symptom": "Crews keep asking for more or less level",
+  "likely_cause": "They have nothing to set their levels to",
+  "first_try": "Send tone to the box at +4 dB and let everyone set up on it",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Whirlwind: press conference audio distribution",
+    "url": "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-vc-forest",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-vc-forest",
+  "symptom": "Ten mics are taped to the lectern at a launch",
+  "likely_cause": "Every crew brought its own",
+  "first_try": "Give them one feed from a mult box",
+  "next_try": "Put it near the lectern, in the open, where crews can reach it",
+  "sources": [
+   {
+    "title": "The Broadcast Bridge: media audio feeds",
+    "url": "https://www.thebroadcastbridge.com/content/entry/14043/how-to-provide-audio-while-avoiding-media-gang-bangs?cat_id=5",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Whirlwind: press conference audio distribution",
+    "url": "https://www.whirlwindusa.com/tech-articles/press-conference-audio-distribution",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

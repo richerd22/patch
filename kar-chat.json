@@ -1,0 +1,126 @@
+[
+ {
+  "id": "kar-lc-none",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-lc-none",
+  "symptom": "No live chat on your YouTube stream",
+  "likely_cause": "Chat is turned off, or the stream is set as made for kids",
+  "first_try": "Click Edit, Live chat, Enable live chat. It works after the stream has started",
+  "next_try": "YouTube may also turn chat off when users report a stream that breaks its rules",
+  "sources": [
+   {
+    "title": "YouTube Help: moderate live chat",
+    "url": "https://support.google.com/youtube/answer/9826490",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "YouTube Help: learn about live chat",
+    "url": "https://support.google.com/youtube/answer/15268877?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-lc-fast",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-lc-fast",
+  "symptom": "YouTube chat runs too fast to read",
+  "likely_cause": "No limit between messages",
+  "first_try": "Click Edit, Customization and check Slow mode under Message delay",
+  "next_try": "Let only subscribers write. Both can be on at once",
+  "sources": [
+   {
+    "title": "YouTube Help: moderate live chat",
+    "url": "https://support.google.com/youtube/answer/9826490",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The channel owner, moderators and channel members are not limited by slow mode."
+  ],
+  "see_rows": [
+   "kar-lc-abuse",
+   "kar-lc-busy"
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/9826490"
+  ]
+ },
+ {
+  "id": "kar-lc-abuse",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-lc-abuse",
+  "symptom": "One person keeps posting abuse in YouTube chat",
+  "likely_cause": "-",
+  "first_try": "Click More next to the message, then Hide user",
+  "next_try": "YouTube does not tell them. It hides their comments on your channel as well",
+  "sources": [
+   {
+    "title": "YouTube Help: moderate live chat",
+    "url": "https://support.google.com/youtube/answer/9826490",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-lc-held",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-lc-held",
+  "symptom": "YouTube holds messages that nobody else can see",
+  "likely_cause": "Moderation is set to Basic or Strict",
+  "first_try": "Pick Show or Hide on each one. Left alone, it stays hidden",
+  "next_try": "Settings, Community moderation, Content controls has the setting",
+  "sources": [
+   {
+    "title": "YouTube Help: moderate live chat",
+    "url": "https://support.google.com/youtube/answer/9826490",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-lc-busy",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-lc-busy",
+  "symptom": "Nobody can watch the chat while you play",
+  "likely_cause": "There is no moderator",
+  "first_try": "YouTube Studio: Settings, Community moderation, User management. Add someone you trust",
+  "next_try": "Do it before the stream",
+  "sources": [
+   {
+    "title": "YouTube Help: moderate live chat",
+    "url": "https://support.google.com/youtube/answer/9826490",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-lc-raid",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-lc-raid",
+  "symptom": "Twitch raid floods the chat with insults",
+  "likely_cause": "A hate raid",
+  "first_try": "Turn on followers-only mode. Use /clear to empty the chat",
+  "next_try": "Ban and report the accounts. In the stream settings, allow raids only from teammates and channels you follow",
+  "sources": [
+   {
+    "title": "Streamlabs: what to do during a hate raid",
+    "url": "https://streamlabs.com/content-hub/post/what-to-do-during-twitch-hate-raid",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Streamlabs suggests that people have followed you for at least a month before they can write. Its page is from 2022."
+  ],
+  "see_rows": [
+   "kar-lc-busy"
+  ],
+  "more_to_try": [
+   "With no moderator, turn on AutoMod. Twitch recommends at least Level 2, says Streamlabs."
+  ],
+  "more_sources": [
+   "https://streamlabs.com/content-hub/post/what-to-do-during-twitch-hate-raid"
+  ]
+ }
+]

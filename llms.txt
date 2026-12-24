@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-3570 rows, 314 tables, 1581 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
+4179 rows, 372 tables, 2150 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Used at your own risk, no liability for damage, injury or loss. Not electrical, fire, medical or legal advice. Terms: https://patch.cold.fyi/use/
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -54,6 +54,10 @@
 - [Before doors](https://patch.cold.fyi/before-doors/): The walk-round before doors, the update freeze and the spare kit.
 - [Odd nights](https://patch.cold.fyi/odd-nights/): Drink in the mixer, no DJ, one song on a phone, rain, heat, a left stick. Nights when the gear is not the problem.
 - [Talks, slides and video calls](https://patch.cold.fyi/talks-and-calls/): Talks, slides, clickers, panels, questions from the floor, Zoom and Teams on the big screen.
+- [Karaoke, quiz, comedy, drag and other hosted nights](https://patch.cold.fyi/hosted-nights/): Karaoke, quiz, comedy, drag, open mic, kids and fashion shows. What each one breaks.
+- [Festivals, boats, churches, houses and other places](https://patch.cold.fyi/odd-venues/): Festivals, beaches, boats, churches, theaters, house parties, marquees. What each place does to the gear.
+- [After the night](https://patch.cold.fyi/after-the-night/): Packing down, lost files, damaged gear, unpaid fees, sore ears, tired drivers.
+- [By country](https://patch.cold.fyi/by-country/): Emergency numbers, mains plugs, noise limits and mic frequencies, country by country.
 - [The usual suspects](https://patch.cold.fyi/usual-suspects/): 25 common faults in a club, with the first thing to try for each.
 - [By product](https://patch.cold.fyi/by-product/): Every fault in the guide, by the name on the box. Decks, mixers, software, desks and speakers.
 - [Not us, but a great source](https://patch.cold.fyi/other-sources/): The best maker page and the best forum for each area, for when this guide is not enough.
@@ -361,6 +365,21 @@
 - Panel mics, automixers and throwable mics: https://patch.cold.fyi/tlk-t-panel.json
 - Interpreters, hearing loops and captions: https://patch.cold.fyi/tlk-t-lang.json
 - Speaker timer and press feed: https://patch.cold.fyi/tlk-t-press.json
+- A singer is on and the karaoke is wrong: https://patch.cold.fyi/kar-tree.json
+- Karaoke words and screens: https://patch.cold.fyi/kar-words.json
+- Karaoke singers and sound: https://patch.cold.fyi/kar-voice.json
+- Songs, singers and the queue: https://patch.cold.fyi/kar-queue.json
+- Quiz, bingo and raffles: https://patch.cold.fyi/kar-quiz.json
+- Charity auctions: https://patch.cold.fyi/kar-auction.json
+- Comedy, poetry and open mic: https://patch.cold.fyi/kar-comedy.json
+- Drag, burlesque, dance and fashion: https://patch.cold.fyi/kar-drag.json
+- Aerial, circus and fire acts: who may do it: https://patch.cold.fyi/kar-air.json
+- Children and family events: https://patch.cold.fyi/kar-family.json
+- Watch parties, film nights and big screens: https://patch.cold.fyi/kar-tv.json
+- Game tournaments and consoles: https://patch.cold.fyi/kar-games.json
+- Wireless scoreboards, Daktronics All Sport: https://patch.cold.fyi/kar-score.json
+- Chat on a live stream: https://patch.cold.fyi/kar-chat.json
+- Photo, video and press crews: https://patch.cold.fyi/kar-press.json
 - What plugs into what: https://patch.cold.fyi/set-connect.json
 - The order: https://patch.cold.fyi/set-power.json
 - Gain, one step at a time: https://patch.cold.fyi/set-gain.json
@@ -372,6 +391,49 @@
 - Sticks, lights and network: https://patch.cold.fyi/set-kit.json
 - Cables that last: https://patch.cold.fyi/set-label.json
 - How often, and with what: https://patch.cold.fyi/set-care.json
+- What must cool, drain or empty first: https://patch.cold.fyi/aft-pack.json
+- What did I play?: https://patch.cold.fyi/aft-lists.json
+- Deleted, formatted or unreadable: https://patch.cold.fyi/aft-files.json
+- Backing up the library and the recordings: https://patch.cold.fyi/aft-backup.json
+- Blocked, muted or removed: https://patch.cold.fyi/aft-down.json
+- Not paid, paid late, canceled: https://patch.cold.fyi/aft-money.json
+- Late payment, by region: https://patch.cold.fyi/aft-latefee.json
+- Small claims, by region: https://patch.cold.fyi/aft-court.json
+- Found the next day: https://patch.cold.fyi/aft-damage.json
+- People, reports and reviews: https://patch.cold.fyi/aft-room.json
+- A note for the next person: https://patch.cold.fyi/aft-note.json
+- Tired, or had a drink: https://patch.cold.fyi/aft-drive.json
+- Back, voice, sleep and food: https://patch.cold.fyi/aft-body.json
+- Who to call when it is too much: https://patch.cold.fyi/aft-help.json
+- Emergency numbers: Europe and the Caucasus: https://patch.cold.fyi/cty-em-eu.json
+- Emergency numbers: the Americas and the Caribbean: https://patch.cold.fyi/cty-em-am.json
+- Emergency numbers: Asia and the Middle East: https://patch.cold.fyi/cty-em-as.json
+- Emergency numbers: Africa: https://patch.cold.fyi/cty-em-af.json
+- Emergency numbers: Oceania: https://patch.cold.fyi/cty-em-oc.json
+- Where 112 and 911 reach: https://patch.cold.fyi/cty-reach.json
+- Emergency help without a voice call: https://patch.cold.fyi/cty-text.json
+- Plugs, volts and hertz: https://patch.cold.fyi/cty-mains.json
+- Workplace noise limits: https://patch.cold.fyi/cty-work.json
+- Loudness limits for venues and shows: https://patch.cold.fyi/cty-venue.json
+- Lasers: who to tell before the show: https://patch.cold.fyi/cty-laser.json
+- Wireless mic bands, more countries: https://patch.cold.fyi/cty-mic.json
+- Music license bodies: https://patch.cold.fyi/cty-music.json
+- What each kind of place does: https://patch.cold.fyi/odv-places.json
+- On a festival stage: https://patch.cold.fyi/odv-stage.json
+- Wind, rain, lightning, sun, dust and sand: https://patch.cold.fyi/odv-weather.json
+- Outside: small things that go wrong: https://patch.cold.fyi/odv-outside.json
+- Tents, heaters and gas: https://patch.cold.fyi/odv-tents.json
+- Boats and docks: https://patch.cold.fyi/odv-boats.json
+- Electricity near water: https://patch.cold.fyi/odv-dock.json
+- Churches, theaters, hotels, school gyms: https://patch.cold.fyi/odv-rooms.json
+- In a theater: who may touch what: https://patch.cold.fyi/odv-theater.json
+- Houses, basements and warehouses: https://patch.cold.fyi/odv-homes.json
+- Barns and rooftops: https://patch.cold.fyi/odv-barn.json
+- Silent sites and generators: https://patch.cold.fyi/odv-gen.json
+- Outdoor film nights and silent discos: https://patch.cold.fyi/odv-screens.json
+- Streets, parades and floats: https://patch.cold.fyi/odv-parade.json
+- Van, load-in and lifting: https://patch.cold.fyi/odv-van.json
+- Permission, noise and first aid: https://patch.cold.fyi/odv-paper.json
 - 25 things to check first: https://patch.cold.fyi/suspects.json
 - Where to go next: https://patch.cold.fyi/elsewhere.json
 - Words used here: https://patch.cold.fyi/glossary.json

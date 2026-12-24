@@ -1,0 +1,178 @@
+[
+ {
+  "id": "cty-wk-eu",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-eu",
+  "place": "European Union",
+  "level": "80, 85 and 87 dB",
+  "what_it_means": "Employers must act from 80, do more from 85. 87 is the limit, counted with ear protection on",
+  "kind_of_source": "EU agency summary of the directive",
+  "sources": [
+   {
+    "title": "EU-OSHA: directive on noise",
+    "url": "https://osha.europa.eu/en/legislation/directives/82",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-uk",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-uk",
+  "place": "Great Britain",
+  "level": "80, 85 and 87 dB(A)",
+  "what_it_means": "80: assess the risk, inform and train. 85: provide ear protection and set zones. 87: the limit, counted with ear protection on. Daily or weekly average",
+  "kind_of_source": "Regulator",
+  "sources": [
+   {
+    "title": "HSE: Noise at work regulations",
+    "url": "https://www.hse.gov.uk/noise/regulations.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-us",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-us",
+  "place": "USA",
+  "level": "90 dBA for 8 hours",
+  "what_it_means": "Allowed time halves for every 5 dB: 95 for 4 hours, 100 for 2, 105 for 1. A hearing program starts at an 85 average",
+  "kind_of_source": "Federal rule",
+  "sources": [
+   {
+    "title": "29 CFR 1910.95, occupational noise, at Cornell",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.95",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-cafed",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-cafed",
+  "place": "Canada, federal workplaces",
+  "level": "87 dBA for 8 hours",
+  "what_it_means": "Allowed time halves for every 3 dB",
+  "kind_of_source": "National safety center",
+  "sources": [
+   {
+    "title": "CCOHS: noise exposure limits in Canada",
+    "url": "https://www.ccohs.ca/oshanswers/phys_agents/noise/exposure_can.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-caprov",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-caprov",
+  "place": "Canada, most provinces",
+  "level": "85 dBA for 8 hours",
+  "what_it_means": "Allowed time halves for every 3 dB. Includes British Columbia, Alberta, Ontario and Quebec",
+  "kind_of_source": "National safety center",
+  "sources": [
+   {
+    "title": "CCOHS: noise exposure limits in Canada",
+    "url": "https://www.ccohs.ca/oshanswers/phys_agents/noise/exposure_can.html",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-au",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-au",
+  "place": "Western Australia",
+  "level": "85 dB(A) over 8 hours, peak 140 dB(C)",
+  "what_it_means": "The exposure standard",
+  "kind_of_source": "State regulator",
+  "sources": [
+   {
+    "title": "WorkSafe Western Australia: noise",
+    "url": "https://www.worksafe.wa.gov.au/noise",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-nz",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-nz",
+  "place": "New Zealand",
+  "level": "85 dB over 8 hours, peak 140 dB",
+  "what_it_means": "Applies whether or not staff wear ear protection. Visitors count too",
+  "kind_of_source": "Regulator",
+  "sources": [
+   {
+    "title": "WorkSafe New Zealand: noise, legal duties",
+    "url": "https://worksafe.govt.nz/dmsdocument/3981-legal-duties",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-sg",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-sg",
+  "place": "Singapore",
+  "level": "85 dB(A) over 8 hours, peak 140 dB(C)",
+  "what_it_means": "Counted without ear protection. A company with 10 or more people likely to be over it must send in a noise report",
+  "kind_of_source": "Ministry",
+  "sources": [
+   {
+    "title": "Singapore Ministry of Manpower: noise monitoring",
+    "url": "https://ask.gov.sg/mom/questions/clos85oqr01eg4e0xq54ept4g",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-jp",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-jp",
+  "place": "Japan",
+  "level": "85 dB",
+  "what_it_means": "A guideline. The aim is a workplace level below 85",
+  "kind_of_source": "Ministry guideline",
+  "sources": [
+   {
+    "title": "Japan Ministry of Health, Labour and Welfare: noise guideline",
+    "url": "https://www.mhlw.go.jp/content/001089239.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-za",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-za",
+  "place": "South Africa",
+  "level": "85 dBA over 8 hours, peak 137 dBC",
+  "what_it_means": "The level where action must be taken. Regulations printed in March 2025",
+  "kind_of_source": "Government gazette",
+  "sources": [
+   {
+    "title": "South African gazette, March 2025: noise regulations",
+    "url": "https://www.gov.za/sites/default/files/gcis_document/202503/52226gon5953.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-wk-br",
+  "url": "https://patch.cold.fyi/by-country/#cty-wk-br",
+  "place": "Brazil",
+  "level": "85 dB(A) for 8 hours",
+  "what_it_means": "Allowed time halves for every 5 dB: 90 for 4 hours, 95 for 2, 100 for 1. Nobody unprotected above 115",
+  "kind_of_source": "Ministry rule",
+  "sources": [
+   {
+    "title": "Brazil Ministry of Labor: NR-15, annex 1",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-15-anexo-01.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

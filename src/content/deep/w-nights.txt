@@ -1,0 +1,595 @@
+@kar-wd-late
+why: Karaoke words are a second file or a second stream next to the sound. The Offset control moves one against the other. {kar-pcdj-man}
+also: The screen is wireless :: The laptop's own window is in step, the TV is not :: Change to an HDMI cable {ov-kfwin}
+see: kar-wd-behind kar-wd-lag ov-sh-words
+
+@kar-wd-lag
+why: KaraFun recommends an HDMI cable with an adapter for steadier video and less delay than AirPlay or Bluetooth. {kar-kf-ios ov-kfwin}
+fix: If the TV runs Apple TV, Android TV or Fire TV, KaraFun has an app for it. Then nothing has to be mirrored. {kar-kf-ios}
+see: kar-tv-late kar-tv-bt
+
+@kar-wd-mirror
+why: Mirroring shows the same picture on both screens. The words window can only be alone on the TV if the two screens are separate. {ov-kfwin kar-sig-trb}
+fix: In KaraFun for Windows, double-click the lyrics window once it is on the TV and it fills the screen. {ov-kfwin}
+see: ov-sh-words kar-wd-small vs-cursor
+
+@kar-wd-second
+why: Siglos warns that the graphics card may come up in single screen mode if the TV was not on and connected first. {kar-sig-trb}
+also: The two screens are set to copy each other :: The TV shows the same thing as the laptop :: Change the display setting from clone to extended {kar-sig-trb}
+see: kar-wd-mirror
+
+@kar-wd-nowords
+why: The words on a karaoke disc are extra data. A plain CD has none, and some computer drives cannot read it. {kar-curtis kar-sig-trb}
+also: The video lead or the TV input is wrong :: A machine with a CD+G light has it lit :: Check the cable and change the TV input {kar-curtis}
+see: kar-wd-machine kar-wd-blocks
+
+@kar-wd-pair
+why: The CDG file holds the words and the MP3 holds the sound. They come as a pair. {kar-sig-play}
+also: The song is a different kind of file :: The ending is .bin, .kar, .mid, .avi, .mpg or .wmv :: Siglos plays those from one file {kar-sig-play}
+see: kar-rt-find
+
+@kar-wd-blocks
+why: Scratches damage the picture data. Drives differ in how well they read a bad disc. {kar-sig-trb}
+see: kar-wd-nowords
+
+@kar-wd-machine
+why: The maker of one karaoke machine lists three causes: a disc without CD+G, a video cable in the wrong place, and the wrong source on the TV. {kar-curtis}
+also: It is a CD+G disc and the CD+G light is off :: The light stays dark while it plays :: Wipe the disc, or try another {kar-curtis}
+see: kar-wd-nowords
+
+@kar-sg-quiet
+why: The mic is competing with the track. Numark's advice for its karaoke speaker is to turn the music down. {kar-num}
+also: The singer holds the mic away from the mouth :: It gets louder when they bring it in :: Show them once, before the song {kar-pq-tips}
+see: mi-cup kar-sg-howl kar-qz-hear
+stop: If the mic howls when you raise it, go back down. Turn the music down instead. {kar-num}
+
+@kar-sg-howl
+why: Sound from the speaker goes into the mic and round again. Closer and louder makes it worse. {kar-num kar-curtis}
+fix: Numark says to keep the mic away from the front of the speaker, and warns that the howl can do damage. {kar-num}
+fix: On the Sony MHC-V73D the maker's order is: move the mic away, turn it another way, lower the mic level, lower the echo. {kar-sony-sing}
+see: mi-feedback mi-cup kar-sg-dip kar-sg-off
+
+@kar-sg-dip
+why: Sony built this in. When it hears howling it lowers the mic for a few seconds. {kar-sony-sing}
+also: Someone turned down the mic level :: It does not come back after a few seconds :: Press MIC LEVEL + {kar-sony-sing}
+see: kar-sg-howl
+
+@kar-sg-off
+why: Sony says a mic close to this speaker can howl, and at some volumes the speaker may then shut itself off to protect itself. {kar-sony-fb}
+see: kar-sg-howl bs-prot
+
+@kar-sg-dist
+why: A very loud voice overloads the mic input. Sony says to lower the mic level. Numark says to lower the source or the mic, then the master. {kar-sony-sing kar-num}
+see: mi-distort mi-cup
+
+@kar-sg-duet
+why: On this speaker, model EKS468BT, the knobs are printed MIC 1 & 3 VOLUME and MIC 2 & 4 VOLUME. {kar-g4m}
+see: kar-sg-duet2
+
+@kar-sg-key
+why: Tracks are made in one key and voices differ. Karaoke apps can move the key without changing the speed. {kar-sig-play kar-kf-dual}
+fix: Siglos moves up to 12 steps up or down. It says real voices on the track suffer more than instruments do. {kar-sig-play}
+fix: In Siglos you can save the key with the singer when you add the song. {kar-sig-add}
+fix: The Gear4music speaker has KEY+ and KEY- buttons, up to 12 levels each. {kar-g4m}
+see: kar-sg-midi
+
+@kar-sg-lead
+why: Multiplex discs carry the song twice, once with the lead voice to learn from and once without. {kar-sig-play}
+see: kar-rt-find
+
+@kar-sg-dead
+why: One karaoke machine maker lists exactly three causes: the mic is off, its volume is down, its plug is loose. {kar-curtis}
+see: mi-wl-batt mi-wl-nolink
+
+@kar-rt-fair
+why: A rotation gives each singer one song before anyone gets a second. {kar-sig-mgmt}
+fix: In Siglos the list shows how many songs each singer has waiting and when they last sang. Read it out when somebody complains. {kar-sig-mgmt}
+fix: In KaraFun, songs that are already waiting go into an unassigned group when you switch the rotation on. Sort those by hand. {kar-kf-448}
+see: kar-rt-group kar-rt-twice
+
+@kar-rt-group
+why: KaraFun gives each phone one group and goes round the groups. {kar-kf-448}
+fix: Right-click a group's name to merge groups. A table with four phones then counts as one. {kar-kf-448}
+see: kar-rt-fair
+
+@kar-rt-absent
+fix: Move to next puts a singer at the front of the line when they come back. {kar-sig-mgmt}
+also: They are there but have no song in the list :: The number by their name is 0 :: Turn on Wait for songs, and Siglos asks you what to do {kar-sig-mgmt}
+see: kar-rt-fair
+
+@kar-rt-early
+why: Both programs can run without a host. {kar-pcdj-man kar-sig-mgmt}
+fix: Turn on Show announcements in Siglos. The screen shows the singer's name and the song before it starts. {kar-sig-mgmt}
+see: kar-rt-absent
+
+@kar-rt-dead
+why: Siglos plays its Fill-In Playlist whenever no karaoke song runs, and fades between the two. {kar-sig-fill}
+see: kar-rt-early
+
+@kar-rt-red
+why: The program stores links, not songs. When a file moves, the link is dead. {kar-pcdj-man}
+fix: Links are checked when a song list loads, unless someone turned on Disable Automatic File Checking. {kar-pcdj-man}
+see: kar-rt-find kar-rt-okjempty
+
+@kar-rt-find
+why: Exact looks for the words just as you typed them. All Words finds each word or part of a word, in any order. {kar-pcdj-man}
+see: kar-rt-red
+
+@kar-rt-crash
+why: The manual says the program will crash on a video format with no working codec, and that it installs none. {kar-pcdj-man}
+see: kar-rt-stutter
+
+@kar-rt-stutter
+fix: Split a very large song list into several cases. {kar-pcdj-sup}
+see: kar-rt-crash
+
+@kar-rt-lock
+why: Drunk Lock hides the main screen so nobody can touch the show. A double-click on the hand icon by the logo at the bottom right turns it on. {kar-pcdj-man}
+fix: Set a password in the config screen if you mean to use it, and tell the other host. {kar-pcdj-man}
+
+@kar-rt-youtube
+why: Paying for a home service or a disc covers playing it at home. {kar-singa kar-kf-terms}
+see: ov-mu-yt kar-tv-film
+stop: Do not take our word for the law. Ask the rights organization where you are. {kar-kf-terms}
+
+@kar-qz-hear
+why: Bar noise covers the consonants, and those carry the words. {kar-pq-tips}
+fix: Pause between the question and the answer choices. {kar-pq-tips}
+fix: Test the mic while you set up. Pubs are hard rooms to hear in. {kar-pq-run}
+see: kar-sg-quiet kar-co-boom
+
+@kar-qz-dead
+fix: Collect the sheets after every round, so the marking never piles up. {kar-pq-run}
+fix: Have the next round's questions open and water beside you before you start. {kar-pq-tips}
+see: kar-qz-argue
+
+@kar-qz-argue
+fix: Decide before the night which other answers count, such as a surname alone, and use the same rule for every team. {kar-pq-tips}
+fix: If you were wrong, say so on the mic and change the scores. {kar-pq-tips}
+
+@kar-qz-screen
+fix: Bring a printed answer key for the person who marks, and a charger for the laptop. {kar-pq-tips}
+see: kar-wd-machine vi-hdcp
+
+@kar-au-hear
+why: One auction guide wants the horns with their center 6 to 7 feet up, turned in about 15 degrees, so sound goes at people and not at walls. {kar-auc-aw}
+fix: The same guide cuts a little around 300 to 400 Hz and adds a little near 4 kHz to make words clearer. {kar-auc-aw}
+see: kar-au-deep ms-sp-choose
+
+@kar-au-howl
+why: One guide wants the mic turned at least 120 degrees away from the speaker's line. {kar-auc-aw}
+see: mi-feedback kar-sg-howl
+
+@kar-au-dead
+why: A wired spare that is already plugged in costs one spoken sentence. Looking for a battery costs the bid. {kar-auc-aw}
+fix: Test the spare on its own channel in the sound check. {kar-auc-aw}
+see: mi-wl-batt mi-wl-drop
+
+@kar-co-boom
+why: Deep bass does nothing for a speaking voice and can cover it. {kar-tf-com}
+fix: Cut whatever still booms from last night's band settings. {kar-tf-com}
+see: ms-sp-reverb kar-qz-hear
+
+@kar-co-howl
+see: mi-feedback kar-au-howl
+fix: Keep speakers away from the front seats too, or people there get the full blast. {kar-dtc}
+
+@kar-co-cut
+see: mi-wl-drop mi-wl-batt
+fix: Tell the comic how to switch on the spare before the show starts. {kar-ivy}
+
+@kar-co-dark
+why: The crowd has to see the face to get the joke. {kar-tf-com}
+also: The comic wants to talk to the crowd first :: They ask for more light in the room :: One group asks for 25 percent at the start and at the end {kar-ivy}
+see: kar-co-blind
+
+@kar-co-flat
+why: One comedy group says two feet from the stage works better than fifteen. {kar-ivy}
+fix: Cover or move mirrors and anything shiny behind the stage, and close the curtains. {kar-ivy}
+
+@kar-om-shy
+fix: Tell them why: a mumbled one two gives you nothing to set. {kar-om-mr}
+see: ms-sp-breath mi-distort
+
+@kar-dr-cue
+fix: Ask for four things with the music: when it starts, set-up, cleanup, and whether they need a mic or a light. {kar-burl-tech}
+see: kar-dr-order pp-late
+
+@kar-dr-order
+why: Two costumes mean two tracks, and nothing in the file name says which is which. {kar-iana}
+fix: One dancer sends a whole set as one track. There is only one thing to press, and the pauses are already in it. {kar-iana}
+see: kar-dr-cue kar-dr-verbal
+
+@kar-dr-nofile
+why: In a small set-up there may be one input. Plugging in the phone means pulling out the computer with everybody else's music. That can freeze the screen, feed back or make the volume jump. {kar-burl-tech}
+also: The file they sent will not open :: The player says it is protected or broken :: Ask for it again in another form. Make sure it really will not play before you blame them {kar-burl-tech}
+see: la-btdrop la-nodi pp-hotplug
+
+@kar-dr-wig
+why: On the bone just in front of the hairline the mic gets a fuller sound, says one theater engineer. Lower down by the ear it gets muddy and muffled. {kar-sh-th}
+see: gf-lav-place gf-lav-rustle kar-dr-fly
+
+@kar-dr-sweat
+fix: For heavy sweat, one theater engineer puts the pack in a nitrile glove, runs the antenna up a finger and closes it with a rubber band. {kar-psw-lav}
+fix: The glove also keeps the antenna off the skin, which causes dropouts. {kar-psw-lav}
+see: gf-pack-drop mi-wl-drop
+stop: Ask about latex before any cover goes on. Latex allergy is more common than people think. Use only nitrile gloves for them. {kar-psw-lav}
+
+@kar-dr-tape
+fix: Clear film dressing holds better on sweaty skin than normal medical tape. {kar-psw-lav}
+stop: If somebody reacts to alcohol wipes, wool, glue or latex, do not use it on them. Write it down for the next show. {kar-psw-lav}
+see: gf-lav-place
+
+@kar-dr-swap
+why: If the radio signal holds steady, look at the mic, headset or cable. If it drops at the same moment as the sound, it is the radio side. {shure-drop}
+see: mi-wl-nolink mi-wl-drop
+
+@kar-fs-blind
+why: Ellipsoidals with shutters and Fresnels with barn doors keep the light on the models and off the guests. {kar-chv-run}
+see: kar-fs-ladder
+
+@kar-fs-ladder
+why: It happened: an 8 foot ladder at the end of the runway blocked the front light. {kar-chv-run}
+see: kar-vc-forest
+
+@kar-ci-hang
+why: A Canadian guideline asks for flying equipment to be rated to break only at ten times the load, for a load that hangs still. {kar-actsafe}
+stop: In Ontario, Canada, final safety approval is the flying director's. If nobody can name the person responsible for the rig, the act does not go up. {kar-ont-fly}
+see: on-climb on-hung
+
+@kar-ci-stuck
+why: The Ontario guideline wants the rescue plan written for that exact system and practiced in rehearsal. {kar-ont-fly}
+stop: Only trained people touch the ropes or the winch. {kar-ont-fly}
+see: on-hung
+
+@kar-ci-costume
+why: The harness is part of the rigging, not of the costume. {kar-actsafe}
+
+@kar-ch-loud
+why: Music players, concerts and sports events can all reach 85 dBA. The louder it is, the less time it takes to do harm. {kar-nidcd}
+fix: Move the children's area away from the speakers. {kar-nidcd}
+see: pp-child on-subs-close on-strobe-ask on-quieter
+
+@kar-tv-late
+why: A TV spends time on the picture. When sound leaves by another cable it arrives first. {kar-lg-sync}
+also: The set-top box causes it :: The TV's own apps are in step :: Look at the box, not the TV {kar-sam-sync}
+also: The match is the only thing that is out :: Another channel is fine :: It comes that way from the broadcaster {kar-sam-sync}
+fix: Samsung: if the sound comes before the picture, move the slider to the right. {kar-sam-sync}
+fix: LG: if words come before the lips move, add audio delay. Bypass takes all delay out. {kar-lg-sync}
+see: ov-sh-sound kar-tv-bt
+
+@kar-tv-rights
+see: kar-tv-film
+
+@kar-tv-film
+why: The rights holder decides who may show a film in public. A TV license does not cover it, and a personal streaming account may not allow it. {kar-gov-film}
+fix: In the UK, find who distributed the film first. They may send you to a licensing company. {kar-gov-film}
+see: vs-sw-hdcp vi-hdcp
+
+@kar-tv-crowd
+fix: Look at the calendar for games that bring a big local following, not only the home team. {kar-bolton}
+see: pp-full pp-crushsign
+
+@kar-gm-lag
+why: Game Mode cuts the time between the controller and the screen. Some sets turn it on by themselves when they see a console. {kar-sam-game}
+also: The TV's software is old :: Game Mode does not come on by itself :: Update the TV before the event {kar-sam-game}
+see: kar-tv-late
+
+@kar-gm-ps5
+why: HDCP stops copying. While it is on, a capture card gets no picture. The setting can only be changed on a TV, because the card shows nothing. {kar-elg-4ks}
+see: vi-hdcp vs-sw-hdcp
+
+@kar-gm-switch
+fix: Test the adapter alone. Plug it straight into the console, not through the dock, and see if the console turns on. {kar-nin-sw}
+fix: Use a wall socket, not a power strip, while you test. {kar-nin-sw}
+fix: Take off any case before you put the console in the dock. {kar-nin-sw}
+see: kar-gm-lite kar-gm-switch2
+
+@kar-gm-xbox
+why: iFixit lists the HDMI cable, the TV's socket and a video setting the screen cannot show. {kar-xb-ifix}
+fix: Low resolution start: take the disc out, hold the power button for 10 seconds, then hold power and eject until the second beep. {kar-xb-ifix}
+fix: Then go to Settings, General, TV & Display Options, Video Modes and pick what the TV can show. {kar-xb-ifix}
+see: vi-hdcp
+
+@kar-gm-joy
+fix: Swap in another Joy-Con. If the new one stays connected, the first one is the problem. {kar-nin-joy}
+see: kar-gm-switch
+
+@kar-vc-line
+why: Many cameras clip on a line level feed, even with their pad on. The DI drops the level and its transformer cuts the hum. {kar-psw-mult}
+also: The camera's own power supply makes the noise :: The hum starts when they plug in :: The DI's transformer keeps it out of your PA {kar-psw-mult}
+fix: Several passive DI boxes can be linked, one for each camera. {kar-psw-mult}
+see: la-hum kar-vc-quiet
+
+@kar-vc-quiet
+why: A passive box is a pad. It needs a strong line signal to give a usable mic signal. {tlk-press}
+fix: No desk near? Put a mic preamp between the mic and the box. {tlk-press}
+see: kar-vc-level
+
+@kar-vc-noise
+why: A good box keeps its outputs apart, but one crew can still inject enough noise to reach the others. {tlk-press}
+see: kar-vc-line
+
+@odv-st-slow
+why: One engineer remembers hour-long changes when every act was patched its own way. With one 32 channel festival patch he can do it in 5 minutes. {odv-harm-fest}
+fix: Put a reset list on the wall by the desk: mute everything, clear the last act's effects, fresh mics, fresh batteries. {odv-tf-chg}
+fix: For live acts and DJs on the same stage, build two set-ups and swap between them. {odv-tf-bass}
+see: pp-changeover pp-overrun odv-st-lost
+
+@odv-st-ghost
+why: Someone promised to put it back and forgot one send. {odv-foh}
+see: odv-st-file odv-st-slow
+
+@odv-st-file
+why: The risk is greatest when the desk's software is older than the file. {odv-foh}
+fix: Tell the systems tech about any odd patch in your file, such as one channel moved because of a bad line last week. {odv-foh}
+fix: Bring paper copies of the real channel list and stage plot. Old ones float around for years. {odv-foh}
+see: odv-st-ghost
+
+@odv-st-iem
+fix: A week before, send every wireless frequency you use, in-ears included. {odv-foh}
+see: mi-wl-drop
+
+@odv-st-notready
+fix: Ask before you leave home: how close can the van get, where is the power, is there cover, what happens if it rains. {odv-sos-out}
+see: pp-noeng pp-late
+
+@odv-st-weak
+why: Indoors, walls and ceiling hand sound back to you. Grass and sky do not. {odv-sos-out}
+fix: Put the subs on the ground and the tops above heads. {odv-sos-out}
+also: The crowd is spread too wide :: It is loud in the middle and weak at the sides :: Walk the far edges of the site and check the sound there {odv-sos-out}
+see: ls-outside
+
+@odv-we-wind
+why: Wind is stronger at the top of a stage than where you stand. Banners and big signs catch it like a sail. {odv-tf-wind}
+fix: One guide has three steps: tie down and take banners off, then stop the show, then clear everybody away. The speeds come from the maker's limit for that structure. {odv-tf-wind}
+fix: The UK safety regulator suggests keeping people about one and a half times the tower's height away when there is no better plan. {odv-hse-out}
+stop: If a stop is called, get off the stage at once. It is not up for discussion. {odv-tf-wind}
+see: pp-wind on-hung
+
+@odv-we-gazebo
+why: Side walls make a small tent into a sail. {odv-tf-tent}
+see: pp-wind
+
+@odv-we-thunder
+why: If you can hear it, the storm can reach you. {odv-nws-ov}
+fix: Indoors, stay away from anything that is plugged in, and from plumbing. That means the decks too. {odv-nws-ov}
+fix: Someone who was struck holds no charge. It is safe to touch them. Call your local emergency number. Start CPR or use a defibrillator if needed. {odv-nws-ov}
+fix: Write it down before the event: when you stop, where people go, who decides, when you start again. {odv-nws-sp}
+see: on-thunder
+
+@odv-we-pool
+why: Rain collects where the roof is slack and gets heavy until the structure gives way. The cure is a tight roof, and that is the tent crew's job. {odv-tf-tent}
+see: pp-leak
+
+@odv-ou-shade
+fix: Bring tarps, bungee straps, load straps and cable ties. They make shade as well as rain cover. {odv-sos-out}
+see: on-sun-screen on-sun-speaker
+
+@odv-ou-salt
+why: Meyer Sound sells some speakers with outdoor protection: better sealed wood and plated or stainless hardware. Its standard finish is for indoor use only. {odv-meyer}
+see: on-rain
+
+@odv-ou-up
+why: Meyer Sound asks for its outdoor speakers to point at least 1 degree down, never up. {odv-meyer}
+see: on-rain po-rcd-wet
+stop: Do not plug damp gear in to see if it still works. {odv-sos-pa}
+
+@odv-ou-damp
+see: on-rain on-cold-in
+
+@odv-te-exit
+why: Exits have to open without a key, and people should not have far to walk to one. {odv-hwf}
+fix: The same UK guides say two exits of 1.05 m each serve up to 200 people, and that exits should be apart from each other. Your local fire service has its own numbers. {odv-hwf odv-cambs}
+see: pp-full
+
+@odv-te-heater
+why: One UK university wants tent heaters outside, other than electric ones, 6 meters away, with only warm air led in. Spare cylinders go 6 meters away too. {odv-york}
+see: fx-fire
+
+@odv-te-hiss
+why: Leaking gas can freeze at the hole and shimmer in the air. It is heavier than air, so it runs into drains and low places. {odv-fingal}
+stop: If the gas rig is on fire, one fire service in Ireland needs 150 meters clear all round it. Get people away and let the fire service work. {odv-fingal}
+
+@odv-te-alarm
+why: The sound system should be muted by hand or by itself the moment the alarm sounds. {odv-cambs}
+see: pp-smoke
+
+@odv-bo-skip
+why: One DJ who played boats every week had to jump to internal mode once or twice a night. {odv-ser-boat}
+also: The floor bends when people jump :: It gets worse with a full floor, even when the boat is tied up :: Move the table off the dance floor, or play without vinyl {odv-ser-boat}
+
+@odv-bo-start
+why: One DJ lost half an amp rack when the captain started the boat. {odv-ser-boat}
+see: gn-stops pp-dim
+
+@odv-bo-power
+fix: On one supplier's list, a normal club PA needs 1.5 to 2 kW by itself. {odv-cosmic}
+fix: Tied up, the boat may have shore power. Ask the captain. {odv-cosmic}
+see: po-ext gn-noout
+
+@odv-bo-smoke
+see: fx-fo-floor pp-slip
+why: The fluid leaves a film on the deck, and the deck moves. {odv-cosmic}
+
+@odv-dk-tingle
+why: Low levels in the water take away muscle control, and people drown. It is worse in fresh water. {odv-nmma}
+stop: Never swim in a marina, and never let a guest do it. {odv-nmma}
+see: po-rcd-wet
+
+@odv-dk-cord
+fix: The boat crew connects shore power, not the DJ. There is an order to it, and the breakers are off when they do it. {odv-nmma}
+see: po-ext
+
+@odv-ro-mush
+why: Small stone churches ring for about 1.5 seconds, ones with 200 to 300 seats about 2.5, cathedrals 4 to 6. {odv-svc}
+fix: Clap once, or say hey, and listen. One clear repeat is an echo. A long tail is reverberation. {odv-pcma}
+fix: More speakers can make it worse if they point at stone. Each one adds to the ring. {odv-svc}
+see: ms-sp-reverb kar-co-boom
+
+@odv-ro-slap
+see: ms-sp-reverb odv-ro-mush
+fix: Drape over half of the wall already helps. {odv-pcma}
+
+@odv-ro-wall
+why: These walls have gaps, big ones at the ends and small ones between panels. {odv-pcma}
+see: ms-nextdoor
+
+@odv-ro-breaker
+fix: One corporate DJ asks for two circuits of his own at the DJ position. {odv-gill}
+stop: Let the house engineer do the panel. {odv-gill}
+see: po-trip-load pp-daisy
+
+@odv-ro-crew
+fix: Ask for these in writing: outside vendor fee, house engineer and minimum hours, loading times, insurance certificate, who can use the house speakers. {odv-gill}
+see: es-limiter
+
+@odv-ro-cut
+why: Most of these measure the average over some seconds. One hit passes. A long loud chorus does not. {odv-stgs}
+also: The crowd set it off :: You did not change anything and people were singing :: Leave 6 to 8 dB between your loudest song and the limit {odv-stgs}
+fix: Some switch back by themselves. Others need a key, and the person who has it may have gone home. {odv-stgs}
+stop: The limiter is a condition the venue has to meet. Do not try to get round it. {odv-stgs}
+see: es-limiter es-limiter-wait wc-limiter pp-ask-limit
+
+@odv-ro-sensor
+why: The limiter only knows what its own mic hears. Three meters from a drum kit, it is measuring the drum kit. {odv-stgs}
+fix: Put your meter near the sensor in the sound check. The reading at the desk is not the one that counts. {odv-stgs}
+stop: Do not cover, move or unplug the mic. It can cost the venue its license. {odv-stgs}
+see: es-limiter pa-quiet-cap
+
+@odv-th-bar
+why: One UK theater puts it plainly in its safety talk: never move a flying bar unless you have been trained to. {odv-chelm}
+stop: If someone shouts heads, look up at once. {odv-chelm}
+see: on-hung on-climb
+
+@odv-th-iron
+why: It is part of the fire system and keeps fire on the stage side. It has to be free to drop. {odv-lcsd odv-tcraft}
+fix: One Hong Kong theater operator asks for such requests at least six weeks ahead, and wants to see it work with the set in place. {odv-lcsd}
+
+@odv-th-detector
+see: pp-smoke
+stop: Do not haze until the house technician says the system is ready. {odv-chelm}
+
+@odv-ho-trip
+why: Two sockets in different walls can still share one breaker. {odv-djtt-loc}
+fix: With a big PA, run one side from one circuit and the other side from another. {odv-djtt-loc}
+see: po-trip-load pp-daisy pp-reel
+
+@odv-ho-neigh
+fix: Put a card through the doors a week before: the date, the end time, a name and a phone number. {odv-slough odv-ips}
+fix: Music in the garden goes off first. One UK council says by 11 pm. {odv-slough}
+fix: Give people one room away from the music with the windows open. {odv-ips}
+see: ms-nextdoor on-quieter
+stop: In England a council can order you to stop or cut the noise. If you ignore it, it can take the speakers. {odv-gov-noise}
+
+@odv-ho-spill
+fix: Check the level often with a sound meter, or a free app such as NIOSH's. {odv-nola}
+see: ms-nextdoor
+
+@odv-ho-cap
+see: pp-full pp-crushsign
+
+@odv-ge-co
+why: The gas builds up within minutes and stays for hours after the engine stops. Fans and open doors are not enough. {odv-cpsc}
+fix: One US university keeps generators 25 feet from any opening and 20 feet from exits and the crowd. {odv-uni-gen}
+stop: If anyone is weak, confused, passed out, short of breath or has chest or muscle pain, call your local emergency number. Do not go back in until you have medical advice. {odv-nhs-co}
+see: gn-indoors
+
+@odv-ge-small
+fix: Size it for the whole rig: speakers, controller and laptop. {odv-ddt-pow}
+fix: Rent from a reputable hire company. A qualified electrician checks the set-up before you use it. {odv-sos-out}
+see: gn-stops gn-parallel gn-noout
+
+@odv-ge-fuel
+see: gn-stops fx-fire
+
+@odv-sc-sag
+why: An inflatable screen is held up by air only while the blower runs. {odv-oac}
+see: gn-stops po-trip-load
+
+@odv-sc-slide
+why: Held evenly, it cannot shift in the wind. {odv-oac}
+see: pp-wind
+
+@odv-sc-hot
+why: Epson's big projector is rated for up to 50 C up to 7,500 feet and 45 C above 7,500 feet. It may dim before that and switch off past it. {odv-eps-30k}
+see: on-heat ov-pj-sun
+
+@odv-sc-high
+why: Thin air carries less heat away. The mode makes the fans turn faster. {ov-epalt}
+fix: Sony warns that skipping it can make some parts less reliable. {odv-son-inst}
+
+@odv-sd-one
+also: The headphones are off :: No light on them :: On Silent Disco King sets, hold the power button for 2 seconds {odv-sdk}
+see: odv-sd-clash
+
+@odv-sd-cut
+why: One maker gives about 50 yards indoors, and up to 500 yards outside in the best case. Another gives about 300 feet on its high setting. {ms-silact ms-ret-faq}
+fix: Turn the transmitter and headphones off for 10 to 15 seconds, then on again. {ms-silact}
+also: The transmitter is on its low setting :: It works close by only :: On Retekess sets, low reaches about 100 feet and high about 300 {ms-ret-faq}
+
+@odv-pa-stand
+see: on-lean
+fix: In one US set of parade rules, children sit down and have an adult with them the whole time. {odv-salis}
+stop: Riders stay on while it moves. {odv-salis}
+
+@odv-pa-gen
+fix: One US set of parade rules asks for 12 inches of clear space all round. Another wants a second extinguisher beside a gasoline generator. {odv-salis odv-sd-float}
+stop: The driver's cab needs fresh air so exhaust cannot build up in it. {odv-sd-float}
+see: gn-indoors gn-earth
+
+@odv-pa-reverse
+fix: Plan a one-way route so there is less backing up, and plan how ambulances get in and out. {odv-hse-trans}
+
+@odv-va-stairs
+why: The UK safety regulator's order is to avoid a risky lift if you can, then assess it, then cut the risk. Wheels and lifting aids come before muscle. {odv-hse-steps}
+fix: Its first check, for a load held close at knuckle height, is 25 kg for men and 16 kg for women. These are figures for when to look closer, not safe limits. {odv-hse-steps}
+fix: One person gives the count when two people lift. {odv-chelm}
+see: odv-va-back
+
+@odv-va-back
+fix: Do not twist while your back is bent. Look ahead, not down, once you have the load. {odv-hse-psf}
+fix: Put it down first, then slide it where it belongs. {odv-hse-psf}
+
+@odv-va-theft
+fix: Take photos and serial numbers to pawn shops, and tell people on social media. {odv-long}
+fix: A small tracker hidden in the trailer can help you find it. {odv-long odv-sonic-t}
+see: pp-stolen
+
+@odv-va-night
+fix: No logos on the van, nothing on the seats, a lock on the trailer coupling. {odv-long odv-sonic-t}
+see: pp-stolen
+
+@kar-sb-dead
+why: The scoreboard only listens on its own broadcast group and channel. {kar-dak-radio}
+fix: b1 can look like 61 on the board. {kar-dak-radio}
+fix: One console for two boards on different channels: use the right broadcast group and channel 00. {kar-dak-radio}
+fix: Broadcast 0 channel 00 reaches every board. Daktronics says not to stay on it, because it can disturb other boards nearby. {kar-dak-radio}
+see: kar-sb-gen kar-sb-skip
+
+@kar-sb-skip
+fix: Daktronics sells an antenna extension kit if the console cannot move. {kar-dak-los}
+see: kar-sb-batt
+
+@kar-lc-fast
+why: The channel owner, moderators and channel members are not limited by slow mode. {kar-yt-mod2}
+see: kar-lc-abuse kar-lc-busy
+
+@kar-lc-raid
+why: Streamlabs suggests that people have followed you for at least a month before they can write. Its page is from 2022. {kar-sl-raid}
+fix: With no moderator, turn on AutoMod. Twitch recommends at least Level 2, says Streamlabs. {kar-sl-raid}
+see: kar-lc-busy
+
+@odv-gy-echo
+fix: For a gym 30 meters deep, TOA puts its line array about 4 meters up and tilts it 0 to 3 degrees down. {odv-toa-gym}
+fix: In Biamp's design for a typical US high school gym, the bleachers get their own speakers, about 20 feet in front of the first row. {odv-biamp-gym}
+see: odv-ro-mush ms-sp-reverb
+
+@odv-ba-farm
+fix: Kansas also wants a manual fire alarm in a barn venue for more than 300 people, with an exception for some sprinkler systems. {odv-ks-barn}
+fix: The owner should ask the insurer. Farm insurance may not cover a party. {odv-mnsfm-asm}
+see: odv-ho-permit odv-ba-cap
+
+@odv-ba-cap
+why: Minnesota counts 160 people for each exit door three feet wide. Your local fire service has its own numbers. {odv-mnsfm-asm}
+see: pp-full pp-crushsign

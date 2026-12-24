@@ -1,0 +1,207 @@
+[
+ {
+  "id": "aft-dn-claim",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dn-claim",
+  "symptom": "YouTube: video of my set has a copyright claim",
+  "likely_cause": "The system matched a track. A claim is not a strike",
+  "first_try": "YouTube Studio, Content, View details. See which track and what the owner chose: ads, tracking or a block",
+  "next_try": "Leave it, cut the part out, or dispute it",
+  "sources": [
+   {
+    "title": "YouTube Help: Content ID claims",
+    "url": "https://support.google.com/youtube/answer/6013276?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Claims hit the video. They do not usually affect your channel."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a strike, not a claim",
+    "how_to_tell": "The Restrictions column says Copyright - Takedown",
+    "what_to_do": "See the row on strikes"
+   },
+   {
+    "cause": "Blocked in one country only",
+    "how_to_tell": "Friends abroad can see it, or the other way round",
+    "what_to_do": "The owner can choose per country. Nothing is broken"
+   }
+  ],
+  "see_rows": [
+   "aft-dn-cut",
+   "aft-dn-strike",
+   "ov-mu-yt"
+  ],
+  "more_to_try": [
+   "Muting, cutting or replacing the claimed part clears the claim without a new upload."
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/6013276?hl=en"
+  ]
+ },
+ {
+  "id": "aft-dn-cut",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dn-cut",
+  "symptom": "YouTube: one track gets the whole video blocked",
+  "likely_cause": "The owner's rule for that track",
+  "first_try": "View details, Take action, then Trim out segment, Replace song or Erase song",
+  "next_try": "You cannot undo it once saved. Keep the original file",
+  "sources": [
+   {
+    "title": "YouTube Help: remove claimed content from a video",
+    "url": "https://support.google.com/youtube/answer/2902117?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Cutting out all of the claimed part removes the claim by itself. If some of it stays, so does the claim."
+  ],
+  "see_rows": [
+   "aft-dn-claim"
+  ],
+  "more_to_try": [
+   "Replace song swaps in a track from YouTube's Audio Library.",
+   "Erase song can mute the song only, or all the sound in that part."
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/2902117?hl=en"
+  ]
+ },
+ {
+  "id": "aft-dn-disp",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dn-disp",
+  "symptom": "YouTube: can I dispute the claim on my mix?",
+  "likely_cause": "Only if you have the rights",
+  "first_try": "These do not count: giving credit, owning a copy, not making money from it",
+  "next_try": "The owner has 30 days to answer. A bad dispute can end in a strike",
+  "sources": [
+   {
+    "title": "YouTube Help: dispute a Content ID claim",
+    "url": "https://support.google.com/youtube/answer/2797454?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The dispute goes to the person who made the claim, not to YouTube."
+  ],
+  "other_causes": [
+   {
+    "cause": "They agree, or say nothing for 30 days",
+    "how_to_tell": "The claim goes away",
+    "what_to_do": "Nothing more to do"
+   },
+   {
+    "cause": "They say no",
+    "how_to_tell": "The claim is put back",
+    "what_to_do": "You may be able to appeal"
+   }
+  ],
+  "see_rows": [
+   "aft-dn-strike"
+  ],
+  "when_to_stop": [
+   "They can also send a legal removal request. If it is valid, the video goes and your channel gets a strike. Repeated false disputes can bring penalties."
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/2797454?hl=en"
+  ]
+ },
+ {
+  "id": "aft-dn-strike",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dn-strike",
+  "symptom": "YouTube: got a copyright strike",
+  "likely_cause": "The owner sent a legal removal request",
+  "first_try": "Finish Copyright School. The strike then ends after 90 days",
+  "next_try": "Deleting the video does not remove the strike. Three in 90 days can close the channel",
+  "sources": [
+   {
+    "title": "YouTube Help: copyright strikes",
+    "url": "https://support.google.com/youtube/answer/2814000?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A strike means a legal request to remove the video looked valid to YouTube."
+  ],
+  "other_causes": [
+   {
+    "cause": "The request was only scheduled",
+    "how_to_tell": "The email from YouTube says so",
+    "what_to_do": "You have 7 days to delete the video and avoid the strike"
+   },
+   {
+    "cause": "The owner made a mistake",
+    "how_to_tell": "You have the rights",
+    "what_to_do": "Ask them to take the request back, or send a counter notification"
+   }
+  ],
+  "see_rows": [
+   "aft-dn-disp"
+  ],
+  "when_to_stop": [
+   "At three strikes in 90 days the account and channels tied to it can be closed, and you may not open new ones."
+  ],
+  "more_sources": [
+   "https://support.google.com/youtube/answer/2814000?hl=en"
+  ]
+ },
+ {
+  "id": "aft-dn-short",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dn-short",
+  "symptom": "YouTube: a 2-minute clip is blocked but the long video is fine",
+  "likely_cause": "A Short of 1 to 3 minutes with an active claim is blocked whatever the owner chose",
+  "first_try": "Remove the claimed part, or dispute it if you have the rights",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "YouTube Help: Content ID claims",
+    "url": "https://support.google.com/youtube/answer/6013276?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-dn-mx",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dn-mx",
+  "symptom": "Mixcloud: upload was removed",
+  "likely_cause": "Its terms limit how much you play of one artist or album, and want real track names",
+  "first_try": "At most 4 songs by one artist, 3 in a row. At most 3 from one album, 2 in a row",
+  "next_try": "Only released music. Name every track correctly",
+  "sources": [
+   {
+    "title": "Mixcloud: terms of use",
+    "url": "https://www.mixcloud.com/terms/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-dn-sc",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-dn-sc",
+  "symptom": "SoundCloud: my DJ mix disappeared",
+  "likely_cause": "Press reports from 2016 describe mixes taken down for copyright",
+  "first_try": "Read SoundCloud's own copyright help. It would not open for us, so nothing here is from SoundCloud",
+  "next_try": "Put mixes where the site pays the music rights. Mixcloud says it does",
+  "sources": [
+   {
+    "title": "Digital Trends: SoundCloud DJ mixes restrictions, 2016",
+    "url": "https://www.digitaltrends.com/web/soundcloud-dj-mixes-restrictions/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Mixcloud blog: takedown troubles",
+    "url": "https://www.mixcloud.com/blog/2020/10/21/takedown-troubles-artists-that-get-played-should-get-paid",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

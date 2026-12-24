@@ -1,0 +1,153 @@
+[
+ {
+  "id": "odv-ou-shade",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ou-shade",
+  "symptom": "Gear was in the shade at noon and is in full sun at four",
+  "likely_cause": "The sun moved",
+  "first_try": "Move the cover now. Direct sun can wipe out an LCD screen",
+  "next_try": "Next time work out where the sun goes before you set up",
+  "sources": [
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "on-sun-screen",
+   "on-sun-speaker"
+  ],
+  "more_to_try": [
+   "Bring tarps, bungee straps, load straps and cable ties. They make shade as well as rain cover."
+  ],
+  "more_sources": [
+   "https://www.soundonsound.com/techniques/running-open-air-concert"
+  ]
+ },
+ {
+  "id": "odv-ou-sand",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ou-sand",
+  "symptom": "Sand or dust on the keyboard, decks and faders",
+  "likely_cause": "Feet and wind",
+  "first_try": "Cover everything that is not playing",
+  "next_try": "Tape over a CD slot you do not use. A tent full of dancers makes its own dust",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: tips for a festival DJ booking",
+    "url": "https://www.digitaldjtips.com/11-tips-for-surviving-a-festival-dj-booking/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-ou-grass",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ou-grass",
+  "symptom": "Amp runs hot after a field show",
+  "likely_cause": "Grass and dust in the air filters",
+  "first_try": "Switch off, unplug and clean the filters",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Sound On Sound: preparing your PA for outdoor gigs",
+    "url": "https://www.soundonsound.com/techniques/preparing-your-pa-outdoor-gigging",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-ou-salt",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ou-salt",
+  "symptom": "Plugs and sockets corrode after beach or boat jobs",
+  "likely_cause": "Salt eats connectors",
+  "first_try": "Keep covers on while you wait to play",
+  "next_try": "For regular work by the sea, get speakers made for outdoor use",
+  "sources": [
+   {
+    "title": "Cosmic Production: yacht party production",
+    "url": "https://cosmic-production.pages.dev/blog/yacht-party-production-croatia",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Meyer Sound: Weather protection",
+    "url": "https://docs.meyersound.com/pdf/01.915.015.02_A_Weather_Protection_Summary.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Meyer Sound sells some speakers with outdoor protection: better sealed wood and plated or stainless hardware. Its standard finish is for indoor use only."
+  ],
+  "see_rows": [
+   "on-rain"
+  ],
+  "more_sources": [
+   "https://docs.meyersound.com/pdf/01.915.015.02_A_Weather_Protection_Summary.pdf"
+  ]
+ },
+ {
+  "id": "odv-ou-up",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ou-up",
+  "symptom": "Rain got into the front of a speaker outside",
+  "likely_cause": "It was tilted back",
+  "first_try": "Switch off and unplug. Leave it until it is dry",
+  "next_try": "Aim the front level or down. Leave a loop in the cable so water drips off before the socket",
+  "sources": [
+   {
+    "title": "Meyer Sound: Weather protection",
+    "url": "https://docs.meyersound.com/pdf/01.915.015.02_A_Weather_Protection_Summary.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Meyer Sound asks for its outdoor speakers to point at least 1 degree down, never up."
+  ],
+  "see_rows": [
+   "on-rain",
+   "po-rcd-wet"
+  ],
+  "when_to_stop": [
+   "Do not plug damp gear in to see if it still works."
+  ],
+  "more_sources": [
+   "https://docs.meyersound.com/pdf/01.915.015.02_A_Weather_Protection_Summary.pdf",
+   "https://www.soundonsound.com/techniques/preparing-your-pa-outdoor-gigging"
+  ]
+ },
+ {
+  "id": "odv-ou-damp",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-ou-damp",
+  "symptom": "Gear is packed wet at the end of the night",
+  "likely_cause": "There was no time to dry it",
+  "first_try": "Dry each thing as it goes in the van. Leave the speaker covers off so air gets round",
+  "next_try": "Do not power it up until then",
+  "sources": [
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Sound On Sound: preparing your PA for outdoor gigs",
+    "url": "https://www.soundonsound.com/techniques/preparing-your-pa-outdoor-gigging",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "on-rain",
+   "on-cold-in"
+  ]
+ }
+]

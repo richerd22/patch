@@ -1,0 +1,83 @@
+[
+ {
+  "id": "aft-lf-uk",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-lf-uk",
+  "region": "UK, business to business",
+  "when_it_is_late": "The agreed date. None agreed: 30 days after the invoice, or after the work if that is later",
+  "what_you_can_add": "Interest of 8 percent over the Bank of England base rate, unless your contract has its own rate",
+  "sources": [
+   {
+    "title": "GOV.UK: when a commercial payment becomes late",
+    "url": "https://www.gov.uk/late-commercial-payments-interest-debt-recovery",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: interest on late commercial payments",
+    "url": "https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-lf-ukfix",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-lf-ukfix",
+  "region": "UK, fixed charge on top",
+  "when_it_is_late": "Once per late payment",
+  "what_you_can_add": "40 pounds under 1,000. 70 pounds from 1,000 to 9,999.99. 100 pounds from 10,000",
+  "sources": [
+   {
+    "title": "GOV.UK: debt recovery costs on late payments",
+    "url": "https://www.gov.uk/late-commercial-payments-interest-debt-recovery/claim-debt-recovery-costs",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-lf-eu",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-lf-eu",
+  "region": "European Union, business to business or public body",
+  "when_it_is_late": "After the agreed date. None agreed: 30 calendar days after they got the invoice",
+  "what_you_can_add": "Interest at the rate in your contract or the legal one, plus 40 euros per invoice, more in some countries",
+  "sources": [
+   {
+    "title": "Your Europe: late payment",
+    "url": "https://europa.eu/youreurope/business/finance-funding/making-receiving-payments/late-payment/index_en.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-lf-eucon",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-lf-eucon",
+  "region": "European Union, a private person owes you",
+  "when_it_is_late": "These rules do not apply to consumers",
+  "what_you_can_add": "The page sends you to consumer contract rules instead",
+  "sources": [
+   {
+    "title": "Your Europe: late payment",
+    "url": "https://europa.eu/youreurope/business/finance-funding/making-receiving-payments/late-payment/index_en.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-lf-ny",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-lf-ny",
+  "region": "New York State, freelancers",
+  "when_it_is_late": "A state law covers freelance contracts since 28 August 2024",
+  "what_you_can_add": "The state has a model contract. Complaints go to the Attorney General",
+  "sources": [
+   {
+    "title": "New York State Department of Labor: Freelance Isn't Free Act",
+    "url": "https://dol.ny.gov/freelance-isnt-free-act",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

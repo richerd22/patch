@@ -1,0 +1,331 @@
+[
+ {
+  "id": "kar-wd-late",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-late",
+  "symptom": "Words come late or early all through a song, PCDJ Karaoki",
+  "likely_cause": "The graphics and the sound are not lined up",
+  "first_try": "Move the Offset control. It shifts the words against the sound",
+  "next_try": "For video files the offset only runs from 0 to 0.5 seconds",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Karaoke words are a second file or a second stream next to the sound. The Offset control moves one against the other."
+  ],
+  "other_causes": [
+   {
+    "cause": "The screen is wireless",
+    "how_to_tell": "The laptop's own window is in step, the TV is not",
+    "what_to_do": "Change to an HDMI cable"
+   }
+  ],
+  "see_rows": [
+   "kar-wd-behind",
+   "kar-wd-lag",
+   "ov-sh-words"
+  ],
+  "more_sources": [
+   "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+   "https://www.karafun.com/help/windows_405.html"
+  ]
+ },
+ {
+  "id": "kar-wd-behind",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-behind",
+  "symptom": "Singers always start each line late, PCDJ Karaoki",
+  "likely_cause": "They read the word at the moment they should be singing it",
+  "first_try": "Set Offset so the words come 0.2 to 0.3 seconds early",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-wd-lag",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-lag",
+  "symptom": "Words lag on the TV, laptop or tablet looks right, KaraFun",
+  "likely_cause": "AirPlay or Bluetooth adds delay",
+  "first_try": "Use an HDMI cable, with an adapter if you need one",
+  "next_try": "Keep the phone or tablet on the same Wi-Fi as the screen if AirPlay is all you have",
+  "sources": [
+   {
+    "title": "KaraFun Help: iPhone and iPad",
+    "url": "https://www.karafun.com/help/general-questions-iphone_455.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "KaraFun: dual screen on Windows",
+    "url": "https://www.karafun.com/help/windows_405.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "KaraFun recommends an HDMI cable with an adapter for steadier video and less delay than AirPlay or Bluetooth."
+  ],
+  "see_rows": [
+   "kar-tv-late",
+   "kar-tv-bt"
+  ],
+  "more_to_try": [
+   "If the TV runs Apple TV, Android TV or Fire TV, KaraFun has an app for it. Then nothing has to be mirrored."
+  ],
+  "more_sources": [
+   "https://www.karafun.com/help/general-questions-iphone_455.html",
+   "https://www.karafun.com/help/windows_405.html"
+  ]
+ },
+ {
+  "id": "kar-wd-mirror",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-mirror",
+  "symptom": "The crowd sees the song list and the buttons, not just the words",
+  "likely_cause": "The laptop copies its own screen to the TV",
+  "first_try": "On Windows open Settings, System, Display and choose the extended option",
+  "next_try": "In KaraFun click the Dual screen icon and drag the lyrics window to the other screen",
+  "sources": [
+   {
+    "title": "KaraFun: dual screen on Windows",
+    "url": "https://www.karafun.com/help/windows_405.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Mirroring shows the same picture on both screens. The words window can only be alone on the TV if the two screens are separate."
+  ],
+  "see_rows": [
+   "ov-sh-words",
+   "kar-wd-small",
+   "vs-cursor"
+  ],
+  "more_to_try": [
+   "In KaraFun for Windows, double-click the lyrics window once it is on the TV and it fills the screen."
+  ],
+  "more_sources": [
+   "https://www.karafun.com/help/windows_405.html",
+   "https://www.powerkaraoke.com/help/siglospro/idh_troubleshooting.html"
+  ]
+ },
+ {
+  "id": "kar-wd-small",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-small",
+  "symptom": "Words sit in a small window on the big screen",
+  "likely_cause": "The words window is not full screen",
+  "first_try": "KaraFun: double-click the lyrics window. Siglos: press F",
+  "next_try": "Esc takes both of them out of full screen",
+  "sources": [
+   {
+    "title": "KaraFun: dual screen",
+    "url": "https://www.karafun.com/blog/766-tip-of-the-month-dual-screen.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Siglos Karaoke Professional help: playing",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_playing.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-wd-second",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-second",
+  "symptom": "Siglos does not find the TV",
+  "likely_cause": "The TV was off or unplugged when the computer started",
+  "first_try": "Plug the TV in, turn it on, then start the computer and Siglos",
+  "next_try": "Choose Use secondary monitor in the display settings",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: troubleshooting",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Siglos Karaoke Professional help: playing",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_playing.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Siglos warns that the graphics card may come up in single screen mode if the TV was not on and connected first."
+  ],
+  "other_causes": [
+   {
+    "cause": "The two screens are set to copy each other",
+    "how_to_tell": "The TV shows the same thing as the laptop",
+    "what_to_do": "Change the display setting from clone to extended"
+   }
+  ],
+  "see_rows": [
+   "kar-wd-mirror"
+  ],
+  "more_sources": [
+   "https://www.powerkaraoke.com/help/siglospro/idh_troubleshooting.html"
+  ]
+ },
+ {
+  "id": "kar-wd-screen2",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-screen2",
+  "symptom": "Singers' screen is gone in PCDJ Karaoki, or opens as a window on the laptop",
+  "likely_cause": "The Screen 2 button is off, or no second monitor is connected",
+  "first_try": "Connect the TV, then press Screen 2",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-wd-nowords",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-nowords",
+  "symptom": "Karaoke disc plays the song with no words",
+  "likely_cause": "It is a plain CD, or the drive cannot read the CD+G data that holds the words",
+  "first_try": "Try a disc that says CD+G",
+  "next_try": "In a computer, try another CD drive",
+  "sources": [
+   {
+    "title": "Curtis SKAR122BT karaoke machine: troubleshooting (manual copy)",
+    "url": "https://www.manualsdir.com/manuals/808912/curtis-skar122bt.html?page=9",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Siglos Karaoke Professional help: troubleshooting",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The words on a karaoke disc are extra data. A plain CD has none, and some computer drives cannot read it."
+  ],
+  "other_causes": [
+   {
+    "cause": "The video lead or the TV input is wrong",
+    "how_to_tell": "A machine with a CD+G light has it lit",
+    "what_to_do": "Check the cable and change the TV input"
+   }
+  ],
+  "see_rows": [
+   "kar-wd-machine",
+   "kar-wd-blocks"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/808912/curtis-skar122bt.html?page=9",
+   "https://www.powerkaraoke.com/help/siglospro/idh_troubleshooting.html"
+  ]
+ },
+ {
+  "id": "kar-wd-pair",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-pair",
+  "symptom": "Karaoke file plays sound but no words, Siglos",
+  "likely_cause": "Only the MP3 was opened. The words are in the CDG file beside it",
+  "first_try": "Open the CDG file, not the MP3",
+  "next_try": "A ZIP with both files inside also opens",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: playing",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_playing.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The CDG file holds the words and the MP3 holds the sound. They come as a pair."
+  ],
+  "other_causes": [
+   {
+    "cause": "The song is a different kind of file",
+    "how_to_tell": "The ending is .bin, .kar, .mid, .avi, .mpg or .wmv",
+    "what_to_do": "Siglos plays those from one file"
+   }
+  ],
+  "see_rows": [
+   "kar-rt-find"
+  ],
+  "more_sources": [
+   "https://www.powerkaraoke.com/help/siglospro/idh_playing.html"
+  ]
+ },
+ {
+  "id": "kar-wd-blocks",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-blocks",
+  "symptom": "Words are broken up into blocks from a disc",
+  "likely_cause": "The disc is scratched or dirty",
+  "first_try": "Wipe the disc with a cloth",
+  "next_try": "Try another drive. Some read bad discs better",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: troubleshooting",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Curtis SKAR122BT karaoke machine: troubleshooting (manual copy)",
+    "url": "https://www.manualsdir.com/manuals/808912/curtis-skar122bt.html?page=9",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Scratches damage the picture data. Drives differ in how well they read a bad disc."
+  ],
+  "see_rows": [
+   "kar-wd-nowords"
+  ],
+  "more_sources": [
+   "https://www.powerkaraoke.com/help/siglospro/idh_troubleshooting.html"
+  ]
+ },
+ {
+  "id": "kar-wd-machine",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-wd-machine",
+  "symptom": "Karaoke machine plays, TV shows nothing",
+  "likely_cause": "TV is on the wrong input, or the video cable is loose",
+  "first_try": "Change the TV to the input the machine is plugged into",
+  "next_try": "Push the video plug in at both ends. Try another disc",
+  "sources": [
+   {
+    "title": "Curtis SKAR122BT karaoke machine: troubleshooting (manual copy)",
+    "url": "https://www.manualsdir.com/manuals/808912/curtis-skar122bt.html?page=9",
+    "kind": "mirror",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The maker of one karaoke machine lists three causes: a disc without CD+G, a video cable in the wrong place, and the wrong source on the TV."
+  ],
+  "other_causes": [
+   {
+    "cause": "It is a CD+G disc and the CD+G light is off",
+    "how_to_tell": "The light stays dark while it plays",
+    "what_to_do": "Wipe the disc, or try another"
+   }
+  ],
+  "see_rows": [
+   "kar-wd-nowords"
+  ],
+  "more_sources": [
+   "https://www.manualsdir.com/manuals/808912/curtis-skar122bt.html?page=9"
+  ]
+ }
+]

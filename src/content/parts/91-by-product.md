@@ -46,6 +46,7 @@ Find the name on the box. Each link goes to the row.
 - [myDMX GO is connected to one thing and refuses another](/lighting-software/#lw2-mygo1)
 - [The tablet has no internet while on myDMX GO](/lighting-software/#lw2-mygonet)
 - [192 channel desk, such as ADJ DMX Operator or Eurolite DMX Operator: on, and no light](/lighting-desks/#ldk-small-dark)
+- [Lamp died after a hot moving light was moved (Elation Proteus Hybrid, ADJ Vizi Beam 12RX)](/after-the-night/#aft-hot-carry)
 
 ### AirDrop and Quick Share
 
@@ -169,6 +170,7 @@ Find the name on the box. Each link goes to the row.
 - [One more person cannot join the hotspot](/phones-tablets/#tab-hotmany)
 - [Android phone on a USB cable will not give a Mac internet](/phones-tablets/#tab-hotmac)
 - [iPhone hotspot will not pass on the venue Wi-Fi](/phones-tablets/#tab-hotwifi)
+- [Android: deleted the video in Google Photos](/after-the-night/#aft-fi-goo)
 
 ### Antari
 
@@ -182,6 +184,10 @@ Find the name on the box. Each link goes to the row.
 - [Antari HZ-1000: Temp 1, Temp 2 or Temp 3 Error](/lighting-desks/#ldk-hz-ant2)
 - [Antari HZ-500: "DOOR CLOSED!!" and a beep](/lighting-desks/#ldk-hz-ant5)
 - [Antari HZ-500: "Out Of Order"](/lighting-desks/#ldk-hz-ant6)
+- [Fluid leaked into the case (Antari DNG-250 low fog, S-500 snow)](/after-the-night/#aft-fog-leak)
+- [Antari ICE-101 low fog is full of water the next day](/after-the-night/#aft-ice-left)
+- [Antari SW-250 or S-500 snow machine is going into storage with fluid in it](/after-the-night/#aft-snow-dry)
+- [Antari bubble machine is wet all over after the ride](/after-the-night/#aft-bub-wet)
 
 ### Arturia
 
@@ -271,6 +277,7 @@ Find the name on the box. Each link goes to the row.
 - [BenQ LU935: POWER green and TEMP red](/projectors-led-by-maker/#prj-bq-temp)
 - [BenQ touch screen: touch works on one input and not on another](/projectors-led-by-maker/#prj-tc-bq)
 - [Touch lands beside your finger](/projectors-led-by-maker/#prj-tc-off)
+- [BenQ LU935: fan runs on and the remote does nothing after power off](/after-the-night/#aft-proj-fan)
 
 ### Biamp
 
@@ -409,6 +416,9 @@ Find the name on the box. Each link goes to the row.
 - [CDJ-3000: you cannot load a track while one plays](/gear-by-model/#mdl-3k-lock)
 - [CDJ-2000NXS2 or CDJ-3000: the player number will not change](/gear-by-model/#mdl-2k-num)
 - [CDJ-3000 or 3000X: the music stops at the end of a track](/gear-by-model/#mdl-3k-single)
+- [Played on CDJs, need the list from the stick](/after-the-night/#aft-hi-stick)
+- [rekordbox history has holes after an import](/after-the-night/#aft-hi-short)
+- [CDJ-3000: my set list is still on a stick I am giving back](/after-the-night/#aft-hi-borrow)
 
 ### CDJ-3000X
 
@@ -527,6 +537,8 @@ Find the name on the box. Each link goes to the row.
 - [Chauvet Obey 4: Sound does nothing](/lighting-desks/#ldk-ob4-snd)
 - [Chauvet Hurricane Haze 2D or Hurricane 1800 Flex: red light, no fog](/lighting-desks/#ldk-hz-chv)
 - [Chauvet Hurricane Haze 2D or 1800 Flex: blue light, no fog or it spits](/lighting-desks/#ldk-hz-chb)
+- [Front row of the fashion show squints](/hosted-nights/#kar-fs-blind)
+- [Photographer's ladder throws a shadow on the runway](/hosted-nights/#kar-fs-ladder)
 
 ### Christie
 
@@ -735,6 +747,7 @@ Find the name on the box. Each link goes to the row.
 - [Denon X1850: the mic is in the room and not in the booth or the recording](/gear-by-model/#mdl-18-hp)
 - [SC6000 or SC5000: a deck plays and its channel is silent](/gear-by-model/#mdl-sc-title)
 - [SC6000 or SC5000: the deck starts when somebody moves the crossfader](/gear-by-model/#mdl-sc-remote)
+- [Engine DJ desktop: played tracks from the drive are not in the list](/after-the-night/#aft-hi-en)
 
 ### djay
 
@@ -960,6 +973,8 @@ Find the name on the box. Each link goes to the row.
 - [Light is completely dead](/moving-lights/#mv-nopower)
 - [Elation fixture blows its replacement fuse straight away](/moving-lights/#mv-fuse2)
 - [You need to set an address with no power](/moving-lights/#mv-offmenu)
+- [Lamp died after a hot moving light was moved (Elation Proteus Hybrid, ADJ Vizi Beam 12RX)](/after-the-night/#aft-hot-carry)
+- [Elation Fuze Teatro: fans still running with the light off](/after-the-night/#aft-hot-fan)
 
 ### Electro-Voice
 
@@ -1026,6 +1041,8 @@ Find the name on the box. Each link goes to the row.
 - [Epson large laser: Filter light orange](/projectors-led-by-maker/#prj-ep-flt)
 - [Epson 20000 lumen laser: picture dim, Laser light flashes orange fast](/projectors-led-by-maker/#prj-ep-110)
 - [Epson: you need more than lights to tell service](/projectors-led-by-maker/#prj-ep-word)
+- [Projector dims or switches off on a hot day](/odd-venues/#odv-sc-hot)
+- [Projector runs hot in the mountains](/odd-venues/#odv-sc-high)
 
 ### ETC Eos and ColorSource
 
@@ -1094,6 +1111,7 @@ Find the name on the box. Each link goes to the row.
 - [EcoFlow DELTA 2 Max at an outdoor party and it starts to rain](/power/#gf-eco-rain)
 - [Crown I-Tech HD: blue Power light flashes](/speaker-amp-lights/#spk-cith-pwr)
 - [L-Acoustics LA12X: STATUS red and a blinking message](/speaker-amp-lights/#spk-la12-status)
+- [Lights dip and come back all night](/odd-venues/#odv-bo-dim)
 
 ### Google Meet
 
@@ -1199,6 +1217,9 @@ Find the name on the box. Each link goes to the row.
 - [Volume buttons are dead on an iPhone or iPad](/phones-tablets/#tab-kioskvol)
 - [iPad rings when somebody calls the iPhone](/phones-tablets/#tab-ipadring)
 - [iPad shows nothing when you plug it in](/phones-tablets/#tab-ipblack)
+- [Words lag on the TV, laptop or tablet looks right, KaraFun](/hosted-nights/#kar-wd-lag)
+- [KaraFun: guests cannot find where to add songs](/hosted-nights/#kar-rt-qr)
+- [iPhone: deleted the video from tonight](/after-the-night/#aft-fi-iph)
 
 ### iPhone
 
@@ -1256,6 +1277,8 @@ Find the name on the box. Each link goes to the row.
 - [iPhone will not show on the TV by AirPlay](/phones-tablets/#tab-mirror)
 - [iPad rings when somebody calls the iPhone](/phones-tablets/#tab-ipadring)
 - [iPhone is black and will not turn on](/phones-tablets/#tab-black)
+- [KaraFun: guests cannot find where to add songs](/hosted-nights/#kar-rt-qr)
+- [iPhone: deleted the video from tonight](/after-the-night/#aft-fi-iph)
 
 ### JBL speakers
 
@@ -1282,6 +1305,16 @@ Find the name on the box. Each link goes to the row.
 ### KaraFun
 
 - [Karaoke words are only on the laptop](/video-software/#ov-sh-words)
+- [Words lag on the TV, laptop or tablet looks right, KaraFun](/hosted-nights/#kar-wd-lag)
+- [The crowd sees the song list and the buttons, not just the words](/hosted-nights/#kar-wd-mirror)
+- [Words sit in a small window on the big screen](/hosted-nights/#kar-wd-small)
+- [Song is too high or too low for the singer](/hosted-nights/#kar-sg-key)
+- [The same people keep singing and others wait an hour](/hosted-nights/#kar-rt-fair)
+- [KaraFun: friends on one phone get one turn between them](/hosted-nights/#kar-rt-group)
+- [KaraFun: a group sang twice in a row](/hosted-nights/#kar-rt-twice)
+- [KaraFun: guests cannot find where to add songs](/hosted-nights/#kar-rt-qr)
+- [Host wants to run karaoke at the bar from YouTube or home discs](/hosted-nights/#kar-rt-youtube)
+- [You pay for the karaoke app and nobody knows if that is enough](/hosted-nights/#kar-rt-license)
 
 ### Korg
 
@@ -1342,6 +1375,7 @@ Find the name on the box. Each link goes to the row.
 - [A laser projector fails once and is fine after a restart](/projectors-led-by-maker/#prj-pj-unp)
 - [No USB port for the R500 receiver](/talks-and-calls/#tlk-cl-noport)
 - [R500 changes slides, laser is dead](/talks-and-calls/#tlk-cl-laser)
+- [Laser is staying in the car until tomorrow](/after-the-night/#aft-laser-car)
 
 ### LD Systems
 
@@ -1362,6 +1396,8 @@ Find the name on the box. Each link goes to the row.
 - [LG commercial TV, LV640S type: volume has a ceiling, some keys do nothing](/projectors-led-by-maker/#prj-ht-lg)
 - [A clip on a USB stick plays on the laptop, not on the screen](/projectors-led-by-maker/#prj-tv-usb)
 - [LG OLED sign: marks or ghost lines](/projectors-led-by-maker/#prj-tv-oled)
+- [Commentary does not match the lips or the ball, LG or Samsung TV into the PA](/hosted-nights/#kar-tv-late)
+- [Lips are out only on some adverts or one channel](/hosted-nights/#kar-tv-ads)
 
 ### Lightkey
 
@@ -1515,6 +1551,8 @@ Find the name on the box. Each link goes to the row.
 - [Teams on a Mac will not share sound](/talks-and-calls/#tlk-tm-mac)
 - [Meet cannot show a Mac's screen](/talks-and-calls/#tlk-mt-mac)
 - [PowerPoint live subtitles do not show](/talks-and-calls/#tlk-cp-ppt)
+- [OpenKJ install brings up a security warning](/hosted-nights/#kar-rt-okjwarn)
+- [Mac: stick or drive acts up, or files on it are corrupted](/after-the-night/#aft-fi-mac)
 
 ### Mackie
 
@@ -1580,6 +1618,7 @@ Find the name on the box. Each link goes to the row.
 - [Martin Audio MA1.3 amp: Protect light](/speaker-amp-lights/#spk-mma-prot)
 - [Martin JEM ZR25, ZR35 or ZR45: FLUID OUT](/lighting-desks/#ldk-hz-jout)
 - [Martin JEM: CALIBRATION ERROR or SYSTEM ERROR](/lighting-desks/#ldk-hz-jerr)
+- [LED light burns your hand at pack-down](/after-the-night/#aft-hot-led)
 
 ### Maschine
 
@@ -1603,6 +1642,8 @@ Find the name on the box. Each link goes to the row.
 - [Meyer ULTRA-X80: light has not gone solid green 15 seconds after switch-on](/speaker-amp-lights/#spk-my-boot)
 - [Meyer ULTRA-X80: light turns from green to pulsing yellow](/speaker-amp-lights/#spk-my-x80)
 - [Meyer ULTRA-X80: light blinks red](/speaker-amp-lights/#spk-my-x80r)
+- [Plugs and sockets corrode after beach or boat jobs](/odd-venues/#odv-ou-salt)
+- [Rain got into the front of a speaker outside](/odd-venues/#odv-ou-up)
 
 ### Microsoft Teams
 
@@ -1621,6 +1662,8 @@ Find the name on the box. Each link goes to the row.
 - [Echo starts when a second laptop joins](/talks-and-calls/#tlk-rm-howl)
 - [No interpreter option in the Teams meeting](/talks-and-calls/#tlk-in-tm)
 - [Interpreter and speaker are equally loud in Teams](/talks-and-calls/#tlk-in-loud)
+- [Teams keep shouting that they cannot hear the question](/hosted-nights/#kar-qz-hear)
+- [Teams look up answers on their phones](/hosted-nights/#kar-qz-phones)
 
 ### Millumin
 
@@ -1654,6 +1697,7 @@ Find the name on the box. Each link goes to the row.
 - [Wrong track loaded over the playing one](/dj-software/#sw2-undo)
 - [Decks, mixer or waveforms vanished](/dj-software/#sw2-layout)
 - [Whole screen turned into the track list. rekordbox or Mixxx](/dj-software/#sw2-space)
+- [Mixxx: one night is split into several histories](/after-the-night/#aft-hi-mx)
 
 ### MODEL 1
 
@@ -1765,6 +1809,12 @@ Find the name on the box. Each link goes to the row.
 - [Mixstream Pro: the crossfader does nothing](/gear-by-model/#mdl-mi-xf)
 - [Mixstream Pro: an echo comes in each time you close a fader](/gear-by-model/#mdl-mi-echo)
 - [Mixstream Pro or Pro+: laptop sound is crunchy on Windows after an Engine update](/gear-by-model/#mdl-mi-win)
+- [Nobody can hear the singer over the track](/hosted-nights/#kar-sg-quiet)
+- [Karaoke mic squeals when a singer walks to the front](/hosted-nights/#kar-sg-howl)
+- [Loud singer sounds harsh and broken up](/hosted-nights/#kar-sg-dist)
+- [Duet on a Numark Sing Master: one voice is louder and the dial moves both](/hosted-nights/#kar-sg-duet2)
+- [Voice comes out as a robot, a baby or the wrong gender](/hosted-nights/#kar-sg-voice)
+- [Karaoke mic is silent](/hosted-nights/#kar-sg-dead)
 
 ### OBS
 
@@ -2108,6 +2158,9 @@ Find the name on the box. Each link goes to the row.
 - [rekordbox on a phone will not turn into the DJ screen](/phones-tablets/#tab-rbturn)
 - [rekordbox on a phone: no headphone cue without a controller](/phones-tablets/#tab-rbcue)
 - [iPad: DJM-REC stops, or XDJ-AN control dies](/phones-tablets/#tab-rbsplit)
+- [rekordbox: need the list of what I played on the laptop](/after-the-night/#aft-hi-rb)
+- [Played on CDJs, need the list from the stick](/after-the-night/#aft-hi-stick)
+- [rekordbox history has holes after an import](/after-the-night/#aft-hi-short)
 
 ### Reloop
 
@@ -2189,6 +2242,7 @@ Find the name on the box. Each link goes to the row.
 - [Robe Esprite says Recharge The battery](/moving-lights/#mv-battmsg)
 - [LED or moving light flickers or acts odd on a dimmer pack](/moving-lights/#mv-dled)
 - [A light hangs crooked, a clamp looks loose, or a safety bond is off](/moving-lights/#mv-ohbad)
+- [Robe Pointe is off but too hot to take down](/after-the-night/#aft-hot-lamp)
 
 ### Rode
 
@@ -2252,6 +2306,8 @@ Find the name on the box. Each link goes to the row.
 - [Samsung sign: is it the screen or the source](/projectors-led-by-maker/#prj-tv-test)
 - [Samsung sign: the remote does next to nothing](/projectors-led-by-maker/#prj-sm-lock)
 - [Samsung sign: too dim, or its brightness changes with the hour](/projectors-led-by-maker/#prj-tv-energy)
+- [Commentary does not match the lips or the ball, LG or Samsung TV into the PA](/hosted-nights/#kar-tv-late)
+- [Players say the game reacts late on a Samsung TV](/hosted-nights/#kar-gm-lag)
 
 ### Sennheiser
 
@@ -2316,6 +2372,7 @@ Find the name on the box. Each link goes to the row.
 - [Serato DJ will not install on an iPhone or iPad](/phones-tablets/#tab-serneed)
 - [Serato DJ on an iPad with no internet](/phones-tablets/#tab-seroff)
 - [Serato: a deck runs away or stops following the remote](/gear-by-model/#mdl-ph-fast)
+- [Serato DJ Pro: send the promoter my set list](/after-the-night/#aft-hi-se)
 
 ### Shure wireless
 
@@ -2390,6 +2447,15 @@ Find the name on the box. Each link goes to the row.
 - [Your model is not here](/projectors-led-by-maker/#prj-oth-other)
 - [Sony BRAVIA pro screen: no menus, only one input](/projectors-led-by-maker/#prj-sn-pro)
 - [Sony BRAVIA pro screen: turns on and changes input by itself](/projectors-led-by-maker/#prj-sn-wake)
+- [Nobody can hear the singer over the track](/hosted-nights/#kar-sg-quiet)
+- [Karaoke mic squeals when a singer walks to the front](/hosted-nights/#kar-sg-howl)
+- [Sony MHC-V73D: mic goes quiet for a few seconds after a squeal](/hosted-nights/#kar-sg-dip)
+- [Sony ULT FIELD 7 switched off when the mic howled](/hosted-nights/#kar-sg-off)
+- [Loud singer sounds harsh and broken up](/hosted-nights/#kar-sg-dist)
+- [Too much echo, words are lost](/hosted-nights/#kar-sg-echo)
+- [Projector dims or switches off on a hot day](/odd-venues/#odv-sc-hot)
+- [Projector runs hot in the mountains](/odd-venues/#odv-sc-high)
+- [Projector stands in front of an air conditioner or heater and moisture forms in it](/odd-venues/#odv-sc-fog)
 
 ### Soundcraft
 
@@ -2538,6 +2604,7 @@ Find the name on the box. Each link goes to the row.
 - [Stems take a long time in Traktor](/dj-software/#sw2-stemslow)
 - [Traktor or djay will not run scripted tracks](/lighting-software/#lw2-ssapps)
 - [Traktor controller and an iPhone](/phones-tablets/#tab-nics)
+- [Traktor Pro 4: history is empty after a restart](/after-the-night/#aft-hi-tr)
 
 ### Turbosound
 
@@ -2602,6 +2669,8 @@ Find the name on the box. Each link goes to the row.
 - [Buttons on the controller do the wrong thing](/dj-software/#sw2-map)
 - [VirtualDJ library or settings are wrong](/dj-software/#sw2-vdj-restore)
 - [Reloop RP-8000 MK2: the pads work a different deck](/gear-by-model/#mdl-rp-ch)
+- [VirtualDJ: where is last night's list?](/after-the-night/#aft-hi-vdj)
+- [VirtualDJ: my set list is online and I did not put it there](/after-the-night/#aft-hi-vdjweb)
 
 ### vMix
 
@@ -2701,8 +2770,12 @@ Find the name on the box. Each link goes to the row.
 - [Windows laptop screen goes off in the talk](/talks-and-calls/#tlk-dk-dark)
 - [Teams callers see the video, no sound](/talks-and-calls/#tlk-tm-share)
 - [Sound shared in Teams is far too quiet, on Windows](/talks-and-calls/#tlk-tm-low)
+- [The crowd sees the song list and the buttons, not just the words](/hosted-nights/#kar-wd-mirror)
 - [A cheap USB stick loses tracks](/set-up-and-test/#set-k-stick)
 - [Projector says no signal](/set-up-and-test/#set-k-proj)
+- [Windows: get deleted files back from a card or stick for free](/after-the-night/#aft-fi-win)
+- [Which free app reads a wiped card?](/after-the-night/#aft-fi-app)
+- [Audacity will not open last night's project](/after-the-night/#aft-fi-aud)
 
 ### Wireless DMX
 

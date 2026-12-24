@@ -1,0 +1,312 @@
+[
+ {
+  "id": "aft-fi-del",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-del",
+  "symptom": "Deleted the photos or the recording from the card",
+  "likely_cause": "The space is marked free but the files are often still there",
+  "first_try": "Take the card out now. Put tape on it so nobody uses it",
+  "next_try": "Scan it in a card reader, not through the camera's cable. Save what you find to another drive",
+  "sources": [
+   {
+    "title": "Lexar: recovering deleted files from a memory card",
+    "url": "https://americas.lexar.com/how-to-recover-deleted-files-from-memory-card/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Deleting usually removes only the entry for the file. The data stays until something new is written over it."
+  ],
+  "other_causes": [
+   {
+    "cause": "There is a copy already",
+    "how_to_tell": "Look on the other card, the laptop and the cloud",
+    "what_to_do": "Use that and leave the card alone"
+   },
+   {
+    "cause": "The card was used after the deletion",
+    "how_to_tell": "New photos or recordings on it",
+    "what_to_do": "Some files may open, others will be damaged. Preview before you restore"
+   }
+  ],
+  "see_rows": [
+   "aft-fi-fmt",
+   "aft-fi-win"
+  ],
+  "more_to_try": [
+   "Put the recovery app on the computer, never on the card.",
+   "Start with a quick scan. If it finds too little, run the deep scan.",
+   "Never save the recovered files to the same card."
+  ],
+  "when_to_stop": [
+   "If the files cannot be replaced and the scan finds nothing, stop and ask a recovery company. It is expensive and nothing is certain."
+  ],
+  "more_sources": [
+   "https://americas.lexar.com/how-to-recover-deleted-files-from-memory-card/"
+  ]
+ },
+ {
+  "id": "aft-fi-fmt",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-fmt",
+  "symptom": "Formatted the wrong card",
+  "likely_cause": "A quick format clears the list of files, not always the files",
+  "first_try": "Do not record on it again",
+  "next_try": "Recovery is hit and miss after a quick format, poor after a full one or heavy use",
+  "sources": [
+   {
+    "title": "Lexar: recovering deleted files from a memory card",
+    "url": "https://americas.lexar.com/how-to-recover-deleted-files-from-memory-card/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "After a quick format with nothing new written, Lexar rates the chance as moderate. After a full format it rates it as low."
+  ],
+  "other_causes": [
+   {
+    "cause": "The camera did a secure format",
+    "how_to_tell": "You picked a secure format option",
+    "what_to_do": "That writes zeros over everything. The files are gone"
+   }
+  ],
+  "see_rows": [
+   "aft-fi-del"
+  ],
+  "more_sources": [
+   "https://americas.lexar.com/how-to-recover-deleted-files-from-memory-card/"
+  ]
+ },
+ {
+  "id": "aft-fi-ask",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-ask",
+  "symptom": "Computer says the card needs to be formatted",
+  "likely_cause": "The card or its file list cannot be read",
+  "first_try": "Do not format it if you want the files. Scan it first",
+  "next_try": "Format it only once the files are safe in two places",
+  "sources": [
+   {
+    "title": "Lexar: recovering deleted files from a memory card",
+    "url": "https://americas.lexar.com/how-to-recover-deleted-files-from-memory-card/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "An app that reads the card block by block does not need the file list. That is why a scan can work where the computer sees nothing."
+  ],
+  "other_causes": [
+   {
+    "cause": "The card is physically broken",
+    "how_to_tell": "Bent, cracked, wet or burned",
+    "what_to_do": "No app can help. See the row on a dead card"
+   },
+   {
+    "cause": "On Windows, the stick is one of your own and you have a copy",
+    "how_to_tell": "Nothing on it matters",
+    "what_to_do": "Format it with the SD Association's tool. It wipes the card"
+   }
+  ],
+  "see_rows": [
+   "aft-fi-del",
+   "aft-fi-dead"
+  ],
+  "more_sources": [
+   "https://americas.lexar.com/how-to-recover-deleted-files-from-memory-card/",
+   "https://www.sdcard.org/downloads/formatter/"
+  ]
+ },
+ {
+  "id": "aft-fi-dead",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-dead",
+  "symptom": "Card is cracked, bent, got wet or was burned",
+  "likely_cause": "The memory itself may be damaged",
+  "first_try": "No app can fix that. Stop trying",
+  "next_try": "A recovery company can work on the hardware. It costs a lot and may still fail",
+  "sources": [
+   {
+    "title": "Lexar: recovering deleted files from a memory card",
+    "url": "https://americas.lexar.com/how-to-recover-deleted-files-from-memory-card/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-fi-win",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-win",
+  "symptom": "Windows: get deleted files back from a card or stick for free",
+  "likely_cause": "Microsoft has its own tool",
+  "first_try": "Install Windows File Recovery from the Microsoft Store. It has no buttons, only typed commands",
+  "next_try": "For a card that shows up as E:, type winfr E: C: /extensive. The files land on C:, in a new folder",
+  "sources": [
+   {
+    "title": "Microsoft Support: Windows File Recovery",
+    "url": "https://support.microsoft.com/en-us/windows/windows-file-recovery-61f5b28a-f5b8-3cc2-0f8e-a63cb4e1d4c4",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Microsoft says the space of a deleted file is only marked as free, so the data can still be there."
+  ],
+  "other_causes": [
+   {
+    "cause": "You are saving to the same drive",
+    "how_to_tell": "Source and destination letters match",
+    "what_to_do": "They must differ. Pick another drive"
+   },
+   {
+    "cause": "The drive is NTFS, not a card",
+    "how_to_tell": "Right-click it, Properties",
+    "what_to_do": "Deleted a short while ago: use /regular. Otherwise /extensive"
+   }
+  ],
+  "more_to_try": [
+   "To look for one kind of file, add /n and a pattern, for example /n *.wav.",
+   "Type Y to start and press Ctrl and C to stop. A big drive takes a while.",
+   "Use the computer as little as you can until it is done."
+  ],
+  "more_sources": [
+   "https://support.microsoft.com/en-us/windows/windows-file-recovery-61f5b28a-f5b8-3cc2-0f8e-a63cb4e1d4c4"
+  ]
+ },
+ {
+  "id": "aft-fi-app",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-app",
+  "symptom": "Which free app reads a wiped card?",
+  "likely_cause": "Several do",
+  "first_try": "PhotoRec is free, runs on most systems and does not write to the card",
+  "next_try": "Recuva is Windows only and reads memory cards and newly formatted drives",
+  "sources": [
+   {
+    "title": "Wikipedia: PhotoRec",
+    "url": "https://en.wikipedia.org/wiki/PhotoRec",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "CCleaner: Recuva",
+    "url": "https://www.ccleaner.com/recuva",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-fi-mac",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-mac",
+  "symptom": "Mac: stick or drive acts up, or files on it are corrupted",
+  "likely_cause": "The drive's formatting may have errors",
+  "first_try": "Disk Utility, View, Show All Devices. Run First Aid on each volume, then each container, then the drive",
+  "next_try": "If it says the disk is about to fail, copy what you can and replace it",
+  "sources": [
+   {
+    "title": "Apple: repair a storage device in Disk Utility",
+    "url": "https://support.apple.com/guide/disk-utility/repair-a-storage-device-dskutl1040/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Disk Utility checks and repairs the formatting and folder structure. It cannot find or fix every problem."
+  ],
+  "other_causes": [
+   {
+    "cause": "The drive is failing",
+    "how_to_tell": "Disk Utility says it is about to fail",
+    "what_to_do": "Copy what you can and replace it. It cannot be repaired"
+   }
+  ],
+  "see_rows": [
+   "aft-fi-del"
+  ],
+  "more_sources": [
+   "https://support.apple.com/guide/disk-utility/repair-a-storage-device-dskutl1040/mac"
+  ]
+ },
+ {
+  "id": "aft-fi-iph",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-iph",
+  "symptom": "iPhone: deleted the video from tonight",
+  "likely_cause": "It waits in Recently Deleted for 30 days",
+  "first_try": "Photos, Collections, Recently Deleted, View Album. Select it, then Recover",
+  "next_try": "After 30 days it is gone. With iCloud Photos on, it also went from your other devices",
+  "sources": [
+   {
+    "title": "Apple Support: delete and recover photos on iPhone or iPad",
+    "url": "https://support.apple.com/en-us/104967",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-fi-goo",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-goo",
+  "symptom": "Android: deleted the video in Google Photos",
+  "likely_cause": "It waits in the trash for 30 days",
+  "first_try": "Collections, Trash, hold the video, Restore",
+  "next_try": "Not in the trash? It may be gone for good. Look in the archive too",
+  "sources": [
+   {
+    "title": "Google Photos Help: restore deleted photos and videos",
+    "url": "https://support.google.com/photos/answer/9343482?hl=en",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-fi-aud",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-aud",
+  "symptom": "Audacity will not open last night's project",
+  "likely_cause": "The .aup3 file is damaged",
+  "first_try": "Open it in the latest Audacity. Sometimes that alone fixes it",
+  "next_try": "Work on a copy with Audacity's free repair tools, on Windows or Linux. Needs free space of about four times the file, and 15 to 30 minutes per GB",
+  "sources": [
+   {
+    "title": "Audacity Support: recovering corrupted projects",
+    "url": "https://support.audacityteam.org/troubleshooting/recovering-corrupted-projects",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The tools rebuild the project from what is still readable in the file."
+  ],
+  "other_causes": [
+   {
+    "cause": "You are on a Mac",
+    "how_to_tell": "Audacity's tools do not run there yet",
+    "what_to_do": "Do the repair on a Windows or Linux computer"
+   }
+  ],
+  "see_rows": [
+   "ms-rec-crash"
+  ],
+  "more_to_try": [
+   "The first tool to try drops the autosave. The second rebuilds the whole file and takes longer. Follow Audacity's page line by line.",
+   "A message that the file was not saved properly is normal the first time you open the rescued project."
+  ],
+  "more_sources": [
+   "https://support.audacityteam.org/troubleshooting/recovering-corrupted-projects"
+  ]
+ },
+ {
+  "id": "aft-fi-newfmt",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-fi-newfmt",
+  "symptom": "Card is slow, and the files are safe",
+  "likely_cause": "The computer's own format tool may not suit SD cards",
+  "first_try": "Format it with the free SD Memory Card Formatter from the SD Association",
+  "next_try": "This wipes the card",
+  "sources": [
+   {
+    "title": "SD Association: SD Memory Card Formatter",
+    "url": "https://www.sdcard.org/downloads/formatter/",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

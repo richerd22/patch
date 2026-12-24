@@ -1,0 +1,188 @@
+[
+ {
+  "id": "aft-mo-late",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-mo-late",
+  "symptom": "Promoter has not paid",
+  "likely_cause": "When no date was agreed, the law sets one in some regions",
+  "first_try": "Send the invoice today if you have not",
+  "next_try": "Look up what the law adds for late payment in your region, below",
+  "sources": [
+   {
+    "title": "GOV.UK: when a commercial payment becomes late",
+    "url": "https://www.gov.uk/late-commercial-payments-interest-debt-recovery",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Your Europe: late payment",
+    "url": "https://europa.eu/youreurope/business/finance-funding/making-receiving-payments/late-payment/index_en.htm",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "In the UK and the EU the law sets a date when nobody agreed one: 30 days."
+  ],
+  "other_causes": [
+   {
+    "cause": "They are waiting for a corrected invoice",
+    "how_to_tell": "They wrote that something is missing",
+    "what_to_do": "Check it against the invoice row and send it again"
+   }
+  ],
+  "see_rows": [
+   "aft-lf-uk",
+   "aft-lf-eu",
+   "aft-mo-inv"
+  ],
+  "more_to_try": [
+   "UK: if you add interest, send a new invoice with it on.",
+   "EU: send an invoice with the interest and the flat fee on it."
+  ],
+  "when_to_stop": [
+   "Still nothing? A small claim is the next step in many places. In South Africa you must send a letter of demand first."
+  ],
+  "more_sources": [
+   "https://www.gov.uk/late-commercial-payments-interest-debt-recovery",
+   "https://europa.eu/youreurope/business/finance-funding/making-receiving-payments/late-payment/index_en.htm",
+   "https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include",
+   "https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt",
+   "https://www.gov.uk/make-court-claim-for-money",
+   "https://www.justice.gov.za/scc/scc.htm"
+  ]
+ },
+ {
+  "id": "aft-mo-word",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-mo-word",
+  "symptom": "Only agreed by phone or in the bar",
+  "likely_cause": "A spoken deal can still bind, but it is hard to prove",
+  "first_try": "Write to them now with the date, the time and the fee, and ask them to confirm",
+  "next_try": "Next time get it in writing before the night. Email is better than nothing",
+  "sources": [
+   {
+    "title": "Danish Artists' Union: a booking is an agreement",
+    "url": "https://www.artisten.dk/en/?p=10518",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Last Minute Musicians: contracts at live gigs",
+    "url": "https://www.lastminutemusicians.com/how_to_get_gigs/contracts-at-live-gigs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The Danish artists' union and a UK gig site both say a spoken deal can bind. Both say it is hard to prove."
+  ],
+  "see_rows": [
+   "aft-mo-cancel",
+   "aft-mo-dep"
+  ],
+  "more_to_try": [
+   "Put these in the next one: names and contacts, address, date, load-in, soundcheck and set times, fee, how and when it is paid, and who cancels under what terms.",
+   "Add who may record the night and who owns the recording."
+  ],
+  "more_sources": [
+   "https://www.artisten.dk/en/?p=10518",
+   "https://www.lastminutemusicians.com/how_to_get_gigs/contracts-at-live-gigs/"
+  ]
+ },
+ {
+  "id": "aft-mo-cancel",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-mo-cancel",
+  "symptom": "Show canceled after it was agreed",
+  "likely_cause": "It depends on the contract and the reason",
+  "first_try": "Read what your contract says about canceling, illness and events nobody controls",
+  "next_try": "A Danish artists' union says a cancellation without good reason means the full fee is owed. Ask your own union",
+  "sources": [
+   {
+    "title": "Danish Artists' Union: a booking is an agreement",
+    "url": "https://www.artisten.dk/en/?p=10518",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The union says an artist gets the full agreed fee if the promoter cancels without good reason."
+  ],
+  "other_causes": [
+   {
+    "cause": "Illness or something nobody controls",
+    "how_to_tell": "The contract names it",
+    "what_to_do": "It may count as a fair reason. Each contract is judged by itself"
+   }
+  ],
+  "see_rows": [
+   "aft-mo-word",
+   "aft-mo-dep"
+  ],
+  "when_to_stop": [
+   "If a lot of money is at stake, ask your union or a lawyer before you answer."
+  ],
+  "more_sources": [
+   "https://www.artisten.dk/en/?p=10518",
+   "https://www.lastminutemusicians.com/how_to_get_gigs/contracts-at-live-gigs/"
+  ]
+ },
+ {
+  "id": "aft-mo-dep",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-mo-dep",
+  "symptom": "Canceled, and nobody knows who keeps the deposit",
+  "likely_cause": "The contract did not say",
+  "first_try": "Look for it in the messages you both sent",
+  "next_try": "Next time write down the amount, the due date and what happens if either side cancels. A UK gig site gives 25 to 50 percent as usual",
+  "sources": [
+   {
+    "title": "Last Minute Musicians: contracts at live gigs",
+    "url": "https://www.lastminutemusicians.com/how_to_get_gigs/contracts-at-live-gigs/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-mo-inv",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-mo-inv",
+  "symptom": "They say the invoice is not valid",
+  "likely_cause": "Something is missing on it",
+  "first_try": "UK: a number, both names and addresses, what and when, the date, the amount, VAT if any, the total",
+  "next_try": "Australia, if registered for GST: the words tax invoice, your ABN, the date, what you sold and the GST",
+  "sources": [
+   {
+    "title": "GOV.UK: what an invoice must include",
+    "url": "https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Australian Government: how to invoice",
+    "url": "https://business.gov.au/finance/payments-and-invoicing/how-to-invoice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-mo-tax",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-mo-tax",
+  "symptom": "Can I throw the receipts away?",
+  "likely_cause": "Tax offices can ask for them later",
+  "first_try": "UK self-employed: keep records at least 5 years after the 31 January deadline",
+  "next_try": "USA: generally 3 years, longer in some cases",
+  "sources": [
+   {
+    "title": "GOV.UK: how long to keep self-employed records",
+    "url": "https://www.gov.uk/self-employed-records/how-long-to-keep-your-records",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "IRS: how long to keep records",
+    "url": "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

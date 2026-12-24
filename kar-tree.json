@@ -1,0 +1,101 @@
+[
+ {
+  "id": "kar-t-words",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-t-words",
+  "ask": "Can the singer see the words on their own screen?",
+  "yes": "go to kar-t-step: The screen works.",
+  "no": "The laptop is probably copying one screen onto the other, or the words window is still on the laptop. Set the screens to extend, then drag the words window across.",
+  "sources": [
+   {
+    "title": "KaraFun: dual screen on Windows",
+    "url": "https://www.karafun.com/help/windows_405.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Siglos Karaoke Professional help: troubleshooting",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_troubleshooting.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-t-step",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-t-step",
+  "ask": "Do the words change at the right moment?",
+  "yes": "go to kar-t-howl: The words are fine.",
+  "no": "Look for an offset control in the karaoke app. If the screen is on AirPlay or Bluetooth, use an HDMI cable.",
+  "sources": [
+   {
+    "title": "PCDJ Karaoki manual",
+    "url": "https://pcdj.com/downloads/karaoki/Karaoki_Manual_Version_0_6_4435.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "KaraFun Help: iPhone and iPad",
+    "url": "https://www.karafun.com/help/general-questions-iphone_455.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-t-howl",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-t-howl",
+  "ask": "Is the mic howling?",
+  "yes": "Turn the mic away from the speaker and move it back. Then turn the mic down a little.",
+  "no": "go to kar-t-hear: No howl.",
+  "sources": [
+   {
+    "title": "Sony: Singing karaoke",
+    "url": "https://helpguide.sony.net/has/mhc-v73d/v1/en/contents/TP0002736298.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Numark Sing Master user guide",
+    "url": "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-t-hear",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-t-hear",
+  "ask": "Can the room hear the voice over the music?",
+  "yes": "go to kar-t-key: The levels are fine.",
+  "no": "Turn the music down first. Then bring the mic up.",
+  "sources": [
+   {
+    "title": "Numark Sing Master user guide",
+    "url": "https://www.numark.com/images/product_downloads/Sing-Master-User-Guide-v1.2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-t-key",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-t-key",
+  "ask": "Is the song too high or too low for them?",
+  "yes": "Change the key a step or two in the app.",
+  "no": "Leave it alone. The rest is the singer's job.",
+  "sources": [
+   {
+    "title": "Siglos Karaoke Professional help: playing",
+    "url": "https://www.powerkaraoke.com/help/siglospro/idh_playing.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "KaraFun: dual screen",
+    "url": "https://www.karafun.com/blog/766-tip-of-the-month-dual-screen.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "odv-pe-event",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pe-event",
+  "what_you_need": "Permission for a one-off event",
+  "why": "Music, alcohol or a crowd in a place with no license",
+  "who_gives_it": "Your council or city",
+  "how_early": "In England and Wales, at least 10 clear working days, for fewer than 500 people with staff counted",
+  "sources": [
+   {
+    "title": "GOV.UK: Temporary Events Notice",
+    "url": "https://www.gov.uk/temporary-events-notice",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-pe-road",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pe-road",
+  "what_you_need": "Road closure",
+  "why": "You want to play in the street",
+  "who_gives_it": "Council or city",
+  "how_early": "The UK government page says 4 to 12 weeks",
+  "sources": [
+   {
+    "title": "GOV.UK: Organising a street party",
+    "url": "https://www.gov.uk/organise-street-party",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-pe-music",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pe-music",
+  "what_you_need": "Music license",
+  "why": "In the UK, playing music to customers or staff, even from a radio",
+  "who_gives_it": "The music rights body in your country",
+  "how_early": "Before you open",
+  "sources": [
+   {
+    "title": "PPL PRS: music licence for restaurants and cafes",
+    "url": "https://pplprs.co.uk/themusiclicence/sectors/restaurants-cafes/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "GOV.UK: licence to play music",
+    "url": "https://www.gov.uk/licence-to-play-live-or-recorded-music",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-pe-noise",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pe-noise",
+  "what_you_need": "A noise plan",
+  "why": "A council can order you to stop",
+  "who_gives_it": "Council's noise team",
+  "how_early": "Before you sell tickets. In England, councils have to look into complaints",
+  "sources": [
+   {
+    "title": "GOV.UK: noise nuisance",
+    "url": "https://www.gov.uk/guidance/noise-nuisances-how-councils-deal-with-complaints",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-pe-aid",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pe-aid",
+  "what_you_need": "First aid",
+  "why": "Accidents happen at small events too",
+  "who_gives_it": "At least one qualified first aider, in a UK industry guide",
+  "how_early": "When you know the crowd and what they will be doing. That decides how much cover",
+  "sources": [
+   {
+    "title": "The Purple Guide: medical",
+    "url": "https://www.thepurpleguide.co.uk/medical",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-pe-steward",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-pe-steward",
+  "what_you_need": "Stewards",
+  "why": "They clear the exits and move people",
+  "who_gives_it": "Organizer",
+  "how_early": "They need a briefing before doors, and clothes people can spot",
+  "sources": [
+   {
+    "title": "Cambridgeshire Fire: temporary structures",
+    "url": "https://www.cambsfire.gov.uk/media/1563/fire-safety-advice-for-temporary-structures-and-small-licensed-events.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

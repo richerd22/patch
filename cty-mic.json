@@ -1,0 +1,242 @@
+[
+ {
+  "id": "cty-mc-nz",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-nz",
+  "country": "New Zealand",
+  "band": "502-606, 622-698 and 1785-1805 MHz",
+  "license_and_power": "General user license. No fee, nothing to apply for. You share with TV and must stay out of its way",
+  "dated": "Regulator page, December 2026",
+  "sources": [
+   {
+    "title": "Radio Spectrum Management New Zealand: radio microphones",
+    "url": "https://www.rsm.govt.nz/licensing/frequencies-for-anyone/radio-microphone-devices-gusl",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-nz6",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-nz6",
+  "country": "New Zealand, later",
+  "band": "612-652 and 663-703 MHz",
+  "license_and_power": "Still allowed. The regulator says phones will probably move in and mics will get interference, so plan for it",
+  "dated": "Regulator page, December 2026",
+  "sources": [
+   {
+    "title": "Radio Spectrum Management New Zealand: radio microphones",
+    "url": "https://www.rsm.govt.nz/licensing/frequencies-for-anyone/radio-microphone-devices-gusl",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-jp",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-jp",
+  "country": "Japan, 800 MHz",
+  "band": "806.125-809.750 MHz",
+  "license_and_power": "No license, 10 mW, no coordination needed",
+  "dated": "ITU recommendation, January 2022",
+  "sources": [
+   {
+    "title": "ITU-R BT.1871-3: wireless microphones, 2022",
+    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1871-3-202201-I!!PDF-E.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-jptv",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-jptv",
+  "country": "Japan, TV band",
+  "band": "470-714 MHz",
+  "license_and_power": "No license, 10 mW analog or 50 mW digital, but you must coordinate with other users",
+  "dated": "ITU recommendation, January 2022",
+  "sources": [
+   {
+    "title": "ITU-R BT.1871-3: wireless microphones, 2022",
+    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1871-3-202201-I!!PDF-E.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-jp12",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-jp12",
+  "country": "Japan, 1.2 GHz",
+  "band": "1240-1252 and 1253-1260 MHz",
+  "license_and_power": "Licensed, 50 mW, and coordination needed",
+  "dated": "ITU recommendation, January 2022",
+  "sources": [
+   {
+    "title": "ITU-R BT.1871-3: wireless microphones, 2022",
+    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1871-3-202201-I!!PDF-E.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-kr",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-kr",
+  "country": "South Korea, no TV band",
+  "band": "173.020-173.280, 217.250-220.110, 223-225 and 925-937.5 MHz",
+  "license_and_power": "10 mW",
+  "dated": "ITU recommendation, January 2022",
+  "sources": [
+   {
+    "title": "ITU-R BT.1871-3: wireless microphones, 2022",
+    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1871-3-202201-I!!PDF-E.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-krtv",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-krtv",
+  "country": "South Korea, TV band",
+  "band": "470-698 MHz",
+  "license_and_power": "250 mW, licensed users only",
+  "dated": "ITU recommendation, January 2022",
+  "sources": [
+   {
+    "title": "ITU-R BT.1871-3: wireless microphones, 2022",
+    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1871-3-202201-I!!PDF-E.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-sg",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-sg",
+  "country": "Singapore",
+  "band": "470-698 MHz",
+  "license_and_power": "Up to 10 mW",
+  "dated": "Regulator handbook, June 2022",
+  "sources": [
+   {
+    "title": "IMDA Singapore: spectrum management handbook, 2022",
+    "url": "https://www.imda.gov.sg/assets/8a86155c-71af-42fe-93cf-95adf12a90c7.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-za",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-za",
+  "country": "South Africa, TV bands",
+  "band": "174-216 and 470-786 MHz",
+  "license_and_power": "50 mW",
+  "dated": "South African gazette, May 2023",
+  "sources": [
+   {
+    "title": "South African gazette, May 2023: radio equipment",
+    "url": "https://www.gov.za/sites/default/files/gcis_document/202305/48643gon1822.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-za8",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-za8",
+  "country": "South Africa, 800 MHz",
+  "band": "786-789 MHz at 12 mW, 823-826 at 20 mW, 826-832 at 100 mW",
+  "license_and_power": "Power differs by slice",
+  "dated": "South African gazette, May 2023",
+  "sources": [
+   {
+    "title": "South African gazette, May 2023: radio equipment",
+    "url": "https://www.gov.za/sites/default/files/gcis_document/202305/48643gon1822.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-za86",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-za86",
+  "country": "South Africa, 863 MHz",
+  "band": "863-865 MHz",
+  "license_and_power": "10 mW",
+  "dated": "South African gazette, May 2023",
+  "sources": [
+   {
+    "title": "South African gazette, May 2023: radio equipment",
+    "url": "https://www.gov.za/sites/default/files/gcis_document/202305/48643gon1822.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-za18",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-za18",
+  "country": "South Africa, 1.8 GHz",
+  "band": "1785-1804.8 MHz",
+  "license_and_power": "20 mW for a handheld, 50 mW for a body pack",
+  "dated": "South African gazette, May 2023",
+  "sources": [
+   {
+    "title": "South African gazette, May 2023: radio equipment",
+    "url": "https://www.gov.za/sites/default/files/gcis_document/202305/48643gon1822.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-mu",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-mu",
+  "country": "Mauritius",
+  "band": "174-214, 470-694 and 823-832 MHz",
+  "license_and_power": "License needed, called RA27",
+  "dated": "Regulator notice, May 2023",
+  "sources": [
+   {
+    "title": "ICTA Mauritius: wireless microphones, 2023",
+    "url": "https://www.icta.mu/documents/2023/05/communique_wireless_microphone_22_may_2023.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-mufree",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-mufree",
+  "country": "Mauritius, no license",
+  "band": "863-865 MHz, Wi-Fi and Bluetooth mics",
+  "license_and_power": "No license needed",
+  "dated": "Regulator notice, May 2023",
+  "sources": [
+   {
+    "title": "ICTA Mauritius: wireless microphones, 2023",
+    "url": "https://www.icta.mu/documents/2023/05/communique_wireless_microphone_22_may_2023.pdf",
+    "kind": "regulator",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cty-mc-else",
+  "url": "https://patch.cold.fyi/by-country/#cty-mc-else",
+  "country": "Anywhere not listed",
+  "band": "Not checked",
+  "license_and_power": "Ask the national radio regulator before you travel with a mic. TV band rules differ by country",
+  "dated": "December 2026",
+  "sources": [
+   {
+    "title": "ITU-R BT.1871-3: wireless microphones, 2022",
+    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1871-3-202201-I!!PDF-E.pdf",
+    "kind": "standard",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

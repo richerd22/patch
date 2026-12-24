@@ -1,0 +1,151 @@
+[
+ {
+  "id": "aft-bo-back",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bo-back",
+  "symptom": "Back hurts the day after load-out",
+  "likely_cause": "Often a pulled muscle. It often gets better by itself within a few weeks",
+  "first_try": "Stay active. Ice pack in a towel for pain and swelling, heat for stiffness",
+  "next_try": "See a doctor if it has not improved after a few weeks at home. Some signs need help now: open the details",
+  "sources": [
+   {
+    "title": "NHS: back pain",
+    "url": "https://www.nhs.uk/conditions/back-pain/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A common cause is an injury like a pulled muscle. It is not always clear what caused it."
+  ],
+  "see_rows": [
+   "odv-va-back"
+  ],
+  "more_to_try": [
+   "Do not stay in bed for long periods.",
+   "The NHS suggests an anti-inflammatory medicine like ibuprofen, and says it may not suit everyone. Ask a pharmacist if you are unsure."
+  ],
+  "when_to_stop": [
+   "The NHS says ask for an urgent doctor's appointment, or 111 in the UK, if you have back pain and feel hot, cold, shivery or generally unwell, or the pain is severe and starts suddenly or is getting worse quickly.",
+   "Call your local emergency number if you have back pain and: pain, tingling, weakness or numbness in both legs, a loss of feeling around your genitals or anus, changes in your bladder or bowels, such as difficulty peeing, or peeing or pooing yourself, changes in how your penis or vagina feels during sex, not being able to get or keep an erection, or not being able to orgasm, chest pain, or it started after a serious accident, such as a car accident. Do not drive yourself."
+  ],
+  "more_sources": [
+   "https://www.nhs.uk/conditions/back-pain/"
+  ]
+ },
+ {
+  "id": "aft-bo-voice",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bo-voice",
+  "symptom": "Voice is gone after shouting over the music",
+  "likely_cause": "Irritated or swollen vocal cords. Loud talking strains them. A cold can do it too",
+  "first_try": "Speak as little as possible. Do not whisper, it strains the voice too. Drink plenty",
+  "next_try": "See a doctor if it is not better after 2 weeks. Trouble breathing: call your local emergency number",
+  "sources": [
+   {
+    "title": "NHS: laryngitis",
+    "url": "https://www.nhs.uk/conditions/laryngitis/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "NIDCD: taking care of your voice",
+    "url": "https://www.nidcd.nih.gov/health/taking-care-your-voice",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Your voice box or vocal cords are irritated or swollen. It usually goes away by itself within 1 to 2 weeks."
+  ],
+  "more_to_try": [
+   "Keep the air moist. No smoking, and stay out of smoky or dusty places.",
+   "Not too much coffee or alcohol. Both can dry you out.",
+   "Next time use a mic instead of shouting. Talking over noise strains the voice."
+  ],
+  "when_to_stop": [
+   "Very painful, or hard to swallow: get medical advice now. In the UK that is 111. Difficulty breathing: call your local emergency number."
+  ],
+  "more_sources": [
+   "https://www.nhs.uk/conditions/laryngitis/",
+   "https://www.nidcd.nih.gov/health/taking-care-your-voice"
+  ]
+ },
+ {
+  "id": "aft-bo-sleep",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bo-sleep",
+  "symptom": "Home at 6, wide awake at 10",
+  "likely_cause": "Your body clock wakes you in the daytime",
+  "first_try": "Straight to bed. No errands first. Make the room as dark as you can, ear plugs in",
+  "next_try": "The sleep you get before 2 p.m. does the most",
+  "sources": [
+   {
+    "title": "NIOSH: sleep after a night shift",
+    "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod9/05.html",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-bo-food",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bo-food",
+  "symptom": "Stomach is off after night work",
+  "likely_cause": "It is ready for sleep, not for food",
+  "first_try": "Eat little or nothing from midnight to 6 a.m. Keep to three meals in 24 hours",
+  "next_try": "In the shift: soup, fruit, eggs, nuts, yogurt. Sugar can make you sleepier",
+  "sources": [
+   {
+    "title": "NIOSH: diet suggestions for the night shift",
+    "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod9/08.html",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-bo-water",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bo-water",
+  "symptom": "Dark pee after a hot night",
+  "likely_cause": "You may need more to drink",
+  "first_try": "Drink until it is a clear pale yellow",
+  "next_try": "The UK guide is 6 to 8 cups a day, more in the heat or when you are active for long",
+  "sources": [
+   {
+    "title": "NHS: water, drinks and nutrition",
+    "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "aft-bo-stress",
+  "url": "https://patch.cold.fyi/after-the-night/#aft-bo-stress",
+  "symptom": "Cannot switch off, dread the next gig",
+  "likely_cause": "Stress shows as worry, headaches, a bad stomach or poor sleep",
+  "first_try": "Get help from a health professional or someone you trust",
+  "next_try": "Lines for music people are below",
+  "sources": [
+   {
+    "title": "WHO: stress",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/stress",
+    "kind": "health",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "A little stress is normal. Too much can make you ill."
+  ],
+  "see_rows": [
+   "aft-hp-uk",
+   "aft-hp-us",
+   "aft-hp-world"
+  ],
+  "when_to_stop": [
+   "If you think you might hurt yourself, call your local emergency number or a crisis line now."
+  ],
+  "more_sources": [
+   "https://www.who.int/news-room/questions-and-answers/item/stress",
+   "https://www.musicmindsmatter.org.uk/"
+  ]
+ }
+]

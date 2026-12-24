@@ -1,0 +1,270 @@
+[
+ {
+  "id": "odv-st-slow",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-slow",
+  "symptom": "Every changeover runs over",
+  "likely_cause": "The stage is repatched from zero for each act",
+  "first_try": "One standard patch for the whole day. Move mics, not channels",
+  "next_try": "Build the next act on a rolling riser beside the stage",
+  "sources": [
+   {
+    "title": "Harman Pro: simplifying patching at festivals",
+    "url": "https://pro.harman.com/insights/?p=800",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ticket Fairy: rapid festival changeovers",
+    "url": "https://www.ticketfairy.com/blog/rapid-festival-changeovers-without-panic",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One engineer remembers hour-long changes when every act was patched its own way. With one 32 channel festival patch he can do it in 5 minutes."
+  ],
+  "see_rows": [
+   "pp-changeover",
+   "pp-overrun",
+   "odv-st-lost"
+  ],
+  "more_to_try": [
+   "Put a reset list on the wall by the desk: mute everything, clear the last act's effects, fresh mics, fresh batteries.",
+   "For live acts and DJs on the same stage, build two set-ups and swap between them."
+  ],
+  "more_sources": [
+   "https://pro.harman.com/insights/?p=800",
+   "https://www.ticketfairy.com/blog/rapid-festival-changeovers-without-panic",
+   "https://www.ticketfairy.com/blog/live-bass-acts-vs-selectors-festival-backline-patch-and-changeovers"
+  ]
+ },
+ {
+  "id": "odv-st-lost",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-lost",
+  "symptom": "Nobody knows which channel is what after three acts",
+  "likely_cause": "The labels belong to the last act",
+  "first_try": "Tape the festival patch along the bottom of the strip and leave it. Write tonight's names on tape at the top",
+  "next_try": "Color the cables as well, and still label them",
+  "sources": [
+   {
+    "title": "ProSoundWeb: festival fun",
+    "url": "https://www.prosoundweb.com/front-lines-festival-fun/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ticket Fairy: rapid festival changeovers",
+    "url": "https://www.ticketfairy.com/blog/rapid-festival-changeovers-without-panic",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-st-ghost",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-ghost",
+  "symptom": "Your drums have a delay on them that you never asked for",
+  "likely_cause": "The last act's routing is still in the desk",
+  "first_try": "Go back to the festival patch or the start file before each act",
+  "next_try": "On an analog desk, take a photo before anyone touches it",
+  "sources": [
+   {
+    "title": "FOH: festival survival tips",
+    "url": "https://fohonline.com/?p=124589",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Harman Pro: simplifying patching at festivals",
+    "url": "https://pro.harman.com/insights/?p=800",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Someone promised to put it back and forgot one send."
+  ],
+  "see_rows": [
+   "odv-st-file",
+   "odv-st-slow"
+  ],
+  "more_sources": [
+   "https://fohonline.com/?p=124589"
+  ]
+ },
+ {
+  "id": "odv-st-file",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-file",
+  "symptom": "A guest's show file puts the outputs in the wrong place, or crashes the desk",
+  "likely_cause": "It was made for another PA, or in another software version",
+  "first_try": "Load it before show day, never in the changeover",
+  "next_try": "Ask for the file days ahead. Check the outputs for subs, delays and fills",
+  "sources": [
+   {
+    "title": "FOH: festival survival tips",
+    "url": "https://fohonline.com/?p=124589",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The risk is greatest when the desk's software is older than the file."
+  ],
+  "see_rows": [
+   "odv-st-ghost"
+  ],
+  "more_to_try": [
+   "Tell the systems tech about any odd patch in your file, such as one channel moved because of a bad line last week.",
+   "Bring paper copies of the real channel list and stage plot. Old ones float around for years."
+  ],
+  "more_sources": [
+   "https://fohonline.com/?p=124589"
+  ]
+ },
+ {
+  "id": "odv-st-iem",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-iem",
+  "symptom": "Act before you is still on your in-ear frequencies",
+  "likely_cause": "They left their transmitters on",
+  "first_try": "Ask them to switch off when they leave the stage",
+  "next_try": "Get everybody's radio list ahead of time",
+  "sources": [
+   {
+    "title": "Harman Pro: simplifying patching at festivals",
+    "url": "https://pro.harman.com/insights/?p=800",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "FOH: festival survival tips",
+    "url": "https://fohonline.com/?p=124589",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-drop"
+  ],
+  "more_to_try": [
+   "A week before, send every wireless frequency you use, in-ears included."
+  ],
+  "more_sources": [
+   "https://fohonline.com/?p=124589"
+  ]
+ },
+ {
+  "id": "odv-st-shout",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-shout",
+  "symptom": "Front of house and stage cannot hear each other",
+  "likely_cause": "No talk line",
+  "first_try": "Use wired comms or radios",
+  "next_try": "A small speaker with a switched mic at each end keeps working if the desk fails",
+  "sources": [
+   {
+    "title": "ProSoundWeb: festival fun",
+    "url": "https://www.prosoundweb.com/front-lines-festival-fun/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-st-time",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-time",
+  "symptom": "Act does not know they have five minutes left",
+  "likely_cause": "No clock they can see",
+  "first_try": "Put a large clock or a countdown on the stage",
+  "next_try": "One person runs the schedule and says stop",
+  "sources": [
+   {
+    "title": "ProSoundWeb: festival fun",
+    "url": "https://www.prosoundweb.com/front-lines-festival-fun/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ticket Fairy: rapid festival changeovers",
+    "url": "https://www.ticketfairy.com/blog/rapid-festival-changeovers-without-panic",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-st-notable",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-notable",
+  "symptom": "You arrive and there is no table and no socket strip",
+  "likely_cause": "Nobody wrote them down",
+  "first_try": "Ask the production desk, and show them the message where you asked",
+  "next_try": "Put table, power strip and cover on your list next time",
+  "sources": [
+   {
+    "title": "Digital DJ Tips: tips for a festival DJ booking",
+    "url": "https://www.digitaldjtips.com/11-tips-for-surviving-a-festival-dj-booking/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "odv-st-notready",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-notready",
+  "symptom": "Stage is not up when the van arrives",
+  "likely_cause": "The site is late",
+  "first_try": "Do not unload yet. Wait until the stage and the desk position are clear of people building",
+  "next_try": "Then get the main PA running before anything else",
+  "sources": [
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "pp-noeng",
+   "pp-late"
+  ],
+  "more_to_try": [
+   "Ask before you leave home: how close can the van get, where is the power, is there cover, what happens if it rains."
+  ],
+  "more_sources": [
+   "https://www.soundonsound.com/techniques/running-open-air-concert"
+  ]
+ },
+ {
+  "id": "odv-st-weak",
+  "url": "https://patch.cold.fyi/odd-venues/#odv-st-weak",
+  "symptom": "PA that shakes the hall sounds thin in a field",
+  "likely_cause": "No walls to send the sound back",
+  "first_try": "Put left and right closer together, and the subs in one group",
+  "next_try": "Try the polarity switch on the subs, then the crossover. Rent a bigger system if it still falls short",
+  "sources": [
+   {
+    "title": "Sound On Sound: running an open-air concert",
+    "url": "https://www.soundonsound.com/techniques/running-open-air-concert",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Indoors, walls and ceiling hand sound back to you. Grass and sky do not."
+  ],
+  "other_causes": [
+   {
+    "cause": "The crowd is spread too wide",
+    "how_to_tell": "It is loud in the middle and weak at the sides",
+    "what_to_do": "Walk the far edges of the site and check the sound there"
+   }
+  ],
+  "see_rows": [
+   "ls-outside"
+  ],
+  "more_to_try": [
+   "Put the subs on the ground and the tops above heads."
+  ],
+  "more_sources": [
+   "https://www.soundonsound.com/techniques/running-open-air-concert"
+  ]
+ }
+]

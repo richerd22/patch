@@ -1,0 +1,281 @@
+[
+ {
+  "id": "kar-co-boom",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-boom",
+  "symptom": "Comic is loud and nobody gets the words",
+  "likely_cause": "The PA is still set for music",
+  "first_try": "Turn the subs down or off",
+  "next_try": "Cut the low end of the voice. Curtains or drapes help an echoing room",
+  "sources": [
+   {
+    "title": "Ticket Fairy: comedy nights at a music venue",
+    "url": "https://www.ticketfairy.com/blog/from-mosh-pit-to-punchline-hosting-comedy-nights-at-your-music-venue-in-2026",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "Deep bass does nothing for a speaking voice and can cover it."
+  ],
+  "see_rows": [
+   "ms-sp-reverb",
+   "kar-qz-hear"
+  ],
+  "more_to_try": [
+   "Cut whatever still booms from last night's band settings."
+  ],
+  "more_sources": [
+   "https://www.ticketfairy.com/blog/from-mosh-pit-to-punchline-hosting-comedy-nights-at-your-music-venue-in-2026"
+  ]
+ },
+ {
+  "id": "kar-co-bar",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-bar",
+  "symptom": "Bar noise covers the quiet lines",
+  "likely_cause": "The voice is not far enough above the room",
+  "first_try": "Set the mic with someone talking on stage. One guide says 10 to 15 dB above the noise of the room",
+  "next_try": "Ask staff to take orders before the show and in the break",
+  "sources": [
+   {
+    "title": "Ticket Fairy: comedy nights at a music venue",
+    "url": "https://www.ticketfairy.com/blog/from-mosh-pit-to-punchline-hosting-comedy-nights-at-your-music-venue-in-2026",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-co-howl",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-howl",
+  "symptom": "Comedy mic feeds back",
+  "likely_cause": "A speaker is right behind the comic",
+  "first_try": "Move the speaker out in front",
+  "next_try": "Turn the stage monitor down",
+  "sources": [
+   {
+    "title": "Don't Tell Comedy: show day process",
+    "url": "https://sites.google.com/donttellcomedy.com/dtcmanual/guide-to-dtc/show-day-process",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ticket Fairy: comedy nights at a music venue",
+    "url": "https://www.ticketfairy.com/blog/from-mosh-pit-to-punchline-hosting-comedy-nights-at-your-music-venue-in-2026",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "mi-feedback",
+   "kar-au-howl"
+  ],
+  "more_to_try": [
+   "Keep speakers away from the front seats too, or people there get the full blast."
+  ],
+  "more_sources": [
+   "https://sites.google.com/donttellcomedy.com/dtcmanual/guide-to-dtc/show-day-process"
+  ]
+ },
+ {
+  "id": "kar-co-mic",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-mic",
+  "symptom": "Comic refuses the clip-on or lectern mic",
+  "likely_cause": "They work with a mic in the hand and a stand",
+  "first_try": "One mic they can hold, one stand, one flat stool",
+  "next_try": "Keep a spare mic just off stage, and show the comic how to turn it on",
+  "sources": [
+   {
+    "title": "Ivy League of Comedy: tech needs for a show",
+    "url": "https://www.ivystandup.com/tech-and-meal-information",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-co-cut",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-cut",
+  "symptom": "Wireless mic cuts out during a set",
+  "likely_cause": "Battery or radio trouble",
+  "first_try": "Swap to the spare. Some comics prefer a wired mic anyway",
+  "next_try": "Charge wireless mics fully before the show",
+  "sources": [
+   {
+    "title": "Ivy League of Comedy: tech needs for a show",
+    "url": "https://www.ivystandup.com/tech-and-meal-information",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "mi-wl-drop",
+   "mi-wl-batt"
+  ],
+  "more_to_try": [
+   "Tell the comic how to switch on the spare before the show starts."
+  ],
+  "more_sources": [
+   "https://www.ivystandup.com/tech-and-meal-information"
+  ]
+ },
+ {
+  "id": "kar-co-dark",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-dark",
+  "symptom": "Comic's face is in the dark",
+  "likely_cause": "The lights are aimed for a band",
+  "first_try": "One steady warm light on the place where they stand. Nothing that moves",
+  "next_try": "Dim the house. Guides differ: 10 percent or off, or 20 to 30 percent",
+  "sources": [
+   {
+    "title": "Ticket Fairy: comedy nights at a music venue",
+    "url": "https://www.ticketfairy.com/blog/from-mosh-pit-to-punchline-hosting-comedy-nights-at-your-music-venue-in-2026",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ivy League of Comedy: tech needs for a show",
+    "url": "https://www.ivystandup.com/tech-and-meal-information",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "The crowd has to see the face to get the joke."
+  ],
+  "other_causes": [
+   {
+    "cause": "The comic wants to talk to the crowd first",
+    "how_to_tell": "They ask for more light in the room",
+    "what_to_do": "One group asks for 25 percent at the start and at the end"
+   }
+  ],
+  "see_rows": [
+   "kar-co-blind"
+  ],
+  "more_sources": [
+   "https://www.ticketfairy.com/blog/from-mosh-pit-to-punchline-hosting-comedy-nights-at-your-music-venue-in-2026",
+   "https://www.ivystandup.com/tech-and-meal-information"
+  ]
+ },
+ {
+  "id": "kar-co-blind",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-blind",
+  "symptom": "Comic says they cannot see anyone",
+  "likely_cause": "The front light is straight in their eyes",
+  "first_try": "Change the angle of the light",
+  "next_try": "Put a little light on the front tables",
+  "sources": [
+   {
+    "title": "Ticket Fairy: comedy nights at a music venue",
+    "url": "https://www.ticketfairy.com/blog/from-mosh-pit-to-punchline-hosting-comedy-nights-at-your-music-venue-in-2026",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-co-blink",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-blink",
+  "symptom": "A tiny light on an amp pulls every eye",
+  "likely_cause": "The room is dark",
+  "first_try": "Cover blinking lights on the gear",
+  "next_try": "-",
+  "sources": [
+   {
+    "title": "Ticket Fairy: comedy nights at a music venue",
+    "url": "https://www.ticketfairy.com/blog/from-mosh-pit-to-punchline-hosting-comedy-nights-at-your-music-venue-in-2026",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-co-flat",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-flat",
+  "symptom": "Good jokes, no laughter",
+  "likely_cause": "People are spread out and far from the stage",
+  "first_try": "Bring the chairs forward and close together before doors",
+  "next_try": "Close off the back rows. Fill from the front",
+  "sources": [
+   {
+    "title": "Ivy League of Comedy: tech needs for a show",
+    "url": "https://www.ivystandup.com/tech-and-meal-information",
+    "kind": "third",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Ticket Fairy: comedy nights at a music venue",
+    "url": "https://www.ticketfairy.com/blog/from-mosh-pit-to-punchline-hosting-comedy-nights-at-your-music-venue-in-2026",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "why": [
+   "One comedy group says two feet from the stage works better than fifteen."
+  ],
+  "more_to_try": [
+   "Cover or move mirrors and anything shiny behind the stage, and close the curtains."
+  ],
+  "more_sources": [
+   "https://www.ivystandup.com/tech-and-meal-information"
+  ]
+ },
+ {
+  "id": "kar-co-bleed",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-co-bleed",
+  "symptom": "Music from the next room is all over the comedy",
+  "likely_cause": "A loud act is on at the same time",
+  "first_try": "Move one of them on the schedule",
+  "next_try": "Put quiet acts as far from the loud room as you can",
+  "sources": [
+   {
+    "title": "Ticket Fairy: comedy festivals",
+    "url": "https://www.ticketfairy.com/blog/no-joke-unique-production-challenges-of-comedy-festivals",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-om-crackle",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-om-crackle",
+  "symptom": "Guitarist plugs in and it crackles",
+  "likely_cause": "A bad cable, one of the most common time wasters at a check",
+  "first_try": "Swap the cable",
+  "next_try": "Ask guitarists to bring spare cables. Keep some at the desk",
+  "sources": [
+   {
+    "title": "MusicRadar: soundcheck tips",
+    "url": "https://www.musicradar.com/news/live-tips-soundcheck",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "kar-om-shy",
+  "url": "https://patch.cold.fyi/hosted-nights/#kar-om-shy",
+  "symptom": "Singer mumbles at the check, then shouts in the set",
+  "likely_cause": "The check did not show how loud they are",
+  "first_try": "Ask them to sing as loud as they will in the set",
+  "next_try": "Set the gain from that",
+  "sources": [
+   {
+    "title": "MusicRadar: soundcheck tips",
+    "url": "https://www.musicradar.com/news/live-tips-soundcheck",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ],
+  "see_rows": [
+   "ms-sp-breath",
+   "mi-distort"
+  ],
+  "more_to_try": [
+   "Tell them why: a mumbled one two gives you nothing to set."
+  ],
+  "more_sources": [
+   "https://www.musicradar.com/news/live-tips-soundcheck"
+  ]
+ }
+]
