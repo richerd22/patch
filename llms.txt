@@ -2,7 +2,7 @@
 
 > A symptom-first fix-it guide for a club: no sound, dead headphones, hum, CDJs not reading USB, laptops not connecting, DMX lights flickering, black screens. The first thing to try, with the source.
 
-369 rows, 21 tables, 73 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
+499 rows, 29 tables, 128 sources. As of December 2026. Each row: symptom, likely cause, first try, next try, source. Independent. Not affiliated with any maker. Not electrical, fire or legal advice.
 
 ## Chapters
 - [Start at the master knob](https://patch.cold.fyi/master-knob/): No sound and no idea why. Start at the master output and walk back one stage at a time: master, channel, source, cable, power.
@@ -18,6 +18,10 @@
 - [The decks are not linked](https://patch.cold.fyi/decks-not-linked/): CDJs not linking: Ethernet cable, player numbers, the switch, the security prompt, network settings.
 - [The deck is acting up](https://patch.cold.fyi/deck-acting-up/): CDJ error codes, emergency loop, jog and tempo faults, frozen or blank screens.
 - [A mixer button does nothing](https://patch.cold.fyi/mixer-button/): DJ mixer effects, send/return, crossfader or EQ doing nothing, and the switch that is usually the reason.
+- [The laptop will not connect](https://patch.cold.fyi/laptop-wont-connect/): DJ software not seeing the mixer, controller or decks: cable, port, driver, permission, mode.
+- [New laptop, or it updated last night](https://patch.cold.fyi/new-or-updated-laptop/): The laptop is new or was just updated and the DJ gear stopped working: permissions, drivers, Windows on Arm, macOS.
+- [Turntables and timecode](https://patch.cold.fyi/turntables-dvs/): Turntable hum, one dead channel, skipping, and timecode that will not track.
+- [Crashed, froze, or will not open](https://patch.cold.fyi/crashed/): DJ, lighting or video software crashed, froze or will not open. What to do mid-show and what to save for later.
 
 ## Data
 - Walk it back, one stage at a time: https://patch.cold.fyi/walk-back.json
@@ -41,6 +45,14 @@
 - Deck faults: https://patch.cold.fyi/deck.json
 - Deck and rekordbox error messages, as of December 2026: https://patch.cold.fyi/error-codes.json
 - Mixer button and effects faults: https://patch.cold.fyi/mixer.json
+- Laptop does not see the gear: https://patch.cold.fyi/connect-tree.json
+- Laptop connection faults: https://patch.cold.fyi/connect.json
+- After an update or a new laptop: https://patch.cold.fyi/updated.json
+- Operating systems and DJ software: https://patch.cold.fyi/os-compat.json
+- Settings that bite: https://patch.cold.fyi/bites.json
+- Turntable faults: https://patch.cold.fyi/turntables.json
+- Timecode faults: https://patch.cold.fyi/dvs.json
+- Software crashes: https://patch.cold.fyi/crashed.json
 - Every row: https://patch.cold.fyi/rows.json
 - Table index: https://patch.cold.fyi/tables.json
 - Sources: https://patch.cold.fyi/sources.json

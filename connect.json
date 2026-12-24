@@ -1,0 +1,530 @@
+[
+ {
+  "id": "lc-cable",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-cable",
+  "symptom": "Laptop does not see the controller or mixer at all",
+  "likely_cause": "Bad USB cable",
+  "first_try": "Swap the cable",
+  "next_try": "Try every USB port on the laptop",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: controller not working",
+    "url": "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor controller not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879399-traktor-controller-not-recognized-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-hub",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-hub",
+  "symptom": "It connects at home and not in the booth, through a hub",
+  "likely_cause": "The hub does not give enough power",
+  "first_try": "Plug straight into the laptop",
+  "next_try": "Use a hub with its own power supply",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: controller not working",
+    "url": "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-usb3",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-usb3",
+  "symptom": "Controller is not found in a blue USB port",
+  "likely_cause": "Some older gear does not get on with USB 3",
+  "first_try": "Use a USB 2 port",
+  "next_try": "Put a powered USB 2 hub between them",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: controller not working",
+    "url": "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-allow",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-allow",
+  "symptom": "Mac laptop charges the thing, or it lights up, but nothing connects",
+  "likely_cause": "Somebody clicked Don't Allow, or the Mac was locked when it was plugged in",
+  "first_try": "Unlock the Mac. Unplug and plug in. Click Allow",
+  "next_try": "System Settings, Privacy & Security, Accessories",
+  "sources": [
+   {
+    "title": "Apple: Allow accessories to connect to Mac",
+    "url": "https://support.apple.com/en-us/102282",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-locked3",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-locked3",
+  "symptom": "A controller that always worked needs approving again",
+  "likely_cause": "A Mac laptop locked for three days or more can ask again",
+  "first_try": "Unlock the Mac",
+  "next_try": "Plug it in again",
+  "sources": [
+   {
+    "title": "Apple: Allow accessories to connect to Mac",
+    "url": "https://support.apple.com/en-us/102282",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-lid",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-lid",
+  "symptom": "Nothing connects with the Mac's lid shut",
+  "likely_cause": "You have to allow the screen, mouse and keyboard first, with the lid open",
+  "first_try": "Open the lid and allow each one",
+  "next_try": "Work with the lid open",
+  "sources": [
+   {
+    "title": "Apple: Allow accessories to connect to Mac",
+    "url": "https://support.apple.com/en-us/102282",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-firstapp",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-firstapp",
+  "symptom": "App was open before the controller was plugged in",
+  "likely_cause": "The app looks for gear when it starts",
+  "first_try": "Quit the app, plug in, start it again",
+  "next_try": "Restart the laptop",
+  "sources": [
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-vdj-winerr",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-vdj-winerr",
+  "symptom": "VirtualDJ shows a Connection Error on Windows",
+  "likely_cause": "Windows took the controller as its own default speaker",
+  "first_try": "Close VirtualDJ. In Control Panel, Sound, make the laptop's own speakers the default",
+  "next_try": "Do the same on the Recording tab",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: Windows connection error",
+    "url": "https://virtualdj.com/wiki/Windows%20Connection%20Error.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-vdj-asio",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-vdj-asio",
+  "symptom": "VirtualDJ says \"Error in ASIO Sound Driver\"",
+  "likely_cause": "Wrong sound setup, or Windows is using the same sound card",
+  "first_try": "Open Config, Sound Setup and pick the right card",
+  "next_try": "Make the laptop's own speakers the Windows default",
+  "sources": [
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-vdj-lic",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-vdj-lic",
+  "symptom": "Controller works in VirtualDJ for 10 minutes and stops",
+  "likely_cause": "No Plus or Pro license. It is a trial limit",
+  "first_try": "Sign in to the account that has the license",
+  "next_try": "Use another app, or decks and a stick",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: controller not working",
+    "url": "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-portdriver",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-portdriver",
+  "symptom": "Audio worked in one USB port and not in the next one",
+  "likely_cause": "Some Windows drivers belong to one port",
+  "first_try": "Go back to the first port",
+  "next_try": "Install the driver again on the new port",
+  "sources": [
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-midi11",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-midi11",
+  "symptom": "Windows 11 sees the controller but jog wheels, faders and buttons are dead",
+  "likely_cause": "A 2026 Windows update changed how MIDI works",
+  "first_try": "Plug the controller in before you open the app",
+  "next_try": "Read the Windows 11 note under this table. The makers disagree on what to do",
+  "sources": [
+   {
+    "title": "Engine DJ: MIDI devices not working after Windows update",
+    "url": "https://support.enginedj.com/support/solutions/articles/69000876838",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Windows MIDI Services 2026 release, known issues and workarounds",
+    "url": "https://devblogs.microsoft.com/windows-music-dev/windows-midi-services-rollout-known-issues-and-workarounds/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-midi-old-herc",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-midi-old-herc",
+  "symptom": "Old Hercules controller is dead on Windows 11",
+  "likely_cause": "The new Windows MIDI does not support its driver. Microsoft says that is by design",
+  "first_try": "Use another controller",
+  "next_try": "Microsoft planned a way back to the old MIDI from the end of June 2026",
+  "sources": [
+   {
+    "title": "Microsoft: Windows MIDI Services 2026 release, known issues and workarounds",
+    "url": "https://devblogs.microsoft.com/windows-music-dev/windows-midi-services-rollout-known-issues-and-workarounds/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-midi-resolume",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-midi-resolume",
+  "symptom": "Resolume does not get MIDI on Windows 11",
+  "likely_cause": "Same Windows change",
+  "first_try": "In Device Manager, choose the USBMidi2-ACX driver for the controller. Plug it in again",
+  "next_try": "Update Windows",
+  "sources": [
+   {
+    "title": "Resolume: MIDI troubles on Windows with MIDI 2.0 update",
+    "url": "https://resolume.com/support/en/midi-troubles-on-windows-with-midi-2-0-update",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-midi-twins",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-midi-twins",
+  "symptom": "Two of the same controller, app talks to the wrong one",
+  "likely_cause": "Known Windows 11 MIDI bug with identical names",
+  "first_try": "Use one",
+  "next_try": "Update Windows. A fix started going out on 30 April 2026",
+  "sources": [
+   {
+    "title": "Microsoft: Windows MIDI Services 2026 release, known issues and workarounds",
+    "url": "https://devblogs.microsoft.com/windows-music-dev/windows-midi-services-rollout-known-issues-and-workarounds/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-midich",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-midich",
+  "symptom": "Controller lights up, some buttons do the wrong thing or nothing",
+  "likely_cause": "Its MIDI channel was changed",
+  "first_try": "Set the MIDI channel back to the default",
+  "next_try": "Load the default mapping again",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: controller not working",
+    "url": "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-ni-default",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-ni-default",
+  "symptom": "Traktor sees the controller but it does nothing",
+  "likely_cause": "Its settings are broken",
+  "first_try": "Unplug it. In Preferences pick the controller and choose Restore Default. Plug it in",
+  "next_try": "Update Traktor. A version older than the controller will not know it",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor controller not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879399-traktor-controller-not-recognized-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-ni-agent",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-ni-agent",
+  "symptom": "Traktor controller lights up and Traktor ignores it",
+  "likely_cause": "The Native Instruments background service is not running",
+  "first_try": "Restart the laptop",
+  "next_try": "Install the latest Controller Editor. It puts the service back",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor controller not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879399-traktor-controller-not-recognized-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: My hardware device is not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-ni-old",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-ni-old",
+  "symptom": "Old Traktor sound card or controller is dead on a newer Mac",
+  "likely_cause": "The maker dropped it",
+  "first_try": "Use the mixer's own sound card, or another laptop",
+  "next_try": "Look it up in the maker's list",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 specifications",
+    "url": "https://www.native-instruments.com/en/products/traktor/dj-software/traktor-pro-4/specifications/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: compatibility on macOS",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879296-compatibility-of-native-instruments-products-on-macos",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-ni-psu",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-ni-psu",
+  "symptom": "Traktor controller is dim, or does not start",
+  "likely_cause": "It needs its power supply, or the supply is dead",
+  "first_try": "Plug the supply in",
+  "next_try": "Try another official one",
+  "sources": [
+   {
+    "title": "Native Instruments: My hardware device is not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-rb-audio",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-rb-audio",
+  "symptom": "rekordbox is open, gear is plugged in, no sound",
+  "likely_cause": "rekordbox is not using the gear for audio",
+  "first_try": "Preferences, Audio. Pick the device",
+  "next_try": "Pick something else, then pick it again",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-rb-fast",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-rb-fast",
+  "symptom": "rekordbox plays the track too fast with no sound",
+  "likely_cause": "No working audio device",
+  "first_try": "Preferences, Audio. Pick the device",
+  "next_try": "Pick another one, then go back",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-rb-mode",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-rb-mode",
+  "symptom": "No LINK button in rekordbox",
+  "likely_cause": "rekordbox is in PERFORMANCE mode",
+  "first_try": "Switch to EXPORT mode",
+  "next_try": "See decks not linked",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-rx-midi",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-rx-midi",
+  "symptom": "XDJ-RX: deck 2 comes out of channel 1",
+  "likely_cause": "Mixer mode is wrong for a laptop",
+  "first_try": "On the RX, UTILITY, set MIXER MODE to MIDI CONTROL",
+  "next_try": "Play from a stick",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-djm-usb",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-djm-usb",
+  "symptom": "DJM-A9 USB light blinks slowly",
+  "likely_cause": "The laptop has no driver for it",
+  "first_try": "Install the driver from the maker",
+  "next_try": "Play from a stick or a deck",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-djm-hub",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-djm-hub",
+  "symptom": "DJM-A9 will not work through a hub",
+  "likely_cause": "The maker does not promise it will",
+  "first_try": "Plug the mixer straight into the laptop",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-djm-input",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-djm-input",
+  "symptom": "Laptop plays, meters on the app move, nothing on the mixer channel",
+  "likely_cause": "The channel's input switch is not on USB",
+  "first_try": "Turn it to the right USB letter",
+  "next_try": "Try the other USB port on the mixer",
+  "sources": [
+   {
+    "title": "Pioneer DJ: DJM-750MK2 operating instructions",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/DJM-750MK2_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: DJM-A9 instruction manual (4Wall copy)",
+    "url": "https://cdn01.4wall.com/cms/rentals/files/f6835eb526b3d2.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-lc6000",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-lc6000",
+  "symptom": "Denon DJ LC6000 plugged into a Mac, other controllers stop",
+  "likely_cause": "Serato bug, fixed in a later version",
+  "first_try": "Unplug the LC6000",
+  "next_try": "Update Serato DJ Pro",
+  "sources": [
+   {
+    "title": "Serato: system requirements",
+    "url": "https://serato.com/dj/pro/downloads",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-wrongport",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-wrongport",
+  "symptom": "USB-C plug fits and nothing happens",
+  "likely_cause": "Not every USB-C cable or port does the same job",
+  "first_try": "Try another USB-C port, then another cable",
+  "next_try": "Use a USB-A to USB-B cable with an adapter you know works",
+  "sources": [
+   {
+    "title": "Apple: Identify the ports on your Mac",
+    "url": "https://support.apple.com/en-us/109523",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: Fix USB-C problems in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/fix-usb-c-problems-in-windows-f4e0e529-74f5-cdae-3194-43743f30eed2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "lc-djay-out",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#lc-djay-out",
+  "symptom": "djay plays one deck on the left and one on the right",
+  "likely_cause": "Mixer mode is wrong",
+  "first_try": "Settings, Audio Devices. Change the mixer mode back",
+  "next_try": "Match it to the gear. Internal for most controllers, external for a mixer",
+  "sources": [
+   {
+    "title": "Algoriddim: How to set up audio and pre-cueing in djay",
+    "url": "https://help.algoriddim.com/topic/first-steps/audio-setup",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

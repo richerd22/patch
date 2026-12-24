@@ -1,0 +1,116 @@
+[
+ {
+  "id": "ct-power",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#ct-power",
+  "ask": "Is the controller, mixer or deck lit up?",
+  "yes": "go to ct-cable: Go on",
+  "no": "Check its own power supply and its power switch. Some gear does not run from USB alone",
+  "sources": [
+   {
+    "title": "Native Instruments: My hardware device is not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct-cable",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#ct-cable",
+  "ask": "Have you tried a different USB cable?",
+  "yes": "go to ct-port: Go on",
+  "no": "Swap it now",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: controller not working",
+    "url": "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor controller not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879399-traktor-controller-not-recognized-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct-port",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#ct-port",
+  "ask": "Is it plugged straight into the laptop, with no hub?",
+  "yes": "go to ct-ask: Go on",
+  "no": "Take the hub out. Try each port",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: controller not working",
+    "url": "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Traktor controller not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879399-traktor-controller-not-recognized-in-traktor",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct-ask",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#ct-ask",
+  "ask": "On a Mac laptop, did you click Allow when it asked about the accessory?",
+  "yes": "go to ct-app: Go on",
+  "no": "Unlock the Mac, unplug, plug in again, click Allow",
+  "sources": [
+   {
+    "title": "Apple: Allow accessories to connect to Mac",
+    "url": "https://support.apple.com/en-us/102282",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct-app",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#ct-app",
+  "ask": "Is it plugged in before the DJ app starts?",
+  "yes": "go to ct-sound: Go on",
+  "no": "Quit the app. Plug in. Open the app",
+  "sources": [
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "ct-sound",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#ct-sound",
+  "ask": "In the app's audio settings, is the gear picked as the audio device?",
+  "yes": "Check the driver and the app version in the table below",
+  "no": "Pick it",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ: Error in ASIO or WDM Sound Driver",
+    "url": "https://virtualdj.com/wiki/errorinasioorwdmsounddriver.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

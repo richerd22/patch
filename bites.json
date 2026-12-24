@@ -1,0 +1,302 @@
+[
+ {
+  "id": "sb-mac-acc",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-acc",
+  "setting": "Mac: Allow accessories to connect",
+  "what_it_does_to_a_set": "Asks before a controller or stick can connect. Does it with the lid open and the Mac unlocked",
+  "where_to_change_it": "System Settings, Privacy & Security, Accessories. \"Automatically allow when unlocked\" is the easy one for a gig",
+  "sources": [
+   {
+    "title": "Apple: Allow accessories to connect to Mac",
+    "url": "https://support.apple.com/en-us/102282",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-mac-lpm",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-lpm",
+  "setting": "Mac: Low Power Mode",
+  "what_it_does_to_a_set": "Slows the machine to save power",
+  "where_to_change_it": "System Settings, Battery",
+  "sources": [
+   {
+    "title": "Apple: Use Low Power Mode",
+    "url": "https://support.apple.com/en-us/101613",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-mac-sleep",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-sleep",
+  "setting": "Mac: sleep on the power adapter",
+  "what_it_does_to_a_set": "Screen goes off, then the Mac sleeps",
+  "where_to_change_it": "System Settings, Battery, Options. Turn on \"Prevent automatic sleeping on power adapter when the display is off\"",
+  "sources": [
+   {
+    "title": "Apple: Sleep settings",
+    "url": "https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-mac-hdd",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-hdd",
+  "setting": "Mac: Put hard disks to sleep",
+  "what_it_does_to_a_set": "A drive with the music on it goes to sleep",
+  "where_to_change_it": "Same place. Turn it off",
+  "sources": [
+   {
+    "title": "Apple: Sleep settings",
+    "url": "https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ wiki: high CPU",
+    "url": "https://virtualdj.com/wiki/High%20CPU.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-mac-gpu",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-gpu",
+  "setting": "Mac: Automatic graphics switching, on models that have it",
+  "what_it_does_to_a_set": "Blurry waveforms, then a crash or a dropout, in Traktor Pro 4",
+  "where_to_change_it": "System Settings, Battery, Options. Turn it off",
+  "sources": [
+   {
+    "title": "Native Instruments: Blurry waveforms and GPU crashes in Traktor Pro 4",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879382-troubleshooting-blurry-waveforms-and-gpu-crashes-in-traktor-pro-4",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Apple: Change Battery settings on a Mac laptop",
+    "url": "https://support.apple.com/guide/mac-help/change-battery-settings-mchlfc3b7879/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-mac-upd",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-upd",
+  "setting": "Mac: automatic updates",
+  "what_it_does_to_a_set": "Downloads and installs on its own when the power is in",
+  "where_to_change_it": "System Settings, General, Software Update. The button next to Automatic Updates",
+  "sources": [
+   {
+    "title": "Apple: Update macOS",
+    "url": "https://support.apple.com/guide/mac-help/get-macos-updates-mchlpx1065/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-mac-focus",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-focus",
+  "setting": "Mac: notifications",
+  "what_it_does_to_a_set": "Pings go out of the PA if the Mac's own sound does",
+  "where_to_change_it": "System Settings, Focus. Set one that turns on when the DJ app opens",
+  "sources": [
+   {
+    "title": "Apple: Turn on Focus",
+    "url": "https://support.apple.com/guide/mac-help/set-up-a-focus-to-stay-on-task-mchl613dc43f/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-mac-corner",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-mac-corner",
+  "setting": "Mac: hot corners",
+  "what_it_does_to_a_set": "A quick move into a corner opens something over the app. The bottom right one opens a Quick Note unless you change it",
+  "where_to_change_it": "System Settings, Desktop & Dock, Hot Corners. Set them to nothing",
+  "sources": [
+   {
+    "title": "Apple: Hot corners",
+    "url": "https://support.apple.com/guide/mac-help/use-hot-corners-mchlp3000/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-win-usb",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-usb",
+  "setting": "Windows: USB selective suspend",
+  "what_it_does_to_a_set": "Turns a USB port off to save power. The controller drops out",
+  "where_to_change_it": "Edit power plan, Advanced, USB settings. Disable",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Microsoft: USB selective suspend",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-selective-suspend",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-win-hub",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-hub",
+  "setting": "Windows: USB Root Hub power saving",
+  "what_it_does_to_a_set": "Same",
+  "where_to_change_it": "Device Manager, each USB Root Hub, Power Management. Untick \"Allow the computer to turn off this device\"",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-win-fast",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-fast",
+  "setting": "Windows: fast startup",
+  "what_it_does_to_a_set": "MOTU says to turn it off when USB audio breaks up",
+  "where_to_change_it": "Control Panel, Power Options, Choose what the power buttons do",
+  "sources": [
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-win-power",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-power",
+  "setting": "Windows: power mode",
+  "what_it_does_to_a_set": "On Best power efficiency it runs slower",
+  "where_to_change_it": "Settings, System, Power & battery. Best performance",
+  "sources": [
+   {
+    "title": "Microsoft: Change the power mode",
+    "url": "https://support.microsoft.com/en-us/windows/change-the-power-mode-for-your-windows-pc-c2aff038-22c9-f46d-5ca0-78696fdf2de8",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: Windows tuning tips for audio",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000880009-windows-tuning-tips-for-audio-processing",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-win-upd",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-upd",
+  "setting": "Windows: updates",
+  "what_it_does_to_a_set": "Restarts by itself to finish one",
+  "where_to_change_it": "Settings, Windows Update, Pause updates. Pick a date after the gig",
+  "sources": [
+   {
+    "title": "Microsoft: Pause updates in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/pause-updates-in-windows-643e9ea7-3cf6-7da6-a25c-95d4f7f099fe",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-win-dnd",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-dnd",
+  "setting": "Windows: notifications",
+  "what_it_does_to_a_set": "Pop-ups and pings",
+  "where_to_change_it": "Settings, System, Notifications. Turn on Do not disturb",
+  "sources": [
+   {
+    "title": "Microsoft: Notifications and do not disturb",
+    "url": "https://support.microsoft.com/en-us/windows/notifications-and-do-not-disturb-in-windows-feeca47f-0baf-5680-16f0-8801db1a8466",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-win-default",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-default",
+  "setting": "Windows: default speaker",
+  "what_it_does_to_a_set": "Windows grabs the controller for system sounds and the DJ app cannot have it",
+  "where_to_change_it": "Control Panel, Sound. Make the laptop's own speakers the default",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: Windows connection error",
+    "url": "https://virtualdj.com/wiki/Windows%20Connection%20Error.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-win-excl",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-win-excl",
+  "setting": "Windows: exclusive mode",
+  "what_it_does_to_a_set": "One app takes the sound card and others go quiet. It helps on some machines and hurts on others",
+  "where_to_change_it": "Control Panel, Sound, the device, Properties, Advanced. Try it both ways",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "MOTU: Troubleshooting Windows audio",
+    "url": "https://motu.com/techsupport/technotes/troubleshooting-windows-audio",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-ios-lpm",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-ios-lpm",
+  "setting": "iPhone and iPad: Low Power Mode",
+  "what_it_does_to_a_set": "Slows djay down",
+  "where_to_change_it": "Settings, Battery",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "sb-sync",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#sb-sync",
+  "setting": "Dropbox, OneDrive, iCloud Drive",
+  "what_it_does_to_a_set": "Upload in the middle of a set and break up the audio",
+  "where_to_change_it": "Pause each one before you play",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

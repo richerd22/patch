@@ -141,11 +141,17 @@
   "symptom": "New OneLibrary stick shows no playlists on an older deck",
   "likely_cause": "Only OneLibrary was exported. The older decks use Device Library",
   "first_try": "Use a newer deck in the booth",
-  "next_try": "Export both. rekordbox writes both when both exist",
+  "next_try": "Plug it into rekordbox 7.3.0 or later, which keeps both filled",
   "sources": [
    {
     "title": "rekordbox FAQ trouble-shooting-7",
     "url": "https://rekordbox.com/en/support/faq/trouble-shooting-7/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox 7.3.0: automatic library sync on USB devices",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-rekordbox-ver-7-3-0-automatically-sync-the-libraries-on-your-usb-storage-devices/",
     "kind": "maker",
     "opened": "2026-12-24"
    }

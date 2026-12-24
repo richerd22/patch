@@ -1,0 +1,318 @@
+[
+ {
+  "id": "cr-mac-hang",
+  "url": "https://patch.cold.fyi/crashed/#cr-mac-hang",
+  "symptom": "Mac app is frozen",
+  "likely_cause": "App stopped responding",
+  "first_try": "Press Option, Command and Esc. Pick the app. Force Quit",
+  "next_try": "Apple menu, Restart",
+  "sources": [
+   {
+    "title": "Apple: Force an app to quit on Mac",
+    "url": "https://support.apple.com/en-us/102586",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-mac-dead",
+  "url": "https://patch.cold.fyi/crashed/#cr-mac-dead",
+  "symptom": "Whole Mac is frozen",
+  "likely_cause": "macOS stopped",
+  "first_try": "Hold the power button or Touch ID for up to 10 seconds until it goes off. Press again to start",
+  "next_try": "Play from a stick meanwhile",
+  "sources": [
+   {
+    "title": "Apple: Force an app to quit on Mac",
+    "url": "https://support.apple.com/en-us/102586",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-vdj",
+  "url": "https://patch.cold.fyi/crashed/#cr-vdj",
+  "symptom": "VirtualDJ keeps crashing",
+  "likely_cause": "Old version, bad skin or plugin, or heat",
+  "first_try": "Let it restart itself. It does that",
+  "next_try": "Go back to the default skin. Take out added effects",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: crashing or freezing",
+    "url": "https://virtualdj.com/wiki/My%20VirtualDJ%20keeps%20crashing%20or%20my%20computer%20keeps%20freezing.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-vdj-reset",
+  "url": "https://patch.cold.fyi/crashed/#cr-vdj-reset",
+  "symptom": "VirtualDJ crashes every time it opens",
+  "likely_cause": "Its settings file is bad",
+  "first_try": "Move settings.xml out of the VirtualDJ folder in Documents. It starts with factory settings",
+  "next_try": "Install it again",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: crashing or freezing",
+    "url": "https://virtualdj.com/wiki/My%20VirtualDJ%20keeps%20crashing%20or%20my%20computer%20keeps%20freezing.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-rb-close",
+  "url": "https://patch.cold.fyi/crashed/#cr-rb-close",
+  "symptom": "rekordbox closes right after it opens, on Windows",
+  "likely_cause": "Graphics driver",
+  "first_try": "Restart the laptop",
+  "next_try": "Update the display driver in Device Manager",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-rb-dll",
+  "url": "https://patch.cold.fyi/crashed/#cr-rb-dll",
+  "symptom": "rekordbox: MFReadWrite.dll is missing",
+  "likely_cause": "An N or KN edition of Windows, with no media software in it",
+  "first_try": "Use another laptop",
+  "next_try": "Install Microsoft's Media Feature Pack for that Windows",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-rb-cloud",
+  "url": "https://patch.cold.fyi/crashed/#cr-rb-cloud",
+  "symptom": "rekordbox is slow for no reason",
+  "likely_cause": "Cloud Library Sync is busy",
+  "first_try": "Right-click its icon in the menu bar or tray. Pause sync",
+  "next_try": "Pause it again after every restart. It turns itself back on",
+  "sources": [
+   {
+    "title": "rekordbox FAQ troubleshooting 6",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-6/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-rb-spin",
+  "url": "https://patch.cold.fyi/crashed/#cr-rb-spin",
+  "symptom": "rekordbox shows the busy cursor and will not stop",
+  "likely_cause": "A big playlist sync",
+  "first_try": "Wait",
+  "next_try": "Sync fewer playlists",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-tr-start",
+  "url": "https://patch.cold.fyi/crashed/#cr-tr-start",
+  "symptom": "Traktor Pro 4 crashes as it opens",
+  "likely_cause": "Bad permissions on its Beatport and Beatsource folders",
+  "first_try": "Get online and open it once more",
+  "next_try": "Close it. Delete the folders named __guest in Traktor's Streaming folder. Open it",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 crash on startup, streaming folder permissions",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879380-traktor-pro-4-crash-on-startup-fixing-streaming-folder-permissions-for-beatport-beatsource",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-tr-load",
+  "url": "https://patch.cold.fyi/crashed/#cr-tr-load",
+  "symptom": "Traktor 3.9 on an Apple silicon Mac crashes when you load a new track",
+  "likely_cause": "It was not analyzed first",
+  "first_try": "Load tracks you have played before",
+  "next_try": "Import and analyze new ones before the set",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor 3.9 crashes when loading specific new tracks",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879401",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-tr-wave",
+  "url": "https://patch.cold.fyi/crashed/#cr-tr-wave",
+  "symptom": "Traktor Pro 4 waveforms go blurry, then it crashes or drops out",
+  "likely_cause": "The laptop is switching between two graphics chips",
+  "first_try": "Switch the deck view to Essential or Small",
+  "next_try": "Preferences, Audio Setup. Untick Multi-Core Processing",
+  "sources": [
+   {
+    "title": "Native Instruments: Blurry waveforms and GPU crashes in Traktor Pro 4",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879382-troubleshooting-blurry-waveforms-and-gpu-crashes-in-traktor-pro-4",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-serato-win",
+  "url": "https://patch.cold.fyi/crashed/#cr-serato-win",
+  "symptom": "Serato DJ Pro crashes as it opens, on Windows",
+  "likely_cause": "A bug in an older version",
+  "first_try": "Restart the laptop and try again",
+  "next_try": "Update. The maker lists a fix",
+  "sources": [
+   {
+    "title": "Serato: system requirements",
+    "url": "https://serato.com/dj/pro/downloads",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-dj-audioeng",
+  "url": "https://patch.cold.fyi/crashed/#cr-dj-audioeng",
+  "symptom": "DJUCED is stuck on \"Initialising Audio Engine\"",
+  "likely_cause": "It cannot start one of the sound cards",
+  "first_try": "Unplug other sound cards. Open it again",
+  "next_try": "Delete config.xml in Documents, DJUCED. On Windows, remove ASIO4ALL",
+  "sources": [
+   {
+    "title": "DJUCED: Stuck on the splash screen",
+    "url": "https://www.djuced.com/kb/djuced-is-stuck-on-the-splash-screen-what-can-i-do/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-dj-db",
+  "url": "https://patch.cold.fyi/crashed/#cr-dj-db",
+  "symptom": "DJUCED is stuck on \"Initialising Audio Database\"",
+  "likely_cause": "Antivirus or privacy settings block its folder",
+  "first_try": "Let it into the Documents folder",
+  "next_try": "Deleting DJUCED.db gets it open but you lose your playlists",
+  "sources": [
+   {
+    "title": "DJUCED: Stuck on the splash screen",
+    "url": "https://www.djuced.com/kb/djuced-is-stuck-on-the-splash-screen-what-can-i-do/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-hot",
+  "url": "https://patch.cold.fyi/crashed/#cr-hot",
+  "symptom": "Laptop slows down and stutters late in the night",
+  "likely_cause": "Heat",
+  "first_try": "Lift it off the desk. Clear the vents. Get it out of the lights",
+  "next_try": "Quit everything but the DJ app",
+  "sources": [
+   {
+    "title": "Apple: Mac notebook operating temperature",
+    "url": "https://support.apple.com/en-us/102336",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ wiki: crashing or freezing",
+    "url": "https://virtualdj.com/wiki/My%20VirtualDJ%20keeps%20crashing%20or%20my%20computer%20keeps%20freezing.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-ipad-hot",
+  "url": "https://patch.cold.fyi/crashed/#cr-ipad-hot",
+  "symptom": "iPad running djay stutters and is hot to touch",
+  "likely_cause": "iPadOS slows down when hot",
+  "first_try": "Take the case off. Keep it out of the sun",
+  "next_try": "Turn off heavy screen effects",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-slow",
+  "url": "https://patch.cold.fyi/crashed/#cr-slow",
+  "symptom": "Everything on a Mac is slow",
+  "likely_cause": "Too many apps open, or the disk is full",
+  "first_try": "Quit apps you do not need",
+  "next_try": "Free some disk space. Restart",
+  "sources": [
+   {
+    "title": "Apple: If your Mac runs slowly",
+    "url": "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-cpu",
+  "url": "https://patch.cold.fyi/crashed/#cr-cpu",
+  "symptom": "CPU meter is high in VirtualDJ",
+  "likely_cause": "Power saving, tracks not analyzed, or a drive going to sleep",
+  "first_try": "Plug the charger in and turn power saving off",
+  "next_try": "Close other apps",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: high CPU",
+    "url": "https://virtualdj.com/wiki/High%20CPU.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "cr-stems",
+  "url": "https://patch.cold.fyi/crashed/#cr-stems",
+  "symptom": "Audio crackles when stems are on",
+  "likely_cause": "Stems need a lot of processor",
+  "first_try": "Turn stems off",
+  "next_try": "Raise the buffer size. See cutting out",
+  "sources": [
+   {
+    "title": "DJUCED: Audio latency or crackles on a PC",
+    "url": "https://www.djuced.com/kb/i-can-feel-latency-on-my-windows-pc-what-can-i-do/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: system requirements",
+    "url": "https://rekordbox.com/en/download/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

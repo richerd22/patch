@@ -1,0 +1,190 @@
+[
+ {
+  "id": "os-rb",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-rb",
+  "product": "rekordbox 7.3.0",
+  "macos": "13, 14, 15, 26 and 27",
+  "windows": "10 and 11",
+  "status": "Listed as supported",
+  "as_of": "Dec 2026",
+  "sources": [
+   {
+    "title": "rekordbox: system requirements",
+    "url": "https://rekordbox.com/en/download/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "os-at-hw",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-at-hw",
+  "product": "AlphaTheta and Pioneer DJ players, mixers and all-in-ones",
+  "macos": "26",
+  "windows": "Not stated on that page",
+  "status": "Verified on macOS 26 with the latest driver and firmware",
+  "as_of": "June 2026",
+  "sources": [
+   {
+    "title": "Pioneer DJ: Support information for macOS Tahoe 26",
+    "url": "https://www.pioneerdj.com/en/landing/support-for-macos-tahoe-26/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "rekordbox: macOS Tahoe 26 compatibility, June 2026",
+    "url": "https://rekordbox.com/en/2026/06/update-macos-tahoe-compatibility/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "os-serato",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-serato",
+  "product": "Serato DJ Pro 5.1.0 and later",
+  "macos": "27",
+  "windows": "See the maker's page",
+  "status": "App supported. Hardware makers were still testing",
+  "as_of": "Dec 2026",
+  "sources": [
+   {
+    "title": "Serato: system requirements",
+    "url": "https://serato.com/dj/pro/downloads",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "os-traktor",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-traktor",
+  "product": "Traktor Pro 4",
+  "macos": "15, 26 and 27",
+  "windows": "11",
+  "status": "Needs 4.4.1 for macOS 26 and 4.5.1 for macOS 27",
+  "as_of": "Dec 2026",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 specifications",
+    "url": "https://www.native-instruments.com/en/products/traktor/dj-software/traktor-pro-4/specifications/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: compatibility on macOS",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879296-compatibility-of-native-instruments-products-on-macos",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "os-traktor-hw",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-traktor-hw",
+  "product": "Traktor S2, S4, X1 and Z1 (MK2 and later), S3, S5, S8, D2, F1, Z2, MX2, Audio 2 MK2, Audio 6 and 10. The Z1 MK1 is on the list too",
+  "macos": "27",
+  "windows": "See the maker's page",
+  "status": "Listed as compatible",
+  "as_of": "Dec 2026",
+  "sources": [
+   {
+    "title": "Native Instruments: compatibility on macOS",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879296-compatibility-of-native-instruments-products-on-macos",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "os-traktor-old",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-traktor-old",
+  "product": "Traktor Audio 2, 4 and 8 DJ, first versions",
+  "macos": "Not after 10.14, or 11, or 12, by model",
+  "windows": "See the maker's page",
+  "status": "Dropped by the maker",
+  "as_of": "Dec 2026",
+  "sources": [
+   {
+    "title": "Native Instruments: Traktor Pro 4 specifications",
+    "url": "https://www.native-instruments.com/en/products/traktor/dj-software/traktor-pro-4/specifications/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "os-engine",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-engine",
+  "product": "Engine DJ Desktop",
+  "macos": "27 from version 5.3.0. 26 from version 4.3.4",
+  "windows": "See the maker's page",
+  "status": "Supported",
+  "as_of": "Dec 2026",
+  "sources": [
+   {
+    "title": "Engine DJ: downloads",
+    "url": "https://enginedj.com/downloads",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "os-vdj",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-vdj",
+  "product": "VirtualDJ 2026",
+  "macos": "10.15 or later. The same page also says 10.14",
+  "windows": "10 or 11, 64-bit",
+  "status": "Maker recommends macOS 26 or Windows 11",
+  "as_of": "Dec 2026",
+  "sources": [
+   {
+    "title": "VirtualDJ: download and requirements",
+    "url": "https://virtualdj.com/download/index.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "os-djay",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-djay",
+  "product": "djay Pro for Mac",
+  "macos": "12 or later",
+  "windows": "Separate app",
+  "status": "Listed as required",
+  "as_of": "Dec 2026",
+  "sources": [
+   {
+    "title": "Algoriddim: djay Pro for Mac",
+    "url": "https://www.algoriddim.com/djay-pro-mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "os-djuced",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-djuced",
+  "product": "DJUCED with Hercules controllers",
+  "macos": "26",
+  "windows": "11",
+  "status": "Most need no driver. Four old models need the latest one",
+  "as_of": "Oct 2025",
+  "sources": [
+   {
+    "title": "DJUCED: macOS compatibility info",
+    "url": "https://www.djuced.com/kb/macos-compatibility-info/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: Microsoft Windows 11 compatibility info",
+    "url": "https://www.djuced.com/kb/microsoft-windows-11-compatibility-info/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

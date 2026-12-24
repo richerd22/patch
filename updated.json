@@ -1,0 +1,308 @@
+[
+ {
+  "id": "nu-perm-doc",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-perm-doc",
+  "symptom": "App says it cannot save, or cues and playlists do not stick, after a Mac update",
+  "likely_cause": "The update took away its access to folders",
+  "first_try": "System Settings, Privacy & Security, Files and Folders. Turn the folders on for that app",
+  "next_try": "Remove it from the list and open it again. It will ask",
+  "sources": [
+   {
+    "title": "DJUCED: macOS privacy settings",
+    "url": "https://www.djuced.com/kb/macos-privacy-settings-authorize-djuced/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-mic",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-mic",
+  "symptom": "Mac: controller's mic input does not work in the app, on a new laptop",
+  "likely_cause": "The app was refused the microphone",
+  "first_try": "System Settings, Privacy & Security, Microphone. Turn the app on",
+  "next_try": "Quit the app and open it again",
+  "sources": [
+   {
+    "title": "Apple: Control access to the microphone on Mac",
+    "url": "https://support.apple.com/guide/mac-help/control-access-to-the-microphone-on-mac-mchla1b1e1fe/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJUCED: macOS privacy settings",
+    "url": "https://www.djuced.com/kb/macos-privacy-settings-authorize-djuced/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-gate",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-gate",
+  "symptom": "Mac will not open the app you just installed",
+  "likely_cause": "macOS does not know the developer",
+  "first_try": "Look for the same app in the Mac App Store",
+  "next_try": "Ask the maker for a version Apple has checked. Apple says not to override the warning",
+  "sources": [
+   {
+    "title": "Apple: Open a Mac app from an unknown developer",
+    "url": "https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-routing",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-routing",
+  "symptom": "Traktor's outputs, sample rate and buffer all went back to default",
+  "likely_cause": "Traktor 4.4.2 resets them once",
+  "first_try": "Set Output Routing and Audio Setup again",
+  "next_try": "Open the old version from the Backup folder and copy the settings down",
+  "sources": [
+   {
+    "title": "Native Instruments: Custom audio routing reset in Traktor Pro 4.4.2",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879379-custom-audio-routing-reset-in-traktor-pro-4-4-2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-phones",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-phones",
+  "symptom": "Traktor: no headphones after the update, with a controller from another maker",
+  "likely_cause": "Same reset",
+  "first_try": "Preferences, Output Routing. Pick the Output Monitor channels again",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Native Instruments: Custom audio routing reset in Traktor Pro 4.4.2",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879379-custom-audio-routing-reset-in-traktor-pro-4-4-2",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-driver",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-driver",
+  "symptom": "New Windows laptop, old controller, no sound",
+  "likely_cause": "No driver",
+  "first_try": "Install the driver from the maker",
+  "next_try": "Use the laptop's own output for now",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: controller not working",
+    "url": "https://virtualdj.com/wiki/Controller%20Not%20Working.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Native Instruments: My hardware device is not recognized",
+    "url": "https://support.native-instruments.com/support/solutions/articles/69000879869-my-native-instruments-hardware-device-is-not-recognized",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-ndriver",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-ndriver",
+  "symptom": "New Mac, no driver to be found",
+  "likely_cause": "Most controllers do not need one on a Mac",
+  "first_try": "Plug it in and try",
+  "next_try": "Install a driver only if the maker has one for that model",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-avx",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-avx",
+  "symptom": "DJUCED on a cheap laptop: \"The application was unable to start correctly (0xc0000142)\"",
+  "likely_cause": "The processor does not have AVX. No update adds it",
+  "first_try": "Use another laptop",
+  "next_try": "Use another app that runs on it",
+  "sources": [
+   {
+    "title": "DJUCED: AVX is required, error 0xc0000142",
+    "url": "https://www.djuced.com/kb/djuced-avx-required/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-avx-rb",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-avx-rb",
+  "symptom": "rekordbox will not run on an old laptop",
+  "likely_cause": "rekordbox 7 needs a processor with AVX2",
+  "first_try": "Use another laptop",
+  "next_try": "Play from a stick",
+  "sources": [
+   {
+    "title": "rekordbox: system requirements",
+    "url": "https://rekordbox.com/en/download/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-spot",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-spot",
+  "symptom": "Mac stutters for a while after an external drive goes in",
+  "likely_cause": "Spotlight is indexing the drive",
+  "first_try": "Wait for it to finish",
+  "next_try": "Plug the drive in hours before the set",
+  "sources": [
+   {
+    "title": "Algoriddim: How to fix audio dropouts and glitches in djay",
+    "url": "https://help.algoriddim.com/topic/troubleshooting/fix-audio-dropouts",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-analyze",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-analyze",
+  "symptom": "New laptop runs hot and slow with a big library",
+  "likely_cause": "It is analyzing every track",
+  "first_try": "Stop the analysis and play",
+  "next_try": "Analyze at home, the day before",
+  "sources": [
+   {
+    "title": "DJUCED is slow or freezes on my computer",
+    "url": "https://www.djuced.com/kb/djuced-is-slow-on-my-computer-why/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "VirtualDJ wiki: high CPU",
+    "url": "https://virtualdj.com/wiki/High%20CPU.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-lib",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-lib",
+  "symptom": "rekordbox shows \"File is Missing\" on tracks from a drive",
+  "likely_cause": "On Windows the drive letter changed",
+  "first_try": "Change the drive letter back",
+  "next_try": "Play from the stick in a deck",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-vdjerr",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-vdjerr",
+  "symptom": "VirtualDJ shows Error on a deck",
+  "likely_cause": "The file was moved or renamed outside VirtualDJ",
+  "first_try": "Load another track",
+  "next_try": "Browse to the folder and choose Add to search DB",
+  "sources": [
+   {
+    "title": "VirtualDJ wiki: error in deck",
+    "url": "https://virtualdj.com/wiki/Error%20in%20Deck.html",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-license",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-license",
+  "symptom": "rekordbox forgot its license",
+  "likely_cause": "The startup disk was changed or restored from a backup",
+  "first_try": "Use EXPORT mode or a stick",
+  "next_try": "Activate again. Two computers per license",
+  "sources": [
+   {
+    "title": "rekordbox FAQ: troubleshooting, audio and control",
+    "url": "https://rekordbox.com/en/support/faq/trouble-shooting-5",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-stick73",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-stick73",
+  "symptom": "Stick shows more playlists than before on some decks",
+  "likely_cause": "rekordbox 7.3.0 now fills both libraries on a stick when you plug it in",
+  "first_try": "Nothing. That is the fix",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "rekordbox 7.3.0: automatic library sync on USB devices",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-rekordbox-ver-7-3-0-automatically-sync-the-libraries-on-your-usb-storage-devices/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-cdj364",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-cdj364",
+  "symptom": "CDJ-3000 stopped loading some tracks after a firmware update",
+  "likely_cause": "Version 3.64, taken down by the maker on 18 December 2026",
+  "first_try": "Load from a stick in that deck",
+  "next_try": "Contact the maker's support. Do not put 3.64 on any more decks",
+  "sources": [
+   {
+    "title": "rekordbox: second update on the PRO DJ LINK vulnerability",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-unenc",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-unenc",
+  "symptom": "\"Unencrypted connection\" on a CDJ after its update",
+  "likely_cause": "One deck has the new link security and another does not",
+  "first_try": "Check the model and player number on the screen match the gear in the booth",
+  "next_try": "Accept if they match. If they do not, find out what is plugged in",
+  "sources": [
+   {
+    "title": "rekordbox: second update on the PRO DJ LINK vulnerability",
+    "url": "https://rekordbox.com/en/2026/12/important-notice-second-update-on-our-response-to-the-pro-dj-link-vulnerability/",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "nu-win10",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#nu-win10",
+  "symptom": "Windows 10 laptop gets no more fixes",
+  "likely_cause": "Microsoft ended support on 14 October 2025",
+  "first_try": "It still runs. Leave it alone tonight",
+  "next_try": "Check that each app still lists Windows 10",
+  "sources": [
+   {
+    "title": "Microsoft: Pause updates in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/pause-updates-in-windows-643e9ea7-3cf6-7da6-a25c-95d4f7f099fe",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

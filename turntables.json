@@ -1,0 +1,276 @@
+[
+ {
+  "id": "tt-hum",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-hum",
+  "symptom": "Turntable hums",
+  "likely_cause": "The ground wire is off, or on the wrong post",
+  "first_try": "Screw the ground wire to the mixer's ground post",
+  "next_try": "Move power leads and lights away from the audio cable. See hum and buzz",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-nosound",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-nosound",
+  "symptom": "No sound from one turntable",
+  "likely_cause": "Headshell is loose, or its contacts are dirty",
+  "first_try": "Stop the platter. Take the headshell off, wipe the contacts, screw it back tight",
+  "next_try": "Swap headshells between the two decks. If the fault moves, it is the headshell or needle",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-quiet",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-quiet",
+  "symptom": "Turntable is very quiet and thin",
+  "likely_cause": "Channel is on LINE, or the turntable's own switch is on PHONO and the mixer wants LINE",
+  "first_try": "Set the mixer channel to PHONO",
+  "next_try": "On a turntable with a PHONO/LINE switch, match it to the mixer",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-500 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-500_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-loud",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-loud",
+  "symptom": "Turntable is far too loud and distorted",
+  "likely_cause": "Line level is going into a phono input",
+  "first_try": "Set the turntable's switch to PHONO, or the mixer channel to LINE",
+  "next_try": "The maker says not to plug it into a phono input while the switch is on LINE",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-500 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-500_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-skip",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-skip",
+  "symptom": "Needle jumps",
+  "likely_cause": "Stylus pressure is wrong",
+  "first_try": "Set the balance weight to the pressure the cartridge maker gives",
+  "next_try": "Set anti-skating to match. Then arm height",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-dust",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-dust",
+  "symptom": "Needle slides, or sounds fuzzy",
+  "likely_cause": "Dust on the stylus",
+  "first_try": "Lift the arm. Brush the tip softly",
+  "next_try": "Swap the stylus",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-stuck",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-stuck",
+  "symptom": "Needle stops moving in one groove",
+  "likely_cause": "Scratch in the record, or something is touching the arm",
+  "first_try": "Lift it past the spot",
+  "next_try": "Move whatever is touching the arm",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-notouch",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-notouch",
+  "symptom": "Needle will not come down on the record",
+  "likely_cause": "Arm is out of balance",
+  "first_try": "Balance the arm so it floats level, then set the pressure",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-swap",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-swap",
+  "symptom": "Left and right are swapped",
+  "likely_cause": "Wires on the headshell are crossed, or the RCA plugs are",
+  "first_try": "Swap the RCA plugs",
+  "next_try": "Check the four headshell wires by color",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-one",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-one",
+  "symptom": "One side only",
+  "likely_cause": "A bad contact in the headshell, the wires or the RCA plug",
+  "first_try": "Turn the headshell collar off and on",
+  "next_try": "Swap headshells. Then swap RCA plugs left to right at the mixer",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "DJ TechTools: Timecode and calibration, tutorial and problems",
+    "url": "https://djtechtools.com/2009/07/29/timecode-and-calibration-tutorial-problems/",
+    "kind": "third",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-nopower",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-nopower",
+  "symptom": "Turntable is dead",
+  "likely_cause": "Power lead or switch",
+  "first_try": "Push the lead in at both ends. Check the switch",
+  "next_try": "Try another socket",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   },
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-static",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-static",
+  "symptom": "Turntable acts oddly after a shock",
+  "likely_cause": "Static",
+  "first_try": "Turn it off, wait a minute, turn it on",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-1000 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-1000_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "tt-cold",
+  "url": "https://patch.cold.fyi/turntables-dvs/#tt-cold",
+  "symptom": "Turntable misbehaves after coming in from the cold",
+  "likely_cause": "Water has condensed inside",
+  "first_try": "Leave it off for an hour or two in the warm room",
+  "next_try": "",
+  "sources": [
+   {
+    "title": "Pioneer DJ: PLX-CRSS12 manual",
+    "url": "https://leisuretec.co.uk/cdn/shop/files/PLX-CRSS12_User_Manual.pdf",
+    "kind": "maker",
+    "opened": "2026-12-24"
+   }
+  ]
+ }
+]

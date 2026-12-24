@@ -313,5 +313,124 @@
   "rows": 23,
   "json": "https://patch.cold.fyi/mixer.json",
   "url": "https://patch.cold.fyi/mixer-button/#mixer"
+ },
+ {
+  "id": "connect-tree",
+  "title": "Laptop does not see the gear",
+  "kind": "tree",
+  "chapter": "laptop-wont-connect",
+  "columns": [
+   "Ask",
+   "Yes",
+   "No"
+  ],
+  "rows": 6,
+  "json": "https://patch.cold.fyi/connect-tree.json",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#connect-tree"
+ },
+ {
+  "id": "connect",
+  "title": "Laptop connection faults",
+  "kind": "table",
+  "chapter": "laptop-wont-connect",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 30,
+  "json": "https://patch.cold.fyi/connect.json",
+  "url": "https://patch.cold.fyi/laptop-wont-connect/#connect"
+ },
+ {
+  "id": "updated",
+  "title": "After an update or a new laptop",
+  "kind": "table",
+  "chapter": "new-or-updated-laptop",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/updated.json",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#updated"
+ },
+ {
+  "id": "os-compat",
+  "title": "Operating systems and DJ software",
+  "kind": "table",
+  "chapter": "new-or-updated-laptop",
+  "columns": [
+   "Product",
+   "macOS",
+   "Windows",
+   "Status",
+   "As of"
+  ],
+  "rows": 10,
+  "json": "https://patch.cold.fyi/os-compat.json",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#os-compat"
+ },
+ {
+  "id": "bites",
+  "title": "Settings that bite",
+  "kind": "table",
+  "chapter": "new-or-updated-laptop",
+  "columns": [
+   "Setting",
+   "What it does to a set",
+   "Where to change it"
+  ],
+  "rows": 18,
+  "json": "https://patch.cold.fyi/bites.json",
+  "url": "https://patch.cold.fyi/new-or-updated-laptop/#bites"
+ },
+ {
+  "id": "turntables",
+  "title": "Turntable faults",
+  "kind": "table",
+  "chapter": "turntables-dvs",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 13,
+  "json": "https://patch.cold.fyi/turntables.json",
+  "url": "https://patch.cold.fyi/turntables-dvs/#turntables"
+ },
+ {
+  "id": "dvs",
+  "title": "Timecode faults",
+  "kind": "table",
+  "chapter": "turntables-dvs",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 16,
+  "json": "https://patch.cold.fyi/dvs.json",
+  "url": "https://patch.cold.fyi/turntables-dvs/#dvs"
+ },
+ {
+  "id": "crashed",
+  "title": "Software crashes",
+  "kind": "table",
+  "chapter": "crashed",
+  "columns": [
+   "Symptom",
+   "Likely cause",
+   "First try",
+   "Next try"
+  ],
+  "rows": 19,
+  "json": "https://patch.cold.fyi/crashed.json",
+  "url": "https://patch.cold.fyi/crashed/#crashed"
  }
 ]
